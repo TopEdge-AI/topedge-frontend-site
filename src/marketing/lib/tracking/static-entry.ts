@@ -8,10 +8,11 @@
  * names (a name not in the catalogue is a type error here), same properties, same
  * channel rules, same consent regions, same PostHog options.
  *
- * The page carries only a tiny inline loader (scripts/lib/tracking-snippet.mjs):
- *   window.__TE_TRACK = { k: <PostHog key>, h: <direct host>, r: <release> }
- * then loads this file after `load` + idle. The landing pages have a 100 KB byte
- * budget, which is why this is a file and not inline.
+ * The PostHog key, the direct host and the build hash are baked in at build time
+ * (scripts/build-static-tracker.mjs `define`), so the page carries only a tiny inline
+ * loader (scripts/lib/tracking-snippet.mjs). The landing pages have a 100 KB byte
+ * budget, which is why this is a file and not inline. window.__TE_TRACK still
+ * overrides the baked values, for previews.
  *
  * Things the landing pages already do inline and this file does NOT repeat:
  * te_attr / te_ref capture and the signup href (scripts/lp/attribution.js), the
@@ -50,6 +51,12 @@ type Ph = {
 declare global {
   interface Window {
     __TE_TRACK?: { k?: string; h?: string; r?: string };
+  }
+  // Baked in by scripts/build-static-tracker.mjs.
+  const __TE_PH_KEY__: string;
+  const __TE_PH_HOST__: string;
+  const __TE_RELEASE__: string;
+  interface Window {
     __teSetHrefs?: () => void;
   }
 }
@@ -57,7 +64,12 @@ declare global {
 (function () {
   const w = window;
   const d = document;
-  const cfg = w.__TE_TRACK || {};
+  const baked = {
+    k: typeof __TE_PH_KEY__ === 'string' ? __TE_PH_KEY__ : '',
+    h: typeof __TE_PH_HOST__ === 'string' ? __TE_PH_HOST__ : '',
+    r: typeof __TE_RELEASE__ === 'string' ? __TE_RELEASE__ : '',
+  };
+  const cfg = { ...baked, ...(w.__TE_TRACK || {}) };
   const KEY = String(cfg.k || '');
   const ph = (): Ph | undefined => (w as unknown as { posthog?: Ph }).posthog;
   let ready = false;
@@ -272,7 +284,8 @@ declare global {
     (e) => {
       try {
         const t = e.target as Element | null;
-        const cookieLink = t?.closest?.('[data-cookie-settings]');
+        // The footer's "Cookie settings" link (plain /privacy#cookies without JS).
+        const cookieLink = t?.closest?.('[data-cookie-settings], footer a[href="/privacy#cookies"]');
         if (cookieLink) {
           e.preventDefault();
           showBanner(true);

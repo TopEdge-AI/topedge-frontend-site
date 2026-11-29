@@ -964,7 +964,7 @@ ${cols ? `      <nav class="mkt-foot__cols" aria-label="Site">\n${cols}\n      <
     </div>
     <div class="mkt-foot__legal">
       <p>&copy; 2026 ${esc(LEGAL_NAME)}. Meta&rsquo;s WhatsApp fees are billed by Meta on your own account. TopEdge AI adds 0% markup.</p>
-      <div class="mkt-foot__legal-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/privacy#cookies" data-cookie-settings>Cookie settings</a></div>
+      <div class="mkt-foot__legal-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/privacy#cookies">Cookie settings</a></div>
     </div>
   </div>
 </footer>`;

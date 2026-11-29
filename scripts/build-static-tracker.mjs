@@ -15,6 +15,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import zlib from 'node:zlib';
 import { build } from 'esbuild';
+import { resolveViteEnv } from './load-billing-catalog.mjs';
+import { siteRelease } from './lib/tracking-snippet.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -25,7 +27,21 @@ const out = path.join(root, 'public/te-track.js');
 // after `load` + idle and never on the critical path.
 const GZIP_BUDGET = 7 * 1024;
 
+// The public PostHog project key and host are baked in, so each page's inline loader
+// is a few dozen bytes. Without a key the tracker is inert. The release is the commit
+// on Netlify (COMMIT_REF) and "local" elsewhere, so a local rebuild does not change
+// the committed file.
+const viteEnv = resolveViteEnv();
+const key = String(viteEnv.VITE_POSTHOG_KEY || '').trim();
+const host = String(viteEnv.VITE_POSTHOG_HOST || '').trim();
+const release = process.env.COMMIT_REF || process.env.GITHUB_SHA ? siteRelease() : 'local';
+
 const result = await build({
+  define: {
+    __TE_PH_KEY__: JSON.stringify(/^phc_[A-Za-z0-9]+$/.test(key) ? key : ''),
+    __TE_PH_HOST__: JSON.stringify(host),
+    __TE_RELEASE__: JSON.stringify(release),
+  },
   entryPoints: [entry],
   bundle: true,
   format: 'iife',

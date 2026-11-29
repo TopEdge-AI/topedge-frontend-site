@@ -1,8 +1,7 @@
 /**
  * The inline loader every static page carries (landing pages, /privacy, /terms).
  *
- * It sets window.__TE_TRACK (PostHog project key, direct host for previews, build
- * hash) and loads /te-track.js 1.5 s after `load` (a fixed delay rather than
+ * It loads /te-track.js (which carries the PostHog key, host and build hash itself) 1.5 s after `load` (a fixed delay rather than
  * requestIdleCallback: the landing pages run close to their byte budget). Nothing here runs before first paint. With no PostHog key the
  * snippet is empty and the page makes no tracking request at all.
  */
@@ -30,11 +29,9 @@ export function siteRelease() {
 export function trackingLoaderJs(viteEnv) {
   const key = String(viteEnv.VITE_POSTHOG_KEY || '').trim();
   if (!/^phc_[A-Za-z0-9]+$/.test(key)) return '';
-  const host = String(viteEnv.VITE_POSTHOG_HOST || '').trim();
-  // Only non-default hosts are written: the landing pages run close to their byte budget.
-  const cfg = JSON.stringify(host && host !== 'https://us.i.posthog.com' ? { k: key, h: host, r: siteRelease() } : { k: key, r: siteRelease() });
-  // Scripts added from JS load async by default, so no `async` attribute is needed.
-  return `window.__TE_TRACK=${cfg};addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='/te-track.js';document.head.appendChild(s)},1500)});`;
+  // The key, host and release are baked into te-track.js (scripts/build-static-tracker.mjs);
+  // the page only needs to load it. Scripts added from JS load async by default.
+  return `addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='/te-track.js';document.head.append(s)},1500)});`;
 }
 
 /** `<script>` loader, or '' when PostHog is not configured. */
