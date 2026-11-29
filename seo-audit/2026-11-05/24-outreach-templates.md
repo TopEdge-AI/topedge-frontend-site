@@ -165,6 +165,7 @@ Subject: For your Indian Shopify clients on COD
 - **HillTeck:** hillteck.com: COD verification with WhatsApp, ranks itself first. AI-cited.
 - **Com.Bot:** com.bot: WhatsApp API platform. AI-cited.
 - **Kanal, Retentionly, QuickReply, Dondy:** Publish or are rival Shopify WhatsApp apps, seen across the lists read.
+- **Softpulse Infotech (softpulseinfotech.com):** added 29 Nov 2026. Sells its own COD Order Confirmation app on the Shopify App Store.
 - **Kovax and webrexstudio.com:** Webrex's cart post closes on Kovax, which runs cart recovery and COD confirmation on WhatsApp.
 - **AiTrillion, Retainful, CampaignHQ, BotSpace, Fast2SMS, Convertway, WANotifier, Chakra HQ:** Vendor pages read sell WhatsApp marketing or COD flows, or recover carts over it.
 - **helo.ai, Getitsms, Happilee, Waplify, WhatzCRM, Sahay, Flowella, Reply.cx, Bevits, Vkit, Commmerce, ChatSales, Deyaho, BossBot, GoDesign, Menuthere, Mursa, Messagedly, Rasayel, AnswerNode:** WhatsApp vendors from the CSVs, publishing their own vs pages and lists. AnswerNode links only to GetGabs.

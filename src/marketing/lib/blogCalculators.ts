@@ -307,7 +307,7 @@ const RTO_COST: Calculator = {
     };
   },
   footnote:
-    'Cost bands from Amazon Shipping India’s RTO breakdown (₹180 to ₹240 direct) and ClickPost figures compiled by First Resort (₹450 to ₹900 fully loaded), national RTO rates from Unicommerce’s India D2C Report 2026, all read 21 October 2026. Message rate from Meta’s published India card. This models your inputs against published bands, it is not a forecast: your own courier mix and pincode spread move it.',
+    'Cost bands from Amazon Shipping India’s RTO breakdown (₹180 to ₹240 direct) and ClickPost figures compiled by First Resort (₹450 to ₹900 fully loaded), RTO rates from Unicommerce’s India D2C Report 2026, all re-read 29 November 2026. Message rate from Meta’s published India card. This models your inputs against published bands, it is not a forecast: your own courier mix and pincode spread move it.',
 };
 
 const CART_RECOVERY: Calculator = {
