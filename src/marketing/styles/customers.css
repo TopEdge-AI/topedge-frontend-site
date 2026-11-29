@@ -23,7 +23,7 @@
 
 .mkt-customers {
   background: #ffffff;
-  color: var(--mkt-ink);
+  color: var(--hl-fg);
 }
 
 /* ---------- hero ---------- */
@@ -613,7 +613,7 @@
   margin: 0;
   padding: 0.04em 0.24em 0.1em;
   border-radius: 0.3em;
-  color: #0c1222;
+  color: var(--hl-fg);
 }
 
 .mkt-customers.fx .mkt-customers__actions {

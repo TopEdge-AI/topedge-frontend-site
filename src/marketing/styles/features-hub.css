@@ -382,7 +382,7 @@
 }
 
 .mkt-fx.fx .mkt-fx__hl {
-  color: #0c1222;
+  color: var(--hl-fg);
 }
 
 .mkt-fx.fx .mkt-fx__h1 .mkt-fx__hl {

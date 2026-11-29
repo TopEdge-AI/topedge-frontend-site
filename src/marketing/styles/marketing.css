@@ -320,7 +320,7 @@ body::-webkit-scrollbar {
   display: inline;
   margin: 0;
   padding: 0.1em 0.28em 0.15em;
-  color: #0c1222;
+  color: var(--hl-fg);
   white-space: normal;
 }
 

@@ -239,7 +239,7 @@
 .mkt-svc.fx .mkt-trust__title .mkt-hl {
   margin: 0;
   padding: 0.08em 0.28em 0.14em;
-  color: #0c1222;
+  color: var(--hl-fg);
 }
 
 .mkt-svc.fx .mkt-trust__head {
