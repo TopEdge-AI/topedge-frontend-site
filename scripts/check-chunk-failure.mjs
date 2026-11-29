@@ -19,6 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
+import { chromeLaunchOptions } from './lib/local-chrome.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -73,8 +74,7 @@ async function main() {
   try {
     await waitForServer(BASE);
     // The prerender step has already installed Chromium (or been pointed at one).
-    const executablePath = process.env.PRERENDER_CHROMIUM_PATH || undefined;
-    browser = await chromium.launch({ headless: true, executablePath });
+    browser = await chromium.launch(chromeLaunchOptions());
     const noJs = await browser.newContext({ javaScriptEnabled: false });
 
     for (const [route, chunk] of CASES) {

@@ -11,6 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import postcss from 'postcss';
 import { chromium } from 'playwright';
+import { chromeLaunchOptions } from './lib/local-chrome.mjs';
 import { auditPrerenderHead } from './seo-head-audit.mjs';
 import { getMarketingPrerenderPaths, NOT_FOUND_PRERENDER_PATH } from './marketing-urls.mjs';
 import { resolveViteEnv } from './load-billing-catalog.mjs';
@@ -103,28 +104,14 @@ function installChromium() {
 }
 
 async function launchBrowser() {
-  // An already-present browser beats downloading one mid-build. Losing this step
-  // costs the whole marketing site (every route exists only as a file written
-  // here), so a build host with its own Chromium should be able to say so rather
-  // than depend on reaching Playwright's CDN.
-  const preinstalled = process.env.PRERENDER_CHROMIUM_PATH;
-  if (preinstalled) {
-    if (!fs.existsSync(preinstalled)) {
-      throw new Error(`PRERENDER_CHROMIUM_PATH is set to ${preinstalled}, which does not exist`);
-    }
-    // A full Chrome in new-headless mode has no WebGL unless SwiftShader is allowed,
-    // and the home hero needs WebGL to render (29 Nov 2026: / failed without it).
-    return await chromium.launch({
-      headless: true,
-      executablePath: preinstalled,
-      args: ['--enable-unsafe-swiftshader', '--use-angle=swiftshader'],
-    });
-  }
+  // An already-present browser beats downloading one mid-build: an env path,
+  // Playwright's own Chromium, or this machine's Chrome (scripts/lib/local-chrome.mjs).
+  const opts = chromeLaunchOptions();
   try {
-    return await chromium.launch({ headless: true });
+    return await chromium.launch(opts);
   } catch (err) {
     const msg = String(err?.message || err);
-    if (!/Executable doesn't exist|browserType\.launch|Failed to launch/i.test(msg)) {
+    if (opts.executablePath || !/Executable doesn't exist|browserType\.launch|Failed to launch/i.test(msg)) {
       throw err;
     }
     await installChromium();
@@ -203,6 +190,17 @@ function sanitizePrerenderHtml(html) {
     const nonBlocking = `<link rel="stylesheet" href="${fontHref.replace(/&/g, '&amp;')}" media="print" onload="this.media='all'">`;
     out = out.replace(/<\/head>/i, `${nonBlocking}\n</head>`);
   }
+
+  // M14 (29 Nov 2026): the snapshot bakes the desktop banner height
+  // (--mkt-ann-h: 49px) into <html>, but on a phone the banner wraps to 60px,
+  // so every page moved down 11px when the app started, and the /features
+  // stage (sized from the same variable) changed height with it. Measure the
+  // banner on the reader's own screen right after it is parsed, before the
+  // first paint, exactly as MarketingAnnouncement does after hydration.
+  out = out.replace(
+    /(<div class="mkt-ann"[^>]*>[\s\S]*?<\/button><\/div>)/,
+    `$1<script>(function(){var d=document.documentElement,a=document.querySelector('.mkt-ann');if(a&&!d.classList.contains('mkt-ann-off'))d.style.setProperty('--mkt-ann-h',Math.round(a.offsetHeight)+'px')})()</script>`,
+  );
 
   // Hero film: drop the baked-in src from the saved HTML.
   //
@@ -308,11 +306,12 @@ function deferLinksAddedAfter(html, baselineHrefs) {
  * are matched on their element. A selector the browser cannot test is kept.
  * The full sheets still load right after, non-blocking.
  */
-// Not on home or the /features templates yet: their client render moves the page
-// after first paint (a 64 px drop of the layout wrapper, then a lazy strip that
-// grows), which the blocking stylesheet used to hide. Lab CLS on
-// /features/cod-confirmation went from 0.011 to 0.203 with critical CSS on
-// (29 Nov 2026). Fix those shifts first (finding M14), then remove this list.
+// Not on home or the /features templates (lab, 29 Nov 2026):
+// - /features*: with the full stylesheet blocking, CLS is 0 since the banner
+//   height fix below; with critical CSS the hero's logo strip still paints at
+//   0px and grows to 44px (CLS 0.07 to 0.12). Fix that strip, then drop it here.
+// - /: CLS is fine either way, but LCP was about 200 ms slower with critical CSS.
+// PRERENDER_CRITICAL_ALL=1 ignores this list, for testing.
 const CRITICAL_CSS_SKIP = [/^\/$/, /^\/features(\/|$)/];
 
 const cssRootCache = new Map();
@@ -581,7 +580,7 @@ async function main() {
         const homeBaseline = route === '/' ? await renderHomeBelowFold(page) : null;
         await sleep(50);
         const critical =
-          process.env.PRERENDER_NO_CRITICAL_CSS || CRITICAL_CSS_SKIP.some((re) => re.test(route))
+          process.env.PRERENDER_NO_CRITICAL_CSS || (!process.env.PRERENDER_CRITICAL_ALL && CRITICAL_CSS_SKIP.some((re) => re.test(route)))
             ? null
             : await extractCriticalCss(page);
         const raw = await page.content();

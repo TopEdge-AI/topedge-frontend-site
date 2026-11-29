@@ -410,7 +410,7 @@
   margin-top: 0.3rem;
   padding: 0.12em 0.28em 0.16em;
   border-radius: 0.35em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: #0c1222;
   font-weight: 400;
 }

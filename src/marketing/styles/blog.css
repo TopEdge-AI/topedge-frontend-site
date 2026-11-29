@@ -2511,7 +2511,7 @@
 .mkt-blog-index.fx .mkt-blog-index__title-accent {
   padding: 0.04em 0.24em 0.1em;
   border-radius: 0.3em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: #0c1222;
 }
 

@@ -12,6 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
+import { chromeLaunchOptions } from '../../scripts/lib/local-chrome.mjs';
 
 const [ourUrl, keyword, outDir, ...comps] = process.argv.slice(2);
 if (!ourUrl || !keyword || !outDir) {
@@ -22,7 +23,7 @@ fs.mkdirSync(outDir, { recursive: true });
 
 const TOOL = 'https://exploremayank.in/tools/free-on-page-seo-audit-tool/';
 // PW_CHROMIUM lets a cloud container point at its preinstalled Chromium.
-const browser = await chromium.launch(process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {});
+const browser = await chromium.launch(chromeLaunchOptions());
 const page = await browser.newPage({ viewport: { width: 1280, height: 900 } });
 await page.goto(TOOL, { waitUntil: 'domcontentloaded', timeout: 60000 });
 

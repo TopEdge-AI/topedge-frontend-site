@@ -65,8 +65,8 @@
 }
 
 .mkt-pf__title-accent {
-  color: #5b21b6;
-  background: #e4d4ff;
+  color: #0c1222;
+  background: var(--hl-bg);
   border-radius: 0.45em;
   padding: 0.04em 0.24em 0.08em;
 }
@@ -279,8 +279,8 @@
 }
 
 .mkt-pf__head-title span {
-  color: #5b21b6;
-  background: #e4d4ff;
+  color: #0c1222;
+  background: var(--hl-bg);
   border-radius: 0.4em;
   padding: 0.04em 0.22em 0.06em;
 }
@@ -415,8 +415,8 @@
 }
 
 .mkt-pf__tile-accent {
-  color: #5b21b6;
-  background: #e4d4ff;
+  color: #0c1222;
+  background: var(--hl-bg);
   border-radius: 0.4em;
   padding: 0.04em 0.24em 0.06em;
   font-weight: 450;
@@ -1431,7 +1431,7 @@
 .mkt-pf.fx .mkt-pf__head-title span {
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: #0c1222;
 }
 
@@ -1486,7 +1486,7 @@
 .mkt-pf.fx .mkt-pf__tile-accent {
   padding: 0.04em 0.22em 0.08em;
   border-radius: 0.35em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: #0c1222;
   font-weight: inherit;
 }

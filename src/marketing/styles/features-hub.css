@@ -70,7 +70,7 @@
 .mkt-fx__hl {
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: var(--fx-ink);
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;

@@ -2,7 +2,8 @@
 import { chromium } from 'playwright';
 const [base, route, variant] = process.argv.slice(2);
 const oldHtml = (html) => html.replace(/<style data-critical-css>[\s\S]*?<\/style>\n?/, '').replace(/<noscript>(?:<link rel="stylesheet" href="[^"]+">)+<\/noscript>\n?/, '').replace(/<link media="print" onload="this\.media='all'"([^>]*href="\/assets\/[^"]+\.css"[^>]*)>/g, '<link$1>');
-const b = await chromium.launch({ headless: true, executablePath: process.env.PRERENDER_CHROMIUM_PATH, args: ['--enable-unsafe-swiftshader', '--use-angle=swiftshader'] });
+const { chromeLaunchOptions } = await import('../../../scripts/lib/local-chrome.mjs');
+const b = await chromium.launch(chromeLaunchOptions());
 const ctx = await b.newContext({ viewport: { width: 412, height: 823 }, deviceScaleFactor: 1.75, isMobile: true, hasTouch: true });
 const page = await ctx.newPage();
 const cdp = await ctx.newCDPSession(page);

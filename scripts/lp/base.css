@@ -12,7 +12,7 @@
    invisible: a geometric arrow is a geometric arrow. */
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/pjs-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2212,U+FEFF,U+FFFD}
 @font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/pjs-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+20A0-20CF}
-:root{--violet:#7c3aed;--violet-hover:#6d28d9;--ink:#0c1222;--muted:#5b6677;--line:#eef0f4;--wash:#f8f6ff;--chip-bg:#e4d4ff;--chip-ink:#5b21b6;--ok:#0f9d6a;--font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Inter',system-ui,'Segoe UI',Roboto,sans-serif}
+:root{--violet:#7c3aed;--violet-hover:#6d28d9;--ink:#0c1222;--muted:#5b6677;--line:#eef0f4;--wash:#f8f6ff;--chip-bg:#e4d4ff;--hl-bg:#e3e9f3;--hl-bg-hero:#f2e8d5;--chip-ink:#5b21b6;--ok:#0f9d6a;--font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Inter',system-ui,'Segoe UI',Roboto,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased}
@@ -75,8 +75,8 @@ img{max-width:100%}
    The gradient still ends on a flat violet and stops at the hero's own edge. */
 .hero{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:5.5rem 0 3.5rem;text-align:center;background:linear-gradient(180deg,#fff 0,#fdfcff 16%,rgba(196,181,253,.34) 44%,rgba(167,139,250,.62) 64%,#a78bfa 82%,#a78bfa 100%)}
 .hero-in{display:flex;flex-direction:column;align-items:center;width:min(100% - 2.5rem,70rem)}
-.chip{color:var(--chip-ink);background:var(--chip-bg);border-radius:.38em;padding:.02em .22em .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-mark.chip{background:var(--chip-bg)}
+.chip{color:var(--ink);background:var(--hl-bg);border-radius:.38em;padding:.02em .22em .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+mark.chip{background:var(--hl-bg)}h1{--hl-bg:var(--hl-bg-hero)}
 /* A heading chip that carries a mark as well as a word. The mark sits on the
    text baseline rather than in a box of its own, so the pair reads as one
    phrase: "...say on [star]Trustpilot", "Switch to [TopEdge]". */

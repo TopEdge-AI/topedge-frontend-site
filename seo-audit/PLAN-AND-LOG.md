@@ -273,8 +273,8 @@ Dates assume one working session a day from Thu 3 Dec; a missed day moves every 
 | 24 | New post `/blog/whatsapp-marketing-for-shopify` | Blog closing banner matched to the post's topic | Cluster 1, M17 |
 | 25 | Customer stories: one detail page each for Delitech and Apex Light, only with numbers the brands approve. If no numbers yet: feature page depth, batch 1 (journeys, flow-builder, campaigns): one sourced figure, one table, a problem section | Owner asks the two brands for figures | H9, M16 |
 | 26 | Feature page depth, batch 2 (audience-crm, opt-in-tools, analytics, intent-detection) | Link matrix, next 10 | M16 |
-| 27 | Feature page depth, batch 3 (ai-brain after the provider facts are settled, meta-manager, chat-rules, warranty) | AlternativeTo, SaaSHub, G2 profile checks (owner) | M8, M16 |
-| 28 | New post `/blog/shiprocket-engage-alternative-shopify` | 3 outreach emails | Alternatives cluster |
+| 27 | **Owner, 29 Nov: query pages.** Score every candidate in `2026-11-29/05-query-pages-plan.md` (five-point rule), owner picks the build list, briefs written. No city pages (doorway policy; city software queries are about 10 a month). Moves to the extension: Feature page depth, batch 3 (ai-brain after the provider facts are settled, meta-manager, chat-rules, warranty) | AlternativeTo, SaaSHub, G2 profile checks (owner) | M8, M16 |
+| 28 | **Owner, 29 Nov:** build the first two query pages from Day 27, then write the plan extension (Day 38 onward). Moves to the extension: New post `/blog/shiprocket-engage-alternative-shopify` | 3 outreach emails | Alternatives cluster |
 | 29 | Integration detail pages, only for integrations that are live (owner confirms the list): what it does, setup steps with screenshots, flows, FAQs | | Competitor gap 5 |
 | 30 | Scorecard. Public changelog page if the owner wants one: dated entries, New, Improved, Fixed | Monday checks | Competitor gap 10 |
 | 31 | India D2C glossary, part 1 (RTO, NDR, COD to prepaid, utility and marketing templates, and so on): written definitions that link to features and tools | | Competitor gap 15 |

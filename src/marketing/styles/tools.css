@@ -322,7 +322,7 @@
 .mkt-finder__result-title span {
   padding: 0.02em 0.25em 0.08em;
   border-radius: 0.35em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: #2e1065;
   white-space: nowrap;
 }
@@ -1161,7 +1161,7 @@
 .mkt-toolpage.fx .mkt-toolpage__hl {
   padding: 0.04em 0.24em 0.1em;
   border-radius: 0.3em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: #0c1222;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;

@@ -300,7 +300,7 @@
 .mkt-contact.fx .mkt-contact__title-accent {
   padding: 0.02em 0.26em 0.1em;
   border-radius: 0.32em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: #0c1222;
 }
 

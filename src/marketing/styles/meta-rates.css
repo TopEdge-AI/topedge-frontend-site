@@ -61,7 +61,7 @@
 .mkt-rates__hero .mkt-psec__title--hero .mkt-psec__hl {
   padding: 0.12em 0.3em 0.16em;
   border-radius: 0.35em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   color: var(--rates-ink);
   font-weight: 400;
 }

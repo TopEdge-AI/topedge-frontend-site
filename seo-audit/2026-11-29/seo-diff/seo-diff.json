@@ -122,12 +122,9 @@
   {
    "route": "/blog/page/2",
    "hard": [],
-   "soft": [
-    "h2 removed (1): COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order",
-    "h2 added (1): RTO Rate in India by Category: COD Benchmark"
-   ],
+   "soft": [],
    "words": [
-    542,
+    537,
     537
    ]
   },
@@ -170,12 +167,9 @@
   {
    "route": "/blog/category/cod-rto",
    "hard": [],
-   "soft": [
-    "h2 removed (1): COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order",
-    "h2 added (1): RTO Rate in India by Category: COD Benchmark"
-   ],
+   "soft": [],
    "words": [
-    272,
+    267,
     267
    ]
   },
@@ -371,13 +365,9 @@
   {
    "route": "/compare/getgabs",
    "hard": [],
-   "soft": [
-    "h3 removed (2): Installs from the Shopify App Store · No COD to prepaid",
-    "h3 added (2): The same plans on both doors · COD flows not tied to a plan",
-    "words: 1463 → 1564 (+101)"
-   ],
+   "soft": [],
    "words": [
-    1463,
+    1564,
     1564
    ]
   },
@@ -422,7 +412,7 @@
    "hard": [],
    "soft": [],
    "words": [
-    1223,
+    1230,
     1230
    ]
   },
@@ -450,7 +440,7 @@
    "soft": [],
    "words": [
     906,
-    906
+    905
    ]
   },
   {
@@ -762,12 +752,9 @@
   {
    "route": "/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution",
    "hard": [],
-   "soft": [
-    "internal links removed (1): /blog/whatsapp-automation-for-shopify",
-    "internal links added (1): /blog/cod-rto-benchmark-india-2026"
-   ],
+   "soft": [],
    "words": [
-    4204,
+    4205,
     4205
    ]
   },
@@ -801,12 +788,9 @@
   {
    "route": "/blog/best-whatsapp-apps-for-shopify",
    "hard": [],
-   "soft": [
-    "h3 removed (1): 11. Getgabs: lowest INR plan, but not on the Shopify App Store today",
-    "h3 added (1): 11. Getgabs: lowest INR plan, back on the Shopify App Store"
-   ],
+   "soft": [],
    "words": [
-    4306,
+    4331,
     4331
    ]
   },
@@ -869,8 +853,8 @@
    "hard": [],
    "soft": [],
    "words": [
-    4760,
-    4755
+    4755,
+    4754
    ]
   },
   {
@@ -905,7 +889,7 @@
    "hard": [],
    "soft": [],
    "words": [
-    1654,
+    1675,
     1675
    ]
   },
@@ -956,22 +940,11 @@
   },
   {
    "route": "/blog/cod-rto-benchmark-india-2026",
-   "hard": [
-    "title: \"COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order\" → \"RTO Rate in India by Category: COD Benchmark | TopEdge AI\"",
-    "description: \"2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, 58% COD return rate, and ₹180 to ₹240 logistics loss math.\" → \"RTO rate in India by category: fashion 25% to 40%, FMCG 8% to 12%, and 58% of festive COD orders returned against under 15% prepaid.\"",
-    "h1: \"COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order\" → \"RTO Rate in India by Category: COD Benchmark\""
-   ],
-   "soft": [
-    "ogTitle: \"COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order\" → \"RTO Rate in India by Category: COD Benchmark | TopEdge AI\"",
-    "h2 removed (9): How this benchmark was built · What Unicommerce's data shows · COD against prepaid: 58% versus under 15% · RTO benchmark by category · What moves RTO: delivery speed and verification · How much does one RTO order actually cost in rupees? …",
-    "h2 added (10): What is the average RTO rate in India? · RTO rate by category in India · How much higher is RTO on COD than on prepaid? · Which states and cities have the highest RTO in India? · Does order value or delivery speed change RTO? · How to calculate your RTO percentage …",
-    "h3 removed (8): What is a good RTO rate for an Indian D2C brand? · What is the average RTO percentage for COD orders in India? · Why is RTO higher for COD than prepaid? · Which ecommerce categories have the highest RTO in India? · How much does one RTO order cost an Indian Shopify brand? · Does delivery speed change the RTO rate? …",
-    "h3 added (6): How do you calculate RTO percentage? · Which category has the highest RTO rate in India? · Which state has the highest RTO in India? · Why are COD orders returned more often than prepaid orders? · Does faster delivery lower RTO? · Should you turn off COD to cut RTO?",
-    "words: 2829 → 2582 (-247)"
-   ],
+   "hard": [],
+   "soft": [],
    "words": [
-    2829,
-    2582
+    2582,
+    2581
    ]
   },
   {
@@ -979,7 +952,7 @@
    "hard": [],
    "soft": [],
    "words": [
-    4585,
+    4581,
     4581
    ]
   },
@@ -1105,8 +1078,8 @@
    "hard": [],
    "soft": [],
    "words": [
-    2824,
-    2819
+    2819,
+    2818
    ]
   },
   {
@@ -1132,7 +1105,7 @@
    "hard": [],
    "soft": [],
    "words": [
-    1816,
+    1827,
     1827
    ]
   },
@@ -1148,11 +1121,9 @@
   {
    "route": "/blog/best-shipping-aggregators-logistics-tools-india",
    "hard": [],
-   "soft": [
-    "h2 added (1): What is a shipping aggregator?"
-   ],
+   "soft": [],
    "words": [
-    3270,
+    3428,
     3428
    ]
   },
