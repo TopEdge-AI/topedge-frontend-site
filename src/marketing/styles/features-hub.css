@@ -70,8 +70,8 @@
 .mkt-fx__hl {
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
-  background: #e4d4ff;
-  color: var(--fx-ink);
+  background: var(--hl-bg);
+  color: var(--hl-fg);
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
@@ -382,7 +382,7 @@
 }
 
 .mkt-fx.fx .mkt-fx__hl {
-  color: #0c1222;
+  color: var(--hl-fg);
 }
 
 .mkt-fx.fx .mkt-fx__h1 .mkt-fx__hl {

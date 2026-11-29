@@ -287,8 +287,8 @@
 
 .mkt-convert__title-accent {
   display: inline-block;
-  color: #5b21b6;
-  background: #e4d4ff;
+  color: var(--hl-fg);
+  background: var(--hl-bg);
   border-radius: 0.4em;
   padding: 0.06em 0.28em 0.08em;
   font-weight: 500;

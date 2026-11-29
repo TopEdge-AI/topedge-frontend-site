@@ -1,0 +1,10 @@
+blog/cod-rto-benchmark-india-2026: title 57 | desc 132 | h1 1 | canon 1 | ld 4/4 product 0 | img-no-alt 0 | bare-brand 2 | em-dash 0
+blog/rto-meaning-ecommerce: title 58 | desc 146 | h1 1 | canon 1 | ld 4/4 product 0 | img-no-alt 0 | bare-brand 2 | em-dash 0
+blog/best-shipping-aggregators-logistics-tools-india: title 60 | desc 150 | h1 1 | canon 1 | ld 5/5 product 0 | img-no-alt 0 | bare-brand 2 | em-dash 0
+compare/getgabs: title 58 | desc 142 | h1 1 | canon 1 | ld 5/5 product 0 | img-no-alt 0 | bare-brand 3 | em-dash 0
+compare/alternatives: title 53 | desc 151 | h1 1 | canon 1 | ld 4/4 product 0 | img-no-alt 0 | bare-brand 3 | em-dash 0
+blog/getgabs-alternative-shopify-whatsapp: title 60 | desc 155 | h1 1 | canon 1 | ld 5/5 product 0 | img-no-alt 0 | bare-brand 2 | em-dash 0
+blog/best-whatsapp-apps-for-shopify: title 51 | desc 146 | h1 1 | canon 1 | ld 4/4 product 0 | img-no-alt 0 | bare-brand 2 | em-dash 0
+pricing: title 56 | desc 156 | h1 1 | canon 1 | ld 5/5 product 0 | img-no-alt 0 | bare-brand 2 | em-dash 0
+about: title 51 | desc 149 | h1 1 | canon 1 | ld 3/3 product 0 | img-no-alt 0 | bare-brand 2 | em-dash 0
+blog: title 54 | desc 147 | h1 1 | canon 1 | ld 4/4 product 0 | img-no-alt 0 | bare-brand 3 | em-dash 0

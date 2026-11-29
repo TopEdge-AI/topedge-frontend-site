@@ -505,7 +505,7 @@ a.mkt-about2__mark--ul:hover {
 
 .mkt-about2.fx .mkt-about2__h2 .mkt-hl {
   padding: 0.08em 0.28em 0.14em;
-  color: #0c1222;
+  color: var(--hl-fg);
 }
 
 .mkt-about2.fx .mkt-about2__sub {

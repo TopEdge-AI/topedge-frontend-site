@@ -664,8 +664,8 @@
   margin: 0;
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
 }
 
 .mkt-topic.fx .mkt-blk__intro {

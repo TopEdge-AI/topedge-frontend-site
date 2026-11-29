@@ -27,6 +27,13 @@ body::-webkit-scrollbar {
 }
 
 :root {
+  /* Title highlights (owner, 29 Nov 2026): no more lilac. Section titles take
+     slate mist; any highlight inside an H1 takes champagne (set on h1 below),
+     so every page gets two calm tones without per-page rules. Ink text on both. */
+  --hl-bg: #0c1222;
+  --hl-fg: #ffffff;
+  --hl-fg-hero: #0c1222;
+  --hl-bg-hero: #f2e8d5;
   --mkt-violet: #7c3aed;
   --mkt-violet-hover: #6d28d9;
   --mkt-violet-light: #f5f3ff;
@@ -169,8 +176,8 @@ body::-webkit-scrollbar {
  * nothing.
  */
 .mkt-hl {
-  color: #2e1065;
-  background: #e4d4ff;
+  color: var(--hl-fg);
+  background: var(--hl-bg);
   font-weight: 400;
   border-radius: 0.35em;
   padding: 0.04em 0.28em 0.1em;
@@ -313,7 +320,7 @@ body::-webkit-scrollbar {
   display: inline;
   margin: 0;
   padding: 0.1em 0.28em 0.15em;
-  color: #0c1222;
+  color: var(--hl-fg);
   white-space: normal;
 }
 
@@ -478,7 +485,8 @@ html .mkt-cta .mkt-btn-ghost:hover {
   justify-content: center;
   gap: 0.75rem;
   padding: 0.85rem 2.75rem;
-  background: linear-gradient(90deg, #6d28d9 0%, #7c3aed 52%, #8b5cf6 100%);
+  /* Owner, 29 Nov 2026: deep navy instead of the violet gradient. */
+  background: #0f1629;
 }
 
 /* The hierarchy is three weights of white against one violet, which on a
@@ -511,17 +519,17 @@ html .mkt-cta .mkt-btn-ghost:hover {
 }
 
 .mkt-ann__link {
-  color: #ffffff;
+  color: #ecdcb8;
   font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: rgba(255, 255, 255, 0.55);
+  text-decoration-color: rgba(236, 220, 184, 0.55);
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
   transition: text-decoration-color 0.18s ease;
 }
 
 .mkt-ann__link:hover {
-  text-decoration-color: #ffffff;
+  text-decoration-color: #ecdcb8;
 }
 
 .mkt-ann__close {
@@ -2855,10 +2863,17 @@ html a.mkt-nav__mobile-signup.mkt-btn-primary:active {
   display: inline;
   padding: 0.015em 0.3em 0.2em;
   border-radius: 0.3em;
-  background: #e4d4ff;
-  color: #2a1065;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
   font-weight: 500;
   letter-spacing: inherit;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
+}
+
+
+/* Highlights inside a page title read the champagne tone (see --hl-bg). */
+h1 {
+  --hl-bg: var(--hl-bg-hero);
+  --hl-fg: var(--hl-fg-hero);
 }

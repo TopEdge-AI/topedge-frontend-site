@@ -85,11 +85,11 @@
   font-weight: 400;
   letter-spacing: -0.034em;
   line-height: 1;
-  color: #0c1222;
+  color: var(--hl-fg);
   padding: 0.12em 0.28em 0.16em;
   margin: 0 0.06em;
   border-radius: 0.35em;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   isolation: isolate;
 }
 
@@ -292,9 +292,9 @@
 }
 
 .mkt-cmp__hl {
-  color: #5b21b6;
+  color: var(--hl-fg);
   font-weight: 450;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   border-radius: 0.35em;
   padding: 0.06em 0.26em 0.1em;
 }
@@ -3065,8 +3065,8 @@
 .mkt-cmp.fx .mkt-cmp__hl {
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
   font-weight: 400;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;

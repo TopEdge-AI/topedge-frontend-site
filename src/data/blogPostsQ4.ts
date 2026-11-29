@@ -474,7 +474,7 @@ const RTO_MEANING_FAQS: Faq[] = [
   {
     question: 'What is a normal RTO rate in India?',
     answer:
-      'It depends on payment mode and season. Unicommerce puts national RTO at 39.2% at the November 2025 festive peak and 21.0% by March 2026 among brands that combined prepaid incentives, pin-code courier routing and address verification. GoKwik, via First Resort, reports COD RTO near 26% against under 2% for prepaid.',
+      'It depends on payment mode and season. GoKwik puts India’s average RTO at about 23.18%, and Shipway’s FY25 data puts COD RTO near 26% against under 2% for prepaid. In Unicommerce’s FY26 data, brands that combined prepaid incentives, pin-code courier routing and address verification reached 21.0% by March 2026, while others were still near the 39.2% festive peak.',
   },
   {
     question: 'Who pays for RTO, the seller or the courier?',
@@ -2976,7 +2976,7 @@ ${faqHtml(AISENSY_PRICING_FAQS)}
 
 <h2>What RTO means in ecommerce</h2>
 <p>RTO is courier shorthand for <strong>Return to Origin</strong>. The courier could not deliver the parcel, so it is routed back to you, and on a COD order no money changes hands. The usual causes: the buyer refuses at the door, cannot be reached, gave an incomplete address, or changed their mind in transit. GoKwik’s data, compiled by <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a>, puts <strong>60% to 70% of RTOs down to low buying intent</strong> rather than logistics, which is why most fixes happen before dispatch.</p>
-<p>COD is where the risk sits: COD RTO runs near <strong>26%</strong> against under 2% for prepaid, per the same source. <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a> puts national RTO at <strong>39.2%</strong> in November 2025, down to 21.0% by March 2026 among brands that verify orders before dispatch. Category bands are in our <a href="/blog/cod-rto-benchmark-india-2026">2026 COD and RTO benchmark</a>.</p>
+<p>COD is where the risk sits: COD RTO runs near <strong>26%</strong> against under 2% for prepaid, per the same source. <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a> shows RTO at <strong>39.2%</strong> at the November 2025 festive peak and 21.0% by March 2026 for brands that verify orders before dispatch, while others stayed near 39%. Category and state figures are in our <a href="/blog/cod-rto-benchmark-india-2026">RTO rate by category benchmark</a>.</p>
 
 <h2>RTO vs NDR vs customer return</h2>
 <p>Three terms get mixed up on courier dashboards. They happen at different points, and only one of them still lets you save the order.</p>
@@ -3189,6 +3189,16 @@ ${faqHtml(WHATSAPP_BUTTON_FAQS)}
 
 <p>Who wrote this: TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Shipping updates and COD confirmation are two of its modules, but we do not ship parcels, so we are not on this list.</p>
 <p>Why we care about shipping tools: returned COD parcels are the biggest leak our merchants bring to us. If RTO is new to you, start with <a href="/blog/rto-meaning-ecommerce">what RTO means in ecommerce</a>, then come back to choose the tool.</p>
+
+<h2>What is a shipping aggregator?</h2>
+<p>A shipping aggregator is one platform that connects your store to many courier companies, so you compare rates, book pickups, print labels and track parcels from one dashboard instead of signing a contract with each courier. People also call it a courier aggregator or a logistics aggregator.</p>
+<p>For an Indian D2C brand it does three jobs that matter:</p>
+<ul>
+<li><strong>Picks a courier per pincode.</strong> Pincode-level courier routing is one of the three changes Unicommerce credits for brands that cut RTO to 21.0% by March 2026 (<a href="/blog/cod-rto-benchmark-india-2026#high-rto-states">which states and cities run highest</a>).</li>
+<li><strong>Collects and remits COD cash</strong> from every courier in one settlement.</li>
+<li><strong>Raises failed-delivery alerts (NDRs)</strong> in one place, so someone can call or message the buyer before the parcel turns into an RTO.</li>
+</ul>
+<p>Aggregators fit most brands from the first order. Platforms such as ClickPost suit brands that already hold their own courier contracts and want the routing and tracking layer on top.</p>
 
 <h2>The 10 tools at a glance</h2>
 <div class="mkt-blog-table-wrap">

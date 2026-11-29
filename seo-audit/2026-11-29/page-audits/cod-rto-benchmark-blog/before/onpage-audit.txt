@@ -1,0 +1,974 @@
+On-page audit: https://topedgeai.com/blog/cod-rto-benchmark-india-2026
+Keyword: rto rate india ecommerce
+Competitors: https://base.com/en-IN/blog/india-ecommerce-benchmarks-2026-how-brands-reduce-rto-in-india-and-hit-accuracy-sla-targets/, https://www.clickpost.ai/blog/rto-in-ecommerce, https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce
+Run: 2026-11-29T05:13:46.076Z
+
+
+===== Overview =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+On-page score
+
+Weighted share of checks passed. Warnings count half, info items do not count. It measures on-page setup, not backlinks or authority.
+
+84
+YOU
+topedgeai.com
+49 pass · 6 warn · 3 fail
+73
+COMP 1
+base.com
+31 pass · 14 warn · 3 fail
+72
+COMP 2
+clickpost.ai
+31 pass · 15 warn · 4 fail
+75
+COMP 3
+gokwik.co
+34 pass · 13 warn · 4 fail
+Page at a glance
+2,685
+Content words
+0
+Exact keyword uses
+61
+Internal pages linked
+15
+Images
+0
+Broken links
+597 ms
+HTML download time
+99 KB
+HTML size
+17
+Schema types
+Fix these first
+
+Your biggest issues, ordered by the weight each check carries in this audit.
+
+Keyword in title: Not found
+Use the exact keyword phrase in the title.
+High impact
+Keyword in H1: Not found
+Put the keyword, or a close variant, in the H1.
+High impact
+Keyword usage: 0 exact uses, 0.00% density
+The exact keyword never appears in the content.
+Medium impact
+Meta description: "2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, 58% COD return rat...
+Too wide. Google will cut it on desktop.
+Medium impact
+Keyword in meta description: Not found
+Google bolds matching words in the snippet. Use the keyword once.
+Medium impact
+Keyword in first 100 words: Not found
+Say what the page is about early.
+Medium impact
+Keyword in URL: Not in URL
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+Low impact
+Keyword in an H2: None
+Use the keyword or a variant in at least one H2.
+Low impact
+Your Google result
+
+An estimate of how your title and description may look. Widths are measured in Arial on your device; Google’s real cut-off varies by device and query.
+
+TopEdge AI
+https://topedgeai.com › blog › cod-rto-benchmark-india-2026
+COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order
+2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, 58% COD return rate, and ₹180 to ₹240 ...
+Title: 574 px of about 600 px
+Description: 976 px of about 920 px (cut off)
+
+Google may rewrite titles and descriptions. A clear, matching title and H1 lowers that chance.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Keyword =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Keyword placement map
+
+Exact matches of “rto rate india ecommerce” in every spot Google reads. Red cells are spots where the keyword is missing.
+
+PAGE	TITLE	META DESC	URL	H1	H2-H6	FIRST 100 WORDS	BODY	IMAGE ALT	LINK ANCHORS
+You: topedgeai.com	0	0	no	0	0	0	0	0	0
+Comp 1: base.com	0	0	no	0	0	0	0	0	0
+Comp 2: clickpost.ai	0	0	no	0	0	0	0	0	0
+Comp 3: gokwik.co	0	0	no	0	0	0	0	0	0
+missing
+low
+medium
+highest
+Keyword numbers
+Exact
+0 uses in 2,685 words (0.00%)
+Word
+“rto” appears 62 times
+Word
+“rate” appears 16 times
+Word
+“india” appears 30 times
+Word
+“ecommerce” appears 10 times
+Anchors
+0 links use the keyword
+What your page talks about
+
+Most used phrases and words. If your topic is not near the top, Google may see the page as being about something else.
+
+amazon shipping
+11×
+shipping india
+11×
+rto rate
+9×
+first resort
+8×
+direct logistics
+6×
+unicommerce india
+6×
+india d2c
+6×
+d2c report
+6×
+national rto
+6×
+fully loaded
+6×
+festive peak
+5×
+cod orders
+5×
+rto
+60×
+cod
+36×
+india
+29×
+order
+22×
+prepaid
+21×
+whatsapp
+19×
+cost
+17×
+rate
+16×
+shipping
+15×
+orders
+15×
+brands
+14×
+unicommerce
+13×
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Competitors =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+You vs competitors
+
+Your real numbers against the average of the competitor pages that loaded.
+
+Content depth
+You have 2,685 words. Competitors average 2,874.
+Sections
+You use 12 H2 sections. Competitors average 13.
+Internal linking
+You link to 61 internal pages. Competitors average 53.
+Schema types
+You cover the schema types competitors use.
+Keyword placement
+You use the keyword in every spot competitors do.
+Question headings
+You have 13. Competitors average 10.
+METRIC	YOU
+topedgeai.com	COMP 1
+base.com	COMP 2
+clickpost.ai	COMP 3
+gokwik.co
+On-page score	84	73	72	75
+Content words	2,685	3,272	2,496	2,854
+Exact keyword uses	0	0	0	0
+Keyword density %	0	0	0	0
+Title width px	574	1,033	470	427
+Keyword in title	✕ no	✕ no	✕ no	✕ no
+Meta description chars	149	152	199	140
+Keyword in meta	✕ no	✕ no	✕ no	✕ no
+Keyword in URL	✕ no	✕ no	✕ no	✕ no
+H1 count	1	1	1	1
+Keyword in H1	✕ no	✕ no	✕ no	✕ no
+H2 sections	12	14	9	15
+H3 sections	8	16	15	29
+Question headings	13	9	12	10
+Images	15	7	83	45
+Images missing alt	0	0	3	0
+Videos	0	0	0	0
+Unique internal links	61	41	69	49
+Unique external links	24	6	16	16
+Lists / tables	19 / 5	7 / 10	11 / 1	24 / 0
+Schema types	FAQPage, Question, Answer, BreadcrumbList, ListItem	Organization, Person, WebSite, ImageObject, BlogPosting	BlogPosting, WebPage, Person, Organization, ImageObject	BlogPosting, WebPage, Organization, ImageObject, BreadcrumbList
+Readability (Flesch)	60	42	40	42
+HTML size KB	99	109	209	371
+HTML download ms	597	932	383	119
+Last updated	2026-10-21	2026-11-03	2026-11-10	2025-12-30
+Tech	n/a	WordPress, Rank Math, Cloudflare	Google Tag Manager, Google Analytics, Cloudflare	Shopify, Google Analytics, Meta Pixel
+Sections competitors have, you do not
+
+Competitor H2 and H3 headings whose main words barely appear on your page. Each one is a sub-topic to consider adding.
+
+Comp 1 · H3
+What Drives SLA Achievement
+Comp 1 · H3
+Technology Adoption vs Operational Performance
+Comp 1 · H2
+Frequently Asked Questions
+Comp 1 · H2
+Manav Tyagi
+Comp 1 · H3
+Indian Compliance Checklist for D2C Brands Selling Abroad: IEC, GST LUT, FEMA and Foreign Entity Rules
+Comp 1 · H3
+Test all system integrations and functions free of charge for 30 days
+Comp 2 · H2
+How Multiple NDRs Lead to Return to Origin (RTO): What Sellers Need to Know
+Comp 2 · H3
+2. Why RTO Triggers Negative Cash Flow in COD-Heavy eCommerce Businesses
+Comp 2 · H3
+4. How RTO Damages Customer Experience and Long-Term Brand Loyalty
+Comp 2 · H2
+Final Thoughts
+Comp 2 · H3
+6. What Happens After an RTO — What Is the Next Process for the Seller?
+Comp 3 · H3
+Platforms
+Comp 3 · H3
+Others
+Comp 3 · H3
+Products
+Comp 3 · H3
+Resources
+Comp 3 · H2
+Understanding the mechanics of RTO
+Comp 3 · H2
+Pre-delivery RTO reasons
+Comp 3 · H2
+Why is Return-to-origin a crucial metric for eCommerce businesses?
+Comp 3 · H2
+The 4 modules of GoKwik’s Smart COD Suite
+Comp 3 · H2
+Summing it up
+Comp 3 · H3
+Vardhan Jain
+Comp 3 · H2
+Explore Related Blogs
+Comp 3 · H3
+भारत में सबसे ज़्यादा रिटर्न देने वाले 54+ कम निवेश वाले बिज़नेस आइडिया (2026)
+Missing terms
+
+Words and phrases repeated on competitor pages that never appear on yours. Use the ones that fit your topic.
+
+Phrases
+inventory management
+3/3 · ~2×
+high rto
+2/3 · ~5×
+cash flow
+2/3 · ~3×
+rto impact
+2/3 · ~2×
+profit margins
+2/3 · ~2×
+customer experience
+2/3 · ~2×
+Words
+warehouse
+3/3 · ~8×
+time
+3/3 · ~7×
+revenue
+3/3 · ~4×
+automated
+2/3 · ~10×
+origin
+2/3 · ~10×
+customers
+2/3 · ~10×
+management
+2/3 · ~9×
+performance
+2/3 · ~8×
+operational
+2/3 · ~7×
+cash
+2/3 · ~6×
+sellers
+2/3 · ~5×
+damage
+2/3 · ~5×
+online
+2/3 · ~5×
+reasons
+2/3 · ~5×
+checkout
+2/3 · ~4×
+directly
+2/3 · ~4×
+communication
+2/3 · ~4×
+damaged
+2/3 · ~4×
+overall
+2/3 · ~3×
+profitability
+2/3 · ~3×
+return-to-origin
+2/3 · ~3×
+cancellations
+2/3 · ~3×
+reject
+2/3 · ~3×
+charges
+2/3 · ~3×
+
+Format: used by X of Y competitors · average uses per page.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Full audit =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Full audit of your page
+
+64 checks on topedgeai.com
+
+All
+Fails (3)
+Warnings (6)
+Passed (49)
+Info (6)
+Meta & URL
+2/6 passed
+✓
+Title tag
+"COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order" (58 chars, 574 px)
+Likely fits in Google results.
+✕
+Keyword in title
+Not found
+Use the exact keyword phrase in the title.
+!
+Meta description
+"2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, 58% COD return rate, and ₹180 to ₹240 logistics loss math." (149 chars, 976 px)
+Too wide. Google will cut it on desktop.
+!
+Keyword in meta description
+Not found
+Google bolds matching words in the snippet. Use the keyword once.
+!
+Keyword in URL
+Not in URL
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+✓
+URL length
+55 chars
+Keep URLs short and readable.
+Headings
+3/5 passed
+✓
+H1 tag
+1 H1: "COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order"
+One clear H1.
+✕
+Keyword in H1
+Not found
+Put the keyword, or a close variant, in the H1.
+✓
+Subheadings (H2)
+12 H2, 8 H3, 0 H4-H6
+Split content into sections with H2s that match sub-topics people search.
+!
+Keyword in an H2
+None
+Use the keyword or a variant in at least one H2.
+✓
+Heading order
+No skipped levels
+Go H1 > H2 > H3 in order. Style with CSS, not heading tags.
+Content & keyword
+4/7 passed
+✓
+Content length
+2,685 words in main content (3,315 incl. header/footer), about 12 min read
+No magic number. Compare with pages that rank and cover every sub-topic they cover.
+!
+Keyword in first 100 words
+Not found
+Say what the page is about early.
+✕
+Keyword usage
+0 exact uses, 0.00% density
+The exact keyword never appears in the content.
+i
+Keyword words used separately
+"rto" 62x, "rate" 16x, "india" 30x, "ecommerce" 10x
+Shows partial matches and variations Google also understands.
+✓
+Readability (Flesch, English)
+60 / 100, average 22 words per sentence
+Short sentences and simple words help. Estimate for English text.
+✓
+Text to HTML ratio
+19.7% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+✓
+Content freshness
+Last date found: 2026-10-21 (39 days ago)
+Review key pages at least once a year and update the modified date honestly.
+Links
+6/6 passed
+✓
+Internal links
+97 links, 61 unique pages
+Link to related service, case study and blog pages with descriptive anchors.
+✓
+External links
+29 links, 24 unique, 5 nofollow/sponsored/ugc
+Cite trusted sources where it helps the reader.
+✓
+Links without anchor text
+0 found
+Give every link visible text or an aria-label.
+✓
+Generic anchors
+0 like "click here" or "read more"
+Describe the destination: "see SEO case studies", not "click here".
+✓
+Broken links
+None in 40 checked links (of 85)
+Fix or remove broken links. They waste crawl budget and hurt users.
+✓
+Internal links that redirect
+None
+Point internal links straight to the final URL.
+Images
+4/6 passed
+✓
+Images missing alt
+0 of 15 have no alt (7 empty alt="")
+Describe meaningful images. Empty alt is fine only for decoration.
+!
+Keyword in an image alt
+None
+Describe one relevant image using the keyword naturally.
+✓
+Modern formats (WebP/AVIF)
+9 of 15
+WebP or AVIF files are smaller and load faster.
+✓
+Width and height set
+0 image(s) without both
+Set width and height to stop layout shift (CLS).
+i
+First image in HTML lazy loaded
+No
+If this is your main above-the-fold image, remove lazy loading. It delays LCP. If it is a logo or icon, ignore this.
+✓
+Heavy images (over 200 KB)
+None in 15 measured
+Compress and resize. Aim for under 200 KB for most content images.
+Technical & indexing
+15/15 passed
+✓
+HTTP status
+200
+Page loads.
+✓
+Indexable
+robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+Search engines can index this page.
+✓
+robots.txt (Googlebot)
+Allowed, sitemap declared
+Good.
+✓
+Page in XML sitemap
+Listed in https://topedgeai.com/sitemap.xml
+Important pages belong in the sitemap you submit to Search Console.
+✓
+Canonical tag
+https://topedgeai.com/blog/cod-rto-benchmark-india-2026 (self)
+Good.
+✓
+HTTPS
+Secure
+Serve every page on HTTPS.
+✓
+Mixed content
+None
+Load every file over https:// or browsers block it.
+✓
+Mobile viewport
+width=device-width, initial-scale=1.0
+Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+✓
+Language attribute
+en-IN
+Set <html lang="en-IN"> or your language.
+✓
+Doctype and charset
+Doctype ok, charset ok
+Start with <!DOCTYPE html> and <meta charset="utf-8">.
+✓
+HTML size and DOM
+99 KB HTML, 1,076 elements
+Heavy HTML and big DOMs slow rendering. Page builders add extra wrappers.
+✓
+Page download time
+597 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+✓
+Render-blocking scripts in head
+0 blocking, 1 external scripts, 7 stylesheets
+Add defer or async to scripts that do not need to run first.
+✓
+Compression
+br
+Enable gzip or brotli on the server.
+✓
+HSTS security header
+Enabled
+Strict-Transport-Security forces HTTPS for returning visitors.
+AI search readiness
+5/6 passed
+✓
+AI search crawlers allowed
+ChatGPT search, Perplexity, Bing/Copilot and Claude search can crawl
+Blocking AI search bots removes you from their answers and citations.
+i
+AI training crawlers
+Not blocked (GPTBot, ClaudeBot, Google-Extended, CCBot)
+Your choice. Blocking training bots does not affect Google rankings.
+✓
+llms.txt file
+Found at /llms.txt (40 KB)
+An optional summary file for AI tools. Low effort, low impact today.
+✓
+Question-style headings
+13 found
+Headings phrased as real questions, answered right below, are easy for AI Overviews and ChatGPT to quote.
+✓
+Lists and tables
+19 lists, 5 tables
+Lists and tables are easy to scan and easy for AI answers to quote.
+✓
+FAQ structured data
+FAQPage found
+FAQ rich results are limited now, but the markup still helps machines read Q&A.
+Schema & trust
+4/4 passed
+✓
+Structured data
+FAQPage, Question, Answer, BreadcrumbList, ListItem, Organization, ImageObject, Person, PostalAddress, Country, Offer, PriceSpecification
+Add JSON-LD that matches the page: LocalBusiness, Service, Article, FAQPage, BreadcrumbList.
+✓
+Breadcrumbs markup
+BreadcrumbList found
+Breadcrumbs show your site path in Google results.
+✓
+Author and dates
+Author: Moksh Patel | Published: 2026-09-25 | Updated: 2026-10-21
+Show who wrote it and when it was updated. Supports E-E-A-T.
+✓
+Trust page links
+About yes, Contact yes, Privacy yes
+Link to About, Contact and Privacy pages from every page.
+Local SEO
+3/6 passed
+✓
+Click-to-call phone
++919429784875
+Local visitors call from mobile. Add a tel: link.
+i
+LocalBusiness schema
+Not found
+For local services add LocalBusiness with name, address, phone, hours and geo.
+✓
+Address on page
+Found (schema or <address>)
+Show the same name, address and phone as your Google Business Profile.
+i
+Map link or embed
+Not found
+Link or embed your Google Maps location.
+i
+Reviews markup
+Not found
+Only mark up genuine reviews shown on the page.
+✓
+WhatsApp contact
+Found
+Useful if customers contact you on WhatsApp.
+Social sharing
+3/3 passed
+✓
+Open Graph tags
+og:title yes, og:description yes, og:image yes
+Controls the preview on WhatsApp, LinkedIn and Facebook.
+✓
+Twitter/X card
+summary_large_image
+Add twitter:card = summary_large_image.
+✓
+Favicon
+Found
+Google shows your favicon next to your results.
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Links & images =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Link health
+
+Live status of 40 unique links (first 40 of 85, internal first). 0 broken, 0 redirecting.
+
+STATUS	TYPE	ANCHOR	URL	NOTE
+200	internal	Signup 14-days trial	https://topedgeai.com/pricing	
+200	internal	TopEdge AI	https://topedgeai.com/	
+200	internal	JourneyAutomate WhatsApp from any Shopify event	https://topedgeai.com/features/journeys	
+200	internal	COD → PrepaidConfirm COD and nudge to prepaid	https://topedgeai.com/features/cod-confirmation	
+200	internal	Flow + Shopify ToolsBots that read live orders	https://topedgeai.com/features/flow-builder	
+200	internal	Opt-in toolsSpin, scratch and popups that grow a list	https://topedgeai.com/features/opt-in-tools	
+200	internal	Audience CampaignsBroadcasts with net-of-Meta revenue	https://topedgeai.com/features/campaigns	
+200	internal	Audience CRMOne profile for every shopper	https://topedgeai.com/features/audience-crm	
+200	internal	WarrantyQR registration and claims on WhatsApp	https://topedgeai.com/features/warranty	
+200	internal	Tracking PixelLive shopper intent from your store	https://topedgeai.com/features/analytics	
+200	internal	Intent detectionRoute Hinglish without AI spend	https://topedgeai.com/features/intent-detection	
+200	internal	AI BrainAnswers grounded in your policies	https://topedgeai.com/features/ai-brain	
+200	internal	Profit & costsTrue profit on every order	https://topedgeai.com/features/profit-loss	
+200	internal	Best Shopify App for Abandoned CartThe 2026 India shortlist, comparedRead the co	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india	
+200	internal	Docs	https://topedgeai.com/docs	
+200	internal	Customers	https://topedgeai.com/customers	
+200	internal	Partners	https://topedgeai.com/partners	
+200	internal	Log in	https://topedgeai.com/login	
+200	internal	Start free	https://topedgeai.com/signup	
+200	internal	Blog	https://topedgeai.com/blog	
+200	internal	COD & RTO	https://topedgeai.com/blog/category/cod-rto	
+200	internal	Moksh Patel	https://topedgeai.com/about	
+200	internal	RTO cost calculator	https://topedgeai.com/tools/rto-cost-calculator	
+200	internal	free Shopify tools	https://topedgeai.com/tools	
+200	internal	breakdown of why RTO spikes on COD	https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation	
+200	internal	what RTO means in ecommerce, and how it differs from an NDR	https://topedgeai.com/blog/rto-meaning-ecommerce	
+200	internal	the best shipping aggregators in India	https://topedgeai.com/blog/best-shipping-aggregators-logistics-tools-india	
+200	internal	WhatsApp Business API pricing guide for India	https://topedgeai.com/blog/whatsapp-business-api-pricing-india	
+200	internal	converting COD orders to prepaid on WhatsApp	https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india	
+200	internal	RTO reduction for Shopify	https://topedgeai.com/rto-reduction-shopify	
+200	internal	how to run a profitable ecommerce business in India	https://topedgeai.com/blog/profitable-ecommerce-business-india	
+200	internal	Services	https://topedgeai.com/services	
+200	internal	Compare	https://topedgeai.com/compare	
+200	internal	Contact	https://topedgeai.com/contact	
+200	internal	Journey examples	https://topedgeai.com/whatsapp-journey-examples	
+200	internal	WhatsApp templates	https://topedgeai.com/whatsapp-templates	
+200	internal	Festival templatesNew	https://topedgeai.com/whatsapp-festival-templates	
+200	internal	Shopify WhatsApp integration	https://topedgeai.com/shopify-whatsapp-integration	
+200	internal	WhatsApp app for Shopify	https://topedgeai.com/whatsapp-app-for-shopify	
+200	internal	WhatsApp cart recovery app	https://topedgeai.com/whatsapp-abandoned-cart-recovery-app	
+
+Some sites block automated checks (403/999). Open those links by hand before removing them.
+
+Image weight
+
+File size of the first 15 images. Over 200 KB is heavy for most web images.
+
+SIZE	STATUS	ALT	IMAGE
+73 KB	200	COD and RTO benchmarks for Indian D2C in 2026, with an RTO loss of ₹180 to ₹240 per returned order shown beside order analytics	https://topedgeai.com/blog/cod-rto-benchmark-india-2026.jpg
+71 KB	200	RTO in ecommerce: a parcel and a delivery van on a return loop, an RTO cost card reading ₹240 per parcel and a Status: NDR Raised badge	https://topedgeai.com/blog/rto-meaning-ecommerce.jpg
+70 KB	200	How to reduce RTO on a COD order: a WhatsApp confirmation for a ₹1,249 Shopify order and a warehouse hold until the buyer replies	https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation.jpg
+67 KB	200	COD to prepaid on WhatsApp for Shopify India, saving about ₹68 per order with a UPI prepaid upgrade before dispatch	https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india.jpg
+39 KB	200	Best Shopify app for abandoned cart recovery in India, the TopEdge AI 2026 shortlist	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india.webp
+15 KB	200	(empty)	https://topedgeai.com/logo.png
+12 KB	200	(empty)	https://topedgeai.com/brand-mark-56.png
+9 KB	200	Meta Business Partner	https://topedgeai.com/badges/meta-business-partner.webp?v=5
+9 KB	200	Shopify Available on App Store	https://topedgeai.com/badges/shopify-app-store.webp?v=5
+9 KB	200	(empty)	https://topedgeai.com/ai/chatgpt.webp
+9 KB	200	WhatsApp Business Partner	https://topedgeai.com/badges/whatsapp-cloud-api.webp?v=6
+7 KB	200	(empty)	https://topedgeai.com/ai/gemini.webp
+5 KB	200	(empty)	https://topedgeai.com/ai/claude.webp
+4 KB	200	(empty)	https://topedgeai.com/ai/grok.webp
+4 KB	200	(empty)	https://topedgeai.com/ai/perplexity.webp
+All links and images on the page
+Links128 total, 61 internal pages, 24 external
+Images15 total, 0 missing alt
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Structure =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Heading outline
+
+The structure Google sees. Switch pages to compare how competitors split the topic.
+
+You: topedgeai.com (21)
+Comp 1: base.com (36)
+Comp 2: clickpost.ai (25)
+Comp 3: gokwik.co (45)
+H1
+COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order
+H2
+Read this first
+H2
+How this benchmark was built
+H2
+What Unicommerce's data shows
+H2
+COD against prepaid: 58% versus under 15%
+H2
+RTO benchmark by category
+H2
+What moves RTO: delivery speed and verification
+H2
+How much does one RTO order actually cost in rupees?
+H2
+What is actually driving returns
+H2
+The fix, in brief
+H2
+Common questions
+H3
+What is a good RTO rate for an Indian D2C brand?
+H3
+What is the average RTO percentage for COD orders in India?
+H3
+Why is RTO higher for COD than prepaid?
+H3
+Which ecommerce categories have the highest RTO in India?
+H3
+How much does one RTO order cost an Indian Shopify brand?
+H3
+Does delivery speed change the RTO rate?
+H3
+Does COD verification on WhatsApp reduce RTO?
+H3
+Should I turn off COD to cut RTO?
+H2
+Run cart recovery on your Shopify store
+H2
+Related playbooks
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Previews =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Google preview
+
+Desktop and mobile estimates, truncated by measured pixel width. Google may also rewrite titles and descriptions.
+
+Desktop
+
+TopEdge AI
+https://topedgeai.com › blog › cod-rto-benchmark-india-2026
+COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order
+2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, 58% COD return rate, and ₹180 to ₹240 ...
+
+Mobile
+
+TopEdge AI
+https://topedgeai.com › blog › cod-rto-benchmark-india-2026
+COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost ...
+2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, ...
+Social share preview
+
+How a shared link looks on WhatsApp, Facebook and LinkedIn, built from your Open Graph tags.
+
+TOPEDGEAI.COM
+COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order
+2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, 58% COD return rate, and ₹180 to ₹240 logistics loss math.
+og:title
+COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order
+og:description
+2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, 58% COD return rate, and ₹180 to ₹240 logistics loss math.
+og:image
+https://topedgeai.com/blog/cod-rto-benchmark-india-2026.jpg
+og:type
+article
+twitter:card
+summary_large_image
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== AI & tech =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+AI crawler access
+
+What your robots.txt allows for this URL. Search bots decide if AI assistants can cite you. Training bots only collect data.
+
+BOT	USED FOR	TYPE	THIS PAGE	RULE
+OAI-SearchBot	ChatGPT search results	Search / answers	Allowed	Allow: /
+PerplexityBot	Perplexity answers	Search / answers	Allowed	Allow: /
+Bingbot	Bing and Copilot	Search / answers	Allowed	Allow: /
+Claude-SearchBot	Claude search	Search / answers	Allowed	Allow: /
+GPTBot	OpenAI model training	Training	Allowed	Allow: /
+ClaudeBot	Anthropic model training	Training	Allowed	Allow: /
+Google-Extended	Gemini training	Training	Allowed	Allow: /
+CCBot	Common Crawl dataset	Training	Allowed	Allow: /
+Applebot-Extended	Apple AI training	Training	Allowed	Allow: /
+Detected technology
+Nothing detected from the HTML.
+Head and server data
+Canonical
+https://topedgeai.com/blog/cod-rto-benchmark-india-2026
+Meta robots
+index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+X-Robots-Tag
+not found
+Lang
+en-IN
+hreflang
+en-IN, x-default
+AMP
+not found
+Cache-Control
+public,max-age=0,must-revalidate
+Compression
+br
+Preconnect / preload
+3 / 1
+Sitemaps
+https://topedgeai.com/sitemap.xml
+Social profiles linked
+twitter.com, linkedin.com, facebook.com, instagram.com, youtube.com
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.

@@ -633,19 +633,19 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   getgabs: {
-    updated: '2026-11-26',
+    updated: '2026-11-29',
     heroSub:
-      'COD confirmation on every plan and a live Shopify App Store install, against a ₹699 broadcast plan with no COD flows on its plan table.',
+      'COD confirmation on every plan at a published price, against a ₹699 broadcast plan whose plan table names no COD flow.',
     verdict:
-      'For a Shopify store that ships COD, TopEdge AI is the closer fit: COD confirmation on every plan from ₹1,999 a month including GST, COD to prepaid from Growth, and an install on the Shopify App Store. Getgabs is cheaper to start at ₹699 and suits broadcast-heavy teams, but its Shopify listing was unavailable and its plan table names no COD flow. Both add 0% to Meta’s rates. Read 26 November 2026.',
+      'For a Shopify store that ships COD, TopEdge AI is the closer fit when you want the COD flows priced in plain sight: COD confirmation on every plan from ₹1,999 a month including GST, and COD to prepaid from Growth. Getgabs is cheaper to start at ₹699 and suits broadcast-heavy teams. Its Shopify listing, live again on 29 November 2026, names COD confirmation and COD to prepaid but not the plan that includes them. Both add 0% to Meta’s rates.',
     switchReasons: [
       {
         title: 'COD confirmation from the first plan',
-        body: 'TopEdge AI Launch, ₹1,999 a month including GST, confirms every COD order on WhatsApp before dispatch. Getgabs’s plan table lists order updates and abandoned checkout reminders from Plus, and has no COD confirmation row (read 26 November 2026).',
+        body: 'TopEdge AI Launch, ₹1,999 a month including GST, confirms every COD order on WhatsApp before dispatch. Getgabs’s plan table lists order updates and abandoned checkout reminders from Plus, and has no COD confirmation row (read 29 November 2026). Its Shopify listing names COD confirmations without saying which plan carries them.',
       },
       {
-        title: 'Installs from the Shopify App Store',
-        body: 'Getgabs’s Shopify listing said “This app is not currently available on the Shopify App Store” on 26 November 2026. TopEdge AI installs there at $19 a month, or connects from topedgeai.com in INR.',
+        title: 'The same plans on both doors',
+        body: 'Getgabs’s Shopify listing shows Plus at about ₹1,022 and Pro at about ₹5,482 a month to an Indian store, while getgabs.com lists Plus ₹1,499 and Business ₹2,999 (both read 29 November 2026), so check which one you are buying. TopEdge AI sells the same three plans on topedgeai.com in INR and on the App Store at $19, $39 and $65.',
       },
       {
         title: 'Priced by orders, not broadcasts',
@@ -658,8 +658,8 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
         body: 'On the ₹699 Basic plan the Shopify app is an add-on, and order updates and abandoned checkout reminders start on Plus at ₹1,499. TopEdge AI includes Shopify cart recovery and COD confirmation on Launch.',
       },
       {
-        title: 'No COD to prepaid',
-        body: 'Getgabs’s plans name no flow that moves a COD buyer to prepaid. TopEdge AI offers a prepaid link in the confirmation from Growth and replaces the COD order with a paid one.',
+        title: 'COD flows not tied to a plan',
+        body: 'Getgabs’s Shopify listing names COD confirmations and COD to prepaid (read 29 November 2026), but neither its listing plans nor getgabs.com’s plan table says which plan includes them. TopEdge AI confirms COD on every plan and offers a prepaid link in the confirmation from Growth.',
       },
       {
         title: 'Budget per message, not per conversation',
@@ -677,22 +677,22 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       { label: 'Top self-serve plan', topedge: 'Scale ₹6,499/mo incl. GST', competitor: 'Business ₹2,999/mo' },
       { label: 'Billed yearly', topedge: '₹1,599/mo billed yearly', competitor: '₹6,990, ₹14,990 or ₹29,990 a year' },
       { label: 'Meta markup', topedge: '0%', competitor: '0%' },
-      { label: 'COD confirmation', topedge: 'Every plan', competitor: 'Not on its plan table' },
-      { label: 'Shopify App Store', topedge: 'Live, $19, $39 or $65 a month', competitor: 'Listing not available' },
+      { label: 'COD confirmation', topedge: 'Every plan', competitor: 'Named on its Shopify listing; plan not stated' },
+      { label: 'Shopify App Store', topedge: 'Live, $19, $39 or $65 a month', competitor: 'Listed: Plus about ₹1,022/mo, Pro about ₹5,482/mo (INR estimate)' },
     ],
     priceNote:
-      'Sources: getgabs.com/pricing on the monthly and annual views, and Getgabs’s Shopify App Store listing. TopEdge AI prices include 18% GST on our site.',
+      'Sources, read 29 November 2026: getgabs.com/pricing on the monthly and annual views, and Getgabs’s Shopify App Store listing, which shows INR estimates and bills in your store’s currency. TopEdge AI prices include 18% GST on our site.',
     switchSteps: [
-      { title: 'Check how your store connects today', body: 'With the Shopify listing unavailable, confirm whether your Getgabs account reaches Shopify through its own integration page, and which order events it receives.' },
+      { title: 'Check how your store connects today', body: 'Note whether you pay Getgabs through its Shopify listing or on getgabs.com, since the two show different plans, and which order events reach it.' },
       { title: 'Export contacts with their opt-in', body: 'Take your broadcast lists out with the opt-in source for each number. Meta requires opt-in before you message anyone, on any tool.' },
       { title: 'Connect your WhatsApp Business Account', body: 'Your approved templates sit in your own WhatsApp Business Account. Connect it to TopEdge AI and Meta keeps billing that account directly.' },
-      { title: 'Start with COD confirmation and order updates', body: 'Turn on the two journeys Getgabs did not run for you, watch a COD order get confirmed, then move your campaigns across.' },
+      { title: 'Start with COD confirmation and order updates', body: 'Turn on COD confirmation and order updates first, watch a COD order get confirmed, then move your campaigns across.' },
     ],
     faqs: [
       {
         question: 'How much does Getgabs cost?',
         answer:
-          'Getgabs listed Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month on 26 November 2026, or ₹6,990, ₹14,990 and ₹29,990 a year, with Enterprise on request. TopEdge AI is ₹1,999 a month including GST. Our Getgabs alternatives guide compares more tools.',
+          'Getgabs listed Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month on 29 November 2026, or ₹6,990, ₹14,990 and ₹29,990 a year, with Enterprise on request. TopEdge AI is ₹1,999 a month including GST. Our Getgabs alternatives guide compares more tools.',
       },
       {
         question: 'Does Getgabs add a markup on WhatsApp messages?',
@@ -702,12 +702,12 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'Is Getgabs on the Shopify App Store?',
         answer:
-          'Not on 26 November 2026: its listing read “This app is not currently available on the Shopify App Store”. Its website still offers a Shopify integration. TopEdge AI installs from the App Store at $19 a month.',
+          'Yes, again. On 29 November 2026 its listing “Getgabs:WhatsApp Chat Widget” was live, rated 4.4 from 16 reviews and free to install, after reading “not currently available” on 24 and 26 November. TopEdge AI installs from the App Store at $19 a month.',
       },
       {
         question: 'Does Getgabs confirm COD orders?',
         answer:
-          'Its pricing page does not list COD confirmation; it lists order update notifications and abandoned checkout reminders from the Plus plan. TopEdge AI confirms COD orders on every plan and adds COD to prepaid from Growth.',
+          'Its Shopify listing says it does: it names COD confirmations and COD to prepaid, read 29 November 2026. Its getgabs.com plan table lists no COD row, so ask which plan includes them. TopEdge AI confirms COD orders on every plan and adds COD to prepaid from Growth.',
       },
       {
         question: 'Which is better for an Indian Shopify store, Getgabs or TopEdge AI?',

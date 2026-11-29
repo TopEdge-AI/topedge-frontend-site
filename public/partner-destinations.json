@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T05:34:43.510Z",
+  "generatedAt": "2026-11-29T09:22:04.774Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -230,7 +230,7 @@
     },
     {
       "path": "/blog/cod-rto-benchmark-india-2026",
-      "label": "COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order",
+      "label": "RTO Rate in India by Category: COD Benchmark",
       "group": "blog"
     },
     {

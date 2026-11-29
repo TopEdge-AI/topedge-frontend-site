@@ -103,8 +103,8 @@ export const SOURCES = {
     label: 'Unicommerce’s India D2C Report 2026',
     publisher: 'Unicommerce',
     claim:
-      'RTO of 39.2% at the November 2025 festive peak falling to 25.6% in January 2026 and 21.0% by March 2026 among brands running prepaid incentives, pincode-level courier routing and pre-dispatch address verification, built from 410M+ shipments across 6,000+ brands. Festive-quarter COD returns around 58% against under 15% for prepaid. Tier-2 and Tier-3 cities drove 66% of incremental order volume in FY26. Re-read 26 November 2026: 6,000+ brands, 410M+ shipments, FY2026; RTO 39.2% at the November 2025 festive peak, 25.6% January, 21.0% March 2026 for brands running all three changes (prepaid incentive at checkout, pin-code-level courier routing on delivery performance, address verification before dispatch); “During the festive quarter, COD orders returned at 58%. Prepaid orders? Under 15%.”; a prepaid incentive “converts 20 to 30% of COD intenders”; “66% of your next wave of customers lives outside a metro” (the Tier 2 and 3 finding itself is behind the report download).',
-    verified: '2026-11-26',
+      'RTO of 39.2% at the November 2025 festive peak falling to 25.6% in January 2026 and 21.0% by March 2026 among brands running prepaid incentives, pincode-level courier routing and pre-dispatch address verification, built from 410M+ shipments across 6,000+ brands. Festive-quarter COD returns around 58% against under 15% for prepaid. Tier-2 and Tier-3 cities drove 66% of incremental order volume in FY26. Re-read 26 November 2026: 6,000+ brands, 410M+ shipments, FY2026; RTO 39.2% at the November 2025 festive peak, 25.6% January, 21.0% March 2026 for brands running all three changes (prepaid incentive at checkout, pin-code-level courier routing on delivery performance, address verification before dispatch); “During the festive quarter, COD orders returned at 58%. Prepaid orders? Under 15%.”; a prepaid incentive “converts 20 to 30% of COD intenders”; “66% of your next wave of customers lives outside a metro” (the Tier 2 and 3 finding itself is behind the report download). Re-read 29 November 2026: unchanged; the page frames 39% as where some brands still were (“21% RTO some brands reached by March. Others were still at 39%.”) and cites one brand that went from 39% in November to 21% in March, so 39.2% is not labelled a national average.',
+    verified: '2026-11-29',
   },
   amazonShippingRto: {
     id: 'amazonShippingRto',
@@ -112,8 +112,8 @@ export const SOURCES = {
     label: 'Amazon Shipping India’s RTO cost breakdown',
     publisher: 'Amazon Shipping India',
     claim:
-      'One RTO parcel costs ₹180 to ₹240 in direct logistics: forward shipping ₹60 to ₹100, reverse logistics ₹50 to ₹80, repackaging and quality check ₹20 to ₹40, inventory holding in transit ₹10 to ₹20. That total excludes acquisition cost, and the page notes ₹450 to ₹680 spent acquiring a customer who then refuses at the door. Orders attempted within 1 to 2 days had 22% RTO, rising to 35% when attempted after 5+ days. Vadodara recorded the lowest city RTO at 18%. Re-read 26 November 2026: ₹180 to ₹240 logistics-only cost per RTO (forward, reverse, handling), labelled an illustrative industry estimate from bepragma.ai 2025; ₹450 to ₹680 acquisition cost for a buyer who refuses at the door; Shipway ShipNotes FY25: about 26% RTO on COD and non-prepaid orders against under 2% prepaid, as high as about 35% in some cohorts and cities; orders attempted within 1 to 2 days 22% RTO, 35% after 5+ days (Shipway). The Vadodara 18% line is no longer on the page.',
-    verified: '2026-11-26',
+      'One RTO parcel costs ₹180 to ₹240 in direct logistics: forward shipping ₹60 to ₹100, reverse logistics ₹50 to ₹80, repackaging and quality check ₹20 to ₹40, inventory holding in transit ₹10 to ₹20. That total excludes acquisition cost, and the page notes ₹450 to ₹680 spent acquiring a customer who then refuses at the door. Orders attempted within 1 to 2 days had 22% RTO, rising to 35% when attempted after 5+ days. Vadodara recorded the lowest city RTO at 18%. Re-read 26 November 2026: ₹180 to ₹240 logistics-only cost per RTO (forward, reverse, handling), labelled an illustrative industry estimate from bepragma.ai 2025; ₹450 to ₹680 acquisition cost for a buyer who refuses at the door; Shipway ShipNotes FY25: about 26% RTO on COD and non-prepaid orders against under 2% prepaid, as high as about 35% in some cohorts and cities; orders attempted within 1 to 2 days 22% RTO, 35% after 5+ days (Shipway). The Vadodara 18% line is no longer on the page. Re-read 29 November 2026 (page dated 12 June 2026): unchanged, and the Vadodara 18% line is in the FAQ answer “Which cities in India have the highest RTO rates?” with Patna, Srinagar, Jaipur, Varanasi, Ranchi, Jammu, Meerut, Guwahati, Visakhapatnam and Nashik among the higher rates (Shipway ShipNotes FY25). Also: orders of ₹500 to ₹1,000 see the highest RTO, 28%, against 25% below ₹500 and 24% above ₹1,000 (Shipway ShipNotes FY25); overall RTO rate = RTO orders ÷ shipped orders, tracked separately for COD and prepaid; an overall RTO persistently around 20% or more is a signal to review checkout, verification, first-attempt performance and NDR follow-up.',
+    verified: '2026-11-29',
   },
   amazonShippingTrueCost: {
     id: 'amazonShippingTrueCost',
@@ -130,8 +130,8 @@ export const SOURCES = {
     label: 'Amazon Shipping India’s NDR resolution guide',
     publisher: 'Amazon Shipping India',
     claim:
-      'Nearly every failed delivery not resolved within 36 hours of the NDR being raised ends in cancellation and RTO. Indian courier SLAs typically allow 24 to 48 hours between delivery attempts, most couriers make two to three attempts, and the page advises contacting the buyer within 2 to 4 hours of the NDR. Re-read 26 November 2026: the 36-hour rule is now attributed to ClickPost’s NDR and RTO guide; contact the buyer within 2 to 4 hours; most couriers make two to three attempts; 24 to 48 hours between attempts.',
-    verified: '2026-11-26',
+      'Nearly every failed delivery not resolved within 36 hours of the NDR being raised ends in cancellation and RTO. Indian courier SLAs typically allow 24 to 48 hours between delivery attempts, most couriers make two to three attempts, and the page advises contacting the buyer within 2 to 4 hours of the NDR. Re-read 26 November 2026: the 36-hour rule is now attributed to ClickPost’s NDR and RTO guide; contact the buyer within 2 to 4 hours; most couriers make two to three attempts; 24 to 48 hours between attempts. Re-read 29 November 2026 (page dated 13 August 2026): unchanged.',
+    verified: '2026-11-29',
   },
   firstResortReturns: {
     id: 'firstResortReturns',
@@ -139,8 +139,17 @@ export const SOURCES = {
     label: 'First Resort’s 2026 India fashion returns and RTO research',
     publisher: 'First Resort',
     claim:
-      'Citing ClickPost: ₹150 to ₹300 direct logistics per RTO parcel and ₹450 to ₹900 fully loaded once written-off acquisition spend is counted. Category RTO bands: fashion and apparel 25% to 40%, beauty and personal care 18% to 25%, furniture and large goods 15% to 20%, electronics 10% to 15%, FMCG and consumables 8% to 12%. Citing GoKwik: COD RTO near 26% against prepaid under 2%, with 60% to 70% of RTOs stemming from low buying intent rather than logistics failure. Re-read 26 November 2026: GoKwik attributes 60-70% of RTOs to low buying intent and only 20-25% to genuine logistics issues; GoKwik puts India’s average RTO at 23.18% across 180M+ shoppers; COD RTO near 26%, prepaid under 2%; ClickPost estimates 58-65% of Indian e-commerce orders are still cash-paid; ClickPost ₹150-300 direct and ₹450-900 fully loaded per RTO parcel.',
-    verified: '2026-11-26',
+      'Citing ClickPost: ₹150 to ₹300 direct logistics per RTO parcel and ₹450 to ₹900 fully loaded once written-off acquisition spend is counted. Category RTO bands: fashion and apparel 25% to 40%, beauty and personal care 18% to 25%, furniture and large goods 15% to 20%, electronics 10% to 15%, FMCG and consumables 8% to 12%. Citing GoKwik: COD RTO near 26% against prepaid under 2%, with 60% to 70% of RTOs stemming from low buying intent rather than logistics failure. Re-read 26 November 2026: GoKwik attributes 60-70% of RTOs to low buying intent and only 20-25% to genuine logistics issues; GoKwik puts India’s average RTO at 23.18% across 180M+ shoppers; COD RTO near 26%, prepaid under 2%; ClickPost estimates 58-65% of Indian e-commerce orders are still cash-paid; ClickPost ₹150-300 direct and ₹450-900 fully loaded per RTO parcel. Re-read 29 November 2026 (published 15 August 2026): unchanged; also Unicommerce FY23 COD returns 20.9% against 5.8% prepaid.',
+    verified: '2026-11-29',
+  },
+  gokwikRto: {
+    id: 'gokwikRto',
+    url: 'https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce',
+    label: 'GoKwik’s guide to RTO in ecommerce',
+    publisher: 'GoKwik',
+    claim:
+      'Read 29 November 2026 (page dated 7 June 2026, by GoKwik’s Director of Product Program): “India’s average RTO rate is about 23.18%, according to GoKwik’s analysis and internal data (based on 180 Mn+ shoppers), tier III cities contribute to the maximum number of returns to origins. On a state level, shoppers from Bihar cause the highest number of RTOs, at about 34.06% annually.” Also: 60-70% of RTOs stem from low buying intent and only 20-25% from logistics issues. GoKwik sells a COD and RTO product suite, so these are vendor network figures.',
+    verified: '2026-11-29',
   },
   aisensyPricing: {
     id: 'aisensyPricing',
@@ -481,8 +490,8 @@ export const SOURCES = {
     label: 'Getgabs’s published pricing page',
     publisher: 'Getgabs',
     claim:
-      'Read from India: Basic ₹699, Plus ₹1,499 and Pro ₹4,499 a month, or ₹6,990, ₹14,990 and ₹44,990 a year, each plan labelled “0% Markup”, with free onboarding and setup. Broadcast limits are 30,000, 500,000 and unlimited a month. Lists Meta messaging cost as marketing ₹0.8631, authentication ₹0.115, utility ₹0.115 and service ₹0.115 after 1,000 messages a month. Re-read 24 November 2026, monthly view: Basic ₹699, Plus ₹1,499, Business ₹2,999 a month, each “0% Markup”, Enterprise custom; Meta cost listed as marketing ₹0.8631, utility ₹0.115, service ₹0.115 after 1,000 a month; annual billing gives 2 months free. Re-read 26 November 2026: monthly Basic ₹699 (admin only, 30,000 broadcasts), Plus ₹1,499 (10 users, 5,00,000 broadcasts), Business ₹2,999 (20 users, 15,00,000 broadcasts), Enterprise custom; annual view ₹6,990, ₹14,990 and ₹29,990 a year (“2 Months Free”); every plan “0% Markup”; Shopify App an add-on on Basic and included on Plus and Business; order update notifications and abandoned checkout reminders ticked from Plus; no COD confirmation or COD to prepaid row; the page still says Meta charges “on a per-conversation basis”.',
-    verified: '2026-11-26',
+      'Read from India: Basic ₹699, Plus ₹1,499 and Pro ₹4,499 a month, or ₹6,990, ₹14,990 and ₹44,990 a year, each plan labelled “0% Markup”, with free onboarding and setup. Broadcast limits are 30,000, 500,000 and unlimited a month. Lists Meta messaging cost as marketing ₹0.8631, authentication ₹0.115, utility ₹0.115 and service ₹0.115 after 1,000 messages a month. Re-read 24 November 2026, monthly view: Basic ₹699, Plus ₹1,499, Business ₹2,999 a month, each “0% Markup”, Enterprise custom; Meta cost listed as marketing ₹0.8631, utility ₹0.115, service ₹0.115 after 1,000 a month; annual billing gives 2 months free. Re-read 26 November 2026: monthly Basic ₹699 (admin only, 30,000 broadcasts), Plus ₹1,499 (10 users, 5,00,000 broadcasts), Business ₹2,999 (20 users, 15,00,000 broadcasts), Enterprise custom; annual view ₹6,990, ₹14,990 and ₹29,990 a year (“2 Months Free”); every plan “0% Markup”; Shopify App an add-on on Basic and included on Plus and Business; order update notifications and abandoned checkout reminders ticked from Plus; no COD confirmation or COD to prepaid row; the page still says Meta charges “on a per-conversation basis”. Re-read 29 November 2026: Basic ₹699, Plus ₹1,499, Business ₹2,999 a month, Meta India rates ₹0.8631 marketing and ₹0.115 utility, no COD row in the plan table, and the page still says Meta charges per conversation.',
+    verified: '2026-11-29',
   },
   getgabsListing: {
     id: 'getgabsListing',
@@ -490,8 +499,8 @@ export const SOURCES = {
     label: 'Getgabs’s Shopify App Store listing',
     publisher: 'Shopify',
     claim:
-      'Getgabs: WhatsApp Chat Widget, by GETGABS LLP, rated 4.4 from 15 reviews. Free to install, with the note that a Getgabs subscription is required to unlock all features. Served to an Indian store: Plus ₹1,033.72 a month (₹10,243.21 a year) with 500,000 broadcasts and 3 inbox agents, Pro ₹5,544.49 a month (₹55,350.90 a year) with unlimited broadcasts and 10 agents. External charges may be billed by GETGABS LLP separately from the Shopify invoice. Re-read 24 November 2026: the listing says “This app is not currently available on the Shopify App Store”. getgabs.com/integrations/shopify still offers the integration. Re-read 26 November 2026: still “This app is not currently available on the Shopify App Store.”',
-    verified: '2026-11-26',
+      'Getgabs: WhatsApp Chat Widget, by GETGABS LLP, rated 4.4 from 15 reviews. Free to install, with the note that a Getgabs subscription is required to unlock all features. Served to an Indian store: Plus ₹1,033.72 a month (₹10,243.21 a year) with 500,000 broadcasts and 3 inbox agents, Pro ₹5,544.49 a month (₹55,350.90 a year) with unlimited broadcasts and 10 agents. External charges may be billed by GETGABS LLP separately from the Shopify invoice. Re-read 24 November 2026: the listing says “This app is not currently available on the Shopify App Store”. getgabs.com/integrations/shopify still offers the integration. Re-read 26 November 2026: still “This app is not currently available on the Shopify App Store.” Re-read 29 November 2026: live again as “Getgabs:WhatsApp Chat Widget”, launched 16 April 2025, rated 4.4 from 16 reviews, free to install; Plus ₹1,022.13 a month (₹10,128.42 a year) and Pro ₹5,482.35 a month (₹54,730.62 a year), shown as INR estimates at 1 INR = 0.0108 USD and billed in the store’s currency; the description names “COD confirmations, convert COD to prepaid”.',
+    verified: '2026-11-29',
   },
   updatrrListing: {
     id: 'updatrrListing',

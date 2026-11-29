@@ -567,8 +567,8 @@
   margin: 0;
   padding: 0.04em 0.24em 0.1em;
   border-radius: 0.3em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
   white-space: normal;
 }
 
@@ -719,8 +719,8 @@
   margin: 0;
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
 }
 
 .mkt-topic.fx .mkt-trust__logos {

@@ -9,7 +9,9 @@ import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import postcss from 'postcss';
 import { chromium } from 'playwright';
+import { chromeLaunchOptions } from './lib/local-chrome.mjs';
 import { auditPrerenderHead } from './seo-head-audit.mjs';
 import { getMarketingPrerenderPaths, NOT_FOUND_PRERENDER_PATH } from './marketing-urls.mjs';
 import { resolveViteEnv } from './load-billing-catalog.mjs';
@@ -102,22 +104,14 @@ function installChromium() {
 }
 
 async function launchBrowser() {
-  // An already-present browser beats downloading one mid-build. Losing this step
-  // costs the whole marketing site (every route exists only as a file written
-  // here), so a build host with its own Chromium should be able to say so rather
-  // than depend on reaching Playwright's CDN.
-  const preinstalled = process.env.PRERENDER_CHROMIUM_PATH;
-  if (preinstalled) {
-    if (!fs.existsSync(preinstalled)) {
-      throw new Error(`PRERENDER_CHROMIUM_PATH is set to ${preinstalled}, which does not exist`);
-    }
-    return await chromium.launch({ headless: true, executablePath: preinstalled });
-  }
+  // An already-present browser beats downloading one mid-build: an env path,
+  // Playwright's own Chromium, or this machine's Chrome (scripts/lib/local-chrome.mjs).
+  const opts = chromeLaunchOptions();
   try {
-    return await chromium.launch({ headless: true });
+    return await chromium.launch(opts);
   } catch (err) {
     const msg = String(err?.message || err);
-    if (!/Executable doesn't exist|browserType\.launch|Failed to launch/i.test(msg)) {
+    if (opts.executablePath || !/Executable doesn't exist|browserType\.launch|Failed to launch/i.test(msg)) {
       throw err;
     }
     await installChromium();
@@ -196,6 +190,17 @@ function sanitizePrerenderHtml(html) {
     const nonBlocking = `<link rel="stylesheet" href="${fontHref.replace(/&/g, '&amp;')}" media="print" onload="this.media='all'">`;
     out = out.replace(/<\/head>/i, `${nonBlocking}\n</head>`);
   }
+
+  // M14 (29 Nov 2026): the snapshot bakes the desktop banner height
+  // (--mkt-ann-h: 49px) into <html>, but on a phone the banner wraps to 60px,
+  // so every page moved down 11px when the app started, and the /features
+  // stage (sized from the same variable) changed height with it. Measure the
+  // banner on the reader's own screen right after it is parsed, before the
+  // first paint, exactly as MarketingAnnouncement does after hydration.
+  out = out.replace(
+    /(<div class="mkt-ann"[^>]*>[\s\S]*?<\/button><\/div>)/,
+    `$1<script>(function(){var d=document.documentElement,a=document.querySelector('.mkt-ann');if(a&&!d.classList.contains('mkt-ann-off'))d.style.setProperty('--mkt-ann-h',Math.round(a.offsetHeight)+'px')})()</script>`,
+  );
 
   // Hero film: drop the baked-in src from the saved HTML.
   //
@@ -283,6 +288,154 @@ function deferLinksAddedAfter(html, baselineHrefs) {
     }
     return tag;
   });
+}
+
+/**
+ * M11 (24 Nov 2026 audit): the ~200 KB global stylesheet blocked first paint on
+ * every page while 75 to 90% of it was unused there. For every same-origin
+ * stylesheet that is still blocking, keep only the rules whose selectors match
+ * an element in the rendered page, and inline them.
+ *
+ * The rules are copied from the CSS file itself (parsed with postcss), never
+ * read back from the browser: Chrome serializes a `background` shorthand that
+ * holds a var() and is followed by a longhand as empty values (seen 29 Nov 2026
+ * on /about's ruled-paper letter). The browser only answers "is this selector
+ * used here?". Media queries, @supports and @container blocks are kept around
+ * their matching rules, so phone and tablet layouts are covered although the
+ * snapshot is taken at one viewport. State selectors (:hover, :focus, ::before)
+ * are matched on their element. A selector the browser cannot test is kept.
+ * The full sheets still load right after, non-blocking.
+ */
+// Not on home or the /features templates (lab, 29 Nov 2026):
+// - /features*: with the full stylesheet blocking, CLS is 0 since the banner
+//   height fix below; with critical CSS the hero's logo strip still paints at
+//   0px and grows to 44px (CLS 0.07 to 0.12). Fix that strip, then drop it here.
+// - /: CLS is fine either way, but LCP was about 200 ms slower with critical CSS.
+// PRERENDER_CRITICAL_ALL=1 ignores this list, for testing.
+const CRITICAL_CSS_SKIP = [/^\/$/, /^\/features(\/|$)/];
+
+const cssRootCache = new Map();
+
+function parsedSheet(href) {
+  if (!cssRootCache.has(href)) {
+    const file = path.join(dist, href.replace(/^\//, ''));
+    cssRootCache.set(href, fs.existsSync(file) ? postcss.parse(fs.readFileSync(file, 'utf8')) : null);
+  }
+  return cssRootCache.get(href);
+}
+
+const insideKeyframes = (node) => {
+  for (let p = node.parent; p; p = p.parent) {
+    if (p.type === 'atrule' && /keyframes$/i.test(p.name)) return true;
+  }
+  return false;
+};
+
+async function extractCriticalCss(page) {
+  const hrefs = await page.evaluate(() =>
+    [...document.styleSheets]
+      .filter((sheet) => {
+        const node = sheet.ownerNode;
+        if (!node || node.tagName !== 'LINK' || !sheet.href) return false;
+        const url = new URL(sheet.href);
+        if (url.origin !== location.origin || !url.pathname.startsWith('/assets/')) return false;
+        const media = (node.getAttribute('media') || '').trim();
+        return !media || media === 'all';
+      })
+      .map((sheet) => sheet.ownerNode.getAttribute('href')),
+  );
+  const unique = [...new Set(hrefs)];
+  const roots = unique.map((href) => [href, parsedSheet(href)]);
+  if (!roots.length || roots.some(([, root]) => !root)) return null;
+
+  const selectors = new Set();
+  for (const [, root] of roots) {
+    root.walkRules((rule) => {
+      if (!insideKeyframes(rule)) rule.selectors.forEach((sel) => selectors.add(sel));
+    });
+  }
+  const used = new Set(
+    await page.evaluate((list) => {
+      const DYNAMIC =
+        /:(?:hover|focus-visible|focus-within|focus|active|visited|target|checked|placeholder-shown|autofill|-webkit-autofill|disabled|enabled|invalid|valid|user-invalid|indeterminate|default|open|popover-open|modal|fullscreen|playing|paused|current|past|future)(?![\w-])/g;
+      const PSEUDO_EL =
+        /::?(?:before|after|placeholder|selection|marker|backdrop|first-line|first-letter|file-selector-button|cue|-webkit-[\w-]+|-moz-[\w-]+)(?![\w-])|::(?:part|slotted)\([^)]*\)/g;
+      return list.filter((sel) => {
+        let probe = sel.replace(PSEUDO_EL, '').replace(DYNAMIC, '').trim();
+        if (!probe || /[>+~]$/.test(probe)) probe = `${probe} *`.trim();
+        if (probe === '*') return true;
+        try {
+          return document.querySelector(probe) !== null;
+        } catch {
+          return true; // untestable: keep
+        }
+      });
+    }, [...selectors]),
+  );
+
+  let css = '';
+  for (const [, root] of roots) {
+    const copy = root.clone();
+    copy.walkRules((rule) => {
+      if (insideKeyframes(rule)) return;
+      if (!rule.selectors.some((sel) => used.has(sel))) rule.remove();
+    });
+    copy.walkAtRules((at) => {
+      if (at.name === 'media' && /^\s*print\s*$/i.test(at.params)) at.remove();
+      if (at.name === 'page') at.remove();
+    });
+    // Drop blocks left empty, innermost first.
+    let removed = true;
+    while (removed) {
+      removed = false;
+      copy.walkAtRules((at) => {
+        if (/^(media|supports|container|layer|document)$/i.test(at.name) && at.nodes && at.nodes.length === 0) {
+          at.remove();
+          removed = true;
+        }
+      });
+    }
+    // Relative url() values were relative to /assets/; make them root-relative.
+    copy.walkDecls((decl) => {
+      if (!/url\(/i.test(decl.value)) return;
+      decl.value = decl.value.replace(/url\(\s*(['"]?)([^'")]+)\1\s*\)/gi, (m, q, u) =>
+        /^(data:|#|\/|https?:)/i.test(u) ? m : `url("${path.posix.join('/assets/', u)}")`,
+      );
+    });
+    css += copy.toString();
+  }
+  return { css, hrefs: unique };
+}
+
+/**
+ * Inline the critical CSS and make the stylesheets it covers non-blocking
+ * (media="print" swapped to "all" on load, the same pattern the font sheet
+ * uses), with a <noscript> copy for visitors without JavaScript.
+ */
+function applyCriticalCss(html, critical) {
+  if (!critical || !critical.css || !critical.hrefs.length) return html;
+  const covered = new Set(critical.hrefs);
+  const noscript = [];
+  let inserted = false;
+  const styleTag = `<style data-critical-css>${critical.css.replace(/<\/style/gi, '<\\/style')}</style>`;
+  const out = html.replace(/<link\b[^>]*>/gi, (tag) => {
+    if (!/\brel=["']stylesheet["']/i.test(tag)) return tag;
+    const href = tag.match(/\bhref=["']([^"']+)["']/i)?.[1];
+    if (!href || !covered.has(href)) return tag;
+    const media = tag.match(/\bmedia=["']([^"']*)["']/i)?.[1];
+    if (media && media !== 'all') return tag;
+    noscript.push(`<link rel="stylesheet" href="${href}">`);
+    // Keep the tag's own attributes (crossorigin) so Vite's loader sees the same link.
+    const deferred = tag
+      .replace(/\smedia=["'][^"']*["']/i, '')
+      .replace(/\sonload=["'][^"']*["']/i, '')
+      .replace(/<link\b/i, `<link media="print" onload="this.media='all'"`);
+    if (inserted) return deferred;
+    inserted = true;
+    return `${styleTag}\n${deferred}`;
+  });
+  if (!inserted) return html;
+  return out.replace(/<\/head>/i, `<noscript>${noscript.join('')}</noscript>\n</head>`);
 }
 
 const HOME_BELOW_FOLD_EVENT = 'topedge:prerender-below-fold';
@@ -374,9 +527,19 @@ async function main() {
       },
     );
 
+    // Warm the preview server and browser cache once: on 29 Nov 2026 the first
+    // route (/) timed out waiting for its h1 on a cold start, losing the home page.
+    try {
+      await page.goto(`${BASE}/`, { waitUntil: 'load', timeout: 60000 });
+      await page.waitForSelector('h1', { timeout: 40000 });
+    } catch {
+      /* the real pass below reports any failure */
+    }
+
     let ok = 0;
     let fail = 0;
     let homeHtml = null;
+    const criticalBytes = [];
 
     for (const route of paths) {
       const url = `${BASE}${route === '/' ? '/' : route}`;
@@ -416,9 +579,15 @@ async function main() {
         }
         const homeBaseline = route === '/' ? await renderHomeBelowFold(page) : null;
         await sleep(50);
+        const critical =
+          process.env.PRERENDER_NO_CRITICAL_CSS || (!process.env.PRERENDER_CRITICAL_ALL && CRITICAL_CSS_SKIP.some((re) => re.test(route)))
+            ? null
+            : await extractCriticalCss(page);
         const raw = await page.content();
         let html = sanitizePrerenderHtml(raw);
         if (homeBaseline) html = deferLinksAddedAfter(html, homeBaseline);
+        html = applyCriticalCss(html, critical);
+        if (critical?.css) criticalBytes.push(critical.css.length);
 
         const out = outPathFor(route);
         if (route === '/') {
@@ -449,6 +618,13 @@ async function main() {
 
     await browser.close();
     if (homeHtml) fs.writeFileSync(outPathFor('/'), homeHtml, 'utf8');
+    if (criticalBytes.length) {
+      const sorted = [...criticalBytes].sort((a, b) => a - b);
+      const kb = (n) => `${(n / 1024).toFixed(1)} KB`;
+      console.log(
+        `   Critical CSS inlined on ${sorted.length} pages: median ${kb(sorted[Math.floor(sorted.length / 2)])}, max ${kb(sorted[sorted.length - 1])}`,
+      );
+    }
     console.log(`\n✅ Prerender done: ${ok} ok, ${fail} failed`);
     if (fail > 0) {
       exitCode = 1;

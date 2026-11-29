@@ -300,8 +300,8 @@
 .mkt-contact.fx .mkt-contact__title-accent {
   padding: 0.02em 0.26em 0.1em;
   border-radius: 0.32em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
 }
 
 .mkt-contact.fx .mkt-contact__sub {
@@ -452,7 +452,7 @@
 
 .mkt-contact.fx .mkt-contact__rest-head .mkt-hl {
   padding: 0.08em 0.28em 0.14em;
-  color: #0c1222;
+  color: var(--hl-fg);
 }
 
 .mkt-contact.fx .mkt-contact__rows {

@@ -122,8 +122,8 @@
 .fx-hl {
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
   font-weight: 400;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;

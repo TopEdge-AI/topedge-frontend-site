@@ -572,8 +572,8 @@
  */
 /* Same highlighter as the homepage hero (.home-hero__title-brand). */
 .mkt-jh__hl {
-  color: #2e1065;
-  background: #e4d4ff;
+  color: var(--hl-fg);
+  background: var(--hl-bg);
   font-weight: 400;
   border-radius: 0.35em;
   padding: 0.04em 0.28em 0.1em;
@@ -1221,8 +1221,8 @@
   margin: 0;
   padding: 0.04em 0.24em 0.1em;
   border-radius: 0.3em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
   white-space: nowrap;
 }
 
@@ -1571,8 +1571,8 @@
 .mkt-jx.fx .mkt-trust__title .mkt-hl {
   margin: 0;
   padding: 0.08em 0.28em 0.14em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
 }
 
 .mkt-jx.fx .mkt-trust__head {
@@ -1922,8 +1922,8 @@
 .mkt-jx.fx .mkt-jx__blk .mkt-blk__h2 .mkt-hl {
   margin: 0;
   padding: 0.08em 0.28em 0.14em;
-  background: #e4d4ff;
-  color: #0c1222;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
 }
 
 .mkt-jx.fx .mkt-jx__blk .mkt-blk__intro {
