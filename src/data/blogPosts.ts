@@ -2219,8 +2219,8 @@ export const blogPosts: BlogPost[] = [
 <p><strong>A Getgabs alternative</strong> is for teams that outgrew free-to-install WhatsApp entry, not for winning a sticker-price fight. Getgabs stays cheaper to start; TopEdge AI fits when COD to prepaid, warranty, and unified identity need to ship natively. Details: <a href="/compare/getgabs">TopEdge AI vs Getgabs</a>.</p>
 
 <h2>Is Getgabs cheaper than TopEdge AI?</h2>
-<p>Getgabs is dramatically cheaper to start than TopEdge AI Launch. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com</a> publishes Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each labelled 0% markup, read 24 November 2026. Its Shopify App Store listing, which showed Plus ₹1,033.72 and Pro ₹5,544.49 on 8 November, read "This app is not currently available on the Shopify App Store" on 24 November, so the website is now the only published price. <strong>Verify live</strong> the day you buy. This post will not pretend TopEdge AI wins on sticker price. It will not.</p>
-<p><strong>Ask how it connects before you pay.</strong> An app that is off the Shopify App Store cannot be installed or billed through Shopify, so ask Getgabs how its Shopify integration is installed today and who bills you for it. Screenshot the plan page on the day you buy; that is good practice with any app whose price could change.</p>
+<p>Getgabs is dramatically cheaper to start than TopEdge AI Launch. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com</a> publishes Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each labelled 0% markup, read 24 November 2026. Its Shopify App Store listing showed Plus ₹1,033.72 and Pro ₹5,544.49 on 8 November, read "This app is not currently available on the Shopify App Store" on 24 November, and was live again on 29 November with Plus at about ₹1,022 and Pro at about ₹5,482 a month, shown as rupee estimates and billed in your store’s currency. <strong>Verify live</strong> the day you buy. This post will not pretend TopEdge AI wins on sticker price. It will not.</p>
+<p><strong>Check which price you are paying.</strong> The Shopify listing and getgabs.com show different plans, so ask Getgabs which one your store is on and who bills you for it. Screenshot the plan page on the day you buy; that is good practice with any app whose price could change.</p>
 <p><strong>Price the gap honestly, in rupees, at your volume.</strong> Getgabs publishes no order limit, so its price does not climb with orders. TopEdge AI plans do: Launch covers 100 orders a month, Growth 800, Scale 1,500. And COD to prepaid is on Growth and Scale only, so if RTO is why you are looking, Launch is the wrong plan to price.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -2271,7 +2271,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Getgabs figures as published on <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com/pricing</a>, read from India on 24 November 2026 (monthly view). <a href="https://apps.shopify.com/getgabs-whatsapp-chatbot-api" target="_blank" rel="noopener noreferrer">Its Shopify App Store listing</a> showed different rupee tiers on 8 November and was unavailable on 24 November.</p>
+<p class="mkt-blog-footnote">Getgabs figures as published on <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com/pricing</a>, read from India on 24 November 2026 (monthly view). <a href="https://apps.shopify.com/getgabs-whatsapp-chatbot-api" target="_blank" rel="noopener noreferrer">Its Shopify App Store listing</a> showed different rupee tiers on 8 November, was unavailable on 24 November and was live again on 29 November.</p>
 
 <h2>Other Getgabs alternatives, and who each suits</h2>
 <div class="mkt-blog-table-wrap">
@@ -2305,7 +2305,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Also read <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">how to choose a WhatsApp app from the Shopify App Store</a> and <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation for RTO</a>.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
-<p class="mkt-blog-footnote">Getgabs pricing read 24 November 2026 on getgabs.com/pricing; its App Store listing was unavailable that day. TopEdge AI plan limits and prices from our own pricing page. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/docs/whatsapp/pricing/" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
+<p class="mkt-blog-footnote">Getgabs pricing read 24 November 2026 on getgabs.com/pricing; its App Store listing was unavailable that day and live again on 29 November. TopEdge AI plan limits and prices from our own pricing page. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/docs/whatsapp/pricing/" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
 `,
   },
   {
@@ -3659,9 +3659,9 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Price:</strong> Not published. On 24 November 2026 bitespeed.co/pricing redirected to a demo request form.</p>
 <p>There is nothing to compare before you speak to sales, so the figure you get is negotiated per account. Get the quote in writing with the recovery tier named, and ask what is added to Meta's rate as a number, not a yes or no. <a href="/compare/bitespeed">TopEdge AI vs Bitespeed</a> · <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>.</p>
 
-<h3>11. Getgabs: lowest INR plan, but not on the Shopify App Store today</h3>
+<h3>11. Getgabs: lowest INR plan, back on the Shopify App Store</h3>
 <p><strong>Price:</strong> Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each at 0% markup on Meta's rates.</p>
-<p>On 24 November 2026 Getgabs's Shopify App Store listing read "This app is not currently available on the Shopify App Store". <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">Getgabs's website</a> still offers a Shopify integration. Until the listing returns you cannot install it from the App Store or have Shopify bill it, so confirm how it connects to your store before you pay. We ranked it second in September; it moves to the end until the listing is back.</p>
+<p>On 24 November 2026 Getgabs's Shopify App Store listing read "This app is not currently available on the Shopify App Store". On 29 November <a href="https://apps.shopify.com/getgabs-whatsapp-chatbot-api" target="_blank" rel="noopener noreferrer">the listing</a> was live again as "Getgabs:WhatsApp Chat Widget", rated 4.4 from 16 reviews, and it now names COD confirmations and COD to prepaid. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">Getgabs's website</a> still lists the ₹699 to ₹2,999 plans, while the listing shows Plus and Pro at about ₹1,022 and ₹5,482 a month, so confirm which plan you are buying. We ranked it second in September; it stays at the end until the listing has stayed live for a few weeks.</p>
 
 <h2>Best WhatsApp app for Shopify by job: which one fits your store?</h2>
 <p>Pick the job first. Each answer below is one line, then the detail.</p>
@@ -3980,19 +3980,19 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 22,
-    title: 'COD & RTO in Indian D2C: 2026 Benchmark & ₹ Cost Per Order',
+    title: 'RTO Rate in India by Category: COD Benchmark',
     description:
-      '2026 India D2C RTO benchmark across 410M+ shipments: 39.2% festive peak vs 21.0% verified, 58% COD return rate, and ₹180 to ₹240 logistics loss math.',
+      'RTO rate in India by category: fashion 25% to 40%, FMCG 8% to 12%, and 58% of festive COD orders returned against under 15% prepaid.',
     summary: [
-      'A good RTO rate for Indian D2C in 2026 is near 21.0%, the March 2026 figure for brands that combined a prepaid incentive, pin-code courier routing and address verification before dispatch, against a 39.2% festive peak in November 2025 (Unicommerce, 410M+ shipments). COD carries most of that risk, which is why TopEdge AI verifies COD orders on WhatsApp before they ship.',
-      'COD carries most of the risk: in the festive quarter 58% of COD orders came back against under 15% of prepaid, and GoKwik puts COD RTO near 26% against prepaid under 2%.',
-      'One returned order costs ₹450 to ₹900 fully loaded (ClickPost). A WhatsApp utility confirmation that prevents it costs ₹0.1150.',
-      'By category, ClickPost’s RTO bands run from 25% to 40% in fashion, 18% to 25% in beauty and 10% to 15% in electronics, down to 8% to 12% in FMCG. These cover all orders; nobody publishes COD-only rates by category.',
+      'Category bands from ClickPost: fashion 25% to 40%, beauty 18% to 25%, furniture 15% to 20%, electronics 10% to 15%, FMCG 8% to 12%. They cover COD and prepaid orders together.',
+      'Payment method splits RTO more than category does: in Unicommerce’s FY26 data, 58% of festive-quarter COD orders came back against under 15% of prepaid.',
+      'By state, GoKwik puts Bihar highest at about 34.06% a year, and says Tier III cities contribute the most RTOs.',
+      'One returned parcel costs ₹180 to ₹240 in logistics. A WhatsApp utility confirmation costs ₹0.1150.',
     ],
     slug: 'cod-rto-benchmark-india-2026',
     date: '2026-09-25',
-    updated: '2026-10-21',
-    readTime: '6 min',
+    updated: '2026-11-29',
+    readTime: '8 min',
     category: 'COD',
     author: 'Moksh Patel',
     image: '/blog/cod-rto-benchmark-india-2026.jpg',
@@ -4000,257 +4000,192 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       'COD and RTO benchmarks for Indian D2C in 2026, with an RTO loss of ₹180 to ₹240 per returned order shown beside order analytics',
     keywords: [
-      'RTO rate India ecommerce 2026',
-      'COD return rate India D2C',
-      'average RTO percentage India',
-      'cash on delivery return statistics India 2026',
-      'RTO benchmark by category',
-      'COD confirmation WhatsApp',
+      'RTO rate in India by category',
+      'average RTO rate in India',
+      'COD return rate India',
+      'RTO percentage ecommerce',
+      'high RTO states in India',
+      'COD vs prepaid RTO',
     ],
+    faqHeading: 'Frequently asked questions about RTO rates in India',
     faqs: [
       {
-        question: 'What is a good RTO rate for an Indian D2C brand?',
+        question: 'How do you calculate RTO percentage?',
         answer:
-          "Unicommerce data shows brands that run a prepaid incentive, pincode-level courier routing and pre-dispatch address verification together at 21.0% RTO by March 2026, against 39.2% at the November 2025 festive peak (410M+ shipments, 6,000+ brands). Those are different months and cohorts, so read the gap as directional. Getting close to that 21% mark puts you ahead of most of the market.",
+          'Divide the orders that came back to origin by the orders you shipped in the same period, then multiply by 100. For example, 125 returned parcels on 500 shipped COD orders is a 25% COD RTO rate. Work out COD and prepaid separately, because a blended figure hides the gap between them.',
       },
       {
-        question: 'What is the average RTO percentage for COD orders in India?',
+        question: 'Which category has the highest RTO rate in India?',
         answer:
-          'Unicommerce puts national RTO at 39.2% at the November 2025 festive peak, falling to 25.6% in January 2026 and 21.0% by March 2026 among brands that combined prepaid incentives, courier routing and address verification. On the payment split, festive-quarter COD orders returned at 58% against under 15% for prepaid, and GoKwik reports COD RTO near 26% against prepaid under 2%.',
+          'Fashion and apparel, at 25% to 40% on ClickPost’s category bands as compiled by First Resort in August 2026. Beauty and personal care follows at 18% to 25%, and FMCG is lowest at 8% to 12%. The bands cover all orders, not COD alone.',
       },
       {
-        question: 'Why is RTO higher for COD than prepaid?',
+        question: 'Which state has the highest RTO in India?',
         answer:
-          'COD removes the commitment a payment creates. Buyers can order on impulse and simply decline delivery, where a prepaid order has already cleared a real purchase-intent filter.',
+          'Bihar, at about 34.06% a year in GoKwik’s data across 180 million-plus shoppers, read on 29 November 2026. GoKwik also says Tier III cities contribute the most RTOs, and Shipway’s FY25 city list puts Patna, Ranchi and Varanasi among the highest. Both are vendor datasets; we found no independent state-level figure.',
       },
       {
-        question: 'Which ecommerce categories have the highest RTO in India?',
+        question: 'Why are COD orders returned more often than prepaid orders?',
         answer:
-          'Fashion and apparel, at 25% to 40% on ClickPost’s published category bands (compiled by First Resort in August 2026), followed by beauty and personal care at 18% to 25%, furniture and large goods at 15% to 20%, electronics at 10% to 15%, and FMCG lowest at 8% to 12%. Size and fit uncertainty plus impulse ordering drive the fashion number.',
+          'Because a COD buyer has paid nothing, so refusing the parcel at the door costs them nothing. GoKwik traces 60% to 70% of RTOs to low buying intent rather than logistics. Shipway’s FY25 data puts COD RTO near 26% against under 2% for prepaid.',
       },
       {
-        question: 'How much does one RTO order cost an Indian Shopify brand?',
+        question: 'Does faster delivery lower RTO?',
         answer:
-          '₹180 to ₹240 in direct logistics per returned COD parcel, per Amazon Shipping India: forward freight, reverse shipping, repackaging and inventory holding. Once wasted acquisition cost is counted, ClickPost puts the fully loaded loss at ₹450 to ₹900 per order. A WhatsApp utility confirmation costs ₹0.1150 by comparison.',
+          'Yes. Shipway’s FY25 data, quoted by Amazon Shipping India, shows 22% RTO when the first attempt comes within 1 to 2 days and 35% when it comes after 5 or more days. Once a delivery fails, ClickPost finds that nearly every NDR left unresolved for 36 hours ends in RTO.',
       },
       {
-        question: 'Does delivery speed change the RTO rate?',
+        question: 'Should you turn off COD to cut RTO?',
         answer:
-          'Substantially. Amazon Shipping India reports 22% RTO on orders attempted within 1 to 2 days, rising to 35% when the first attempt comes after 5 or more days. Once a delivery fails, nearly every NDR left unresolved for 36 hours ends in cancellation and RTO.',
-      },
-      {
-        question: 'Does COD verification on WhatsApp reduce RTO?',
-        answer:
-          'It is one of the levers that does: Unicommerce names order verification before dispatch as one of three things separating top-performing brands from the rest, and WhatsApp is a practical, high-response channel for it. We have not found independently verified data isolating WhatsApp’s own effect from other verification channels.',
-      },
-      {
-        question: 'Should I turn off COD to cut RTO?',
-        answer:
-          'Usually not outright. Removing COD can cut RTO while also cutting orders, and the net effect depends on your margin and how many buyers will pay upfront. Test it on one high-RTO segment or pincode group first, and judge it on contribution margin, not RTO alone.',
+          'No, not for the whole store. ClickPost estimates 58% to 65% of Indian ecommerce orders are still paid in cash, so switching COD off can cost more orders than it saves in returns. Restrict COD on your worst pincodes or order values first, and judge the change on contribution margin, not RTO alone.',
       },
     ],
     content: `
 <details class="mkt-blog-verdict" open>
-<summary>Quick verdict</summary>
-<p class="mkt-blog-verdict__lead"><strong>India's ecommerce RTO rate peaked at 39.2% in November 2025 and fell to 21.0% by March 2026 among brands that combined prepaid incentives, pin-code courier routing and address verification before dispatch. Each returned COD parcel costs ₹180 to ₹240 in direct logistics, or ₹450 to ₹900 once written-off acquisition spend is counted.</strong></p>
-<p>That is based on <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce's India D2C Report 2026</a> across 410 million-plus shipments and 6,000-plus brands, plus itemised cost lines published by <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India</a>.</p>
-<p>The gap between those two numbers comes down to three things Unicommerce itself names:</p>
-<ul>
-<li>Address verification before dispatch</li>
-<li>Prepaid incentives</li>
-<li>Pincode-level courier selection</li>
-</ul>
-<p>None of that is a TopEdge AI claim. It's what the country's largest ecommerce operations platform reports about its own network.</p>
+<summary>Direct answer</summary>
+<p><strong>The RTO rate in India runs from about 8% to 40% depending on category, and payment method moves it more than category does.</strong> ClickPost’s bands put fashion at 25% to 40% and FMCG at 8% to 12%. In Unicommerce’s FY26 data, 58% of festive-quarter COD orders came back against under 15% of prepaid, and brands that ran three operational fixes reached 21.0% RTO by March 2026 from a 39.2% festive peak.</p>
 </details>
 
-<p>Most RTO rate figures quoted for India ecommerce are one brand's anecdote or a logistics pitch deck. This report is built on one large, attributable dataset and names the gaps where no credible number exists.</p>
+<p>Every figure below names its dataset and links to the page we read it on, on 29 November 2026. Where no credible number exists, this page says so. To act on the numbers, the tools are on <a href="/rto-reduction-shopify">RTO reduction for Shopify</a>.</p>
 
-<nav class="mkt-blog-toc" aria-label="Table of contents">
-<p><strong>Table of contents</strong></p>
-<ol>
-<li><a href="#methodology">How this benchmark was built</a></li>
-<li><a href="#national-benchmarks">What Unicommerce's data shows</a></li>
-<li><a href="#cod-vs-prepaid">COD against prepaid: 58% versus under 15%</a></li>
-<li><a href="#rto-by-category">RTO benchmark by category</a></li>
-<li><a href="#rto-by-verification">What moves RTO: delivery speed and verification</a></li>
-<li><a href="#rto-cost">How much one RTO costs in rupees</a></li>
-<li><a href="#what-drives-returns">What is actually driving returns</a></li>
-<li><a href="#the-fix">The fix, in brief</a></li>
-<li><a href="#faq">Common questions</a></li>
-</ol>
-</nav>
-
-<h2 id="methodology">How this benchmark was built</h2>
-<p>This report is built on published, attributable datasets only, and it names each one at the table it supports:</p>
-<ul>
-<li><strong>Unicommerce's India D2C Report 2026</strong> for the national RTO trajectory and the COD against prepaid gap: 410M+ shipments across 6,000+ brands.</li>
-<li><strong>Amazon Shipping India</strong> for itemised rupee cost lines, delivery-speed correlation and NDR timing. A neutral logistics operator, not a WhatsApp vendor.</li>
-<li><strong>ClickPost and GoKwik figures as compiled by First Resort</strong> for category RTO bands and the intent-versus-logistics split.</li>
-</ul>
-<p>Where a number exists only in the marketing of a company selling competing WhatsApp or COD-automation software, we have left it out rather than repeat an unverifiable vendor claim as fact. Every figure below is linked to the page it was read from, and every page was read on 21 October 2026.</p>
-
-<h2 id="national-benchmarks">What Unicommerce's data shows</h2>
-<p>Short answer: the RTO rate in India ecommerce depends heavily on payment method and on whether you verify orders before dispatch. Here is the national picture from the one dataset we could verify.</p>
+<h2 id="average-rto-rate">What is the average RTO rate in India?</h2>
+<p>Between about 21% and 26% in the datasets that publish one, and close to 40% at the festive peak. Each dataset measures a different group of brands:</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead>
-<tr>
-<th>Metric</th>
-<th>Figure</th>
-<th>Source</th>
-</tr>
-</thead>
+<thead><tr><th>Figure</th><th>What it measures</th><th>Who measured it</th></tr></thead>
 <tbody>
-<tr>
-<td><strong>National RTO, festive peak (Nov 2025)</strong></td>
-<td><strong>39.2%</strong></td>
-<td>Unicommerce India D2C Report 2026</td>
-</tr>
-<tr>
-<td><strong>National RTO (Jan 2026)</strong></td>
-<td><strong>25.6%</strong></td>
-<td>Same source</td>
-</tr>
-<tr>
-<td><strong>RTO among verified-dispatch brands (Mar 2026)</strong></td>
-<td><strong>21.0%</strong></td>
-<td>Same source</td>
-</tr>
-<tr>
-<td><strong>Festive-quarter COD return rate</strong></td>
-<td><strong>58%</strong></td>
-<td>Same source</td>
-</tr>
-<tr>
-<td><strong>Festive-quarter prepaid return rate</strong></td>
-<td><strong>under 15%</strong></td>
-<td>Same source</td>
-</tr>
-<tr>
-<td><strong>Tier-2 and Tier-3 share of incremental order volume, FY26</strong></td>
-<td><strong>66%</strong></td>
-<td>Same source</td>
-</tr>
-<tr>
-<td><strong>Sample size</strong></td>
-<td>410M+ shipments, 6,000+ brands</td>
-<td>Same source</td>
-</tr>
+<tr><td><strong>39.2%</strong></td><td>RTO at the November 2025 festive peak</td><td><a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce India D2C Report 2026</a>, 410M+ shipments, 6,000+ brands</td></tr>
+<tr><td><strong>25.6%</strong></td><td>January 2026, as operational changes landed</td><td>Same report</td></tr>
+<tr><td><strong>21.0%</strong></td><td>March 2026, brands running all three fixes</td><td>Same report</td></tr>
+<tr><td><strong>23.18%</strong></td><td>India’s average RTO across its shopper network</td><td><a href="https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce" target="_blank" rel="noopener noreferrer">GoKwik</a>, 180M+ shoppers</td></tr>
+<tr><td><strong>near 26%</strong></td><td>RTO on COD and non-prepaid orders, against under 2% prepaid</td><td>Shipway ShipNotes FY25, quoted by <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India</a></td></tr>
 </tbody>
 </table>
 </div>
-<p>Unicommerce attributes the gap to three levers: stronger order verification before dispatch, better prepaid incentives, and smarter courier selection by pincode, not a single silver bullet.</p>
-<p>That last row is the one most RTO plans ignore. Two thirds of the incremental order volume in FY26 came from Tier-2 and Tier-3 cities, which is also where COD share is highest and where an English-only confirmation message gets read the least. Growth and RTO risk are arriving in the same parcels.</p>
-<p>Use the national average as a sanity check, not a budget line. Blended RTO hides wide spread by pincode, courier partner, and order value. Two brands with the same average can have completely different problem pincodes. And because your COD share alone shifts your blended figure, compare COD to COD and prepaid to prepaid.</p>
+<p>Read the Unicommerce rows as a spread between brands, not one national line. Its own report says some brands reached 21% by March while others were still at 39%, and its worked example is one brand that made that move.</p>
+<p>A useful rule of thumb from Amazon Shipping India: if your overall RTO sits around 20% or more month after month, review address quality, pre-dispatch verification, first-attempt delivery and NDR follow-up before anything else.</p>
 
-<h2 id="cod-vs-prepaid">COD against prepaid: 58% versus under 15%</h2>
-<p>The single widest gap in Indian D2C is not category or city. It is payment method.</p>
-<div class="mkt-blog-table-wrap">
-<table>
-<thead><tr><th>Measure</th><th>COD</th><th>Prepaid</th><th>Source</th></tr></thead>
-<tbody>
-<tr><td>Festive-quarter return rate, FY26</td><td><strong>58%</strong></td><td><strong>under 15%</strong></td><td>Unicommerce India D2C Report 2026</td></tr>
-<tr><td>RTO across the GoKwik shopper network</td><td><strong>near 26%</strong></td><td><strong>under 2%</strong></td><td>GoKwik, via First Resort</td></tr>
-<tr><td>Share of RTOs caused by low buying intent</td><td colspan="2"><strong>60% to 70%</strong>, not logistics failure</td><td>GoKwik, via First Resort</td></tr>
-</tbody>
-</table>
-</div>
-<p>That last row is the one to plan around. If most of your RTO comes from low intent rather than a courier problem, no amount of logistics optimisation fixes it. Filtering intent before dispatch does, which is why verification sits among Unicommerce's three named levers.</p>
-
-<h2 id="rto-by-category">RTO benchmark by category</h2>
-<p>ClickPost publishes category RTO bands for the Indian market, compiled in <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort's 2026 India fashion returns and RTO research</a>. Use them to judge whether your own number is a category problem or an operations problem.</p>
+<h2 id="rto-by-category">RTO rate by category in India</h2>
+<p>Category sets your baseline. ClickPost publishes these bands for Indian D2C brands, compiled in <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort’s 2026 returns and RTO research</a>:</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Category</th><th>RTO band</th><th>What drives it</th></tr></thead>
 <tbody>
-<tr><td><strong>Fashion and apparel</strong></td><td><strong>25% to 40%</strong></td><td>Size and fit uncertainty, impulse ordering</td></tr>
-<tr><td><strong>Beauty and personal care</strong></td><td><strong>18% to 25%</strong></td><td>Low ticket size, easy to refuse at the door</td></tr>
+<tr><td><strong>Fashion and apparel</strong></td><td><strong>25% to 40%</strong></td><td>Size and fit doubt, impulse orders</td></tr>
+<tr><td><strong>Beauty and personal care</strong></td><td><strong>18% to 25%</strong></td><td>Low ticket, easy to refuse at the door</td></tr>
 <tr><td><strong>Furniture and large goods</strong></td><td><strong>15% to 20%</strong></td><td>High freight, long delivery windows</td></tr>
-<tr><td><strong>Electronics</strong></td><td><strong>10% to 15%</strong></td><td>Considered purchase, higher prepaid share</td></tr>
+<tr><td><strong>Electronics</strong></td><td><strong>10% to 15%</strong></td><td>Considered purchase, more prepaid</td></tr>
 <tr><td><strong>FMCG and consumables</strong></td><td><strong>8% to 12%</strong></td><td>Repeat buyers, known need</td></tr>
 </tbody>
 </table>
 </div>
-<p>No published dataset splits COD-only RTO by category: these bands are for all orders, COD and prepaid together. If you sell apparel and sit at 30%, you are inside your category band and the lever is verification and prepaid conversion. If you sell FMCG and sit at 30%, something specific is broken: check your problem pincodes and your courier mix before you touch anything else.</p>
+<p>These bands cover COD and prepaid orders together. No dataset we could trace splits COD-only RTO by category. Some vendor blogs print COD and prepaid bands per category, but none we read names the data behind them, so they are not repeated here.</p>
+<p>How to use the table: a fashion brand at 30% is inside its band, so the levers are verification and prepaid conversion. An FMCG brand at 30% has a specific fault, usually a few bad pincodes or one weak courier, and should find it before changing anything else.</p>
 
-<h2 id="rto-by-verification">What moves RTO: delivery speed and verification</h2>
-<p>Some WhatsApp automation vendors publish tiered RTO figures by verification method. Those are vendor marketing and we are not repeating them. Two effects are published by a neutral operator, <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India</a>, and they are large.</p>
-<ul>
-<li><strong>Speed.</strong> Orders attempted within 1 to 2 days had a <strong>22%</strong> RTO rate. That rose to <strong>35%</strong> when the first attempt came after 5+ days. Intent cools, and a slow courier converts a real order into a refusal.</li>
-<li><strong>Geography.</strong> Vadodara recorded the lowest city RTO at <strong>18%</strong>, while Patna, Srinagar, Jaipur, Varanasi, Ranchi, Jammu, Meerut, Guwahati, Visakhapatnam and Nashik sit at the high end. A blended national average hides that entirely.</li>
-</ul>
-<p>Separately, once a delivery does fail, the clock is short. Amazon Shipping India's <a href="https://shipping.amazon.in/blog/what-is-ndr-in-shipping-india" target="_blank" rel="noopener noreferrer">NDR guide</a> states that nearly every failed delivery not resolved within <strong>36 hours</strong> of the NDR being raised ends in cancellation and RTO. Couriers typically allow 24 to 48 hours between attempts and make two to three attempts in total.</p>
-
-<h2 id="rto-cost">How much does one RTO order actually cost in rupees?</h2>
-<p>This is the number most brands never calculate, and it is why a ₹0.1150 confirmation message is close to free by comparison. Amazon Shipping India itemises the direct logistics loss on a single returned parcel. Our <a href="/tools/rto-cost-calculator">RTO cost calculator</a> works it out for your own order value and return rate, and the other <a href="/tools">free Shopify tools</a> cover cart recovery and WhatsApp links.</p>
+<h2 id="cod-vs-prepaid">How much higher is RTO on COD than on prepaid?</h2>
+<p>Several times higher in every dataset, and the gap widens at the festive peak.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Cost line</th><th>Range per RTO parcel</th></tr></thead>
+<thead><tr><th>Period and dataset</th><th>COD</th><th>Prepaid</th></tr></thead>
 <tbody>
-<tr><td>Forward shipping (non-refundable)</td><td>₹60 to ₹100</td></tr>
-<tr><td>Reverse logistics</td><td>₹50 to ₹80</td></tr>
-<tr><td>Repackaging and quality check</td><td>₹20 to ₹40</td></tr>
-<tr><td>Inventory holding during transit</td><td>₹10 to ₹20</td></tr>
-<tr><td><strong>Total direct logistics loss</strong></td><td><strong>₹180 to ₹240</strong></td></tr>
+<tr><td>FY26 festive quarter, Unicommerce</td><td><strong>58%</strong></td><td><strong>under 15%</strong></td></tr>
+<tr><td>FY25, Shipway ShipNotes</td><td><strong>near 26%</strong></td><td><strong>under 2%</strong></td></tr>
+<tr><td>FY23 returns, Unicommerce (via First Resort)</td><td><strong>20.9%</strong></td><td><strong>5.8%</strong></td></tr>
 </tbody>
 </table>
 </div>
-<p>ClickPost's own figure for the same line is ₹150 to ₹300 per parcel, so treat ₹180 to ₹240 as the middle of a consistent range rather than a precise constant.</p>
-<p>Then add the part that actually hurts. Amazon Shipping India notes that this total "does not include the impact on customer acquisition cost", and that a brand may have spent <strong>₹450 to ₹680</strong> acquiring the customer who then refuses the order at the door. ClickPost puts the fully loaded loss at <strong>₹450 to ₹900 per RTO order</strong> once written-off acquisition spend is counted.</p>
-<p>Run it on your own volume. The calculator below multiplies your order count and COD mix against the published bands, and prices one WhatsApp confirmation pass over the same orders. It is un-gated and nothing is sent anywhere.</p>
+<p>The cause is commitment. GoKwik traces 60% to 70% of RTOs to low buying intent and only 20% to 25% to logistics. A courier change cannot fix a buyer who never meant to pay.</p>
+<p>Unicommerce adds the useful half: a prepaid incentive converts 20% to 30% of COD intenders, and every brand that reached 21% by March had one. Our <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">COD to prepaid guide</a> covers how to run that offer on WhatsApp.</p>
+
+<h2 id="high-rto-states">Which states and cities have the highest RTO in India?</h2>
+<p>Bihar has the highest state RTO in GoKwik’s data, at about <strong>34.06%</strong> a year, and GoKwik says Tier III cities contribute the most RTOs overall.</p>
+<p>At city level, Shipway’s FY25 data (quoted by Amazon Shipping India) lists these among the highest RTO rates:</p>
+<ul>
+<li>Patna, Ranchi and Varanasi</li>
+<li>Srinagar and Jammu</li>
+<li>Jaipur and Meerut</li>
+<li>Guwahati, Visakhapatnam and Nashik</li>
+</ul>
+<p>Vadodara recorded the lowest city RTO in the same data, at <strong>18%</strong>. Unicommerce’s report adds why this matters more each year: 66% of the next wave of D2C customers live outside a metro.</p>
+<p>Both state and city figures come from vendors’ own networks. Your pincode report from your courier is the better guide for your store, so pull RTO by pincode before you block COD anywhere.</p>
+
+<h2 id="order-value-speed">Does order value or delivery speed change RTO?</h2>
+<p>Yes to both. Shipway’s FY25 data, as quoted by Amazon Shipping India:</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Factor</th><th>RTO rate</th></tr></thead>
+<tbody>
+<tr><td>Orders below ₹500</td><td>25%</td></tr>
+<tr><td>Orders of ₹500 to ₹1,000</td><td><strong>28%</strong>, the highest band</td></tr>
+<tr><td>Orders above ₹1,000</td><td>24%</td></tr>
+<tr><td>First attempt within 1 to 2 days</td><td>22%</td></tr>
+<tr><td>First attempt after 5 or more days</td><td><strong>35%</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>Amazon Shipping India puts the middle band’s higher rate down to impulse purchases, which makes it the first band to confirm. Speed matters after dispatch too: ClickPost finds that nearly every failed delivery not resolved within <strong>36 hours</strong> of the NDR ends in RTO, per <a href="https://shipping.amazon.in/blog/what-is-ndr-in-shipping-india" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s NDR guide</a>. Most couriers make two to three attempts, 24 to 48 hours apart. The courier side is compared in <a href="/blog/best-shipping-aggregators-logistics-tools-india">the best shipping aggregators in India</a>.</p>
+
+<h2 id="calculate-rto">How to calculate your RTO percentage</h2>
+<p><strong>RTO % = orders returned to origin ÷ orders shipped × 100</strong>, for the same dispatch period.</p>
+<ol>
+<li>Pick orders dispatched at least two weeks ago, so failed parcels have had time to come back.</li>
+<li>Count COD and prepaid separately. 125 returned out of 500 COD orders is 25%; 4 out of 200 prepaid orders is 2%.</li>
+<li>Compare each figure with your category band and with the COD row above, not with a blended national number.</li>
+</ol>
+<p>If the terms are new, <a href="/blog/rto-meaning-ecommerce">what RTO means in ecommerce, and how it differs from an NDR</a> explains them. You can also run the numbers in the <a href="/tools/rto-cost-calculator">RTO cost calculator</a>.</p>
+
+<h2 id="rto-cost">What does RTO cost at 100, 500 and 1,500 orders a month?</h2>
+<p>Amazon Shipping India itemises the direct loss on one returned parcel at <strong>₹180 to ₹240</strong>:</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Cost line</th><th>Per RTO parcel</th></tr></thead>
+<tbody>
+<tr><td>Forward shipping, not refunded</td><td>₹60 to ₹100</td></tr>
+<tr><td>Reverse logistics</td><td>₹50 to ₹80</td></tr>
+<tr><td>Repackaging and quality check</td><td>₹20 to ₹40</td></tr>
+<tr><td>Inventory held in transit</td><td>₹10 to ₹20</td></tr>
+<tr><td><strong>Direct logistics loss</strong></td><td><strong>₹180 to ₹240</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>Count the lost ad spend and ClickPost puts the fully loaded loss at ₹450 to ₹900 per parcel.</p>
+<p>Here is the monthly bill at a 25% COD RTO rate and ₹200 per parcel, next to the cost of confirming every order once on WhatsApp at Meta’s ₹0.1150 utility rate and the TopEdge AI plan that covers that volume. The last column is how many returns a month the confirmation step has to prevent to pay for itself.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>COD orders a month</th><th>Parcels returned at 25%</th><th>Direct RTO loss</th><th>One confirmation each</th><th>TopEdge AI plan, incl. GST</th><th>Returns to prevent to break even</th></tr></thead>
+<tbody>
+<tr><td>100</td><td>25</td><td>₹5,000</td><td>₹11.50</td><td>Launch ₹1,999</td><td>11 of 25</td></tr>
+<tr><td>500</td><td>125</td><td>₹25,000</td><td>₹57.50</td><td>Growth ₹3,999</td><td>21 of 125</td></tr>
+<tr><td>1,500</td><td>375</td><td>₹75,000</td><td>₹172.50</td><td>Scale ₹6,499</td><td>34 of 375</td></tr>
+</tbody>
+</table>
+</div>
+<p>Our arithmetic: plan fee plus message cost, divided by ₹200, rounded up. The same plans are $19, $39 and $65 a month on the Shopify App Store, billed in USD. The plan fee also covers cart recovery and the rest of the suite, so the break-even line is the strictest reading. At 100 orders the step has to stop almost half your returns; from 500 orders it needs a few percentage points.</p>
+<p>One warning: add a prepaid discount to the confirmation and Meta classes it as marketing, at ₹0.8631 instead of ₹0.1150, about 7.5 times the price. The full rate card is in our <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing guide for India</a>.</p>
 <div class="mkt-calc" data-calc="rto-cost">
-<p>A store shipping 500 COD orders a month at a 25% RTO rate loses 125 parcels. At ₹200 direct that is <strong>₹25,000 a month</strong> gone before any ad spend is written off, or <strong>₹56,250 to ₹1,12,500</strong> fully loaded. Confirming all 500 orders with a WhatsApp utility template at ₹0.1150 costs <strong>₹57.50</strong>. The message is not the expensive part of this problem.</p>
-</div>
-<p class="mkt-blog-footnote">Cost lines read off <a href="https://shipping.amazon.in/blog/true-cost-of-shipping-per-order-india" target="_blank" rel="noopener noreferrer">Amazon Shipping India's true cost per order breakdown</a> and its <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">RTO guide</a> on 21 October 2026, and ClickPost's figures as compiled by First Resort. They are national indicative ranges, not your rate card. Your own courier contract, category and average parcel weight will move every line.</p>
-
-<h2 id="what-drives-returns">What is actually driving returns</h2>
-<p>Most COD returns trace back to impulse or fake orders, unreachable buyers, bad addresses, and delivery slow enough for intent to cool. For the full picture, read our <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">breakdown of why RTO spikes on COD</a>. If the terms are new, <a href="/blog/rto-meaning-ecommerce">what RTO means in ecommerce, and how it differs from an NDR</a> explains them. Late and failed deliveries are the courier’s side of the problem; we compare the tools for it in <a href="/blog/best-shipping-aggregators-logistics-tools-india">the best shipping aggregators in India</a>.</p>
-<h2 id="the-fix">The fix, in brief</h2>
-<p>Confirm intent before pick and pack. Send one approved WhatsApp utility template with the order number and ₹ total, branch on confirm / reschedule / cancel, send one reminder, then apply a written hold-or-cancel policy. The cost is friction: some genuine buyers will never reply, and your policy decides whether you lose them or ship the risk.</p>
-<p>The direct cost is Meta's per-message fee for each utility template, plus your WhatsApp platform's plan. In India that template is <strong>₹0.1150</strong> per delivered message against a <strong>₹180 to ₹240</strong> loss on every parcel it prevents, a ratio of more than 1,500 to 1 in your favour on each avoided RTO. One warning: adding a prepaid discount to that confirmation reclassifies it from utility to marketing and the price jumps to ₹0.8631, which is 7.5x. Full rate card in our <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing guide for India</a>.</p>
-<p>The setup detail lives in two playbooks: <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">WhatsApp COD confirmation setup for Shopify</a> and <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">converting COD orders to prepaid on WhatsApp</a> and the <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">step-by-step guide to reducing RTO</a>. Build the flow with <a href="/features/cod-confirmation">COD confirmation journeys</a> (the full toolset is on <a href="/rto-reduction-shopify">RTO reduction for Shopify</a>), then <a href="/features/profit-loss">measure your own RTO %</a> against the benchmarks above.</p>
-
-<h2 id="faq">Common questions</h2>
-<div class="mkt-blog-faq">
-<details>
-<summary>What is a good RTO rate for an Indian D2C brand?</summary>
-<p>Unicommerce data shows brands that run pre-dispatch verification and pincode-level courier routing at 21.0% RTO by March 2026, against 39.2% at the November 2025 festive peak (410M+ shipments, 6,000+ brands). Those are different months and cohorts, so read the gap as directional. Getting close to that 21% mark puts you ahead of most of the market.</p>
-</details>
-<details>
-<summary>What is the average RTO percentage for COD orders in India?</summary>
-<p>Unicommerce puts national RTO at 39.2% at the November 2025 festive peak, falling to 25.6% in January 2026 and 21.0% by March 2026 among brands that combined prepaid incentives, courier routing and address verification. On the payment split, festive-quarter COD orders returned at 58% against under 15% for prepaid, and GoKwik reports COD RTO near 26% against prepaid under 2%.</p>
-</details>
-<details>
-<summary>Why is RTO higher for COD than prepaid?</summary>
-<p>COD removes the commitment a payment creates. Buyers can order on impulse and simply decline delivery, where a prepaid order has already cleared a real purchase-intent filter.</p>
-</details>
-<details>
-<summary>Which ecommerce categories have the highest RTO in India?</summary>
-<p>Fashion and apparel, at 25% to 40% on ClickPost’s published category bands (compiled by First Resort in August 2026), followed by beauty and personal care at 18% to 25%, furniture and large goods at 15% to 20%, electronics at 10% to 15%, and FMCG lowest at 8% to 12%. Size and fit uncertainty plus impulse ordering drive the fashion number.</p>
-</details>
-<details>
-<summary>How much does one RTO order cost an Indian Shopify brand?</summary>
-<p>₹180 to ₹240 in direct logistics per returned COD parcel, per Amazon Shipping India: forward freight, reverse shipping, repackaging and inventory holding. Once wasted acquisition cost is counted, ClickPost puts the fully loaded loss at ₹450 to ₹900 per order. A WhatsApp utility confirmation costs ₹0.1150 by comparison.</p>
-</details>
-<details>
-<summary>Does delivery speed change the RTO rate?</summary>
-<p>Substantially. Amazon Shipping India reports 22% RTO on orders attempted within 1 to 2 days, rising to 35% when the first attempt comes after 5 or more days. Once a delivery fails, nearly every NDR left unresolved for 36 hours ends in cancellation and RTO.</p>
-</details>
-<details>
-<summary>Does COD verification on WhatsApp reduce RTO?</summary>
-<p>It is one of the levers that does: Unicommerce names order verification before dispatch as one of three things separating top-performing brands from the rest, and WhatsApp is a practical, high-response channel for it. We have not found independently verified data isolating WhatsApp’s own effect from other verification channels.</p>
-</details>
-<details>
-<summary>Should I turn off COD to cut RTO?</summary>
-<p>Usually not outright. Removing COD can cut RTO while also cutting orders, and the net effect depends on your margin and how many buyers will pay upfront. Test it on one high-RTO segment or pincode group first, and judge it on contribution margin, not RTO alone.</p>
-</details>
+<p>A store shipping 500 COD orders a month at a 25% RTO rate loses 125 parcels. At ₹200 direct that is <strong>₹25,000 a month</strong>. Confirming all 500 orders with a WhatsApp utility template at ₹0.1150 costs <strong>₹57.50</strong>.</p>
 </div>
 
+<h2 id="what-reduces-rto">What brought RTO from 39% to 21%?</h2>
+<p>Unicommerce names three changes, run together, by the brands that reached 21.0% by March 2026:</p>
+<ol>
+<li><strong>A prepaid incentive at checkout.</strong> Faster delivery or a small cashback for paying upfront.</li>
+<li><strong>Pincode-level courier routing</strong>, chosen on each courier’s actual delivery performance.</li>
+<li><strong>Address verification before dispatch</strong>, so bad addresses and unreachable buyers are caught before pick and pack.</li>
+</ol>
+<p>A WhatsApp confirmation covers the third and opens the door to the first: one approved utility template with the order number and rupee total, buttons to confirm, change the address or cancel, one reminder, then a written hold-or-cancel rule. The setup is in <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a>.</p>
+<p>COD confirmation is one module of TopEdge AI, all-in-one D2C software for Shopify stores. It runs on the same customer record as cart recovery, <a href="/features/cod-confirmation">COD to prepaid</a> and <a href="/features/profit-loss">profit reporting</a>, where you can track your own RTO % against the bands above. Plans are on <a href="/pricing">TopEdge AI pricing</a>.</p>
 
+<h2 id="honest-limits">Honest limits of these numbers</h2>
+<ul>
+<li><strong>Different groups, different years.</strong> Unicommerce is FY26 D2C brands; Shipway is FY25; the category bands carry no stated period. Compare a figure only with figures from the same dataset.</li>
+<li><strong>Mostly vendor data.</strong> GoKwik, ClickPost and Shipway sell logistics or COD tools, and GoKwik also sells a WhatsApp app that competes with ours. Their network figures are large, but none is an independent census.</li>
+<li><strong>No controlled test of WhatsApp.</strong> We found no independent data that isolates WhatsApp confirmation’s own effect from the other two Unicommerce levers, and we have no TopEdge AI merchant results to publish yet.</li>
+<li><strong>The festive peak is seasonal.</strong> The 39.2% figure is November; your annual average will sit lower.</li>
+</ul>
 
-<p>RTO is one line in a bigger P&amp;L. To see where it sits against product cost, shipping, acquisition cost and platform fees, work through <a href="/blog/profitable-ecommerce-business-india">how to run a profitable ecommerce business in India</a>, which breaks down realistic net margins by category.</p>
-<p>Benchmark yourself, then act: <a href="/features/cod-confirmation">set up COD confirmation journeys</a>, <a href="/features/profit-loss">measure your own RTO % in Profit &amp; costs</a>, compare plans on <a href="/pricing">TopEdge AI pricing</a>, or <a href="/signup">start free on your Shopify store</a>.</p>
-<p class="mkt-blog-footnote">The 2026 India ecommerce RTO rate figures in this report come from <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce's India D2C Report 2026</a> across 410M+ shipments and 6,000+ brands, published April 2026. Rupee cost lines, delivery-speed figures and NDR timing come from <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India</a>. Category bands and the fully loaded ₹450 to ₹900 figure are ClickPost and GoKwik data as compiled by <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a>, published 15 August 2026. Every page was read on 21 October 2026. None of it is TopEdge AI merchant data. The 39.2% figure is the November 2025 festive peak across the network and the 21.0% figure is verified-dispatch brands in March 2026: different months and different cohorts, so read the gap as directional, not as a controlled before-and-after. Neither is a forecast or guarantee for your store.</p>
+<p>RTO is one line in a bigger P&amp;L. To see where it sits against product cost, shipping, ad spend and platform fees, read <a href="/blog/profitable-ecommerce-business-india">how to run a profitable ecommerce business in India</a>.</p>
+<p class="mkt-blog-footnote">Sources, all re-read on 29 November 2026: <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a> (FY26, 410M+ shipments, 6,000+ brands); <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s RTO guide</a>, which quotes Shipway’s ShipNotes FY25 for the COD, city, order-value and speed figures; <a href="https://shipping.amazon.in/blog/what-is-ndr-in-shipping-india" target="_blank" rel="noopener noreferrer">its NDR guide</a>, which quotes ClickPost for the 36-hour figure; <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort’s research</a> (15 August 2026), which compiles the ClickPost and GoKwik figures; and <a href="https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce" target="_blank" rel="noopener noreferrer">GoKwik’s RTO guide</a> (7 June 2026) for the state and average figures. Meta’s India rates are from its <a href="https://developers.facebook.com/docs/whatsapp/pricing/" target="_blank" rel="noopener noreferrer">pricing documentation</a>, effective 1 October 2026. None of this is TopEdge AI merchant data, and none of it is a forecast for your store.</p>
 `,
   },
   {

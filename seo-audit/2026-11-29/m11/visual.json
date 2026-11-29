@@ -1,0 +1,212 @@
+[
+ {
+  "width": 375,
+  "route": "/",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/pricing",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/features",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/features/journeys",
+  "diffPct": 0.33
+ },
+ {
+  "width": 375,
+  "route": "/features/cod-confirmation",
+  "diffPct": 0.17
+ },
+ {
+  "width": 375,
+  "route": "/customers",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/compare/interakt",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/compare/getgabs",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/blog/cod-rto-benchmark-india-2026",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/blog/best-whatsapp-apps-for-shopify",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/partners",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/docs",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/tools",
+  "diffPct": 0
+ },
+ {
+  "width": 375,
+  "route": "/about",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/pricing",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/features",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/features/journeys",
+  "diffPct": 0.13
+ },
+ {
+  "width": 768,
+  "route": "/features/cod-confirmation",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/customers",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/compare/interakt",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/compare/getgabs",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/blog/cod-rto-benchmark-india-2026",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/blog/best-whatsapp-apps-for-shopify",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/partners",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/docs",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/tools",
+  "diffPct": 0
+ },
+ {
+  "width": 768,
+  "route": "/about",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/pricing",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/features",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/features/journeys",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/features/cod-confirmation",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/customers",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/compare/interakt",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/compare/getgabs",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/blog/cod-rto-benchmark-india-2026",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/blog/best-whatsapp-apps-for-shopify",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/partners",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/docs",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/tools",
+  "diffPct": 0
+ },
+ {
+  "width": 1440,
+  "route": "/about",
+  "diffPct": 0
+ }
+]
