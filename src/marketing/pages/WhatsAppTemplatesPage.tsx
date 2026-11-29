@@ -26,6 +26,7 @@ import {
   webPageJsonLd,
 } from '../data/pageSeo';
 import '../styles/journey-flow.css';
+import { track } from '../lib/tracking';
 
 const PATH = '/whatsapp-templates';
 const TITLE = 'WhatsApp Order Confirmation Templates for Shopify India';
@@ -227,6 +228,7 @@ function CopyTemplates() {
   const copy = async (id: string, text: string) => {
     try {
       await navigator.clipboard.writeText(text);
+      track('copy_click', { item: id.slice(0, 60), format: 'text' });
       setCopied(id);
       window.setTimeout(() => setCopied(null), 1800);
     } catch {

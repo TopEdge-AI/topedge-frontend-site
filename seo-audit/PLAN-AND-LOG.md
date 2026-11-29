@@ -158,6 +158,8 @@ Stop rule (kept from 15 Nov): if India commercial impressions are flat two weeks
 
 ## 6. Open items for the owner
 
+- [ ] **Before 12 May 2027 (DPDP):** add `'IN'` to `CONSENT_REGIONS` in `src/marketing/lib/tracking/classify.ts` and the matching `Asia/(Kolkata|Calcutta)` zone to the time-zone regex in `scripts/lp/attribution.js` (the unit test fails if they disagree). That turns the cookie banner on for India with no other change. Added 29 Nov 2026 with the tracking layer (`docs/tracking-plan.md`).
+- [ ] Tracking setup (29 Nov 2026): in PostHog project settings turn on cookieless server hash mode, heatmaps and exception capture; create a personal API key with Query Read and put it in the API server env (`POSTHOG_PERSONAL_API_KEY`, `POSTHOG_PROJECT_ID`). Mark your own browsers with `?te_internal=1`.
 - [x] Sign in to Ahrefs in the built-in browser (done 19 Nov; health 100, AI Discoverability 87; signed out again by 20 Nov).
 - [ ] Send the 3 emails from Day 3, 18 Nov (`2026-11-18/01-day-3-outreach-drafts.md`).
 - [x] App Store name: verified 19 Nov as "TopEdge AI: WA COD & Cart".

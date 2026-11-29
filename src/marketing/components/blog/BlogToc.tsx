@@ -107,7 +107,7 @@ export default function BlogToc({ items }: { items: TocItem[] }) {
 
   return (
     <>
-      <details className="mkt-blog-toc-bar">
+      <details className="mkt-blog-toc-bar" data-toc>
         <summary>
           <span>On this page</span>
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
@@ -116,7 +116,7 @@ export default function BlogToc({ items }: { items: TocItem[] }) {
         </summary>
         <nav aria-label="On this page">{list('bar')}</nav>
       </details>
-      <aside className="mkt-blog-toc" aria-label="On this page" ref={railRef}>
+      <aside className="mkt-blog-toc" aria-label="On this page" ref={railRef} data-toc>
         <p className="mkt-blog-toc__label">On this page</p>
         <nav>{list('rail')}</nav>
       </aside>

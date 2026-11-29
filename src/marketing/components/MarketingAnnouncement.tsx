@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { X } from 'lucide-react';
+import { track } from '../lib/tracking';
 
 /**
  * The strip above the navbar, on every marketing page.
@@ -67,7 +68,12 @@ export default function MarketingAnnouncement() {
       <p className="mkt-ann__text">
         <s>Multiple Apps</s> <strong>Complete D2C Suite</strong>{' '}
         <span className="mkt-ann__arrow" aria-hidden="true">&rarr;</span>{' '}
-        <Link className="mkt-ann__link" to="/pricing">
+        <Link
+          className="mkt-ann__link"
+          to="/pricing"
+          data-cta-id="announcement.trial"
+          onClick={() => track('announcement_click', { announcement_id: MESSAGE_KEY })}
+        >
           Signup 14-days trial
         </Link>{' '}
         to access everything.
@@ -77,6 +83,7 @@ export default function MarketingAnnouncement() {
         className="mkt-ann__close"
         aria-label="Dismiss announcement"
         onClick={() => {
+          track('announcement_dismiss', { announcement_id: MESSAGE_KEY });
           setShown(false);
           try {
             window.localStorage.setItem(MESSAGE_KEY, '1');

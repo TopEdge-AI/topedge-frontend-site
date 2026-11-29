@@ -14,6 +14,8 @@ import { FREE_TOOLS, TOOLS_PATH } from '../data/freeTools';
 import { isStaticLandingPath } from '../routes';
 import { TrustpilotScore } from './TrustpilotProof';
 import { ProductHuntBadge } from './ProductHuntProof';
+import { openConsentSettings } from '../lib/tracking/consent';
+import '../styles/consent.css';
 
 /** The Meta and Shopify badges each link to the programme they name; this is
  *  the equivalent page for the third.
@@ -353,6 +355,9 @@ export default function MarketingFooter() {
           <div className="mkt-foot__legal-links">
             <Link to="/privacy">Privacy</Link>
             <Link to="/terms">Terms</Link>
+            <button type="button" className="mkt-foot__cookie-btn" onClick={openConsentSettings}>
+              Cookie settings
+            </button>
           </div>
         </div>
       </div>

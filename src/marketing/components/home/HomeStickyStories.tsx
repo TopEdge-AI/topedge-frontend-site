@@ -184,6 +184,7 @@ function FeatureMoment({ story }: { story: Story }) {
   return (
     <article
       className="home-sticky__moment"
+      data-section={`home-feature-${story.id}`}
       data-story={story.id}
       data-glow={story.glow}
     >
@@ -226,6 +227,7 @@ export default function HomeStickyStories() {
     <section
       className="home-sticky home-sticky--static home-sticky--moments home-sticky--moments-flow home-sticky--moments-static"
       aria-label="Product features"
+      data-section="home-features"
     >
       <div className="home-sticky__static">
         {STORIES.map((story) => (

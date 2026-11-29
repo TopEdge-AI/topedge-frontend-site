@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { cn } from '@/lib/utils';
+import { sectionOf, track } from '../../lib/tracking';
 
 type FaqItem = { question: string; answer: string };
 
@@ -35,7 +36,10 @@ export default function CompareFaq({ items }: { items: FaqItem[] }) {
               aria-expanded={isOpen}
               aria-controls={`mkt-cmp-faq-panel-${index}`}
               id={`mkt-cmp-faq-trigger-${index}`}
-              onClick={() => setOpen(isOpen ? null : index)}
+              onClick={(e) => {
+                if (!isOpen) track('faq_open', { question: item.question.slice(0, 120), section_id: sectionOf(e.currentTarget) });
+                setOpen(isOpen ? null : index);
+              }}
             >
               <span className="mkt-cmp-faq__q">{item.question}</span>
               <span className="mkt-cmp-faq__chev-wrap" aria-hidden>

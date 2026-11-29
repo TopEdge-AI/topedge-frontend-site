@@ -84,7 +84,7 @@ export default function FeatureDetailPage() {
           atmosphere="mesh"
         />
 
-        <Section className="!pt-0 !pb-8">
+        <Section className="!pt-0 !pb-8" section="feature-demo">
           <div className="mx-auto w-full max-w-5xl px-1">
             <ProductDemoVideo
               src={demo.src}
@@ -94,7 +94,7 @@ export default function FeatureDetailPage() {
           </div>
         </Section>
 
-        <Section className="!py-16">
+        <Section className="!py-16" section="feature-detail">
           <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
             <div>
               <h2 className="mkt-eyebrow !normal-case !tracking-normal text-xl font-medium text-[#0c1222]">
@@ -143,7 +143,7 @@ export default function FeatureDetailPage() {
           </div>
         </Section>
 
-        <Section wash="soft" className="!py-16">
+        <Section wash="soft" className="!py-16" section="feature-more">
           <h2 className="mkt-eyebrow mb-6 !normal-case !tracking-normal text-xl font-medium text-[#0c1222]">
             More of the workspace
           </h2>

@@ -1,8 +1,9 @@
-import { useId, useMemo, useState } from 'react';
+import { useEffect, useId, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Search, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { DOC_NAV, docPathFor, getDocGroup, searchDocs } from '../registry';
+import { track } from '../../lib/tracking';
 
 /**
  * Full docs tree, always in the HTML, so every page links to every other page
@@ -22,6 +23,14 @@ export default function DocsSidebar({
   const results = useMemo(() => searchDocs(query, 10), [query]);
   const inputId = useId();
   const searching = query.trim().length > 0;
+
+  // docs_search once the query has settled for a second, so typing is one event.
+  useEffect(() => {
+    const q = query.trim();
+    if (q.length < 2) return undefined;
+    const t = window.setTimeout(() => track('docs_search', { query: q.slice(0, 80), results_count: results.length }), 1000);
+    return () => window.clearTimeout(t);
+  }, [query, results.length]);
 
   return (
     <div className="docs-nav">

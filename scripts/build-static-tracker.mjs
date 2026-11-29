@@ -1,0 +1,46 @@
+#!/usr/bin/env node
+/**
+ * Builds public/te-track.js: the tracker for the static landing pages and the
+ * static /privacy and /terms files, from src/marketing/lib/tracking/static-entry.ts.
+ *
+ * Bundled with esbuild (shipped with Vite) so it reuses the React app's classify.ts,
+ * catalogue.json and posthog-config.json verbatim. Deterministic output: the same
+ * source gives the same bytes, so the file only changes in git when the code does.
+ *
+ * Run before scripts/generate-landing-pages.mjs, which stamps the file's hash into
+ * each page's loader (scripts/lib/tracking-snippet.mjs) so a new build is fetched.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import zlib from 'node:zlib';
+import { build } from 'esbuild';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(__dirname, '..');
+const entry = path.join(root, 'src/marketing/lib/tracking/static-entry.ts');
+const out = path.join(root, 'public/te-track.js');
+// The design asked for 6 KB gzipped of our own code. The static tracker carries the
+// whole consent banner and the channel tables on its own, so it gets 7 KB; it loads
+// after `load` + idle and never on the critical path.
+const GZIP_BUDGET = 7 * 1024;
+
+const result = await build({
+  entryPoints: [entry],
+  bundle: true,
+  format: 'iife',
+  minify: true,
+  target: ['es2018'],
+  write: false,
+  legalComments: 'none',
+  logLevel: 'error',
+});
+const code = `/* TopEdge AI site tracker. Source: src/marketing/lib/tracking/static-entry.ts */\n${result.outputFiles[0].text}`;
+const bytes = Buffer.byteLength(code);
+const gz = zlib.gzipSync(code, { level: 9 }).length;
+if (gz > GZIP_BUDGET) {
+  console.error(`✖ public/te-track.js is ${gz} bytes gzipped, over the ${GZIP_BUDGET} byte budget`);
+  process.exit(1);
+}
+fs.writeFileSync(out, code, 'utf8');
+console.log(`✅ public/te-track.js (${(bytes / 1024).toFixed(1)} KB, ${(gz / 1024).toFixed(1)} KB gzipped)`);

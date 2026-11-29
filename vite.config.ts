@@ -2,6 +2,7 @@ import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
 import fs from 'fs';
+import { execSync } from 'child_process';
 
 /** Serve static legal HTML at /privacy and /terms (mirrors Netlify force rewrites). */
 function legalStaticHtml(): Plugin {
@@ -165,6 +166,16 @@ function blogSplit(): Plugin {
   };
 }
 
+function siteRelease(): string {
+  const fromEnv = String(process.env.COMMIT_REF || process.env.GITHUB_SHA || '').trim();
+  if (fromEnv) return fromEnv.slice(0, 7);
+  try {
+    return execSync('git rev-parse --short HEAD', { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+  } catch {
+    return 'unknown';
+  }
+}
+
 export default defineConfig(({ mode }) => {
   const plugins = [react(), legalStaticHtml(), docsShots(), blogSplit()];
 
@@ -187,6 +198,11 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins,
+    // The build's git short hash, sent with every tracking event as site_release so a
+    // change in the numbers can be lined up with a deploy. Netlify sets COMMIT_REF.
+    define: {
+      __SITE_RELEASE__: JSON.stringify(siteRelease()),
+    },
     resolve: {
       alias: {
         '@': path.resolve(__dirname, './src'),

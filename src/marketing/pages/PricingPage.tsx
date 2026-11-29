@@ -139,7 +139,7 @@ export default function PricingPage() {
 
           {/* One framed block: four plan cells sharing hairlines, the GST note
               as its footer row. */}
-          <section className="mkt-pricing__plans fx-sec fx-sec--flush" id="plans" aria-label="Plans">
+          <section className="mkt-pricing__plans fx-sec fx-sec--flush" id="plans" aria-label="Plans" data-section="pricing-plans">
             <PlanGrid plans={catalog.plans} cycle={cycle} />
             <div className="mkt-pricing__footnote">
               <p className="mkt-gst">{GST_FOOTNOTE}</p>
@@ -168,7 +168,7 @@ export default function PricingPage() {
               It is the right proof and it was in the wrong place, between a
               plan grid and a buy button. Three figures and a link now, the
               detail on /pricing/meta-rates. */}
-          <section className="mkt-pricing__block mkt-pricing__meta fx-sec" aria-labelledby="meta-fees">
+          <section className="mkt-pricing__block mkt-pricing__meta fx-sec" aria-labelledby="meta-fees" data-section="pricing-meta-fees">
             <PricingSectionHead
               id="meta-fees"
               eyebrow="META FEES"
@@ -200,7 +200,7 @@ export default function PricingPage() {
             </p>
           </section>
 
-          <section className="mkt-pricing__block mkt-pricing__faq fx-sec">
+          <section className="mkt-pricing__block mkt-pricing__faq fx-sec" data-section="pricing-faq">
             <PricingSectionHead
               eyebrow="FAQ"
               title="Common"

@@ -5,6 +5,7 @@ import { X } from 'lucide-react';
 import { marketingSignupPath, SALES_WHATSAPP_URL } from '../lib/billingCatalog';
 import ProofBadges from './ProofBadges';
 import '../styles/convert-prompt.css';
+import { track } from '../lib/tracking';
 
 const STORAGE_KEY = 'te_mkt_convert_prompt_v4';
 /** Page progress required (document scroll). */
@@ -102,6 +103,7 @@ export default function MarketingConvertPrompt() {
 
     // Dev/preview: /features/foo?convert_preview=1
     if (new URLSearchParams(location.search).get('convert_preview') === '1') {
+      track('convert_prompt_show', { trigger: 'preview' });
       setOpen(true);
       return undefined;
     }
@@ -128,6 +130,7 @@ export default function MarketingConvertPrompt() {
       armed = false;
       clearTimers();
       markSeen();
+      track('convert_prompt_show', { trigger: 'scroll_dwell' });
       setOpen(true);
       window.removeEventListener('scroll', onScroll, { capture: true } as AddEventListenerOptions);
     };
@@ -175,7 +178,10 @@ export default function MarketingConvertPrompt() {
   useEffect(() => {
     if (!open) return undefined;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setOpen(false);
+      if (e.key === 'Escape') {
+        track('convert_prompt_dismiss', { trigger: 'escape' });
+        setOpen(false);
+      }
     };
     document.addEventListener('keydown', onKey);
     const prev = document.body.style.overflow;
@@ -188,19 +194,23 @@ export default function MarketingConvertPrompt() {
 
   if (!mounted || !open) return null;
 
-  const dismiss = () => setOpen(false);
+  /** `how` names a real dismissal; following a link closes the prompt without one. */
+  const dismiss = (how?: string) => {
+    if (how) track('convert_prompt_dismiss', { trigger: how });
+    setOpen(false);
+  };
   const brandTrack = [...BRANDS, ...BRANDS, ...BRANDS, ...BRANDS];
 
   return createPortal(
     <div className="mkt-convert" role="presentation">
-      <button type="button" className="mkt-convert__backdrop" aria-label="Dismiss" onClick={dismiss} />
+      <button type="button" className="mkt-convert__backdrop" aria-label="Dismiss" onClick={() => dismiss('backdrop')} />
       <div
         className="mkt-convert__card"
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
       >
-        <button type="button" className="mkt-convert__close" onClick={dismiss} aria-label="Close">
+        <button type="button" className="mkt-convert__close" onClick={() => dismiss('close')} aria-label="Close">
           <X size={15} strokeWidth={2} />
         </button>
 
@@ -237,7 +247,7 @@ export default function MarketingConvertPrompt() {
           <ProofBadges brief className="mkt-convert__proof" />
 
           <div className="mkt-convert__actions">
-            <Link className="mkt-convert__primary" to={marketingSignupPath()} onClick={dismiss}>
+            <Link className="mkt-convert__primary" to={marketingSignupPath()} onClick={() => dismiss()} data-cta-id="convert_prompt.start_free">
               Start free
             </Link>
             <a
@@ -245,7 +255,8 @@ export default function MarketingConvertPrompt() {
               href={SALES_WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={dismiss}
+              onClick={() => dismiss()}
+              data-cta-id="convert_prompt.whatsapp"
             >
               <img
                 src="/platforms/whatsapp.svg"
@@ -260,7 +271,7 @@ export default function MarketingConvertPrompt() {
             </a>
           </div>
 
-          <button type="button" className="mkt-convert__dismiss" onClick={dismiss}>
+          <button type="button" className="mkt-convert__dismiss" onClick={() => dismiss('keep_browsing')}>
             Keep browsing
           </button>
         </div>

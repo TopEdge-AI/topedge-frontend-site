@@ -31,7 +31,7 @@ export default function DocsToc({ entries }: { entries: TocEntry[] }) {
   if (entries.length < 2) return null;
 
   return (
-    <nav className="docs-toc" aria-label="On this page">
+    <nav className="docs-toc" aria-label="On this page" data-toc>
       <p className="docs-toc__title">On this page</p>
       <ul>
         {entries.map((entry) => (

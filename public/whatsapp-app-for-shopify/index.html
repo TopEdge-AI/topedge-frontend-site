@@ -400,7 +400,7 @@ aria-label="TopEdge AI launch film: turning Shopify visitors into WhatsApp conta
 </div>
 <div class="mkt-foot__legal">
 <p>&copy; 2026 TopEdge Ai. Meta&rsquo;s WhatsApp fees are billed by Meta on your own account. TopEdge AI adds 0% markup.</p>
-<div class="mkt-foot__legal-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+<div class="mkt-foot__legal-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/privacy#cookies" data-cookie-settings>Cookie settings</a></div>
 </div>
 </div>
 </footer>
@@ -516,13 +516,17 @@ var SLUG='shopify-whatsapp';
 var SIGNUP_URL='https://dash.topedgeai.com/signup';
 var KEYS=['gclid','gbraid','wbraid','fbclid','utm_source','utm_medium','utm_campaign','utm_term','utm_content','ref'];
 var d={},n=0,s=null;
+var kp=1;
+try{var cv=(document.cookie.match(/te_consent=([a-z]+)/)||[])[1];kp=cv!='denied'&&(cv=='granted'||!/^Europe\/|^Atlantic\/(Azores|Madeira|Canary|Reykjavik|Fa)|^Africa\/Ceuta/.test(Intl.DateTimeFormat().resolvedOptions().timeZone));if(cv&&window.gtag){cv=cv=='granted'?cv:'denied';gtag('consent','update',{ad_storage:cv,ad_user_data:cv,ad_personalization:cv,analytics_storage:cv})}}catch(e){}
 try{
 var p=new URLSearchParams(location.search);
 KEYS.forEach(function(k){var v=p.get(k);if(v){d[k]=v.slice(0,200);n++;}});
 if(n){
 d.lp=SLUG;d.ts=new Date().toISOString();s=JSON.stringify(d);
+if(kp){
 try{localStorage.setItem('te_attr',s);}catch(e){}
 document.cookie='te_attr='+encodeURIComponent(s)+'; max-age=7776000; path=/; domain=.topedgeai.com; SameSite=Lax';
+}
 }else{
 try{s=localStorage.getItem('te_attr');}catch(e){}
 }
@@ -536,8 +540,8 @@ if(/^[a-z0-9-]{3,24}$/.test(vc)){
 if(!/^[a-z0-9-]{1,32}$/.test(vs))vs='';
 r={c:vc,l:vs,ts:new Date().toISOString(),lp:location.pathname.slice(0,200)};
 var rj=JSON.stringify(r),h=location.hostname;
-try{localStorage.setItem('te_ref',rj);}catch(e){}
-document.cookie='te_ref='+encodeURIComponent(rj)+'; Path=/; Max-Age=7776000; SameSite=Lax'+(h==='topedgeai.com'||/\.topedgeai\.com$/.test(h)?'; Domain=.topedgeai.com':'')+(location.protocol==='https:'?'; Secure':'');
+if(kp){try{localStorage.setItem('te_ref',rj);}catch(e){}
+document.cookie='te_ref='+encodeURIComponent(rj)+'; Path=/; Max-Age=7776000; SameSite=Lax'+(h==='topedgeai.com'||/\.topedgeai\.com$/.test(h)?'; Domain=.topedgeai.com':'')+(location.protocol==='https:'?'; Secure':'');}
 if(navigator.sendBeacon)navigator.sendBeacon('https://partners-api.topedgeai.com/v1/public/click',new Blob([JSON.stringify({code:vc,slug:vs})],{type:'text/plain'}));
 }else{
 var rs=null;try{rs=localStorage.getItem('te_ref');}catch(e){}
@@ -571,7 +575,7 @@ a.addEventListener('click',function(){
 if(!window.gtag)return;
 if(a.getAttribute('data-cta')==='shopify'){window.gtag('event','shopify_install_click',{page:location.pathname});return}
 window.gtag('event','cta_click',{page:location.pathname,cta:'trial',transport_type:'beacon'});
-if(SEND_TO)window.gtag('event','conversion',{send_to:SEND_TO,page_path:location.pathname,transport_type:'beacon'});
+if(SEND_TO&&!/te_internal=1/.test(document.cookie))window.gtag('event','conversion',{send_to:SEND_TO,page_path:location.pathname,transport_type:'beacon'});
 });
 });
 }catch(e){}

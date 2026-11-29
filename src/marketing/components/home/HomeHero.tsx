@@ -14,7 +14,7 @@ const SHOPIFY_APP_URL = COMPANY_SHOPIFY_APP_URL;
  */
 export default function HomeHero() {
   return (
-    <section className="home-hero">
+    <section className="home-hero" data-section="home-hero">
       <div className="home-hero__inner">
         <div className="home-hero__board">
           <div className="home-hero__mesh-fill" aria-hidden>
@@ -55,11 +55,12 @@ export default function HomeHero() {
                 Flat INR plans start at ₹1,999/mo with a 14-day free trial.
               </p>
               <div className="home-hero__actions">
-                <PrimaryButton to="/signup">
+                <PrimaryButton to="/signup" trackId="home.hero.start_trial">
                   Start free trial
                 </PrimaryButton>
                 <a
                   className="home-hero__shopify-btn"
+                  data-cta-id="home.hero.shopify_app"
                   href={SHOPIFY_APP_URL}
                   target="_blank"
                   rel="noopener noreferrer"

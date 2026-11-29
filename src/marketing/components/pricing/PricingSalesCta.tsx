@@ -12,7 +12,7 @@ export default function PricingSalesCta() {
       highlight="We're here"
       subtitle="Tell us your order volume on WhatsApp, we'll recommend a plan and help you launch your first recovery flow."
       actions={
-        <a className="mkt-btn-primary" href={SALES_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+        <a className="mkt-btn-primary" href={SALES_WHATSAPP_URL} target="_blank" rel="noopener noreferrer" data-cta-id="pricing.sales_whatsapp">
           Talk to sales on WhatsApp
         </a>
       }

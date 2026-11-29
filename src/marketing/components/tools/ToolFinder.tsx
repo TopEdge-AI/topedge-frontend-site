@@ -16,6 +16,7 @@ import {
   type VendorResult,
 } from '../../data/toolFinder';
 import '../../styles/tools.css';
+import { track } from '../../lib/tracking';
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -310,6 +311,7 @@ function Results({
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(window.location.href);
+      track('copy_click', { item: 'tool_finder_result_link', format: 'url' });
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1800);
     } catch {
@@ -393,6 +395,7 @@ export default function ToolFinder() {
   const pick = (qId: string, oId: string) => {
     const q = QUESTIONS.find((x) => x.id === qId);
     if (!q) return;
+    track('tool_finder_step', { step: qId, answer: oId });
     const max = q.max ?? 1;
     if (max === 1) {
       setAnswers((a) => ({ ...a, [qId]: [oId] }));
@@ -413,6 +416,14 @@ export default function ToolFinder() {
   };
 
   const done = step === QUESTIONS.length && QUESTIONS.every((q) => answers[q.id]?.length);
+
+  // The finish, once per completed quiz (a shared result link counts too).
+  useEffect(() => {
+    if (!done) return;
+    const top = scoreAnswers(answers)[0] as { id?: string; name?: string } | undefined;
+    track('tool_finder_step', { step: 'finish', result: String(top?.id || top?.name || '').slice(0, 60) });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [done]);
 
   return (
     <div className={`mkt-finder${done ? ' is-done' : ''}`} id="finder">

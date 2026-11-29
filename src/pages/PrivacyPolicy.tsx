@@ -343,7 +343,33 @@ export default function PrivacyPolicy() {
         <>
           <p>
             We use essential cookies/local storage for authentication, security, and preferences.
-            Analytics or marketing cookies (if enabled on our sites) will be disclosed and, where required, consented.
+          </p>
+          <p>
+            On topedgeai.com we use the tools below. Visitors in the European Economic Area, the United Kingdom and
+            Switzerland are asked first: until you choose, and if you choose Reject, analytics run without cookies or
+            stored identifiers, with no session recording and no ad measurement. Everyone else can change their choice
+            at any time with <strong>Cookie settings</strong> in the footer of every page.
+          </p>
+          <ul>
+            <li>
+              <strong>Google Analytics 4</strong> (Google): Counts page views and button clicks. Cookies <code>_ga</code> and <code>_ga_*</code>, up to 14 months.
+            </li>
+            <li>
+              <strong>Google Ads</strong> (Google): Measures which ads lead to signups and builds remarketing lists. Cookies <code>_gcl_*</code> and Google&apos;s ad cookies, up to 90 days.
+            </li>
+            <li>
+              <strong>PostHog</strong> (PostHog Inc. (US)): Product analytics for this website: pages viewed, buttons clicked, how far you scrolled, page speed, errors, and <strong>session recordings</strong> (a replay of mouse movement, clicks and scrolling; text you type is masked). Cookie <code>ph_*_posthog</code> on topedgeai.com and its subdomains, up to 1 year. Sent through topedgeai.com/t.
+            </li>
+            <li>
+              <strong>Meta pixel</strong> (Meta): Only if we run Meta ads, and only after you allow it. Measures page views and signups from Meta ads. Cookie <code>_fbp</code>, 90 days.
+            </li>
+            <li>
+              <strong>Our own records</strong> (TopEdge AI): <code>te_attr</code> (ad click id and campaign tags), <code>te_ft</code> (the source of your first visit: channel, source, landing page and time), <code>te_ref</code> (partner referral): 90 days each, used only to measure which channels lead to signups. <code>te_consent</code> stores your cookie choice for 6 months. None contains your name or contact details.
+            </li>
+          </ul>
+          <p>
+            We use this information to see how people find the site and which pages and sections help them, so we can
+            improve it. We do not sell it. Visits by our own staff are marked and excluded.
           </p>
           <p>
             When you arrive from a Google ad or another campaign link, we store the click identifier (for example gclid)

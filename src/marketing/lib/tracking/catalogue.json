@@ -1,0 +1,115 @@
+{
+  "$comment": "The tracking catalogue: every event this site sends, and the properties each may carry. Single source for src/marketing/lib/tracking/*, the static-page tracker (scripts/lp/tracking.js, checked by scripts/check-tracking.mjs) and docs/tracking-plan.md (generated). Naming: lowercase snake_case, object then action. One event with properties, never one event per variant.",
+  "common": {
+    "page_path": "Path of the page the event happened on, no query string.",
+    "page_type": "home, pricing, feature, compare, blog_post, blog_index, docs, tool, template_library, landing_page, partners, legal, company, not_found, other.",
+    "page_slug": "Last path segment, or 'home'.",
+    "surface": "react (the SPA) or static (generated landing pages, /privacy, /terms).",
+    "viewport": "mobile (<640px), tablet (<1024px) or desktop.",
+    "ft_channel": "First-touch channel from te_ft: organic_search, ai_assistant, paid_search, paid_social, social, referral, partner, email, direct.",
+    "ft_source": "First-touch source host or utm_source.",
+    "ft_landing": "First-touch landing path.",
+    "lt_channel": "Last-touch channel (this visit).",
+    "lt_source": "Last-touch source (this visit).",
+    "is_internal": "true when the browser was marked with ?te_internal=1. Excluded from every report.",
+    "consent_state": "not_required, pending, granted or denied.",
+    "site_release": "Git short hash of the deployed build."
+  },
+  "events": {
+    "page_view": {
+      "when": "Each real page, once. Not for the /signup and /login redirect routes. Sent to PostHog as $pageview and to GA4 as page_view.",
+      "props": { "referrer_host": "string", "is_entry": "boolean", "is_404": "boolean" }
+    },
+    "section_view": {
+      "when": "A marked section is at least half visible (or fills half the screen) for 1 second, once per page view.",
+      "props": { "section_id": "string", "section_index": "number" }
+    },
+    "scroll_depth": {
+      "when": "First time past 25, 50, 75 and 100% of the page, once each per page view.",
+      "props": { "percent": "number" }
+    },
+    "cta_click": {
+      "when": "Any marked button or link, and any link the fallback classifier recognises.",
+      "props": { "cta_id": "string", "cta_label": "string", "section_id": "string", "destination": "string", "plan": "string", "cycle": "string", "href": "string" },
+      "ga": true
+    },
+    "signup_click": {
+      "when": "Kept for the existing funnel and the Google Ads conversion. Fired alongside cta_click when destination is signup.",
+      "props": { "link_text": "string", "plan": "string", "cycle": "string", "cta_id": "string", "section_id": "string" },
+      "ga": true
+    },
+    "app_store_click": {
+      "when": "Kept for the existing funnel. Fired alongside cta_click when destination is app_store.",
+      "props": { "link_text": "string", "cta_id": "string", "section_id": "string" },
+      "ga": true
+    },
+    "whatsapp_sales_click": {
+      "when": "Kept for the existing funnel. Fired alongside cta_click when the link opens a chat with OUR WhatsApp number only.",
+      "props": { "link_text": "string", "cta_id": "string", "section_id": "string" },
+      "ga": true
+    },
+    "nav_menu_open": {
+      "when": "Products menu or mobile menu opened.",
+      "props": { "menu": "string" }
+    },
+    "pricing_cycle_change": {
+      "when": "Monthly / yearly toggle on pricing.",
+      "props": { "cycle": "string", "section_id": "string" },
+      "ga": true
+    },
+    "faq_open": {
+      "when": "An FAQ or details block opened.",
+      "props": { "question": "string", "section_id": "string" }
+    },
+    "tab_change": {
+      "when": "Template, festival and other filter tabs.",
+      "props": { "tab_group": "string", "tab": "string" }
+    },
+    "calculator_use": {
+      "when": "First input on a calculator (step=start), and each result shown (step=result).",
+      "props": { "calculator": "string", "step": "string" },
+      "ga": true
+    },
+    "tool_finder_step": {
+      "when": "Each quiz step answered, and the finish.",
+      "props": { "step": "string", "answer": "string", "result": "string" },
+      "ga": true
+    },
+    "copy_click": {
+      "when": "A copy button.",
+      "props": { "item": "string", "format": "string" }
+    },
+    "download_click": {
+      "when": "A download button.",
+      "props": { "item": "string", "format": "string" }
+    },
+    "video_play": { "when": "A self-hosted video starts playing.", "props": { "video_id": "string" } },
+    "video_progress": { "when": "A video passes 25, 50, 75, 100%.", "props": { "video_id": "string", "percent": "number" } },
+    "video_unmute": { "when": "A video is unmuted.", "props": { "video_id": "string" } },
+    "video_fullscreen": { "when": "A video enters full screen.", "props": { "video_id": "string" } },
+    "docs_search": {
+      "when": "Docs search settles for 1 second.",
+      "props": { "query": "string", "results_count": "number" }
+    },
+    "toc_click": {
+      "when": "Blog or docs contents link.",
+      "props": { "target": "string" }
+    },
+    "convert_prompt_show": { "when": "The scroll/dwell prompt appears.", "props": { "trigger": "string" } },
+    "convert_prompt_dismiss": { "when": "The scroll/dwell prompt is closed.", "props": { "trigger": "string" } },
+    "announcement_click": { "when": "The top bar link.", "props": { "announcement_id": "string" } },
+    "announcement_dismiss": { "when": "The top bar is closed.", "props": { "announcement_id": "string" } },
+    "outbound_click": {
+      "when": "Any other external link.",
+      "props": { "host": "string", "cta_id": "string", "section_id": "string" }
+    },
+    "not_found": {
+      "when": "The 404 page rendered.",
+      "props": { "path": "string", "referrer_host": "string" }
+    },
+    "consent_choice": {
+      "when": "A visitor in a consent region chose Accept or Reject (sent cookieless, carries no id beyond the session).",
+      "props": { "choice": "string" }
+    }
+  }
+}

@@ -249,7 +249,7 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
           </div>
         </header>
 
-          <section className="mkt-pf__media" aria-label="Product preview">
+          <section className="mkt-pf__media" aria-label="Product preview" data-section="feature-preview">
             {heroClip ? (
               <div className="demo-video-glow demo-video-glow--still" data-glow={page.hero.glow ?? 'violet'}>
                 <div className="demo-video-glow__frame is-ready is-scene is-film">
@@ -316,6 +316,7 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
           <section
             className="mkt-pf__section mkt-pf__section--showcases fx-sec fx-sec--flush"
             aria-label={`${page.showcasesTitle} ${page.showcasesAccent}`.trim()}
+            data-section="feature-showcases"
           >
             <div className="mkt-pf__showcases">
               {page.showcases!.map((item, i) => (

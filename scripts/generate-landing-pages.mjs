@@ -26,6 +26,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadBillingCatalog, resolveViteEnv } from './load-billing-catalog.mjs';
+import { injectTracking, trackingLoaderJs, trackingSnippet } from './lib/tracking-snippet.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -963,7 +964,7 @@ ${cols ? `      <nav class="mkt-foot__cols" aria-label="Site">\n${cols}\n      <
     </div>
     <div class="mkt-foot__legal">
       <p>&copy; 2026 ${esc(LEGAL_NAME)}. Meta&rsquo;s WhatsApp fees are billed by Meta on your own account. TopEdge AI adds 0% markup.</p>
-      <div class="mkt-foot__legal-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></div>
+      <div class="mkt-foot__legal-links"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/privacy#cookies" data-cookie-settings>Cookie settings</a></div>
     </div>
   </div>
 </footer>`;
@@ -1690,24 +1691,21 @@ ${GA_OK ? `gtag('config','${gaId}');\n` : ''}${ADS_OK ? `gtag('config','${adsId}
 `
   : '';
 
-// PostHog, for the per-person journey GA4 cannot show: this visitor read the page,
-// opened pricing, clicked the trial button, signed up, connected Shopify. At a few
-// hundred ad clicks a month each one is worth looking at individually.
+// PostHog and the rest of the tracking layer (docs/tracking-plan.md): a few hundred
+// bytes of inline loader that pulls /te-track.js after `load` + idle. The tracker is
+// built from the React app's own tracking modules (scripts/build-static-tracker.mjs),
+// so these pages send the same events with the same properties, honour the same
+// consent choice and use the same PostHog options as every other page.
 //
-// `cross_subdomain_cookie` is the load-bearing option — it puts the id cookie on
-// `.topedgeai.com`, so the same person keeps one identity when the CTA sends them to
-// dash.topedgeai.com. Without it the journey stops dead at the click.
-//
-// Loaded after `load`, so nothing here is on the critical path; the inline cost is a
-// few hundred bytes against the page budget rather than PostHog's full snippet.
-const phKey = String(viteEnv.VITE_POSTHOG_KEY || '').trim();
-const phHost = String(viteEnv.VITE_POSTHOG_HOST || '').trim() || 'https://us.i.posthog.com';
-const posthog = phKey
-  ? `<script>
-addEventListener('load',function(){var go=function(){var s=document.createElement('script');s.async=true;s.src='${phHost}/static/array.js';s.onload=function(){try{posthog.init('${phKey}',{api_host:'${phHost}',cross_subdomain_cookie:true,autocapture:true,capture_pageview:true,person_profiles:'always',disable_surveys:true})}catch(e){}};document.head.appendChild(s)};if(window.requestIdleCallback){requestIdleCallback(go,{timeout:4000})}else{setTimeout(go,1500)}});
-</script>
-`
-  : '';
+// `cross_subdomain_cookie` (in posthog-config.json) is still the load-bearing
+// option: the id cookie lives on `.topedgeai.com`, so the same person keeps one
+// identity when the CTA sends them to dash.topedgeai.com.
+const trackingJs = trackingLoaderJs(viteEnv);
+
+// The static legal pages get the same loader, between markers, on every build.
+for (const legal of ['privacy.html', 'terms.html']) {
+  injectTracking(path.join(root, 'public', legal), trackingSnippet(viteEnv));
+}
 
 /**
  * The stylesheet ships inline, so every byte of it is page weight against the 60 KB
@@ -1885,15 +1883,15 @@ for (const page of PAGES) {
 ${headSeo(page)}
 <meta name="theme-color" content="#7C3AED">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
-<style>${purgeCss(css + variantCss, usedClasses([body, analytics, posthog], [behavior, attribution]))}</style>
+<style>${purgeCss(css + variantCss, usedClasses([body, analytics], [behavior, attribution]))}</style>
 </head>
 <body>
 ${body}
-${analytics}${posthog}<script>
+${analytics}<script>
 ${behavior}
 </script>
 <script>
-${attribution.replaceAll('{{SLUG}}', page.attr).replaceAll('{{ADS_SEND_TO}}', ADS_SEND_TO).replaceAll('{{SIGNUP_URL}}', DASH_SIGNUP).replaceAll('{{PARTNERS_API}}', PARTNERS_API)}
+${attribution.replaceAll('{{SLUG}}', page.attr).replaceAll('{{ADS_SEND_TO}}', ADS_SEND_TO).replaceAll('{{SIGNUP_URL}}', DASH_SIGNUP).replaceAll('{{PARTNERS_API}}', PARTNERS_API)}${trackingJs ? `\n${trackingJs}` : ''}
 </script>
 </body>
 </html>

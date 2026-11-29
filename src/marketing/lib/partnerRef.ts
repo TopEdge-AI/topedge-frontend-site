@@ -17,6 +17,8 @@
  * The same rules run on the static landing pages in scripts/lp/attribution.js.
  */
 
+import { canPersist } from './tracking/consent';
+
 const KEY = 'te_ref';
 const MAX_AGE_S = 60 * 60 * 24 * 90;
 const CODE_RE = /^[a-z0-9-]{3,24}$/;
@@ -29,6 +31,12 @@ const PARTNERS_API = String(
 ).replace(/\/+$/, '');
 
 let beaconSent = false;
+/**
+ * In a consent region before Accept the referral is held here, not stored: it still
+ * reaches signup in the link (partnerRefQuery), and Accept writes it. A visitor who
+ * rejects and comes back another day is not credited (design section 6).
+ */
+let held: PartnerRef | null = null;
 
 /** Same sanitising as attribution.ts (no markup characters, 200 chars), then lowercase. */
 function clean(v: unknown): string {
@@ -64,6 +72,7 @@ function valid(raw: string | null | undefined): PartnerRef | null {
 
 /** The stored partner referral, or null when absent, malformed or older than 90 days. */
 export function readPartnerRef(): PartnerRef | null {
+  if (held) return held;
   try {
     let raw: string | null = null;
     try {
@@ -91,19 +100,8 @@ export function capturePartnerRef(): void {
       ts: new Date().toISOString(),
       lp: window.location.pathname.slice(0, 200),
     };
-    const json = JSON.stringify(ref);
-    try {
-      window.localStorage.setItem(KEY, json);
-    } catch {
-      /* storage blocked */
-    }
-    const host = window.location.hostname;
-    const onSite = host === 'topedgeai.com' || host.endsWith('.topedgeai.com');
-    const secure = window.location.protocol === 'https:';
-    document.cookie =
-      `${KEY}=${encodeURIComponent(json)}; Path=/; Max-Age=${MAX_AGE_S}; SameSite=Lax` +
-      (onSite ? '; Domain=.topedgeai.com' : '') +
-      (secure ? '; Secure' : '');
+    if (canPersist()) writeRef(ref);
+    else held = ref;
     if (!beaconSent && typeof navigator.sendBeacon === 'function') {
       beaconSent = true;
       navigator.sendBeacon(
@@ -113,6 +111,33 @@ export function capturePartnerRef(): void {
     }
   } catch {
     /* referral capture must never break the page */
+  }
+}
+
+function writeRef(ref: PartnerRef): void {
+  const json = JSON.stringify(ref);
+  try {
+    window.localStorage.setItem(KEY, json);
+  } catch {
+    /* storage blocked */
+  }
+  const host = window.location.hostname;
+  const onSite = host === 'topedgeai.com' || host.endsWith('.topedgeai.com');
+  const secure = window.location.protocol === 'https:';
+  document.cookie =
+    `${KEY}=${encodeURIComponent(json)}; Path=/; Max-Age=${MAX_AGE_S}; SameSite=Lax` +
+    (onSite ? '; Domain=.topedgeai.com' : '') +
+    (secure ? '; Secure' : '');
+}
+
+/** After Accept: write what was held in memory. */
+export function persistHeldPartnerRef(): void {
+  if (!held || !canPersist()) return;
+  try {
+    writeRef(held);
+    held = null;
+  } catch {
+    /* ignore */
   }
 }
 

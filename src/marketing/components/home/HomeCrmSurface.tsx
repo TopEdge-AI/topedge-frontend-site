@@ -38,7 +38,7 @@ export default function HomeCrmSurface() {
   const { orders, profiles, stock } = CRM_BENTO;
 
   return (
-    <section className="home-crm" aria-labelledby="home-crm-title">
+    <section className="home-crm" aria-labelledby="home-crm-title" data-section="home-crm">
       <div className="home-crm__inner">
         <header className="home-crm__header">
           <h2 id="home-crm-title" className="home-crm__title">

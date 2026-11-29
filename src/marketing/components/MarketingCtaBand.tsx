@@ -55,7 +55,7 @@ export default function MarketingCtaBand({
   const arrow = <ArrowRight size={16} aria-hidden />;
 
   return (
-    <section className={variant === 'inline' ? 'mkt-cta mkt-cta--inline' : 'mkt-cta'} aria-label={label}>
+    <section className={variant === 'inline' ? 'mkt-cta mkt-cta--inline' : 'mkt-cta'} aria-label={label} data-section="cta-band">
       <div className="mkt-cta__card">
         <div className="mkt-cta__inner">
           {eyebrow ? <p className="mkt-cta__eyebrow">{eyebrow}</p> : null}
@@ -67,21 +67,21 @@ export default function MarketingCtaBand({
             {actions ?? (
               <>
                 {primaryHref ? (
-                  <PrimaryButton href={primaryHref} className="mkt-cta__primary">
+                  <PrimaryButton href={primaryHref} className="mkt-cta__primary" trackId="cta_band.primary">
                     {primaryLabel} {arrow}
                   </PrimaryButton>
                 ) : (
-                  <PrimaryButton to={primaryTo} className="mkt-cta__primary">
+                  <PrimaryButton to={primaryTo} className="mkt-cta__primary" trackId="cta_band.primary">
                     {primaryLabel} {arrow}
                   </PrimaryButton>
                 )}
                 {secondaryLabel && (secondaryHref || secondaryTo) ? (
                   secondaryHref ? (
-                    <GhostButton href={secondaryHref} className="mkt-cta__secondary">
+                    <GhostButton href={secondaryHref} className="mkt-cta__secondary" trackId="cta_band.secondary">
                       {secondaryLabel}
                     </GhostButton>
                   ) : (
-                    <GhostButton to={secondaryTo!} className="mkt-cta__secondary">
+                    <GhostButton to={secondaryTo!} className="mkt-cta__secondary" trackId="cta_band.secondary">
                       {secondaryLabel}
                     </GhostButton>
                   )

@@ -106,7 +106,7 @@ function TrialCard({ delay = 0, compact = false }: { delay?: number; compact?: b
       </div>
       <p className="mkt-plan__blurb">{planBlurb('trial')}</p>
       {!compact ? (
-        <Link className="mkt-plan__cta mkt-plan__cta--ghost" to={signupTo}>
+        <Link className="mkt-plan__cta mkt-plan__cta--ghost" to={signupTo} data-cta-id="pricing.plan.trial" data-plan="trial">
           Start free trial
         </Link>
       ) : null}
@@ -199,6 +199,8 @@ function PlanCard({
         <Link
           className={`mkt-plan__cta${emphasized ? ' mkt-plan__cta--solid' : ' mkt-plan__cta--ghost'}`}
           to={signupTo}
+          data-cta-id={`pricing.plan.${slug}`}
+          data-plan={slug}
         >
           {`Choose ${plan.displayName}`}
         </Link>

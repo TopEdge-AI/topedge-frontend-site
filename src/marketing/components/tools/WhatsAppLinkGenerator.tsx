@@ -3,6 +3,7 @@ import qrcode from 'qrcode-generator';
 import { Check, Copy, Download, ExternalLink } from 'lucide-react';
 import { highlightTitle } from '../../lib/highlight';
 import '../../styles/tools.css';
+import { track } from '../../lib/tracking';
 
 const COUNTRIES = [
   { code: '91', label: 'India +91', digits: 10 },
@@ -25,6 +26,7 @@ function useCopy() {
   const copy = async (key: string, text: string) => {
     try {
       await navigator.clipboard.writeText(text);
+      track('copy_click', { item: key.slice(0, 60), format: 'text' });
       setCopied(key);
       window.setTimeout(() => setCopied(null), 1800);
     } catch {
@@ -35,6 +37,7 @@ function useCopy() {
 }
 
 function download(name: string, blob: Blob) {
+  track('download_click', { item: name.slice(0, 60), format: (name.split('.').pop() || '').slice(0, 10) });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { BillingCycle } from '../../lib/billingCatalog';
+import { sectionOf, track } from '../../lib/tracking';
 
 const CYCLES: { id: BillingCycle; label: string; save?: boolean }[] = [
   { id: 'monthly', label: 'Monthly' },
@@ -59,7 +60,7 @@ export default function CycleToggle({
 
   return (
     <div className="mkt-cycle-wrap">
-      <div className="mkt-cycle" role="tablist" aria-label="Billing cycle" ref={wrapRef}>
+      <div className="mkt-cycle" role="tablist" aria-label="Billing cycle" ref={wrapRef} data-tabs-skip>
         <span
           className="mkt-cycle__pill"
           aria-hidden
@@ -81,7 +82,10 @@ export default function CycleToggle({
               btnRefs.current[c.id] = el;
             }}
             className={`mkt-cycle__btn${value === c.id ? ' is-on' : ''}`}
-            onClick={() => onChange(c.id)}
+            onClick={(e) => {
+              if (value !== c.id) track('pricing_cycle_change', { cycle: c.id, section_id: sectionOf(e.currentTarget) });
+              onChange(c.id);
+            }}
           >
             {c.label}
             {c.save ? <span className="mkt-cycle__chip">Save</span> : null}

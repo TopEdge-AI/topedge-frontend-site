@@ -24,6 +24,7 @@ import { cn } from '@/lib/utils';
 import { useLenis } from 'lenis/react';
 import BrandMark from './BrandMark';
 import MarketingAnnouncement from './MarketingAnnouncement';
+import { track } from '../lib/tracking';
 import '../styles/nav-mega.css';
 
 type NavLink = {
@@ -114,6 +115,17 @@ export default function MarketingNavbar() {
   const location = useLocation();
   const lenis = useLenis();
   const reduceMotion = useReducedMotion();
+
+  // nav_menu_open (lib/tracking): once per opening, not per re-render.
+  useEffect(() => {
+    if (productOpen) track('nav_menu_open', { menu: 'products' });
+  }, [productOpen]);
+  useEffect(() => {
+    if (open) track('nav_menu_open', { menu: 'mobile' });
+  }, [open]);
+  useEffect(() => {
+    if (mobileProductOpen) track('nav_menu_open', { menu: 'mobile_products' });
+  }, [mobileProductOpen]);
 
   useEffect(() => {
     setOpen(false);
@@ -369,7 +381,7 @@ export default function MarketingNavbar() {
               <Link to="/login" className="mkt-nav__link">
                 Log in
               </Link>
-              <Link to="/signup" className="mkt-btn-primary mkt-nav__cta">
+              <Link to="/signup" className="mkt-btn-primary mkt-nav__cta" data-cta-id="nav.start_free">
                 Start free
               </Link>
             </div>
@@ -517,6 +529,7 @@ export default function MarketingNavbar() {
                   <Link
                     to="/signup"
                     className="mkt-btn-primary mkt-nav__mobile-signup"
+                    data-cta-id="nav.mobile.start_free"
                     onClick={() => setOpen(false)}
                   >
                     Start free

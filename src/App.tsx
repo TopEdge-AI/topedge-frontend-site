@@ -17,8 +17,8 @@ import MarketingSmoothScroll, {
   SmoothScrollToTop,
 } from './marketing/components/effects/MarketingSmoothScroll';
 import MarketingPageLoader from './marketing/components/MarketingPageLoader';
-import MetaPixel from './components/MetaPixel';
 import Analytics from './marketing/components/Analytics';
+import ConsentBanner from './marketing/components/ConsentBanner';
 import Home from './pages/Home';
 import {
   getPrerenderSnapshot,
@@ -222,8 +222,8 @@ const App: React.FC = () => {
           <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
               <MarketingSmoothScroll>
                 <SmoothScrollToTop />
-                <MetaPixel />
                 <Analytics />
+                <ConsentBanner />
                 <Layout>
                   <React.Suspense fallback={<MarketingPageLoader />}>
                     <RouteOutlet />

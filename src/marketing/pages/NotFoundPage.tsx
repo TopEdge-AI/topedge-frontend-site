@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { isStaticLandingPath } from '../routes';
+import { markNotFound, track } from '../lib/tracking';
+import { hostOf, isOwnHost } from '../lib/tracking/classify';
 import MarketingPage from '../components/MarketingPage';
 import MarketingSEO from '../components/MarketingSEO';
 import '../styles/not-found.css';
@@ -11,6 +13,15 @@ export default function NotFoundPage() {
   // A client-side link to a static landing page has no React route and lands
   // here. Load the real page from the server. If that reload lands here again
   // within 10 seconds (the static file is missing), stop, so it never loops.
+  // A 404 is a page type of its own in the reports, plus a not_found event that
+  // says where the broken link came from.
+  useEffect(() => {
+    if (isStaticLandingPath(pathname)) return;
+    markNotFound();
+    const ref = hostOf(document.referrer);
+    track('not_found', { path: pathname.slice(0, 200), referrer_host: ref && !isOwnHost(ref) ? ref : ref ? 'internal' : '' });
+  }, [pathname]);
+
   useEffect(() => {
     if (!isStaticLandingPath(pathname)) return;
     const key = `te-static-reload:${pathname}`;

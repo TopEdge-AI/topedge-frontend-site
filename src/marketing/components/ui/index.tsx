@@ -14,30 +14,34 @@ export function PrimaryButton({
   children,
   className,
   onClick,
+  trackId,
 }: {
   to?: string;
   href?: string;
   children: ReactNode;
   className?: string;
   onClick?: () => void;
+  /** Tracking id (lib/tracking), rendered as data-cta-id. Optional: links are classified without it. */
+  trackId?: string;
 }) {
   const cls = cn('mkt-btn-primary', className);
+  const t = trackId ? { 'data-cta-id': trackId } : {};
   if (href) {
     return (
-      <a href={href} className={cls} target="_blank" rel="noopener noreferrer">
+      <a href={href} className={cls} target="_blank" rel="noopener noreferrer" {...t}>
         {children}
       </a>
     );
   }
   if (to) {
     return (
-      <Link to={to} className={cls}>
+      <Link to={to} className={cls} {...t}>
         {children}
       </Link>
     );
   }
   return (
-    <button type="button" className={cls} onClick={onClick}>
+    <button type="button" className={cls} onClick={onClick} {...t}>
       {children}
     </button>
   );
@@ -48,22 +52,26 @@ export function GhostButton({
   href,
   children,
   className,
+  trackId,
 }: {
   to?: string;
   href?: string;
   children: ReactNode;
   className?: string;
+  /** Tracking id (lib/tracking), rendered as data-cta-id. */
+  trackId?: string;
 }) {
   const cls = cn('mkt-btn-ghost', className);
+  const t = trackId ? { 'data-cta-id': trackId } : {};
   if (href) {
     return (
-      <a href={href} className={cls}>
+      <a href={href} className={cls} {...t}>
         {children}
       </a>
     );
   }
   return (
-    <Link to={to ?? '#'} className={cls}>
+    <Link to={to ?? '#'} className={cls} {...t}>
       {children}
     </Link>
   );
@@ -85,16 +93,20 @@ export function Section({
   subtle,
   wash,
   id,
+  section,
 }: {
   children: ReactNode;
   className?: string;
   subtle?: boolean;
   wash?: 'soft' | 'deep' | true;
   id?: string;
+  /** Tracking name for the section (lib/tracking). Defaults to `id`. */
+  section?: string;
 }) {
   return (
     <section
       id={id}
+      data-section={section || id || undefined}
       className={cn(
         // Was py-20/py-28. At 112px a side, four sections of short copy filled
         // three screens with mostly air; the reference sites run about 80.

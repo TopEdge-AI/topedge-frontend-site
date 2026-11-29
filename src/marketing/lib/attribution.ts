@@ -6,7 +6,14 @@
  * value = JSON of the keys below plus `lp` (landing page) and `ts` (ISO time).
  * No personal data is stored. The dashboard signup reads the same cookie / the
  * query parameters forwarded by SignupRedirect.
+ *
+ * Consent: in a consent region before Accept (tracking/consent.ts), nothing is
+ * written. The values are held in memory for this page session and still reach
+ * signup in the link's query string; Accept writes them (persistHeldAttribution).
  */
+import { canPersist } from './tracking/consent';
+
+let held: Attribution | null = null;
 
 export const ATTRIBUTION_KEYS = [
   'gclid',
@@ -62,6 +69,7 @@ function readCookie(): string | null {
 /** Stored attribution (localStorage first, then the shared cookie). */
 export function readAttribution(): Attribution {
   if (typeof window === 'undefined') return {};
+  if (held) return held;
   let raw: string | null = null;
   try {
     raw = window.localStorage.getItem(STORAGE_KEY);
@@ -87,6 +95,18 @@ export function captureAttribution(): void {
     if (!Object.keys(found).length) return;
     found.lp = clean(params.get('lp')) || window.location.pathname;
     found.ts = new Date().toISOString();
+    if (!canPersist()) {
+      held = found;
+      return;
+    }
+    write(found);
+  } catch {
+    /* attribution must never break the page */
+  }
+}
+
+function write(found: Attribution): void {
+  try {
     const json = JSON.stringify(found);
     try {
       window.localStorage.setItem(STORAGE_KEY, json);
@@ -97,6 +117,13 @@ export function captureAttribution(): void {
   } catch {
     /* attribution must never break the page */
   }
+}
+
+/** After Accept: write what was held in memory. */
+export function persistHeldAttribution(): void {
+  if (!held || !canPersist()) return;
+  write(held);
+  held = null;
 }
 
 /** Query parameters to forward to the dashboard signup (no timestamp). */

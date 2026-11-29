@@ -1,0 +1,22 @@
+{
+  "defaults": "2025-05-24",
+  "ui_host": "https://us.posthog.com",
+  "proxy_path": "/t",
+  "direct_host": "https://us.i.posthog.com",
+  "options": {
+    "cross_subdomain_cookie": true,
+    "autocapture": true,
+    "capture_pageleave": true,
+    "capture_dead_clicks": true,
+    "capture_exceptions": true,
+    "capture_performance": {
+      "web_vitals": true
+    },
+    "person_profiles": "always",
+    "disable_surveys": true,
+    "mask_all_text": false,
+    "session_recording": {
+      "maskAllInputs": true
+    }
+  }
+}

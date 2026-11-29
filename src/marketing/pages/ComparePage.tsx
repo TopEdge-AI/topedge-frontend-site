@@ -268,7 +268,7 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
         {refresh ? <CompareRefreshed refresh={refresh} name={data.name} logo={data.logo} logoAlt={data.logoAlt} part="top" /> : null}
 
         {lean && data.answerFirst ? (
-          <section className="mkt-cmp__block mkt-cmp__block--answer fx-sec fx-sec--tight" aria-label="Quick verdict">
+          <section className="mkt-cmp__block mkt-cmp__block--answer fx-sec fx-sec--tight" aria-label="Quick verdict" data-section="compare-verdict">
             <details className="mkt-cmp__verdict" open>
               <summary>Quick verdict</summary>
               <p>{data.answerFirst}</p>
@@ -277,7 +277,7 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
         ) : null}
 
         {!lean && data.whoForTopEdge && data.whoForCompetitor ? (
-          <section className="mkt-cmp__block fx-sec" aria-label="Who it's for">
+          <section className="mkt-cmp__block fx-sec" aria-label="Who it's for" data-section="compare-fit">
             <div className="mkt-cmp__pick">
               <article className="mkt-cmp__pick-col is-te">
                 <div className="mkt-cmp__pick-top">
@@ -563,6 +563,7 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
         <section
           className="mkt-cmp__block mkt-cmp__block--related fx-sec fx-sec--flush"
           aria-labelledby={refresh || !faqCount ? 'cmp-faq' : undefined}
+          data-section="compare-related"
         >
           {refresh ? (
             <h2 id="cmp-faq" className="sr-only">
@@ -597,7 +598,7 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
           </nav>
         </section>
 
-        <section className="mkt-cmp__block mkt-cmp__block--reviews fx-sec" aria-label="Reviews">
+        <section className="mkt-cmp__block mkt-cmp__block--reviews fx-sec" aria-label="Reviews" data-section="compare-reviews">
           <ReviewPlatforms />
         </section>
 

@@ -3,13 +3,22 @@
   var SIGNUP_URL='{{SIGNUP_URL}}';
   var KEYS=['gclid','gbraid','wbraid','fbclid','utm_source','utm_medium','utm_campaign','utm_term','utm_content','ref'];
   var d={},n=0,s=null;
+  // Consent (src/marketing/lib/tracking/consent.ts): in the EEA, UK and Switzerland
+  // nothing is written until Accept. The values still ride on the signup link below.
+  // Time zone decides the region, as on every other page; te_consent is the choice.
+  // A stored choice also updates Google's consent state; the gtag commands queued in
+  // <head> are processed with it, inside the EEA default's wait_for_update window.
+  var kp=1;
+  try{var cv=(document.cookie.match(/te_consent=([a-z]+)/)||[])[1];kp=cv!='denied'&&(cv=='granted'||!/^Europe\/|^Atlantic\/(Azores|Madeira|Canary|Reykjavik|Fa)|^Africa\/Ceuta/.test(Intl.DateTimeFormat().resolvedOptions().timeZone));if(cv&&window.gtag){cv=cv=='granted'?cv:'denied';gtag('consent','update',{ad_storage:cv,ad_user_data:cv,ad_personalization:cv,analytics_storage:cv})}}catch(e){}
   try{
     var p=new URLSearchParams(location.search);
     KEYS.forEach(function(k){var v=p.get(k);if(v){d[k]=v.slice(0,200);n++;}});
     if(n){
       d.lp=SLUG;d.ts=new Date().toISOString();s=JSON.stringify(d);
+      if(kp){
       try{localStorage.setItem('te_attr',s);}catch(e){}
       document.cookie='te_attr='+encodeURIComponent(s)+'; max-age=7776000; path=/; domain=.topedgeai.com; SameSite=Lax';
+      }
     }else{
       try{s=localStorage.getItem('te_attr');}catch(e){}
     }
@@ -26,8 +35,8 @@
         if(!/^[a-z0-9-]{1,32}$/.test(vs))vs='';
         r={c:vc,l:vs,ts:new Date().toISOString(),lp:location.pathname.slice(0,200)};
         var rj=JSON.stringify(r),h=location.hostname;
-        try{localStorage.setItem('te_ref',rj);}catch(e){}
-        document.cookie='te_ref='+encodeURIComponent(rj)+'; Path=/; Max-Age=7776000; SameSite=Lax'+(h==='topedgeai.com'||/\.topedgeai\.com$/.test(h)?'; Domain=.topedgeai.com':'')+(location.protocol==='https:'?'; Secure':'');
+        if(kp){try{localStorage.setItem('te_ref',rj);}catch(e){}
+        document.cookie='te_ref='+encodeURIComponent(rj)+'; Path=/; Max-Age=7776000; SameSite=Lax'+(h==='topedgeai.com'||/\.topedgeai\.com$/.test(h)?'; Domain=.topedgeai.com':'')+(location.protocol==='https:'?'; Secure':'');}
         if(navigator.sendBeacon)navigator.sendBeacon('{{PARTNERS_API}}/v1/public/click',new Blob([JSON.stringify({code:vc,slug:vs})],{type:'text/plain'}));
       }else{
         var rs=null;try{rs=localStorage.getItem('te_ref');}catch(e){}
@@ -90,7 +99,8 @@
         // hears about it. That is exactly what happened between 18 and 21 Oct:
         // seven recorded CTA clicks, zero conversions reported.
         window.gtag('event','cta_click',{page:location.pathname,cta:'trial',transport_type:'beacon'});
-        if(SEND_TO)window.gtag('event','conversion',{send_to:SEND_TO,page_path:location.pathname,transport_type:'beacon'});
+        // Our own staff (?te_internal=1) never send an Ads conversion.
+        if(SEND_TO&&!/te_internal=1/.test(document.cookie))window.gtag('event','conversion',{send_to:SEND_TO,page_path:location.pathname,transport_type:'beacon'});
       });
     });
   }catch(e){}

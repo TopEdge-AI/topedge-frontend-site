@@ -112,6 +112,13 @@ function slashStripBlock() {
 
 function buildGeneratedBlock() {
   return `${BEGIN}
+# PostHog through our own domain (docs/tracking-plan.md, design 5.6). Ad blockers
+# drop requests to *.posthog.com; a first-party path keeps those visits counted.
+# The path name is neutral on purpose. Must stay above the 404 catch-all.
+/t/static/*  https://us-assets.i.posthog.com/static/:splat  200!
+/t/array/*  https://us-assets.i.posthog.com/array/:splat  200!
+/t/*  https://us.i.posthog.com/:splat  200!
+
 # Client-only SPA shells (must stay above the 404 catch-all)
 # login/signup: noindex shells from build-static.js (never the homepage prerender)
 # /docs is not here: every doc page is prerendered (scripts/marketing-urls.mjs).

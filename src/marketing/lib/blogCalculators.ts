@@ -22,6 +22,7 @@
  * Rates are Meta's published India card, read 2026-10-21 (src/data/sources.ts).
  * Changing one here does not change the posts' prose, so move both together.
  */
+import { track } from './tracking/track';
 
 /** Meta India rate card, ex GST, per delivered message. */
 export const META_INDIA = {
@@ -571,6 +572,30 @@ function render(host: HTMLElement, calc: Calculator): () => void {
  * function; unknown or already-bound placeholders are left alone, so the
  * static fallback survives a typo in the post rather than disappearing.
  */
+/**
+ * calculator_use (lib/tracking): `start` on the first input, `result` once the
+ * visitor stops changing numbers for 1.5 s (one per settled result, not per key).
+ */
+function trackCalculator(host: HTMLElement, name: string): () => void {
+  let started = false;
+  let timer = 0;
+  const onInput = () => {
+    if (!started) {
+      started = true;
+      track('calculator_use', { calculator: name, step: 'start' });
+    }
+    window.clearTimeout(timer);
+    timer = window.setTimeout(() => track('calculator_use', { calculator: name, step: 'result' }), 1500);
+  };
+  host.addEventListener('input', onInput, { passive: true });
+  host.addEventListener('change', onInput, { passive: true });
+  return () => {
+    window.clearTimeout(timer);
+    host.removeEventListener('input', onInput);
+    host.removeEventListener('change', onInput);
+  };
+}
+
 export function bindCalculators(root: HTMLElement): () => void {
   const hosts = [...root.querySelectorAll<HTMLElement>('[data-calc]')];
   const teardowns: (() => void)[] = [];
@@ -580,6 +605,7 @@ export function bindCalculators(root: HTMLElement): () => void {
     if (!calc || host.dataset.calcBound === 'true') continue;
     host.dataset.calcBound = 'true';
     teardowns.push(render(host, calc));
+    teardowns.push(trackCalculator(host, host.dataset.calc ?? ''));
   }
 
   return () => {

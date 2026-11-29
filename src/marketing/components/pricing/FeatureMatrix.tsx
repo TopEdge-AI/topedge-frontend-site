@@ -102,7 +102,7 @@ export default function FeatureMatrix({
         };
 
   return (
-    <section className="mkt-compare fx-sec" aria-labelledby="mkt-compare-title">
+    <section className="mkt-compare fx-sec" aria-labelledby="mkt-compare-title" data-section="pricing-matrix">
       <motion.div {...rise(0)}>
         <PricingSectionHead
           id="mkt-compare-title"

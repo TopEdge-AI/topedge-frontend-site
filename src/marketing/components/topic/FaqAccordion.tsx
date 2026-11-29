@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { cn } from '@/lib/utils';
+import { sectionOf, track } from '../../lib/tracking';
 import '../../styles/faq.css';
 
 /**
@@ -51,7 +52,10 @@ export default function FaqAccordion({
                 aria-expanded={isOpen}
                 aria-controls={`mkt-faq-panel-${index}`}
                 id={`mkt-faq-trigger-${index}`}
-                onClick={() => setOpen(isOpen ? null : index)}
+                onClick={(e) => {
+                  if (!isOpen) track('faq_open', { question: String(item.question).slice(0, 120), section_id: sectionOf(e.currentTarget) });
+                  setOpen(isOpen ? null : index);
+                }}
               >
                 <span className="mkt-faq__q">{item.question}</span>
                 <span className="mkt-faq__chev-wrap" aria-hidden>

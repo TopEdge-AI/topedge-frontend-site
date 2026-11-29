@@ -9,10 +9,12 @@
  *                                 dashboard's account-created label — see below)
  *
  * - gtag.js loads after the window `load` event (never on the critical path).
- * - Page views are sent manually on every SPA route change.
- * - Clicks on signup, App Store and WhatsApp sales links become events
- *   (signup and App Store clicks go to PostHog too, see initClickTracking).
+ * - Page views are sent manually on every SPA route change (tracking/index.ts).
+ * - Named events come from the tracking layer (tracking/track.ts), which sends the
+ *   catalogue events marked `ga` here and every event to PostHog.
  * - Skipped during prerender so crawlers' HTML is unchanged.
+ * - Our own visits (`?te_internal=1`) carry traffic_type=internal for GA4's
+ *   internal-traffic filter and never send a Google Ads conversion.
  *
  * CONSENT
  * The ad signals used to be denied unconditionally. That silently broke the two
@@ -39,7 +41,7 @@ declare global {
   }
 }
 
-import { phCaptureBeforeUnload } from './posthog';
+import { getConsentState, isInternal, onConsentChange } from './tracking/consent';
 import { afterLoadIdle } from './afterLoadIdle';
 
 const env = (k: string): string => String(import.meta.env[k] ?? '').trim();
@@ -131,7 +133,7 @@ export function trackAdsConversion(
   label: string,
   params: Record<string, unknown> = {},
 ): void {
-  if (!live() || !ADS_ID || !label) return;
+  if (!live() || !ADS_ID || !label || isInternal()) return;
   ensureGtag();
   // Every caller of this fires on a click that then navigates away, so the
   // request has to outlive the page. Without a beacon gtag's ping is cancelled
@@ -144,8 +146,8 @@ export function trackAdsConversion(
 }
 
 /**
- * Grant or revoke consent after the page has loaded, for a consent tool to call.
- * Only meaningful in the regions denied by default above.
+ * Grant or revoke consent after the page has loaded. Called by the consent banner
+ * (tracking/consent.ts) through the listener bound in initAnalytics.
  */
 export function updateConsent(granted: boolean): void {
   if (!live()) return;
@@ -157,40 +159,6 @@ export function updateConsent(granted: boolean): void {
     ad_personalization: v,
     analytics_storage: v,
   });
-}
-
-function onClick(e: MouseEvent): void {
-  const a = (e.target as Element | null)?.closest?.('a');
-  if (!a) return;
-  const href = a.getAttribute('href') || '';
-  const label = (a.textContent || '').trim().slice(0, 60);
-  const page = window.location.pathname;
-  if (/^(\/signup|https:\/\/dash\.topedgeai\.com\/signup)/.test(href)) {
-    const plan = new URLSearchParams(href.split('?')[1] || '').get('plan') || undefined;
-    trackEvent('signup_click', { link_text: label, page_path: page, plan });
-    // Same name in PostHog, so one funnel can start from it: organic landing page,
-    // then signup click, then signup_complete on dash.topedgeai.com.
-    phCaptureBeforeUnload('signup_click', { link_text: label, page_path: page, plan });
-    // Secondary conversion: reached signup. The account may not get created.
-    trackAdsConversion(ADS_LP_CTA_LABEL, { page_path: page, plan });
-  } else if (/^https:\/\/apps\.shopify\.com\/topedge-ai/.test(href)) {
-    trackEvent('app_store_click', { link_text: label, page_path: page });
-    phCaptureBeforeUnload('app_store_click', { link_text: label, page_path: page });
-  } else if (/^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href)) {
-    trackEvent('whatsapp_sales_click', { link_text: label, page_path: page });
-  }
-}
-
-let clicksBound = false;
-
-/**
- * Named click events for GA4 and PostHog. Bound on its own rather than inside
- * initAnalytics, so PostHog still gets signup clicks if the GA id is ever unset.
- */
-export function initClickTracking(): void {
-  if (clicksBound || typeof window === 'undefined' || window.__TOPEDGE_PRERENDER__) return;
-  clicksBound = true;
-  document.addEventListener('click', onClick, { capture: true });
 }
 
 export function initAnalytics(): void {
@@ -212,8 +180,27 @@ export function initAnalytics(): void {
     ad_personalization: 'granted',
     analytics_storage: 'granted',
   });
+  // A choice already made on our own banner (te_consent) overrides the defaults.
+  const state = getConsentState();
+  if (state === 'granted' || state === 'denied') {
+    const v = state === 'granted' ? 'granted' : 'denied';
+    window.gtag!('consent', 'update', {
+      ad_storage: v,
+      ad_user_data: v,
+      ad_personalization: v,
+      analytics_storage: v,
+    });
+  }
+  onConsentChange((s) => {
+    if (s === 'granted' || s === 'denied') updateConsent(s === 'granted');
+  });
   window.gtag!('js', new Date());
-  if (GA_ID) window.gtag!('config', GA_ID, { send_page_view: false });
+  if (GA_ID) {
+    window.gtag!('config', GA_ID, {
+      send_page_view: false,
+      ...(isInternal() ? { traffic_type: 'internal' } : {}),
+    });
+  }
   // Builds the remarketing audience. Without this config there is no list to retarget.
   if (ADS_ID) window.gtag!('config', ADS_ID);
   // Calls above are queued in dataLayer; the library itself loads when idle.

@@ -110,7 +110,7 @@ export default function IncludedFeatures({ items }: { items: string[] }) {
   if (!groups.length) return null;
 
   return (
-    <section className="mkt-included fx-sec" aria-label="Included on every plan">
+    <section className="mkt-included fx-sec" aria-label="Included on every plan" data-section="pricing-included">
       <PricingSectionHead
         className="mkt-included__head"
         title="Included"

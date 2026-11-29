@@ -5,6 +5,7 @@ import MarketingCtaBand from '../MarketingCtaBand';
 import { DASH_SIGNUP } from '../../routes';
 import { TRUSTPILOT, TRUSTPILOT_QUOTES } from '../../data/socialProof';
 import '../../styles/blog-endcta.css';
+import { track } from '../../lib/tracking';
 
 const TP_GREEN = '#00b67a';
 const TP_GREY = '#dcdce6';
@@ -121,6 +122,7 @@ export default function BlogEndCta({
   async function copyLink() {
     try {
       await navigator.clipboard.writeText(url);
+      track('copy_click', { item: 'blog_link', format: 'url' });
       setCopied(true);
       window.setTimeout(() => setCopied(false), 2000);
     } catch {

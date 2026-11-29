@@ -3,6 +3,7 @@ import {
   stageSendWindow,
   type FestivalTemplateItem,
 } from '../data/festivalTemplates';
+import { track } from './tracking/track';
 
 /**
  * Copying and downloading templates.
@@ -82,6 +83,7 @@ export function templatesToCsv(items: FestivalTemplateItem[]): string {
 
 /** Hands the browser a file. Revokes the object URL so the blob can be freed. */
 export function downloadFile(filename: string, content: string, mime: string): void {
+  track('download_click', { item: filename.slice(0, 60), format: (filename.split('.').pop() || '').slice(0, 10) });
   const blob = new Blob([content], { type: `${mime};charset=utf-8` });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
@@ -102,6 +104,7 @@ export function downloadTemplatesCsv(items: FestivalTemplateItem[], filename: st
 export async function copyText(text: string): Promise<boolean> {
   try {
     await navigator.clipboard.writeText(text);
+    track('copy_click', { item: 'template', format: 'text' });
     return true;
   } catch {
     return false;
