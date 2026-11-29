@@ -85,7 +85,7 @@
   font-weight: 400;
   letter-spacing: -0.034em;
   line-height: 1;
-  color: #0c1222;
+  color: var(--hl-fg);
   padding: 0.12em 0.28em 0.16em;
   margin: 0 0.06em;
   border-radius: 0.35em;
@@ -292,7 +292,7 @@
 }
 
 .mkt-cmp__hl {
-  color: #0c1222;
+  color: var(--hl-fg);
   font-weight: 450;
   background: var(--hl-bg);
   border-radius: 0.35em;
@@ -3066,7 +3066,7 @@
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
   background: var(--hl-bg);
-  color: #0c1222;
+  color: var(--hl-fg);
   font-weight: 400;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;

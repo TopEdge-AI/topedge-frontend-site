@@ -346,7 +346,7 @@
   font-weight: 400;
   letter-spacing: -0.034em;
   line-height: 1;
-  color: #0c1222;
+  color: var(--hl-fg);
   /* Figma-style highlighter — soft lilac block, lightly rounded */
   padding: 0.12em 0.28em 0.16em;
   margin: 0 0.06em;
@@ -3880,11 +3880,13 @@
   /* Brand highlight only — media cards use a shared neutral frame */
   --moment-highlight-bg: var(--hl-bg);
   --moment-highlight-fg: #7c3aed;
+  color: var(--hl-fg);
 }
 
 .home-sticky__moment[data-glow='violet'], .home-sticky__moment[data-glow='emerald'], .home-sticky__moment[data-glow='sky'], .home-sticky__moment[data-glow='amber'], .home-sticky__moment[data-glow='rose'], .home-sticky__moment[data-glow='indigo'] {
   --moment-highlight-bg: var(--hl-bg);
   --moment-highlight-fg: #7c3aed;
+  color: var(--hl-fg);
 }
 
 .home-sticky__moment-scene {
@@ -4085,7 +4087,7 @@
 }
 
 .home-sticky__title-accent {
-  color: var(--moment-highlight-fg, #7c3aed);
+  color: var(--hl-fg);
   font-weight: 500;
   background: var(--moment-highlight-bg, var(--hl-bg));
   border-radius: 0.4em;
@@ -5095,7 +5097,7 @@
   padding: 0.015em 0.3em 0.2em;
   border-radius: 0.3em;
   background: var(--hl-bg);
-  color: #2a1065;
+  color: var(--hl-fg);
   font-weight: 500;
   letter-spacing: inherit;
   box-decoration-break: clone;
@@ -5610,7 +5612,8 @@ html body .home-sticky .home-sticky__static-copy .home-sticky__body {
   padding: 0;
   border-bottom: 1px solid var(--fx-line);
   --moment-highlight-bg: var(--hl-bg);
-  --moment-highlight-fg: #0c1222;
+  --moment-highlight-fg: var(--hl-fg);
+  color: var(--hl-fg);
 }
 
 .home-page.fx .home-sticky .home-sticky__stage {
@@ -5642,7 +5645,7 @@ html body .home-sticky .home-sticky__static-copy .home-sticky__body {
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
   background: var(--hl-bg);
-  color: #0c1222;
+  color: var(--hl-fg);
   font-weight: 400;
 }
 
@@ -5711,7 +5714,7 @@ html body .home-sticky .home-sticky__static-copy .home-sticky__body {
   padding: 0.08em 0.28em 0.14em;
   border-radius: 0.35em;
   background: var(--hl-bg);
-  color: #0c1222;
+  color: var(--hl-fg);
   font-weight: 400;
 }
 
@@ -5784,7 +5787,7 @@ html body .home-sticky .home-sticky__static-copy .home-sticky__body {
   padding: 0.04em 0.22em 0.08em;
   border-radius: 0.35em;
   background: var(--hl-bg);
-  color: #0c1222;
+  color: var(--hl-fg);
   font-weight: inherit;
 }
 

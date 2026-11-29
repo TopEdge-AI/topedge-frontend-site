@@ -30,7 +30,9 @@ body::-webkit-scrollbar {
   /* Title highlights (owner, 29 Nov 2026): no more lilac. Section titles take
      slate mist; any highlight inside an H1 takes champagne (set on h1 below),
      so every page gets two calm tones without per-page rules. Ink text on both. */
-  --hl-bg: #e3e9f3;
+  --hl-bg: #0c1222;
+  --hl-fg: #ffffff;
+  --hl-fg-hero: #0c1222;
   --hl-bg-hero: #f2e8d5;
   --mkt-violet: #7c3aed;
   --mkt-violet-hover: #6d28d9;
@@ -174,7 +176,7 @@ body::-webkit-scrollbar {
  * nothing.
  */
 .mkt-hl {
-  color: #2e1065;
+  color: var(--hl-fg);
   background: var(--hl-bg);
   font-weight: 400;
   border-radius: 0.35em;
@@ -2862,7 +2864,7 @@ html a.mkt-nav__mobile-signup.mkt-btn-primary:active {
   padding: 0.015em 0.3em 0.2em;
   border-radius: 0.3em;
   background: var(--hl-bg);
-  color: #2a1065;
+  color: var(--hl-fg);
   font-weight: 500;
   letter-spacing: inherit;
   box-decoration-break: clone;
@@ -2873,4 +2875,5 @@ html a.mkt-nav__mobile-signup.mkt-btn-primary:active {
 /* Highlights inside a page title read the champagne tone (see --hl-bg). */
 h1 {
   --hl-bg: var(--hl-bg-hero);
+  --hl-fg: var(--hl-fg-hero);
 }

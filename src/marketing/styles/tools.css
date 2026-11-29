@@ -323,7 +323,7 @@
   padding: 0.02em 0.25em 0.08em;
   border-radius: 0.35em;
   background: var(--hl-bg);
-  color: #2e1065;
+  color: var(--hl-fg);
   white-space: nowrap;
 }
 
@@ -1162,7 +1162,7 @@
   padding: 0.04em 0.24em 0.1em;
   border-radius: 0.3em;
   background: var(--hl-bg);
-  color: #0c1222;
+  color: var(--hl-fg);
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }

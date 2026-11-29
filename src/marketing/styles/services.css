@@ -40,7 +40,7 @@
   padding: 0.02em 0.24em 0.1em;
   border-radius: 0.3em;
   background: var(--hl-bg);
-  color: #0c1222;
+  color: var(--hl-fg);
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }

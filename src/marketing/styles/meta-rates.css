@@ -62,7 +62,7 @@
   padding: 0.12em 0.3em 0.16em;
   border-radius: 0.35em;
   background: var(--hl-bg);
-  color: var(--rates-ink);
+  color: var(--hl-fg);
   font-weight: 400;
 }
 

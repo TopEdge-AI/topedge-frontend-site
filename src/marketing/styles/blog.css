@@ -2512,7 +2512,7 @@
   padding: 0.04em 0.24em 0.1em;
   border-radius: 0.3em;
   background: var(--hl-bg);
-  color: #0c1222;
+  color: var(--hl-fg);
 }
 
 .mkt-blog-index.fx .mkt-blog-index__sub {
