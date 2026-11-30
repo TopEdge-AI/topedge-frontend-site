@@ -25,7 +25,7 @@
    "hard": [],
    "soft": [],
    "words": [
-    740,
+    742,
     742
    ]
   },
@@ -131,12 +131,9 @@
   {
    "route": "/blog/page/3",
    "hard": [],
-   "soft": [
-    "h2 removed (1): WhatsApp Business API Pricing India 2026: ₹ Rates & Fees",
-    "h2 added (1): WhatsApp Business API Pricing in India (2027)"
-   ],
+   "soft": [],
    "words": [
-    528,
+    522,
     522
    ]
   },
@@ -179,12 +176,9 @@
   {
    "route": "/blog/category/meta-templates",
    "hard": [],
-   "soft": [
-    "h2 removed (1): WhatsApp Business API Pricing India 2026: ₹ Rates & Fees",
-    "h2 added (1): WhatsApp Business API Pricing in India (2027)"
-   ],
+   "soft": [],
    "words": [
-    217,
+    211,
     211
    ]
   },
@@ -812,11 +806,9 @@
   {
    "route": "/blog/ecommerce-automation-whatsapp-vs-email-india",
    "hard": [],
-   "soft": [
-    "internal links removed (1): /blog/whatsapp-business-api-pricing-india"
-   ],
+   "soft": [],
    "words": [
-    1451,
+    1450,
     1450
    ]
   },
@@ -825,7 +817,7 @@
    "hard": [],
    "soft": [],
    "words": [
-    1391,
+    1388,
     1388
    ]
   },
@@ -879,7 +871,7 @@
    "hard": [],
    "soft": [],
    "words": [
-    2578,
+    2600,
     2600
    ]
   },
@@ -922,21 +914,11 @@
   {
    "route": "/blog/whatsapp-business-api-pricing-india",
    "hard": [
-    "title: \"WhatsApp Business API Pricing India 2026: ₹ Rates & Fees\" → \"WhatsApp Business API Pricing in India (2027) | TopEdge AI\"",
-    "description: \"WhatsApp Business API pricing in India, checked 16 Nov 2026: ₹0.8631 per marketing and ₹0.115 per utility message, plus cost per 1,000 at five providers.\" → \"WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 per marketing and ₹0.115 per utility message. Providers compared.\"",
-    "h1: \"WhatsApp Business API Pricing India 2026: ₹ Rates & Fees\" → \"WhatsApp Business API Pricing in India (2027)\""
+    "description: \"WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 per marketing and ₹0.115 per utility message. Providers compared.\" → \"WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message. Providers compared.\""
    ],
-   "soft": [
-    "ogTitle: \"WhatsApp Business API Pricing India 2026: ₹ Rates & Fees\" → \"WhatsApp Business API Pricing in India (2027) | TopEdge AI\"",
-    "h2 removed (11): Meta's official India rate card (effective 1 October 2026) · Cost per 1,000 messages by provider (checked 16 November 2026) · What changed on 1 October 2026 (the update most articles missed) · Your INR billing migration deadline is 31 December 2026 · Why every article quotes a different number · How to read your own rate card …",
-    "h2 added (12): How much does the WhatsApp Business API cost in India? · Is the WhatsApp Business API free? · What changed on 1 October 2026 · Will WhatsApp API pricing change in 2027? · WhatsApp Business API pricing by provider, per 1,000 messages (read 30 November 2026) · Why is the WhatsApp API expensive for some brands? …",
-    "h3 removed (5): Meta Business Agent moved to token billing on 1 August 2026 · Did WhatsApp pricing change in India in 2026? · Why does every article quote a different WhatsApp rate? · What is 0 percent markup and how do I verify it? · Which WhatsApp Business API provider works best with Shopify order notifications for Indian stores?",
-    "h3 added (3): Meta Business Agent is billed by tokens · Does the WhatsApp Business app have an API? · How can I send 5,000 WhatsApp messages at once?",
-    "internal links added (2): /blog/interakt-pricing-india, /blog/whatsapp-automation-for-shopify",
-    "words: 3827 → 3570 (-257)"
-   ],
+   "soft": [],
    "words": [
-    3827,
+    3570,
     3570
    ]
   },
@@ -1071,17 +1053,14 @@
    "hard": [],
    "soft": [],
    "words": [
-    1316,
+    1313,
     1313
    ]
   },
   {
    "route": "/blog/whatsapp-opt-in-shopify-india",
    "hard": [],
-   "soft": [
-    "internal links removed (1): /blog/whatsapp-automation-for-shopify",
-    "internal links added (1): /blog/whatsapp-business-api-pricing-india"
-   ],
+   "soft": [],
    "words": [
     1217,
     1217

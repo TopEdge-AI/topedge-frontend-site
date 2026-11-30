@@ -25,7 +25,9 @@ export default function HomeHero() {
               width={1024}
               height={576}
               decoding="async"
-              fetchPriority="low"
+              // M15 (30 Nov 2026): this image is the measured LCP element on
+              // mobile home, so it must not be fetched at low priority.
+              fetchPriority="high"
               aria-hidden
             />
           </div>

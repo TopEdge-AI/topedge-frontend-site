@@ -217,7 +217,7 @@ export const JOURNEY_EXAMPLES: JourneyExample[] = [
           'All three steps are pre-built templates that still go to Meta for approval against your own WhatsApp Business account. Until they come back approved, the journey cannot send them, which is deliberate: the alternative is automation that quietly ships drafts to customers.',
         link: {
           label: 'Read Meta’s template guidelines',
-          href: 'https://developers.facebook.com/docs/whatsapp/message-templates/guidelines/',
+          href: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview',
         },
       },
     ],

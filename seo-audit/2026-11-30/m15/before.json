@@ -1,0 +1,32 @@
+{
+ "runs": [
+  {
+   "run": 1,
+   "lcpMs": 2344,
+   "lcpElement": "P.mkt-ann__text",
+   "priority": {
+    "topedge-launch-poster-v2.webp": "High",
+    "hero-aurora-preview.jpg": "Low"
+   }
+  },
+  {
+   "run": 2,
+   "lcpMs": 3492,
+   "lcpElement": "IMG.home-hero__mesh-img",
+   "priority": {
+    "topedge-launch-poster-v2.webp": "High",
+    "hero-aurora-preview.jpg": "Low"
+   }
+  },
+  {
+   "run": 3,
+   "lcpMs": 1716,
+   "lcpElement": "IMG.home-hero__mesh-img",
+   "priority": {
+    "topedge-launch-poster-v2.webp": "High",
+    "hero-aurora-preview.jpg": "Low"
+   }
+  }
+ ],
+ "medianLcpMs": 2344
+}

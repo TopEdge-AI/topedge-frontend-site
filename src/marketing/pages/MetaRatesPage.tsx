@@ -313,7 +313,7 @@ export default function MetaRatesPage() {
             <p className="mkt-rates__note mkt-rates__note--source">
               Meta rates read off{' '}
               <a
-                href="https://developers.facebook.com/docs/whatsapp/pricing/"
+                href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing"
                 target="_blank"
                 rel="noopener noreferrer"
               >

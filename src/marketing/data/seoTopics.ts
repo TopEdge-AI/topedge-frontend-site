@@ -373,7 +373,7 @@ export const SEO_TOPICS: Record<string, SeoTopic> = {
         title: 'Template approval is a hard gate, not a formality',
         body:
           'Meta reviews and categorises every template before it can be sent, and a number that collects blocks or poor-quality ratings gets its messaging limits cut. That is why automation should be unable to send an unapproved draft at all, rather than merely discouraged from it. Opt-in and content rules are set by Meta and WhatsApp, not by the platform you buy.',
-        link: { label: 'Read Meta’s template guidelines', href: 'https://developers.facebook.com/docs/whatsapp/message-templates/guidelines/' },
+        link: { label: 'Read Meta’s template guidelines', href: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview' },
       },
       {
         kind: 'specTable',

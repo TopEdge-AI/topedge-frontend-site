@@ -36,7 +36,7 @@ export type Source = {
 export const SOURCES = {
   metaPricing: {
     id: 'metaPricing',
-    url: 'https://developers.facebook.com/docs/whatsapp/pricing/',
+    url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing',
     label: 'Meta’s WhatsApp Business Platform pricing documentation',
     publisher: 'Meta',
     claim:
@@ -45,7 +45,7 @@ export const SOURCES = {
   },
   metaTemplates: {
     id: 'metaTemplates',
-    url: 'https://developers.facebook.com/docs/whatsapp/message-templates/guidelines/',
+    url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview',
     label: 'Meta’s message template guidelines',
     publisher: 'Meta',
     claim:
@@ -468,7 +468,7 @@ export const SOURCES = {
   },
   metaUsdRateCard: {
     id: 'metaUsdRateCard',
-    url: 'https://developers.facebook.com/docs/whatsapp/pricing/',
+    url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing',
     label: 'Meta’s USD rate card for the WhatsApp Business Platform',
     publisher: 'Meta',
     claim:
@@ -1491,7 +1491,7 @@ export const SOURCES = {
   },
   metaMessagingLimits: {
     id: 'metaMessagingLimits',
-    url: 'https://developers.facebook.com/docs/whatsapp/messaging-limits',
+    url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits',
     label: 'Meta’s WhatsApp messaging limits documentation',
     publisher: 'Meta',
     claim:
@@ -1500,7 +1500,7 @@ export const SOURCES = {
   },
   metaTemplateQuality: {
     id: 'metaTemplateQuality',
-    url: 'https://developers.facebook.com/docs/whatsapp/business-management-api/message-templates/template-quality',
+    url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-quality',
     label: 'Meta’s template quality rating documentation',
     publisher: 'Meta',
     claim:
