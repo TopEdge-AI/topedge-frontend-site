@@ -2601,7 +2601,7 @@ export const blogPosts: BlogPost[] = [
     id: 16,
     title: 'WhatsApp Business API Pricing in India (2027)',
     description:
-      'WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 per marketing and ₹0.115 per utility message. Providers compared.',
+      'WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message. Providers compared.',
     summary: [
       'WhatsApp Business API pricing in India is set per delivered message by category. Read on 30 November 2026, Meta charges ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service, before 18% GST, with 1,000 free service replies a month per number. That is ₹863 per 1,000 marketing messages and ₹115 per 1,000 utility messages.',
       'Platforms that resell messages add 11% to 105% on the marketing line. The cost-per-1,000 table names each one and the date it was read.',
