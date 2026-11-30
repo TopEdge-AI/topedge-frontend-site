@@ -1873,7 +1873,7 @@ export const blogPosts: BlogPost[] = [
 <tbody>
 <tr><td><strong>Bring your own key</strong> (OpenAI or Gemini direct)</td><td>About <strong>₹0.10 to ₹0.30</strong></td><td>₹0.1150</td><td><strong>₹960 to ₹1,960</strong></td></tr>
 <tr><td><strong>Interakt AI Agents</strong></td><td><strong>₹0.50</strong> after 100 free, plus a ₹3,000 add-on</td><td>₹0.1150</td><td><strong>₹5,910</strong></td></tr>
-<tr><td><strong>Meta Business Agent</strong> (token billed since 1 Aug 2026)</td><td><strong>₹3.40 to ₹4.25</strong> ($2.00 per 1M tokens at 20k to 25k tokens a reply)</td><td>Bundled into the token rate</td><td><strong>₹17,000 to ₹21,250</strong></td></tr>
+<tr><td><strong>Meta Business Agent</strong> (a Meta pricing category since 1 July 2026)</td><td><strong>₹3.76 to ₹4.70</strong> ($2.00 per 1M tokens at 20k to 25k tokens a reply, at ₹93.92 to the dollar)</td><td>Bundled into the token rate</td><td><strong>₹18,780 to ₹23,480</strong></td></tr>
 <tr><td><strong>Per-resolution bots</strong> (Zoko Guru and similar)</td><td>Billed per resolved conversation rather than per reply, about <strong>$0.09</strong> a resolution on Zoko's published listing</td><td>₹0.1150 per reply</td><td><strong>Depends on replies per resolution</strong></td></tr>
 <tr><td><strong>AI behind a plan tier</strong> (Updatrr and similar)</td><td>No per-message fee published; AI sits on the top tier, $99.99 a month on Updatrr</td><td>₹0.1150 per reply</td><td><strong>About ₹8,500 in tier cost</strong></td></tr>
 </tbody>
@@ -1897,7 +1897,7 @@ export const blogPosts: BlogPost[] = [
 <p>See AI beside the rest of the stack on <a href="/features/ai-brain">AI Brain</a>, connect store data via <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a>, and compare platforms on <a href="/compare">compare</a>. For tool selection criteria, read <a href="/blog/best-whatsapp-automation-tools-shopify-india">best WhatsApp automation tools</a>. Questions? <a href="/contact">Contact</a> or view <a href="/pricing">pricing</a>.</p>
 
 <p>Related: <a href="/blog/whatsapp-shared-inbox-shopify-order-context">the shared inbox with Shopify order context</a> and <a href="/blog/what-is-ecommerce-automation-shopify-whatsapp">what ecommerce automation on WhatsApp actually covers</a>.</p>
-<p class="mkt-blog-footnote">Sources and further reading, read 21 October 2026. The 1,000 free service messages a month per phone number (effective 1 October 2026), the India ₹0.1150 service rate and Meta Business Agent token billing at $2.00 per million tokens (effective 1 August 2026): <a href="https://developers.facebook.com/docs/whatsapp/pricing/" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Interakt’s ₹3,000 AI add-on, 100 free AI messages and ₹0.50 per AI message: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a>. Zoko’s per-resolution AI pricing was read off <a href="https://apps.shopify.com/whatsapp-button-chat" target="_blank" rel="noopener noreferrer">its Shopify App Store listing</a> and Updatrr’s $99.99 Pro AI tier off <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">its pricing page</a>; both vendors move their tiers, so confirm before you compare. The ₹0.10 to ₹0.30 bring-your-own-key range is our own estimate of model token cost per reply, not a published price. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/docs/whatsapp/message-templates/guidelines/" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>. Opt-in requirements: <a href="https://whatsappbusiness.com/policy/" target="_blank" rel="noopener noreferrer">the WhatsApp Business Messaging Policy</a>.</p>
+<p class="mkt-blog-footnote">Sources and further reading, read 21 October 2026. The 1,000 free service messages a month per phone number (effective 1 October 2026), the India ₹0.1150 service rate and Meta Business Agent billing at $2.00 per million tokens, about 4 to 5 US cents a reply (re-read 30 November 2026; Meta dates the category to 1 July 2026): <a href="https://developers.facebook.com/docs/whatsapp/pricing/" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Interakt’s ₹3,000 AI add-on, 100 free AI messages and ₹0.50 per AI message: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a>. Zoko’s per-resolution AI pricing was read off <a href="https://apps.shopify.com/whatsapp-button-chat" target="_blank" rel="noopener noreferrer">its Shopify App Store listing</a> and Updatrr’s $99.99 Pro AI tier off <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">its pricing page</a>; both vendors move their tiers, so confirm before you compare. The ₹0.10 to ₹0.30 bring-your-own-key range is our own estimate of model token cost per reply, not a published price. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/docs/whatsapp/message-templates/guidelines/" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>. Opt-in requirements: <a href="https://whatsappbusiness.com/policy/" target="_blank" rel="noopener noreferrer">the WhatsApp Business Messaging Policy</a>.</p>
 `,
   },
   {
@@ -2599,17 +2599,17 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 16,
-    title: 'WhatsApp Business API Pricing India 2026: ₹ Rates & Fees',
+    title: 'WhatsApp Business API Pricing in India (2027)',
     description:
-      'WhatsApp Business API pricing in India, checked 16 Nov 2026: ₹0.8631 per marketing and ₹0.115 per utility message, plus cost per 1,000 at five providers.',
+      'WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 per marketing and ₹0.115 per utility message. Providers compared.',
     summary: [
-      'WhatsApp Business API pricing in India is set per delivered message by category. Checked on 16 November 2026, Meta charges ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service, before 18% GST, with 1,000 free service replies a month per number. That is ₹863 per 1,000 marketing messages and ₹115 per 1,000 utility messages.',
+      'WhatsApp Business API pricing in India is set per delivered message by category. Read on 30 November 2026, Meta charges ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service, before 18% GST, with 1,000 free service replies a month per number. That is ₹863 per 1,000 marketing messages and ₹115 per 1,000 utility messages.',
       'Platforms that resell messages add 11% to 105% on the marketing line. The cost-per-1,000 table names each one and the date it was read.',
-      'Eligible Indian businesses must move every WhatsApp account to INR billing by 31 December 2026, which is why older articles and your own invoices may not agree.',
+      'A Shopify store sending three order updates per order pays Meta about ₹41 a month at 100 orders and ₹611 at 1,500 orders, GST included. Campaigns, not order updates, are what make a WhatsApp bill large.',
     ],
     slug: 'whatsapp-business-api-pricing-india',
     date: '2026-09-20',
-    updated: '2026-11-16',
+    updated: '2026-11-30',
     readTime: '9 min',
     category: 'Meta',
     author: 'Moksh Patel',
@@ -2619,96 +2619,119 @@ export const blogPosts: BlogPost[] = [
       'WhatsApp Business API pricing in India, with marketing conversations at ₹0.8631 and utility, authentication and service rates at 0% vendor markup',
     keywords: [
       'WhatsApp Business API pricing India',
-      'WhatsApp API rates India 2026',
+      'WhatsApp API pricing',
+      'WhatsApp API cost India',
       'Meta Cloud API pricing India',
       'WhatsApp marketing message cost India',
-      'WhatsApp utility message rate',
-      'WhatsApp API markup BSP',
+      'WhatsApp API messaging limits',
     ],
+    faqHeading: 'Frequently asked questions about WhatsApp Business API pricing in India',
     faqs: [
       {
         question: 'How much does a WhatsApp message cost in India?',
         answer:
-          '₹0.8631 per delivered marketing message and ₹0.1150 for utility and authentication on Meta’s India rate card, all before 18% GST. Since 1 October 2026 each business phone number gets 1,000 free service messages a month, and replies past that are charged at the ₹0.1150 utility rate.',
-      },
-      {
-        question: 'Is the WhatsApp Business API free in India?',
-        answer:
-          'No. Meta charges no access fee, but every delivered template message is billed: ₹0.8631 for marketing and ₹0.1150 for utility, plus 18% GST. Only the first 1,000 service replies a month per number and messages inside a free entry point window, such as after a click-to-WhatsApp ad, cost nothing.',
+          '₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, on Meta’s India rate card read on 30 November 2026. Add 18% GST to both. Since 1 October 2026 each business phone number gets its first 1,000 service replies a month free.',
       },
       {
         question: 'How much do 1,000 WhatsApp messages cost in India?',
         answer:
-          'At Meta’s own rates, ₹863 for 1,000 marketing messages and ₹115 for 1,000 utility messages, before 18% GST. Through a platform that adds a markup, the same 1,000 marketing messages cost ₹958 to ₹1,773, depending on the provider.',
+          '₹863 for 1,000 marketing messages and ₹115 for 1,000 utility messages at Meta’s own rates, before 18% GST. Through a platform that adds a markup, the same 1,000 marketing messages cost ₹949 to about ₹1,773, depending on the provider and plan.',
+      },
+      {
+        question: 'Is the WhatsApp Business API free in India?',
+        answer:
+          'No. Meta charges no access or setup fee, but every delivered template message is billed by category. Only three things are free: messages customers send you, the first 1,000 service replies a month per number, and messages inside a free entry point window opened by a click-to-WhatsApp ad.',
+      },
+      {
+        question: 'Does the WhatsApp Business app have an API?',
+        answer:
+          'No. The free WhatsApp Business app on your phone has no API. The API is Meta’s WhatsApp Business Platform (Cloud API), which you reach through your own Meta account or a provider, and which bills per delivered message.',
+      },
+      {
+        question: 'How can I send 5,000 WhatsApp messages at once?',
+        answer:
+          'Only once your business portfolio’s messaging limit is 10,000 or more. A new portfolio can start conversations with 250 unique numbers a day, verification lifts that to 2,000, and Meta raises it to 10,000 automatically for businesses with good message quality. At Meta’s India rate, 5,000 marketing messages cost ₹4,316 before GST.',
       },
       {
         question: 'Are WhatsApp service replies still free in India?',
         answer:
-          'Only the first 1,000 a month per business phone number. Meta pricing documentation states that effective 1 October 2026, by messaging account timezone, every business phone number gets a free tier of 1,000 service messages per month and Meta charges from the 1,001st onward, which in India means ₹0.1150 per delivered reply with no volume tiers. Any article still telling you that replies inside the 24-hour window are unconditionally free is describing the pre-October rules.',
-      },
-      {
-        question: 'Did WhatsApp pricing change in India in 2026?',
-        answer:
-          'Twice. The India marketing rate rose roughly ten percent on 1 January 2026 to ₹0.8631, with utility and authentication flat at ₹0.1150. Then on 1 October 2026 Meta started charging for service messages past 1,000 a month per number and for utility templates sent inside an open 24-hour window.',
+          'Only the first 1,000 a month per business phone number. From the 1,001st, Meta charges ₹0.1150 per delivered reply in India, with no volume discount. Guides that call every reply inside the 24-hour window free describe the rules before 1 October 2026.',
       },
       {
         question: 'Why does a prepaid discount make a COD confirmation cost 7.5x more?',
         answer:
-          'Because it changes the template category. A plain COD confirmation asking the buyer to confirm or cancel is a utility template at ₹0.1150. Add a discount or an offer to that same message and Meta reclassifies it as marketing at ₹0.8631, which is 7.5 times the cost for one extra line of copy. Send the utility confirmation first, then make the prepaid offer as a separate, deliberate marketing send.',
-      },
-      {
-        question: 'Why does every article quote a different WhatsApp rate?',
-        answer:
-          'Because most of them are quoting a platform price, not Meta price. A BSP that adds its own margin per message will publish the marked-up figure, and that number gets repeated as if it were Meta rate card. The gap between the lowest and highest figures published in 2026 is wide enough to change a festival budget by six figures.',
-      },
-      {
-        question: 'What is 0 percent markup and how do I verify it?',
-        answer:
-          'It means the platform passes Meta’s charge through at cost and earns on the subscription instead. Verify it by comparing the per-message line on your platform invoice against the same line in Meta Business Manager for the same period: if they match there is no markup, and any difference is the markup.',
+          'Because it changes the template category. A plain COD confirmation asking the buyer to confirm or cancel is a utility template at ₹0.1150; add a discount and Meta treats it as marketing at ₹0.8631. Send the utility confirmation first, then make the prepaid offer as a separate marketing send.',
       },
       {
         question: 'Do I pay Meta directly or through my WhatsApp app?',
         answer:
-          'On TopEdge AI you connect your own Meta WhatsApp account, so Meta bills you directly on your own account and we never touch that line. Some platforms resell conversations as credits instead, which bundles the two bills together and makes the markup harder to see.',
-      },
-      {
-        question: 'Which WhatsApp Business API provider works best with Shopify order notifications for Indian stores?',
-        answer:
-          'One that triggers order updates straight from Shopify events and sends them as utility templates at Meta’s ₹0.1150 with nothing added. TopEdge AI connects your own Meta account, so Meta bills you directly at 0% markup. Compare any provider on its per-message rate in rupees, not on the plan fee.',
+          'On TopEdge AI you pay Meta directly, because you connect your own Meta WhatsApp account and Meta bills that account. Platforms that sell message credits put both bills on one invoice, which makes any markup harder to see.',
       },
     ],
     content: `
 <details class="mkt-blog-verdict" open>
-<summary>Quick verdict</summary>
-<p>WhatsApp Business API pricing in India, checked on <strong>16 November 2026</strong>: Meta charges <strong>₹0.8631</strong> per delivered marketing message and <strong>₹0.1150</strong> per utility or authentication message. That is ₹863 and ₹115 per 1,000, before 18% GST. Since 1 October 2026, service replies cost ₹0.1150 each after a number's first 1,000 free in a month. Any platform markup sits on top. Run your own volume in our <a href="/pricing/meta-rates">Meta India rate card and cost calculator</a>.</p>
+<summary>Direct answer</summary>
+<p><strong>WhatsApp Business API pricing in India, read on 30 November 2026: Meta charges ₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, before 18% GST.</strong> That is ₹863 and ₹115 per 1,000. Each business number gets 1,000 service replies a month free. Any platform markup sits on top. Run your own volume in the <a href="/pricing/meta-rates">Meta India rate card and cost calculator</a>.</p>
 </details>
 
-<h2>Meta's official India rate card (effective 1 October 2026)</h2>
-<p>Meta does not price "a WhatsApp message". It prices the category, and the gap between categories is the single biggest lever on your bill.</p>
+<p>This guide is for Shopify brands in India working out what WhatsApp will cost before choosing a tool. Every rate below was read on the publisher’s own page on 30 November 2026. For the flows those messages power, start with <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>.</p>
+
+<h2 id="cost-india">How much does the WhatsApp Business API cost in India?</h2>
+<p>₹0.8631 per marketing message and ₹0.1150 per utility, authentication or service message, charged only when the message is delivered. Meta prices the category, not "a WhatsApp message", and the gap between categories is the biggest lever on your bill.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Category</th><th>What it covers</th><th>India rate per delivered message</th></tr></thead>
+<thead><tr><th>Category</th><th>What it covers</th><th>India rate per delivered message</th><th>Per 1,000</th></tr></thead>
 <tbody>
-<tr><td><strong>Marketing</strong></td><td>Promotions, drops, win-backs, cart recovery, anything that sells</td><td><strong>₹0.8631</strong> ex GST</td></tr>
-<tr><td><strong>Utility</strong></td><td>Order placed, shipped, delivered, plain COD confirmations</td><td><strong>₹0.1150</strong> ex GST</td></tr>
-<tr><td><strong>Authentication</strong></td><td>OTPs and verification codes</td><td><strong>₹0.1150</strong> ex GST</td></tr>
-<tr><td><strong>Service</strong></td><td>Your replies inside the 24-hour window after a customer writes</td><td>First <strong>1,000 free</strong> per number per month, then <strong>₹0.1150</strong></td></tr>
+<tr><td><strong>Marketing</strong></td><td>Offers, drops, win-backs, cart reminders, anything that sells</td><td><strong>₹0.8631</strong></td><td>₹863</td></tr>
+<tr><td><strong>Utility</strong></td><td>Order placed, shipped, delivered, plain COD confirmations</td><td><strong>₹0.1150</strong></td><td>₹115</td></tr>
+<tr><td><strong>Authentication</strong></td><td>OTPs and login codes</td><td><strong>₹0.1150</strong></td><td>₹115</td></tr>
+<tr><td><strong>Service</strong></td><td>Your free-form replies inside the 24-hour window after a customer writes</td><td>First <strong>1,000 free</strong> per number a month, then <strong>₹0.1150</strong></td><td>₹115 after the free 1,000</td></tr>
+<tr><td><strong>Meta Business Agent</strong></td><td>Replies written by Meta’s own AI agent</td><td><strong>$2.00 per million tokens</strong>, about $0.04 to $0.05 a reply</td><td>About ₹3,760 to ₹4,700</td></tr>
 </tbody>
 </table>
 </div>
-<p>Read that table twice, because the ratio matters more than the absolute numbers. Marketing costs <strong>7.5 times</strong> what utility costs. A store that sends its order updates as marketing templates because nobody checked the category is paying 7.5x too much for the same message.</p>
-<p>Add 18 percent GST on top of all of it. A ₹0.8631 marketing message lands at about ₹1.02 on the invoice. Volume tiers exist but they start high: the utility rate only drops to <strong>₹0.1081</strong> above 25,000,000 messages a month, and authentication tiers begin at 750,000, so almost no Indian D2C brand will ever reach either.</p>
-<p>One row that is not in the table because it is not an India row: <strong>Authentication-International</strong>, the category Meta uses when you send an OTP to a number outside your own market, is <strong>₹2.4971</strong> per delivered message. That is 21 times the domestic authentication rate, and it is worth knowing before you switch on OTP login for a store that also ships abroad.</p>
-<p class="mkt-blog-footnote">Rates read off the INR rate sheet linked from <a href="https://developers.facebook.com/docs/whatsapp/pricing/" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing documentation</a> on 16 November 2026 ("effective October 1, 2026"; the page itself was last updated 30 September 2026). Meta can revise rates up to four times a year, and the rate card inside your own Business Manager is the only number that will match your invoice.</p>
+<p>Marketing costs <strong>7.5 times</strong> what utility costs. A store that sends its order updates as marketing templates because nobody checked the category pays 7.5 times too much for the same message.</p>
+<p>All rates are before 18% GST, so a ₹0.8631 marketing message lands at about ₹1.02 on the invoice. Volume discounts exist but start high: the India utility rate only drops to <strong>₹0.1081</strong> above 25,000,000 messages a month, and authentication tiers begin above 750,000. One more row matters if you ship abroad: an OTP sent to a number outside India can be charged the <strong>authentication-international</strong> rate of <strong>₹2.4971</strong>, 21 times the domestic rate.</p>
+<p class="mkt-blog-footnote">Rates read on 30 November 2026 off the INR list-rate and volume-tier sheets linked from <a href="https://developers.facebook.com/docs/whatsapp/pricing/" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a> (page "Updated: Nov 18, 2026"; sheets "effective October 1, 2026"). Business Agent rupees use ₹93.92 to the dollar, the European Central Bank rate of 6 November 2026 used across this site. The rate card inside your own Business Manager is the number that will match your invoice.</p>
 
-<h2>Cost per 1,000 messages by provider (checked 16 November 2026)</h2>
-<p>Meta's rate is the floor. Platforms that resell messages publish their own per-message rates, and most sit above it. Here is what 1,000 delivered messages to Indian numbers cost on each published rate card, before 18% GST.</p>
+<h2 id="free">Is the WhatsApp Business API free?</h2>
+<p>No. Meta charges no access fee and no setup fee, but it bills every delivered template message. Three kinds of message cost nothing:</p>
+<ul>
+<li><strong>Messages customers send you.</strong> Meta never charges for user-to-business messages.</li>
+<li><strong>Your first 1,000 service replies a month</strong>, per business phone number. The count resets monthly and does not roll over.</li>
+<li><strong>Everything inside a free entry point window.</strong> When a customer messages you from a click-to-WhatsApp ad on the phone app and you reply inside the service window, Meta charges nothing for up to 7 days of marketing, utility, authentication and service messages to that customer. Meta Business Agent replies are still charged.</li>
+</ul>
+<p>What you usually pay on top is the software that sends the messages. Meta’s rate covers delivery only.</p>
+
+<h2 id="october-2026">What changed on 1 October 2026</h2>
+<p>The 1 January 2026 marketing rise to ₹0.8631 got wide coverage. The October change did not, and it is the one that moves a support-heavy bill.</p>
+<ul>
+<li><strong>Service replies have a marginal cost again.</strong> Every business number gets 1,000 free service messages a month, and Meta charges from the 1,001st at ₹0.1150 in India. A chatty support team is now a line item, so resolving a ticket in four messages instead of six is worth real money.</li>
+<li><strong>Utility templates sent inside an open 24-hour window are billed.</strong> They were free from 1 July 2025 to 30 September 2026. From 1 October they cost the same ₹0.1150 as any other utility send.</li>
+<li><strong>No payment method, no service messages.</strong> Meta stops delivering service replies past the free 1,000 on accounts with no payment method on file.</li>
+</ul>
+
+<h3>The ₹0.115 to ₹0.8631 trap: never bundle a discount into a COD confirmation</h3>
+<p>A COD confirmation that asks the buyer to confirm or cancel the order is a <strong>utility</strong> template: ₹0.1150. Add "pay now and get ₹50 off" to that same message and Meta treats it as <strong>marketing</strong>: ₹0.8631. One line of copy, 7.5 times the cost, on every COD order you ship.</p>
+<p>The fix is sequencing. Send the plain utility confirmation to everyone, then send the prepaid offer as a separate marketing message only to the orders worth converting. The flow is in <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">reducing RTO with WhatsApp COD confirmation</a>, and the two-send version is costed in <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">converting COD to prepaid on WhatsApp</a>.</p>
+
+<h3>Meta Business Agent is billed by tokens</h3>
+<p>If you use Meta’s own AI agent rather than your own model, Meta charges one global rate of <strong>$2.00 per million tokens</strong>, covering the AI processing and the delivery. Meta says a typical reply uses 20,000 to 25,000 tokens, about <strong>4 to 5 US cents</strong>, or roughly ₹3.76 to ₹4.70 a reply. Those replies are charged even inside a free entry point window. Meta’s own comparison puts a high-complexity third-party model at about 9 cents a reply plus the service fee, so the cheaper path depends on the model you would otherwise use. More in <a href="/blog/ai-whatsapp-chatbot-for-shopify-india">AI WhatsApp chatbots for Shopify India</a>.</p>
+
+<h2 id="2027">Will WhatsApp API pricing change in 2027?</h2>
+<p>Possibly, but not without notice. Meta’s pricing calendar allows rate changes only on 1 January, 1 April, 1 July or 1 October, with at least one month’s notice for a rate change. On 30 November 2026 Meta’s pricing page listed no India rate change for 1 January 2027. If one is announced, this page will be updated with the date it was read.</p>
+<p>One deadline is fixed. Indian businesses billed through Meta must move every WhatsApp messaging account to <strong>INR billing by 31 December 2026</strong>, and from <strong>1 January 2027</strong> Meta stops delivering messages from their non-INR accounts. An account billed in USD cannot be switched in place: Meta needs a new account created in INR, which brings template re-approval and number moves with it. Check the billing currency in Business Manager now, not in the last week of December.</p>
+
+<h2 id="providers">WhatsApp Business API pricing by provider, per 1,000 messages (read 30 November 2026)</h2>
+<p>Meta’s rate is the floor. Platforms that resell messages publish their own rates, and most sit above it. Here is what 1,000 delivered messages to Indian numbers cost on each published rate card, before 18% GST.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Provider and plan</th><th>1,000 marketing</th><th>1,000 utility</th><th>1,000 service (after 1,000 free)</th><th>Marketing vs Meta</th></tr></thead>
 <tbody>
 <tr><td><strong>Meta direct</strong> (also TopEdge AI, which adds 0%)</td><td><strong>₹863</strong></td><td><strong>₹115</strong></td><td><strong>₹115</strong></td><td>Floor</td></tr>
+<tr><td>Interakt Advanced</td><td>₹949</td><td>₹140</td><td>₹127</td><td>+10%</td></tr>
 <tr><td>Interakt Growth</td><td>₹958</td><td>₹150</td><td>₹128</td><td>+11%</td></tr>
+<tr><td>Interakt Starter</td><td>₹970</td><td>₹160</td><td>₹129</td><td>+12%</td></tr>
 <tr><td>WATI Business</td><td>₹967</td><td>₹138</td><td>₹123</td><td>+12%</td></tr>
 <tr><td>WATI Growth</td><td>₹1,036</td><td>₹150</td><td>₹138</td><td>+20%</td></tr>
 <tr><td>AiSensy (every plan)</td><td>₹1,090</td><td>₹145</td><td>₹145</td><td>+26%</td></tr>
@@ -2716,65 +2739,21 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Two things stand out. Utility is where the percentage gap is widest: 20% to 30% on most resellers, on the order updates every store sends. And Dondy's rate looks close to Meta's in dollars (60% above Meta's $0.0118) but lands at about twice Meta's rupee card, because Meta's INR card is cheaper than its USD card converted.</p>
-<p class="mkt-blog-footnote">Read 16 November 2026: <a href="https://www.interakt.shop/whatsapp-conversation-pricing/" target="_blank" rel="noopener noreferrer">Interakt's rate table</a>, <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy's pricing page</a> and <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">Dondy's rate table</a>. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI's INR rate cards</a> are dated 1 October 2026 and were unchanged on 16 November. Dondy converted at ₹93.92 to the dollar (<a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a>, 6 November 2026; ₹94.24 on 13 November). Rates rounded to the nearest rupee per 1,000.</p>
+<p>Utility is where the percentage gap is widest: 20% to 39% on the resellers above, on the order updates every store sends. Dondy’s rate looks close to Meta’s in dollars, 60% above Meta’s $0.0118, but lands at about twice Meta’s rupee card, because Meta’s INR card is cheaper than its USD card converted.</p>
+<p class="mkt-blog-footnote">Read 30 November 2026: <a href="https://www.interakt.shop/whatsapp-conversation-pricing/" target="_blank" rel="noopener noreferrer">Interakt’s country rate table</a> (Starter, Growth and Advanced columns), <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy’s pricing page</a> and <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">Dondy’s rate table</a>. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s INR rate cards</a> are dated 1 October 2026 and were unchanged on 30 November (India marketing re-read that day; utility and service columns from the same files read on 16 November). Meta’s USD India marketing rate of $0.0118 from its USD list-rate sheet, read the same day. Dondy converted at ₹93.92 to the dollar (<a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a>, 6 November 2026; the 27 November rate was about ₹93.00). Rates rounded to the nearest rupee per 1,000.</p>
 
-<h2>What changed on 1 October 2026 (the update most articles missed)</h2>
-<p>The 1 January 2026 marketing rise to ₹0.8631 got wide coverage. The October change did not, and it is the one that moves a support-heavy bill.</p>
-<p>Meta's pricing documentation now states that effective 1 October 2026, by messaging account timezone, <strong>every business phone number gets a free tier of 1,000 service messages per month, and Meta charges as of the 1,001st service message</strong>. In India those charged replies cost ₹0.1150 each, with no volume discount. Two consequences follow:</p>
-<ul>
-<li><strong>Human and bot replies now have a marginal cost.</strong> Every agent bubble past the first thousand in a month is a billable event. A chatty support team is now a line item, which is why resolving a ticket in four messages instead of six is worth real money.</li>
-<li><strong>Utility templates sent inside an open 24-hour window are billed too.</strong> They were free through 30 September 2026. From 1 October they cost the same ₹0.1150 as any other utility send.</li>
-</ul>
-<p>If you are reading an India pricing guide that still says replies inside the customer care window are free, it is describing the pre-October rules and its monthly totals are too low.</p>
-
-<h3>The ₹0.115 to ₹0.8631 trap: never bundle a discount into a COD confirmation</h3>
-<p>This is the most expensive formatting mistake in Indian D2C WhatsApp, and it costs 7.5x.</p>
-<p>A COD confirmation that asks the buyer to confirm or cancel the order is a <strong>utility</strong> template: ₹0.1150. Add "pay now and get ₹50 off" to that same message and Meta reclassifies it as <strong>marketing</strong>: ₹0.8631. One line of copy, 7.5 times the cost, on every single COD order you ship.</p>
-<p>The fix is sequencing, not avoidance. Send the plain utility confirmation to everyone, then send the prepaid offer as a deliberate marketing message only to the segment worth converting. You pay ₹0.8631 on the orders where the upgrade is worth it instead of on all of them. The flow is laid out in <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">reducing RTO with WhatsApp COD confirmation</a>, and the two-send version is costed in <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">converting COD to prepaid on WhatsApp</a>.</p>
-
-<h3>Meta Business Agent moved to token billing on 1 August 2026</h3>
-<p>If you use Meta's own built-in AI agent rather than your own model, the pricing shape changed completely. Meta Business Agent is billed at <strong>$2.00 per million tokens</strong> as of 1 August 2026, bundling AI processing and message delivery into one rate. A typical reply consumes roughly 20,000 to 25,000 tokens, which works out to about <strong>$0.04 to $0.05, or ₹3.40 to ₹4.25, per reply</strong>.</p>
-<p>Put that next to a bring-your-own-key setup calling OpenAI or Gemini directly, where the same reply costs roughly ₹0.10 to ₹0.30 in model tokens plus Meta's ₹0.1150 service fee once you are past the free thousand. That is the arithmetic behind <a href="/blog/ai-whatsapp-chatbot-for-shopify-india">AI WhatsApp chatbots for Shopify India</a>.</p>
-
-<h2>Your INR billing migration deadline is 31 December 2026</h2>
-<p>Meta launched INR billing for India on 1 January 2026 and set a hard cutover. Every WhatsApp Business Account in an eligible Indian portfolio must be on INR billing by <strong>31 December 2026</strong>. Meta stops delivering messages on non-INR WABAs from <strong>1 January 2027</strong>.</p>
-<p>The part that catches people out: an existing account billed in USD cannot be flipped to INR in place. Meta requires a new WABA created with INR as its billing currency. That is a migration with template re-approval and number porting in it, not a settings toggle, so it does not belong in the last week of December. Check your WABA's billing currency in Business Manager this month.</p>
-
-<h2>Why every article quotes a different number</h2>
-<p>Search this topic and you will find marketing quoted anywhere from ₹0.78 to ₹1.10. That is a 40 percent spread on the same line item in the same country in the same year. There are four reasons, and only two of them are innocent.</p>
+<h2 id="expensive">Why is the WhatsApp API expensive for some brands?</h2>
+<p>Because of three things that have nothing to do with Meta’s rate: the category a message is sent in, the markup a platform adds, and how the bill is packaged.</p>
 <ol>
-<li><strong>Stale figures.</strong> Anything quoting ₹0.78 is reporting the pre-January rate and has not been updated.</li>
-<li><strong>Pre-October service rules.</strong> Any guide still printing "free" in the service row was written before 1 October 2026 and will understate a support-heavy month.</li>
-<li><strong>Platform price printed as Meta price.</strong> A vendor that adds its own margin per conversation publishes the marked-up figure. It is accurate for their customers and wrong for everyone else, and it gets quoted onward as if it were the rate card.</li>
-<li><strong>Credits instead of conversations.</strong> Some platforms sell you a wallet and spend it on your behalf. Once your bill is denominated in credits rather than conversations, the Meta rate becomes genuinely unverifiable from your side.</li>
+<li><strong>The wrong category.</strong> Order updates sent as marketing templates, or a discount line added to a confirmation, turn a ₹0.1150 message into a ₹0.8631 one.</li>
+<li><strong>A per-message markup.</strong> A percentage or flat paisa amount on every message, including service replies past Meta’s free 1,000. It grows with your success, which is the worst shape of cost to carry into a festival month.</li>
+<li><strong>Credits instead of messages.</strong> A prepaid wallet spent on your behalf, at a rate the vendor sets. Once the bill is in credits, Meta’s rate cannot be checked from your side.</li>
+<li><strong>Extras priced per unit.</strong> Per-AI-message fees, per-seat agents and add-ons for flows such as COD confirmation or cart recovery.</li>
 </ol>
-<p>This is worth being blunt about, because it is the whole reason the question is confusing. Most published WhatsApp pricing in India is vendor pricing wearing Meta clothes.</p>
+<p>This is also why published rates disagree. Anything quoting a marketing rate below ₹0.8631 is from before Meta’s 1 January 2026 increase, anything calling service replies free is from before October 2026, and many vendor pages print their own marked-up rate as if it were Meta’s card.</p>
 
-<h2>How to read your own rate card</h2>
-<p>Stop trusting articles, including this one, for the number you will be billed. Open Meta Business Manager, go to your WhatsApp account, and find the rate card for India. That page is authoritative and it is specific to your account. Meta also publishes the structure and the current country rates in its <a href="https://developers.facebook.com/docs/whatsapp/pricing/" target="_blank" rel="noopener">WhatsApp pricing documentation</a>.</p>
-<p>Then do the comparison that actually settles the markup question. Take one month. Put the per-conversation total from your platform invoice next to the per-conversation total in Business Manager for the same period and the same date range.</p>
-<ul>
-<li>The two match, give or take rounding: your platform is passing Meta through at cost.</li>
-<li>Your platform line is higher: the difference is the markup, and now you know its size.</li>
-<li>You cannot produce the comparison at all because you buy credits: that is its own answer.</li>
-</ul>
-<p>Ten minutes of work, once. It is the only test that does not depend on anyone being honest with you.</p>
-
-<h2>What a markup actually costs you: a worked 10,000-message month</h2>
-<p>"0% markup" is a claim, not a number. Here is one month of Meta-side messaging at pass-through cost: 10,000 marketing templates, 10,000 utility templates, and 5,000 service replies, of which 4,000 are billable once the free thousand is used.</p>
-<div class="mkt-blog-table-wrap">
-<table>
-<thead><tr><th>Line item</th><th>Volume</th><th>Meta India rate</th><th>Cost at 0% markup, ex GST</th></tr></thead>
-<tbody>
-<tr><td>Marketing templates</td><td>10,000</td><td>₹0.8631</td><td>₹8,631</td></tr>
-<tr><td>Utility templates</td><td>10,000</td><td>₹0.1150</td><td>₹1,150</td></tr>
-<tr><td>Service replies (first 1,000 free)</td><td>4,000 billable</td><td>₹0.1150</td><td>₹460</td></tr>
-<tr><td><strong>Meta-side total</strong></td><td></td><td></td><td><strong>₹10,241</strong></td></tr>
-</tbody>
-</table>
-</div>
-<p>Now run the same month through each published rate card from the table above.</p>
+<h2 id="markup-month">What a markup costs you: one 10,000-message month</h2>
+<p>Take one month of 10,000 marketing templates, 10,000 utility templates and 5,000 service replies, of which 4,000 are billable once the free thousand is used. At Meta’s rate that is <strong>₹10,241</strong> before GST. Here is the same month on each published rate card.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Provider</th><th>Marketing line</th><th>Utility line</th><th>Service line</th><th>Extra over Meta this month</th></tr></thead>
@@ -2787,13 +2766,27 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>AiSensy's ₹1.09 marketing and ₹0.145 utility and service rates are each about 26% above Meta's, so the gap grows with every line, not only support replies. Dondy bills $0.01888 a message in dollars, 60 percent above Meta's $0.0118 USD rate, which is about ₹1.77 at ₹93.92 to the dollar. The Dondy gap is broken down in <a href="/blog/dondy-alternative-shopify-india">the Dondy alternative post</a>, and AiSensy's plans in <a href="/blog/aisensy-pricing-india">AiSensy pricing in India</a>.</p>
-<p class="mkt-blog-footnote">Rates from the cost-per-1,000 table above, read 16 November 2026, and applied only to the lines each provider publishes a rate for. Dondy publishes one India rate and does not split utility from marketing, so only its marketing line is costed. Subscription fees are left out on purpose: these tables isolate the Meta line, the only line a markup can hide in. Check each live page before you sign.</p>
+<p class="mkt-blog-footnote">Our arithmetic on the rates in the provider table above, applied only to the lines each provider publishes. Dondy publishes one India rate and does not split utility from marketing, so only its marketing line is costed. Subscription fees are left out on purpose: this table isolates the Meta line, the only line a markup can hide in. The breakdowns are in <a href="/blog/dondy-alternative-shopify-india">the Dondy alternative post</a> and <a href="/blog/aisensy-pricing-india">AiSensy pricing in India</a>.</p>
 
-<h2>Work it out on your own volume</h2>
-<p>The tables above are one month at one volume. Put your own numbers in and the same arithmetic runs on them, including what each published markup would add. Nothing is gated and nothing is sent anywhere: it is the same rate card doing the multiplication.</p>
+<h2 id="shopify-bill">What a Shopify store pays at 100, 500 and 1,500 orders a month</h2>
+<p>For most Shopify brands the order updates are the cheap part. Three utility messages per order (confirmed, shipped, delivered) at Meta’s rate, with 18% GST, plus the TopEdge AI plan that covers that order volume:</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Orders a month</th><th>Utility messages</th><th>Meta bill, incl. GST</th><th>TopEdge AI plan, incl. GST</th><th>Monthly total</th></tr></thead>
+<tbody>
+<tr><td>100</td><td>300</td><td>₹41</td><td>Launch ₹1,999</td><td><strong>₹2,040</strong></td></tr>
+<tr><td>500</td><td>1,500</td><td>₹204</td><td>Growth ₹3,999</td><td><strong>₹4,203</strong></td></tr>
+<tr><td>1,500</td><td>4,500</td><td>₹611</td><td>Scale ₹6,499</td><td><strong>₹7,110</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>Campaigns are what move the total. Every 1,000 marketing messages, whether cart reminders or a festival broadcast, adds ₹863 before GST, about ₹1,018 with it. A 1,500-order store that sends two campaigns a month to 5,000 customers adds about ₹10,185, more than its plan and order updates combined. List hygiene and send frequency save more money than switching providers over a rounding difference in the utility rate.</p>
+<p class="mkt-blog-footnote">Our arithmetic. Meta’s ₹0.1150 utility rate read on 30 November 2026; TopEdge AI website prices from our <a href="/pricing">pricing page</a> (Launch covers 100 orders, Growth 800 and Scale 1,500 a month). Three updates per order is an example: a store that also confirms COD orders or sends out-for-delivery alerts sends more.</p>
+
+<h2 id="work-it-out">Work it out on your own volume</h2>
+<p>Put your own numbers in and the same arithmetic runs on them, including what each published markup would add. Nothing is gated and nothing is sent anywhere.</p>
 <div class="mkt-calc" data-calc="whatsapp-bill">
-<p><strong>At 10,000 marketing, 10,000 utility and 5,000 service replies a month, Meta's own bill is ₹10,241 before GST</strong>, or about ₹12,084 with 18% GST. AiSensy's ₹0.145 on the service line adds ₹120 to that month, and Dondy's dollar rate on the marketing line adds about ₹9,102, before any software subscription.</p>
+<p><strong>At 10,000 marketing, 10,000 utility and 5,000 service replies a month, Meta’s own bill is ₹10,241 before GST</strong>, or about ₹12,084 with 18% GST. AiSensy’s ₹0.145 on the service line adds ₹120 to that month, and Dondy’s dollar rate on the marketing line adds about ₹9,102, before any software subscription.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Line</th><th>Volume</th><th>Meta India rate</th><th>Month at 0% markup</th></tr></thead>
@@ -2807,41 +2800,47 @@ export const blogPosts: BlogPost[] = [
 </div>
 </div>
 
-<h2>Working out your own monthly bill</h2>
-<p>Most forecasting goes wrong because people model one blended rate. Model the categories separately instead, because they differ by 7.5x.</p>
-<p>Take a store doing 1,000 orders a month. Order placed, shipped and delivered is three utility messages per order, so 3,000 utility messages. Say two marketing campaigns a month to a list of 5,000, so 10,000 marketing messages. At Meta's India rates the utility side costs <strong>₹345</strong> and the marketing side <strong>₹8,631</strong> before GST. The transactional half of your messaging, the half that is actually operationally necessary, is four percent of the bill.</p>
-<p>That is the real finding in most WhatsApp budgets. Your order updates are nearly free. Your campaigns are the entire cost, and the discipline that saves money is list hygiene and frequency capping, not switching providers over a rounding difference in the utility rate.</p>
-<div class="mkt-blog-callout">
-<p>Run the same arithmetic on your own numbers before you compare any two vendors. If the Meta side dominates your bill, a subscription price difference of a few thousand rupees is noise, and markup on the Meta line is the only thing worth arguing about.</p>
-</div>
-
-<h2>Where platforms add cost on top of Meta</h2>
-<p>Subscription is the visible price. These are the lines that move the total, and they are the ones to ask about before you sign.</p>
+<h2 id="limits">How many WhatsApp API messages can you send in a day?</h2>
+<p>As many as your messaging limit allows: the number of unique customers you can start a conversation with in a moving 24-hour period, outside an open service window. Meta sets it per business portfolio, shared by all its numbers:</p>
 <ul>
-<li><strong>Per-conversation markup.</strong> A percentage or flat paisa amount on every Meta conversation. Scales with your success, which is the worst shape of cost to carry into a festival.</li>
-<li><strong>Service-reply markup.</strong> New since 1 October 2026, and the one to ask about now. Meta charges ₹0.1150 per reply past 1,000 a month. A vendor charging ₹0.145 is taking 26.1% of that line.</li>
-<li><strong>Per-AI-message fees.</strong> Interakt publishes ₹0.50 per AI message beyond 100 free, on top of a ₹3,000 AI add-on. Meta Business Agent is about ₹3.40 to ₹4.25 a reply. Bring-your-own-key is roughly ₹0.10 to ₹0.30.</li>
-<li><strong>Per-seat pricing.</strong> Fine at three agents. Painful when support hires for Diwali.</li>
-<li><strong>Credit wallets.</strong> Prepaid balance that expires, with the exchange rate set by the vendor.</li>
-<li><strong>Feature gates on the transactional basics.</strong> COD confirmation or cart recovery sold as an add-on rather than included.</li>
+<li><strong>250</strong> for a new business portfolio.</li>
+<li><strong>2,000</strong> after business verification, or after 2,000 delivered messages to unique users in 30 days on high-quality templates.</li>
+<li><strong>10,000, 100,000, then unlimited</strong>, raised automatically by Meta for businesses whose messages keep a good quality rating.</li>
 </ul>
-<p>None of these are dishonest by themselves. They are just hard to compare, which is the point of asking about them separately from the headline price.</p>
+<p>The limit counts people, not messages, and it does not change the price: 5,000 marketing messages cost ₹4,316 before GST whichever tier you are on. Replies to customers who wrote to you in the last 24 hours do not count against it.</p>
+<p class="mkt-blog-footnote">Read 30 November 2026 on <a href="https://developers.facebook.com/docs/whatsapp/messaging-limits" target="_blank" rel="noopener noreferrer">Meta’s messaging limits documentation</a>.</p>
 
-<h2>What TopEdge AI charges</h2>
-<p>There are two ways to pay. On topedgeai.com plans start at ₹1,999 a month including GST, or ₹1,599 a month billed yearly, charged in rupees. Install from the Shopify App Store and Shopify bills you $19, $39 or $65 a month in USD instead. Full plans and limits are on the <a href="/pricing">pricing page</a>.</p>
-<p>On the Meta side we add nothing. You connect your own Meta WhatsApp account, Meta bills you directly on that account, and we never sit in the middle of that transaction. That is what lets you run the Business Manager comparison above against us and get a clean match, which is the only version of a 0 percent markup claim that is worth anything.</p>
-<p>The honest limitations, since this is a pricing post and you are comparing: we are a young product with a small review base, and COD to prepaid conversion sits on Growth and above rather than on the entry plan. If you need that specific flow, price the Growth plan, not Launch.</p>
+<h2 id="check-markup">How to check you are paying Meta’s rate</h2>
+<p>Open Meta Business Manager, go to your WhatsApp account and find the rate card for India. That page is specific to your account and it is the only number that will match your invoice.</p>
+<p>Then take one month and put the per-message total on your platform invoice next to the total in Business Manager for the same dates:</p>
+<ul>
+<li>They match, give or take rounding: your platform passes Meta through at cost.</li>
+<li>Your platform line is higher: the difference is the markup, and now you know its size.</li>
+<li>You cannot compare at all because you buy credits: that is its own answer.</li>
+</ul>
+<p>Ten minutes, once, and it does not depend on anyone being honest with you.</p>
 
-<h2>What to check before you commit</h2>
+<h2 id="topedge">What TopEdge AI charges, and where it is not the right fit</h2>
+<p>There are two ways to pay. On topedgeai.com plans are ₹1,999, ₹3,999 and ₹6,499 a month including GST, billed in rupees. Install from the Shopify App Store and Shopify bills you $19, $39 or $65 a month in USD instead. Plans and limits are on the <a href="/pricing">pricing page</a>.</p>
+<p>On the Meta side we add nothing. You connect your own Meta WhatsApp account, Meta bills that account directly, and the Business Manager check above gives a clean match.</p>
+<p>Where another option fits better, in plain words:</p>
+<ul>
+<li><strong>You want one prepaid bill.</strong> Because Meta bills you directly, you need your own Meta account with a payment method. A credit-wallet platform such as AiSensy puts everything on one invoice, at its higher rate.</li>
+<li><strong>You only need a chat button.</strong> If you send no automated messages, a free chat widget does the job and no per-message pricing applies.</li>
+<li><strong>You need COD to prepaid on the entry plan.</strong> It sits on Growth and above. Price the Growth plan, not Launch, if you need that flow.</li>
+</ul>
+<p>We are also a young product with a small review base, so read the listing before you install.</p>
+
+<h2 id="checklist">What to check before you commit</h2>
 <ol>
-<li>Open your Meta rate card. Write down the India marketing and utility numbers for your own account.</li>
-<li>Check your WABA's billing currency. If it is not INR, you have until 31 December 2026 to migrate.</li>
+<li>Open your Meta rate card and write down the India marketing and utility numbers for your own account.</li>
+<li>Check your messaging account’s billing currency. If it is not INR, you have until 31 December 2026.</li>
 <li>Model utility and marketing volumes separately. Do not blend them into one rate.</li>
-<li>Ask every vendor, in writing, what they charge per service reply past Meta's 1,000 free, and what they charge per AI message.</li>
-<li>Ask whether you are billed by Meta directly or buying credits from the vendor.</li>
-<li>Check which transactional flows are gated behind a higher plan.</li>
+<li>Ask every vendor, in writing, what it charges per service reply past Meta’s free 1,000, and per AI message.</li>
+<li>Ask whether Meta bills you directly or you buy credits from the vendor.</li>
+<li>Check which order and COD flows sit behind a higher plan.</li>
 </ol>
-<p>Next, see how the categories map to real flows in <a href="/blog/meta-whatsapp-cloud-api-shopify-templates">Meta template rules for Shopify</a>, why your utility templates get rejected in <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">template rejection fixes</a>, and what the cheapest useful setup looks like in <a href="/blog/best-whatsapp-automation-tools-shopify-india">WhatsApp automation tools for Shopify India</a>. If COD is where your money leaks, <a href="/features/cod-confirmation">COD confirmation on WhatsApp</a> is the flow to price first.</p>
+<p>Next, see how categories map to real flows in <a href="/blog/meta-whatsapp-cloud-api-shopify-templates">Meta template rules for Shopify</a>, why utility templates get rejected in <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">template rejection fixes</a>, and which tools fit a small budget in <a href="/blog/best-whatsapp-automation-tools-shopify-india">WhatsApp automation tools for Shopify India</a>. If COD is where your money leaks, <a href="/features/cod-confirmation">COD confirmation on WhatsApp</a> is the flow to price first.</p>
 `
   },
   {

@@ -319,8 +319,9 @@ export default function MetaRatesPage() {
               >
                 Meta’s WhatsApp pricing documentation
               </a>{' '}
-              on 21 October 2026, before 18% GST. Competitor figures come from each vendor’s own
-              published pricing page on the same date; Dondy’s was re-read on 8 November 2026. The
+              on 21 October 2026 and re-read unchanged on 30 November 2026, before 18% GST.
+              Competitor figures come from each vendor’s own published pricing page, re-read
+              unchanged on 30 November 2026. The
               Dondy row compares dollars with dollars: $0.01888 against the $0.0118 on Meta’s USD
               rate card, effective 1 October 2026. Dondy bills in dollars, so in rupees, at the
               ECB’s ₹93.92 to the dollar on 6 November 2026, that is about ₹1.77 a message
