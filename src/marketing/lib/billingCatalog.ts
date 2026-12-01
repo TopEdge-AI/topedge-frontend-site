@@ -352,8 +352,16 @@ export function offerPriceValidUntil(from = new Date()): string {
  * at build time and offerPriceValidUntil() stamps a year from the same moment,
  * so the pair always describes one window.
  */
-export function offerValidFrom(from = new Date()): string {
-  return from.toISOString().slice(0, 10);
+/**
+ * Date the current published prices took effect (plans became GST-inclusive on
+ * 25 Nov 2026, commit 3ca58e6). validFrom used to be the build date, which moved
+ * on every deploy across every page's Offers although no price had changed.
+ * Change this only when a price or plan really changes.
+ */
+export const PRICES_EFFECTIVE_FROM = '2026-11-25';
+
+export function offerValidFrom(): string {
+  return PRICES_EFFECTIVE_FROM;
 }
 
 export function catalogDefaultCycleOffersJsonLd(

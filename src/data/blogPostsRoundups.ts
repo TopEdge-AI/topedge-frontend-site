@@ -403,7 +403,7 @@ export const blogPostsRoundups: BlogPost[] = [
 
 <p>Shopify's own developer documentation, read 3 November 2026, states that <a href="https://shopify.dev/docs/storefronts/themes/architecture/layouts/checkout-liquid" target="_blank" rel="noopener noreferrer">checkout.liquid</a> "is now unsupported for the Information, Shipping, and Payment checkout steps", and that "checkout.liquid and additional scripts were sunset for the <strong>Thank you</strong> and <strong>Order status</strong> pages on August 28, 2025". Script tags went the same way: sunset on those pages on 28 August 2025 for Plus stores, and "sunset for non-Plus stores on August 26, 2026".</p>
 
-<p>Shopify's merchant-facing guide now writes it in the past tense: "<a href="https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade/thank-you-order-status-upgrade" target="_blank" rel="noopener noreferrer">August 26, 2026 was the deadline</a> for stores on a non-Plus Shopify subscription plan to upgrade" their Thank you and Order status pages, and "as of August 28, 2025, the additional scripts section in the Checkout settings is view-only".</p>
+<p>Shopify's merchant-facing guide, read on 3 November 2026 and since folded into its <a href="https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade" target="_blank" rel="noopener noreferrer">checkout upgrade guide</a>, put it in the past tense: "August 26, 2026 was the deadline for stores on a non-Plus Shopify subscription plan to upgrade" their Thank you and Order status pages, and "as of August 28, 2025, the additional scripts section in the Checkout settings is view-only".</p>
 
 <p>Why this matters for choosing an app: any thank-you page or order-status upsell that worked by injecting a script is gone, for every store, not just Plus. So the only question worth asking a vendor is whether its offer renders as a <strong>checkout UI extension</strong>. Every roundup published before late 2026 is quietly recommending apps against an architecture that no longer exists, and we found this deadline mentioned in <strong>none</strong> of the ranking pages we read.</p>
 
@@ -800,7 +800,6 @@ ${faqHtml(UPSELL_FAQS)}
       },
       {
         name: 'Paul Shapiro, formerly Head of Technical SEO at Shopify',
-        url: 'https://techseoboost.com/',
         description:
           'Ran technical SEO inside Shopify and founded TechSEO Boost. Worth following for how the platform thinks about search from the inside, which no outside consultant can give you.',
       },
@@ -974,7 +973,7 @@ ${faqHtml(UPSELL_FAQS)}
 
 <h3>9. Paul Shapiro, for how Shopify thinks about search internally</h3>
 
-<p>Paul Shapiro was <strong>Head of Technical SEO at Shopify</strong>, and he founded <a href="https://techseoboost.com/" target="_blank" rel="noopener noreferrer">TechSEO Boost</a>, described as the first technical SEO conference. Nobody else on any list we read offers the inside view of how the platform itself reasons about search, which is useful context for understanding why Shopify automates what it automates and refuses to let you edit the rest.</p>
+<p>Paul Shapiro was <strong>Head of Technical SEO at Shopify</strong>, and he founded TechSEO Boost, described as the first technical SEO conference. Nobody else on any list we read offers the inside view of how the platform itself reasons about search, which is useful context for understanding why Shopify automates what it automates and refuses to let you edit the rest.</p>
 
 <p><strong>Where to be careful, and we checked this:</strong> we could not verify his current role from a 2026-dated source. His own site still describes the Shopify role in the present tense but appears to be unmaintained, while a 2025 podcast bio places him at Uber. So treat "formerly Head of Technical SEO at Shopify" as the safe description, and do not approach him as an available consultant.</p>
 

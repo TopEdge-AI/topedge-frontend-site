@@ -122,7 +122,9 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 /solutions  /features  301!
 /solutions/*  /features  301!
 /ecommerce  /  301!
-/ai-caller  /features/ai-brain  301!
+# Voice calling is not a TopEdge AI feature, so no page is an equivalent: 410 (1 Dec 2026,
+# Google crawling-errors guidance: redirect only to an equivalent replacement).
+/ai-caller  /404.html  410!
 /ai-chatbot  /features  301!
 
 # Do not add `/blog/:file.jpg` or `/blog/*.jpg`. Netlify treats the
@@ -135,18 +137,21 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 
 # Retired thin / off-topic posts (GSC: Crawled – currently not indexed → 404)
 # 301 to closest live hub so Google stops treating soft-404 stubs as candidates.
-/blog/topedge-ai-banking-solutions-automation-security-2024  /blog  301!
-/blog/topedge-ai-banking-solutions-automation-security-2024/  /blog  301!
+# 1 Dec 2026: off-topic posts with no equivalent page now return 410 Gone. Google (crawling
+# errors guide, updated 27 Nov 2026): redirecting removed pages to unrelated pages is treated
+# as a soft 404; only redirect to an equivalent replacement.
+/blog/topedge-ai-banking-solutions-automation-security-2024  /404.html  410!
+/blog/topedge-ai-banking-solutions-automation-security-2024/  /404.html  410!
 /blog/evolution-of-ai-business-communication  /blog/ai-whatsapp-chatbot-for-shopify-india  301!
 /blog/evolution-of-ai-business-communication/  /blog/ai-whatsapp-chatbot-for-shopify-india  301!
-/blog/topedge-ai-voice-agents-vs-human-agents-2024  /blog/ai-whatsapp-chatbot-for-shopify-india  301!
-/blog/topedge-ai-voice-agents-vs-human-agents-2024/  /blog/ai-whatsapp-chatbot-for-shopify-india  301!
+/blog/topedge-ai-voice-agents-vs-human-agents-2024  /404.html  410!
+/blog/topedge-ai-voice-agents-vs-human-agents-2024/  /404.html  410!
 # Retired 2024/2025 AI posts that never had a rule, so they fell through to the
 # 404 catch-all (GSC 2026-08-14: "Crawled - currently not indexed"). The voice
-# post maps to the AI agent page, same target as /ai-caller; the generic
+# post returns 410 since 1 Dec 2026 (no equivalent page); the generic
 # automation post maps to the live ecommerce automation guide.
-/blog/ai-voice-agents-vs-human-receptionists-medical-roi-2025  /features/ai-brain  301!
-/blog/ai-voice-agents-vs-human-receptionists-medical-roi-2025/  /features/ai-brain  301!
+/blog/ai-voice-agents-vs-human-receptionists-medical-roi-2025  /404.html  410!
+/blog/ai-voice-agents-vs-human-receptionists-medical-roi-2025/  /404.html  410!
 /blog/ai-automation-revolutionizing-business-operations-2025  /blog/how-to-automate-ecommerce-store-india  301!
 /blog/ai-automation-revolutionizing-business-operations-2025/  /blog/how-to-automate-ecommerce-store-india  301!
 # Same retirement, missed when the four above were mapped on 2026-08-14. GSC

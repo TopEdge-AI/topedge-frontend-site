@@ -1,0 +1,51 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-01",
+ "results": [
+  {
+   "route": "/pricing",
+   "hard": [],
+   "soft": [],
+   "words": [
+    901,
+    901
+   ]
+  },
+  {
+   "route": "/tools/cart-recovery-calculator",
+   "hard": [],
+   "soft": [],
+   "words": [
+    761,
+    761
+   ]
+  },
+  {
+   "route": "/blog/best-shopify-app-for-abandoned-cart-recovery-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    8047,
+    8047
+   ]
+  },
+  {
+   "route": "/blog/best-shopify-upsell-apps",
+   "hard": [],
+   "soft": [],
+   "words": [
+    7588,
+    7600
+   ]
+  },
+  {
+   "route": "/blog/shopify-seo-experts",
+   "hard": [],
+   "soft": [],
+   "words": [
+    5212,
+    5212
+   ]
+  }
+ ]
+}

@@ -72,7 +72,7 @@ export const SOURCES = {
   },
   shopifyAbandoned: {
     id: 'shopifyAbandoned',
-    url: 'https://help.shopify.com/manual/orders/abandoned-checkouts',
+    url: 'https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts',
     label: 'Shopify’s own abandoned checkout documentation',
     publisher: 'Shopify',
     claim:
@@ -874,7 +874,7 @@ export const SOURCES = {
     label: 'Shopify’s Thank you and Order status upgrade guide',
     publisher: 'Shopify',
     claim:
-      'Written in the past tense as of this reading: "August 26, 2026 was the deadline for stores on a non-Plus Shopify subscription plan to upgrade" their Thank you and Order status pages. Also states "As of August 28, 2025, the additional scripts section in the Checkout settings is view-only" and that stores on the Pause and Build plan are upgraded automatically. Mentions neither upsell apps nor post-purchase offers.',
+      'Written in the past tense as of this reading: "August 26, 2026 was the deadline for stores on a non-Plus Shopify subscription plan to upgrade" their Thank you and Order status pages. Also states "As of August 28, 2025, the additional scripts section in the Checkout settings is view-only" and that stores on the Pause and Build plan are upgraded automatically. Mentions neither upsell apps nor post-purchase offers. On 1 December 2026 the URL 307s to the parent checkout-upgrade guide, which no longer carries these sentences; the post now cites the 3 November reading and links the parent guide.',
     verified: '2026-11-03',
   },
   shopifyCheckoutExtensions: {
@@ -1099,7 +1099,7 @@ export const SOURCES = {
     label: 'TechSEO Boost',
     publisher: 'TechSEO Boost',
     claim:
-      'The technical SEO conference founded by Paul Shapiro, described as the industry’s first conference dedicated to technical SEO. Shapiro’s former role as Head of Technical SEO at Shopify is the safe claim; no source dated 2026 confirming his current employer was found, so his current role is treated as unverified.',
+      'The technical SEO conference founded by Paul Shapiro, described as the industry’s first conference dedicated to technical SEO. Shapiro’s former role as Head of Technical SEO at Shopify is the safe claim; no source dated 2026 confirming his current employer was found, so his current role is treated as unverified. On 1 December 2026 techseoboost.com no longer resolves (DNS NXDOMAIN), so the post no longer links it.',
     verified: '2026-11-03',
   },
   screamingFrog: {

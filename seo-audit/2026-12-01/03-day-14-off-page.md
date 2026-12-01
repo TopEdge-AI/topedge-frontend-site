@@ -6,10 +6,10 @@ Drafts only. You sign in, submit and edit. Nothing below was submitted or change
 
 | Site | State today | Action for you |
 |---|---|---|
-| AlternativeTo | Not listed. Search for "topedge" returns "no apps was found"; /software/topedge-ai/about/ is a 404. | Create a free account and add the app (copy below). |
+| AlternativeTo | **Correction (owner screenshot, 1 Dec):** already submitted 29 Oct 2026, waiting 32 days in the normal review queue, so it is not public yet (public search shows "no apps", /software/topedge-ai/ is a 404). The submission cannot be edited while pending. AlternativeTo flags one missing optional field: Developer. | Add the Developer field (TopEdge AI, team@topedgeai.com) if the form allows it. Paid "Priority review" ($15) and "We finish it" ($29) are optional and your call; nothing in our rules needs them. Use the copy below once the listing goes live. |
 | SaaSHub | Listed at https://www.saashub.com/topedge-ai, signed in as the owner in the built-in browser. Description already uses the canonical sentence and the long form. | Fix four errors (list below). |
 
-## 1. AlternativeTo: new listing
+## 1. AlternativeTo: copy for when the pending listing goes live
 
 Where: https://alternativeto.net (sign in, then "Add application"). Check the form still exists before pasting.
 

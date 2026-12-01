@@ -61,7 +61,14 @@ const SHOULD_REDIRECT = [
   '/roi',
   '/blog/ai-chatbot-for-shopify',
   '/blog/cod-confirmation-whatsapp-reduce-rto-shopify',
+];
+
+/** Off-topic slugs retired with 410 Gone on 1 Dec 2026 (no equivalent page to redirect to). */
+const SHOULD_BE_410 = [
   '/blog/topedge-ai-voice-agents-vs-human-agents-2024',
+  '/blog/ai-voice-agents-vs-human-receptionists-medical-roi-2025',
+  '/blog/topedge-ai-banking-solutions-automation-security-2024',
+  '/ai-caller',
 ];
 
 /** Strings this release removed. Any of them means stale HTML is being served. */
@@ -155,6 +162,12 @@ for (const path of TEXT_FILES) {
 
 // --- consolidated slugs ----------------------------------------------------
 console.log('');
+for (const path of SHOULD_BE_410) {
+  const res = await get(`${ORIGIN}${path}`, UAS.Googlebot, 'manual');
+  if (res.status !== 410) problems.push(`${path}: expected 410, got ${res.status}`);
+  console.log(`  ${res.status === 410 ? '✓' : '✗'} ${path} → ${res.status}`);
+}
+
 for (const path of SHOULD_REDIRECT) {
   const res = await get(`${ORIGIN}${path}`, UAS.Googlebot, 'manual');
   const is3xx = res.status >= 300 && res.status < 400;
