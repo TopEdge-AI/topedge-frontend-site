@@ -3,7 +3,8 @@
  *
  * It loads /te-track.js (which carries the PostHog key, host and build hash itself) 1.5 s after `load` (a fixed delay rather than
  * requestIdleCallback: the landing pages run close to their byte budget). Nothing here runs before first paint. With no PostHog key the
- * snippet is empty and the page makes no tracking request at all.
+ * snippet is empty and the page makes no tracking request at all. The Meta pixel id
+ * (VITE_META_PIXEL_ID) also turns it on, since te-track.js carries the pixel too.
  */
 import fs from 'node:fs';
 import { execSync } from 'node:child_process';
@@ -28,7 +29,9 @@ export function siteRelease() {
  */
 export function trackingLoaderJs(viteEnv) {
   const key = String(viteEnv.VITE_POSTHOG_KEY || '').trim();
-  if (!/^phc_[A-Za-z0-9]+$/.test(key)) return '';
+  const pixel = String(viteEnv.VITE_META_PIXEL_ID || '').trim();
+  // te-track.js also carries the Meta pixel, so either one is reason to load it.
+  if (!/^phc_[A-Za-z0-9]+$/.test(key) && !/^\d{10,20}$/.test(pixel)) return '';
   // The key, host and release are baked into te-track.js (scripts/build-static-tracker.mjs);
   // the page only needs to load it. Scripts added from JS load async by default.
   return `addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='/te-track.js';document.head.append(s)},1500)});`;

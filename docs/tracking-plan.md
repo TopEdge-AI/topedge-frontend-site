@@ -11,6 +11,12 @@ Where things live:
 - PostHog goes through `https://topedgeai.com/t/*` (rules in `public/_redirects`).
 - Reports: the admin panel, **Website** page (`/admin/website`), fed by a daily pull of PostHog and
   Search Console in chatbot-backend (`services/admin/website/`).
+- Meta pixel (`VITE_META_PIXEL_ID`, set in netlify.toml): `src/marketing/lib/tracking/metaPixel.ts`
+  and the same rules in `static-entry.ts`. Consent-gated, off for internal browsers. Sends Meta
+  standard events, not the catalogue names: PageView on every page, ViewContent on pricing,
+  feature, compare and landing pages, Lead with `signup_click`, Contact with `whatsapp_sales_click`.
+  The dashboard adds CompleteRegistration and InitiateCheckout; the API adds CompleteRegistration
+  and Purchase over the Conversions API (same event ids, so Meta counts each once).
 
 In PostHog the `page_view` event is the standard `$pageview`, carrying the properties below.
 Events marked GA4 are also sent to Google Analytics.

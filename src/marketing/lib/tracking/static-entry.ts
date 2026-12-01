@@ -17,6 +17,10 @@
  * Things the landing pages already do inline and this file does NOT repeat:
  * te_attr / te_ref capture and the signup href (scripts/lp/attribution.js), the
  * GA4 cta_click and the Google Ads conversion on the trial button.
+ *
+ * The Meta pixel (id baked in from VITE_META_PIXEL_ID) follows the same rules as
+ * metaPixel.ts: consent-gated, never for internal browsers, PageView + ViewContent on
+ * load, Lead on a signup click, Contact on a WhatsApp sales click.
  */
 import catalogue from './catalogue.json';
 import phShared from './posthog-config.json';
@@ -56,6 +60,7 @@ declare global {
   const __TE_PH_KEY__: string;
   const __TE_PH_HOST__: string;
   const __TE_RELEASE__: string;
+  const __TE_META_PIXEL__: string;
   interface Window {
     __teSetHrefs?: () => void;
   }
@@ -112,6 +117,44 @@ declare global {
     return /(?:^|;\s*)te_internal=1/.test(d.cookie);
   };
   const internal = isInternal();
+
+  /* ---------------- Meta pixel (same rules as metaPixel.ts) ---------------- */
+
+  const PIXEL = typeof __TE_META_PIXEL__ === 'string' && /^\d{10,20}$/.test(__TE_META_PIXEL__) ? __TE_META_PIXEL__ : '';
+  type Fbq = ((...a: unknown[]) => void) & { queue: unknown[]; loaded: boolean; version: string; push: unknown; callMethod?: (...a: unknown[]) => void };
+  let pixelOn = false;
+  function fb(...args: unknown[]) {
+    if (!pixelOn) return;
+    try {
+      (w as unknown as { fbq: Fbq }).fbq(...args);
+    } catch {
+      /* ignore */
+    }
+  }
+  function bootPixel() {
+    if (pixelOn || !PIXEL || internal || !full()) return;
+    pixelOn = true;
+    const n = function (...a: unknown[]) {
+      if (n.callMethod) n.callMethod(...a);
+      else n.queue.push(a);
+    } as Fbq;
+    n.queue = [];
+    n.loaded = true;
+    n.version = '2.0';
+    n.push = n;
+    (w as unknown as { fbq: Fbq; _fbq: Fbq }).fbq = n;
+    (w as unknown as { _fbq: Fbq })._fbq = n;
+    fb('init', PIXEL);
+    fb('track', 'PageView');
+    const pt = pageTypeOf(location.pathname.replace(/\/+$/, '') || '/');
+    if (pt === 'landing_page' || pt === 'pricing' || pt === 'feature' || pt === 'compare') {
+      fb('track', 'ViewContent', { content_category: pt, content_name: pageSlugOf(location.pathname.replace(/\/+$/, '') || '/') });
+    }
+    const s = d.createElement('script');
+    s.async = true;
+    s.src = 'https://connect.facebook.net/en_US/fbevents.js';
+    d.head.appendChild(s);
+  }
 
   /* ---------------- touches (same rules as touch.ts) ---------------- */
 
@@ -313,9 +356,14 @@ declare global {
         const cycle = cls?.cycle || '';
         const leaves = dest !== 'internal';
         track('cta_click', { cta_id: ctaId, cta_label: label, section_id: section, destination: dest, plan, cycle, href: href.slice(0, 200) }, leaves);
-        if (dest === 'signup') track('signup_click', { link_text: label, plan, cycle, cta_id: ctaId, section_id: section }, true);
-        else if (dest === 'app_store') track('app_store_click', { link_text: label, cta_id: ctaId, section_id: section }, true);
-        else if (dest === 'whatsapp_sales') track('whatsapp_sales_click', { link_text: label, cta_id: ctaId, section_id: section }, true);
+        if (dest === 'signup') {
+          track('signup_click', { link_text: label, plan, cycle, cta_id: ctaId, section_id: section }, true);
+          fb('track', 'Lead', { content_name: plan || 'signup', ...(cycle ? { content_category: cycle } : {}), cta_id: ctaId });
+        } else if (dest === 'app_store') track('app_store_click', { link_text: label, cta_id: ctaId, section_id: section }, true);
+        else if (dest === 'whatsapp_sales') {
+          track('whatsapp_sales_click', { link_text: label, cta_id: ctaId, section_id: section }, true);
+          fb('track', 'Contact', { content_name: 'whatsapp_sales', cta_id: ctaId });
+        }
         else if (dest === 'outbound') track('outbound_click', { host: cls?.host, cta_id: ctaId, section_id: section }, true);
       } catch {
         /* ignore */
@@ -437,6 +485,7 @@ declare global {
     bannerEl = null;
     applyConsent();
     writeTouches();
+    if (choice === 'granted') bootPixel();
     const g = (w as unknown as { gtag?: (...a: unknown[]) => void }).gtag;
     if (g) {
       const v = choice === 'granted' ? 'granted' : 'denied';
@@ -468,4 +517,8 @@ declare global {
 
   showBanner(false);
   loadPostHog();
+  // After load + idle, like the React site: the pixel is never on the critical path.
+  const idle = () => ((w as unknown as { requestIdleCallback?: (f: () => void) => void }).requestIdleCallback || ((f: () => void) => w.setTimeout(f, 1)))(bootPixel);
+  if (d.readyState === 'complete') idle();
+  else w.addEventListener('load', idle, { once: true });
 })();

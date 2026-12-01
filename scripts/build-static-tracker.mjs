@@ -34,6 +34,7 @@ const GZIP_BUDGET = 7 * 1024;
 const viteEnv = resolveViteEnv();
 const key = String(viteEnv.VITE_POSTHOG_KEY || '').trim();
 const host = String(viteEnv.VITE_POSTHOG_HOST || '').trim();
+const metaPixel = String(viteEnv.VITE_META_PIXEL_ID || process.env.VITE_META_PIXEL_ID || '').trim();
 const release = process.env.COMMIT_REF || process.env.GITHUB_SHA ? siteRelease() : 'local';
 
 const result = await build({
@@ -41,6 +42,7 @@ const result = await build({
     __TE_PH_KEY__: JSON.stringify(/^phc_[A-Za-z0-9]+$/.test(key) ? key : ''),
     __TE_PH_HOST__: JSON.stringify(host),
     __TE_RELEASE__: JSON.stringify(release),
+    __TE_META_PIXEL__: JSON.stringify(/^\d{10,20}$/.test(metaPixel) ? metaPixel : ''),
   },
   entryPoints: [entry],
   bundle: true,

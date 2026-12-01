@@ -6,6 +6,12 @@
 # (avoids re-downloading ~260MB Chromium every deploy).
 [build.environment]
   PLAYWRIGHT_BROWSERS_PATH = "0"
+  # Meta pixel "TopEdge AI Website Pixel" (TopEdge Ai business, ad account
+  # "TopEdge AI - Ads" 2276291969582627). A pixel id is public: it ships in the
+  # page source, like the GA4 id. Kept here so it cannot be lost in one person's
+  # Netlify dashboard. Read at build time by src/marketing/lib/tracking/metaPixel.ts
+  # and scripts/build-static-tracker.mjs; consent-gated in the browser.
+  VITE_META_PIXEL_ID = "1000357309333700"
   # Do NOT set ENABLE_SLASH_301 here. Turned on 7 Nov 2026 and it took the
   # whole site down again: Netlify matches redirect `from` paths ignoring the
   # trailing slash, so `/x/ /x 301!` also fires on `/x` and loops, even with

@@ -16,7 +16,7 @@
 import { classifyHref, fallbackCtaId, hostOf, slugify } from './classify';
 import { currentPage, track } from './track';
 import { trackAdsConversion, ADS_LP_CTA_LABEL } from '../analytics';
-import { metaPixelLead } from './metaPixel';
+import { metaPixelContact, metaPixelLead } from './metaPixel';
 
 /* ------------------------------------------------------------------ */
 /* Clicks                                                              */
@@ -113,11 +113,12 @@ function onClick(e: MouseEvent): void {
       track('signup_click', { link_text: label, plan, cycle, cta_id: ctaId, section_id: section }, { beacon: true });
       // Secondary Google Ads conversion: reached signup. The account may not get created.
       trackAdsConversion(ADS_LP_CTA_LABEL, { page_path: page.path, plan });
-      metaPixelLead({ plan });
+      metaPixelLead({ plan, cycle, cta_id: ctaId });
     } else if (destination === 'app_store') {
       track('app_store_click', { link_text: label, cta_id: ctaId, section_id: section }, { beacon: true });
     } else if (destination === 'whatsapp_sales') {
       track('whatsapp_sales_click', { link_text: label, cta_id: ctaId, section_id: section }, { beacon: true });
+      metaPixelContact({ cta_id: ctaId });
     } else if (destination === 'outbound') {
       track('outbound_click', { host: cls?.host || hostOf(href), cta_id: ctaId, section_id: section }, { beacon: true });
     }

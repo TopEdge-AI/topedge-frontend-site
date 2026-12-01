@@ -21,7 +21,7 @@ import { onConsentChange } from './consent';
 import { bindCollectors, resetCollectorsForPage } from './collectors';
 import { initMetaPixel, metaPixelPageView } from './metaPixel';
 import { persistTouches } from './touch';
-import { isNotFound, setPageContext } from './track';
+import { currentPage, isNotFound, setPageContext } from './track';
 import { persistHeldAttribution } from '../attribution';
 import { persistHeldPartnerRef } from '../partnerRef';
 
@@ -69,6 +69,6 @@ export function pageView(pathWithSearch: string): void {
   };
   phPageView(pathWithSearch, props);
   trackPageView(pathWithSearch);
-  metaPixelPageView();
+  metaPixelPageView(currentPage());
   resetCollectorsForPage();
 }

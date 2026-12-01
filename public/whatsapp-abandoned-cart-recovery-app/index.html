@@ -501,6 +501,7 @@ if(SEND_TO&&!/te_internal=1/.test(document.cookie))window.gtag('event','conversi
 });
 }catch(e){}
 })();
+addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='/te-track.js';document.head.append(s)},1500)});
 </script>
 </body>
 </html>
