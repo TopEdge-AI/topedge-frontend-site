@@ -284,7 +284,7 @@ Dates assume one working session a day from Thu 3 Dec; a missed day moves every 
 
 | Day | Track A or B (the page) | Track D or off-page | Finding or cluster |
 |---|---|---|---|
-| 18 | **Changed 1 Dec (data):** the planned COD-confirmation-apps post has almost no India demand (cod order confirmation 20, cod verification 20, most variants none). Publish `/blog/gokwik-pricing-india` instead if Day 15 did not (draft in `2026-12-01/next-post/`; “gokwik pricing” 320, KD 0). Keep the WhatsApp vs IVR vs OTP table for `/features/cod-confirmation` | 3 outreach emails | H11, COD cluster |
+| 18 | **Track E (owner, 1 Dec):** new post `/blog/gallabox-pricing-india` if section 8.7 checks pass (gallabox pricing 390 a month, KD 1, measured 1 Dec; Gallabox does the same job as TopEdge AI, so its pricing searchers can buy from us). The COD-confirmation-apps post is out: almost no India demand (cod order confirmation 20, cod verification 20). Keep the WhatsApp vs IVR vs OTP table for `/features/cod-confirmation` | 3 outreach emails | H11, section 8.7 |
 | 19 | `/whatsapp-app-for-shopify`: "your options" table (Meta's free app, Shopify Messaging, a broadcast-first app, TopEdge AI), App Store button in the hero; inbound links from home (owner agrees), `/features`, `/pricing` and three posts | Link matrix, first 10 links (`04`, section 3) | H8, H10, M19 |
 | 20 | New board `/compare/shopify-messaging`. Verify first: the launch date (29 Jul or 28 Oct 2026) on Shopify's changelog | App Store review round (owner) | L11, cluster 1 |
 | 21 | New post `/blog/fake-cod-orders-shopify-india` | 3 outreach emails | COD cluster |
@@ -331,6 +331,38 @@ The stop rule in section 4 still applies: if India commercial impressions are fl
 7. **Checks before a deploy:** `npm run build:netlify` exits 0; `node scripts/check-landing-pages.mjs` (not in the build chain); people-first gate on changed pages; screenshots at 1440, 768 and 375 of every changed template.
 8. **After a deploy:** live check, IndexNow, the Search Console request list for the owner, the log row here.
 9. Label every claim in a report Verified, Estimate or Hypothesis, and never report a score that was not run.
+
+### 8.7 Track E: new buying-intent blog posts for 2027 (owner, 1 Dec 2026)
+
+**Why.** Days 3 to 14 mostly improved posts we already had. The owner wants new posts too: written for the ICP (Indian Shopify D2C founders, 100 to 1,500 orders a month, heavy COD), aimed at searches made by people choosing or about to choose a tool, and built to rank in Google and be cited by AI answers. Existing-page fixes (Track A) keep going alongside.
+
+**Rules for every Track E post (all of them, every time):**
+1. **Demand and fit first.** Before writing: one `get_keyword_metrics` call (2356, en) for the post's query family, the live India mobile SERP (`get_serp_results`, `finalUrls`), and the Search Console queries we already get on the topic. Write only if (a) the query has measured India demand or real Search Console impressions, (b) positions 3 to 10 are winnable (small sites, third parties, not only giants), and (c) the searcher can actually buy TopEdge AI. If any check fails, log why and take the next post in the queue. Traps stay out (DAILY-PROMPT 4.5, plus “gokwik review”: an employee-reviews SERP).
+2. **One owner per query.** Grep the repo and the keyword map first; if a page already owns the query, improve that page instead (Track A), never a second page.
+3. **Plan, build, verify with the skills, not memory:** the TopEdge blog SOP skill for layout and editorial (with the house overrides in DAILY-PROMPT 5.15), `topedge-positioning` for any sentence naming the product, and claude-seo in order: seo-drift baseline where a page changes, seo-content-brief, seo-page, seo-schema, seo-images, then seo-content, seo-geo, seo-technical, seo-sxo after the build.
+4. **2027 in the title, description and headings** (reading dates stay as read). Title 60 characters or fewer with “ | TopEdge AI”, description 110 to 160 and under about 920 px.
+5. **Question-first structure** (DAILY-PROMPT 5.16): Direct answer box, the searched question as the first H2 with a one-line answer, a “Which X is right for your Y?” section, a liftable table, an honest “where the other option is better” section, numbered FAQ from real queries under `faqHeading`.
+6. **Something only we can say, dated:** a price read that day, our rupee bill at 100, 500 and 1,500 orders, a real product screenshot, or a founder judgement. Every number in `sources.ts` or our catalog; GST basis stated on every bill.
+7. **On-page:** keyword in the URL, title, H1 and first sentence; hub link in the first 200 words; 3 links out to related posts or modules, 3 inbound from existing posts, one to /pricing; cover 1200x675 under 100 KB, real UI, no unverified badges, no AI faces.
+8. **Off-page for each post:** one honest outreach or listing angle drafted in that day's off-page file (drafts only, owner sends).
+9. **Gate:** google-search-policies penalty-safety gate in full (fact-check, people-first before and after, content_quality, spam table, review file for owner sign-off). Volume cap stays: at most one new or rewritten blog post a day, so a Track E day does no Track A rewrite (factual fixes only).
+
+**Queue (take in order; each item is checked against rule 1 on its day; measured volumes are India, OpenSEO, 1 Dec 2026 unless marked “check”):**
+
+| # | Day | Post | Main query (India demand) | Why the searcher can buy from us | Status |
+|---|---|---|---|---|---|
+| 1 | 15 | `/blog/gokwik-pricing-india` (kept by the owner, 1 Dec) | gokwik pricing 320, KD 0; kwikengage 1,900 is a brand query | Buyer fit is partial: GoKwik is mainly a checkout, which we do not replace; Kwik Engage, its WhatsApp tool, competes directly. The post must lead with Kwik Engage costs next to checkout costs and say plainly that TopEdge AI connects to GoKwik checkout. Draft: `2026-12-01/next-post/` | Drafted |
+| 2 | 18 | `/blog/gallabox-pricing-india` | gallabox pricing 390, KD 1 | Gallabox is a WhatsApp platform, a direct substitute | Queued |
+| 3 | 20 | Shopify website visitor tracking (slug after the keyword check) | check: track visitors on Shopify, Shopify tracking pixel, who visited my store | Our tracking pixel module (/features/analytics); no post covers it | Queued |
+| 4 | 21 | `/blog/fake-cod-orders-shopify-india` | check: fake cod orders, stop fake cod orders shopify | COD confirmation on every plan | Queued |
+| 5 | 23 | `/blog/how-to-enable-cod-shopify-india` | check: how to enable cod on shopify, shopify cod settings | Store owners setting up COD, then confirming it | Queued |
+| 6 | 24 | `/blog/whatsapp-marketing-for-shopify` | whatsapp marketing 4,400; whatsapp marketing tool 1,600; software 1,900 (check overlap with best-apps posts first) | Campaigns and journeys modules | Queued |
+| 7 | 26 | Why Shopify customers abandon carts, and the WhatsApp messages that bring them back (only if it does not overlap `/blog/whatsapp-abandoned-cart-recovery-shopify`) | check | Cart recovery module | Queued |
+| 8 | 28 | `/blog/shiprocket-engage-alternative-shopify` | check | Direct substitute for Shiprocket's WhatsApp tool | Queued |
+| 9 | 31 | WhatsApp promotional message examples for Shopify stores (pairs with the Day 22 template pages; one owner only) | promotional whatsapp messages 49,500, KD 5 | Template library and campaigns | Queued |
+| 10 | 33 | `/blog/bitespeed-pricing` (re-read bitespeed.co first) | bitespeed pricing (67 India impressions @ 14.6 on 28 Nov in Search Console) | Direct substitute | Queued |
+
+Existing posts that already own the core topics (improve them in Track A, never duplicate): WhatsApp abandoned cart recovery, best abandoned cart app India, COD to prepaid, how to reduce RTO with COD confirmation, RTO rate benchmark, WhatsApp API pricing, AiSensy, WATI and Interakt pricing, and the alternative posts. “wati alternative” (260 a month) belongs to the existing WATI alternative post.
 
 ### 8.6 What to take care of
 
