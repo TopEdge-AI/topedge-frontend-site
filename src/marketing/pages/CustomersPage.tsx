@@ -148,6 +148,10 @@ export default function CustomersPage() {
         description={PAGE_SEO.customers.description}
         keywords={PAGE_SEO.customers.keywords}
         path={PAGE_SEO.customers.path}
+        image="https://topedgeai.com/og/customers.jpg"
+        imageAlt="How a TopEdge AI rollout works in three steps: connect Shopify and WhatsApp, approve Meta templates, recover carts and COD"
+        imageWidth={1200}
+        imageHeight={630}
         noSuffix
         jsonLd={[
           organizationJsonLd(),

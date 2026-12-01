@@ -8,11 +8,11 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-11-27',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-11-30',
+  blogPosts: '2026-12-01',
   /** Last edit of feature / product page content. */
   featurePages: '2026-11-25',
   /** Last edit of published plan catalog (pricing Offers). */
-  pricing: '2026-11-29',
+  pricing: '2026-12-01',
 } as const;
 
 export const BLOG_DATES_BY_SLUG = {
@@ -52,7 +52,7 @@ export const BLOG_DATES_BY_SLUG = {
   "ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution": "2026-11-01",
   "interakt-pricing-india": "2026-11-15",
   "wati-pricing-india": "2026-11-15",
-  "aisensy-pricing-india": "2026-11-19",
+  "aisensy-pricing-india": "2026-12-01",
   "rto-meaning-ecommerce": "2026-11-17",
   "add-whatsapp-chat-button-shopify": "2026-11-15",
   "best-shipping-aggregators-logistics-tools-india": "2026-11-17"

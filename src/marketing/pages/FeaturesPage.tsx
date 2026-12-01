@@ -181,6 +181,10 @@ export default function FeaturesPage() {
         description={seo.description}
         keywords={seo.keywords}
         path={seo.path}
+        image="https://topedgeai.com/og/features.jpg"
+        imageAlt="TopEdge AI features page: journeys, campaigns, opt-in tools, audience CRM and Meta Manager cards"
+        imageWidth={1200}
+        imageHeight={630}
         noSuffix
         jsonLd={[
           organizationJsonLd(),

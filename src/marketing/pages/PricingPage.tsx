@@ -87,6 +87,10 @@ export default function PricingPage() {
         description={seo.description}
         keywords={seo.keywords}
         path={seo.path}
+        image="https://topedgeai.com/og/pricing.jpg"
+        imageAlt="TopEdge AI plan cards: 14-day free trial, then Launch, Growth and Scale with order limits, billed yearly in rupees"
+        imageWidth={1200}
+        imageHeight={630}
         noSuffix
         faqSchema={faqSchema}
         jsonLd={[

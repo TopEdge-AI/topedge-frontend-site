@@ -112,6 +112,10 @@ export default function CompareIndexPage() {
         description={PAGE_SEO.compare.description}
         keywords={PAGE_SEO.compare.keywords}
         path={PAGE_SEO.compare.path}
+        image="https://topedgeai.com/og/compare.jpg"
+        imageAlt="TopEdge AI comparison boards against WATI, AiSensy, Interakt, Bitespeed and Zoko, each with its reading date"
+        imageWidth={1200}
+        imageHeight={630}
         noSuffix
         jsonLd={[
           organizationJsonLd(),

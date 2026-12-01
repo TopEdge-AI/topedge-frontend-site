@@ -200,37 +200,32 @@ const AISENSY_PRICING_FAQS: Faq[] = [
   {
     question: 'Is AiSensy free?',
     answer:
-      'Partly: AiSensy has a Free Forever plan at ₹0, read on 12 November 2026, but broadcasting is not available on it. It gives you the WhatsApp Business API, a live chat inbox and template creation. To send campaigns you need a paid plan, from ₹1,500 a month, and every template message is charged on top.',
+      'Partly. AiSensy’s Free Forever plan costs ₹0, read on 1 December 2026, and gives you the WhatsApp Business API, a live chat inbox, template creation, ₹50 of sign-up credits and 1,000 free service replies a month. It cannot send broadcasts, so any campaign needs a paid plan from ₹1,500 a month, with every template message charged on top.',
   },
   {
     question: 'What does AiSensy charge per WhatsApp message in India?',
     answer:
-      'For Indian numbers AiSensy lists ₹1.09 per marketing message and ₹0.145 per utility, authentication and service message, effective 1 October 2026. The first 1,000 service messages a month are free. Meta’s own India rates are ₹0.8631 and ₹0.1150, so AiSensy is about 26% above Meta on every paid category.',
+      'AiSensy charges ₹1.09 per marketing message and ₹0.145 per utility, authentication and service message to Indian numbers, effective 1 October 2026 and re-read on 1 December 2026. The first 1,000 service messages a month are free. The rates are the same on Basic, Pro, Premium and Unlimited; only Enterprise has custom rates.',
   },
   {
-    question: 'Does AiSensy add a markup to Meta’s WhatsApp rates?',
+    question: 'Can I use AiSensy for under ₹1,000 a month?',
     answer:
-      'Yes. AiSensy’s published rates sit about 26% above Meta’s India card on marketing, utility, authentication and service messages, and they are the same on every paid plan. Every 1,000 marketing messages cost ₹226.90 more than at Meta’s rate, and every 1,000 utility messages ₹30 more.',
+      'Only on the Free Forever plan, which cannot broadcast. The cheapest paid option is AiSensy Basic billed yearly at ₹1,350 a month (₹16,200 a year), before GST and before any messages, read 1 December 2026. One thousand marketing messages add ₹1,090 on top of that.',
   },
   {
-    question: 'How much does an extra agent cost on AiSensy?',
+    question: 'Does AiSensy charge a setup fee?',
     answer:
-      'Extra agent seats are ₹750 a seat a month, read on 12 November 2026. Basic includes one owner and five agents, Premium includes one owner and nine agents, and Unlimited allows up to 200 agents.',
+      'No, not for the WhatsApp Business API itself. AiSensy’s pricing page says the API comes with no setup or procurement fee, read 1 December 2026. If you want an Indian virtual number instead of your own SIM, that add-on is ₹2,000 plus GST a year.',
+  },
+  {
+    question: 'Do AiSensy prices include GST?',
+    answer:
+      'No, AiSensy quotes its plans before GST. The plan cards on aisensy.com/pricing print no tax line, and AiSensy’s own India offer page lists the same Basic plan as “₹1,425 + GST” a month, read 1 December 2026. The pricing page does not say whether GST is also added to message credits, so ask AiSensy before your first recharge.',
   },
   {
     question: 'Is AiSensy cheaper on yearly billing?',
     answer:
-      'Yes, by 10%. Read on 12 November 2026, Basic is ₹1,500 a month billed monthly, ₹1,425 billed quarterly and ₹1,350 billed yearly; Pro is ₹3,200, ₹3,040 and ₹2,880; Premium is ₹9,100, ₹8,645 and ₹8,190. Message rates and add-on prices do not change with the billing cycle.',
-  },
-  {
-    question: 'What are AiSensy’s pricing plans?',
-    answer:
-      'AiSensy has five plans, read 12 November 2026: Free Forever at ₹0, Basic ₹1,500, Pro ₹3,200, Premium ₹9,100 and Unlimited ₹45,000 a month on monthly billing. Basic includes broadcasting, the shared inbox and the Shopify integration; Pro adds the campaign scheduler and click tracking; Premium adds 250 messages a second and downloadable reports. Chatbot Flows (₹2,500 a month) and the AI Chat Agent (₹1,350 a month) are sold separately on any plan.',
-  },
-  {
-    question: 'Is AiSensy cheaper than WATI?',
-    answer:
-      'On the plan price and on our worked bill, yes; per marketing message, no. AiSensy Basic is ₹1,500 a month (read 12 November 2026) against ₹2,999 for WATI Growth (read 10 November 2026), and at 500 orders a month with the same message mix the bills come to about ₹12,908 and ₹14,325 before taxes. But AiSensy charges ₹1.09 per marketing message against ₹1.0357 on WATI Growth, so a store that sends mostly campaigns keeps less of the saving.',
+      'Yes, by 10%. Read on 1 December 2026, AiSensy Basic is ₹1,500 a month billed monthly, ₹1,425 billed quarterly and ₹1,350 billed yearly; Pro is ₹3,200, ₹3,040 and ₹2,880; Premium is ₹9,100, ₹8,645 and ₹8,190. Message rates and add-on prices stay the same whichever cycle you pick.',
   },
 ];
 
@@ -916,7 +911,7 @@ ${faqHtml(WATI_FAQS)}
 <li><strong>Gallabox wants a quarter up front:</strong> ₹8,997 for Basic, against ₹1,500 a month on AiSensy that you can stop any month.</li>
 <li><strong>At 1,500 orders</strong> that mix is 30,000 marketing messages a month. Gallabox caps broadcast contacts per plan, so check your plan’s limit before you budget. If your campaigns need Essential, the bill rises to about ₹38,431.</li>
 </ul>
-<p>TopEdge AI’s App Store rupee figures are Shopify’s estimates from 9 November 2026 for $19, $39 and $65 a month. On topedgeai.com the plans are ₹1,999, ₹3,999 and ₹6,499 including GST, which comes to about ₹3,760, ₹13,033 and ₹33,830 on the same mix.</p>
+<p>TopEdge AI’s App Store rupee figures are Shopify’s estimates from 9 November 2026 for $19, $39 and $65 a month. On topedgeai.com the plans are ₹1,999, ₹3,999 and ₹6,499 including 18% GST, or ₹1,694, ₹3,389 and ₹5,508 before it, which comes to about ₹3,455, ₹12,422 and ₹32,838 before GST on the same mix.</p>
 
 <h3>Where Gallabox is the better pick</h3>
 <ul>
@@ -2491,7 +2486,7 @@ ${faqHtml(FUNNEL_FAQS)}
       'A Shopify store pays Interakt’s Shopify App Store prices, not its web plans. Interakt’s pricing page says the Shopify integration is only on its Shopify plan, listed from ₹1,973.48 a month on 9 November 2026.',
       'On the web plans, ₹999 Starter is Instagram only when billed monthly. Billed quarterly (₹3,499) or yearly (₹11,999), Starter can carry WhatsApp instead. Growth is ₹2,799 a month.',
       'Every WhatsApp message is billed at Interakt’s own rate: 10% to 12% above Meta on marketing and 22% to 39% above on utility. At 500 orders a month that is about ₹1,028 extra on the Shopify Growth plan.',
-      'At 500 orders a month with timed cart recovery, the bill is about ₹13,914 before GST on Interakt’s Shopify Growth plan, ₹12,699 on TopEdge AI Growth from the same App Store (₹13,033 if you sign up on our site) and ₹11,850 on Updatrr Growth.',
+      'At 500 orders a month with timed cart recovery, the bill is about ₹13,914 before GST on Interakt’s Shopify Growth plan, ₹12,699 on TopEdge AI Growth from the same App Store (₹12,422 if you sign up on our site) and ₹11,850 on Updatrr Growth.',
     ],
     slug: 'interakt-pricing-india',
     date: '2026-11-09',
@@ -2582,13 +2577,13 @@ ${faqHtml(FUNNEL_FAQS)}
 <table>
 <thead><tr><th>Orders a month</th><th>TopEdge AI on the Shopify App Store</th><th>TopEdge AI on topedgeai.com</th><th>Interakt Shopify Growth</th><th>Interakt Shopify Starter</th><th>Updatrr Growth</th></tr></thead>
 <tbody>
-<tr><td><strong>100</strong></td><td>₹3,546 (Launch)</td><td>₹3,760 (Launch)</td><td>₹5,814</td><td>₹3,961</td><td>₹4,577</td></tr>
-<tr><td><strong>500</strong></td><td>₹12,699 (Growth)</td><td>₹13,033 (Growth)</td><td>₹13,914</td><td>₹12,171</td><td>₹11,850</td></tr>
-<tr><td><strong>1,500</strong></td><td>₹33,439 (Scale)</td><td>₹33,830 (Scale)</td><td>₹34,292</td><td>₹32,825</td><td>₹30,147</td></tr>
+<tr><td><strong>100</strong></td><td>₹3,546 (Launch)</td><td>₹3,455 (Launch)</td><td>₹5,814</td><td>₹3,961</td><td>₹4,577</td></tr>
+<tr><td><strong>500</strong></td><td>₹12,699 (Growth)</td><td>₹12,422 (Growth)</td><td>₹13,914</td><td>₹12,171</td><td>₹11,850</td></tr>
+<tr><td><strong>1,500</strong></td><td>₹33,439 (Scale)</td><td>₹32,838 (Scale)</td><td>₹34,292</td><td>₹32,825</td><td>₹30,147</td></tr>
 </tbody>
 </table>
 </div>
-<p>TopEdge AI is our own app, so its columns come first; every column uses the same message mix. Monthly billing, before GST, subscription plus messages, on the plan each volume needs. TopEdge AI, like Interakt, sells its Shopify App Store plans in US dollars ($19, $39 and $65 a month), so both App Store columns use Shopify’s own rupee estimates from 9 November 2026; Shopify adds a 1.5% currency fee to either when it converts. On topedgeai.com, TopEdge AI bills ₹1,999, ₹3,999 and ₹6,499 in rupees, including GST. TopEdge AI and Updatrr pass Meta’s rate through, so their message line is Meta’s: ₹1,760.70, ₹9,033.50 and ₹27,330.50. Interakt’s message line on Growth is ₹1,961, ₹10,061 and ₹30,439. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s $29.99 Growth plan</a>, read 9 November 2026, is converted at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026.</p>
+<p>TopEdge AI is our own app, so its columns come first; every column uses the same message mix. Monthly billing, before GST, subscription plus messages, on the plan each volume needs. TopEdge AI, like Interakt, sells its Shopify App Store plans in US dollars ($19, $39 and $65 a month), so both App Store columns use Shopify’s own rupee estimates from 9 November 2026; Shopify adds a 1.5% currency fee to either when it converts. On topedgeai.com, TopEdge AI bills ₹1,999, ₹3,999 and ₹6,499 in rupees including 18% GST, so the table uses ₹1,694, ₹3,389 and ₹5,508, the same plans before GST. TopEdge AI and Updatrr pass Meta’s rate through, so their message line is Meta’s: ₹1,760.70, ₹9,033.50 and ₹27,330.50. Interakt’s message line on Growth is ₹1,961, ₹10,061 and ₹30,439. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s $29.99 Growth plan</a>, read 9 November 2026, is converted at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026.</p>
 
 <h3>What the table says</h3>
 <ul>
@@ -2743,15 +2738,15 @@ ${faqHtml(INTERAKT_PRICING_FAQS)}
 <table>
 <thead><tr><th>Orders a month</th><th>TopEdge AI on the Shopify App Store</th><th>TopEdge AI on topedgeai.com</th><th>WATI</th><th>Updatrr Growth</th></tr></thead>
 <tbody>
-<tr><td><strong>100</strong></td><td>₹3,546 (Launch)</td><td>₹3,760 (Launch)</td><td>₹5,584 (Growth)</td><td>₹4,577</td></tr>
-<tr><td><strong>500</strong></td><td>₹12,699 (Growth)</td><td>₹13,033 (Growth)</td><td>₹14,325 (Growth)</td><td>₹11,850</td></tr>
-<tr><td><strong>1,500</strong></td><td>₹33,439 (Scale)</td><td>₹33,830 (Scale)</td><td>₹38,522 (Pro)</td><td>₹30,147</td></tr>
+<tr><td><strong>100</strong></td><td>₹3,546 (Launch)</td><td>₹3,455 (Launch)</td><td>₹5,584 (Growth)</td><td>₹4,577</td></tr>
+<tr><td><strong>500</strong></td><td>₹12,699 (Growth)</td><td>₹12,422 (Growth)</td><td>₹14,325 (Growth)</td><td>₹11,850</td></tr>
+<tr><td><strong>1,500</strong></td><td>₹33,439 (Scale)</td><td>₹32,838 (Scale)</td><td>₹38,522 (Pro)</td><td>₹30,147</td></tr>
 </tbody>
 </table>
 </div>
 <p>TopEdge AI is our own app, so its columns come first; every column uses the same message mix. Monthly billing, before GST, subscription plus messages. WATI’s message line is ₹2,116 at 100 orders, ₹10,857 at 500 and ₹31,555 at 1,500. At Meta’s rate the same messages cost ₹1,761, ₹9,034 and ₹27,331, which is what TopEdge AI and Updatrr pass through.</p>
 <p>We price 1,500 orders on Pro because that mix is 30,000 marketing messages a month and Growth lists 15,000 broadcasts. If your marketing volume stays under that cap, Growth at 1,500 orders works out to about ₹36,315.</p>
-<p>TopEdge AI’s App Store plans are billed by Shopify in US dollars ($19, $39 and $65 a month); the rupee figures are Shopify’s estimates from 9 November 2026. On topedgeai.com the plans are ₹1,999, ₹3,999 and ₹6,499 including GST. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s $29.99 Growth plan</a>, read 9 November 2026, is converted at the same ECB rate.</p>
+<p>TopEdge AI’s App Store plans are billed by Shopify in US dollars ($19, $39 and $65 a month); the rupee figures are Shopify’s estimates from 9 November 2026. On topedgeai.com the plans are ₹1,999, ₹3,999 and ₹6,499 including 18% GST, so the table uses ₹1,694, ₹3,389 and ₹5,508, the same plans before GST. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s $29.99 Growth plan</a>, read 9 November 2026, is converted at the same ECB rate.</p>
 
 <h3>What the numbers say</h3>
 <ul>
@@ -2791,46 +2786,57 @@ ${faqHtml(WATI_PRICING_FAQS)}
   },
   {
     id: 64,
-    title: 'AiSensy Pricing in India (2026): Rates and Bill',
+    title: 'AiSensy Pricing India (2027): Plans and Rates',
     description:
-      'AiSensy pricing read 12 Nov 2026: ₹1.09 per marketing message, plans from ₹1,500 a month, add-ons, and a Shopify store’s bill at 100, 500 and 1,500 orders.',
+      'AiSensy pricing, read 1 Dec 2026: plans from ₹1,500 a month plus GST, ₹1.09 per marketing message, and a worked bill for a Shopify store.',
     summary: [
-      'AiSensy charges ₹1.09 per marketing message and ₹0.145 per utility or service message to Indian numbers, re-read 19 November 2026. That is about 26% above Meta’s own rates, on every paid plan.',
-      'Plans are Basic ₹1,500, Pro ₹3,200, Premium ₹9,100 and Unlimited ₹45,000 a month on monthly billing. Quarterly billing saves 5% and yearly saves 10%.',
-      'Chatbot Flows (₹2,500 a month), the AI Chat Agent (₹1,350 a month) and extra agents (₹750 each) are sold separately on top of any plan.',
-      'A Shopify store with 500 orders a month pays about ₹12,908 before taxes on AiSensy Basic. At 1,500 orders it is about ₹36,013, and the message rate is most of the gap to other tools.',
+      'AiSensy charges a plan fee plus every message: Basic ₹1,500, Pro ₹3,200, Premium ₹9,100 or Unlimited ₹45,000 a month, then ₹1.09 per marketing message and ₹0.145 per utility or service message to Indian numbers, re-read 1 December 2026.',
+      'The message rates are about 26% above Meta’s own India card and do not fall on bigger plans. Only the new Enterprise plan, for 5 lakh+ messages a month, has custom rates.',
+      'AiSensy quotes plans before GST. Chatbot Flows (₹2,500 a month), the AI Chat Agent (₹1,350 a month) and extra seats (₹750 each) cost extra on any plan.',
+      'Before GST, a Shopify store with 500 orders a month pays about ₹12,908 on AiSensy Basic and ₹12,422 on TopEdge AI Growth. At 1,500 orders the gap is about ₹3,175, because AiSensy’s rates add ₹7,182 a month over Meta’s.',
     ],
     slug: 'aisensy-pricing-india',
     date: '2026-11-12',
-    updated: '2026-11-19',
+    updated: '2026-12-01',
     readTime: '8 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
     image: '/blog/aisensy-pricing-india-v2.jpg',
     imageWebp: '/blog/aisensy-pricing-india-v2.webp',
     imageAlt:
-      'AiSensy pricing in India: ₹1.09 per marketing message and ₹0.145 per utility message against Meta’s rates, with plans from ₹1,500 a month',
+      'AiSensy Pricing in India cover with cards for 50,000 monthly messages, a ₹0.115 Meta rate and a +26% markup',
     keywords: [
       'aisensy pricing',
       'aisensy pricing india',
-      'aisensy pricing plans',
+      'aisensy price',
+      'aisensy plans',
       'aisensy per message cost',
+      'aisensy free plan',
       'aisensy charges',
       'aisensy review',
-      'aisensy shopify pricing',
-      'aisensy markup',
     ],
+    faqHeading: 'Frequently asked questions about AiSensy pricing',
     faqs: AISENSY_PRICING_FAQS,
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>AiSensy pricing in India is <strong>₹1.09 per marketing message and ₹0.145 per utility, authentication or service message</strong>, about 26% above Meta’s rates, plus a plan at <strong>₹1,500 (Basic), ₹3,200 (Pro), ₹9,100 (Premium) or ₹45,000 (Unlimited) a month</strong>, re-read on 19 November 2026. A 500-order Shopify store pays about <strong>₹12,908 a month</strong> on Basic, against ₹12,699 on TopEdge AI Growth.</p>
+<p>AiSensy pricing in India is a plan of <strong>₹1,500 (Basic), ₹3,200 (Pro), ₹9,100 (Premium) or ₹45,000 (Unlimited) a month</strong> before GST, plus <strong>₹1.09 per marketing message and ₹0.145 per utility, authentication or service message</strong>, re-read on 1 December 2026. Before GST, a 500-order Shopify store pays about <strong>₹12,908 a month</strong> on Basic, against ₹12,422 on TopEdge AI Growth.</p>
 </details>
 
-<p><strong>Checked 12 November 2026, re-read 19 November 2026.</strong> We read <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy’s pricing page</a> on monthly, quarterly and yearly billing, and <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">its Shopify App Store listing</a>. This page is part of our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>. Weighing Gallabox too? Our <a href="/blog/aisensy-alternative-shopify-india#aisensy-vs-gallabox-price-message-rates-and-shopify-features">AiSensy vs Gallabox comparison</a> prices both on the same bill. <a href="/about">TopEdge AI</a> sells a competing Shopify app, so where AiSensy is cheaper or better below, we say so.</p>
+<p><strong>Read on 1 December 2026; first checked 12 November.</strong> We went through <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy’s pricing page</a> on all three billing tabs, its India offer page and <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">its Shopify App Store listing</a>. This page belongs to our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>, and the <a href="/blog/aisensy-alternative-shopify-india#aisensy-vs-gallabox-price-message-rates-and-shopify-features">AiSensy vs Gallabox comparison</a> prices Gallabox on the same bill. <a href="/about">TopEdge AI</a> sells a competing Shopify app, so where AiSensy comes out cheaper or better below, we say so.</p>
+
+<h2>How much does AiSensy cost in India?</h2>
+<p>AiSensy costs ₹1,500 to ₹45,000 a month for the plan, and every message you send is billed on top. A bill has four parts:</p>
+<ol>
+<li><strong>The plan fee.</strong> Billed monthly, or 5% less quarterly and 10% less yearly.</li>
+<li><strong>Message credits.</strong> Prepaid. ₹1.09 for each marketing message and ₹0.145 for each utility, authentication or service message to an Indian number.</li>
+<li><strong>Add-ons.</strong> Chatbot Flows, the AI Chat Agent and extra agent seats are never inside a plan.</li>
+<li><strong>GST.</strong> Plan prices are quoted before tax. AiSensy’s own <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">India offer page</a> prints Basic as “₹1,425 + GST” a month.</li>
+</ol>
+<p>Brands sending more than 5 lakh messages a month are pointed to a new Enterprise plan with custom rates. Everything below is the self-serve pricing a Shopify store actually sees.</p>
 
 <h2>AiSensy per message cost against Meta’s rates</h2>
-<p>Start here, because on AiSensy the messages cost more than the plan once you send at any volume. AiSensy prints one rate table on every paid plan card. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India card</a>, effective 1 October 2026, is the second column.</p>
+<p>Once you send at any volume, messages cost more than the plan, so this table matters most. AiSensy prints the same four rates on every paid plan card. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India card</a>, effective 1 October 2026 and unchanged when we read it on 30 November, is the second column.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Message to an Indian number</th><th>Meta</th><th>AiSensy</th><th>Difference</th><th>Extra per 1,000 messages</th></tr></thead>
@@ -2842,16 +2848,16 @@ ${faqHtml(WATI_PRICING_FAQS)}
 </tbody>
 </table>
 </div>
-<p>Three details from the page that change a bill:</p>
+<p>Three lines on the pricing page change what you actually pay:</p>
 <ul>
-<li><strong>The rate does not fall on bigger plans.</strong> Basic, Pro, Premium and Unlimited all show the same four numbers. WATI and Interakt lower their rates as you move up. AiSensy does not.</li>
-<li><strong>Utility messages are charged inside the 24-hour window too.</strong> Order confirmed, shipped and delivered are utility messages.</li>
-<li><strong>Billing is prepaid.</strong> You recharge WhatsApp Conversation Credits and messages draw them down.</li>
+<li><strong>Moving up a plan does not lower the rate.</strong> Basic, Pro, Premium and Unlimited show identical numbers. WATI and Interakt cut their rates on higher tiers; AiSensy does not.</li>
+<li><strong>Order updates are charged even inside the 24-hour window.</strong> Order confirmed, shipped and delivered are utility messages, so a reply from the customer does not make them free.</li>
+<li><strong>You pay in advance.</strong> Messages draw down WhatsApp Conversation Credits that you recharge separately from the plan.</li>
 </ul>
-<p>For Meta’s full card by category, see our <a href="/pricing/meta-rates">India rate card page</a>.</p>
+<p>Meta’s full card by category is on our <a href="/pricing/meta-rates">India rate card page</a>.</p>
 
-<h2>AiSensy plans on monthly, quarterly and yearly billing</h2>
-<p>The toggle on the page changes every paid plan. Quarterly saves 5% and yearly saves 10%.</p>
+<h2>AiSensy pricing plans on monthly, quarterly and yearly billing</h2>
+<p>We clicked each billing tab on 1 December 2026. Quarterly saves 5% and yearly saves 10% on every paid plan; message rates do not change.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Plan</th><th>Billed monthly</th><th>Billed quarterly</th><th>Billed yearly</th><th>Agents</th></tr></thead>
@@ -2861,79 +2867,82 @@ ${faqHtml(WATI_PRICING_FAQS)}
 <tr><td><strong>Pro</strong></td><td>₹3,200</td><td>₹3,040</td><td>₹2,880</td><td>As Basic</td></tr>
 <tr><td><strong>Premium</strong></td><td>₹9,100</td><td>₹8,645</td><td>₹8,190</td><td>1 owner and 9 agents</td></tr>
 <tr><td><strong>Unlimited</strong></td><td>₹45,000</td><td>₹42,750</td><td>₹40,500</td><td>Up to 200</td></tr>
+<tr><td><strong>Enterprise</strong></td><td colspan="3">Custom price and custom message rates</td><td>For 5 lakh+ messages a month</td></tr>
 </tbody>
 </table>
 </div>
-<p>All figures are per month. Quarterly is charged as ₹4,275, ₹9,120 and ₹25,935 a quarter. Yearly is charged as ₹16,200, ₹34,560 and ₹98,280 a year.</p>
-<p>What moves you up a plan, per the page:</p>
-<ul>
-<li><strong>Basic</strong> has broadcasting, retargeting, the shared inbox, Shopify and WooCommerce integrations, 2 audience segments and 40 messages a second.</li>
-<li><strong>Pro</strong> adds the campaign scheduler, click tracking, budget analytics, 10 segments and failed-message retry.</li>
-<li><strong>Premium</strong> adds 250 messages a second, number masking, downloadable reports, 50 segments and one webhook.</li>
-</ul>
+<p>All figures are per month, before GST. Quarterly is charged as ₹4,275, ₹9,120, ₹25,935 and ₹1,28,250 a quarter. Yearly is charged up front as ₹16,200, ₹34,560, ₹98,280 and ₹4,86,000.</p>
 
-<h3>Three add-ons that are not in any plan</h3>
+<h3>Add-ons you pay for on any plan</h3>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Add-on</th><th>Price a month</th><th>What the page says it is</th></tr></thead>
+<thead><tr><th>Add-on</th><th>Price</th><th>What AiSensy says it covers</th></tr></thead>
 <tbody>
-<tr><td>Chatbot Flows</td><td>₹2,500</td><td>Keyword and rule-based chatbot flows with a drag-and-drop builder</td></tr>
-<tr><td>AI Chat Agent</td><td>₹1,350</td><td>1,000 AI messages. More are charged separately</td></tr>
-<tr><td>Extra agent</td><td>₹750 a seat</td><td>Seats beyond the ones your plan includes</td></tr>
+<tr><td>Chatbot Flows</td><td>₹2,500 a month</td><td>Five keyword and rule-based chatbots with a drag-and-drop builder</td></tr>
+<tr><td>AI Chat Agent</td><td>₹1,350 a month</td><td>1,000 AI messages; more are charged separately</td></tr>
+<tr><td>Extra agent</td><td>₹750 a seat a month</td><td>Logins beyond the ones your plan includes</td></tr>
+<tr><td>Indian virtual number</td><td>₹2,000 + GST a year</td><td>A number for the API without keeping a SIM</td></tr>
 </tbody>
 </table>
 </div>
-<p>Chatbot and AI replies are service messages, so they also cost ₹0.145 each after the 1,000 free ones. A store on Basic with Chatbot Flows pays ₹4,000 a month before a single message.</p>
+<p>Chatbot and AI replies count as service messages, so after the free 1,000 they also cost ₹0.145 each. Basic with Chatbot Flows is ₹4,000 a month before a single message goes out.</p>
+
+<h2>Which AiSensy plan is best for you?</h2>
+<h3>Free Forever: if you only need the API and an inbox</h3>
+<p>It gets you the WhatsApp Business API, a Blue Tick application and live chat at ₹0. It cannot broadcast, so it suits a store that only answers customers who message first.</p>
+<h3>Basic or Pro for a Shopify store?</h3>
+<p>Basic already carries the Shopify integration, broadcasting and retargeting, which covers cart and order messages. Pro adds the campaign scheduler, click tracking, budget analytics and automatic retries for ₹1,700 more a month, which pays off only if you run scheduled campaigns every week.</p>
+<h3>Premium or Unlimited for a large team</h3>
+<p>Premium adds 250 messages a second, number masking, downloadable reports and nine agents. Unlimited lifts that to 200 agents and 1,000 messages a second with an account manager, at ₹45,000 a month.</p>
 
 <h2>AiSensy review in five lines</h2>
 <ol>
-<li><strong>Rating:</strong> 4.1 out of 5 from 57 reviews on the Shopify App Store, re-read 19 November 2026. 31 are five-star and 13 are one-star.</li>
-<li><strong>Best at:</strong> broadcasts. Scheduling, retargeting, click tracking and segments are where the plans differ.</li>
+<li><strong>Rating:</strong> 4.1 out of 5 from 56 reviews on the Shopify App Store, read 1 December 2026: 31 five-star, 9 four-star, 3 three-star and 13 one-star.</li>
+<li><strong>How it bills Shopify stores:</strong> the App Store listing shows only a one-time ₹92.95 charge. Plans and message credits are paid to AiSensy directly.</li>
+<li><strong>Best at:</strong> broadcasts. Scheduling, retargeting, click tracking and segments are what separate the plans.</li>
 <li><strong>Cheapest part:</strong> the subscription. ₹1,500 a month with five agents is below most Indian rivals.</li>
-<li><strong>Costliest part:</strong> the message rate. 26% above Meta on every category, on every plan.</li>
-<li><strong>Check before you buy:</strong> whether your flows need the ₹2,500 Chatbot Flows add-on, and how many replies a month you send past the free 1,000.</li>
+<li><strong>Costliest part:</strong> the message rate, 26% above Meta on every category and every self-serve plan.</li>
 </ol>
-<p>This is a reading of published pages, not a hands-on test. For the feature-by-feature view see <a href="/compare/aisensy">TopEdge AI vs AiSensy</a>, or the four-way <a href="/compare/topedge-vs-wati-vs-interakt-vs-aisensy">WATI vs Interakt vs AiSensy</a> board. If you have already decided to move, read the <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative guide</a>.</p>
+<p>This is a reading of published pages, not a hands-on test. For a feature-by-feature board see <a href="/compare/aisensy">TopEdge AI vs AiSensy</a>, or the four-way <a href="/compare/topedge-vs-wati-vs-interakt-vs-aisensy">WATI vs Interakt vs AiSensy</a> board. If you have already decided to move, read the <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative guide</a>.</p>
 
-<h2>What a Shopify store pays at 100, 500 and 1,500 orders</h2>
-<p><strong>Assumptions, so you can redo this with your own numbers.</strong> Per order we assume 20 marketing messages, 3 utility messages and 6 customer-service replies, with the first 1,000 replies a month free. This is an estimate, not a benchmark. It is the same mix as our <a href="/blog/wati-pricing-india">WATI pricing</a> and <a href="/blog/interakt-pricing-india">Interakt pricing</a> pages, so the three can be compared row by row.</p>
+<h2>What a Shopify store pays on AiSensy at 100, 500 and 1,500 orders</h2>
+<p><strong>How we built this bill.</strong> Each order is assumed to cause 20 marketing sends (campaigns and cart reminders across the list), 3 order updates and 6 support replies, and the 1,000 free replies come off first. That is 2,000 marketing and 300 utility messages at 100 orders, 10,000, 1,500 and 2,000 billable replies at 500, and 30,000, 4,500 and 8,000 at 1,500. Swap in your own counts; the rates are in the table above. Our <a href="/blog/wati-pricing-india">WATI pricing</a> and <a href="/blog/interakt-pricing-india">Interakt pricing</a> pages run the same counts, so their rows line up with these.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Orders a month</th><th>TopEdge AI on the Shopify App Store</th><th>TopEdge AI on topedgeai.com</th><th>AiSensy Basic</th><th>Updatrr Growth</th></tr></thead>
+<thead><tr><th>Orders a month</th><th>TopEdge AI on topedgeai.com</th><th>TopEdge AI on the Shopify App Store</th><th>AiSensy Basic</th><th>Updatrr Growth</th></tr></thead>
 <tbody>
-<tr><td><strong>100</strong></td><td>₹3,546 (Launch)</td><td>₹3,760 (Launch)</td><td>₹3,724</td><td>₹4,577</td></tr>
-<tr><td><strong>500</strong></td><td>₹12,699 (Growth)</td><td>₹13,033 (Growth)</td><td>₹12,908</td><td>₹11,850</td></tr>
-<tr><td><strong>1,500</strong></td><td>₹33,439 (Scale)</td><td>₹33,830 (Scale)</td><td>₹36,013</td><td>₹30,147</td></tr>
+<tr><td><strong>100</strong></td><td>₹3,455 (Launch)</td><td>₹3,527 (Launch)</td><td>₹3,724</td><td>₹4,577</td></tr>
+<tr><td><strong>500</strong></td><td>₹12,422 (Growth)</td><td>₹12,659 (Growth)</td><td>₹12,908</td><td>₹11,850</td></tr>
+<tr><td><strong>1,500</strong></td><td>₹32,838 (Scale)</td><td>₹33,373 (Scale)</td><td>₹36,013</td><td>₹30,147</td></tr>
 </tbody>
 </table>
 </div>
-<p>TopEdge AI is our own app, so its columns come first; every column uses the same message mix. Monthly billing, before taxes, subscription plus messages. AiSensy’s message line is ₹2,224 at 100 orders, ₹11,408 at 500 and ₹34,513 at 1,500. At Meta’s rate the same messages cost ₹1,761, ₹9,034 and ₹27,331, which is what TopEdge AI and Updatrr pass through.</p>
-<p>We price AiSensy on Basic with no add-ons, which is its cheapest workable case. On Pro add ₹1,700 a month. With Chatbot Flows add ₹2,500.</p>
-<p>TopEdge AI’s App Store plans are billed by Shopify in US dollars ($19, $39 and $65 a month); the rupee figures are Shopify’s estimates from 9 November 2026. On topedgeai.com the plans are ₹1,999, ₹3,999 and ₹6,499 including GST. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s $29.99 Growth plan</a>, read 9 November 2026, is converted at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026.</p>
+<p>Every column is a monthly bill before GST: plan plus messages, on the same counts. TopEdge AI is our own app, so its columns come first. AiSensy’s message line is ₹2,224, ₹11,408 and ₹34,513. TopEdge AI and Updatrr pass Meta’s rate through, so theirs is ₹1,761, ₹9,034 and ₹27,331.</p>
+<p>Where the plan prices come from: TopEdge AI charges ₹1,999, ₹3,999 and ₹6,499 a month on topedgeai.com including 18% GST, which is ₹1,694, ₹3,389 and ₹5,508 before it. On the App Store the same plans are $19, $39 and $65, billed by Shopify in US dollars; the rupee figures are the estimates Shopify showed on 1 December 2026. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s Growth plan</a>, $29.99 when we re-read it on 1 December, is converted at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026. AiSensy is priced on Basic with no add-ons, its cheapest workable case; on Pro add ₹1,700, with Chatbot Flows add ₹2,500.</p>
 
-<h3>What the numbers say</h3>
+<h3>What the bill shows</h3>
 <ul>
-<li><strong>At 100 and 500 orders AiSensy Basic is within about ₹200 of TopEdge AI.</strong> It is ₹36 cheaper than TopEdge AI on topedgeai.com at 100 orders and ₹125 cheaper at 500. The low subscription cancels the higher message rate.</li>
-<li><strong>At 1,500 orders the message rate wins.</strong> AiSensy’s rates add ₹7,182 a month over Meta’s. The bill is about ₹2,200 to ₹2,600 above TopEdge AI and about ₹5,900 above Updatrr.</li>
+<li><strong>At 100 orders the plans are close.</strong> AiSensy Basic is ₹269 a month above TopEdge AI Launch on topedgeai.com and ₹197 above it on the App Store. The cheap subscription almost cancels the higher message rate.</li>
+<li><strong>The markup grows with your volume and the plan fee does not.</strong> At 500 orders AiSensy is ₹486 above TopEdge AI Growth. At 1,500 orders its rates add ₹7,182 over Meta’s, and the bill is ₹3,175 above TopEdge AI Scale.</li>
 <li><strong>Updatrr Growth is the cheapest column at 500 and 1,500 orders.</strong> It states no markup on Meta’s fees and publishes no order limit.</li>
-<li><strong>TopEdge AI Launch is capped at 100 orders</strong> and does not include COD-to-prepaid conversion or Journey Branch. Those start on Growth.</li>
-<li><strong>The crossover is your marketing volume.</strong> Every 1,000 marketing messages cost ₹226.90 more on AiSensy. A store that sends few campaigns keeps most of the subscription saving.</li>
+<li><strong>TopEdge AI Launch stops at 100 orders</strong> and does not include COD-to-prepaid conversion or Journey Branch. Those start on Growth.</li>
+<li><strong>Your campaign volume decides it.</strong> Every 1,000 marketing messages cost ₹226.90 more on AiSensy, so a store that sends few campaigns keeps most of the subscription saving.</li>
 </ul>
 
 <h2>Where AiSensy is the better pick</h2>
 <ul>
 <li><strong>You are not on Shopify.</strong> TopEdge AI only works with Shopify stores. AiSensy works with any business that has a WhatsApp number.</li>
 <li><strong>You want to start at ₹0.</strong> The Free Forever plan gives you the API and a chat inbox. TopEdge AI has a 14-day trial, capped at 20 orders and 200 sends, and no free plan.</li>
-<li><strong>You send few messages.</strong> Under a few thousand marketing messages a month, a ₹1,500 plan beats a ₹3,999 one even with the markup.</li>
-<li><strong>Broadcasting is the whole job.</strong> Scheduling, retargeting and click tracking are AiSensy’s core, and it lists Click-to-WhatsApp ad tools on every plan.</li>
-<li><strong>You ship more than 1,500 orders a month.</strong> TopEdge AI’s largest published plan stops there. AiSensy publishes no order cap.</li>
+<li><strong>You send few campaigns.</strong> Below about 8,000 marketing messages a month, AiSensy Basic at ₹1,500 costs less than TopEdge AI Growth at ₹3,389 before GST, markup included.</li>
+<li><strong>Broadcasting is the whole job.</strong> Scheduling, retargeting and click tracking are AiSensy’s core, and Click-to-WhatsApp ad tools sit on every plan, the free one included.</li>
+<li><strong>You ship more than 1,500 orders a month.</strong> TopEdge AI’s largest published plan stops there. AiSensy publishes no order cap and has an Enterprise tier above Unlimited.</li>
 </ul>
-<p>A Shopify-only app fits better when most of your sends are order, shipping and COD updates at volume, or when you want <a href="/features/cod-confirmation">WhatsApp COD confirmation for Shopify</a> and <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> running without building chatbot rules. <a href="/pricing">TopEdge AI pricing</a> shows what each plan includes.</p>
+<p>A Shopify-only suite fits better when most of your sends are order, shipping and COD updates at volume, or when you want <a href="/features/cod-confirmation">WhatsApp COD confirmation for Shopify</a> and <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> running without building chatbot rules. Both are modules of TopEdge AI, all-in-one D2C software for Shopify stores, built as one suite. <a href="/pricing">TopEdge AI pricing</a> shows what each plan includes.</p>
 <p>If the Meta line is the part you want to understand first, start with <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>.</p>
 
-${faqHtml(AISENSY_PRICING_FAQS)}
+${faqHtml(AISENSY_PRICING_FAQS, 'Frequently asked questions about AiSensy pricing')}
 
-<p class="mkt-blog-footnote">Sources, read 12 November 2026 and re-read unchanged on 19 November 2026: <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing page</a> (monthly, quarterly and yearly views, per-message rates and add-ons) and <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">AiSensy on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a> and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a> read 9 November 2026. Exchange rate from the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> for 6 November 2026. TopEdge AI prices from our <a href="/pricing">pricing page</a>.</p>
+<p class="mkt-blog-footnote">What we read, and when. On 1 December 2026: the <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing page</a> on its monthly, quarterly and yearly tabs, including rates, add-ons and the Enterprise tier; AiSensy’s <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">India offer page</a> for the GST wording; <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">AiSensy on the Shopify App Store</a>; <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>; and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. On 30 November 2026: Meta’s India rates in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>, effective 1 October 2026. Dollar conversions use the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> rate for 6 November 2026. TopEdge AI’s website prices are on our <a href="/pricing">pricing page</a>.</p>
 `,
   },
   {

@@ -36,6 +36,9 @@ type MarketingSEOProps = {
   path: string;
   image?: string;
   imageAlt?: string;
+  /** Pixel size of a non-default og:image; emitted as og:image:width/height when given. */
+  imageWidth?: number;
+  imageHeight?: number;
   keywords?: string;
   noSuffix?: boolean;
   /** Soft-404 / auth handoff pages — keep out of the index */
@@ -78,6 +81,8 @@ export default function MarketingSEO({
   path,
   image = DEFAULT_OG_IMAGE,
   imageAlt = OG_IMAGE_ALT_DEFAULT,
+  imageWidth,
+  imageHeight,
   keywords,
   noSuffix = false,
   noIndex = false,
@@ -157,11 +162,17 @@ export default function MarketingSEO({
       <meta property="og:description" content={description} />
       <meta property="og:image" content={image} />
       <meta property="og:image:alt" content={imageAlt} />
-      {image === DEFAULT_OG_IMAGE ? (
-        <meta property="og:image:width" content={String(OG_IMAGE_WIDTH)} />
+      {image === DEFAULT_OG_IMAGE || (imageWidth && imageHeight) ? (
+        <meta
+          property="og:image:width"
+          content={String(image === DEFAULT_OG_IMAGE ? OG_IMAGE_WIDTH : imageWidth)}
+        />
       ) : null}
-      {image === DEFAULT_OG_IMAGE ? (
-        <meta property="og:image:height" content={String(OG_IMAGE_HEIGHT)} />
+      {image === DEFAULT_OG_IMAGE || (imageWidth && imageHeight) ? (
+        <meta
+          property="og:image:height"
+          content={String(image === DEFAULT_OG_IMAGE ? OG_IMAGE_HEIGHT : imageHeight)}
+        />
       ) : null}
       {type === 'article' && articlePublished ? (
         <meta property="article:published_time" content={articlePublished} />

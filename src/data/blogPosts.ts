@@ -1219,7 +1219,7 @@ export const blogPosts: BlogPost[] = [
 <table>
 <thead><tr><th>Tool</th><th>Platform fee a month</th><th>Published markup on Meta's lines</th><th>Indicative all-in before GST</th></tr></thead>
 <tbody>
-<tr><td><strong>TopEdge AI Growth</strong></td><td>₹3,999 (₹3,199 yearly)</td><td>0%</td><td><strong>About ₹13,033</strong></td></tr>
+<tr><td><strong>TopEdge AI Growth</strong></td><td>₹3,999 incl. GST (₹3,389 before GST; ₹3,199 incl. GST yearly)</td><td>0%</td><td><strong>About ₹12,422</strong></td></tr>
 <tr><td>Interakt Shopify Growth</td><td>₹3,852.99 on the Shopify App Store (Shopify’s rupee estimate, read 9 Nov 2026). AI agents need Premier at ₹9,303.55</td><td>Own rates on Growth: ₹0.958 marketing, ₹0.150 utility, ₹0.128 service, about 11% to 30% above Meta. ₹10,061 of message cost on this volume</td><td><strong>About ₹13,914</strong> without AI, about ₹19,258 on Premier with AI agents</td></tr>
 <tr><td>AiSensy</td><td>Basic ₹1,500 to Pro ₹3,200, plan dependent</td><td>₹1.09 marketing and ₹0.145 utility and service, about 26% above Meta on both lines. ₹11,408 of message cost, +₹2,374 on this volume</td><td><strong>From about ₹12,908 on Basic</strong></td></tr>
 <tr><td>Zoko Plus</td><td>$79.99 (about ₹7,500) + $15 per agent above 5</td><td>5,000 conversations included, then metered</td><td><strong>From about ₹16,550</strong></td></tr>
