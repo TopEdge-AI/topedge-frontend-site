@@ -3881,7 +3881,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="phase-3-paid">Phase 3: Pouring Paid Fuel on Organic Fire (Scaling)</h2>
 <p>Once you see a consistent frequency of organic orders, your product is proven. Now it is time to burn some fuel and hit scale velocity.</p>
-<p>Start with <strong>Meta Awareness Campaigns</strong>. Influencer marketing works incredibly well when paired with top-of-funnel paid awareness campaigns. The paid ads act as the fuel for the influencer content you've already created.</p>
+<p>Start with <strong>Meta Awareness Campaigns</strong>. Influencer marketing works incredibly well when paired with top-of-funnel paid awareness campaigns. The paid ads act as the fuel for the influencer content you've already created. Before you set a budget, check <a href="/blog/facebook-ads-cost-india-by-category">what Facebook ads cost in India for your category</a>.</p>
 <p>Once your awareness campaigns are running and gathering data, immediately introduce <strong>Sale Offer Campaigns</strong> at the bottom of the funnel to capture the demand you just generated.</p>
 
 <h2 id="golden-axe-topedge">The Golden Axe: Fixing Leaky Funnels with TopEdge AI</h2>
@@ -4151,7 +4151,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Count the lost ad spend and ClickPost puts the fully loaded loss at ₹450 to ₹900 per parcel.</p>
+<p>Count the lost ad spend and ClickPost puts the fully loaded loss at ₹450 to ₹900 per parcel. Our <a href="/blog/facebook-ads-cost-india-by-category">Facebook ads cost by category</a> guide shows how that lifts the CAC per delivered order.</p>
 <p>Here is the monthly bill at a 25% COD RTO rate and ₹200 per parcel, next to the cost of confirming every order once on WhatsApp at Meta’s ₹0.1150 utility rate and the TopEdge AI plan that covers that volume. The last column is how many returns a month the confirmation step has to prevent to pay for itself.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -4355,7 +4355,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Treat keyword volume as a ceiling, not a forecast.</strong> 20,000 monthly searches is the whole market, split across Amazon, Flipkart, every existing brand and you. A realistic early share of that is low single-digit percent, so sanity-check that the resulting order count can actually cover your costs before you commit.</p>
 
 <h3>Validate before you buy inventory</h3>
-<p>Do not order 500 units on a good feeling. Run a small Meta campaign, around ₹3,000 to ₹5,000, to a basic product page. Clicks, add-to-carts and enquiry messages are real signals. If nothing happens after ₹5,000 of spend, move on. This kind of cheap validation has saved many sellers lakhs in dead inventory.</p>
+<p>Do not order 500 units on a good feeling. Run a small Meta campaign, around ₹3,000 to ₹5,000, to a basic product page. Clicks, add-to-carts and enquiry messages are real signals. If nothing happens after ₹5,000 of spend, move on. This kind of cheap validation has saved many sellers lakhs in dead inventory. For what clicks and customers usually cost in your category, see <a href="/blog/facebook-ads-cost-india-by-category">Facebook ads cost in India by category</a>.</p>
 <p><strong>Decide what counts as a pass before you spend the money.</strong> Written down, in advance: for example, 2% of landing-page visitors adding to cart. Without a threshold set beforehand you will interpret whatever happens as encouraging, because by then you want the product to work.</p>
 <p><strong>Add-to-cart is the signal, not clicks.</strong> A click means the creative worked. An add-to-cart means the product and the price worked, which is the thing under test. If clicks are healthy and carts are empty, the problem is the offer, and no amount of better advertising fixes that.</p>
 <p><strong>Keep the offer honest.</strong> Running the test at a discount you cannot sustain validates a product that does not exist. Test at the price you intend to charge, with the shipping you intend to charge, because unexpected cost at checkout is one of the most common reasons carts are abandoned anywhere.</p>

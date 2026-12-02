@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import '../../../styles/demo-video.css';
+import { mediaUrl } from '../../../lib/media'; // film files only: posters stay on this origin (often the LCP image)
 
 export type DemoVideoGlow =
   | 'violet'
@@ -294,9 +295,9 @@ export default function DemoProductVideoFrame({
           {/* Narrow first: the browser takes the first matching source, so the
               mobile encode must precede the desktop fallback. */}
           {mobileSrc ? (
-            <source src={mobileSrc} media={NARROW} type="video/mp4" />
+            <source src={mediaUrl(mobileSrc)} media={NARROW} type="video/mp4" />
           ) : null}
-          <source src={src} type="video/mp4" />
+          <source src={mediaUrl(src)} type="video/mp4" />
         </video>
       </div>
     </div>

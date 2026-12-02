@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { mediaUrl } from '../../lib/media';
 
-const DESKTOP_SRC = '/marketing/demos/topedge-launch-v2.mp4';
-const MOBILE_SRC = '/marketing/demos/topedge-launch-v2-mobile.mp4';
+// Film files come from the media CDN when uploaded (lib/media.ts); the poster
+// stays on this origin because it is the LCP image and is preloaded here.
+const DESKTOP_SRC = mediaUrl('/marketing/demos/topedge-launch-v2.mp4');
+const MOBILE_SRC = mediaUrl('/marketing/demos/topedge-launch-v2-mobile.mp4');
 const POSTER = '/marketing/demos/topedge-launch-poster-v2.webp';
 
 /** Small-screen cut is 1280x720 and ~7.6 MB against ~13.4 MB for the desktop file. */

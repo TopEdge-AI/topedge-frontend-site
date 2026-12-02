@@ -151,6 +151,51 @@ export const SOURCES = {
       'Read 29 November 2026 (page dated 7 June 2026, by GoKwik’s Director of Product Program): “India’s average RTO rate is about 23.18%, according to GoKwik’s analysis and internal data (based on 180 Mn+ shoppers), tier III cities contribute to the maximum number of returns to origins. On a state level, shoppers from Bihar cause the highest number of RTOs, at about 34.06% annually.” Also: 60-70% of RTOs stem from low buying intent and only 20-25% from logistics issues. GoKwik sells a COD and RTO product suite, so these are vendor network figures.',
     verified: '2026-11-29',
   },
+  adssarthiD2cBenchmarks: {
+    id: 'adssarthiD2cBenchmarks',
+    url: 'https://adssarthi.com/blog/d2c-performance-marketing-benchmarks-india-2026.html',
+    label: 'AdsSarthi’s India D2C ad benchmarks 2026',
+    publisher: 'AdsSarthi',
+    claim:
+      'Read 2 December 2026 (published 13 May 2026 by Rohtash Tiwari, founder of AdsSarthi, an agency). “Median ranges across Indian D2C brands spending ₹2L–₹50L/month on Meta and Google combined”; no brand count or sample size; no jewellery category. Annual averages (Meta): Fashion & Apparel CPM ₹90–140, CTR 1.3–2.0%, CPC ₹6–10, Meta ROAS 3.0–4.5x, blended CAC ₹260–490, AOV ₹900–1,800 (off-peak CPM ₹80–110, CAC ₹280–520; festival peak CPM ₹130–200, CAC ₹220–420). Beauty & Skincare CPM ₹110–180, CTR 1.6–2.4%, CPC ₹7–11, ROAS 3.2–5.2x, CAC ₹300–560, AOV ₹700–1,400. Health & Wellness CPM ₹95–145, CTR 1.4–2.1%, ROAS 2.8–4.2x, CAC ₹320–660. Food & Gourmet CPM ₹80–120, CTR 1.5–2.3%, ROAS 2.5–4.0x, CAC ₹190–420. Home Décor & Furniture CPM ₹95–145, CTR 1.0–1.6%, ROAS 2.8–4.4x, CAC ₹550–1,300, AOV ₹2,800–9,000. Consumer Electronics CPM ₹130–200, CTR 1.1–1.8%, ROAS 3.2–5.5x, CAC ₹750–1,900, AOV ₹2,500–10,000. Off-peak = Jan to Mar and Jun to Aug; peak = Sep to Nov. The author calls them “calibration anchors, not hard targets”; the FAQ gives some CPM ranges that differ from the tables.',
+    verified: '2026-12-02',
+  },
+  nicoDigitalMetaCost: {
+    id: 'nicoDigitalMetaCost',
+    url: 'https://www.nicodigital.com/performance-marketing/meta-ads-cost-in-india-cpm-cpc-benchmarks/',
+    label: 'Nico Digital’s Facebook ads cost in India by industry',
+    publisher: 'Nico Digital',
+    claim:
+      'Read 2 December 2026 (dated 13 November 2026, by Aditya Kathotia, an agency founder). Compiles Paid Media World (Jan 2026), upGrowth (Sep 2026), Vgraple and Scalify Labs; “No third-party guide publishes a sample size”; ranges are “a planning band, not a quote”. Ecommerce / D2C (general): CPM ₹120 to 240, CPC ₹4 to 16, CPA ₹180 to 450 (up to ₹300 to 1,500 per purchase). Fashion and apparel D2C: CPM ₹80 to 140, CPC ₹4 to 11, CPA ₹280 to 480 (Paid Media World, Jan 2026). CPM by audience (Scalify Labs): broad India-wide ₹15 to 35, lookalike 1 to 3% ₹40 to 90, website visitors ₹50 to 120.',
+    verified: '2026-12-02',
+  },
+  localiqFacebookBenchmarks: {
+    id: 'localiqFacebookBenchmarks',
+    url: 'https://localiq.com/blog/facebook-advertising-benchmarks/',
+    label: 'LocaliQ and WordStream Facebook ad benchmarks',
+    publisher: 'LocaliQ (WordStream)',
+    claim:
+      'Read 2 December 2026 (last updated 23 September 2026; data window, sample and geography not stated; not India-specific). Traffic campaigns, all industries: CTR 1.93% (prior year 1.71%), CPC $0.60 (prior $0.70). By industry: Apparel / Fashion & Jewelry CTR 1.51%, CPC $0.71; Beauty & Personal Care 2.73%, $0.50; Furniture 1.90%, $0.64; Health & Fitness 1.86%, $0.64; Home & Home Improvement 1.76%, $0.63; Restaurants & Food 2.68%, $0.45; Shopping, Collectibles & Gifts 1.88%, $0.59. Lead campaigns, all industries: CTR 2.70%, CPC $1.80, conversion rate 8.54%, cost per lead $27.39.',
+    verified: '2026-12-02',
+  },
+  metaAdsPricing: {
+    id: 'metaAdsPricing',
+    url: 'https://www.facebook.com/business/ads/pricing',
+    label: 'Meta’s Facebook and Instagram ads pricing overview',
+    publisher: 'Meta',
+    claim:
+      'Read 2 December 2026: “The recommended practice is to start with at least $5 for your budget and to choose a duration over six days.” Also: “Set a sufficient budget to use over the course of at least seven days.” Cost factors named: campaign objective, budget, and “ad specifications (ad quality, bidding strategy, and performance goal)”; “there isn’t a one-size-fits-all answer”.',
+    verified: '2026-12-02',
+  },
+  wittelsbachMetaBenchmarks: {
+    id: 'wittelsbachMetaBenchmarks',
+    url: 'https://www.wittelsbach.ai/post/meta-ads-benchmarks-for-indian-e-commerce-brands-2026',
+    label: 'Bach.ai’s Meta ads benchmarks for Indian ecommerce',
+    publisher: 'Bach.ai',
+    claim:
+      'Read 2 December 2026 (published 14 May 2026, updated 2 October 2026). Publishes no category CPM, CPC, CPA or ROAS and says it found “no named public source” for them; only CTR from LocaliQ. Gives formulas: CPC = CPM ÷ (CTR × 1,000); break-even ROAS = 1 ÷ contribution margin, with the example that a 2.4x ROAS loses money at a 35% margin (break-even about 2.86x).',
+    verified: '2026-12-02',
+  },
   gokwikPricing: {
     id: 'gokwikPricing',
     url: 'https://www.gokwik.co/pricing',

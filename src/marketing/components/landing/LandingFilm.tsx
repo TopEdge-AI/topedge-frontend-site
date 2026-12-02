@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { HOME_FILMS } from '../../data/homeFeatureMedia';
+import { mediaUrl } from '../../lib/media';
 
 export type HomeFilmId = keyof typeof HOME_FILMS;
 
@@ -48,7 +49,7 @@ export default function LandingFilm({ film, label }: { film: HomeFilmId; label: 
     <video
       ref={ref}
       className="mkt-lp-film"
-      poster={media.poster}
+      poster={mediaUrl(media.poster)}
       muted
       loop
       playsInline
@@ -57,8 +58,8 @@ export default function LandingFilm({ film, label }: { film: HomeFilmId; label: 
       width={1600}
       height={900}
     >
-      {media.mobileSrc && <source src={media.mobileSrc} type="video/mp4" media="(max-width: 640px)" />}
-      <source src={media.src} type="video/mp4" />
+      {media.mobileSrc && <source src={mediaUrl(media.mobileSrc)} type="video/mp4" media="(max-width: 640px)" />}
+      <source src={mediaUrl(media.src)} type="video/mp4" />
     </video>
   );
 }

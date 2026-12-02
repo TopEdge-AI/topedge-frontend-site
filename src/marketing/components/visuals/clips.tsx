@@ -7,6 +7,7 @@
  * plays while visible; reduced-motion users get the result poster, no video.
  */
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { mediaUrl } from '../../lib/media';
 
 type Clip = {
   /** Base path without extension, e.g. /marketing/feature-clips/journeys/t1 */
@@ -99,8 +100,8 @@ function HeroClip({ clip, label, fallback }: { clip: Clip; label: string; fallba
   // correctly cropped into the 4:3 phone frame before playback starts.
   const html =
     `<video class="fclip__media" autoplay muted loop playsinline preload="auto" poster="${main}-poster.jpg${q}" aria-hidden="true">` +
-    `<source src="${b}-m.mp4${q}" type="video/mp4" media="${PHONE_HERO}">` +
-    `<source src="${main}.mp4${q}" type="video/mp4"></video>`;
+    `<source src="${mediaUrl(`${b}-m.mp4`)}${q}" type="video/mp4" media="${PHONE_HERO}">` +
+    `<source src="${mediaUrl(`${main}.mp4`)}${q}" type="video/mp4"></video>`;
 
   useEffect(() => {
     const v = box.current?.querySelector('video');
@@ -179,7 +180,7 @@ function SlotClip({ clip, label, wide, fallback }: { clip: Clip; label: string; 
   return (
     <div ref={box} className={`fclip${wide ? ' fclip--wide' : ' fclip--square'}${sq ? ' is-sq' : ''}`} role="img" aria-label={label}>
       {reduced ? (
-        near ? <img className="fclip__media" src={`${base}-result.jpg?v=${V}`} alt="" decoding="async" /> : null
+        near ? <img className="fclip__media" src={mediaUrl(`${base}-result.jpg?v=${V}`)} alt="" decoding="async" /> : null
       ) : (
         <video
           key={base}
@@ -189,12 +190,12 @@ function SlotClip({ clip, label, wide, fallback }: { clip: Clip; label: string; 
           loop
           playsInline
           preload="none"
-          poster={near ? `${base}-poster.jpg?v=${V}` : undefined}
+          poster={near ? mediaUrl(`${base}-poster.jpg?v=${V}`) : undefined}
           aria-hidden="true"
           onError={() => setFailed(true)}
         >
-          {near ? <source src={`${base}.webm?v=${V}`} type="video/webm" /> : null}
-          {near ? <source src={`${base}.mp4?v=${V}`} type="video/mp4" onError={() => setFailed(true)} /> : null}
+          {near ? <source src={mediaUrl(`${base}.webm?v=${V}`)} type="video/webm" /> : null}
+          {near ? <source src={mediaUrl(`${base}.mp4?v=${V}`)} type="video/mp4" onError={() => setFailed(true)} /> : null}
         </video>
       )}
     </div>

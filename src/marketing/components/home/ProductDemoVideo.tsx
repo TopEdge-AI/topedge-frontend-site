@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import '../../styles/demo-video.css';
+import { mediaUrl } from '../../lib/media';
 
 type ProductDemoVideoProps = {
   src: string;
@@ -105,8 +106,8 @@ export default function ProductDemoVideo({
         <video
           ref={videoRef}
           className="mkt-demo-video__el"
-          src={activeSrc}
-          poster={poster}
+          src={mediaUrl(activeSrc)}
+          poster={mediaUrl(poster)}
           muted
           loop
           playsInline

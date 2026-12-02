@@ -27,6 +27,10 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { loadBillingCatalog, resolveViteEnv } from './load-billing-catalog.mjs';
 import { injectTracking, trackingLoaderJs, trackingSnippet } from './lib/tracking-snippet.mjs';
+import { mediaUrl, MEDIA_ORIGIN } from './lib/media-cdn.mjs';
+// Landing pages run close to their byte budget: a CDN film URL is written as "~/path"
+// and page.js expands "~" from <body data-cdn>, so the host appears once per page.
+const cdnShort = (src) => { const u = mediaUrl(src); return MEDIA_ORIGIN && u.startsWith(MEDIA_ORIGIN) ? '~' + u.slice(MEDIA_ORIGIN.length) : u; };
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -728,8 +732,9 @@ const homeFilm = (name) => {
   const base = `/marketing/feature-clips/home/${name}`;
   if (!fs.existsSync(path.join(root, 'public', `${base}.mp4`))) throw new Error(`no home film ${base}.mp4`);
   return {
-    lg: `${base}.mp4?v=${HOME_FILM_V}`,
-    sm: `${base}-mobile.mp4?v=${HOME_FILM_V}`,
+    lg: cdnShort(`${base}.mp4?v=${HOME_FILM_V}`),
+    sm: cdnShort(`${base}-mobile.mp4?v=${HOME_FILM_V}`),
+    // Posters stay on this origin: on the landing pages they are the above-the-fold image.
     poster: `${base}-poster.jpg?v=${HOME_FILM_V}`,
     posterSm: `${base}-mobile-poster.jpg?v=${HOME_FILM_V}`,
   };
@@ -1134,8 +1139,8 @@ const SHOPIFY_BUTTON = `<a class="btn btn-out" data-cta="shopify" href="${SHOPIF
 
 
 const VIDEO = {
-  lg: '/marketing/demos/topedge-launch-v2.mp4',
-  sm: '/marketing/demos/topedge-launch-v2-mobile.mp4',
+  lg: cdnShort('/marketing/demos/topedge-launch-v2.mp4'),
+  sm: cdnShort('/marketing/demos/topedge-launch-v2-mobile.mp4'),
   poster: '/marketing/demos/topedge-launch-poster-v2.webp',
   label: 'TopEdge AI launch film: turning Shopify visitors into WhatsApp contacts, recovering abandoned carts, and confirming COD orders before dispatch.',
 };
@@ -1160,7 +1165,7 @@ function filmHtml(v = VIDEO) {
                poster="${v.poster}" width="1280" height="720"
                data-lg="${v.lg}" data-sm="${v.sm}"
                aria-label="${esc(v.label)}">
-          <p>Your browser cannot play this video. <a href="${v.lg}">Download it instead</a>.</p>
+          <p>Your browser cannot play this video. <a href="${v.lg.replace(/^~/, '')}">Download it instead</a>.</p>
         </video>
       </figure>`;
 }
@@ -1885,7 +1890,7 @@ ${headSeo(page)}
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
 <style>${purgeCss(css + variantCss, usedClasses([body, analytics], [behavior, attribution]))}</style>
 </head>
-<body>
+<body${MEDIA_ORIGIN ? ` data-cdn="${MEDIA_ORIGIN}"` : ''}>
 ${body}
 ${analytics}<script>
 ${behavior}

@@ -56,6 +56,7 @@ export const BLOG_DATES_BY_SLUG = {
   "rto-meaning-ecommerce": "2026-11-17",
   "add-whatsapp-chat-button-shopify": "2026-11-15",
   "best-shipping-aggregators-logistics-tools-india": "2026-11-17",
+  "facebook-ads-cost-india-by-category": "2026-12-02",
   "gokwik-pricing-india": "2026-12-02"
 } as const;
 

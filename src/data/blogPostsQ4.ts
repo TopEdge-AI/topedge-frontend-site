@@ -567,6 +567,49 @@ const GOKWIK_PRICING_FAQS: Faq[] = [
   },
 ];
 
+const META_ADS_COST_FAQS: Faq[] = [
+  {
+    question: 'What is the minimum budget for Facebook ads in India?',
+    answer:
+      'Meta recommends starting with at least $5 and running a campaign for more than six days, read on its ads pricing page on 2 December 2026. That is about ₹470 at ₹93.92 to the dollar. Meta also advises a budget that lasts at least seven days, so the ad delivery system has time to learn.',
+  },
+  {
+    question: 'What is a good ROAS for Facebook ads in India?',
+    answer:
+      'A good ROAS is any return above your break-even ROAS, which is 1 divided by your contribution margin. At a 40% margin you break even at 2.5x, at 50% at 2x. Published India annual ranges run from 2.5x to 4.0x for food to 3.2x to 5.5x for electronics (AdsSarthi, May 2026).',
+  },
+  {
+    question: 'What is a good CPM for Facebook ads in India?',
+    answer:
+      'For most D2C categories, published annual CPMs run from about ₹80 to ₹200 per 1,000 impressions (AdsSarthi, May 2026). General ecommerce bands run ₹120 to ₹240 (Paid Media World via Nico Digital). Festival months cost more: fashion CPM goes from ₹80 to ₹110 off-peak to ₹130 to ₹200 in September to November.',
+  },
+  {
+    question: 'What is a good CTR for Facebook ads?',
+    answer:
+      'The global 2026 average for traffic campaigns is 1.93%, by LocaliQ and WordStream data updated in September 2026. Apparel, fashion and jewellery sit lower at 1.51%, beauty higher at 2.73%. Indian D2C ranges are similar: fashion 1.3% to 2.0% and beauty 1.6% to 2.4% (AdsSarthi).',
+  },
+  {
+    question: 'Is ecommerce advertising profitable in India?',
+    answer:
+      'Yes, when your ROAS after returns stays above break-even. Published Meta ROAS for Indian D2C categories mostly runs 2.5x to 5.5x, which clears break-even at margins of 40% or more. COD returns are the usual leak: every parcel that comes back undoes the sale but not the ad cost.',
+  },
+  {
+    question: 'How much does it cost to acquire a customer for a D2C brand in India?',
+    answer:
+      'Published blended customer acquisition cost runs from about ₹190 to ₹420 for food to ₹750 to ₹1,900 for electronics, as annual averages (AdsSarthi, May 2026). Fashion sits at ₹260 to ₹490 and beauty at ₹300 to ₹560. These are agency ranges without a stated sample, so measure your own.',
+  },
+  {
+    question: 'Why are Facebook ads more expensive in October and November?',
+    answer:
+      'More brands bid for the same shoppers during the festive season, so impressions cost more. AdsSarthi puts fashion CPM at ₹130 to ₹200 from September to November against ₹80 to ₹110 off-peak. Its fashion acquisition cost falls in the same months, ₹220 to ₹420 against ₹280 to ₹520, because more shoppers buy.',
+  },
+  {
+    question: 'Does cash on delivery increase customer acquisition cost?',
+    answer:
+      'Yes. A COD order that is refused at the door still cost you the ad that won it. Divide your CAC by the share of orders that get delivered: at a 30% return-to-origin rate, a ₹400 CAC becomes about ₹571 per delivered order. Confirming COD orders before dispatch is the cheapest way to close that gap.',
+  },
+];
+
 export const blogPostsQ4: BlogPost[] = [
   {
     id: 27,
@@ -3526,15 +3569,171 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 `,
   },
   {
+    id: 70,
+    title: 'Facebook Ads Cost in India by Category (2027): CPM and ROAS',
+    description:
+      'Facebook ads cost in India by category, read 2 Dec 2026: published CPM, CPC, ROAS and CAC ranges for fashion, beauty, food and more, plus COD-adjusted CAC.',
+    summary: [
+      'There is no fixed price: Meta prices ads by auction, and every published India range comes from agencies’ own client accounts.',
+      'Fashion on Meta runs about ₹90 to ₹140 CPM, ₹6 to ₹10 per click and ₹260 to ₹490 per new customer, as annual averages (AdsSarthi, May 2026).',
+      'A good ROAS is one above your break-even, which is 1 divided by your contribution margin: 2.5x at a 40% margin.',
+      'On COD, divide CAC by the share of orders delivered: at 30% RTO, a ₹400 CAC is really about ₹571 per delivered order.',
+    ],
+    slug: 'facebook-ads-cost-india-by-category',
+    date: '2026-12-02',
+    readTime: '10 min',
+    category: 'Growth',
+    author: 'Moksh Patel',
+    image: '/blog/facebook-ads-cost-india-by-category.jpg',
+    imageWebp: '/blog/facebook-ads-cost-india-by-category.webp',
+    imageAlt:
+      'Facebook Ads Cost in India cover with a CPM ₹80 to ₹200 card and a ROAS and CAC benchmarks label',
+    keywords: [
+      'facebook ads cost in india',
+      'meta ads cost india',
+      'facebook ads benchmarks india',
+      'meta ads benchmarks by industry',
+      'what is a good roas',
+      'good roas for ecommerce',
+      'facebook ads cpm india',
+      'customer acquisition cost ecommerce india',
+      'is ecommerce advertising profitable in india',
+    ],
+    faqHeading: 'Frequently asked questions about Facebook ads cost in India',
+    faqs: META_ADS_COST_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>Facebook ads in India cost roughly <strong>₹80 to ₹200 per 1,000 impressions</strong> for most D2C categories, as annual averages published by AdsSarthi in May 2026.</p>
+<p>Fashion and beauty clicks cost about <strong>₹6 to ₹11</strong>. Cost per new customer runs from about <strong>₹190 for food to ₹1,900 for electronics</strong>.</p>
+<p>Meta publishes no fixed price, so treat every range as a planning band. Read on <strong>2 December 2026</strong>.</p>
+</details>
+
+<p>These figures sit inside our guide to <a href="/blog/profitable-ecommerce-business-india">ecommerce profit margins in India</a>, where ad spend is the biggest cost after the product.</p>
+
+<h2>How Much Do Facebook Ads Cost in India?</h2>
+<p>Facebook and Instagram ads have no list price in India. Meta runs an auction, and your cost depends on who else wants the same shoppers.</p>
+<p><a href="https://www.facebook.com/business/ads/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing page</a> names the levers: your campaign objective, your budget, and your ad quality, bid strategy and performance goal.</p>
+<p>Three numbers describe the cost:</p>
+<ul>
+<li><strong>CPM:</strong> what you pay for 1,000 impressions.</li>
+<li><strong>CPC:</strong> what you pay for one click. CPC equals CPM divided by (CTR × 1,000).</li>
+<li><strong>CAC:</strong> what you pay to win one new customer. CAC equals CPC divided by your conversion rate.</li>
+</ul>
+<p>CPM is set by the auction. CTR and conversion rate are set by your ad and your store. That is why two brands in one category can pay very different CACs.</p>
+
+<h2>Facebook Ads Cost in India by Category: CPM, CPC, ROAS and CAC (2027 Table)</h2>
+<p>AdsSarthi, a performance agency, published these annual averages on 13 May 2026 for Indian D2C brands spending ₹2 lakh to ₹50 lakh a month on Meta and Google. It states no sample size.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Category</th><th>Meta CPM</th><th>Meta CTR</th><th>Meta CPC</th><th>Meta ROAS</th><th>Blended CAC</th><th>Average order value</th></tr></thead>
+<tbody>
+<tr><td><strong>Fashion and apparel</strong></td><td>₹90 to ₹140</td><td>1.3% to 2.0%</td><td>₹6 to ₹10</td><td>3.0x to 4.5x</td><td>₹260 to ₹490</td><td>₹900 to ₹1,800</td></tr>
+<tr><td><strong>Beauty and skincare</strong></td><td>₹110 to ₹180</td><td>1.6% to 2.4%</td><td>₹7 to ₹11</td><td>3.2x to 5.2x</td><td>₹300 to ₹560</td><td>₹700 to ₹1,400</td></tr>
+<tr><td><strong>Health and wellness</strong></td><td>₹95 to ₹145</td><td>1.4% to 2.1%</td><td>Not published</td><td>2.8x to 4.2x</td><td>₹320 to ₹660</td><td>Not published</td></tr>
+<tr><td><strong>Food and gourmet</strong></td><td>₹80 to ₹120</td><td>1.5% to 2.3%</td><td>Not published</td><td>2.5x to 4.0x</td><td>₹190 to ₹420</td><td>Not published</td></tr>
+<tr><td><strong>Home décor and furniture</strong></td><td>₹95 to ₹145</td><td>1.0% to 1.6%</td><td>Not published</td><td>2.8x to 4.4x</td><td>₹550 to ₹1,300</td><td>₹2,800 to ₹9,000</td></tr>
+<tr><td><strong>Consumer electronics</strong></td><td>₹130 to ₹200</td><td>1.1% to 1.8%</td><td>Not published</td><td>3.2x to 5.5x</td><td>₹750 to ₹1,900</td><td>₹2,500 to ₹10,000</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Source: <a href="https://adssarthi.com/blog/d2c-performance-marketing-benchmarks-india-2026.html" target="_blank" rel="noopener noreferrer">AdsSarthi’s India D2C benchmarks</a>, published 13 May 2026, read 2 December 2026. ROAS is blended across traffic sources.</p>
+<p>Season moves every number. For fashion, AdsSarthi puts CPM at ₹80 to ₹110 from January to March and June to August, and ₹130 to ₹200 from September to November.</p>
+<p>Cost per customer moves the other way. Fashion CAC drops from ₹280 to ₹520 off-peak to ₹220 to ₹420 in the festive months, because more of the people who click go on to buy.</p>
+
+<h2>Do Published Facebook Ads Benchmarks for India Agree?</h2>
+<p>Only partly. The ranges overlap, but each source uses its own clients and none publishes a sample size.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Source and date</th><th>Fashion CPM</th><th>Fashion CPC</th><th>Fashion cost per purchase</th><th>All ecommerce CPM</th></tr></thead>
+<tbody>
+<tr><td><strong>AdsSarthi</strong>, 13 May 2026</td><td>₹90 to ₹140</td><td>₹6 to ₹10</td><td>₹260 to ₹490 (blended CAC)</td><td>Not published</td></tr>
+<tr><td><strong>Paid Media World</strong>, Jan 2026, via Nico Digital</td><td>₹80 to ₹140</td><td>₹4 to ₹11</td><td>₹280 to ₹480</td><td>₹120 to ₹240</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Sources: AdsSarthi as above; <a href="https://www.nicodigital.com/performance-marketing/meta-ads-cost-in-india-cpm-cpc-benchmarks/" target="_blank" rel="noopener noreferrer">Nico Digital’s compilation</a>, dated 13 November 2026, read 2 December 2026.</p>
+<p>Audience choice matters as much as category. Nico Digital’s compilation puts broad India-wide audiences at ₹15 to ₹35 CPM and website-visitor retargeting at ₹50 to ₹120.</p>
+<p class="mkt-blog-callout"><strong>TopEdge AI insight:</strong> check any benchmark against the page it cites. One widely repeated “jewellery CPM” range that came up in our research was not on the page it was credited to. A number you cannot trace is not a benchmark.</p>
+
+<h2>What Do Facebook Ads Cost for Jewellery Brands in India?</h2>
+<p>No India source we read on 2 December 2026 publishes a jewellery CPM, CPC or CAC.</p>
+<p>The closest dataset is global. <a href="https://localiq.com/blog/facebook-advertising-benchmarks/" target="_blank" rel="noopener noreferrer">LocaliQ and WordStream</a> group “Apparel / Fashion &amp; Jewelry” together: 1.51% CTR and $0.71 per click on traffic campaigns, against 1.93% and $0.60 for all industries (updated 23 September 2026).</p>
+<p>So jewellery and fashion ads earn fewer clicks per impression than the average ad. Set your own numbers with two formulas:</p>
+<ol>
+<li><strong>CPC = CPM ÷ (CTR × 1,000).</strong> At a ₹140 CPM and a 1.51% CTR, a click costs about ₹9.27.</li>
+<li><strong>CAC = CPC ÷ conversion rate.</strong> If 1.5 of every 100 visitors buy, that ₹9.27 click gives a CAC of about ₹618.</li>
+</ol>
+<p class="mkt-blog-footnote">The ₹140 CPM is the top of the fashion range above. The 1.5% conversion rate is an example, not a benchmark: use your own Shopify figure.</p>
+
+<h2>What Is a Good ROAS for an Ecommerce Store in India?</h2>
+<p>A good ROAS is any ROAS above your break-even point. Break-even ROAS equals 1 divided by your contribution margin.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Contribution margin after product, shipping and fees</th><th>30%</th><th>40%</th><th>50%</th><th>60%</th></tr></thead>
+<tbody>
+<tr class="mkt-blog-row-key"><td><strong>Break-even ROAS</strong></td><td>3.33x</td><td>2.50x</td><td>2.00x</td><td>1.67x</td></tr>
+</tbody>
+</table>
+</div>
+<p>A 3x ROAS is profitable at a 40% margin and loses money at 30%. <a href="https://www.wittelsbach.ai/post/meta-ads-benchmarks-for-indian-e-commerce-brands-2026" target="_blank" rel="noopener noreferrer">Bach.ai’s worked example</a> makes the same point: 2.4x loses money at a 35% margin.</p>
+<p>Use ROAS on delivered orders, not on orders placed. On a COD-heavy store the gap between the two can be a fifth of revenue or more.</p>
+
+<h2>COD-Adjusted Customer Acquisition Cost by Category in India</h2>
+<p>A refused COD parcel keeps its ad cost and loses its revenue. So divide CAC by the share of orders that actually get delivered.</p>
+<p><strong>COD-adjusted CAC = CAC ÷ (1 − RTO rate).</strong></p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Category</th><th>Published CAC</th><th>Category RTO rate</th><th>CAC per delivered order</th></tr></thead>
+<tbody>
+<tr><td><strong>Fashion and apparel</strong></td><td>₹260 to ₹490</td><td>25% to 40%</td><td>₹347 to ₹817</td></tr>
+<tr><td><strong>Beauty and personal care</strong></td><td>₹300 to ₹560</td><td>18% to 25%</td><td>₹366 to ₹747</td></tr>
+<tr><td><strong>Home and furniture</strong></td><td>₹550 to ₹1,300</td><td>15% to 20%</td><td>₹647 to ₹1,625</td></tr>
+<tr><td><strong>Consumer electronics</strong></td><td>₹750 to ₹1,900</td><td>10% to 15%</td><td>₹833 to ₹2,235</td></tr>
+<tr><td><strong>Food and consumables</strong></td><td>₹190 to ₹420</td><td>8% to 12%</td><td>₹207 to ₹477</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Our arithmetic: low CAC with low RTO, high CAC with high RTO. CAC from AdsSarthi (May 2026). RTO bands are ClickPost figures compiled by <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a> (August 2026), read 29 November 2026; they cover all orders, and COD orders run higher.</p>
+<p>Fashion shows the biggest jump. At the top of its range, more than ₹300 of every acquisition is spent on parcels that come back.</p>
+<p>The fix is after the click, not in Ads Manager. Confirming each COD order on WhatsApp before dispatch filters out the low-intent buyers behind most RTO. Our <a href="/blog/cod-rto-benchmark-india-2026">COD and RTO benchmark for India</a> has the category data, and <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a> has the steps.</p>
+
+<h2>How to Set Your Own Facebook Ads Benchmarks in 30 Days</h2>
+<ol>
+<li><strong>Export 30 days of CPM, CTR and CPC</strong> from Ads Manager, split by prospecting and retargeting.</li>
+<li><strong>Count new customers in Shopify,</strong> not purchases reported by Meta. Divide spend by that count for your real CAC.</li>
+<li><strong>Work out break-even ROAS</strong> from your contribution margin with the table above.</li>
+<li><strong>Adjust for RTO</strong> with your own delivered-order rate.</li>
+<li><strong>Compare against the category bands.</strong> A CPM inside the band but a CAC above it points to your landing page or checkout, not your ads.</li>
+</ol>
+<p>Clicks you already paid for are cheaper to win back than new ones. <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">WhatsApp abandoned cart recovery</a> brings back shoppers who clicked an ad and left at checkout.</p>
+
+<h2>Where Published Facebook Ads Benchmarks Fall Short</h2>
+<ul>
+<li><strong>No sample sizes.</strong> AdsSarthi and the sources Nico Digital compiles publish none.</li>
+<li><strong>Agency client mix.</strong> Each range reflects one agency’s accounts and spend levels.</li>
+<li><strong>Different definitions.</strong> “CAC”, “CPA” and “cost per purchase” are not measured the same way across sources.</li>
+<li><strong>Global data is not India data.</strong> LocaliQ’s figures are in US dollars and do not state their markets.</li>
+<li><strong>Gaps.</strong> No India source we read publishes jewellery, and several categories lack CPC or order value.</li>
+</ul>
+<p>Use the bands to spot outliers, then trust your own 30-day numbers. TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite: it does not run ads, but its COD confirmation and cart recovery modules lower the cost per delivered order behind them. Plans are on <a href="/pricing">TopEdge AI pricing</a>.</p>
+
+${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cost in India')}
+
+<p class="mkt-blog-footnote">Read on 2 December 2026: <a href="https://www.facebook.com/business/ads/pricing" target="_blank" rel="noopener noreferrer">Meta’s ads pricing page</a>; <a href="https://adssarthi.com/blog/d2c-performance-marketing-benchmarks-india-2026.html" target="_blank" rel="noopener noreferrer">AdsSarthi</a> (13 May 2026); <a href="https://www.nicodigital.com/performance-marketing/meta-ads-cost-in-india-cpm-cpc-benchmarks/" target="_blank" rel="noopener noreferrer">Nico Digital</a> (13 November 2026, compiling Paid Media World, upGrowth, Vgraple and Scalify Labs); <a href="https://localiq.com/blog/facebook-advertising-benchmarks/" target="_blank" rel="noopener noreferrer">LocaliQ and WordStream</a> (23 September 2026); <a href="https://www.wittelsbach.ai/post/meta-ads-benchmarks-for-indian-e-commerce-brands-2026" target="_blank" rel="noopener noreferrer">Bach.ai</a> (2 October 2026). Dollar to rupee at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> reference rate of ₹93.92 for 6 November 2026. All benchmark ranges are third-party estimates, not TopEdge AI data.</p>
+`,
+  },
+  {
     id: 69,
     title: 'GoKwik Pricing (2027): Checkout, Engage, Plans',
     description:
       'GoKwik pricing, read 2 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.',
     summary: [
-      'GoKwik prices each product on its own card. Kwik Checkout’s Emerging plan is ₹3,000 a month for up to 2,000 orders, plus a 3.5% line and payment-aggregator charges, read 2 December 2026.',
-      'Kwik Engage, GoKwik’s WhatsApp marketing tool, starts at ₹3.8K a month on Growth and ₹30K on Pro, plus usage charges that GoKwik does not publish.',
-      'Every GoKwik fee is before tax: its terms say fees are exclusive of applicable taxes, so 18% GST goes on top.',
-      'A store running Kwik Checkout and Kwik Engage Growth pays at least ₹6,800 a month before GST, before the 3.5% line, payment charges and message usage.',
+      'GoKwik prices each product separately; Kwik Checkout starts at ₹3,000 a month for up to 2,000 orders.',
+      'Kwik Checkout adds a 3.5% COD line and payment-aggregator charges on top of that fee.',
+      'Kwik Engage, GoKwik’s WhatsApp tool, starts at ₹3.8K a month plus usage charges it does not publish.',
+      'Every GoKwik fee is before GST: its terms say fees exclude applicable taxes.',
+      'Checkout plus Kwik Engage Growth costs at least ₹6,800 a month before GST, usage and the 3.5% line.',
     ],
     slug: 'gokwik-pricing-india',
     date: '2026-12-02',
@@ -3560,12 +3759,15 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>GoKwik pricing is set product by product. <strong>Kwik Checkout</strong> costs a <strong>₹3,000 monthly platform fee</strong> for up to 2,000 orders, plus a line that reads “COD 3.5%, Applicable on all transactions” and payment-aggregator charges. <strong>Kwik Engage</strong>, its WhatsApp tool, starts at <strong>₹3.8K a month plus usage charges</strong>. All fees are before GST. Read on <strong>2 December 2026</strong>.</p>
+<p>GoKwik pricing is set product by product.</p>
+<p><strong>Kwik Checkout</strong> costs a <strong>₹3,000 monthly platform fee</strong> for up to 2,000 orders, plus “COD 3.5%” and payment-aggregator charges.</p>
+<p><strong>Kwik Engage</strong>, its WhatsApp tool, starts at <strong>₹3.8K a month plus usage charges</strong>.</p>
+<p>All fees are before GST. Read on <strong>2 December 2026</strong>.</p>
 </details>
 
-<p><strong>Read on 2 December 2026.</strong> We opened all seven tabs of <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a>, its <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">terms of use</a> and both GoKwik listings on the Shopify App Store. This page belongs to our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>. <a href="/about">TopEdge AI</a> sells a competing WhatsApp suite and also connects to GoKwik checkout, so where GoKwik is the better pick, we say so.</p>
+<p>Prices come from <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a> and its <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">terms</a>, read on 2 December 2026. <a href="/about">TopEdge AI</a> sells a competing WhatsApp suite and connects to GoKwik checkout. More tools are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
 
-<h2>How much does GoKwik cost?</h2>
+<h2>How Much Does GoKwik Cost in India?</h2>
 <p>There is no single GoKwik price. Each of its seven products has its own card, and the two that Shopify brands ask about most cost from <strong>₹3,000 a month</strong> (Kwik Checkout) and <strong>₹3.8K a month plus usage</strong> (Kwik Engage).</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -3583,11 +3785,11 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 </div>
 <p>All figures are per month, before tax, as printed on 2 December 2026. GoKwik Cart is the only card priced in dollars.</p>
 
-<h2>What is GoKwik?</h2>
+<h2>What Is GoKwik?</h2>
 <p>GoKwik is an Indian company that sells checkout and growth software to D2C brands. Its best-known product is Kwik Checkout, a one-click checkout with COD controls, and it now sells WhatsApp marketing, returns, login, popups and ad management as separate products.</p>
 <p>For example, a Shopify store can run Kwik Checkout for checkout and COD rules, then add Kwik Engage to send WhatsApp cart reminders. Each product is billed on its own, which is why the totals below add up product by product. GoKwik’s pricing page says it is “Trusted by 20,000+ Brands”, its own figure.</p>
 
-<h2>GoKwik checkout pricing: the ₹3,000 fee and the 3.5% line</h2>
+<h2>GoKwik Checkout Pricing: ₹3,000 a Month Plus a 3.5% COD Line</h2>
 <p>Kwik Checkout has two plans. <strong>Emerging</strong> is for stores doing 0 to 2,000 orders a month and has three price lines:</p>
 <ol>
 <li><strong>Platform fee:</strong> ₹3,000 a month.</li>
@@ -3596,14 +3798,14 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 </ol>
 <p>The Emerging card lists one-click checkout, RTO risk profiling, a smart COD suite, address prefill, COD blocking, COD verification, partial COD, dynamic COD rules, prepaid nudges and discounts. <strong>Enterprise</strong> is a custom price for stores above 2,000 orders, with a success manager.</p>
 
-<h3>What the 3.5% applies to</h3>
+<h3>What Does the GoKwik 3.5% COD Fee Apply To?</h3>
 <p>The pricing page does not define the base. On the <a href="https://apps.shopify.com/kwikcheckout" target="_blank" rel="noopener noreferrer">Kwik COD &amp; Checkout listing</a>, the same plan reads “3.5% applicable on transactions by payment aggregator”, at <strong>$35 a month</strong>. The two pages word it differently, so get the base in writing before you sign.</p>
 <p>The arithmetic is simple once you know the base: 3.5% is <strong>₹3,500 on every ₹1 lakh</strong> it applies to, and ₹17,500 on ₹5 lakh.</p>
 
-<h3>The usage clause in GoKwik’s COD app terms</h3>
+<h3>GoKwik Kwik COD App Usage Charges: The 2.5% and 0.5% Clause</h3>
 <p>GoKwik’s Kwik COD App terms, effective 5 May 2025, add a condition for stores that use address prefill. If 50% or fewer of your prepaid orders go through GoKwik’s prepaid payments app, a usage charge of <strong>2.5% of order value</strong> “may be applied” to the prepaid orders that do not. The same test on COD orders gives <strong>0.5%</strong>. Ask whether this clause applies to your plan.</p>
 
-<h2>Kwik Engage pricing: GoKwik’s WhatsApp tool</h2>
+<h2>Kwik Engage Pricing: GoKwik’s WhatsApp Marketing Tool</h2>
 <p>Kwik Engage is the GoKwik product that does what a WhatsApp app for Shopify does: broadcasts, cart recovery, automations and a chat inbox. Every plan adds usage charges on top of the monthly fee.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -3618,7 +3820,7 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 <p>On the <a href="https://apps.shopify.com/kwikengage" target="_blank" rel="noopener noreferrer">KwikEngage Shopify App Store listing</a>, Growth - India shows as <strong>₹3,691.57 a month</strong>, with a 14-day free trial and “Additional channel charges per usage”. That figure is Shopify’s rupee estimate of a dollar price, so it moves with the exchange rate: it read ₹3,718.16 on 1 December.</p>
 <p>GoKwik publishes no per-message rate for those usage charges. Meta’s own India rate, read on 30 November 2026, is ₹0.8631 per marketing message and ₹0.1150 per utility message (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>). Ask GoKwik for its rate per category and compare it with those two numbers. Our guide to <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a> explains each category.</p>
 
-<h2>GoKwik Cart, Kwik Pass, Return Prime and the free tools</h2>
+<h2>GoKwik Cart, Kwik Pass, Return Prime and AI Popups Pricing</h2>
 <ul>
 <li><strong>GoKwik Cart:</strong> $19.99 a month up to 500 orders, $39.99 for 501 to 2,000, $69.99 for 2,001 to 5,000, $99.99 for 5,001 to 10,000 and $149.99 above that, with a 14-day trial.</li>
 <li><strong>Kwik Pass:</strong> Basic is free with 5,000 login credits a month. Premium is ₹2,000 a month for 20,000 credits, with A/B tests and analytics.</li>
@@ -3627,7 +3829,7 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 <li><strong>Kwik AI Popups:</strong> the Starter plan is free for unlimited visitors.</li>
 </ul>
 
-<h2>What GoKwik costs a Shopify store at 100, 500 and 1,500 orders</h2>
+<h2>GoKwik Cost for a Shopify Store at 100, 500 and 1,500 Orders a Month</h2>
 <p>This table adds up only the lines GoKwik publishes, for a store running Kwik Checkout and Kwik Engage Growth. All three volumes sit inside the Emerging plan’s 2,000-order limit, so the published part does not change with volume.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -3645,17 +3847,17 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 <p>Read the last row against the Kwik Engage row only. TopEdge AI does not replace a checkout, so the fair comparison is ₹3,800 for Kwik Engage Growth against ₹1,694, ₹3,389 or ₹5,508 for the TopEdge AI plan that fits the order count. TopEdge AI charges ₹1,999, ₹3,999 and ₹6,499 a month on topedgeai.com including 18% GST, or $19, $39 and $65 on the Shopify App Store, billed by Shopify. Meta’s message rates come on top at 0% markup.</p>
 <p>At 1,500 orders the TopEdge AI Scale plan costs more than the Kwik Engage Growth starting price. Kwik Engage’s usage charges are the line that decides the real gap, and only GoKwik can quote them.</p>
 
-<h2>Which GoKwik plan is right for your store?</h2>
-<h3>If you want a one-click checkout and partial COD</h3>
+<h2>Which GoKwik Plan Is Right for Your Shopify Store?</h2>
+<h3>Best GoKwik Plan for One-Click Checkout and Partial COD</h3>
 <p>Kwik Checkout Emerging is the plan, at ₹3,000 a month up to 2,000 orders. Partial COD and a checkout replacement are things TopEdge AI does not offer, so GoKwik is the tool for that job.</p>
-<h3>If you only need WhatsApp cart recovery and COD confirmation</h3>
+<h3>Best Option If You Only Need WhatsApp Cart Recovery and COD Confirmation</h3>
 <p>Compare Kwik Engage Growth with a Shopify-only WhatsApp suite before paying for both products. Cart recovery and <a href="/features/cod-confirmation">COD confirmation on WhatsApp</a> are modules of TopEdge AI, all-in-one D2C software for Shopify stores, built as one suite, and it works alongside GoKwik checkout. Our <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best abandoned cart apps for India</a> list covers the other options.</p>
-<h3>If you ship more than 2,000 orders a month</h3>
+<h3>GoKwik Pricing Above 2,000 Orders a Month</h3>
 <p>Both Kwik Checkout and Kwik Engage move to a custom Enterprise quote. TopEdge AI’s largest published plan stops at 1,500 orders a month, so at that size both vendors need a conversation.</p>
-<h3>If your store sells outside India</h3>
+<h3>Kwik Engage Pricing for Stores Outside India</h3>
 <p>The KwikEngage listing has a separate “Pro - UK, EU, RoW” plan at about ₹24,918.09 a month. The Growth - India plan is for India businesses only.</p>
 
-<h2>What GoKwik does not publish</h2>
+<h2>What GoKwik Does Not Publish About Its Pricing</h2>
 <ul>
 <li>The per-message rate behind Kwik Engage’s usage charges.</li>
 <li>Which transactions the 3.5% Kwik Checkout line applies to.</li>
@@ -3665,7 +3867,7 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 </ul>
 <p>If a sales call gives you these numbers, put them next to the table above. A quote is only comparable once every line is filled.</p>
 
-<h2>Where GoKwik is the better pick</h2>
+<h2>When GoKwik Is a Better Pick Than TopEdge AI</h2>
 <ul>
 <li><strong>You want to replace Shopify’s checkout.</strong> Kwik Checkout is a one-click checkout with RTO risk scoring across GoKwik’s shopper network. TopEdge AI does not build checkouts.</li>
 <li><strong>You need partial COD.</strong> Kwik Checkout lists it on Emerging. TopEdge AI does not offer partial COD.</li>

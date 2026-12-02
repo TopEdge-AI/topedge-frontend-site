@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T06:15:37.165Z",
+  "generatedAt": "2026-12-02T10:37:46.109Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -286,6 +286,11 @@
     {
       "path": "/blog/gokwik-pricing-india",
       "label": "GoKwik Pricing (2027): Checkout, Engage, Plans",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/facebook-ads-cost-india-by-category",
+      "label": "Facebook Ads Cost in India by Category (2027): CPM and ROAS",
       "group": "blog"
     },
     {

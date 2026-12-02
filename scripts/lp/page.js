@@ -30,10 +30,12 @@
   // is near the viewport (a media attribute on <source> is ignored inside <video>,
   // and two <video> elements would fetch both files). A visitor who never scrolls
   // past the fold on a metered connection downloads nothing.
+  // Film URLs written as "~/path" are on the media CDN; <body data-cdn> holds its origin once per page.
+  var C=function(s){return s&&s[0]=='~'?document.body.dataset.cdn+s.slice(1):s};
   var film=$('#lv');
   if(film){
     var small=w.matchMedia&&w.matchMedia('(max-width: 48rem)').matches;
-    var src=(small?film.getAttribute('data-sm'):film.getAttribute('data-lg'))||film.getAttribute('data-lg');
+    var src=C((small?film.getAttribute('data-sm'):film.getAttribute('data-lg'))||film.getAttribute('data-lg'));
     var saveData=navigator.connection&&navigator.connection.saveData;
     var started=false;
     var start=function(){
@@ -76,7 +78,7 @@
         es.forEach(function(e){
           var v=e.target;
           if(e.isIntersecting){
-            if(!v.getAttribute('src')){v.muted=true;v.loop=true;v.playsInline=true;v.src=(narrow&&v.getAttribute('data-sm'))||v.getAttribute('data-lg')}
+            if(!v.getAttribute('src')){v.muted=true;v.loop=true;v.playsInline=true;v.src=C((narrow&&v.getAttribute('data-sm'))||v.getAttribute('data-lg'))}
             if(!reduce){var p=v.play();if(p&&p.catch)p.catch(function(){})}
           }else if(!v.paused){v.pause()}
         });
