@@ -94,8 +94,8 @@ export const SOURCES = {
     label: 'Baymard Institute’s cart abandonment list',
     publisher: 'Baymard Institute',
     claim:
-      '70.22% average documented online shopping cart abandonment rate, averaged across 50 published studies. Page last updated 22 September 2025.',
-    verified: '2026-10-21',
+      '70.22% average documented online shopping cart abandonment rate, averaged across 50 published studies. Page last updated 22 September 2025. Re-read 2 December 2026 (page last updated 28 October 2026): 70.22% unchanged; 42% of US online shoppers have abandoned simply because they were browsing; excluding those, reasons are extra costs too high (shipping, tax, fees) 40%, delivery too slow 20%, did not trust the site with card details 19%, site wanted an account 18%, too long or complicated checkout 17%, site errors 17%, returns policy 13%, could not see total cost up front 12%, card declined 10%, not enough payment methods 9%. US survey data.',
+    verified: '2026-12-02',
   },
   unicommerceRto: {
     id: 'unicommerceRto',
@@ -150,6 +150,42 @@ export const SOURCES = {
     claim:
       'Read 29 November 2026 (page dated 7 June 2026, by GoKwik’s Director of Product Program): “India’s average RTO rate is about 23.18%, according to GoKwik’s analysis and internal data (based on 180 Mn+ shoppers), tier III cities contribute to the maximum number of returns to origins. On a state level, shoppers from Bihar cause the highest number of RTOs, at about 34.06% annually.” Also: 60-70% of RTOs stem from low buying intent and only 20-25% from logistics issues. GoKwik sells a COD and RTO product suite, so these are vendor network figures.',
     verified: '2026-11-29',
+  },
+  gokwikPricing: {
+    id: 'gokwikPricing',
+    url: 'https://www.gokwik.co/pricing',
+    label: 'GoKwik’s pricing page',
+    publisher: 'GoKwik',
+    claim:
+      'Read 2 December 2026 on all seven product tabs (the URL 307s to ?_gc=1). Kwik Checkout: Emerging, “Platform Fees ₹3000 / month, 0 - 2000 Orders/month”, “COD 3.5%”, “Applicable on all transactions”, “PA charges, as applicable”; features include one click checkout, RTO risk profiling, smart COD suite, address prefill, COD blocking and restriction, COD verification, partial COD, dynamic COD rules, prepaid nudges; Enterprise “Custom” for more than 2,000 orders a month. Kwik Engage: Growth “Starting ₹3.8K / month + usage charges” (WhatsApp marketing, broadcast campaigns, DIY automations, segmentation, smart retry, chat panel, DIY chatbot builder, email support); Pro “Starting ₹30K / month + usage charges” (adds Facebook + Instagram, SMS + email, KwikPass integration, Kwik Insights, AI chatbot, custom automations, RFM and cohort analysis, A/B testing, dedicated success manager); Enterprise Custom (adds AI Calling, custom events, live segments, app integrations, custom chatbot). Kwik Ads: Essential, Custom. Kwik Pass: Basic Free (5,000 login credits a month), Premium ₹2,000 a month (20,000 login credits), Scale Custom. GoKwik Cart (USD, 14-day trial): Essential $19.99 up to 500 orders, Grow $39.99 for 501 to 2,000, Pro $69.99 for 2,001 to 5,000, Scale $99.99 for 5,001 to 10,000, Enterprise $149.99 above 10,000. Return Prime (15-day trial): Grow ₹2,000 a month for 60 requests, ₹5,000 for 180, ₹10,000 for 450, $0.49 per additional request; Scale Custom above 450. Kwik AI Popups: Starter Free, unlimited visitors. No per-message Kwik Engage rate and no tax line anywhere on the page. Checkout card also lists “220M+ Shoppers network intelligence”. Footer: “Trusted by 20,000+ Brands”.',
+    verified: '2026-12-02',
+  },
+  gokwikTerms: {
+    id: 'gokwikTerms',
+    url: 'https://www.gokwik.co/terms',
+    label: 'GoKwik’s terms of use',
+    publisher: 'GoKwik',
+    claim:
+      'Read 2 December 2026. Kwik Checkout tab, effective 01/10/2025: “All fees are exclusive of applicable taxes, and GoKwik shall levy and collect such taxes on the fees as required under applicable law”; monthly invoices; disputes within ten days. Kwik Engage tab, section 3.4 Taxes: “You are responsible for all taxes (including without limitation for GST) associated with your use of the Service”. Kwik COD App tab, effective 5 May 2025: paid subscriptions approve a usage-charge cap in Shopify Billing; where Address Prefill is used and 50% or fewer of prepaid orders go through the GoKwik Prepaid Payments app, a usage charge of 2.5% of order value (post-discount) “may be applied” to prepaid orders not processed through it; the same test on COD orders gives 0.5% of order value; custom rates may override 2.5% and 0.5%.',
+    verified: '2026-12-02',
+  },
+  kwikEngageAppStore: {
+    id: 'kwikEngageAppStore',
+    url: 'https://apps.shopify.com/kwikengage',
+    label: 'KwikEngage on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 2 December 2026. “KwikEngage: Whatsapp Marketing” by GOKWIK COMMERCE SOLUTIONS PRIVATE LIMITED c/o Fineshift Software Inc., launched 13 January 2025, rated 4.8 from 304 reviews. “Growth - India ₹3,691.57 INR / month, 14-day free trial. India businesses, billed monthly. Additional channel charges per usage.” “Pro - UK, EU, RoW ₹24,918.09 INR / month”. INR figures are Shopify’s estimates at 1 INR = 0.0108 USD; billed in the store’s billing currency. Works with Gokwik Checkout, Klaviyo, Facebook, Instagram. Feature tags include cart recovery and COD verification. On 1 December 2026 the Growth estimate was ₹3,718.16.',
+    verified: '2026-12-02',
+  },
+  kwikCheckoutAppStore: {
+    id: 'kwikCheckoutAppStore',
+    url: 'https://apps.shopify.com/kwikcheckout',
+    label: 'Kwik COD & Checkout on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 2 December 2026. Kwik COD & Checkout by GoKwik Commerce Solutions Pvt. Ltd. c/o Fineshift Software Inc., launched 17 May 2024, rated 4.7 from 397 reviews (363 five-star, 11 four-star, 2 three-star, 0 two-star, 21 one-star). One plan, Emerging, $35 a month (Shopify estimate ₹3,230.12 at 1 INR = 0.0108 USD), “3.5% applicable on transactions by payment aggregator”; features COD management, RTO intelligence data, RTO interventions, block COD for unlimited pincodes, discount and gift card application, UI customisation, order notifications, address prefill.',
+    verified: '2026-12-02',
   },
   aisensyPricing: {
     id: 'aisensyPricing',
@@ -454,8 +490,8 @@ export const SOURCES = {
     label: 'BiteSpeed on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 25 November 2026: “B: WhatsApp, Voice, SMS & Chat” by BiteSpeed, based in India, launched 7 October 2019, rated 4.6 from 408 reviews, no Built for Shopify badge. Pricing reads “Free to install. Additional charges may apply.” with one plan block and no prices or trial length. Features named: abandoned cart recovery, COD verification, converting COD to prepaid, order updates and shipping alerts, WhatsApp broadcasts, AI chatbots, an AI voice agent, SMS and email reminders. Re-read 28 November 2026: unchanged, 4.6 from 408 reviews, “Free to install. Additional charges may apply.”, no Built for Shopify badge; the description says AI voice agents call shoppers to recover abandoned carts and confirm COD orders, and names converting cash on delivery to prepaid.',
-    verified: '2026-11-28',
+      'Read 25 November 2026: “B: WhatsApp, Voice, SMS & Chat” by BiteSpeed, based in India, launched 7 October 2019, rated 4.6 from 408 reviews, no Built for Shopify badge. Pricing reads “Free to install. Additional charges may apply.” with one plan block and no prices or trial length. Features named: abandoned cart recovery, COD verification, converting COD to prepaid, order updates and shipping alerts, WhatsApp broadcasts, AI chatbots, an AI voice agent, SMS and email reminders. Re-read 28 November 2026: unchanged, 4.6 from 408 reviews, “Free to install. Additional charges may apply.”, no Built for Shopify badge; the description says AI voice agents call shoppers to recover abandoned carts and confirm COD orders, and names converting cash on delivery to prepaid. Re-read 2 December 2026: “B: WhatsApp, Voice, SMS & Chat”, rated 4.6 from 409 reviews.',
+    verified: '2026-12-02',
   },
   shopifyCustomerNotifications: {
     id: 'shopifyCustomerNotifications',
@@ -499,8 +535,8 @@ export const SOURCES = {
     label: 'Getgabs’s published pricing page',
     publisher: 'Getgabs',
     claim:
-      'Read from India: Basic ₹699, Plus ₹1,499 and Pro ₹4,499 a month, or ₹6,990, ₹14,990 and ₹44,990 a year, each plan labelled “0% Markup”, with free onboarding and setup. Broadcast limits are 30,000, 500,000 and unlimited a month. Lists Meta messaging cost as marketing ₹0.8631, authentication ₹0.115, utility ₹0.115 and service ₹0.115 after 1,000 messages a month. Re-read 24 November 2026, monthly view: Basic ₹699, Plus ₹1,499, Business ₹2,999 a month, each “0% Markup”, Enterprise custom; Meta cost listed as marketing ₹0.8631, utility ₹0.115, service ₹0.115 after 1,000 a month; annual billing gives 2 months free. Re-read 26 November 2026: monthly Basic ₹699 (admin only, 30,000 broadcasts), Plus ₹1,499 (10 users, 5,00,000 broadcasts), Business ₹2,999 (20 users, 15,00,000 broadcasts), Enterprise custom; annual view ₹6,990, ₹14,990 and ₹29,990 a year (“2 Months Free”); every plan “0% Markup”; Shopify App an add-on on Basic and included on Plus and Business; order update notifications and abandoned checkout reminders ticked from Plus; no COD confirmation or COD to prepaid row; the page still says Meta charges “on a per-conversation basis”. Re-read 29 November 2026: Basic ₹699, Plus ₹1,499, Business ₹2,999 a month, Meta India rates ₹0.8631 marketing and ₹0.115 utility, no COD row in the plan table, and the page still says Meta charges per conversation.',
-    verified: '2026-11-29',
+      'Read from India: Basic ₹699, Plus ₹1,499 and Pro ₹4,499 a month, or ₹6,990, ₹14,990 and ₹44,990 a year, each plan labelled “0% Markup”, with free onboarding and setup. Broadcast limits are 30,000, 500,000 and unlimited a month. Lists Meta messaging cost as marketing ₹0.8631, authentication ₹0.115, utility ₹0.115 and service ₹0.115 after 1,000 messages a month. Re-read 24 November 2026, monthly view: Basic ₹699, Plus ₹1,499, Business ₹2,999 a month, each “0% Markup”, Enterprise custom; Meta cost listed as marketing ₹0.8631, utility ₹0.115, service ₹0.115 after 1,000 a month; annual billing gives 2 months free. Re-read 26 November 2026: monthly Basic ₹699 (admin only, 30,000 broadcasts), Plus ₹1,499 (10 users, 5,00,000 broadcasts), Business ₹2,999 (20 users, 15,00,000 broadcasts), Enterprise custom; annual view ₹6,990, ₹14,990 and ₹29,990 a year (“2 Months Free”); every plan “0% Markup”; Shopify App an add-on on Basic and included on Plus and Business; order update notifications and abandoned checkout reminders ticked from Plus; no COD confirmation or COD to prepaid row; the page still says Meta charges “on a per-conversation basis”. Re-read 29 November 2026: Basic ₹699, Plus ₹1,499, Business ₹2,999 a month, Meta India rates ₹0.8631 marketing and ₹0.115 utility, no COD row in the plan table, and the page still says Meta charges per conversation. Re-read 2 December 2026 in the browser from India (the page shows USD to non-Indian visitors): monthly Basic ₹699 (admin only, 30,000 broadcasts, 3,000 widget views), Plus ₹1,499 (10 users, 5,00,000 broadcasts), Business ₹2,999 (20 users, 15,00,000 broadcasts, priority support), Enterprise custom (50 users); annual ₹6,990, ₹14,990 and ₹29,990 a year, 2 months free; every plan “0% Markup”, free onboarding and setup; Meta cost listed as marketing ₹0.8631, authentication, utility and service ₹0.115, 1,000 free incoming messages a month; plan table: order update notifications and abandoned checkout reminders crossed out on Basic and ticked on Plus, Business and Enterprise; Shopify App crossed out on Basic, “Add ons” on Plus, ticked on Business and Enterprise; no tax line.',
+    verified: '2026-12-02',
   },
   getgabsListing: {
     id: 'getgabsListing',
@@ -508,8 +544,8 @@ export const SOURCES = {
     label: 'Getgabs’s Shopify App Store listing',
     publisher: 'Shopify',
     claim:
-      'Getgabs: WhatsApp Chat Widget, by GETGABS LLP, rated 4.4 from 15 reviews. Free to install, with the note that a Getgabs subscription is required to unlock all features. Served to an Indian store: Plus ₹1,033.72 a month (₹10,243.21 a year) with 500,000 broadcasts and 3 inbox agents, Pro ₹5,544.49 a month (₹55,350.90 a year) with unlimited broadcasts and 10 agents. External charges may be billed by GETGABS LLP separately from the Shopify invoice. Re-read 24 November 2026: the listing says “This app is not currently available on the Shopify App Store”. getgabs.com/integrations/shopify still offers the integration. Re-read 26 November 2026: still “This app is not currently available on the Shopify App Store.” Re-read 29 November 2026: live again as “Getgabs:WhatsApp Chat Widget”, launched 16 April 2025, rated 4.4 from 16 reviews, free to install; Plus ₹1,022.13 a month (₹10,128.42 a year) and Pro ₹5,482.35 a month (₹54,730.62 a year), shown as INR estimates at 1 INR = 0.0108 USD and billed in the store’s currency; the description names “COD confirmations, convert COD to prepaid”.',
-    verified: '2026-11-29',
+      'Getgabs: WhatsApp Chat Widget, by GETGABS LLP, rated 4.4 from 15 reviews. Free to install, with the note that a Getgabs subscription is required to unlock all features. Served to an Indian store: Plus ₹1,033.72 a month (₹10,243.21 a year) with 500,000 broadcasts and 3 inbox agents, Pro ₹5,544.49 a month (₹55,350.90 a year) with unlimited broadcasts and 10 agents. External charges may be billed by GETGABS LLP separately from the Shopify invoice. Re-read 24 November 2026: the listing says “This app is not currently available on the Shopify App Store”. getgabs.com/integrations/shopify still offers the integration. Re-read 26 November 2026: still “This app is not currently available on the Shopify App Store.” Re-read 29 November 2026: live again as “Getgabs:WhatsApp Chat Widget”, launched 16 April 2025, rated 4.4 from 16 reviews, free to install; Plus ₹1,022.13 a month (₹10,128.42 a year) and Pro ₹5,482.35 a month (₹54,730.62 a year), shown as INR estimates at 1 INR = 0.0108 USD and billed in the store’s currency; the description names “COD confirmations, convert COD to prepaid”. Re-read 2 December 2026: renamed “Getgabs: WhatsApp Automation”, carries the Built for Shopify badge, rated 4.4 from 16 reviews (14 five-star, 2 one-star), launched 16 April 2025; Starter free to install (subscription required to unlock features), Plus ₹1,015.18 a month or ₹10,059.53 a year (500,000 broadcasts, 3 inbox agents, 30,000 widget views), Pro ₹5,445.06 a month or ₹54,358.36 a year (unlimited broadcasts, 10 agents), INR estimates at 1 INR = 0.0108 USD; features: abandoned cart recovery, order confirmation, shipping and delivery alerts, COD confirmations, convert COD to prepaid, AI chatbot replies, broadcasts, shared inbox, chat widget; works with Shiprocket.',
+    verified: '2026-12-02',
   },
   updatrrListing: {
     id: 'updatrrListing',

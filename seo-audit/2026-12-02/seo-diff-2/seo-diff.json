@@ -1,0 +1,58 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-02",
+ "results": [
+  {
+   "route": "/tools/whatsapp-link-generator",
+   "hard": [],
+   "soft": [
+    "h2 added (1): How to create a WhatsApp QR code",
+    "h3 added (7): Enter your number · Add a message for the placement · Download PNG or SVG · Test it before printing · How do I create a WhatsApp QR code for my business? · Does a WhatsApp QR code expire? …",
+    "words: 1092 → 1380 (+288)"
+   ],
+   "words": [
+    1092,
+    1380
+   ]
+  },
+  {
+   "route": "/blog/best-shopify-app-for-abandoned-cart-recovery-india",
+   "hard": [
+    "description: \"Best Shopify app for abandoned cart recovery in India: 10 WhatsApp and email apps ranked on Meta markup, COD and price, read 25 Nov 2026.\" → \"The best Shopify abandoned cart app for India: 10 WhatsApp and email apps ranked on Meta markup, COD and price, with ratings re-read 2 Dec 2026.\""
+   ],
+   "soft": [
+    "h2 added (1): Why do shoppers abandon carts on Shopify stores?",
+    "h3 added (1): Best way to stop abandonment before the shopper leaves",
+    "words: 8047 → 8566 (+519)"
+   ],
+   "words": [
+    8047,
+    8566
+   ]
+  },
+  {
+   "route": "/blog/best-whatsapp-apps-for-shopify",
+   "hard": [],
+   "soft": [
+    "h3 removed (2): 2. WhatsApp by Meta: best free start for order updates · 11. Getgabs: lowest INR plan, back on the Shopify App Store",
+    "h3 added (2): 2. Getgabs: best low-cost INR plan with cart and COD flows · 11. WhatsApp by Meta: best free start for order updates"
+   ],
+   "words": [
+    4331,
+    4531
+   ]
+  },
+  {
+   "route": "/blog/best-shipping-aggregators-logistics-tools-india",
+   "hard": [],
+   "soft": [
+    "h2 removed (1): Run cart recovery on your Shopify store",
+    "h2 added (1): Confirm COD orders before they ship"
+   ],
+   "words": [
+    3428,
+    3443
+   ]
+  }
+ ]
+}

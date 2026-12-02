@@ -700,6 +700,19 @@ Sourcing: Board compiled Sep 2026. Rows marked Read 27 Nov 2026 were re-read tha
 
 ## Playbooks
 
+### GoKwik Pricing (2027): Checkout, Engage, Plans
+
+https://topedgeai.com/blog/gokwik-pricing-india · published 2026-12-02 · by Moksh Patel
+
+GoKwik pricing is set product by product. Kwik Checkout costs a ₹3,000 monthly platform fee for up to 2,000 orders, plus a line that reads “COD 3.5%, Applicable on all transactions” and payment-aggregator charges. Kwik Engage , its WhatsApp tool, starts at ₹3.8K a month plus usage charges . All fees are before GST. Read on 2 December 2026 .
+
+- **Is GoKwik free?** No. GoKwik’s checkout and WhatsApp products are paid: Kwik Checkout starts at ₹3,000 a month and Kwik Engage at ₹3.8K a month plus usage charges, read on 2 December 2026. Only two smaller products have free plans, Kwik Pass Basic with 5,000 login credits a month and Kwik AI Popups Starter.
+- **How much does GoKwik charge per order?** GoKwik does not print a per-order fee for Kwik Checkout. Its pricing page shows a ₹3,000 monthly platform fee for 0 to 2,000 orders and a line reading “COD 3.5%, Applicable on all transactions”, plus payment-aggregator charges, read on 2 December 2026. The Shopify App Store listing words the same 3.5% as “applicable on transactions by payment aggregator”, so ask GoKwik in writing which orders it applies to.
+- **How much does Kwik Engage cost?** Kwik Engage costs from ₹3.8K a month on Growth and from ₹30K a month on Pro, each plus usage charges, with Enterprise on a custom quote, read on 2 December 2026. The KwikEngage Shopify App Store listing shows Growth - India at about ₹3,691.57 a month, which is Shopify’s estimate from a dollar price. GoKwik does not publish its per-message usage rates.
+- **Does GoKwik pricing include GST?** No. GoKwik’s Kwik Checkout terms say “All fees are exclusive of applicable taxes”, and its Kwik Engage terms make the merchant responsible for GST, read on 2 December 2026. With 18% GST, the ₹3,000 Kwik Checkout platform fee becomes ₹3,540 a month.
+- **Is GoKwik on the Shopify App Store?** Yes. Kwik COD & Checkout (from $35 a month, rated 4.7 from 397 reviews) and KwikEngage (Growth - India about ₹3,691.57 a month, rated 4.8 from 304 reviews) are both listed, read on 2 December 2026. Plans installed from the App Store are billed by Shopify, and GoKwik Cart has its own listing too.
+- **Is there a cheaper GoKwik alternative for WhatsApp on Shopify?** Yes, for the WhatsApp side. TopEdge AI runs WhatsApp cart recovery and COD confirmation from ₹1,999 a month including GST (₹1,694 before it) with Meta’s message rates passed through at 0% markup, against Kwik Engage Growth from ₹3.8K plus tax and usage. TopEdge AI does not replace GoKwik’s checkout; it connects to it.
+
 ### Shopify Development Companies in India (2027)
 
 https://topedgeai.com/blog/best-shopify-development-companies-india · published 2026-11-22 · updated 2026-11-22 · by Moksh Patel
@@ -844,9 +857,9 @@ Ecommerce funnel drop-off benchmarks for 2026: the median Shopify store converts
 
 ### Best Shopify App for Abandoned Cart Recovery India (2027)
 
-https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india · published 2026-10-30 · updated 2026-11-25 · by Moksh Patel
+https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india · published 2026-10-30 · updated 2026-12-02 · by Moksh Patel
 
-The best Shopify app for abandoned cart recovery India is the one that passes four tests: it fires on both abandoned cart and abandoned checkout, stops the moment an order is created, holds a timestamped opt-in record, and adds no markup to Meta’s ₹0.8631 per-message rate. In India that means WhatsApp first; TopEdge AI, our own app, leads our ten.
+The best Shopify abandoned cart app for India is the one that passes four tests: it fires on both abandoned cart and abandoned checkout, stops the moment an order is created, holds a timestamped opt-in record, and adds no markup to Meta’s ₹0.8631 per-message rate. In India that means WhatsApp first; TopEdge AI, our own app, leads our ten.
 
 - **What is the best Shopify app for abandoned cart recovery in India?** A WhatsApp-first app that fires on both abandoned cart and abandoned checkout, stops the moment an order is created, logs opt-in and adds nothing to Meta’s ₹0.8631 marketing rate. TopEdge AI, our own app, leads our list of ten; Zoko and Interakt are the closest picks for a COD-heavy store.
 - **Is there a free abandoned cart app for Shopify?** Yes. Shopify’s own abandoned checkout email is included in your plan, and Wiz AI, Klaviyo and Omnisend have free tiers capped at 500 or 250 contacts. No WhatsApp app is free to run, because Meta bills ₹0.8631 per India marketing message whichever app sends it.
@@ -1041,11 +1054,11 @@ Organic vs. paid ecommerce marketing in 2026 is not an either/or choice. Paid is
 
 ### Best WhatsApp Apps for Shopify in 2026
 
-https://topedgeai.com/blog/best-whatsapp-apps-for-shopify · published 2026-09-22 · updated 2026-11-24 · by Smit Tilva
+https://topedgeai.com/blog/best-whatsapp-apps-for-shopify · published 2026-09-22 · updated 2026-12-02 · by Smit Tilva
 
 The best WhatsApp app for Shopify depends on the job you hire it for. For an Indian D2C store that needs cart recovery, COD confirmation and replies in one place, TopEdge AI , our own app, leads at ₹1,999 a month including GST (or $19 on the Shopify App Store) with Meta's rates passed through at 0% markup. For free order updates only, Meta's official WhatsApp app is free to install. Every price here was read on 24 November 2026 .
 
-- **What is the best WhatsApp app for Shopify?** For an Indian D2C store that needs cart recovery, COD confirmation and replies in one place, TopEdge AI, our own app, ranks first at ₹1,999 a month including GST or $19 on the Shopify App Store, with 0% markup on Meta's rates. For free order updates only, Meta's official WhatsApp app is the simplest start. Prices were read on 24 November 2026.
+- **What is the best WhatsApp app for Shopify?** For an Indian D2C store that needs cart recovery, COD confirmation and replies in one place, TopEdge AI, our own app, ranks first at ₹1,999 a month including GST or $19 on the Shopify App Store, with 0% markup on Meta's rates. Getgabs is the lowest-priced INR option, from ₹699 a month at 0% markup on Meta's rates. For free order updates only, Meta's official WhatsApp app is the simplest start. Prices were read on 24 November 2026; Getgabs on 2 December.
 - **Is there a free WhatsApp app for Shopify?** Yes. Meta's official WhatsApp app is free to install and sends order updates and abandoned cart messages, while Meta bills each message separately: ₹0.8631 for marketing and ₹0.1150 for utility in India. Dondy's free plan is a chat button only, with automation from $79.99 a month.
 - **How do I connect WhatsApp to my Shopify store?** Install a WhatsApp app from the Shopify App Store, connect a WhatsApp Business account through Meta's sign-up inside the app, and get your message templates approved before the first send. Collect WhatsApp opt-in at checkout so reminders reach people who agreed to them. Our Shopify WhatsApp integration guide walks through each step.
 - **Can Shopify send WhatsApp messages without an app?** Partly. Since 28 October 2026 Shopify Messaging can send WhatsApp cart and checkout reminders to marketing subscribers, billed by Shopify at $0.024 per marketing message in India. It has no utility category, so order updates and COD confirmation still need an app.

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T05:50:58.372Z",
+  "generatedAt": "2026-12-02T06:15:37.165Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -281,6 +281,11 @@
     {
       "path": "/blog/aisensy-pricing-india",
       "label": "AiSensy Pricing India (2027): Plans and Rates",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/gokwik-pricing-india",
+      "label": "GoKwik Pricing (2027): Checkout, Engage, Plans",
       "group": "blog"
     },
     {

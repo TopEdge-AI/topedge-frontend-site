@@ -534,6 +534,39 @@ const SHIPPING_TOOLS_FAQS: Faq[] = [
   },
 ];
 
+const GOKWIK_PRICING_FAQS: Faq[] = [
+  {
+    question: 'Is GoKwik free?',
+    answer:
+      'No. GoKwik’s checkout and WhatsApp products are paid: Kwik Checkout starts at ₹3,000 a month and Kwik Engage at ₹3.8K a month plus usage charges, read on 2 December 2026. Only two smaller products have free plans, Kwik Pass Basic with 5,000 login credits a month and Kwik AI Popups Starter.',
+  },
+  {
+    question: 'How much does GoKwik charge per order?',
+    answer:
+      'GoKwik does not print a per-order fee for Kwik Checkout. Its pricing page shows a ₹3,000 monthly platform fee for 0 to 2,000 orders and a line reading “COD 3.5%, Applicable on all transactions”, plus payment-aggregator charges, read on 2 December 2026. The Shopify App Store listing words the same 3.5% as “applicable on transactions by payment aggregator”, so ask GoKwik in writing which orders it applies to.',
+  },
+  {
+    question: 'How much does Kwik Engage cost?',
+    answer:
+      'Kwik Engage costs from ₹3.8K a month on Growth and from ₹30K a month on Pro, each plus usage charges, with Enterprise on a custom quote, read on 2 December 2026. The KwikEngage Shopify App Store listing shows Growth - India at about ₹3,691.57 a month, which is Shopify’s estimate from a dollar price. GoKwik does not publish its per-message usage rates.',
+  },
+  {
+    question: 'Does GoKwik pricing include GST?',
+    answer:
+      'No. GoKwik’s Kwik Checkout terms say “All fees are exclusive of applicable taxes”, and its Kwik Engage terms make the merchant responsible for GST, read on 2 December 2026. With 18% GST, the ₹3,000 Kwik Checkout platform fee becomes ₹3,540 a month.',
+  },
+  {
+    question: 'Is GoKwik on the Shopify App Store?',
+    answer:
+      'Yes. Kwik COD & Checkout (from $35 a month, rated 4.7 from 397 reviews) and KwikEngage (Growth - India about ₹3,691.57 a month, rated 4.8 from 304 reviews) are both listed, read on 2 December 2026. Plans installed from the App Store are billed by Shopify, and GoKwik Cart has its own listing too.',
+  },
+  {
+    question: 'Is there a cheaper GoKwik alternative for WhatsApp on Shopify?',
+    answer:
+      'Yes, for the WhatsApp side. TopEdge AI runs WhatsApp cart recovery and COD confirmation from ₹1,999 a month including GST (₹1,694 before it) with Meta’s message rates passed through at 0% markup, against Kwik Engage Growth from ₹3.8K plus tax and usage. TopEdge AI does not replace GoKwik’s checkout; it connects to it.',
+  },
+];
+
 export const blogPostsQ4: BlogPost[] = [
   {
     id: 27,
@@ -1806,7 +1839,7 @@ ${verdict(`<p><strong>COD to prepaid conversion on WhatsApp works in two message
 
 <h2>Where TopEdge AI fits</h2>
 <p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite, and COD to prepaid is one module of it. COD confirmation is on every plan, from Launch at ₹1,999 a month including GST. The automated prepaid switch, with the payment link and the suppression rule above, is on <strong>Growth</strong> at ₹3,999 a month (₹3,199 billed yearly) and on Scale. On the Shopify App Store the same plans are $19, $39 and $65 a month, billed by Shopify in USD.</p>
-<p>Meta bills your own WhatsApp Business Account directly at its published rates, and we add 0%. TopEdge AI integrates with GoKwik and Shiprocket. Plans and limits are on <a href="/pricing">pricing</a>, the flow on <a href="/features/cod-confirmation">COD confirmation</a>, and the branching on <a href="/features/journeys">Journeys</a>.</p>
+<p>Meta bills your own WhatsApp Business Account directly at its published rates, and we add 0%. TopEdge AI integrates with GoKwik and Shiprocket; if you run GoKwik checkout, <a href="/blog/gokwik-pricing-india">GoKwik’s own price cards</a> are worth reading next to ours. Plans and limits are on <a href="/pricing">pricing</a>, the flow on <a href="/features/cod-confirmation">COD confirmation</a>, and the branching on <a href="/features/journeys">Journeys</a>.</p>
 <p>One deadline while you cost this: eligible Indian WhatsApp Business accounts must move to INR billing by <strong>31 December 2026</strong>, after which Meta stops delivering messages from accounts that have not.</p>
 
 ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
@@ -1819,7 +1852,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
     id: 59,
     title: 'Best Shopify App for Abandoned Cart Recovery India (2027)',
     description:
-      'Best Shopify app for abandoned cart recovery in India: 10 WhatsApp and email apps ranked on Meta markup, COD and price, read 25 Nov 2026.',
+      'The best Shopify abandoned cart app for India: 10 WhatsApp and email apps ranked on Meta markup, COD and price, with ratings re-read 2 Dec 2026.',
     summary: [
       'Nobody wins this on features. An app is only worth paying for if it fires on both cart and checkout events, suppresses on order creation, logs opt-in with a timestamp, and reports recovered revenue instead of delivery counts.',
       'Shopify already sends an abandoned checkout email for free, so the honest question is not "which app" but "what does an app add that Shopify does not", and for an Indian store the answer is usually WhatsApp plus COD branching.',
@@ -1828,7 +1861,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
     ],
     slug: 'best-shopify-app-for-abandoned-cart-recovery-india',
     date: '2026-10-30',
-    updated: '2026-11-25',
+    updated: '2026-12-02',
     readTime: '18 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -1919,10 +1952,10 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>The <strong>best Shopify app for abandoned cart recovery India</strong> is the one that passes four tests: it fires on <strong>both</strong> abandoned cart and abandoned checkout, stops the moment an order is created, holds a timestamped opt-in record, and adds no markup to Meta’s ₹0.8631 per-message rate. In India that means WhatsApp first; TopEdge AI, our own app, leads our ten.</p>
+<p>The <strong>best Shopify abandoned cart app for India</strong> is the one that passes four tests: it fires on <strong>both</strong> abandoned cart and abandoned checkout, stops the moment an order is created, holds a timestamped opt-in record, and adds no markup to Meta’s ₹0.8631 per-message rate. In India that means WhatsApp first; TopEdge AI, our own app, leads our ten.</p>
 </details>
 
-<p><strong>Prices re-read 24 and 25 November 2026</strong> on each vendor’s own pricing page and Shopify App Store listing. Plans, ratings and Meta’s rate card all move, so re-check on the vendor’s page before you pay.</p>
+<p><strong>Prices re-read 24 and 25 November 2026</strong> on each vendor’s own pricing page and Shopify App Store listing; App Store ratings re-read on 2 December 2026. Plans, ratings and Meta’s rate card all move, so re-check on the vendor’s page before you pay.</p>
 
 <p>Around <strong>70.22%</strong> of online carts are abandoned, averaged across 50 published studies by the <a href="https://baymard.com/blog/cart-abandonment-rate" target="_blank" rel="noopener noreferrer">Baymard Institute</a>. Most of that is window shopping and always will be. The recoverable slice is the shopper who picked a size, typed a pincode, and then stopped, and that slice is worth more than almost anything else you could automate first.</p>
 
@@ -1936,6 +1969,23 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 <li><strong>Email-first store:</strong> Klaviyo, Omnisend or Wiz AI, each with a free tier.</li>
 <li><strong>COD-heavy D2C store in India:</strong> a WhatsApp app that branches on payment method, such as TopEdge AI (our own), Zoko or Interakt.</li>
 </ul>
+
+<h2>Why do shoppers abandon carts on Shopify stores?</h2>
+<p>Most abandoned carts come from people who were only browsing; the rest stop over cost, delivery time or trust. In the <a href="https://baymard.com/blog/cart-abandonment-rate" target="_blank" rel="noopener noreferrer">Baymard Institute’s survey</a>, updated 28 October 2026, 42% of US online shoppers had abandoned a cart simply because they were browsing. Leave those out and the top five reasons are below.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Reason for leaving</th><th>Share of shoppers</th><th>What a reminder can do</th></tr></thead>
+<tbody>
+<tr><td><strong>Extra costs too high</strong> (shipping, tax, fees)</td><td>40%</td><td>Show the full price up front; offer free shipping only where the margin allows it</td></tr>
+<tr><td><strong>Delivery too slow</strong></td><td>20%</td><td>Put the expected delivery date in the reminder</td></tr>
+<tr><td><strong>Did not trust the site with card details</strong></td><td>19%</td><td>Offer COD or UPI and answer the payment question in the chat</td></tr>
+<tr><td><strong>Site wanted an account</strong></td><td>18%</td><td>Nothing; turn on guest checkout instead</td></tr>
+<tr><td><strong>Checkout too long or complicated</strong></td><td>17%</td><td>Link straight back to the filled checkout</td></tr>
+</tbody>
+</table>
+</div>
+<p>This is a US survey, so treat it as a reference point, not an Indian benchmark; we found no Indian survey that breaks the reasons down the same way. Put simply, about 7 of every 10 carts are left behind (Baymard’s 70.22% average), and a large share of those shoppers were only browsing.</p>
+<p class="mkt-blog-callout"><strong>TopEdge AI insight:</strong> two of the top three reasons, cost and payment trust, are questions a shopper can ask back on WhatsApp and cannot ask an email. That is why the reply path matters more than the template wording for an Indian store.</p>
 
 <h2>What should you look for in an abandoned cart recovery app?</h2>
 <p>Four capabilities decide whether an app pays for itself. Everything else on a pricing page is decoration.</p>
@@ -2044,6 +2094,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>1. TopEdge AI: best for COD-heavy Indian D2C stores on WhatsApp</h3>
 <p><strong>Best for:</strong> Indian Shopify stores that want recovery, COD confirmation and replies on one canvas rather than three subscriptions.</p>
+<p><strong>Skip if:</strong> you need NDR handling, partial COD or a checkout replacement, or you ship more than 1,500 orders a month.</p>
 <p><strong>Price:</strong> Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including GST on topedgeai.com, or $19, $39 and $65 billed by Shopify. 14-day trial with 20 orders and 200 sends.</p>
 <p>TopEdge AI treats recovery as a Shopify event problem first and a messaging problem second. <a href="/features/journeys">Journeys</a> fire on abandoned cart and abandoned checkout, send Meta-approved templates with live line items and a resume link, branch on payment method so COD and prepaid carts read differently, and suppress the remaining steps the moment an order is created. Replies land in <a href="/features">Live Chat</a> with the cart and order beside the thread, so the message can become a sale instead of an unanswered notification.</p>
 <p>On economics it is deliberately boring. The deeper COD-to-prepaid journeys start on Growth. Meta bills your own WhatsApp Business Account directly at its published rates and TopEdge AI adds <strong>0% markup</strong>, which is the line that matters at festive volume. The listing is on the <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">Shopify App Store</a>, with no reviews yet on 25 November 2026.</p>
@@ -2052,6 +2103,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>2. Shopify’s built-in abandoned checkout email: best free baseline</h3>
 <p><strong>Best for:</strong> stores under roughly 100 orders a month, and anyone who has not yet switched it on.</p>
+<p><strong>Skip if:</strong> most of your orders are COD; a one-way email cannot take the payment question back.</p>
 <p><strong>Price:</strong> email included in your Shopify plan; WhatsApp reminders $0.024 a message in India on your Shopify bill (read 25 November 2026).</p>
 <p>Free for email, already installed, and since 28 October 2026 able to send the same reminder on WhatsApp at $0.024 a message in India. It is the control group every paid app should be measured against, and the honest benchmark for whether an app is adding anything. Turn it on, leave it running for a month, and read the Email status column before you shop.</p>
 <p><strong>Know exactly what it does and does not catch.</strong> <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify counts a checkout as abandoned</a> when it stays incomplete for more than ten minutes after the customer has given their email, and recovery emails are available on the Online Store and Buy Button channels only. Two consequences follow, and both are the reason paid apps exist. The default recovery email fires on abandoned <em>checkout</em>. Shopify Messaging also has abandoned cart and browse templates, but every automation except the abandoned checkout email goes to marketing subscribers only (<a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s automation templates</a>, read 20 November 2026), so a shopper who never subscribed is invisible to them. And the email needs an email address, which in an Indian D2C funnel is frequently the field the shopper abandoned at.</p>
@@ -2060,13 +2112,15 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>3. Wiz AI Email &amp; Abandoned Cart: best free email sequence</h3>
 <p><strong>Best for:</strong> an email-first store that wants more than Shopify’s single send without paying per message.</p>
-<p><strong>Price:</strong> free up to 500 active contacts; Pro about ₹2,786 a month as Shopify’s estimate, rising with contacts. Rated 5.0 from 241 reviews (read 25 November 2026).</p>
+<p><strong>Skip if:</strong> your shoppers answer on WhatsApp rather than email.</p>
+<p><strong>Price:</strong> free up to 500 active contacts; Pro about ₹2,786 a month as Shopify’s estimate, rising with contacts. Rated 5.0 from 240 reviews (re-read 2 December 2026).</p>
 <p><a href="https://apps.shopify.com/emailwiz" target="_blank" rel="noopener noreferrer">Wiz AI Email &amp; Abandoned Cart</a> generates abandoned checkout, cart, welcome and popup email flows with AI, lists SMS cart reminders too, and publishes a free plan with paid tiers above it. The pitch is setup speed, and for a store with no email program it is a fair first step up from the native automation.</p>
 <p><strong>Watch-out:</strong> it is email and SMS, with no WhatsApp. For an Indian store that means no COD confirmation, no WhatsApp reply path, and no help with the part of your abandonment that is really payment-method hesitation.</p>
 
 <h3>4. BiteSpeed: best for broadcast-led brands that also want AI voice calls</h3>
 <p><strong>Best for:</strong> brands whose main job is WhatsApp broadcast and campaigns, with recovery attached.</p>
-<p><strong>Price:</strong> not published. Its Shopify listing reads “Free to install. Additional charges may apply.” and is rated 4.6 from 408 reviews (read 25 November 2026).</p>
+<p><strong>Skip if:</strong> you want a published price before a sales call.</p>
+<p><strong>Price:</strong> not published. Its Shopify listing reads “Free to install. Additional charges may apply.” and is rated 4.6 from 409 reviews (re-read 2 December 2026).</p>
 <p>BiteSpeed is India-focused, widely installed and sold primarily as a marketing platform rather than a recovery tool. That framing matters more than it sounds: campaign products are built to send to a list on a schedule, and recovery is an event-driven job that fires per shopper. The two use different plumbing, and a product optimised for the first often treats the second as a template you can trigger rather than a journey that can branch.</p>
 <p><strong>The pricing problem is the first thing you will hit.</strong> BiteSpeed publishes no prices at all. <a href="https://www.bitespeed.co/pricing" target="_blank" rel="noopener noreferrer">Requesting their pricing page</a> returned a redirect straight to a demo request form on 25 November 2026, so there is no plan, tier or per-message rate you can read before you talk to sales. You cannot put BiteSpeed in a spreadsheet next to Interakt from $21 and WATI from ₹2,699 until someone quotes you, and a quote is negotiated per account, which means the number you get is not the number your neighbour got.</p>
 <p><strong>On the four tests:</strong> ask all of them live. Specifically, ask whether recovery fires on abandoned cart as well as abandoned checkout, because the cart event is the one that needs a pre-checkout identity and the one campaign-led tools most often skip. Ask them to create a test order mid-sequence and show you the remaining two messages cancelling. And ask which tier carries recovery, because on a campaign-priced platform the automation you actually want is frequently a step above the plan you were quoted.</p>
@@ -2075,7 +2129,8 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>5. Interakt: best for standard recovery templates on the official API</h3>
 <p><strong>Best for:</strong> stores already inside the Jio-backed ecosystem that want standard WhatsApp recovery templates on the official API.</p>
-<p><strong>Price:</strong> Shopify App Store plans $21, $41, $51 and $99 a month, billed by Shopify in USD; rated 4.3 from 236 reviews (read 24 November 2026).</p>
+<p><strong>Skip if:</strong> you want popup cart reminders below its top $99 App Store plan.</p>
+<p><strong>Price:</strong> Shopify App Store plans $21, $41, $51 and $99 a month, billed by Shopify in USD; rated 4.3 from 240 reviews (re-read 2 December 2026; plans read 24 November).</p>
 <p>Interakt is a competent, well-distributed Business Solution Provider, and for a store that wants approved templates firing reliably it does the job. The reason it needs care is that its price list is shaped in a way that catches people who compare headline numbers.</p>
 <p><strong>Read the tiers properly.</strong> <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt publishes</a> Starter at ₹999 a month, and on monthly billing that plan is <strong>Instagram only</strong>, so it cannot send your WhatsApp cart reminders. Billed quarterly (₹3,499) or yearly (₹11,999), Starter can carry WhatsApp instead. More important for a Shopify store, Interakt says its Shopify integration is only on its Shopify plan, which the <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Shopify App Store</a> listed from $21 a month (about ₹1,973 as Shopify’s rupee estimate) on 24 November 2026. So the honest comparison number for a Shopify recovery buyer is that plan, not ₹999. Our <a href="/blog/interakt-pricing-india">Interakt pricing breakdown</a> prices each tier at 100, 500 and 1,500 orders.</p>
 <p><strong>AI is an add-on, not a feature.</strong> WhatsApp AI Agents are sold as a ₹3,000 a month add-on on Growth and Advanced, with 100 free AI messages a month and ₹0.50 per AI message after that. If you want an assistant answering the "does this ship to Nagpur?" reply that a recovery message provokes, the real monthly cost is ₹2,799 plus ₹3,000 plus ₹0.50 per answered question past the first hundred, before Meta's own per-message charges. On 500 AI replies a month that is ₹5,999 in platform fees plus ₹200 in AI messages. On Interakt’s Shopify app plans, AI agents first appear on Premier at $99 a month.</p>
@@ -2083,6 +2138,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>6. AiSensy: best for campaign-heavy senders</h3>
 <p><strong>Best for:</strong> campaign-led brands that send far more broadcast than recovery, and know it.</p>
+<p><strong>Skip if:</strong> you send marketing reminders at volume; its ₹1.09 rate is about 26% above Meta’s on every self-serve plan.</p>
 <p><strong>Price:</strong> Basic ₹1,500 a month billed monthly; ₹1.09 per India marketing message and ₹0.145 per utility or service message (read 24 November 2026).</p>
 <p>AiSensy is built for volume sending, and at volume sending it is good. It is on this list because it is the clearest published example of the markup question from earlier in this page showing up on a real pricing page, which makes it genuinely useful to study whatever you end up buying.</p>
 <p><strong>The markup, with the arithmetic.</strong> Since 1 October 2026 every WhatsApp Business number gets 1,000 free service messages a month, after which Meta charges ₹0.1150 per service message in India. <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy's published pricing</a> charges Indian service messages at ₹0.145. That is ₹0.0300 above Meta's own rate on every service message, or about 26% on top. It is a small number per message and a real one per month: at 10,000 service messages past the free tier it is ₹300, at 50,000 it is ₹1,500, every month, on messages your customers sent you first.</p>
@@ -2092,6 +2148,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>7. WATI: best when support volume comes first</h3>
 <p><strong>Best for:</strong> stores whose real pain is support volume, with recovery as a genuine second priority.</p>
+<p><strong>Skip if:</strong> recovery, not support, is the main job; its Growth rate card adds about 20% to Meta’s marketing rate.</p>
 <p><strong>Price:</strong> Growth ₹2,999 a month on monthly billing, ₹2,699 quarterly and ₹2,199 annually; ₹1.0357 per India marketing message on its Growth rate card (read 24 November 2026).</p>
 <p>WATI is a shared-inbox product first and an automation product second, and it is honest about that. If your problem is that four people need to answer the same WhatsApp number without colliding, WATI is a better answer than a recovery tool with a chat tab bolted on. If your problem is that carts are leaking, you are buying a helpdesk to solve a journeys problem.</p>
 <p><strong>What it costs, and where the cost actually lands.</strong> <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI's India pricing</a>, read on 24 November 2026, runs Growth at ₹2,999, Pro at ₹6,499 and Business at ₹18,499 a month on monthly billing, with Pro at ₹5,799 billed quarterly. Growth stops at 3 users, so a fourth person forces Pro. Pro and Business include 5 users, then charge ₹1,299 and ₹2,199 a month per extra user, so a seven-person desk on Pro is ₹9,097 a month on monthly billing, or ₹8,397 billed quarterly, before a single message is sent. That is not a criticism, it is what a seat-priced helpdesk costs, but it is the right number to compare against a flat plan. The <a href="/blog/wati-pricing-india">full WATI pricing page</a> covers seats, message rates and add-ons.</p>
@@ -2100,6 +2157,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>8. Zoko: best for selling from a catalogue inside the chat</h3>
 <p><strong>Best for:</strong> catalogue-led selling where the WhatsApp thread genuinely is the storefront.</p>
+<p><strong>Skip if:</strong> you will edit the free flows; an edited pre-built flow becomes a $5.99-a-month premium flow.</p>
 <p><strong>Price:</strong> Starter $49.99, Plus $79.99 and Elite $139.99 a month in USD, with $0.015 per conversation on Starter; 7-day trial; rated 4.9 from 481 reviews (read 25 November 2026).</p>
 <p><a href="https://www.zoko.io/pricing" target="_blank" rel="noopener noreferrer">Zoko</a> leans harder than anything else on this list into selling inside the conversation rather than driving back to the website, and it publishes COD flows alongside recovery. For a brand that sells by sending a catalogue and taking the order in the thread, that is a real architectural difference and not a marketing line.</p>
 <p><strong>Priced in dollars, and metered in an unusual way.</strong> Starter adds $0.015 per conversation with no cap; Plus includes 5,000 conversations and 5 agents, then $15 per extra agent; Elite includes 100,000 conversations and 10 agents, then $12 each. There is no rupee plan, so your platform cost moves with the exchange rate while your revenue does not: Shopify’s own estimate on the listing puts Plus at about ₹7,432 a month before agents.</p>
@@ -2108,6 +2166,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>9. Updatrr: best for USD billing with voice follow-up</h3>
 <p><strong>Best for:</strong> stores comfortable with USD billing that want voice follow-up alongside WhatsApp.</p>
+<p><strong>Skip if:</strong> you want to pay in rupees; every plan is priced in US dollars.</p>
 <p><strong>Price:</strong> Growth $29.99, Pro $49.99 and Pro AI $99.99 a month, 7-day trial; its FAQ says it adds no markup on Meta’s conversation fees (read 25 November 2026).</p>
 <p>Updatrr is the closest thing on this list to a straight Shopify-native competitor, and it does the two things that matter most on this page correctly: it is built around Shopify events rather than a generic API, and <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">it states plainly on its pricing page</a> that it does not add a markup on Meta's conversation fees. On the fourth test it passes, and it says so without being asked, which is more than most.</p>
 <p>Two things follow from that pricing shape. The first is currency: at about ₹94 to the dollar (6 November 2026), Growth is about ₹2,800 and Pro AI about ₹9,400, and the rupee figure moves every month regardless of what your store did. The second is where AI sits. The AI chatbot with human handover is on the $99.99 top tier only, so an assistant answering recovery replies costs about ₹9,400 a month in platform fees before Meta's charges.</p>
@@ -2116,6 +2175,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 
 <h3>10. Dondy: best for testing WhatsApp with a free chat button</h3>
 <p><strong>Best for:</strong> stores that want to start on a free plan and find out whether WhatsApp recovery works for them at all.</p>
+<p><strong>Skip if:</strong> you need automated recovery on a small budget; automation starts on the $79.99 Power Automation plan.</p>
 <p><strong>Price:</strong> free chat button plan; Pro $6.99 a month with manual recovery; automated recovery from Power Automation at $79.99; India message rate $0.01888 (read 25 November 2026).</p>
 <p><a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's Shopify listing</a> covers WhatsApp marketing and abandoned cart automation, carries the Built for Shopify badge, is rated 4.9 from 828 reviews and lists COD verification among its chat features. The listing tags it “Based in India”, while the developer address on the same page is in Israel.</p>
 <p><strong>Know what the free plan covers.</strong> On <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's listing</a> (read 25 November 2026) the free plan is a WhatsApp chat button with prefilled messages, and dondy.net adds 10 manual cart reminders to it. Pro at $6.99 a month adds manual cart recovery, and automated WhatsApp cart recovery starts on Power Automation at $79.99. The button is still a cheap first test of a question worth answering before you spend anything: do your customers start WhatsApp chats at all? If almost nobody taps it in a month, no recovery app on this list will fix that.</p>
@@ -2145,6 +2205,9 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 <p>One that adds nothing to Meta’s ₹0.8631 marketing rate and stops on order creation. On published rates TopEdge AI and Updatrr add no markup, while WATI, Interakt and AiSensy cards sit 11% to 26% above Meta on marketing messages.</p>
 <h3>Best abandoned cart app for an email-first store</h3>
 <p>Klaviyo or Omnisend if you will grow into flows and segments; Wiz AI if you want AI-drafted flows on a free plan.</p>
+<h3>Best way to stop abandonment before the shopper leaves</h3>
+<p>Prevention apps act while the shopper is still on the page, with exit-intent popups and on-site offers, instead of messaging them afterwards. They help most when the shopper has not given an email or phone number yet, which is when no reminder can reach them. TopEdge AI’s <a href="/features/opt-in-tools">opt-in tools</a> do the capture half (popups that collect a WhatsApp number with consent); a reminder then has someone to go to.</p>
+
 <h3>Best app for abandoned cart flows and marketing automation together</h3>
 <p>One that runs recovery and campaigns on the same customer record, so a single order cancels both. Klaviyo and Omnisend do it for email and SMS; TopEdge AI does it for WhatsApp and email in one suite.</p>
 
@@ -3460,6 +3523,161 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 
 <p class="mkt-blog-footnote">Sources: each tool’s own site, Shopify App Store listing and, for ClickPost, G2, all read 17 November 2026.</p>
 <p>If the store itself still needs building or moving to Shopify, pick the developer first: <a href="/blog/best-shopify-development-companies-india">our shortlist of Shopify development companies in India</a> covers how to check one on Shopify’s own Partner Directory.</p>
+`,
+  },
+  {
+    id: 69,
+    title: 'GoKwik Pricing (2027): Checkout, Engage, Plans',
+    description:
+      'GoKwik pricing, read 2 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.',
+    summary: [
+      'GoKwik prices each product on its own card. Kwik Checkout’s Emerging plan is ₹3,000 a month for up to 2,000 orders, plus a 3.5% line and payment-aggregator charges, read 2 December 2026.',
+      'Kwik Engage, GoKwik’s WhatsApp marketing tool, starts at ₹3.8K a month on Growth and ₹30K on Pro, plus usage charges that GoKwik does not publish.',
+      'Every GoKwik fee is before tax: its terms say fees are exclusive of applicable taxes, so 18% GST goes on top.',
+      'A store running Kwik Checkout and Kwik Engage Growth pays at least ₹6,800 a month before GST, before the 3.5% line, payment charges and message usage.',
+    ],
+    slug: 'gokwik-pricing-india',
+    date: '2026-12-02',
+    readTime: '9 min',
+    category: 'Comparisons',
+    author: 'Moksh Patel',
+    image: '/blog/gokwik-pricing-india.jpg',
+    imageWebp: '/blog/gokwik-pricing-india.webp',
+    imageAlt:
+      'GoKwik Pricing in India cover: ₹3,000 a month plus 3.5% fee, Kwik Checkout Emerging fee card, prices read 2 Dec 2026',
+    keywords: [
+      'gokwik pricing',
+      'gokwik charges',
+      'gokwik checkout pricing',
+      'kwikengage pricing',
+      'kwik engage price',
+      'gokwik price',
+      'gokwik plans',
+      'is gokwik free',
+    ],
+    faqHeading: 'Frequently asked questions about GoKwik pricing',
+    faqs: GOKWIK_PRICING_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>GoKwik pricing is set product by product. <strong>Kwik Checkout</strong> costs a <strong>₹3,000 monthly platform fee</strong> for up to 2,000 orders, plus a line that reads “COD 3.5%, Applicable on all transactions” and payment-aggregator charges. <strong>Kwik Engage</strong>, its WhatsApp tool, starts at <strong>₹3.8K a month plus usage charges</strong>. All fees are before GST. Read on <strong>2 December 2026</strong>.</p>
+</details>
+
+<p><strong>Read on 2 December 2026.</strong> We opened all seven tabs of <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a>, its <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">terms of use</a> and both GoKwik listings on the Shopify App Store. This page belongs to our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>. <a href="/about">TopEdge AI</a> sells a competing WhatsApp suite and also connects to GoKwik checkout, so where GoKwik is the better pick, we say so.</p>
+
+<h2>How much does GoKwik cost?</h2>
+<p>There is no single GoKwik price. Each of its seven products has its own card, and the two that Shopify brands ask about most cost from <strong>₹3,000 a month</strong> (Kwik Checkout) and <strong>₹3.8K a month plus usage</strong> (Kwik Engage).</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>GoKwik product</th><th>What it does</th><th>Entry price</th><th>Higher plans</th></tr></thead>
+<tbody>
+<tr><td><strong>Kwik Checkout</strong></td><td>One-click checkout, COD rules, RTO risk scoring</td><td>₹3,000 a month, 0 to 2,000 orders, plus 3.5% line and payment charges</td><td>Enterprise, custom, above 2,000 orders</td></tr>
+<tr><td><strong>Kwik Engage</strong></td><td>WhatsApp marketing, cart recovery, chat inbox</td><td>Growth from ₹3.8K a month plus usage</td><td>Pro from ₹30K plus usage; Enterprise custom</td></tr>
+<tr><td><strong>GoKwik Cart</strong></td><td>Slide cart with upsells and free-gift rules</td><td>$19.99 a month up to 500 orders</td><td>$39.99, $69.99, $99.99, $149.99 by order band</td></tr>
+<tr><td><strong>Kwik Pass</strong></td><td>Shopper login and lead-capture popups</td><td>Free, 5,000 login credits a month</td><td>Premium ₹2,000 a month; Scale custom</td></tr>
+<tr><td><strong>Return Prime</strong></td><td>Returns and exchanges</td><td>₹2,000 a month for 60 requests</td><td>₹5,000 for 180, ₹10,000 for 450; Scale custom</td></tr>
+<tr><td><strong>Kwik Ads</strong></td><td>Managed Meta ads</td><td>Custom quote</td><td>None published</td></tr>
+<tr><td><strong>Kwik AI Popups</strong></td><td>Discount and spin-the-wheel popups</td><td>Free, unlimited visitors</td><td>None published</td></tr>
+</tbody>
+</table>
+</div>
+<p>All figures are per month, before tax, as printed on 2 December 2026. GoKwik Cart is the only card priced in dollars.</p>
+
+<h2>What is GoKwik?</h2>
+<p>GoKwik is an Indian company that sells checkout and growth software to D2C brands. Its best-known product is Kwik Checkout, a one-click checkout with COD controls, and it now sells WhatsApp marketing, returns, login, popups and ad management as separate products.</p>
+<p>For example, a Shopify store can run Kwik Checkout for checkout and COD rules, then add Kwik Engage to send WhatsApp cart reminders. Each product is billed on its own, which is why the totals below add up product by product. GoKwik’s pricing page says it is “Trusted by 20,000+ Brands”, its own figure.</p>
+
+<h2>GoKwik checkout pricing: the ₹3,000 fee and the 3.5% line</h2>
+<p>Kwik Checkout has two plans. <strong>Emerging</strong> is for stores doing 0 to 2,000 orders a month and has three price lines:</p>
+<ol>
+<li><strong>Platform fee:</strong> ₹3,000 a month.</li>
+<li><strong>COD 3.5%:</strong> printed as “COD 3.5%” with the note “Applicable on all transactions”.</li>
+<li><strong>Payment-aggregator charges:</strong> “PA charges, as applicable”, with no rate given.</li>
+</ol>
+<p>The Emerging card lists one-click checkout, RTO risk profiling, a smart COD suite, address prefill, COD blocking, COD verification, partial COD, dynamic COD rules, prepaid nudges and discounts. <strong>Enterprise</strong> is a custom price for stores above 2,000 orders, with a success manager.</p>
+
+<h3>What the 3.5% applies to</h3>
+<p>The pricing page does not define the base. On the <a href="https://apps.shopify.com/kwikcheckout" target="_blank" rel="noopener noreferrer">Kwik COD &amp; Checkout listing</a>, the same plan reads “3.5% applicable on transactions by payment aggregator”, at <strong>$35 a month</strong>. The two pages word it differently, so get the base in writing before you sign.</p>
+<p>The arithmetic is simple once you know the base: 3.5% is <strong>₹3,500 on every ₹1 lakh</strong> it applies to, and ₹17,500 on ₹5 lakh.</p>
+
+<h3>The usage clause in GoKwik’s COD app terms</h3>
+<p>GoKwik’s Kwik COD App terms, effective 5 May 2025, add a condition for stores that use address prefill. If 50% or fewer of your prepaid orders go through GoKwik’s prepaid payments app, a usage charge of <strong>2.5% of order value</strong> “may be applied” to the prepaid orders that do not. The same test on COD orders gives <strong>0.5%</strong>. Ask whether this clause applies to your plan.</p>
+
+<h2>Kwik Engage pricing: GoKwik’s WhatsApp tool</h2>
+<p>Kwik Engage is the GoKwik product that does what a WhatsApp app for Shopify does: broadcasts, cart recovery, automations and a chat inbox. Every plan adds usage charges on top of the monthly fee.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Kwik Engage plan</th><th>Monthly price</th><th>What the plan adds</th></tr></thead>
+<tbody>
+<tr><td><strong>Growth</strong></td><td>From ₹3.8K plus usage</td><td>WhatsApp marketing, broadcasts, DIY automations, segmentation, smart retry, chat panel, chatbot builder, email support</td></tr>
+<tr><td><strong>Pro</strong></td><td>From ₹30K plus usage</td><td>Facebook and Instagram, SMS and email, Kwik Pass link-up, AI chatbot, custom automations, RFM and cohort analysis, A/B tests, success manager</td></tr>
+<tr><td><strong>Enterprise</strong></td><td>Custom</td><td>AI calling, custom events, live segments, app integrations, custom chatbot</td></tr>
+</tbody>
+</table>
+</div>
+<p>On the <a href="https://apps.shopify.com/kwikengage" target="_blank" rel="noopener noreferrer">KwikEngage Shopify App Store listing</a>, Growth - India shows as <strong>₹3,691.57 a month</strong>, with a 14-day free trial and “Additional channel charges per usage”. That figure is Shopify’s rupee estimate of a dollar price, so it moves with the exchange rate: it read ₹3,718.16 on 1 December.</p>
+<p>GoKwik publishes no per-message rate for those usage charges. Meta’s own India rate, read on 30 November 2026, is ₹0.8631 per marketing message and ₹0.1150 per utility message (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>). Ask GoKwik for its rate per category and compare it with those two numbers. Our guide to <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a> explains each category.</p>
+
+<h2>GoKwik Cart, Kwik Pass, Return Prime and the free tools</h2>
+<ul>
+<li><strong>GoKwik Cart:</strong> $19.99 a month up to 500 orders, $39.99 for 501 to 2,000, $69.99 for 2,001 to 5,000, $99.99 for 5,001 to 10,000 and $149.99 above that, with a 14-day trial.</li>
+<li><strong>Kwik Pass:</strong> Basic is free with 5,000 login credits a month. Premium is ₹2,000 a month for 20,000 credits, with A/B tests and analytics.</li>
+<li><strong>Return Prime:</strong> ₹2,000 a month for 60 return or exchange requests, ₹5,000 for 180 and ₹10,000 for 450, then $0.49 for each extra request. 15-day trial.</li>
+<li><strong>Kwik Ads:</strong> a custom quote for managed Meta ads.</li>
+<li><strong>Kwik AI Popups:</strong> the Starter plan is free for unlimited visitors.</li>
+</ul>
+
+<h2>What GoKwik costs a Shopify store at 100, 500 and 1,500 orders</h2>
+<p>This table adds up only the lines GoKwik publishes, for a store running Kwik Checkout and Kwik Engage Growth. All three volumes sit inside the Emerging plan’s 2,000-order limit, so the published part does not change with volume.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Monthly cost line</th><th>100 orders</th><th>500 orders</th><th>1,500 orders</th></tr></thead>
+<tbody>
+<tr><td>Kwik Checkout, Emerging platform fee</td><td>₹3,000</td><td>₹3,000</td><td>₹3,000</td></tr>
+<tr><td>Kwik Engage Growth, starting price</td><td>₹3,800</td><td>₹3,800</td><td>₹3,800</td></tr>
+<tr><td>Published GoKwik total, before GST</td><td>₹6,800</td><td>₹6,800</td><td>₹6,800</td></tr>
+<tr><td>Same total with 18% GST</td><td>₹8,024</td><td>₹8,024</td><td>₹8,024</td></tr>
+<tr><td>Not published, so not in the total</td><td colspan="3">The 3.5% line, payment-aggregator charges and Kwik Engage usage</td></tr>
+<tr class="mkt-blog-row-key"><td><strong>WhatsApp side only: TopEdge AI plan, before GST</strong></td><td><strong>₹1,694</strong> (Launch)</td><td><strong>₹3,389</strong> (Growth)</td><td><strong>₹5,508</strong> (Scale)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Read the last row against the Kwik Engage row only. TopEdge AI does not replace a checkout, so the fair comparison is ₹3,800 for Kwik Engage Growth against ₹1,694, ₹3,389 or ₹5,508 for the TopEdge AI plan that fits the order count. TopEdge AI charges ₹1,999, ₹3,999 and ₹6,499 a month on topedgeai.com including 18% GST, or $19, $39 and $65 on the Shopify App Store, billed by Shopify. Meta’s message rates come on top at 0% markup.</p>
+<p>At 1,500 orders the TopEdge AI Scale plan costs more than the Kwik Engage Growth starting price. Kwik Engage’s usage charges are the line that decides the real gap, and only GoKwik can quote them.</p>
+
+<h2>Which GoKwik plan is right for your store?</h2>
+<h3>If you want a one-click checkout and partial COD</h3>
+<p>Kwik Checkout Emerging is the plan, at ₹3,000 a month up to 2,000 orders. Partial COD and a checkout replacement are things TopEdge AI does not offer, so GoKwik is the tool for that job.</p>
+<h3>If you only need WhatsApp cart recovery and COD confirmation</h3>
+<p>Compare Kwik Engage Growth with a Shopify-only WhatsApp suite before paying for both products. Cart recovery and <a href="/features/cod-confirmation">COD confirmation on WhatsApp</a> are modules of TopEdge AI, all-in-one D2C software for Shopify stores, built as one suite, and it works alongside GoKwik checkout. Our <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best abandoned cart apps for India</a> list covers the other options.</p>
+<h3>If you ship more than 2,000 orders a month</h3>
+<p>Both Kwik Checkout and Kwik Engage move to a custom Enterprise quote. TopEdge AI’s largest published plan stops at 1,500 orders a month, so at that size both vendors need a conversation.</p>
+<h3>If your store sells outside India</h3>
+<p>The KwikEngage listing has a separate “Pro - UK, EU, RoW” plan at about ₹24,918.09 a month. The Growth - India plan is for India businesses only.</p>
+
+<h2>What GoKwik does not publish</h2>
+<ul>
+<li>The per-message rate behind Kwik Engage’s usage charges.</li>
+<li>Which transactions the 3.5% Kwik Checkout line applies to.</li>
+<li>The payment-aggregator rates.</li>
+<li>Any Enterprise price, for Checkout or Engage.</li>
+<li>A tax line on the pricing page. The terms add GST on top.</li>
+</ul>
+<p>If a sales call gives you these numbers, put them next to the table above. A quote is only comparable once every line is filled.</p>
+
+<h2>Where GoKwik is the better pick</h2>
+<ul>
+<li><strong>You want to replace Shopify’s checkout.</strong> Kwik Checkout is a one-click checkout with RTO risk scoring across GoKwik’s shopper network. TopEdge AI does not build checkouts.</li>
+<li><strong>You need partial COD.</strong> Kwik Checkout lists it on Emerging. TopEdge AI does not offer partial COD.</li>
+<li><strong>You want returns and exchanges from the same vendor.</strong> Return Prime covers that from ₹2,000 a month.</li>
+<li><strong>You run more than 1,500 orders a month.</strong> GoKwik’s Emerging plan runs to 2,000 orders and Enterprise goes beyond; TopEdge AI’s largest published plan stops at 1,500.</li>
+<li><strong>You want SMS, email, Instagram and WhatsApp in one GoKwik plan.</strong> Kwik Engage Pro bundles them, from ₹30K a month.</li>
+</ul>
+<p>If the WhatsApp side is what you are pricing, the TopEdge AI plan fee sits below Kwik Engage Growth’s starting price at 100 and 500 orders, and your GoKwik checkout stays in place. COD to prepaid conversion runs on Growth and above; how it works is in our <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">COD to prepaid guide</a>, and the RTO numbers behind it are in the <a href="/blog/cod-rto-benchmark-india-2026">India COD and RTO benchmark</a>. Plans and limits are on <a href="/pricing">TopEdge AI pricing</a>.</p>
+
+${faqHtml(GOKWIK_PRICING_FAQS, 'Frequently asked questions about GoKwik pricing')}
+
+<p class="mkt-blog-footnote">What we read, and when. On 2 December 2026: <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a> on its Kwik Checkout, Kwik Engage, Kwik Ads, Kwik Pass, GoKwik Cart, Return Prime and Kwik AI Popups tabs, with every order and request band clicked; <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">GoKwik’s terms</a> for Kwik Checkout, Kwik Engage and the Kwik COD App; <a href="https://apps.shopify.com/kwikengage" target="_blank" rel="noopener noreferrer">KwikEngage</a> and <a href="https://apps.shopify.com/kwikcheckout" target="_blank" rel="noopener noreferrer">Kwik COD &amp; Checkout</a> on the Shopify App Store; and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. On 30 November 2026: Meta’s India rates in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>. This is a reading of published pages, not a hands-on test of GoKwik.</p>
 `,
   },
 ];

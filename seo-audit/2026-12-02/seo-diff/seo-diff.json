@@ -1,0 +1,52 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-02",
+ "results": [
+  {
+   "route": "/tools/whatsapp-link-generator",
+   "hard": [],
+   "soft": [
+    "h2 added (1): How to create a WhatsApp QR code",
+    "h3 added (7): Enter your number · Add a message for the placement · Download PNG or SVG · Test it before printing · How do I create a WhatsApp QR code for my business? · Does a WhatsApp QR code expire? …",
+    "words: 1092 → 1380 (+288)"
+   ],
+   "words": [
+    1092,
+    1380
+   ]
+  },
+  {
+   "route": "/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/gokwik-pricing-india"
+   ],
+   "words": [
+    4754,
+    4763
+   ]
+  },
+  {
+   "route": "/blog/cod-rto-benchmark-india-2026",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/gokwik-pricing-india"
+   ],
+   "words": [
+    2581,
+    2585
+   ]
+  },
+  {
+   "route": "/blog/cod-to-prepaid-whatsapp-shopify-india",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/gokwik-pricing-india"
+   ],
+   "words": [
+    2818,
+    2833
+   ]
+  }
+ ]
+}

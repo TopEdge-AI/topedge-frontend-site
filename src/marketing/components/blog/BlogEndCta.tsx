@@ -96,6 +96,32 @@ function shareHref(key: ShareKey, url: string, title: string) {
   }
 }
 
+type EndCta = { title: string; highlight: string; subtitle: string };
+
+const DEFAULT_END_CTA: EndCta = {
+  title: 'Run cart recovery on your Shopify store',
+  highlight: 'Shopify store',
+  subtitle:
+    'Connect Shopify and WhatsApp Cloud API, approve your Meta templates, and publish the first journey. Free for 14 days, no card.',
+};
+
+/**
+ * Posts whose readers arrive looking for something we do not sell.
+ *
+ * 2 Dec 2026: the shipping aggregators post is the blog's biggest Search
+ * Console page and its readers were signing up expecting a courier tool. Its
+ * closing card now says what TopEdge AI is not, and offers only the job we do
+ * on that topic (COD confirmation before the courier is booked). Finding M17.
+ */
+const END_CTA_BY_SLUG: Record<string, EndCta> = {
+  'best-shipping-aggregators-logistics-tools-india': {
+    title: 'Confirm COD orders before they ship',
+    highlight: 'before they ship',
+    subtitle:
+      'TopEdge AI is not a courier aggregator: keep one of the tools above for shipping. It confirms COD orders on WhatsApp before you book the courier, so fewer parcels come back. Free for 14 days, no card.',
+  },
+};
+
 /**
  * The end of every article: the shared closing-CTA card with a real review
  * under the buttons, then the share row.
@@ -117,6 +143,7 @@ export default function BlogEndCta({
 }) {
   const [copied, setCopied] = useState(false);
   const review = reviewForSlug(slug);
+  const cta = END_CTA_BY_SLUG[slug] ?? DEFAULT_END_CTA;
   const stars = starRow(Number(TRUSTPILOT.score));
 
   async function copyLink() {
@@ -135,9 +162,9 @@ export default function BlogEndCta({
     <>
       <MarketingCtaBand
         variant="inline"
-        title="Run cart recovery on your Shopify store"
-        highlight="Shopify store"
-        subtitle="Connect Shopify and WhatsApp Cloud API, approve your Meta templates, and publish the first journey. Free for 14 days, no card."
+        title={cta.title}
+        highlight={cta.highlight}
+        subtitle={cta.subtitle}
         actions={
           <>
             <a href={DASH_SIGNUP} className="mkt-btn-primary">

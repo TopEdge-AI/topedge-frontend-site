@@ -29,6 +29,21 @@ const FAQS = [
       'Yes, this page. Enter your number and the QR code appears next to your link, ready to download as a PNG for print or an SVG that stays sharp at any size. Scanning it opens the same chat, with the same pre-filled message.',
   },
   {
+    question: 'How do I create a WhatsApp QR code for my business?',
+    answer:
+      'Type your WhatsApp Business number with its country code into the generator above, add a pre-filled message if you want one, and download the QR code as a PNG or an SVG. Scan it with your own phone camera before printing: it should open a chat with your number and the message already typed.',
+  },
+  {
+    question: 'Does a WhatsApp QR code expire?',
+    answer:
+      'No. The QR code from this page holds your wa.me link itself, not a redirect through our servers, so it keeps working for as long as the number is on WhatsApp. If you change numbers, make and print a new code.',
+  },
+  {
+    question: 'Can I see how many people scanned my WhatsApp QR code?',
+    answer:
+      'Not with this QR code: it is a static code, so nothing counts the scans. Paid dynamic QR services route each scan through their own link to count it. A free way to tell sources apart is a different pre-filled message for each placement, such as “Hi, I scanned the QR on my parcel”.',
+  },
+  {
     question: 'How do I add a WhatsApp link to my Instagram bio?',
     answer:
       'Copy your wa.me link from this generator and paste it into the links field of your Instagram profile. Add a pre-filled message such as “Hi! I’d like to know more about your products” so you can tell Instagram chats apart from other enquiries.',
@@ -61,6 +76,18 @@ const FAQS = [
 ];
 
 const BLOCKS: TopicBlock[] = [
+  {
+    kind: 'steps',
+    id: 'qr-code',
+    h2: 'How to create a WhatsApp QR code',
+    accent: 'WhatsApp QR code',
+    steps: [
+      { title: 'Enter your number', body: 'Pick the country code and type your WhatsApp Business number. The QR code appears as soon as the number is valid.' },
+      { title: 'Add a message for the placement', body: 'A pre-filled line such as “Hi, I scanned the QR on my invoice” tells you where each chat came from.' },
+      { title: 'Download PNG or SVG', body: 'The PNG is 1024 by 1024 pixels for stickers and inserts. The SVG stays sharp at any size, for banners and print files.' },
+      { title: 'Test it before printing', body: 'Scan it with your phone camera. It should open a chat with your number and the message typed in.' },
+    ],
+  },
   {
     kind: 'steps',
     id: 'where',

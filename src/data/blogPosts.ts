@@ -1602,7 +1602,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>What TopEdge AI does, and does not do, for RTO</h2>
 <p>COD confirmation is one module of TopEdge AI, all-in-one D2C software for Shopify stores. On every plan it confirms COD orders on WhatsApp with Confirm and Cancel buttons and writes the answer to the Shopify order. From Growth it branches on the reply and offers a prepaid switch that replaces the COD order with a paid one, and RTO and COD fees show up order by order in profit reporting.</p>
-<p>It does not handle NDRs or reattempts, partial COD, or courier selection. Those stay with your shipping aggregator or checkout; TopEdge AI integrates with GoKwik and Shiprocket. If you only need NDR calls, a courier-side tool is the better pick.</p>
+<p>It does not handle NDRs or reattempts, partial COD, or courier selection. Those stay with your shipping aggregator or checkout; TopEdge AI integrates with GoKwik and Shiprocket (our <a href="/blog/gokwik-pricing-india">GoKwik pricing breakdown</a> shows what its checkout costs). If you only need NDR calls, a courier-side tool is the better pick.</p>
 
 <p>Once confirmation is running, the next step is converting the orders worth converting: <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">COD to prepaid on WhatsApp</a> covers the ₹68 a prepaid order saves and why the offer has to be a second message.</p>
 
@@ -3455,13 +3455,13 @@ export const blogPosts: BlogPost[] = [
       'The best WhatsApp app for Shopify by job, prices read 24 Nov 2026: TopEdge AI, Meta’s free app, Zoko, Interakt, DelightChat, Dondy, WATI and more.',
     summary: [
       'Prices on this page were read on each vendor\'s live page or Shopify App Store listing on 24 November 2026.',
-      'For cart recovery, COD confirmation and an inbox in one app, TopEdge AI (our own) leads; for free order updates, Meta\'s official WhatsApp app.',
+      'For cart recovery, COD confirmation and an inbox in one app, TopEdge AI (our own) leads. Getgabs is second: the lowest published INR plans, from ₹699 a month, with cart and COD flows. For free order updates only, Meta\'s official WhatsApp app.',
       'Your real cost is the plan plus Meta\'s per-message rate plus any markup: AiSensy adds about 26% to India marketing messages, TopEdge AI and Getgabs add nothing.',
-      'Getgabs, ranked second in September, was not available on the Shopify App Store on 24 November 2026, so it now sits last.',
+      'Getgabs is back on the Shopify App Store with the Built for Shopify badge and 4.4 from 16 reviews, re-read on 2 December 2026, so it returns to second place.',
     ],
     slug: 'best-whatsapp-apps-for-shopify',
     date: '2026-09-22',
-    updated: '2026-11-24',
+    updated: '2026-12-02',
     readTime: '16 min',
     category: 'Comparisons',
     author: 'Smit Tilva',
@@ -3497,7 +3497,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'What is the best WhatsApp app for Shopify?',
         answer:
-          'For an Indian D2C store that needs cart recovery, COD confirmation and replies in one place, TopEdge AI, our own app, ranks first at ₹1,999 a month including GST or $19 on the Shopify App Store, with 0% markup on Meta\'s rates. For free order updates only, Meta\'s official WhatsApp app is the simplest start. Prices were read on 24 November 2026.',
+          'For an Indian D2C store that needs cart recovery, COD confirmation and replies in one place, TopEdge AI, our own app, ranks first at ₹1,999 a month including GST or $19 on the Shopify App Store, with 0% markup on Meta\'s rates. Getgabs is the lowest-priced INR option, from ₹699 a month at 0% markup on Meta\'s rates. For free order updates only, Meta\'s official WhatsApp app is the simplest start. Prices were read on 24 November 2026; Getgabs on 2 December.',
       },
       {
         question: 'Is there a free WhatsApp app for Shopify?',
@@ -3573,7 +3573,7 @@ export const blogPosts: BlogPost[] = [
 <p>A cart reminder, a COD confirmation and a "where is my order" reply are one conversation with one person about one order. Split across three tools, each holds a third of the context and you pay three subscriptions. The case against a suite is real too: it is rarely the best tool at any single job, and if a shared inbox is your only problem you will pay for journeys you never build.</p>
 
 <h2>Best WhatsApp commerce tools for Shopify stores: comparison table</h2>
-<p>Read on each vendor's live page or Shopify App Store listing on 24 November 2026. A dash means the vendor's public page did not state it that day.</p>
+<p>Read on each vendor's live page or Shopify App Store listing on 24 November 2026; the Getgabs row was re-read on 2 December 2026. A dash means the vendor's public page did not state it that day.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead>
@@ -3588,7 +3588,7 @@ export const blogPosts: BlogPost[] = [
 </thead>
 <tbody>
 <tr><td>1</td><td>TopEdge AI</td><td>Cart, COD and inbox in one app</td><td>₹1,999/mo incl. GST, or $19 on the App Store</td><td>₹0.8631 (0% markup)</td><td>Every plan; COD to prepaid from Growth</td></tr>
-<tr><td>2</td><td>WhatsApp by Meta</td><td>Free order updates</td><td>Free to install</td><td>₹0.8631, billed by Meta</td><td>Not listed</td></tr>
+<tr><td>2</td><td>Getgabs</td><td>Lowest INR plans with cart and COD flows</td><td>₹699/mo; Shopify app included on Business, ₹2,999/mo</td><td>₹0.8631 (0% markup)</td><td>Listed, with COD to prepaid</td></tr>
 <tr><td>3</td><td>Zoko</td><td>Selling from a catalogue in chat</td><td>$49.99/mo</td><td>Meta's rate + $0.015 a conversation on Starter</td><td>Free pre-built flow</td></tr>
 <tr><td>4</td><td>Interakt</td><td>Teams already on Interakt</td><td>$21/mo on the App Store; popup cart reminders on Premier, $99</td><td>₹0.958 on its web Growth plan</td><td>-</td></tr>
 <tr><td>5</td><td>DelightChat</td><td>Support-first teams</td><td>$29/mo (500 human-replied tickets)</td><td>-</td><td>Every plan, with COD to prepaid</td></tr>
@@ -3597,7 +3597,7 @@ export const blogPosts: BlogPost[] = [
 <tr><td>8</td><td>AiSensy</td><td>Broadcast volume</td><td>Varies by billing view</td><td>₹1.09</td><td>-</td></tr>
 <tr><td>9</td><td>Updatrr</td><td>A light Shopify-only app</td><td>$29.99/mo</td><td>- (inside the dashboard)</td><td>-</td></tr>
 <tr><td>10</td><td>Bitespeed</td><td>A sales-led quote</td><td>Not published</td><td>-</td><td>-</td></tr>
-<tr><td>11</td><td>Getgabs</td><td>Lowest INR plan</td><td>₹699/mo; not on the App Store on 24 Nov</td><td>₹0.8631 (0% markup)</td><td>-</td></tr>
+<tr><td>11</td><td>WhatsApp by Meta</td><td>Free order updates</td><td>Free to install</td><td>₹0.8631, billed by Meta</td><td>Not listed</td></tr>
 </tbody>
 </table>
 </div>
@@ -3613,11 +3613,13 @@ export const blogPosts: BlogPost[] = [
 <p>Basic <a href="/features/cod-confirmation">COD confirmation</a> is on every plan; COD to prepaid and journeys that branch on the reply start on Growth. The tracking pixel matters for <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> because it can recognise a returning shopper before checkout, before Shopify's own abandoned-checkout record exists.</p>
 <p>Where it is not the right pick: we do not handle NDR, partial COD or Meta's WhatsApp Flows, and a store that only wants order updates will do fine on Meta's free app. Plans and limits: <a href="/pricing">TopEdge AI pricing</a>.</p>
 
-<h3>2. WhatsApp by Meta: best free start for order updates</h3>
-<p><strong>Price:</strong> Free to install. Meta bills each message separately from your Shopify invoice.</p>
-<p><strong>Rating:</strong> 4.4 from 986 reviews on the Shopify App Store; launched 11 July 2025.</p>
-<p><a href="https://apps.shopify.com/whatsapp" target="_blank" rel="noopener noreferrer">Meta's official app</a> connects your WhatsApp Business account in a few clicks and sends order updates and abandoned cart marketing messages to shoppers who opt in, from pre-built or custom templates. There is no app fee; you pay Meta's per-message rates.</p>
-<p>The listing does not mention COD confirmation, journeys that branch on a reply, or a team inbox, so a COD-heavy store still needs something alongside it. One review from 10 November 2026 reports a business number banned two to three days after connecting and restored on appeal. One review is not a pattern, but keep template quality high from the first send.</p>
+<h3>2. Getgabs: best low-cost INR plan with cart and COD flows</h3>
+<p><strong>Price:</strong> Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month on getgabs.com, or ₹6,990, ₹14,990 and ₹29,990 a year, each at 0% markup on Meta's rates. On the Shopify App Store, Plus is about ₹1,015 and Pro about ₹5,445 a month, billed by Shopify.</p>
+<p><strong>Rating:</strong> 4.4 from 16 reviews on the Shopify App Store, with the Built for Shopify badge; launched 16 April 2025.</p>
+<p><strong>Best for:</strong> Indian stores that want WhatsApp cart recovery, order updates and COD confirmation at the lowest published rupee price.</p>
+<p><strong>Skip if:</strong> you plan to stay on the ₹699 Basic plan and need Shopify automation. Getgabs's own plan table leaves order updates and the Shopify app out of Basic.</p>
+<p><a href="https://apps.shopify.com/getgabs-whatsapp-chatbot-api" target="_blank" rel="noopener noreferrer">Getgabs's App Store listing</a> names abandoned cart recovery, order confirmation, shipping and delivery alerts, COD confirmations and COD to prepaid conversion, plus an AI chatbot, broadcasts, a shared inbox and a website chat widget. It lists Shiprocket among the tools it works with. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">Its pricing page</a> shows Meta's India rates unchanged: ₹0.8631 for marketing and ₹0.115 for utility, authentication and service, with 1,000 incoming messages a month free.</p>
+<p>Read the plan table before you pay. On getgabs.com, order update notifications and abandoned checkout reminders start on Plus, where the Shopify app is an add-on; Business at ₹2,999 includes it, with 20 users and 15 lakh broadcasts a month. The App Store plans are priced in dollars and bundled differently, so confirm which plan you are buying. Neither page prints a tax line. <a href="/compare/getgabs">TopEdge AI vs Getgabs</a> · <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>.</p>
 
 <h3>3. Zoko: best for selling from a catalogue inside the chat</h3>
 <p><strong>Price:</strong> Starter $49.99, Plus $79.99 and Elite $139.99 a month, billed in USD; Meta's fees paid directly to Meta.</p>
@@ -3658,9 +3660,11 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Price:</strong> Not published. On 24 November 2026 bitespeed.co/pricing redirected to a demo request form.</p>
 <p>There is nothing to compare before you speak to sales, so the figure you get is negotiated per account. Get the quote in writing with the recovery tier named, and ask what is added to Meta's rate as a number, not a yes or no. <a href="/compare/bitespeed">TopEdge AI vs Bitespeed</a> · <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>.</p>
 
-<h3>11. Getgabs: lowest INR plan, back on the Shopify App Store</h3>
-<p><strong>Price:</strong> Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each at 0% markup on Meta's rates.</p>
-<p>On 24 November 2026 Getgabs's Shopify App Store listing read "This app is not currently available on the Shopify App Store". On 29 November <a href="https://apps.shopify.com/getgabs-whatsapp-chatbot-api" target="_blank" rel="noopener noreferrer">the listing</a> was live again as "Getgabs:WhatsApp Chat Widget", rated 4.4 from 16 reviews, and it now names COD confirmations and COD to prepaid. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">Getgabs's website</a> still lists the ₹699 to ₹2,999 plans, while the listing shows Plus and Pro at about ₹1,022 and ₹5,482 a month, so confirm which plan you are buying. We ranked it second in September; it stays at the end until the listing has stayed live for a few weeks.</p>
+<h3>11. WhatsApp by Meta: best free start for order updates</h3>
+<p><strong>Price:</strong> Free to install. Meta bills each message separately from your Shopify invoice.</p>
+<p><strong>Rating:</strong> 4.4 from 986 reviews on the Shopify App Store; launched 11 July 2025.</p>
+<p><a href="https://apps.shopify.com/whatsapp" target="_blank" rel="noopener noreferrer">Meta's official app</a> connects your WhatsApp Business account in a few clicks and sends order updates and abandoned cart marketing messages to shoppers who opt in, from pre-built or custom templates. There is no app fee; you pay Meta's per-message rates.</p>
+<p>The listing does not mention COD confirmation, journeys that branch on a reply, or a team inbox, so a COD-heavy store still needs something alongside it. One review from 10 November 2026 reports a business number banned two to three days after connecting and restored on appeal. One review is not a pattern, but keep template quality high from the first send.</p>
 
 <h2>Best WhatsApp app for Shopify by job: which one fits your store?</h2>
 <p>Pick the job first. Each answer below is one line, then the detail.</p>
@@ -3732,7 +3736,7 @@ export const blogPosts: BlogPost[] = [
 <p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Cart recovery, COD confirmation and COD to prepaid, journeys, campaigns, a shopper CRM, live chat and a tracking pixel share one customer record. Flat INR plans start at ₹1,999/mo with a 14-day free trial, or $19, $39 and $65 billed by Shopify in USD on the App Store. Meta's rates pass through at 0% markup.</p>
 <p>It is not the right pick if you need NDR handling, partial COD or Meta's WhatsApp Flows, which we do not build, or if a free chat button is all you want. See the <a href="/whatsapp-app-for-shopify">TopEdge AI WhatsApp app for Shopify</a> page for the product tour, or <a href="/signup">start free</a>.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a> and <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery in India</a>.</p>
-<p class="mkt-blog-footnote">Sources, all read 24 November 2026: <a href="https://apps.shopify.com/whatsapp" target="_blank" rel="noopener noreferrer">Meta's WhatsApp app listing</a>, <a href="https://www.zoko.io/pricing" target="_blank" rel="noopener noreferrer">Zoko pricing</a>, <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt's Shopify listing</a> and <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">web pricing</a> (monthly and quarterly views), <a href="https://www.delightchat.io/pricing" target="_blank" rel="noopener noreferrer">DelightChat pricing</a>, <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's listing</a>, <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI pricing</a> (monthly, quarterly and annual views) and its Growth rate card, <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">Getgabs pricing</a> and its App Store listing, and Shopify's Messaging pricing and abandoned-checkout help pages. Meta's India rates: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing</a>. This is a buyer's framework, not affiliate advice.</p>
+<p class="mkt-blog-footnote">Sources, all read 24 November 2026: <a href="https://apps.shopify.com/whatsapp" target="_blank" rel="noopener noreferrer">Meta's WhatsApp app listing</a>, <a href="https://www.zoko.io/pricing" target="_blank" rel="noopener noreferrer">Zoko pricing</a>, <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt's Shopify listing</a> and <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">web pricing</a> (monthly and quarterly views), <a href="https://www.delightchat.io/pricing" target="_blank" rel="noopener noreferrer">DelightChat pricing</a>, <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's listing</a>, <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI pricing</a> (monthly, quarterly and annual views) and its Growth rate card, <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">Getgabs pricing</a> and its App Store listing (both re-read 2 December 2026), and Shopify's Messaging pricing and abandoned-checkout help pages. Meta's India rates: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing</a>. This is a buyer's framework, not affiliate advice.</p>
 `,
   },
   {
@@ -4178,7 +4182,7 @@ export const blogPosts: BlogPost[] = [
 <h2 id="honest-limits">Honest limits of these numbers</h2>
 <ul>
 <li><strong>Different groups, different years.</strong> Unicommerce is FY26 D2C brands; Shipway is FY25; the category bands carry no stated period. Compare a figure only with figures from the same dataset.</li>
-<li><strong>Mostly vendor data.</strong> GoKwik, ClickPost and Shipway sell logistics or COD tools, and GoKwik also sells a WhatsApp app that competes with ours. Their network figures are large, but none is an independent census.</li>
+<li><strong>Mostly vendor data.</strong> GoKwik, ClickPost and Shipway sell logistics or COD tools, and GoKwik also sells a WhatsApp app that competes with ours (<a href="/blog/gokwik-pricing-india">its prices are here</a>). Their network figures are large, but none is an independent census.</li>
 <li><strong>No controlled test of WhatsApp.</strong> We found no independent data that isolates WhatsApp confirmation’s own effect from the other two Unicommerce levers, and we have no TopEdge AI merchant results to publish yet.</li>
 <li><strong>The festive peak is seasonal.</strong> The 39.2% figure is November; your annual average will sit lower.</li>
 </ul>
