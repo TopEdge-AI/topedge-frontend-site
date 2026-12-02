@@ -108,7 +108,7 @@ for (const v of clipTags) {
   must(/\bpreload="none"/.test(v) && /\bmuted\b/.test(v) && /\bloop\b/.test(v) && /\bplaysinline\b/.test(v), 'a feature clip must be preload="none", muted, loop and playsinline');
   must(/\bposter="\/[^"]+"/.test(v), 'a feature clip has no poster');
   must(!/\bautoplay\b/.test(v) && !/\bsrc="/.test(v), 'a feature clip must not autoplay or hardcode src; page.js loads it on screen');
-  must(/\bdata-lg="\/marketing\/feature-clips\/home\//.test(v), 'a feature clip is not one of the home films');
+  must(/\bdata-lg="~?\/marketing\/feature-clips\/home\//.test(v), 'a feature clip is not one of the home films');
   must(/\baria-label="[^"]{20,}"/.test(v), 'a feature clip needs an aria-label describing it');
 }
 for (const v of videos) {

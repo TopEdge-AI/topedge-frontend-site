@@ -1160,14 +1160,8 @@ const VIDEO = {
  * (WCAG 2.2.2), and it is also how a viewer turns the sound on.
  */
 function filmHtml(v = VIDEO) {
-  return `<figure class="film-wrap">
-        <video id="lv" class="film" controls muted loop playsinline preload="none"
-               poster="${v.poster}" width="1280" height="720"
-               data-lg="${v.lg}" data-sm="${v.sm}"
-               aria-label="${esc(v.label)}">
-          <p>Your browser cannot play this video. <a href="${v.lg.replace(/^~/, '')}">Download it instead</a>.</p>
-        </video>
-      </figure>`;
+  // No in-video fallback text: every supported browser plays MP4, and the page sits at its byte budget.
+  return `<figure class="film-wrap"><video id="lv" class="film" controls muted loop playsinline preload="none" poster="${v.poster}" width="1280" height="720" data-lg="${v.lg}" data-sm="${v.sm}" aria-label="${esc(v.label)}"></video></figure>`;
 }
 
 /**
