@@ -4,9 +4,9 @@
  */
 export const CONTENT_DATES = {
   /** Last edit of compare competitor data (+ feature matrix). */
-  compareTwoWay: '2026-11-28',
+  compareTwoWay: '2026-12-03',
   /** Last edit of 3-way compare page (+ feature matrix). */
-  compareThreeWay: '2026-11-27',
+  compareThreeWay: '2026-12-03',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
   blogPosts: '2026-12-03',
   /** Last edit of feature / product page content. */
@@ -25,7 +25,7 @@ export const BLOG_DATES_BY_SLUG = {
   "how-to-reduce-rto-with-whatsapp-cod-confirmation": "2026-11-26",
   "what-is-ecommerce-automation-shopify-whatsapp": "2026-10-21",
   "ai-whatsapp-chatbot-for-shopify-india": "2026-10-21",
-  "zoko-alternative-shopify-india": "2026-11-12",
+  "zoko-alternative-shopify-india": "2026-12-03",
   "getgabs-alternative-shopify-whatsapp": "2026-11-24",
   "kanal-whatsapp-alternative-shopify": "2026-11-02",
   "how-to-choose-whatsapp-app-shopify-app-store": "2026-11-07",
@@ -49,14 +49,15 @@ export const BLOG_DATES_BY_SLUG = {
   "cod-to-prepaid-whatsapp-shopify-india": "2026-11-27",
   "best-shopify-app-for-abandoned-cart-recovery-india": "2026-12-02",
   "ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution": "2026-11-01",
-  "interakt-pricing-india": "2026-11-15",
+  "interakt-pricing-india": "2026-12-03",
   "wati-pricing-india": "2026-11-15",
   "aisensy-pricing-india": "2026-12-01",
   "rto-meaning-ecommerce": "2026-11-17",
   "add-whatsapp-chat-button-shopify": "2026-11-15",
   "best-shipping-aggregators-logistics-tools-india": "2026-11-17",
   "facebook-ads-cost-india-by-category": "2026-12-02",
-  "gokwik-pricing-india": "2026-12-02"
+  "gokwik-pricing-india": "2026-12-02",
+  "gallabox-pricing-india": "2026-12-03"
 } as const;
 
 export type ContentDateKey = keyof typeof CONTENT_DATES;

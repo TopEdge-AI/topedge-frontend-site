@@ -299,11 +299,11 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
     brandTag: 'Low-cost WhatsApp entry',
     title: 'TopEdge AI vs Getgabs (2027): COD Flows vs ₹699 Broadcasts',
     description:
-      'TopEdge AI vs Getgabs for Shopify India, read 26 Nov 2026: COD confirmation on every plan from ₹1,999 vs Getgabs’s ₹699 broadcast-first plans.',
+      'TopEdge AI vs Getgabs for Shopify India, read 3 Dec 2026: COD confirmation on every plan from ₹1,999 vs Getgabs’s ₹699 broadcast plans.',
     keywords:
       'TopEdge AI vs Getgabs, Getgabs alternative Shopify, Getgabs pricing, cheap WhatsApp Shopify app, Getgabs vs TopEdge AI',
     h1: 'TopEdge AI vs Getgabs',
-    subtitle: 'TopEdge AI vs Getgabs for Shopify India D2C brands, checked 26 November 2026.',
+    subtitle: 'TopEdge AI vs Getgabs for Shopify India D2C brands, checked 3 December 2026.',
     researchAsOf: 'Nov 2026',
     matrix: GETGABS_PAIRWISE_MATRIX.map(({ label, description, topedge, competitor }) => ({
       label,
@@ -312,7 +312,7 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
       competitor,
     })),
     matrixNote:
-      'Getgabs pricing read 26 November 2026 from India: getgabs.com lists Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month (₹6,990, ₹14,990 and ₹29,990 a year), each labelled 0% Meta markup; the Shopify app is an add-on on Basic. Its Shopify App Store listing (apps.shopify.com/getgabs-whatsapp-chatbot-api) read “not currently available on the Shopify App Store” that day, so confirm how it connects before purchase.',
+      'Getgabs pricing read 3 December 2026 from India: getgabs.com lists Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month (₹6,990, ₹14,990 and ₹29,990 a year), each labelled 0% Meta markup; the Shopify app is an add-on on Basic. Its Shopify App Store listing, now “Getgabs: WhatsApp API” (rated 4.4 from 16 reviews), is free to install and sells Plus at about ₹1,018 and Pro at about ₹5,462 a month, billed by Shopify.',
     related: [
       { label: 'Getgabs alternatives guide', href: '/blog/getgabs-alternative-shopify-whatsapp' },
       { label: 'Alternatives index', href: '/compare/alternatives' },

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T05:29:04.450Z",
+  "generatedAt": "2026-12-03T06:17:46.008Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -190,7 +190,7 @@
     },
     {
       "path": "/blog/zoko-alternative-shopify-india",
-      "label": "Best Zoko Alternative for Shopify India (2026)",
+      "label": "Best Zoko Alternative for Shopify India (2027)",
       "group": "blog"
     },
     {
@@ -265,7 +265,7 @@
     },
     {
       "path": "/blog/interakt-pricing-india",
-      "label": "Interakt Pricing in India (2026): Monthly Cost",
+      "label": "Interakt Pricing in India (2027): Monthly Cost",
       "group": "blog"
     },
     {
@@ -281,6 +281,11 @@
     {
       "path": "/blog/gokwik-pricing-india",
       "label": "GoKwik Pricing (2027): Checkout, Engage, Plans",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/gallabox-pricing-india",
+      "label": "Gallabox Pricing in India (2027): Plans, Rates",
       "group": "blog"
     },
     {

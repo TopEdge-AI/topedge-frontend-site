@@ -1800,18 +1800,18 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 12,
-    title: 'Best Zoko Alternative for Shopify India (2026)',
+    title: 'Best Zoko Alternative for Shopify India (2027)',
     description:
-      'Zoko alternative for Shopify India: Zoko pricing read 12 Nov 2026, the bill at 5,000 conversations in rupees, who should switch and who should stay.',
+      'Best Zoko alternative for Shopify India (2027): Zoko’s USD plans read 3 Dec 2026, its rupee bill at three volumes, and 7 tools compared.',
     summary: [
-      'The best Zoko alternative for Shopify India depends on why you are switching. Zoko bills $49.99 to $139.99 a month in US dollars (read 12 November 2026) and already includes COD confirmation. TopEdge AI suits stores that want a flat INR fee sized by orders, with no per-seat charge and no conversation metering.',
-      'At 5,000 conversations a month Zoko Plus is about ₹7,501 before Meta fees. Starter at the same volume is about ₹11,720, because it meters every conversation.',
-      'Zoko includes COD confirmation and COD to prepaid as free flows on every plan, so do not switch for those. Switch for a flat fee sized by orders.',
-      'Stay on Zoko if you sell from a catalog inside the chat, or ship more than 1,500 orders a month.',
+      'Zoko bills $49.99 to $139.99 a month in US dollars, about ₹4,628 to ₹12,960 on 3 December 2026.',
+      'Zoko’s COD confirmation and COD to prepaid flows are free on every plan, so do not switch for those.',
+      'TopEdge AI suits COD-heavy Indian stores that want a rupee bill sized by orders, from ₹1,999 a month.',
+      'Stay on Zoko if you sell from a catalog inside the chat or ship more than 1,500 orders a month.',
     ],
     slug: 'zoko-alternative-shopify-india',
     date: '2026-09-20',
-    updated: '2026-11-12',
+    updated: '2026-12-03',
     readTime: '16 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -1831,36 +1831,42 @@ export const blogPosts: BlogPost[] = [
       'WhatsApp platform migration',
       'Shopify WhatsApp platform India',
     ],
+    faqHeading: 'Frequently asked questions about Zoko alternatives',
     faqs: [
       {
         question: 'How much does Zoko cost in India?',
         answer:
-          'Zoko bills in US dollars: Starter $49.99, Plus $79.99 and Elite $139.99 a month, read on 12 November 2026. Its Shopify App Store listing showed those as about ₹4,687, ₹7,501 and ₹13,127 that day. Starter also adds $0.015 for every conversation, and Meta’s message charges are paid to Meta on top.',
+          'Zoko costs $49.99, $79.99 or $139.99 a month for Starter, Plus and Elite, billed in US dollars. On its Shopify listing on 3 December 2026 that was about ₹4,628, ₹7,405 and ₹12,960. Starter also adds $0.015 per conversation, and Meta’s message charges are paid to Meta on top.',
       },
       {
         question: 'Is there a free Zoko alternative?',
         answer:
-          'Not a fully free one that we have read. Zoko has a 7-day trial, TopEdge AI has a 14-day trial capped at 20 orders and 200 sends, and Getgabs is free to install with paid plans from about ₹1,034 a month on its listing (read 8 November 2026). Meta charges for template messages on every tool.',
-      },
-      {
-        question: 'What should a Zoko alternative include for a Shopify India brand?',
-        answer:
-          'At minimum: official Meta Cloud API access, Shopify order and checkout sync, multi-step cart recovery, COD confirmation with a prepaid path, a shared inbox with order context, and clear reporting on recovered revenue rather than messages sent. Anything missing from that list becomes manual work later.',
-      },
-      {
-        question: 'How do I evaluate a WhatsApp platform switch without disrupting live orders?',
-        answer:
-          'Keep your existing setup running while you connect the new platform to a test or development store, submit the templates you actually use, and run a real test order and a real abandoned checkout end to end. Only move live traffic once both produce the message you expect on a real phone.',
-      },
-      {
-        question: 'Will I lose my approved WhatsApp templates if I switch providers?',
-        answer:
-          'No. Templates belong to your WhatsApp Business Account, not to the provider, so they survive a switch as long as the new platform connects to the same WABA. This is also why connecting the wrong WABA makes a template library look empty. Check which account a platform has bound before assuming anything was lost.',
+          'No fully free one for Shopify automation. AiSensy has a Free Forever plan that cannot send broadcasts, and Gupshup charges a ₹0 platform fee but bills every message from a prepaid wallet (both read 3 December 2026). TopEdge AI has a 14-day trial capped at 20 orders and 200 sends. Meta charges for template messages on every tool.',
       },
       {
         question: 'What is the best Zoko alternative for Shopify?',
         answer:
-          'TopEdge AI, for Indian Shopify stores that want a flat INR fee sized by orders, no per-seat charge and no conversation metering. Zoko still fits brands that sell from a catalog inside the chat or ship more than 1,500 orders a month.',
+          'TopEdge AI, for Indian Shopify stores that ship COD and want a rupee bill sized by orders, from ₹1,999 a month including GST. Interakt suits teams that want a rupee plan ladder, and AiSensy or Getgabs suit broadcast-first teams. Zoko still fits stores that sell from a catalog inside the chat.',
+      },
+      {
+        question: 'Does Zoko charge for COD confirmation?',
+        answer:
+          'No. Zoko’s 11 pre-built flows, including double-confirm COD orders and convert COD to prepaid, are free on every plan, read 3 December 2026. Editing a pre-built flow turns it into a premium flow at $5.99 a month. TopEdge AI includes COD confirmation on every plan and COD to prepaid from Growth.',
+      },
+      {
+        question: 'Is Zoko cheaper than TopEdge AI?',
+        answer:
+          'It depends on your conversation count, because the two tools bill different units. At 1,000 conversations Zoko Starter is about ₹6,018 a month before Meta fees, and at 5,000 Plus is about ₹7,406. TopEdge AI Launch is ₹1,999 including GST for 100 orders. Compare the number your store can predict.',
+      },
+      {
+        question: 'Will I lose my approved WhatsApp templates if I switch from Zoko?',
+        answer:
+          'No. Templates belong to your WhatsApp Business Account, not to Zoko, so they survive a switch as long as the new tool connects to the same account. A template library that looks empty after a switch usually means the wrong account was connected, not that anything was deleted.',
+      },
+      {
+        question: 'How do I switch from Zoko without disrupting live orders?',
+        answer:
+          'Keep Zoko running while you connect the new tool to a test store. Submit the templates you actually use, then run one real order and one real abandoned checkout end to end. Move live traffic only when both send the right message to a real phone, and never in the two weeks before a sale.',
       },
     ],
     itemList: [
@@ -1882,172 +1888,234 @@ export const blogPosts: BlogPost[] = [
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>The best Zoko alternative depends on why you are leaving. <strong>Switch</strong> if you earn in rupees, ship up to 1,500 orders a month and want a fee that does not move with conversations or the dollar. TopEdge AI is ₹1,999 to ₹6,499 a month including GST on topedgeai.com, or $19 to $65 through the Shopify App Store. <strong>Stay</strong> if you sell from a catalog inside the chat. At 5,000 conversations, Zoko Plus costs about <strong>₹7,501 a month</strong> before Meta fees, read 12 November 2026.</p>
+<p>The best Zoko alternative depends on why you are leaving Zoko.</p>
+<p>For an Indian Shopify store that ships COD and wants a rupee bill sized by orders, it is <strong>TopEdge AI</strong>: ₹1,999 to ₹6,499 a month including GST, or $19 to $65 on the Shopify App Store.</p>
+<p>Zoko itself bills <strong>$49.99 to $139.99 a month</strong> in US dollars, about <strong>₹4,628 to ₹12,960</strong> on its Shopify listing.</p>
+<p>Stay on Zoko if you sell from a catalog inside the chat. Read on <strong>3 December 2026</strong>.</p>
 </details>
 
-<p><strong>Checked 12 November 2026.</strong> We read <a href="https://www.zoko.io/pricing" rel="noopener noreferrer" target="_blank">zoko.io/pricing</a> and <a href="https://apps.shopify.com/whatsapp-button-chat" rel="noopener noreferrer" target="_blank">Zoko’s Shopify App Store listing</a> that day. This guide is part of our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>. TopEdge AI sells a competing app, so where Zoko is cheaper or better below, we say so.</p>
+<p>Prices come from each vendor’s own pricing page and Shopify App Store listing, read on 3 December 2026. TopEdge AI sells one of the tools below, so we say plainly where another tool is the better pick. More boards are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
 
-<p><strong>A Zoko alternative for Shopify India</strong> is worth considering when conversation metering and festival bill spikes matter more than catalog-in-chat heritage. Keep COD flows and Shopify sync; switch the platform fee to something finance can forecast in ₹. Full scorecard: <a href="/compare/zoko">TopEdge AI vs Zoko</a>.</p>
-
-<h2>Why do Shopify India teams look for a Zoko alternative?</h2>
-<p>You planned recovery and support around order volume. Then Diwali week (or a viral drop) floods conversations. Meta fees rise (that part is unavoidable), but a platform fee that also meters conversations can surprise finance after the campaign works. That is a structural mismatch with “we price the store on orders,” not a feature complaint.</p>
+<h2>What Is the Best Zoko Alternative for Shopify India?</h2>
+<p>The best Zoko alternative for Shopify India is TopEdge AI for COD-heavy stores, Interakt for a rupee plan ladder, and AiSensy or Getgabs for cheap broadcasts.</p>
+<p>Unlike Zoko, which prices by conversations and agents in US dollars, TopEdge AI prices by Shopify orders in rupees. That is the one difference that decides most switches.</p>
 <ul>
-<li>Starter-style per-conversation platform markup on top of Meta, published at <strong>$0.015 per conversation</strong> with no monthly cap</li>
-<li>Higher tiers with included conversation buckets, then overage: Plus includes 5,000 conversations a month and Elite 100,000. A Max plan with 5 million appears only on the App Store listing</li>
-<li>Per-seat charges above the plan's included agents: <strong>$15 per extra agent</strong> a month above the 5 included on Plus</li>
-<li>AI bots and custom flows billed as add-ons: AI from <strong>$24.99/mo</strong>, custom flows <strong>$5.99 per flow per month</strong></li>
-<li>AI billed per resolved conversation on the Guru and WISMO agents, published at about <strong>$0.09 a resolution</strong>, so the fee rises with ticket volume rather than with your plan</li>
+<li><strong>COD-heavy store, 100 to 1,500 orders a month:</strong> TopEdge AI.</li>
+<li><strong>Rupee plans with a familiar ladder:</strong> Interakt.</li>
+<li><strong>Broadcast marketing first:</strong> AiSensy or Getgabs.</li>
+<li><strong>One inbox for many channels:</strong> WATI.</li>
+<li><strong>Selling in Europe with Klaviyo:</strong> Kanal.</li>
 </ul>
-<p>Those are the figures on <a href="https://apps.shopify.com/whatsapp-button-chat" rel="noopener noreferrer" target="_blank">Zoko's Shopify App Store listing</a>, read on 12 November 2026. Worth doing the sum for a festive month: a 7-agent support team on Plus pays $79.99 plus $30 for the two seats above the five included, and adding an AI bot ($24.99) and three custom flows ($17.97) takes it to <strong>$152.95 a month</strong>, or roughly ₹14,300, before a single Meta message is sent. Confirm on <a href="https://www.zoko.io/pricing" rel="noopener noreferrer" target="_blank">zoko.io/pricing</a> and the App Store listing before you decide, because the tiers move.</p>
+<p>The seven tools, priced and compared, follow the Zoko numbers below.</p>
 
-<h2>Zoko pricing in rupees, read 12 November 2026</h2>
-<p>Zoko pricing is three plans in US dollars: <strong>Starter $49.99, Plus $79.99 and Elite $139.99 a month</strong>. Every plan has every feature, so the plans differ only in conversations and agents. There is no rupee plan. The rupee column is Shopify’s own estimate on Zoko’s listing, at about ₹93.77 to the dollar that day.</p>
+<h2>Why Do Shopify Brands Look for a Zoko Alternative?</h2>
+<p>The reason is usually the bill, not a missing feature.</p>
+<p>Zoko charges in US dollars, while an Indian store earns in rupees. The same plan costs a different rupee amount every month.</p>
+<p>Zoko also meters. These are the lines on its pricing page, read 3 December 2026:</p>
+<ul>
+<li><strong>Starter</strong> adds <strong>$0.015 on every conversation</strong>, with no monthly cap.</li>
+<li><strong>Plus</strong> includes 5,000 conversations, then $0.00199 each.</li>
+<li><strong>Agents</strong> above the 5 included on Plus cost <strong>$15 each a month</strong>.</li>
+<li><strong>AI agents</strong> cost $24.99 a month plus $0.09 a resolution.</li>
+<li><strong>Custom flows</strong> cost $5.99 a month each.</li>
+</ul>
+<p>Add those up for a festive month. A 7-agent team on Plus with one AI agent and three custom flows pays $79.99 + $30 + $24.99 + $17.97 = <strong>$152.95 a month</strong>. That is about <strong>₹14,162</strong> before a single Meta message is sent.</p>
+
+<h2>Zoko Pricing in 2027: Plans Read on 3 December 2026</h2>
+<p>Zoko sells three plans in US dollars. Every plan has every feature, so the plans differ only in conversations and agents.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead>
-<tr>
-<th>Plan</th>
-<th>Price a month</th>
-<th>Shopify’s rupee estimate</th>
-<th>Zoko’s conversation fee</th>
-<th>Agents</th>
-</tr>
-</thead>
+<thead><tr><th>Zoko plan</th><th>Price a month</th><th>Shopify’s rupee estimate</th><th>Zoko conversation fee</th><th>Agents included</th></tr></thead>
 <tbody>
-<tr><td><strong>Starter</strong></td><td>$49.99</td><td>₹4,687.47</td><td>$0.015 on every conversation</td><td>Unlimited</td></tr>
-<tr><td><strong>Plus</strong></td><td>$79.99</td><td>₹7,500.52</td><td>None up to 5,000, then $0.00199 each</td><td>5, then $15 each</td></tr>
-<tr><td><strong>Elite</strong></td><td>$139.99</td><td>₹13,126.61</td><td>None up to 100,000, then $0.00099 each</td><td>10, then $12 each</td></tr>
-<tr><td><strong>Max</strong></td><td>Not on zoko.io</td><td>₹46,883.15</td><td>None up to 5 million, then $0.00049 each</td><td>30, then $9 each</td></tr>
+<tr><td><strong>Starter</strong></td><td>$49.99</td><td>₹4,627.93</td><td>$0.015 on every conversation</td><td>Unlimited</td></tr>
+<tr><td><strong>Plus</strong></td><td>$79.99</td><td>₹7,405.25</td><td>None up to 5,000, then $0.00199 each</td><td>5, then $15 each</td></tr>
+<tr><td><strong>Elite</strong></td><td>$139.99</td><td>₹12,959.88</td><td>None up to 100,000, then $0.00099 each</td><td>10, then $12 each</td></tr>
 </tbody>
 </table>
 </div>
-<p>On top of any plan: Instagram $9.99 a month, premium flows $5.99 a month each, and AI agents at $24.99 a month plus $0.09 a resolution. Meta’s message charges are paid to Meta at Meta’s rate card. Zoko counts a conversation as a 24-hour session that starts with your first message. The trial is 7 days.</p>
+<p class="mkt-blog-footnote">Read on <a href="https://www.zoko.io/pricing" target="_blank" rel="noopener noreferrer">zoko.io/pricing</a> and <a href="https://apps.shopify.com/whatsapp-button-chat" target="_blank" rel="noopener noreferrer">Zoko’s Shopify listing</a> on 3 December 2026, at Shopify’s rate of 1 INR = 0.0108 USD. Meta’s message charges are paid to Meta on top. The trial is 7 days.</p>
+<p>Zoko’s free flows are generous. Its 11 pre-built flows, including COD confirmation and COD to prepaid, are free on every plan. Do not switch for those.</p>
 
-<h3>What does Zoko actually cost at your volume?</h3>
-<p>The plan price is the part people quote. The metering is the part that decides the bill. Starter is $49.99 a month and meters every conversation at $0.015 with no cap. Plus is $79.99 and includes 5,000 conversations, then charges $0.00199 each. Using only those published figures, here is the platform fee at three volumes.</p>
+<h3>What Zoko Costs at 1,000, 5,000 and 20,000 Conversations</h3>
+<p>The plan price is the part people quote. The metering decides the bill.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead>
-<tr>
-<th>Conversations</th>
-<th>Starter</th>
-<th>Plus</th>
-<th>Cheaper</th>
-</tr>
-</thead>
+<thead><tr><th>Conversations a month</th><th>Starter</th><th>Plus</th><th>Cheaper plan</th></tr></thead>
 <tbody>
-<tr><td>1,000</td><td>$64.99</td><td>$79.99</td><td><strong>Starter, about ₹6,094</strong></td></tr>
-<tr><td>5,000</td><td>$124.99</td><td>$79.99</td><td><strong>Plus, about ₹7,501</strong></td></tr>
-<tr><td>20,000</td><td>$349.99</td><td>$109.84</td><td><strong>Plus, about ₹10,300</strong></td></tr>
+<tr><td>1,000</td><td>$64.99 (about ₹6,018)</td><td>$79.99 (about ₹7,406)</td><td><strong>Starter</strong></td></tr>
+<tr><td>5,000</td><td>$124.99 (about ₹11,573)</td><td>$79.99 (about ₹7,406)</td><td><strong>Plus</strong></td></tr>
+<tr><td>20,000</td><td>$349.99 (about ₹32,406)</td><td>$109.84 (about ₹10,170)</td><td><strong>Plus</strong></td></tr>
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Arithmetic on the rates published on <a href="https://apps.shopify.com/whatsapp-button-chat" rel="noopener noreferrer" target="_blank">Zoko's Shopify App Store listing</a>, read on 12 November 2026, with rupees at ₹93.77 to the dollar. Platform fee only. It excludes Meta's own per-message charges, agent seats above the number your plan includes, and any AI or custom-flow add-ons. Re-check before you buy.</p>
-<p>Two things fall out of that table. The tier that is cheapest flips between 1,000 and 5,000 conversations, so the right plan depends on a number most teams only learn after a festival week. And the jump from 5,000 to 20,000 conversations, a 4x rise in customer contact, moves the platform fee by about 37%, which is the part that works in Zoko's favour once you are past the included bucket. The volatility is at the bottom of the range, not the top.</p>
-<p>For comparison, TopEdge AI charges by Shopify orders rather than conversations: Launch ₹1,999 a month for 100 orders, Growth ₹3,999 for 800, Scale ₹6,499 for 1,500, each about 20% less billed yearly, including 18% GST. From the Shopify App Store the same plans are $19, $39 and $65 a month, billed by Shopify in US dollars. <strong>Those units are not interchangeable</strong>, and anyone who tells you one is simply cheaper than the other is comparing orders with conversations. The honest question is which number your finance team can predict a quarter out. See <a href="/pricing">TopEdge AI pricing</a> for the current table.</p>
+<p class="mkt-blog-footnote">Our arithmetic on Zoko’s published rates: Starter is $49.99 + $0.015 a conversation; Plus is $79.99 + $0.00199 for each conversation above 5,000. Rupees at 1 INR = 0.0108 USD. Platform fee only: no Meta charges, extra agents or add-ons.</p>
+<div class="mkt-blog-callout"><p><strong>TopEdge AI insight:</strong> the cheapest Zoko plan flips between 1,000 and 5,000 conversations. Most teams only learn their conversation count after a festival week, so they pick the plan before they know which one is cheaper.</p></div>
+<p>TopEdge AI counts orders instead. Launch is ₹1,999 a month for 100 orders, Growth ₹3,999 for 800 and Scale ₹6,499 for 1,500, including 18% GST. Orders and conversations are different units, so compare the number your finance team can predict a quarter out. See <a href="/pricing">TopEdge AI pricing</a>.</p>
 
-<h2>Zoko alternatives for Shopify India: the shortlist and who each one suits</h2>
-<p>Most "Zoko alternative" lists are vendor pages dressed as research. Here is the shortlist as we would give it to a merchant who called us, including the cases where the answer is not us. Prices carry the date they were read, because every one of these moves.</p>
+<h2>7 Best Zoko Alternatives for Shopify India (2027 Quick Comparison)</h2>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Zoko alternative</th><th>Best for</th><th>Entry price, read 3 Dec 2026</th><th>Billed in</th></tr></thead>
+<tbody>
+<tr><td><strong>1. TopEdge AI</strong></td><td>COD-heavy Shopify stores, 100 to 1,500 orders</td><td>₹1,999/mo incl. GST, or $19 on the App Store</td><td>INR or USD</td></tr>
+<tr><td><strong>2. Interakt</strong></td><td>A rupee plan ladder on the Shopify App Store</td><td>₹1,944.12/mo on its Shopify listing</td><td>USD via Shopify</td></tr>
+<tr><td><strong>3. AiSensy</strong></td><td>Broadcast marketing first</td><td>Basic ₹1,500/mo</td><td>INR</td></tr>
+<tr><td><strong>4. Getgabs</strong></td><td>The lowest entry price</td><td>Basic ₹699/mo</td><td>INR</td></tr>
+<tr><td><strong>5. WATI</strong></td><td>One inbox across many channels</td><td>Growth ₹2,999/mo</td><td>INR</td></tr>
+<tr><td><strong>6. Gupshup</strong></td><td>WhatsApp, SMS, RCS and voice from one wallet</td><td>₹0/mo platform fee, prepaid wallet</td><td>INR plus 18% GST</td></tr>
+<tr><td><strong>7. Kanal</strong></td><td>European brands on Klaviyo</td><td>Pro €89/mo</td><td>EUR</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>1. TopEdge AI: Best for COD-Heavy Shopify Stores in India</h3>
+<p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Cart recovery, COD confirmation and COD to prepaid are modules inside it.</p>
 <ul>
-<li><strong>Interakt</strong>, if you want a Shopify-first Indian tool with a conventional plan ladder. Read off <a href="https://www.interakt.shop/pricing/" rel="noopener noreferrer" target="_blank">interakt.shop/pricing</a> on 9 November 2026: web Starter ₹999 a month (Instagram only on monthly billing), Growth ₹2,799 and Advanced ₹3,799 for WhatsApp plus Instagram, with AI Agents a ₹3,000 add-on on the upper two. A Shopify store needs its separate Shopify App Store plans, from ₹1,973.48 a month; see our <a href="/blog/interakt-pricing-india">Interakt pricing breakdown</a>. Closest like-for-like swap for a Zoko user who wants to stay in rupees. See the <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a> write-up.</li>
-<li><strong>AiSensy</strong>, if broadcast marketing is the main job. Plans start at ₹1,500 a month, but every message is billed at AiSensy’s own rate: ₹1.09 for marketing and ₹0.145 for utility and service on <a href="https://aisensy.com/pricing" rel="noopener noreferrer" target="_blank">aisensy.com/pricing</a>, read again on 27 November 2026. That is about 26% above Meta’s India rates. Our <a href="/blog/aisensy-pricing-india">AiSensy pricing breakdown</a> has the bill, and the <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a> piece has the switch.</li>
-<li><strong>Getgabs</strong>, if entry price is the binding constraint. <a href="https://getgabs.com" rel="noopener noreferrer" target="_blank">getgabs.com</a> listed Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month on 24 November 2026, with 0% Meta markup stated. Its Shopify App Store listing was unavailable that day, so confirm how it connects to your store before you pay. Detail in <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>.</li>
-<li><strong>Kanal</strong>, if you are global rather than India-first and already run Klaviyo. <a href="https://getkanal.com" rel="noopener noreferrer" target="_blank">getkanal.com</a> listed Pro €89, Scale €149 and Business €350 a month on 26 November 2026, with no commitment. Billing in euros has the same forecasting problem as billing in dollars if your revenue is in rupees. See <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a>.</li>
-<li><strong>WATI</strong>, if you want one inbox across many channels and you are buying a WhatsApp business suite rather than a Shopify tool. Growth ₹2,999, Pro ₹6,499 and Business ₹18,499 a month, read 10 November 2026, with message rates 12% to 30% above Meta. See <a href="/blog/wati-pricing-india">WATI pricing in India</a>.</li>
-<li><strong>Gupshup</strong>, if you want WhatsApp, SMS, RCS and voice from one prepaid wallet. <a href="https://www.gupshup.ai/pricing" rel="noopener noreferrer" target="_blank">gupshup.ai/pricing</a> listed a ₹0 monthly platform fee on 27 November 2026, with all-in India rates of ₹1.15 for marketing and ₹0.145 for utility, about 33% and 26% above Meta’s, plus 18% GST. Its Shopify app names COD verification but no COD to prepaid flow. See <a href="/compare/gupshup">TopEdge AI vs Gupshup</a>.</li>
-<li><strong>DelightChat</strong>, if a shared support inbox across channels matters more than Shopify-specific automation.</li>
-<li><strong>TopEdge AI</strong>, if your costs are in rupees, COD and RTO are what actually hurt, and you want the platform fee to track order volume instead of chatter. The next two sections are the honest version of that case, including when it does not apply.</li>
+<li>COD confirmation on every plan</li>
+<li>COD to prepaid and Journey Branch from Growth</li>
+<li>Abandoned cart recovery and order updates from Shopify events</li>
+<li>0% markup on Meta’s message rates</li>
 </ul>
-<p class="mkt-blog-footnote">We sell one of the tools on this list (<a href="/about">who runs TopEdge AI</a>), so read it with that in mind. Where we have not verified a price we have said so rather than repeating a number from someone else's listicle. Prices and plan limits change; the read date beside each one is when a person last opened the page.</p>
+<p><strong>Best for:</strong> Indian Shopify stores shipping 100 to 1,500 orders a month with a high COD share.</p>
+<p><strong>Skip if:</strong> you need NDR handling, partial COD, a checkout replacement, or more than 1,500 orders a month.</p>
+<p><strong>Price:</strong> Launch ₹1,999, Growth ₹3,999, Scale ₹6,499 a month including GST; $19, $39, $65 on the App Store. Shopify rating: no reviews yet (3 December 2026).</p>
+<p>Full side-by-side: <a href="/compare/zoko">TopEdge AI vs Zoko</a>.</p>
 
-<h2>What should a Zoko alternative actually include?</h2>
-<p>Do not replace Zoko with a thinner inbox that only looks cheaper on day one. Keep the jobs Zoko already does well in your shortlist criteria:</p>
+<h3>2. Interakt: Best for a Rupee Plan Ladder on Shopify</h3>
+<p>Interakt is a WhatsApp and Instagram platform from Jio Haptik. Shopify stores buy its separate Shopify App Store plans, not its web plans.</p>
+<ul>
+<li>Cart reminders and order confirmations from Shopify</li>
+<li>Shared team inbox and chat widget</li>
+<li>AI agents only on the Premier plan</li>
+</ul>
+<p><strong>Best for:</strong> a team that wants a familiar Indian tool with four clear tiers.</p>
+<p><strong>Skip if:</strong> you want AI or a cart popup without paying for Premier at ₹9,165.14 a month.</p>
+<p><strong>Price:</strong> Starter ₹1,944.12, Growth ₹3,795.66, Advanced ₹4,721.44, Premier ₹9,165.14 a month on its Shopify listing, plus conversation charges. Rated 4.3 from 239 reviews (3 December 2026).</p>
+<p>Detail: <a href="/blog/interakt-pricing-india">Interakt pricing in India</a> and the <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a> guide.</p>
+
+<h3>3. AiSensy: Best for Broadcast Marketing</h3>
+<p>AiSensy is a WhatsApp marketing platform built around broadcasts and click-to-WhatsApp ads.</p>
+<ul>
+<li>Free Forever plan without broadcasting</li>
+<li>Basic includes one owner and five agent logins</li>
+<li>AI agent ₹1,350 a month and chatbot flows ₹2,500 a month, bought separately</li>
+</ul>
+<p><strong>Best for:</strong> stores whose main WhatsApp job is campaigns to a large opted-in list.</p>
+<p><strong>Skip if:</strong> you send many marketing messages and want Meta’s rate. AiSensy charges ₹1.09 per marketing message against Meta’s ₹0.8631, about 26.3% more.</p>
+<p><strong>Price:</strong> Basic ₹1,500 and Pro ₹3,200 a month (monthly view, 3 December 2026).</p>
+<p>Detail: <a href="/blog/aisensy-pricing-india">AiSensy pricing in India</a>.</p>
+
+<h3>4. Getgabs: Best for the Lowest Entry Price</h3>
+<p>Getgabs is a WhatsApp API platform with a ₹699 entry plan and 0% markup on Meta’s rates.</p>
+<ul>
+<li>30,000 broadcasts a month on Basic</li>
+<li>Order updates and abandoned checkout reminders from Plus</li>
+<li>Shopify listing names COD confirmations and COD to prepaid</li>
+</ul>
+<p><strong>Best for:</strong> a small team that mainly broadcasts on a tight budget.</p>
+<p><strong>Skip if:</strong> you need Shopify automation on the cheapest plan. On Basic the Shopify app is an add-on.</p>
+<p><strong>Price:</strong> Basic ₹699, Plus ₹1,499, Business ₹2,999 a month on getgabs.com. Its Shopify listing is rated 4.4 from 16 reviews (3 December 2026).</p>
+<p>Detail: <a href="/compare/getgabs">TopEdge AI vs Getgabs</a>.</p>
+
+<h3>5. WATI: Best for One Inbox Across Many Channels</h3>
+<p>WATI is a WhatsApp business suite with a team inbox, chatbots and campaigns, sold to many industries.</p>
+<ul>
+<li>Growth, Pro and Business tiers</li>
+<li>Extra users ₹1,299 a month on Pro</li>
+<li>Some Shopify features need a USD 4.99 a month add-on</li>
+</ul>
+<p><strong>Best for:</strong> a support-led team that wants one inbox for many channels.</p>
+<p><strong>Skip if:</strong> you want Shopify-first COD flows without an extra add-on.</p>
+<p><strong>Price:</strong> Growth ₹2,999, Pro ₹6,499, Business ₹18,499 a month billed monthly; ₹2,199, ₹4,899, ₹14,799 billed annually (3 December 2026).</p>
+<p>Detail: <a href="/blog/wati-pricing-india">WATI pricing in India</a>.</p>
+
+<h3>6. Gupshup: Best for Many Channels From One Wallet</h3>
+<p>Gupshup is a messaging platform for WhatsApp, RCS, SMS, Truecaller and voice, paid from one prepaid wallet.</p>
+<ul>
+<li>₹0 monthly platform fee on self-serve</li>
+<li>1,000 AI messages free a month, then ₹1.00 each</li>
+<li>Pay only for what you send</li>
+</ul>
+<p><strong>Best for:</strong> a team that wants SMS and RCS next to WhatsApp with no subscription.</p>
+<p><strong>Skip if:</strong> you want a fixed monthly bill. A wallet moves with every send.</p>
+<p><strong>Price:</strong> ₹0 a month platform fee, messages from a prepaid wallet, plus 18% GST (3 December 2026).</p>
+<p>Detail: <a href="/compare/gupshup">TopEdge AI vs Gupshup</a>.</p>
+
+<h3>7. Kanal: Best for European Brands on Klaviyo</h3>
+<p>Kanal is a WhatsApp marketing app for Shopify, priced in euros, with a Klaviyo integration from Scale.</p>
+<ul>
+<li>Cart recovery and campaigns on every plan</li>
+<li>Scale adds segments, unlimited automations and an AI agent</li>
+<li>No commitment on any plan</li>
+</ul>
+<p><strong>Best for:</strong> a brand selling in Europe that already runs Klaviyo.</p>
+<p><strong>Skip if:</strong> you earn in rupees. A euro bill has the same forecasting problem as a dollar one.</p>
+<p><strong>Price:</strong> Pro €89, Scale €149, Business €350 a month (3 December 2026).</p>
+<p>Detail: <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a>.</p>
+
+<h2>Zoko vs TopEdge AI: Side-by-Side Comparison</h2>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>What you are comparing</th><th>TopEdge AI</th><th>Zoko</th></tr></thead>
+<tbody>
+<tr><td><strong>Entry price</strong></td><td>Launch ₹1,999/mo incl. 18% GST, or $19/mo on the App Store</td><td>Starter $49.99/mo, about ₹4,628 on its Shopify listing</td></tr>
+<tr><td><strong>Billing unit</strong></td><td>Shopify orders: 100, 800 or 1,500 a month</td><td>Conversations and agents, in USD</td></tr>
+<tr><td><strong>Meta message cost</strong></td><td>0% markup, billed by Meta to your own account</td><td>Meta’s rate, paid to Meta; Starter adds $0.015 a conversation</td></tr>
+<tr><td><strong>COD confirmation and COD to prepaid</strong></td><td>COD confirmation on every plan; COD to prepaid from Growth</td><td>Both free pre-built flows on every plan</td></tr>
+<tr><td><strong>AI</strong></td><td>Works with OpenAI and Google Gemini, as listed on our Shopify page</td><td>AI agents $24.99/mo plus $0.09 a resolution</td></tr>
+<tr><td><strong>Shopify App Store rating</strong></td><td>No reviews yet</td><td>4.9 from 484 reviews</td></tr>
+<tr><td><strong>Strongest at</strong></td><td>Predictable rupee cost and India COD and RTO work</td><td>Catalog selling inside the chat</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Both sides read on 3 December 2026 from zoko.io/pricing, the two Shopify listings and our own pricing page.</p>
+
+<h2>How to Choose a Zoko Alternative for Your Shopify Store</h2>
+<p>Score every option on five axes before you book a demo.</p>
 <ol>
-<li>Shopify cart / order sync you can demo live</li>
-<li>COD confirm (and ideally COD to prepaid) that warehouse respects</li>
-<li>Meta template gating: no sends until APPROVED</li>
-<li>A pricing model finance can forecast in ₹ without guessing peak chatter</li>
+<li><strong>Order volume:</strong> check the largest plan. TopEdge AI stops at 1,500 orders a month.</li>
+<li><strong>COD share:</strong> if COD is over a third of orders, COD confirmation on the cheapest plan matters most.</li>
+<li><strong>Billing currency:</strong> a rupee bill is easier to forecast than a dollar or euro bill.</li>
+<li><strong>Metered extras:</strong> list every per-conversation, per-seat, per-flow and per-resolution fee.</li>
+<li><strong>Shopify depth:</strong> ask for a live cart and a COD branch on a real store, not slides.</li>
 </ol>
-<p>That last criterion is where Zoko is genuinely awkward for an Indian store, and it is worth being specific rather than vague about it. Zoko publishes Starter at $49.99 a month, Plus at $79.99 with extra agents at $15 each, and a $139.99 tier with extra agents at $12 each. There is no rupee plan, so at about ₹94 to the dollar (the ECB reference rate on 6 November 2026) Plus is about ₹7,500 this month and a different number next month, while every rupee of your revenue stays put.</p>
-<p><strong>The add-ons are the part to model hardest.</strong> Zoko sells metered extras at $24.99 a month plus $0.09 per resolution, and another at $24.99 a month plus <strong>3% of order value</strong>. A revenue share behaves unlike a subscription: on ₹10 lakh of attributed monthly orders, 3% is ₹30,000, and it has no ceiling. Whatever you move to, run the same arithmetic at last year’s worst week rather than this month’s average.</p>
-<p><strong>Keep what Zoko is actually good at in the criteria.</strong> Catalogue-in-chat selling is a real architectural strength, not marketing copy. If a meaningful share of your orders are placed inside the conversation rather than on your storefront, a replacement that only does recovery will feel like a downgrade however much cheaper it looks.</p>
+<p>Keep what Zoko does well on the list. If many orders are placed inside the chat, a tool that only recovers carts will feel like a downgrade.</p>
 
-<h2>Where does TopEdge AI fit that gap?</h2>
-<p>TopEdge AI is built Shopify-native for India: flat plans by order volume, Meta pass-through without a Zoko-style conversation platform markup on the published catalog, plus COD journeys, warranty, and unified identity in the core stack. We do <em>not</em> claim to out-India Zoko on catalog-in-chat heritage. That is their strength. Zoko also includes <a href="/features/cod-confirmation">COD confirmation</a> and COD to prepaid as free flows, so that is not the gap either. We compete on a platform fee that follows orders, not conversations.</p>
-<p>For the scorecard, plan table, and verify-live footnotes, open the full board: <a href="/compare/zoko">TopEdge AI vs Zoko</a>. For a fair one-liner index of other tools, see <a href="/compare/alternatives">alternatives</a>.</p>
-
-<h2>Zoko vs TopEdge AI, side by side</h2>
-<div class="mkt-blog-table-wrap">
-<table>
-<thead>
-<tr>
-<th>What you are comparing</th>
-<th>TopEdge AI</th>
-<th>Zoko</th>
-</tr>
-</thead>
-<tbody>
-<tr><td><strong>Entry price</strong></td><td>Launch ₹1,999/mo incl. 18% GST on topedgeai.com, or $19/mo billed by Shopify from the App Store</td><td>Starter $49.99/mo, then Plus $79.99 and Elite $139.99 (about ₹4,645, ₹7,432 and ₹13,007 on its Shopify listing, read 25 November 2026)</td></tr>
-<tr><td><strong>Billing unit</strong></td><td>Sized by Shopify orders a month (100, 800 or 1,500). INR on topedgeai.com, USD through Shopify</td><td>USD, plus per-conversation metering on Starter and above each plan’s bucket</td></tr>
-<tr><td><strong>Agent seats</strong></td><td>No per-seat charge on any plan</td><td>Unlimited on Starter. 5 on Plus, then <strong>$15 per extra agent</strong> a month. 10 on Elite, then $12</td></tr>
-<tr><td><strong>Conversation bucket</strong></td><td>No conversation metering</td><td>Starter has none and meters <strong>$0.015 per conversation</strong>; Plus includes 5,000/mo then $0.00199 each</td></tr>
-<tr><td><strong>AI and custom flows</strong></td><td>BYOK AI at about ₹0.10 to ₹0.30 a reply and unlimited flows included</td><td>AI bot add-ons from <strong>$24.99/mo</strong>, plus about <strong>$0.09 per resolved conversation</strong> on the Guru agent; custom flows <strong>$5.99 per flow per month</strong>; Instagram $9.99/mo</td></tr>
-<tr><td><strong>Meta message cost</strong></td><td>0% markup, billed by Meta to your own Business Account</td><td>Meta’s rate card, paid directly to Meta. Starter adds $0.015 per conversation</td></tr>
-<tr><td><strong>COD confirmation and COD to prepaid</strong></td><td>COD confirmation on every plan. COD to prepaid journey on Growth and Scale only</td><td>Both are free pre-built flows on every plan. Reconfirmation with auto-cancel is a $5.99 premium flow</td></tr>
-<tr><td><strong>Shopify App Store rating</strong></td><td>No reviews yet</td><td>4.9 from 481 reviews (25 November 2026)</td></tr>
-<tr><td><strong>What it is best at</strong></td><td>Predictable INR cost and India COD and RTO operations</td><td>Catalog in chat and conversational selling, which it has done longest</td></tr>
-</tbody>
-</table>
-</div>
-<p class="mkt-blog-footnote">Zoko plan prices, conversation buckets, per-conversation rates, agent seat charges, add-on prices, free flows and rating read off <a href="https://www.zoko.io/pricing" target="_blank" rel="noopener noreferrer">zoko.io/pricing</a> and <a href="https://apps.shopify.com/whatsapp-button-chat" target="_blank" rel="noopener noreferrer">Zoko's Shopify App Store listing</a> on 12 November 2026. Rupee figures are Shopify’s estimates that day and will move with the exchange rate. Re-check both pages before you buy, because the tiers move.</p>
-
-<h2>When should you stay on Zoko?</h2>
-<p>A comparison that never reaches this heading is an advertisement. Six cases where switching is the wrong call:</p>
+<h2>When Should You Stay on Zoko?</h2>
+<p>Switching is the wrong call in these cases:</p>
 <ul>
-<li><strong>You want COD to prepaid on the cheapest plan.</strong> Zoko lists it as a free flow on every plan, Starter included. On TopEdge AI it starts on Growth at ₹3,999 a month.</li>
-<li><strong>You ship more than 1,500 orders a month.</strong> TopEdge AI’s largest published plan stops at 1,500 orders. Zoko has no order cap.</li>
-<li><strong>Catalog-in-chat is your sales motion.</strong> Zoko has built conversational selling off a WhatsApp catalog for longer than most of this market has existed. If your team closes orders inside the thread rather than sending people back to the storefront, that is the thing you would be giving up, and it is their strongest card.</li>
-<li><strong>You are past the included bucket and stable.</strong> The table above shows the metering gets proportionally kinder at volume. A predictable 20,000 conversations a month on Plus is not an expensive place to be.</li>
-<li><strong>Your revenue is in dollars.</strong> Most of the argument here is that USD billing against INR revenue is hard to forecast. If you sell internationally and hold dollars, that argument does not apply to you.</li>
-<li><strong>You are mid-peak.</strong> Never migrate a messaging stack in the fortnight before a sale. The cost of a broken COD confirmation during Diwali dwarfs a year of platform-fee savings.</li>
+<li><strong>You want COD to prepaid on the cheapest plan.</strong> Zoko includes it on Starter. TopEdge AI starts it on Growth at ₹3,999.</li>
+<li><strong>You ship more than 1,500 orders a month.</strong> TopEdge AI’s largest plan stops there.</li>
+<li><strong>Catalog-in-chat is how you sell.</strong> Zoko has built conversational selling longer than most of this market.</li>
+<li><strong>You are past the included bucket and stable.</strong> At 20,000 conversations, Plus is about ₹10,170 a month.</li>
+<li><strong>Your revenue is in dollars.</strong> The currency argument does not apply to you.</li>
+<li><strong>You are two weeks from a sale.</strong> Never move a messaging stack before peak.</li>
 </ul>
 
-<h2>What actually carries over when you switch?</h2>
-<p>The fear that stops most switches is losing approved templates and history. Here is what genuinely moves and what does not.</p>
+<h2>What Carries Over When You Switch From Zoko?</h2>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead>
-<tr>
-<th>Asset</th>
-<th>Carries over?</th>
-<th>What to know</th>
-</tr>
-</thead>
+<thead><tr><th>Asset</th><th>Carries over?</th><th>What to know</th></tr></thead>
 <tbody>
-<tr><td><strong>Your WhatsApp number</strong></td><td>Yes</td><td>The number belongs to your WhatsApp Business Account, not the provider. Migrating it between platforms is a supported Meta operation.</td></tr>
-<tr><td><strong>Approved message templates</strong></td><td>Yes</td><td>Templates live on the WABA. They survive the switch as long as the new platform connects to the same account. A library that looks empty afterwards usually means the wrong WABA was bound, not that anything was deleted. See <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" rel="noopener noreferrer" target="_blank">Meta's message template guidelines</a>.</td></tr>
-<tr><td><strong>Quality rating and messaging limit</strong></td><td>Yes</td><td>Both are properties of the number and the WABA, so a good sending reputation is not reset by changing software. The corollary is that a poor one is not escaped either.</td></tr>
-<tr><td><strong>Past chat transcripts</strong></td><td>Usually not</td><td>Conversation history generally sits in the provider's own database. Export what you need for compliance before you cancel, not after.</td></tr>
-<tr><td><strong>Automation flows</strong></td><td>No</td><td>Every platform models branching differently, so flows are rebuilt rather than imported. This is the real work in a migration, and it is why the list of flows you actually use matters more than the list you once built.</td></tr>
+<tr><td><strong>Your WhatsApp number</strong></td><td>Yes</td><td>The number belongs to your WhatsApp Business Account, not the provider.</td></tr>
+<tr><td><strong>Approved message templates</strong></td><td>Yes</td><td>Templates live on the account. Connect the new tool to the same account and they appear. See <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" rel="noopener noreferrer" target="_blank">Meta’s template guidelines</a>.</td></tr>
+<tr><td><strong>Quality rating and messaging limit</strong></td><td>Yes</td><td>Both belong to the number, so a good record moves with you. A poor one does too.</td></tr>
+<tr><td><strong>Past chat transcripts</strong></td><td>Usually not</td><td>History sits in the provider’s database. Export it before you cancel.</td></tr>
+<tr><td><strong>Automation flows</strong></td><td>No</td><td>Flows are rebuilt, not imported. Rebuild only the ones you actually use.</td></tr>
 </tbody>
 </table>
 </div>
-<p>That last row is the one to plan around. Teams routinely discover they built eleven flows and depend on three. Audit before you rebuild, not after.</p>
 
-<h2>How do you evaluate a switch in one afternoon?</h2>
+<h2>How to Test a Zoko Alternative in One Afternoon</h2>
 <ol>
-<li>Export or screenshot your peak-month conversation count and Meta bill</li>
-<li>Map which Zoko flows you actually use (cart, COD, inbox, AI)</li>
-<li>Ask any vendor to show those flows on a live Shopify store, not slides</li>
-<li>Model festival volume under their meters before you cancel anything</li>
+<li>Note your peak-month conversation count and Meta bill.</li>
+<li>List the Zoko flows you actually use: cart, COD, inbox, AI.</li>
+<li>Ask each vendor to run those flows on a live Shopify store.</li>
+<li>Price festival volume under each vendor’s meters before you cancel anything.</li>
 </ol>
-<p>Two shortcuts: our <a href="/tools">free Shopify tools</a> include a cart recovery calculator for step 4, and our <a href="/services">WhatsApp automation services</a> page lists what TopEdge AI takes on once your store is connected.</p>
-<blockquote><p>If the demo cannot show a live cart and a COD branch, you are shopping for a broadcast tool, not a Zoko-class commerce stack.</p></blockquote>
+<p>Our <a href="/tools/cart-recovery-calculator">cart recovery calculator</a> helps with step 4.</p>
 
-
-<p>Related: <a href="/blog/best-whatsapp-automation-tools-shopify-india">best WhatsApp tools for Shopify India</a>, <a href="/pricing">TopEdge AI pricing</a>, <a href="/contact">contact</a>.</p>
-<p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
-<p class="mkt-blog-footnote">Pricing and feature claims about Zoko were read on zoko.io and apps.shopify.com on 12 November 2026. Re-check both before purchase.</p>
+<p>Related: <a href="/blog/best-whatsapp-automation-tools-shopify-india">best WhatsApp tools for Shopify India</a>, <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>, <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a>, <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a> and <a href="/pricing">TopEdge AI pricing</a>.</p>
 `,
   },
   {
@@ -2644,7 +2712,7 @@ export const blogPosts: BlogPost[] = [
 <p>Because of three things that have nothing to do with Meta’s rate: the category a message is sent in, the markup a platform adds, and how the bill is packaged.</p>
 <ol>
 <li><strong>The wrong category.</strong> Order updates sent as marketing templates, or a discount line added to a confirmation, turn a ₹0.1150 message into a ₹0.8631 one.</li>
-<li><strong>A per-message markup.</strong> A percentage or flat paisa amount on every message, including service replies past Meta’s free 1,000. It grows with your success, which is the worst shape of cost to carry into a festival month.</li>
+<li><strong>A per-message markup.</strong> A percentage or flat paisa amount on every message, including service replies past Meta’s free 1,000. Gallabox, for example, lists every India category about 15% above Meta (see <a href="/blog/gallabox-pricing-india">Gallabox pricing</a>). It grows with your success, which is the worst shape of cost to carry into a festival month.</li>
 <li><strong>Credits instead of messages.</strong> A prepaid wallet spent on your behalf, at a rate the vendor sets. Once the bill is in credits, Meta’s rate cannot be checked from your side.</li>
 <li><strong>Extras priced per unit.</strong> Per-AI-message fees, per-seat agents and add-ons for flows such as COD confirmation or cart recovery.</li>
 </ol>

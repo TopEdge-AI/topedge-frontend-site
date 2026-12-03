@@ -120,41 +120,79 @@ const AISENSY_FAQS: Faq[] = [
   },
 ];
 
+const GALLABOX_PRICING_FAQS: Faq[] = [
+  {
+    question: 'How much does Gallabox cost in India?',
+    answer:
+      'Gallabox costs ₹2,999, ₹6,999 or ₹16,999 a month for Basic, Essential and Advanced billed quarterly, or ₹2,399, ₹5,599 and ₹13,599 billed yearly, read 3 December 2026. Enterprise is priced on request. WhatsApp message charges and extra users are billed on top of every plan.',
+  },
+  {
+    question: 'Is Gallabox free?',
+    answer:
+      'No. Gallabox has no free plan, read 3 December 2026. It offers a 7-day free trial with full access to Basic, 500 AI credits and conversation credits worth ₹200, with no card required. After the trial you pick a plan or the workspace pauses.',
+  },
+  {
+    question: 'Does Gallabox charge a markup on WhatsApp messages?',
+    answer:
+      'Yes. Gallabox’s India rate card lists ₹0.9926 per marketing message and ₹0.1323 per utility, authentication or service message, read 3 December 2026. Meta’s own India rates are ₹0.8631 and ₹0.1150, so every category is about 15% above Meta.',
+  },
+  {
+    question: 'Does Gallabox have monthly billing?',
+    answer:
+      'No. Gallabox bills quarterly or yearly only, read 3 December 2026. Basic is ₹2,999 a month billed quarterly or ₹2,399 a month billed yearly, which is 20% less. Quarterly plans cancel at the next cycle, and annual plans are not refunded mid-term.',
+  },
+  {
+    question: 'How many users does Gallabox include?',
+    answer:
+      'Basic includes 3 users as a hard cap, Essential 6 and Advanced 10, read 3 December 2026. Extra users cost ₹1,200 a month on Essential and ₹1,500 on Advanced. A fourth user on Basic means upgrading to Essential at ₹6,999 a month billed quarterly.',
+  },
+  {
+    question: 'Does Gallabox work with Shopify?',
+    answer:
+      'Yes. Gallabox’s Shopify page names cart reminders, catalog sync, order updates including COD and COD to prepaid. Its Shopify App Store listing, read 3 December 2026, is rated 4.2 from 5 reviews and shows plan names that differ from gallabox.com, so confirm the price before installing.',
+  },
+  {
+    question: 'Is Gallabox or TopEdge AI cheaper for a Shopify store?',
+    answer:
+      'At 500 orders a month on our message mix, Gallabox Basic billed quarterly is about ₹13,388 and TopEdge AI Growth about ₹12,422 before GST, read 3 December 2026. Most of the gap is Gallabox’s 15% message markup. Gallabox suits lead-sales teams that need AI voice.',
+  },
+];
+
 const INTERAKT_PRICING_FAQS: Faq[] = [
   {
     question: 'Is Interakt free?',
     answer:
-      'No. Interakt offers a 14-day free trial on its web plans and on every plan in its Shopify App Store listing, read 9 November 2026. The cheapest paid plan is Starter at ₹999 a month plus taxes, which is Instagram only on monthly billing, and WhatsApp messages are billed on every plan at Interakt’s own per-message rates.',
+      'No. Interakt offers a 14-day free trial on its web plans and on every Shopify App Store plan, read 3 December 2026. The cheapest paid plan is Starter at ₹999 a month plus taxes, which is Instagram only on monthly billing. WhatsApp messages are billed on every plan at Interakt’s own per-message rates.',
   },
   {
-    question: 'What is Interakt pricing per message in India?',
+    question: 'How much does Interakt cost per month?',
     answer:
-      'Interakt charges ₹0.949 to ₹0.970 per marketing message and ₹0.140 to ₹0.160 per utility message to Indian numbers, depending on plan, read 9 November 2026. Starter is ₹0.970 marketing, ₹0.160 utility and ₹0.129 authentication; Growth ₹0.958, ₹0.150 and ₹0.128; Advanced ₹0.949, ₹0.140 and ₹0.127, with service messages at the authentication rate after 1,000 free a month. Meta’s own India rates are ₹0.8631 and ₹0.1150, so Interakt is about 10% to 12% above Meta on marketing and 22% to 39% above on utility; Enterprise is listed with no markup.',
+      'Interakt’s web plans cost ₹999, ₹2,799 and ₹3,799 a month plus taxes on monthly billing, read 3 December 2026, with Enterprise on request. A Shopify store pays Interakt’s separate Shopify plans instead: ₹1,944.12, ₹3,795.66, ₹4,721.44 or ₹9,165.14 a month as Shopify’s rupee estimates. Messages are billed on top.',
   },
   {
     question: 'How much does Interakt cost for a Shopify store?',
     answer:
-      'About ₹13,914 a month before GST at 500 orders a month with timed cart recovery on the Shopify Growth plan, on our worked bill. Interakt’s Shopify integration is only on its Shopify App Store plans, listed on 9 November 2026 at Starter ₹1,973.48, Growth ₹3,852.99, Advanced ₹4,792.74 and Premier ₹9,303.55 a month, as Shopify’s rupee estimates. Message charges are added on top.',
+      'About ₹13,857 a month before GST at 500 orders with timed cart recovery on Interakt’s Shopify Growth plan, on our worked bill. That is ₹3,795.66 for the plan plus ₹10,061 of messages at Interakt’s Growth rates, read 3 December 2026. Interakt Shopify Starter at the same volume is about ₹12,142.',
+  },
+  {
+    question: 'What is Interakt’s price per WhatsApp message in India?',
+    answer:
+      'Interakt charges ₹0.949 to ₹0.970 per marketing message and ₹0.140 to ₹0.160 per utility message to Indian numbers, depending on plan, read 3 December 2026. Meta’s own India rates are ₹0.8631 and ₹0.1150. That puts Interakt about 10% to 12% above Meta on marketing and 22% to 39% above on utility.',
   },
   {
     question: 'Does Interakt add a markup to Meta’s WhatsApp rates?',
     answer:
-      'Yes, on Starter, Growth and Advanced: Interakt publishes its own per-message rates for each plan, and all of them sit above Meta’s India card. On Growth, every 1,000 marketing messages cost ₹94.90 more than Meta’s rate and every 1,000 utility messages ₹35 more. Only the Enterprise plan is listed with “No Markup Charges”.',
-  },
-  {
-    question: 'What is Interakt pricing per month?',
-    answer:
-      'Interakt’s web plans cost ₹999 (Starter), ₹2,799 (Growth) and ₹3,799 (Advanced) a month plus taxes on monthly billing, read 9 November 2026, with Enterprise on request. A Shopify store pays Interakt’s separate Shopify App Store plans instead, from ₹1,973.48 to ₹9,303.55 a month as Shopify’s rupee estimates. WhatsApp messages are billed on top of either.',
+      'Yes, on Starter, Growth and Advanced. Interakt publishes its own per-message rates for each plan, and all sit above Meta’s India card. On Growth, every 1,000 marketing messages cost ₹94.90 more than Meta’s rate and every 1,000 utility messages ₹35 more. Only Enterprise is listed with no markup charges.',
   },
   {
     question: 'Is Interakt cheaper on quarterly or yearly billing?',
     answer:
-      'Yes. Read on 9 November 2026, quarterly billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000. On the Shopify app, Growth is ₹27,816.67 a year, or ₹2,318 a month, against ₹3,852.99 billed monthly.',
+      'Yes. Read on 3 December 2026, quarterly web billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000. On the Shopify app, Growth is ₹27,402.84 a year, about ₹2,284 a month, against ₹3,795.66 billed monthly.',
   },
   {
     question: 'Does Interakt charge extra for AI replies?',
     answer:
-      'Yes. On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced, with 100 free AI messages and then ₹0.50 per AI message, read 9 November 2026. On the Shopify app, AI agents first appear on the Premier plan at ₹9,303.55 a month.',
+      'Yes. On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced, read 3 December 2026. On the Shopify app, AI agents first appear on the Premier plan at ₹9,165.14 a month, together with a popup that collects WhatsApp numbers for cart reminders.',
   },
 ];
 
@@ -949,6 +987,7 @@ ${faqHtml(WATI_FAQS)}
 
 <h2>AiSensy vs Gallabox: price, message rates and Shopify features</h2>
 <p>This is the comparison most readers reach this page for. Both are Indian, both are official Meta partners, and both publish their numbers, so it can be settled on figures. Every figure below was read on <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">aisensy.com/pricing</a>, <a href="https://gallabox.com/pricing" target="_blank" rel="noopener noreferrer">gallabox.com/pricing</a> and Gallabox’s INR rate card on 19 November 2026, on every billing view each page offers.</p>
+<p>For Gallabox’s full price list, re-read on 3 December 2026, see <a href="/blog/gallabox-pricing-india">Gallabox pricing in India</a>.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th></th><th>AiSensy</th><th>Gallabox</th></tr></thead>
@@ -2585,18 +2624,18 @@ ${faqHtml(FUNNEL_FAQS)}
   },
   {
     id: 62,
-    title: 'Interakt Pricing in India (2026): Monthly Cost',
+    title: 'Interakt Pricing in India (2027): Monthly Cost',
     description:
-      'Interakt pricing read 9 Nov 2026: web plans, the separate Shopify app plans, message rates above Meta, and the real bill at 100, 500 and 1,500 orders.',
+      'Interakt pricing read 3 Dec 2026: web plans, the separate Shopify plans, message rates above Meta, and the bill at 100, 500 and 1,500 orders.',
     summary: [
-      'A Shopify store pays Interakt’s Shopify App Store prices, not its web plans. Interakt’s pricing page says the Shopify integration is only on its Shopify plan, listed from ₹1,973.48 a month on 9 November 2026.',
-      'On the web plans, ₹999 Starter is Instagram only when billed monthly. Billed quarterly (₹3,499) or yearly (₹11,999), Starter can carry WhatsApp instead. Growth is ₹2,799 a month.',
-      'Every WhatsApp message is billed at Interakt’s own rate: 10% to 12% above Meta on marketing and 22% to 39% above on utility. At 500 orders a month that is about ₹1,028 extra on the Shopify Growth plan.',
-      'At 500 orders a month with timed cart recovery, the bill is about ₹13,914 before GST on Interakt’s Shopify Growth plan, ₹12,699 on TopEdge AI Growth from the same App Store (₹12,422 if you sign up on our site) and ₹11,850 on Updatrr Growth.',
+      'A Shopify store pays Interakt’s Shopify App Store prices, from ₹1,944.12 a month, not its ₹999 web plan.',
+      'The ₹999 web Starter plan is Instagram only on monthly billing, so WhatsApp starts at ₹2,799 a month.',
+      'Interakt bills every message above Meta’s rate: 10% to 12% more on marketing and 22% to 39% more on utility.',
+      'At 500 orders a month the bill is about ₹13,857 on Interakt Shopify Growth and ₹12,645 on TopEdge AI Growth, before GST.',
     ],
     slug: 'interakt-pricing-india',
     date: '2026-11-09',
-    updated: '2026-11-15',
+    updated: '2026-12-03',
     readTime: '9 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -2614,24 +2653,35 @@ ${faqHtml(FUNNEL_FAQS)}
       'interakt per message cost',
       'is interakt free',
     ],
+    faqHeading: 'Frequently asked questions about Interakt pricing',
     faqs: INTERAKT_PRICING_FAQS,
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>Interakt pricing in India: web plans cost <strong>₹999 to ₹3,799 a month</strong> plus taxes (read 9 November 2026), but Shopify stores need separate Shopify plans at <strong>₹1,973.48</strong> to ₹9,303.55 a month. Messages cost 10% to 39% above Meta’s rate, so a 500-order store running <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> pays about <strong>₹13,914 a month</strong> before GST, against ₹12,699 on TopEdge AI Growth.</p>
+<p>Interakt’s web plans cost <strong>₹999 to ₹3,799 a month</strong> plus taxes.</p>
+<p>A Shopify store needs Interakt’s separate Shopify plans instead: <strong>₹1,944.12 to ₹9,165.14 a month</strong> on its App Store listing.</p>
+<p>Every WhatsApp message is billed at Interakt’s own rate, 10% to 39% above Meta’s.</p>
+<p>At 500 orders a month with timed <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a>, the bill is about <strong>₹13,857</strong> before GST. Read on <strong>3 December 2026</strong>.</p>
 </details>
 
-<p><strong>Checked 9 November 2026.</strong> We read <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a> on monthly, quarterly and yearly billing, its <a href="https://www.interakt.shop/whatsapp-conversation-pricing/" target="_blank" rel="noopener noreferrer">per-country message rate table</a> and its <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Shopify App Store listing</a> the same morning. Plans change often, so re-check before you pay.</p>
+<p>Prices come from <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a> on monthly, quarterly and yearly billing and its <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Shopify App Store listing</a>, read on 3 December 2026. <a href="/about">TopEdge AI</a> sells a competing Shopify app, so where Interakt comes out cheaper below, we say so. More tools are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
 
-<p>This page sits under our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>. If you have already decided to leave Interakt, the <a href="/blog/interakt-alternative-shopify-india">Interakt alternative guide</a> is the better read.</p>
+<h2>How Much Does Interakt Cost in India?</h2>
+<p>Interakt costs ₹999 to ₹3,799 a month plus taxes on its website, and ₹1,944.12 to ₹9,165.14 a month on the Shopify App Store, with messages billed on top.</p>
+<p>Unlike Meta’s own rate card, Interakt sets its own per-message price for each plan. So the plan price is never the whole bill.</p>
+<p>Three numbers decide what a Shopify store pays:</p>
+<ul>
+<li><strong>The Shopify plan</strong>, because the web plans do not include the Shopify integration.</li>
+<li><strong>The message rate</strong>, which sits 10% to 39% above Meta’s.</li>
+<li><strong>Your order volume</strong>, because the markup grows with every message.</li>
+</ul>
+<p>The tables below price each one, then add them up at 100, 500 and 1,500 orders.</p>
 
-<p>A note on who wrote this: <a href="/about">TopEdge AI</a> sells a competing Shopify app. Where Interakt or another tool comes out cheaper below, we say so.</p>
-
-<h2>Interakt’s web plans, as published on 9 November 2026</h2>
+<h2>Interakt Web Plans in 2027: Monthly, Quarterly and Yearly Prices</h2>
 <p>Interakt sells four plans on its own site. The price changes with the billing cycle, and so does what Starter can do.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Plan</th><th>Monthly</th><th>Quarterly</th><th>Yearly</th><th>Channels</th></tr></thead>
+<thead><tr><th>Interakt plan</th><th>Monthly</th><th>Quarterly</th><th>Yearly</th><th>Channels</th></tr></thead>
 <tbody>
 <tr><td><strong>Starter</strong></td><td>₹999</td><td>₹3,499</td><td>₹11,999</td><td>Monthly: Instagram only. Quarterly or yearly: WhatsApp or Instagram, pick one</td></tr>
 <tr><td><strong>Growth</strong></td><td>₹2,799</td><td>₹7,699</td><td>₹26,399</td><td>WhatsApp and Instagram</td></tr>
@@ -2640,28 +2690,28 @@ ${faqHtml(FUNNEL_FAQS)}
 </tbody>
 </table>
 </div>
-<p>All prices are plus taxes. As a monthly figure, quarterly billing works out to ₹1,166 for Starter, ₹2,566 for Growth and ₹3,500 for Advanced. Yearly works out to ₹1,000, ₹2,200 and ₹3,000.</p>
-<p>Every plan lists unlimited agents, with Starter limited to owner roles. Growth adds FAQ automations, linear chatbot flows, catalogs, native payments and public APIs. Advanced adds branching chatbot flows with API calls and conditions, chat auto-assignment and advanced webhooks.</p>
-<p>Many pages say WhatsApp on Interakt starts at ₹2,799, and ours did until this reading. That is only true on monthly billing.</p>
+<p class="mkt-blog-footnote">All prices plus taxes, read 3 December 2026. As a monthly figure, quarterly billing is ₹1,166, ₹2,566 and ₹3,500; yearly is ₹1,000, ₹2,200 and ₹3,000 (our division).</p>
+<p>Every plan lists unlimited agents, with Starter limited to owner roles. Growth adds FAQ automations, linear chatbot flows, catalogs and native payments. Advanced adds branching flows, chat auto-assignment and advanced webhooks.</p>
+<div class="mkt-blog-callout"><p><strong>TopEdge AI insight:</strong> “WhatsApp on Interakt starts at ₹999” is wrong on monthly billing. The ₹999 Starter plan is Instagram only when billed monthly, so WhatsApp starts at ₹2,799 a month, or ₹3,499 a quarter on Starter.</p></div>
 
-<h2>The Shopify catch: Interakt sells Shopify stores a different set of plans</h2>
-<p>Interakt’s pricing page lists Shopify Integration with the note that it is “only included on Shopify plan”, and links to its Shopify App Store listing. That listing shows four plans of its own. Shopify bills them in your store’s billing currency, so the rupee figures below are Shopify’s estimates and move with the exchange rate.</p>
+<h2>Interakt Shopify App Plans: A Separate Price List</h2>
+<p>Interakt’s pricing page says the Shopify integration is “only included on Shopify plan”. That plan is sold on the Shopify App Store, with four tiers of its own.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Shopify plan</th><th>Per month</th><th>Per year</th><th>What this tier adds, per the listing</th></tr></thead>
+<thead><tr><th>Interakt Shopify plan</th><th>Per month</th><th>Per year</th><th>What this tier adds</th></tr></thead>
 <tbody>
-<tr><td><strong>Starter</strong></td><td>₹1,973.48</td><td>₹16,915.54</td><td>WhatsApp API approval and setup, automated notifications, shared team inbox, WhatsApp widget, Blue tick application</td></tr>
-<tr><td><strong>Growth</strong></td><td>₹3,852.99</td><td>₹27,816.67</td><td>Notifications with delay, analytics and reports, a basic chatbot, roles and permissions, Instagram automation</td></tr>
-<tr><td><strong>Advanced</strong></td><td>₹4,792.74</td><td>₹43,980.42</td><td>Advanced chatbot, an API rate limit of 600 messages a minute, agent stats, advanced chat auto-routing</td></tr>
-<tr><td><strong>Premier</strong></td><td>₹9,303.55</td><td>₹78,845.23</td><td>Three WhatsApp AI agents (sales, FAQ, lead qualification), a popup that collects WhatsApp numbers, cart reminders to those numbers, Shopify actions in the workflow builder</td></tr>
+<tr><td><strong>Starter</strong></td><td>₹1,944.12</td><td>₹16,663.89</td><td>API approval and setup, automated notifications, shared inbox, WhatsApp widget, Blue tick application</td></tr>
+<tr><td><strong>Growth</strong></td><td>₹3,795.66</td><td>₹27,402.84</td><td>Notifications with delay, analytics, a basic chatbot, roles and permissions, Instagram automation</td></tr>
+<tr><td><strong>Advanced</strong></td><td>₹4,721.44</td><td>₹43,326.11</td><td>Advanced chatbot, 600 messages a minute, agent stats, chat auto-routing</td></tr>
+<tr><td><strong>Premier</strong></td><td>₹9,165.14</td><td>₹77,672.24</td><td>Three AI agents, a popup that collects WhatsApp numbers, cart reminders to those numbers, Shopify actions in workflows</td></tr>
 </tbody>
 </table>
 </div>
-<p>Every tier carries a 14-day free trial and “additional WhatsApp conversation charges”. The listing showed a 4.3 rating from 233 reviews. Re-read on 27 November 2026, the same four plans were listed at <strong>$21, $41, $51 and $99 a month</strong> in USD (or $180, $296, $468 and $839 a year), rated 4.3 from 240 reviews; the rupee column above is Shopify’s 9 November estimate of those USD prices.</p>
-<p><strong>Which tier a cart-recovery store needs.</strong> The listing does not say which tier each automation sits on. A cart reminder is sent some time after the shopper leaves, not at once, and “notifications with delay” first appears on Growth. So we price Growth for a store that wants timed cart recovery, and Starter for a store that only needs instant order and COD messages. That is our reading of the listing, not Interakt’s statement, so ask them before you buy.</p>
+<p class="mkt-blog-footnote">Shopify’s rupee estimates at 1 INR = 0.0108 USD, read 3 December 2026. Shopify bills these in your store’s billing currency. Each tier has a 14-day trial and “additional WhatsApp conversation charges”. Rated 4.3 from 239 reviews.</p>
+<p><strong>Which tier a cart-recovery store needs.</strong> A cart reminder is sent some time after the shopper leaves, and “notifications with delay” first appears on Growth. So we price Growth for timed cart recovery and Starter for instant order and COD messages. That is our reading of the listing, so ask Interakt before you buy.</p>
 
-<h2>What Interakt charges per message, set against Meta’s rate</h2>
-<p>Interakt bills each WhatsApp message at its own rate, and the rate depends on your plan. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India card</a> is ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service.</p>
+<h2>Interakt Per-Message Rates vs Meta’s India Rates</h2>
+<p>Interakt bills each WhatsApp message at its own rate, set by plan. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India card</a> is ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Message to an Indian number</th><th>Meta</th><th>Interakt Starter</th><th>Interakt Growth</th><th>Interakt Advanced</th></tr></thead>
@@ -2673,71 +2723,82 @@ ${faqHtml(FUNNEL_FAQS)}
 </tbody>
 </table>
 </div>
-<p>In rupees: on Growth, every 1,000 marketing messages cost <strong>₹94.90 more</strong> than at Meta’s rate, and every 1,000 utility messages ₹35 more. Order, shipping and COD updates are utility messages, which is where the percentage gap is widest. Enterprise is listed with “No Markup Charges”.</p>
-<p>The App Store listing prints no message rates. Its “See all pricing options” link opens the same rate table, so we matched each Shopify plan to the web column of the same name. Premier has no column, so we used the Advanced rate for it. For the full Meta card by category, see our <a href="/pricing/meta-rates">India rate card page</a>.</p>
+<p>In rupees, on Growth, every 1,000 marketing messages cost <strong>₹94.90 more</strong> than Meta’s rate. Every 1,000 utility messages cost ₹35 more.</p>
+<p>Order, shipping and COD updates are utility messages, which is where the gap is widest. Enterprise is listed with “No Markup Charges”. The full Meta card is on our <a href="/pricing/meta-rates">India rate card page</a>.</p>
 
-<h2>The real monthly bill at 100, 500 and 1,500 orders</h2>
-<p><strong>Assumptions, so you can redo this with your own numbers.</strong> Per order, we assume 20 marketing messages, 3 utility messages (order confirmed, shipped, delivered) and 6 customer-service replies, with the first 1,000 replies a month free. This is an estimate, not a benchmark. It is the same mix as the cost table in our <a href="/blog/best-whatsapp-automation-tools-shopify-india">Shopify WhatsApp automation tools guide</a>, so the 500-order row matches that table.</p>
-<p>At 100 orders that is 2,000 marketing, 300 utility and no billable service messages. At 500 orders it is 10,000, 1,500 and 2,000. At 1,500 orders it is 30,000, 4,500 and 8,000.</p>
+<h2>Interakt Real Monthly Bill at 100, 500 and 1,500 Orders</h2>
+<p><strong>Assumptions, so you can redo this with your numbers.</strong> Per order: 20 marketing messages, 3 utility messages and 6 customer-service replies, with the first 1,000 replies a month free. This is our estimate, not a benchmark.</p>
+<p>That is 2,000 marketing and 300 utility messages at 100 orders; 10,000, 1,500 and 2,000 billable replies at 500; and 30,000, 4,500 and 8,000 at 1,500.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Orders a month</th><th>TopEdge AI on the Shopify App Store</th><th>TopEdge AI on topedgeai.com</th><th>Interakt Shopify Growth</th><th>Interakt Shopify Starter</th><th>Updatrr Growth</th></tr></thead>
+<thead><tr><th>Orders a month</th><th>TopEdge AI, App Store</th><th>TopEdge AI, topedgeai.com</th><th>Interakt Shopify Growth</th><th>Interakt Shopify Starter</th><th>Updatrr Growth</th></tr></thead>
 <tbody>
-<tr><td><strong>100</strong></td><td>₹3,546 (Launch)</td><td>₹3,455 (Launch)</td><td>₹5,814</td><td>₹3,961</td><td>₹4,577</td></tr>
-<tr><td><strong>500</strong></td><td>₹12,699 (Growth)</td><td>₹12,422 (Growth)</td><td>₹13,914</td><td>₹12,171</td><td>₹11,850</td></tr>
-<tr><td><strong>1,500</strong></td><td>₹33,439 (Scale)</td><td>₹32,838 (Scale)</td><td>₹34,292</td><td>₹32,825</td><td>₹30,147</td></tr>
+<tr><td><strong>100</strong></td><td>₹3,520 (Launch)</td><td>₹3,455 (Launch)</td><td>₹5,757</td><td>₹3,932</td><td>₹4,538</td></tr>
+<tr><td><strong>500</strong></td><td>₹12,645 (Growth)</td><td>₹12,422 (Growth)</td><td>₹13,857</td><td>₹12,142</td><td>₹11,810</td></tr>
+<tr><td><strong>1,500</strong></td><td>₹33,349 (Scale)</td><td>₹32,838 (Scale)</td><td>₹34,235</td><td>₹32,796</td><td>₹30,107</td></tr>
 </tbody>
 </table>
 </div>
-<p>TopEdge AI is our own app, so its columns come first; every column uses the same message mix. Monthly billing, before GST, subscription plus messages, on the plan each volume needs. TopEdge AI, like Interakt, sells its Shopify App Store plans in US dollars ($19, $39 and $65 a month), so both App Store columns use Shopify’s own rupee estimates from 9 November 2026; Shopify adds a 1.5% currency fee to either when it converts. On topedgeai.com, TopEdge AI bills ₹1,999, ₹3,999 and ₹6,499 in rupees including 18% GST, so the table uses ₹1,694, ₹3,389 and ₹5,508, the same plans before GST. TopEdge AI and Updatrr pass Meta’s rate through, so their message line is Meta’s: ₹1,760.70, ₹9,033.50 and ₹27,330.50. Interakt’s message line on Growth is ₹1,961, ₹10,061 and ₹30,439. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s $29.99 Growth plan</a>, read 9 November 2026, is converted at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026.</p>
-
-<h3>What the table says</h3>
+<p class="mkt-blog-footnote">Monthly billing, before GST, subscription plus messages. Dollar prices ($19, $39, $65 for TopEdge AI; $29.99 for Updatrr) converted at Shopify’s rate of 1 INR = 0.0108 USD, read 3 December 2026. TopEdge AI on our site is ₹1,694, ₹3,389 and ₹5,508 before GST. TopEdge AI and Updatrr pass Meta’s rate through, so their message line is ₹1,760.70, ₹9,033.50 and ₹27,330.50. Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439.</p>
+<p>What the table says:</p>
 <ul>
-<li><strong>App Store against App Store, at 500 orders, timed cart recovery on Interakt costs ₹1,215 a month more than TopEdge AI Growth.</strong> Interakt’s message rates add ₹1,028 and its Growth subscription is ₹188 higher.</li>
-<li><strong>If instant order and COD messages are enough, Interakt’s Shopify Starter is cheaper than TopEdge AI.</strong> It comes in ₹527 below TopEdge AI Growth at 500 orders and ₹613 below TopEdge AI Scale at 1,500, both on the App Store.</li>
-<li><strong>Updatrr Growth is the cheapest column at 500 and 1,500 orders.</strong> It states no markup on Meta’s fees and publishes no order limit. The plan includes one team member.</li>
-<li><strong>At 100 orders, TopEdge AI Launch is cheapest</strong>, but Launch does not include COD-to-prepaid conversion or Journey Branch. Those start on Growth.</li>
-<li><strong>The markup grows with your volume and the subscription does not.</strong> On Interakt Growth, the gap over Meta’s rate is ₹200 a month at 100 orders and ₹3,109 at 1,500.</li>
+<li><strong>At 500 orders, Interakt Growth costs ₹1,212 a month more than TopEdge AI Growth</strong>, both bought on the App Store. Message rates add ₹1,028 of that.</li>
+<li><strong>If instant order and COD messages are enough, Interakt’s Shopify Starter is cheaper.</strong> It is ₹503 below TopEdge AI Growth at 500 orders.</li>
+<li><strong>Updatrr Growth is cheapest at 500 and 1,500 orders.</strong> It includes one team member and states no markup on Meta’s fees.</li>
+<li><strong>At 100 orders, TopEdge AI Launch is cheapest.</strong> Launch does not include COD to prepaid or Journey Branch; those start on Growth.</li>
+<li><strong>The markup grows with volume.</strong> On Interakt Growth it is ₹200 a month at 100 orders and ₹3,108 at 1,500.</li>
 </ul>
-<p><strong>Yearly billing narrows the gap.</strong> Interakt’s Shopify Growth is ₹27,816.67 a year, or ₹2,318 a month. <a href="/pricing">TopEdge AI Growth</a> is $374 a year on the App Store (₹35,146.74, or ₹2,929 a month, at Shopify’s estimate) and ₹38,388 a year on our site (₹3,199 a month). At 500 orders that puts Interakt at ₹12,379 a month, TopEdge AI at ₹11,962 from the App Store and ₹12,233 from our site.</p>
 
-<h2>What the plan price leaves out</h2>
+<h3>Interakt Yearly Billing vs TopEdge AI Yearly Billing at 500 Orders</h3>
+<p>Interakt’s Shopify Growth is ₹27,402.84 a year, or ₹2,284 a month. At 500 orders that is about <strong>₹12,345 a month</strong>.</p>
+<p>TopEdge AI Growth is $374 a year on the App Store, about ₹2,886 a month, so about <strong>₹11,919</strong>. On our site it is ₹38,388 a year including GST, or ₹2,711 a month before GST, so about <strong>₹11,745</strong>.</p>
+
+<h2>What Interakt’s Plan Price Leaves Out</h2>
 <ul>
-<li><strong>AI replies.</strong> On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced, shown as ₹9,000 a quarter on the AI tab. That includes 100 free AI messages, then ₹0.50 per AI message. On the Shopify app, AI agents first appear on Premier at ₹9,303.55 a month. TopEdge AI charges nothing per AI message on any plan: you connect your own OpenAI, Claude or Gemini key and pay that provider. Updatrr puts its AI chatbot with human handover on Pro AI at $99.99.</li>
+<li><strong>AI replies.</strong> On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced. On the Shopify app, AI agents first appear on Premier at ₹9,165.14 a month.</li>
 <li><strong>GST.</strong> Every figure on this page is before GST.</li>
-<li><strong>Exchange rate.</strong> Shopify bills App Store plans, Interakt’s and TopEdge AI’s alike, in your store’s billing currency at the day’s rate, and <a href="https://help.shopify.com/en/manual/your-account/manage-billing/paying-your-bills/managing-payments/local-currency" target="_blank" rel="noopener noreferrer">adds a 1.5% currency exchange fee</a> to converted app charges. The listings’ rupee figures were Shopify’s estimates at 1 INR = 0.0106 USD.</li>
-<li><strong>Sales CRM.</strong> Interakt sells its Sales CRM as a separate product with its own price. We have not priced it here.</li>
+<li><strong>Exchange rate.</strong> Shopify bills App Store plans in your store’s billing currency and <a href="https://help.shopify.com/en/manual/your-account/manage-billing/paying-your-bills/managing-payments/local-currency" target="_blank" rel="noopener noreferrer">adds a 1.5% currency exchange fee</a> to converted app charges.</li>
+<li><strong>Sales CRM.</strong> Interakt sells its Sales CRM as a separate product, not priced here.</li>
 </ul>
 
-<h2>Where Interakt is the better choice</h2>
+<h2>Where Interakt Is the Better Choice</h2>
 <ul>
-<li><strong>You want Instagram and WhatsApp in one inbox.</strong> Growth and above include both channels, and Instagram conversations are listed as free.</li>
-<li><strong>You have a large support team.</strong> Every plan lists unlimited agents, where many tools in this category cap seats by plan.</li>
-<li><strong>You want a track record.</strong> Interakt’s Shopify listing showed 240 reviews at 4.3 on 27 November 2026. TopEdge AI’s listing showed none yet.</li>
-<li><strong>You only need instant order and COD messages.</strong> On our assumptions the Shopify Starter plan is cheaper than TopEdge AI Growth from 500 orders up.</li>
+<li><strong>You want Instagram and WhatsApp in one inbox.</strong> Growth and above include both channels.</li>
+<li><strong>You have a large support team.</strong> Every web plan lists unlimited agents.</li>
+<li><strong>You want a track record.</strong> Interakt’s Shopify listing shows 4.3 from 239 reviews. TopEdge AI’s shows none yet.</li>
+<li><strong>You only need instant order and COD messages.</strong> Shopify Starter is cheaper than TopEdge AI Growth from 500 orders up, on our assumptions.</li>
 <li><strong>You send at enterprise volume.</strong> Enterprise is the one plan listed without template markups.</li>
 </ul>
-<p>It is a weaker fit when most of your volume is utility messages, where Growth runs 30% above Meta, or when you want AI replies without a ₹3,000 add-on or the ₹9,303.55 Premier plan.</p>
+<p>It is a weaker fit when most of your volume is utility messages, where Growth runs 30.4% above Meta.</p>
 
-<h2>TopEdge AI, Interakt and Updatrr, line by line</h2>
+<h2>Interakt vs TopEdge AI vs Updatrr: Pricing Line by Line</h2>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Line</th><th>TopEdge AI</th><th>Interakt, Shopify app</th><th>Updatrr</th></tr></thead>
 <tbody>
-<tr><td>Entry plan for a Shopify store</td><td>Launch, up to 100 orders: $19 a month on the App Store (about ₹1,786), or ₹1,999 including GST on topedgeai.com</td><td>Starter, ₹1,973.48 a month</td><td>Growth, $29.99 a month</td></tr>
+<tr><td>Entry plan for a Shopify store</td><td>Launch, up to 100 orders: $19 a month on the App Store, or ₹1,999 including GST on topedgeai.com</td><td>Starter, ₹1,944.12 a month</td><td>Growth, $29.99 a month</td></tr>
 <tr><td>Message rates</td><td>Meta’s rate, 0% markup</td><td>Own rates, 10% to 39% above Meta</td><td>Meta’s rate, no markup stated</td></tr>
 <tr><td>Order limits</td><td>100, 800 and 1,500 a month by plan</td><td>None published</td><td>None published</td></tr>
-<tr><td>AI replies</td><td>Your own AI key, no per-message fee from us</td><td>Premier at ₹9,303.55, or a ₹3,000 add-on on web plans</td><td>Pro AI at $99.99</td></tr>
-<tr><td>Billing currency</td><td>Through Shopify in USD from the App Store; INR through Razorpay on topedgeai.com</td><td>Through Shopify, in your store’s billing currency</td><td>USD</td></tr>
+<tr><td>AI replies</td><td>Works with OpenAI and Google Gemini, as listed on our Shopify page</td><td>Premier at ₹9,165.14, or a ₹3,000 add-on on web plans</td><td>Pro AI at $99.99</td></tr>
 <tr><td>Free trial</td><td>14 days, 20 orders, 200 sends</td><td>14 days</td><td>7 days</td></tr>
 </tbody>
 </table>
 </div>
-<p>For a feature-by-feature board, see <a href="/compare/interakt">TopEdge AI vs Interakt</a>, or <a href="/compare/topedge-vs-wati-vs-interakt-vs-aisensy">WATI vs Interakt vs AiSensy</a> side by side with TopEdge AI. For what the Meta line costs on any tool, see <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>. If Updatrr is on your list, our <a href="/blog/updatrr-alternative-shopify-india">Updatrr comparison</a> prices it at the same volumes, and <a href="/blog/wati-pricing-india">WATI pricing in India</a> and <a href="/blog/aisensy-pricing-india">AiSensy pricing in India</a> use the same message mix.</p>
+<p class="mkt-blog-footnote">Read 3 December 2026 on each vendor’s pricing page and Shopify listing.</p>
 
-${faqHtml(INTERAKT_PRICING_FAQS)}
+<h2>How to Choose Between Interakt and Another WhatsApp App</h2>
+<ol>
+<li><strong>Buy through the right door.</strong> A Shopify store needs Interakt’s Shopify plans, not the web plans.</li>
+<li><strong>Count your utility messages.</strong> Order and COD updates carry Interakt’s widest markup.</li>
+<li><strong>Price your real order volume.</strong> Use the table above with your own message mix.</li>
+<li><strong>Check where AI sits.</strong> On Interakt’s Shopify app it is Premier only.</li>
+<li><strong>Compare yearly against yearly.</strong> Yearly billing narrows every gap on this page.</li>
+</ol>
+<p>For a feature board, see <a href="/compare/interakt">TopEdge AI vs Interakt</a>. If you have already decided to leave, read the <a href="/blog/interakt-alternative-shopify-india">Interakt alternative guide</a>. The same message mix prices <a href="/blog/wati-pricing-india">WATI pricing in India</a>, <a href="/blog/aisensy-pricing-india">AiSensy pricing in India</a> and <a href="/blog/gallabox-pricing-india">Gallabox pricing in India</a>, and <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a> explains the Meta line. If Updatrr is on your list, see our <a href="/blog/updatrr-alternative-shopify-india">Updatrr comparison</a>.</p>
 
-<p class="mkt-blog-footnote">Sources, read 9 November 2026: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt pricing page</a> (monthly, quarterly and yearly views, and the WhatsApp AI Agents tab), <a href="https://www.interakt.shop/whatsapp-conversation-pricing/" target="_blank" rel="noopener noreferrer">Interakt message rate table</a>, <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt on the Shopify App Store</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. Exchange rate from the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> for 6 November 2026. TopEdge AI prices from our <a href="/pricing">pricing page</a>.</p>
+${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pricing')}
+
+<p class="mkt-blog-footnote">Sources, read 3 December 2026: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt pricing page</a> (monthly, quarterly and yearly views), <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt on the Shopify App Store</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. TopEdge AI prices from our <a href="/pricing">pricing page</a>.</p>
 `,
   },
   {
@@ -3880,6 +3941,153 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
 ${faqHtml(GOKWIK_PRICING_FAQS, 'Frequently asked questions about GoKwik pricing')}
 
 <p class="mkt-blog-footnote">What we read, and when. On 2 December 2026: <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a> on its Kwik Checkout, Kwik Engage, Kwik Ads, Kwik Pass, GoKwik Cart, Return Prime and Kwik AI Popups tabs, with every order and request band clicked; <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">GoKwik’s terms</a> for Kwik Checkout, Kwik Engage and the Kwik COD App; <a href="https://apps.shopify.com/kwikengage" target="_blank" rel="noopener noreferrer">KwikEngage</a> and <a href="https://apps.shopify.com/kwikcheckout" target="_blank" rel="noopener noreferrer">Kwik COD &amp; Checkout</a> on the Shopify App Store; and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. On 30 November 2026: Meta’s India rates in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>. This is a reading of published pages, not a hands-on test of GoKwik.</p>
+`,
+  },
+  {
+    id: 71,
+    title: 'Gallabox Pricing in India (2027): Plans, Rates',
+    description:
+      'Gallabox pricing read 3 Dec 2026: quarterly and yearly plans, a 15% message markup, and the real bill at 100 to 1,500 Shopify orders.',
+    summary: [
+      'Gallabox bills quarterly or yearly only: Basic is ₹2,999 a month billed quarterly, or ₹2,399 billed yearly.',
+      'Every WhatsApp message costs about 15% more than Meta’s rate: ₹0.9926 for marketing against ₹0.8631.',
+      'Basic has a hard cap of 3 users; Essential adds users at ₹1,200 a month each.',
+      'At 500 Shopify orders a month, Gallabox Basic comes to about ₹13,388, against ₹12,422 on TopEdge AI Growth before GST.',
+    ],
+    slug: 'gallabox-pricing-india',
+    date: '2026-12-03',
+    readTime: '8 min',
+    category: 'Comparisons',
+    author: 'Moksh Patel',
+    image: '/blog/gallabox-pricing-india.jpg',
+    imageWebp: '/blog/gallabox-pricing-india.webp',
+    imageAlt:
+      'Gallabox pricing in India cover: Basic ₹2,999 a month billed quarterly, and ₹0.9926 marketing rate, 15% over Meta',
+    keywords: [
+      'gallabox pricing',
+      'gallabox pricing india',
+      'gallabox plans',
+      'gallabox price',
+      'is gallabox free',
+      'gallabox per message cost',
+    ],
+    faqHeading: 'Frequently asked questions about Gallabox pricing',
+    faqs: GALLABOX_PRICING_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>Gallabox has no monthly billing.</p>
+<p><strong>Basic</strong> costs <strong>₹2,999 a month billed quarterly</strong>, or ₹2,399 a month billed yearly. Essential is ₹6,999 or ₹5,599, and Advanced ₹16,999 or ₹13,599.</p>
+<p>WhatsApp messages cost about <strong>15% more than Meta’s rate</strong>: ₹0.9926 for marketing in India.</p>
+<p>At 500 Shopify orders a month, Basic comes to about <strong>₹13,388</strong>. Read on <strong>3 December 2026</strong>.</p>
+</details>
+
+<p>Prices come from <a href="https://gallabox.com/pricing" target="_blank" rel="noopener noreferrer">Gallabox’s pricing page</a> on both billing views, its <a href="https://docs.gallabox.com/pricing-and-billing/whatsapp-pricing/rate-card" target="_blank" rel="noopener noreferrer">WhatsApp rate card</a> and its <a href="https://apps.shopify.com/gallabox" target="_blank" rel="noopener noreferrer">Shopify App Store listing</a>, read on 3 December 2026. <a href="/about">TopEdge AI</a> sells a competing WhatsApp suite, so we say plainly where Gallabox is the better pick. More tools are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
+
+<h2>How Much Does Gallabox Cost in India?</h2>
+<p>Gallabox costs ₹2,399 to ₹16,999 a month for its three self-serve plans, plus WhatsApp message charges and any extra users.</p>
+<p>Unlike most WhatsApp tools in India, Gallabox has no monthly plan. You pay a quarter or a year up front, and the yearly price is 20% lower.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Gallabox plan</th><th>Billed quarterly</th><th>Billed yearly</th><th>Users included</th><th>AI credits a month</th></tr></thead>
+<tbody>
+<tr><td><strong>Basic</strong></td><td>₹2,999 a month</td><td>₹2,399 a month</td><td>3 (hard cap)</td><td>500</td></tr>
+<tr><td><strong>Essential</strong></td><td>₹6,999 a month</td><td>₹5,599 a month</td><td>6, then ₹1,200 each</td><td>2,000</td></tr>
+<tr><td><strong>Advanced</strong></td><td>₹16,999 a month</td><td>₹13,599 a month</td><td>10, then ₹1,500 each</td><td>8,000</td></tr>
+<tr><td><strong>Enterprise</strong></td><td>On request</td><td>On request</td><td>Custom, for 50+ users</td><td>Custom pool</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Read on gallabox.com/pricing on 3 December 2026. The page does not say whether these prices include GST. AI credit top-ups cost ₹1,000 for 5,000.</p>
+<p>Each plan includes one WhatsApp number, one Instagram handle and one web widget. Essential and Advanced can add channels at ₹1,200 a month each.</p>
+
+<h2>What Each Gallabox Plan Includes</h2>
+<ul>
+<li><strong>Basic:</strong> shared inbox, chatbot flows (5 active), catalog and payments, web AI agents, 10,000 broadcast contacts a month and 20+ integrations, Shopify among them.</li>
+<li><strong>Essential:</strong> AI agents on WhatsApp and Instagram, drip campaigns, click-to-WhatsApp ad attribution, CRM integrations and 500,000 broadcast contacts a month.</li>
+<li><strong>Advanced:</strong> AI voice on WhatsApp and phone, lead pipeline, appointment booking, custom roles and 1,000,000 broadcast contacts a month.</li>
+</ul>
+<p>Basic’s 3-user cap is hard. A fourth person means moving to Essential at ₹6,999 a month billed quarterly.</p>
+
+<h2>Gallabox WhatsApp Message Rates vs Meta’s India Rates</h2>
+<p>Gallabox bills WhatsApp messages from its own rate card. Its pricing FAQ says Meta’s fees are “reflected on your invoice with our markup”.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Message to an Indian number</th><th>Meta’s rate</th><th>Gallabox rate</th><th>Difference</th></tr></thead>
+<tbody>
+<tr><td>Marketing</td><td>₹0.8631</td><td>₹0.9926</td><td>+15.0%</td></tr>
+<tr><td>Utility</td><td>₹0.1150</td><td>₹0.1323</td><td>+15.0%</td></tr>
+<tr><td>Authentication</td><td>₹0.1150</td><td>₹0.1323</td><td>+15.0%</td></tr>
+<tr><td>Service, after 1,000 free a month</td><td>₹0.1150</td><td>₹0.1323</td><td>+15.0%</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Gallabox INR rate card, rates effective 1 October 2026, read 3 December 2026. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>.</p>
+<div class="mkt-blog-callout"><p><strong>TopEdge AI insight:</strong> a flat 15% markup sounds small, but it scales with every send. At 1,500 orders a month on our message mix, it adds about ₹4,101 to the bill, more than Gallabox Basic itself costs.</p></div>
+
+<h2>Gallabox Real Monthly Bill at 100, 500 and 1,500 Shopify Orders</h2>
+<p><strong>Assumptions, so you can redo this with your numbers.</strong> Per order: 20 marketing messages, 3 utility messages and 6 customer-service replies, with the first 1,000 replies a month free. This is our estimate, not a benchmark, and it matches our <a href="/blog/interakt-pricing-india">Interakt pricing</a> and <a href="/blog/wati-pricing-india">WATI pricing</a> tables.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Orders a month</th><th>Gallabox Basic, quarterly</th><th>Gallabox Basic, yearly</th><th>Gallabox Essential, quarterly</th><th>TopEdge AI on topedgeai.com</th></tr></thead>
+<tbody>
+<tr><td><strong>100</strong></td><td>₹5,024</td><td>₹4,424</td><td>₹9,024</td><td>₹3,455 (Launch)</td></tr>
+<tr><td><strong>500</strong></td><td>₹13,388</td><td>₹12,788</td><td>₹17,388</td><td>₹12,422 (Growth)</td></tr>
+<tr><td><strong>1,500</strong></td><td>₹34,431</td><td>₹33,831</td><td>₹38,431</td><td>₹32,838 (Scale)</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Plan price plus messages. Gallabox’s message line is ₹2,024.89, ₹10,389.05 and ₹31,431.75 at its rates; TopEdge AI passes Meta’s rate through, so its line is ₹1,760.70, ₹9,033.50 and ₹27,330.50. TopEdge AI plans are shown before GST (₹1,694, ₹3,389, ₹5,508). Gallabox prices are as printed, and its page does not state GST.</p>
+<p>What the table says:</p>
+<ul>
+<li><strong>At 500 orders, Gallabox Basic billed quarterly costs about ₹966 a month more than TopEdge AI Growth.</strong> The 15% message markup adds ₹1,356, and Basic’s plan is ₹390 cheaper than Growth before GST.</li>
+<li><strong>Yearly Gallabox narrows the gap to about ₹366 at 500 orders</strong>, but you pay twelve months up front.</li>
+<li><strong>At 100 orders, the gap is widest in percentage terms.</strong> Gallabox Basic is about ₹5,024 against ₹3,455.</li>
+<li><strong>A fourth team member changes everything.</strong> It forces Essential, which adds ₹4,000 a month billed quarterly.</li>
+</ul>
+
+<h2>Gallabox on Shopify: What the Integration and App Listing Show</h2>
+<p>Gallabox’s <a href="https://gallabox.com/whatsapp-integrations/shopify" target="_blank" rel="noopener noreferrer">Shopify integration page</a> names abandoned cart reminders, catalog sync, order updates including COD, and a section headed “Convert COD orders to prepaid”.</p>
+<p>Its Shopify App Store listing, “Gallabox WhatsApp Automation”, is rated 4.2 from 5 reviews. It shows an add-on at ₹462.89 a month and yearly plans named Growth, Scale and Pro at ₹98,872.41, ₹2,18,852.41 and ₹4,18,819.09 a year, as Shopify’s estimates at 1 INR = 0.0108 USD.</p>
+<p>Those listing plan names do not match the Basic, Essential and Advanced plans on gallabox.com. Ask Gallabox which price list applies before you install.</p>
+
+<h2>Where Gallabox Is the Better Choice</h2>
+<ul>
+<li><strong>Your WhatsApp is a sales channel for leads, not orders.</strong> Lead pipeline, appointment booking and CRM sync are built for sales teams.</li>
+<li><strong>You need AI voice on WhatsApp and phone.</strong> Advanced includes it. TopEdge AI does not offer voice calling.</li>
+<li><strong>You want Instagram and a web widget on one plan.</strong> Every Gallabox plan includes one of each.</li>
+<li><strong>You run many CRM tools.</strong> Essential connects Zoho, LeadSquared, HubSpot, WebEngage, CleverTap and MoEngage.</li>
+</ul>
+<p>It is a weaker fit for a small COD-heavy Shopify store: no monthly plan, a 3-user cap on Basic and a 15% markup on every order update.</p>
+
+<h2>Gallabox vs TopEdge AI: Pricing Line by Line</h2>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Line</th><th>TopEdge AI</th><th>Gallabox</th></tr></thead>
+<tbody>
+<tr><td>Entry price</td><td>Launch ₹1,999 a month incl. GST, or $19 on the App Store</td><td>Basic ₹2,999 a month billed quarterly</td></tr>
+<tr><td>Monthly billing</td><td>Yes</td><td>No, quarterly or yearly</td></tr>
+<tr><td>Plan sized by</td><td>Shopify orders: 100, 800 or 1,500 a month</td><td>Users and AI credits</td></tr>
+<tr><td>Message rates</td><td>Meta’s rate, 0% markup</td><td>About 15% above Meta</td></tr>
+<tr><td>COD confirmation</td><td>Every plan</td><td>Order updates for all orders, including COD, on its Shopify page</td></tr>
+<tr><td>Free trial</td><td>14 days, 20 orders, 200 sends</td><td>7 days, 500 AI credits and ₹200 of conversation credits</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How to Choose Between Gallabox and Another WhatsApp Tool</h2>
+<ol>
+<li><strong>Count your team.</strong> More than 3 people in the inbox rules out Gallabox Basic.</li>
+<li><strong>Decide on cash flow.</strong> Gallabox needs a quarter or a year up front.</li>
+<li><strong>Price your message volume.</strong> The 15% markup matters more than the plan once you pass a few hundred orders.</li>
+<li><strong>Check the Shopify door.</strong> The App Store listing shows different plans from the website.</li>
+<li><strong>Match the job.</strong> Lead sales and voice point to Gallabox; COD orders point to a Shopify-first tool.</li>
+</ol>
+<p>Compare the same message mix on <a href="/blog/aisensy-pricing-india">AiSensy pricing in India</a>, see what Meta charges in <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>, or read the <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative guide</a>, which also covers Gallabox. TopEdge AI plans are on our <a href="/pricing">pricing page</a>.</p>
+
+${faqHtml(GALLABOX_PRICING_FAQS, 'Frequently asked questions about Gallabox pricing')}
+
+<p class="mkt-blog-footnote">Sources, read 3 December 2026: <a href="https://gallabox.com/pricing" target="_blank" rel="noopener noreferrer">Gallabox pricing page</a> (quarterly and yearly views and FAQ), <a href="https://docs.gallabox.com/pricing-and-billing/whatsapp-pricing/rate-card" target="_blank" rel="noopener noreferrer">Gallabox WhatsApp rate card</a> (INR tab), <a href="https://gallabox.com/whatsapp-integrations/shopify" target="_blank" rel="noopener noreferrer">Gallabox Shopify integration page</a>, <a href="https://apps.shopify.com/gallabox" target="_blank" rel="noopener noreferrer">Gallabox on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. TopEdge AI prices from our <a href="/pricing">pricing page</a>.</p>
 `,
   },
 ];

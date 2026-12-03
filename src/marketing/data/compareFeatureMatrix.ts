@@ -749,14 +749,14 @@ export const GETGABS_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
     competitor:
-      'Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month on getgabs.com (26 Nov 2026); its Shopify App Store listing was unavailable that day',
+      'Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month on getgabs.com; its Shopify App Store listing is free to install with Plus about ₹1,018 and Pro about ₹5,462 a month (both read 3 Dec 2026)',
   },
   {
     id: 'template-markup',
     label: 'Meta markup',
     description: 'Platform fee above Meta conversation rates.',
     topedge: '0% markup; Meta pass-through',
-    competitor: '0% Meta markup on every plan, with Meta’s ₹0.8631 / ₹0.115 India rates listed on getgabs.com (26 Nov 2026); subscription billed separately',
+    competitor: '0% Meta markup on every plan, with Meta’s ₹0.8631 / ₹0.115 India rates listed on getgabs.com (3 Dec 2026); subscription billed separately',
   },
   {
     id: 'ai-llm',
@@ -812,7 +812,7 @@ export const GETGABS_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     label: 'Entry pricing',
     description: 'Cost to start.',
     topedge: 'Launch ₹1,999/mo (published INR)',
-    competitor: 'From ₹699/mo on getgabs.com (26 Nov 2026); not on the Shopify App Store that day',
+    competitor: 'From ₹699/mo on getgabs.com, or Plus about ₹1,018/mo through its Shopify App Store listing (3 Dec 2026)',
   },
 ];
 

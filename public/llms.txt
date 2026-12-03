@@ -125,7 +125,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 - [TopEdge AI vs Interakt](https://topedgeai.com/compare/interakt): TopEdge AI vs Interakt for Shopify India, read 24 Nov 2026: INR plans with COD confirmation and 0% Meta markup vs Interakt’s USD app plans and markups.
 - [TopEdge AI vs Bitespeed](https://topedgeai.com/compare/bitespeed): TopEdge AI vs Bitespeed for Shopify India, read 25 Nov 2026: plans from ₹1,999/mo incl. GST and 0% Meta markup vs no published Bitespeed prices.
 - [TopEdge AI vs Zoko](https://topedgeai.com/compare/zoko): TopEdge AI vs Zoko for Shopify India, read 25 Nov 2026: ₹1,999/mo incl. GST, sized by orders, vs Zoko’s $49.99+ USD plans and $0.015 per conversation.
-- [TopEdge AI vs Getgabs](https://topedgeai.com/compare/getgabs): TopEdge AI vs Getgabs for Shopify India, read 26 Nov 2026: COD confirmation on every plan from ₹1,999 vs Getgabs’s ₹699 broadcast-first plans.
+- [TopEdge AI vs Getgabs](https://topedgeai.com/compare/getgabs): TopEdge AI vs Getgabs for Shopify India, read 3 Dec 2026: COD confirmation on every plan from ₹1,999 vs Getgabs’s ₹699 broadcast plans.
 - [TopEdge AI vs Kanal](https://topedgeai.com/compare/kanal): TopEdge AI vs Kanal for Shopify India, read 26 Nov 2026: INR plans from ₹1,999 with COD to prepaid vs Kanal’s €89 and €149 plans built for Europe.
 - [TopEdge AI vs Dondy](https://topedgeai.com/compare/dondy): TopEdge AI vs Dondy for Shopify India, read 25 Nov 2026: Meta’s ₹0.8631 rate at 0% markup vs Dondy’s $0.01888 India rate and $79.99 automation.
 - [TopEdge AI vs Updatrr](https://topedgeai.com/compare/updatrr): TopEdge AI vs Updatrr for Shopify India, read 26 Nov 2026: ₹1,999 INR plans and a 14-day trial vs Updatrr’s $29.99 USD plans, with AI on $99.99.
@@ -133,6 +133,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Playbooks
 
+- [Gallabox Pricing in India (2027): Plans, Rates](https://topedgeai.com/blog/gallabox-pricing-india): Gallabox pricing read 3 Dec 2026: quarterly and yearly plans, a 15% message markup, and the real bill at 100 to 1,500 Shopify orders.
 - [Facebook Ads Cost in India by Category (2027): CPM and ROAS](https://topedgeai.com/blog/facebook-ads-cost-india-by-category): Facebook ads cost in India by category, read 2 Dec 2026: published CPM, CPC, ROAS and CAC ranges for fashion, beauty, food and more, plus COD-adjusted CAC.
 - [GoKwik Pricing (2027): Checkout, Engage, Plans](https://topedgeai.com/blog/gokwik-pricing-india): GoKwik pricing, read 2 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.
 - [Shopify Development Companies in India (2027)](https://topedgeai.com/blog/best-shopify-development-companies-india): A shortlist of 10 Shopify development companies in India, checked on Shopify’s Partner Directory on 22 Nov 2026, with tier, city, team size and costs.
@@ -141,7 +142,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 - [Add a WhatsApp Chat Button to Shopify (3 Ways)](https://topedgeai.com/blog/add-whatsapp-chat-button-shopify): Add a WhatsApp chat button to your Shopify store three ways: a free wa.me link, a theme code snippet or an app widget. Steps, code and a comparison.
 - [AiSensy Pricing India (2027): Plans and Rates](https://topedgeai.com/blog/aisensy-pricing-india): AiSensy pricing, read 1 Dec 2026: plans from ₹1,500 a month plus GST, ₹1.09 per marketing message, and a worked bill for a Shopify store.
 - [Wati Pricing in India (2026): Plans and Seats](https://topedgeai.com/blog/wati-pricing-india): Wati pricing read 10 Nov 2026: Growth, Pro and Business in rupees, extra-user costs, message rates above Meta and the bill at 100, 500 and 1,500 orders.
-- [Interakt Pricing in India (2026): Monthly Cost](https://topedgeai.com/blog/interakt-pricing-india): Interakt pricing read 9 Nov 2026: web plans, the separate Shopify app plans, message rates above Meta, and the real bill at 100, 500 and 1,500 orders.
+- [Interakt Pricing in India (2027): Monthly Cost](https://topedgeai.com/blog/interakt-pricing-india): Interakt pricing read 3 Dec 2026: web plans, the separate Shopify plans, message rates above Meta, and the bill at 100, 500 and 1,500 orders.
 - [Top 10 Best Shopify Upsell Apps for 2027](https://topedgeai.com/blog/best-shopify-upsell-apps): The 10 best Shopify upsell apps for 2027, ranked by where the offer appears, with App Store ratings, launch dates and rupee prices read 3 November 2026.
 - [Top 10 Shopify SEO Experts & Resources for 2027](https://topedgeai.com/blog/shopify-seo-experts): The 10 Shopify SEO experts and resources worth your time, plus five Shopify-specific questions that tell you in a minute whether a consultant is real.
 - [Ecommerce Funnel Drop-Off Benchmarks (2026) & Identity Guide](https://topedgeai.com/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution): Ecommerce funnel benchmarks from 436 Shopify stores: add to cart, checkout and conversion by industry, and how visitor identity resolution works.
@@ -163,7 +164,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 - [Best WhatsApp Apps for Shopify in 2026](https://topedgeai.com/blog/best-whatsapp-apps-for-shopify): The best WhatsApp app for Shopify by job, prices read 24 Nov 2026: TopEdge AI, Meta’s free app, Zoko, Interakt, DelightChat, Dondy, WATI and more.
 - [Best Dondy Alternative for Shopify India (2026)](https://topedgeai.com/blog/dondy-alternative-shopify-india): A Dondy alternative for Shopify India: Dondy’s rate table sits 60% above Meta’s marketing rate. When that math matters, and when Dondy still fits.
 - [Shopify WhatsApp Automation: India Guide (2027)](https://topedgeai.com/blog/whatsapp-automation-for-shopify): Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Messaging’s new WhatsApp does not cover.
-- [Best Zoko Alternative for Shopify India (2026)](https://topedgeai.com/blog/zoko-alternative-shopify-india): Zoko alternative for Shopify India: Zoko pricing read 12 Nov 2026, the bill at 5,000 conversations in rupees, who should switch and who should stay.
+- [Best Zoko Alternative for Shopify India (2027)](https://topedgeai.com/blog/zoko-alternative-shopify-india): Best Zoko alternative for Shopify India (2027): Zoko’s USD plans read 3 Dec 2026, its rupee bill at three volumes, and 7 tools compared.
 - [Best Getgabs Alternative for Shopify India 2026](https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp): A Getgabs alternative for Shopify India: Getgabs wins on entry price, so this is about when teams outgrow free-to-install WhatsApp apps, not a price fight.
 - [Kanal Alternative for Shopify India: INR vs EUR](https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify): Kanal is strong for global WhatsApp + Klaviyo stacks. When India COD and INR pricing matter more than an EUR floor, here is how to evaluate alternatives.
 - [How to Choose a WhatsApp App on Shopify](https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store): Pre-install checklist: Meta markup, COD depth, conversation metering vs flat pricing, free-to-install vs gated features, and reviews that matter.
@@ -180,7 +181,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Canonical URL directory
 
-All 173 indexable URLs on this domain, no trailing slash except the root.
+All 174 indexable URLs on this domain, no trailing slash except the root.
 
 - https://topedgeai.com/
 - https://topedgeai.com/pricing
@@ -297,6 +298,7 @@ All 173 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/blog/wati-pricing-india
 - https://topedgeai.com/blog/aisensy-pricing-india
 - https://topedgeai.com/blog/gokwik-pricing-india
+- https://topedgeai.com/blog/gallabox-pricing-india
 - https://topedgeai.com/blog/facebook-ads-cost-india-by-category
 - https://topedgeai.com/blog/bitespeed-alternative-shopify-india
 - https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix

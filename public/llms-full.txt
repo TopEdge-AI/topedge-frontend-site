@@ -647,12 +647,12 @@ Sourcing: Read off zoko.io/pricing and apps.shopify.com/whatsapp-button-chat on 
 
 https://topedgeai.com/compare/getgabs
 
-TopEdge AI vs Getgabs for Shopify India, read 26 Nov 2026: COD confirmation on every plan from ₹1,999 vs Getgabs’s ₹699 broadcast-first plans.
+TopEdge AI vs Getgabs for Shopify India, read 3 Dec 2026: COD confirmation on every plan from ₹1,999 vs Getgabs’s ₹699 broadcast plans.
 
-Sourcing: Getgabs pricing read 26 November 2026 from India: getgabs.com lists Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month (₹6,990, ₹14,990 and ₹29,990 a year), each labelled 0% Meta markup; the Shopify app is an add-on on Basic. Its Shopify App Store listing (apps.shopify.com/getgabs-whatsapp-chatbot-api) read “not currently available on the Shopify App Store” that day, so confirm how it connects before purchase.
+Sourcing: Getgabs pricing read 3 December 2026 from India: getgabs.com lists Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month (₹6,990, ₹14,990 and ₹29,990 a year), each labelled 0% Meta markup; the Shopify app is an add-on on Basic. Its Shopify App Store listing, now “Getgabs: WhatsApp API” (rated 4.4 from 16 reviews), is free to install and sells Plus at about ₹1,018 and Pro at about ₹5,462 a month, billed by Shopify.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
-- Getgabs: Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month on getgabs.com (26 Nov 2026); its Shopify App Store listing was unavailable that day
+- Getgabs: Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month on getgabs.com; its Shopify App Store listing is free to install with Plus about ₹1,018 and Pro about ₹5,462 a month (both read 3 Dec 2026)
 
 ### TopEdge AI vs Kanal
 
@@ -699,6 +699,20 @@ Sourcing: Board compiled Sep 2026. Rows marked Read 27 Nov 2026 were re-read tha
 - Gupshup: ₹0 monthly platform fee: pay per message from a prepaid wallet, plus 18% GST. Shopify app free to install, charges billed in USD. Read 27 Nov 2026
 
 ## Playbooks
+
+### Gallabox Pricing in India (2027): Plans, Rates
+
+https://topedgeai.com/blog/gallabox-pricing-india · published 2026-12-03 · by Moksh Patel
+
+Gallabox has no monthly billing.
+
+- **How much does Gallabox cost in India?** Gallabox costs ₹2,999, ₹6,999 or ₹16,999 a month for Basic, Essential and Advanced billed quarterly, or ₹2,399, ₹5,599 and ₹13,599 billed yearly, read 3 December 2026. Enterprise is priced on request. WhatsApp message charges and extra users are billed on top of every plan.
+- **Is Gallabox free?** No. Gallabox has no free plan, read 3 December 2026. It offers a 7-day free trial with full access to Basic, 500 AI credits and conversation credits worth ₹200, with no card required. After the trial you pick a plan or the workspace pauses.
+- **Does Gallabox charge a markup on WhatsApp messages?** Yes. Gallabox’s India rate card lists ₹0.9926 per marketing message and ₹0.1323 per utility, authentication or service message, read 3 December 2026. Meta’s own India rates are ₹0.8631 and ₹0.1150, so every category is about 15% above Meta.
+- **Does Gallabox have monthly billing?** No. Gallabox bills quarterly or yearly only, read 3 December 2026. Basic is ₹2,999 a month billed quarterly or ₹2,399 a month billed yearly, which is 20% less. Quarterly plans cancel at the next cycle, and annual plans are not refunded mid-term.
+- **How many users does Gallabox include?** Basic includes 3 users as a hard cap, Essential 6 and Advanced 10, read 3 December 2026. Extra users cost ₹1,200 a month on Essential and ₹1,500 on Advanced. A fourth user on Basic means upgrading to Essential at ₹6,999 a month billed quarterly.
+- **Does Gallabox work with Shopify?** Yes. Gallabox’s Shopify page names cart reminders, catalog sync, order updates including COD and COD to prepaid. Its Shopify App Store listing, read 3 December 2026, is rated 4.2 from 5 reviews and shows plan names that differ from gallabox.com, so confirm the price before installing.
+- **Is Gallabox or TopEdge AI cheaper for a Shopify store?** At 500 orders a month on our message mix, Gallabox Basic billed quarterly is about ₹13,388 and TopEdge AI Growth about ₹12,422 before GST, read 3 December 2026. Most of the gap is Gallabox’s 15% message markup. Gallabox suits lead-sales teams that need AI voice.
 
 ### Facebook Ads Cost in India by Category (2027): CPM and ROAS
 
@@ -805,19 +819,19 @@ Wati pricing in India is ₹2,999 (Growth), ₹6,499 (Pro) and ₹18,499 (Busine
 - **Does WATI charge extra for AI credits and automation?** Only above the monthly allowance. Read on 10 November 2026, Growth includes 2,000 Wati AI credits and 1,000 automation triggers a month, Pro 5,000 credits and 2,000 triggers, and Business 20,000 credits and 5,000 triggers. Beyond that, 2,000 extra AI credits are ₹1,600 a month and 1,000 extra triggers ₹1,000 a month.
 - **Is WATI cheaper than Interakt or AiSensy for a Shopify store?** Not on our worked bill. At 500 orders a month with the same message mix, WATI Growth comes to about ₹14,325 before GST (read 10 November 2026), against about ₹13,914 on Interakt’s Shopify Growth plan (read 9 November) and ₹12,908 on AiSensy Basic (read 12 November). WATI’s plan price is not the reason; its message rates, 12% to 30% above Meta’s, are.
 
-### Interakt Pricing in India (2026): Monthly Cost
+### Interakt Pricing in India (2027): Monthly Cost
 
-https://topedgeai.com/blog/interakt-pricing-india · published 2026-11-09 · updated 2026-11-15 · by Moksh Patel
+https://topedgeai.com/blog/interakt-pricing-india · published 2026-11-09 · updated 2026-12-03 · by Moksh Patel
 
-Interakt pricing in India: web plans cost ₹999 to ₹3,799 a month plus taxes (read 9 November 2026), but Shopify stores need separate Shopify plans at ₹1,973.48 to ₹9,303.55 a month. Messages cost 10% to 39% above Meta’s rate, so a 500-order store running cart recovery pays about ₹13,914 a month before GST, against ₹12,699 on TopEdge AI Growth.
+Interakt’s web plans cost ₹999 to ₹3,799 a month plus taxes.
 
-- **Is Interakt free?** No. Interakt offers a 14-day free trial on its web plans and on every plan in its Shopify App Store listing, read 9 November 2026. The cheapest paid plan is Starter at ₹999 a month plus taxes, which is Instagram only on monthly billing, and WhatsApp messages are billed on every plan at Interakt’s own per-message rates.
-- **What is Interakt pricing per message in India?** Interakt charges ₹0.949 to ₹0.970 per marketing message and ₹0.140 to ₹0.160 per utility message to Indian numbers, depending on plan, read 9 November 2026. Starter is ₹0.970 marketing, ₹0.160 utility and ₹0.129 authentication; Growth ₹0.958, ₹0.150 and ₹0.128; Advanced ₹0.949, ₹0.140 and ₹0.127, with service messages at the authentication rate after 1,000 free a month. Meta’s own India rates are ₹0.8631 and ₹0.1150, so Interakt is about 10% to 12% above Meta on marketing and 22% to 39% above on utility; Enterprise is listed with no markup.
-- **How much does Interakt cost for a Shopify store?** About ₹13,914 a month before GST at 500 orders a month with timed cart recovery on the Shopify Growth plan, on our worked bill. Interakt’s Shopify integration is only on its Shopify App Store plans, listed on 9 November 2026 at Starter ₹1,973.48, Growth ₹3,852.99, Advanced ₹4,792.74 and Premier ₹9,303.55 a month, as Shopify’s rupee estimates. Message charges are added on top.
-- **Does Interakt add a markup to Meta’s WhatsApp rates?** Yes, on Starter, Growth and Advanced: Interakt publishes its own per-message rates for each plan, and all of them sit above Meta’s India card. On Growth, every 1,000 marketing messages cost ₹94.90 more than Meta’s rate and every 1,000 utility messages ₹35 more. Only the Enterprise plan is listed with “No Markup Charges”.
-- **What is Interakt pricing per month?** Interakt’s web plans cost ₹999 (Starter), ₹2,799 (Growth) and ₹3,799 (Advanced) a month plus taxes on monthly billing, read 9 November 2026, with Enterprise on request. A Shopify store pays Interakt’s separate Shopify App Store plans instead, from ₹1,973.48 to ₹9,303.55 a month as Shopify’s rupee estimates. WhatsApp messages are billed on top of either.
-- **Is Interakt cheaper on quarterly or yearly billing?** Yes. Read on 9 November 2026, quarterly billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000. On the Shopify app, Growth is ₹27,816.67 a year, or ₹2,318 a month, against ₹3,852.99 billed monthly.
-- **Does Interakt charge extra for AI replies?** Yes. On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced, with 100 free AI messages and then ₹0.50 per AI message, read 9 November 2026. On the Shopify app, AI agents first appear on the Premier plan at ₹9,303.55 a month.
+- **Is Interakt free?** No. Interakt offers a 14-day free trial on its web plans and on every Shopify App Store plan, read 3 December 2026. The cheapest paid plan is Starter at ₹999 a month plus taxes, which is Instagram only on monthly billing. WhatsApp messages are billed on every plan at Interakt’s own per-message rates.
+- **How much does Interakt cost per month?** Interakt’s web plans cost ₹999, ₹2,799 and ₹3,799 a month plus taxes on monthly billing, read 3 December 2026, with Enterprise on request. A Shopify store pays Interakt’s separate Shopify plans instead: ₹1,944.12, ₹3,795.66, ₹4,721.44 or ₹9,165.14 a month as Shopify’s rupee estimates. Messages are billed on top.
+- **How much does Interakt cost for a Shopify store?** About ₹13,857 a month before GST at 500 orders with timed cart recovery on Interakt’s Shopify Growth plan, on our worked bill. That is ₹3,795.66 for the plan plus ₹10,061 of messages at Interakt’s Growth rates, read 3 December 2026. Interakt Shopify Starter at the same volume is about ₹12,142.
+- **What is Interakt’s price per WhatsApp message in India?** Interakt charges ₹0.949 to ₹0.970 per marketing message and ₹0.140 to ₹0.160 per utility message to Indian numbers, depending on plan, read 3 December 2026. Meta’s own India rates are ₹0.8631 and ₹0.1150. That puts Interakt about 10% to 12% above Meta on marketing and 22% to 39% above on utility.
+- **Does Interakt add a markup to Meta’s WhatsApp rates?** Yes, on Starter, Growth and Advanced. Interakt publishes its own per-message rates for each plan, and all sit above Meta’s India card. On Growth, every 1,000 marketing messages cost ₹94.90 more than Meta’s rate and every 1,000 utility messages ₹35 more. Only Enterprise is listed with no markup charges.
+- **Is Interakt cheaper on quarterly or yearly billing?** Yes. Read on 3 December 2026, quarterly web billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000. On the Shopify app, Growth is ₹27,402.84 a year, about ₹2,284 a month, against ₹3,795.66 billed monthly.
+- **Does Interakt charge extra for AI replies?** Yes. On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced, read 3 December 2026. On the Shopify app, AI agents first appear on the Premier plan at ₹9,165.14 a month, together with a popup that collects WhatsApp numbers for cart reminders.
 
 ### Top 10 Best Shopify Upsell Apps for 2027
 
@@ -1107,18 +1121,19 @@ WhatsApp automation for Shopify sends approved WhatsApp messages when a store ev
 - **Is WhatsApp marketing on Shopify worth it?** Yes when customers already use WhatsApp, you collect opt-in properly and someone answers replies. It is weaker when opt-in is thin, templates sit unapproved, or campaigns start before order updates work.
 - **What should I automate first on Shopify WhatsApp?** Abandoned cart recovery first, then COD confirmation if you take COD orders, then order and shipping updates, with campaigns last. Cart recovery wins back sales the customer nearly made, and COD confirmation stops bad orders before you pay to ship them. Campaigns wait until your number has a record of messages customers wanted, because blocks and reports count against it.
 
-### Best Zoko Alternative for Shopify India (2026)
+### Best Zoko Alternative for Shopify India (2027)
 
-https://topedgeai.com/blog/zoko-alternative-shopify-india · published 2026-09-20 · updated 2026-11-12 · by Moksh Patel
+https://topedgeai.com/blog/zoko-alternative-shopify-india · published 2026-09-20 · updated 2026-12-03 · by Moksh Patel
 
-The best Zoko alternative depends on why you are leaving. Switch if you earn in rupees, ship up to 1,500 orders a month and want a fee that does not move with conversations or the dollar. TopEdge AI is ₹1,999 to ₹6,499 a month including GST on topedgeai.com, or $19 to $65 through the Shopify App Store. Stay if you sell from a catalog inside the chat. At 5,000 conversations, Zoko Plus costs about ₹7,501 a month before Meta fees, read 12 November 2026.
+The best Zoko alternative depends on why you are leaving Zoko.
 
-- **How much does Zoko cost in India?** Zoko bills in US dollars: Starter $49.99, Plus $79.99 and Elite $139.99 a month, read on 12 November 2026. Its Shopify App Store listing showed those as about ₹4,687, ₹7,501 and ₹13,127 that day. Starter also adds $0.015 for every conversation, and Meta’s message charges are paid to Meta on top.
-- **Is there a free Zoko alternative?** Not a fully free one that we have read. Zoko has a 7-day trial, TopEdge AI has a 14-day trial capped at 20 orders and 200 sends, and Getgabs is free to install with paid plans from about ₹1,034 a month on its listing (read 8 November 2026). Meta charges for template messages on every tool.
-- **What should a Zoko alternative include for a Shopify India brand?** At minimum: official Meta Cloud API access, Shopify order and checkout sync, multi-step cart recovery, COD confirmation with a prepaid path, a shared inbox with order context, and clear reporting on recovered revenue rather than messages sent. Anything missing from that list becomes manual work later.
-- **How do I evaluate a WhatsApp platform switch without disrupting live orders?** Keep your existing setup running while you connect the new platform to a test or development store, submit the templates you actually use, and run a real test order and a real abandoned checkout end to end. Only move live traffic once both produce the message you expect on a real phone.
-- **Will I lose my approved WhatsApp templates if I switch providers?** No. Templates belong to your WhatsApp Business Account, not to the provider, so they survive a switch as long as the new platform connects to the same WABA. This is also why connecting the wrong WABA makes a template library look empty. Check which account a platform has bound before assuming anything was lost.
-- **What is the best Zoko alternative for Shopify?** TopEdge AI, for Indian Shopify stores that want a flat INR fee sized by orders, no per-seat charge and no conversation metering. Zoko still fits brands that sell from a catalog inside the chat or ship more than 1,500 orders a month.
+- **How much does Zoko cost in India?** Zoko costs $49.99, $79.99 or $139.99 a month for Starter, Plus and Elite, billed in US dollars. On its Shopify listing on 3 December 2026 that was about ₹4,628, ₹7,405 and ₹12,960. Starter also adds $0.015 per conversation, and Meta’s message charges are paid to Meta on top.
+- **Is there a free Zoko alternative?** No fully free one for Shopify automation. AiSensy has a Free Forever plan that cannot send broadcasts, and Gupshup charges a ₹0 platform fee but bills every message from a prepaid wallet (both read 3 December 2026). TopEdge AI has a 14-day trial capped at 20 orders and 200 sends. Meta charges for template messages on every tool.
+- **What is the best Zoko alternative for Shopify?** TopEdge AI, for Indian Shopify stores that ship COD and want a rupee bill sized by orders, from ₹1,999 a month including GST. Interakt suits teams that want a rupee plan ladder, and AiSensy or Getgabs suit broadcast-first teams. Zoko still fits stores that sell from a catalog inside the chat.
+- **Does Zoko charge for COD confirmation?** No. Zoko’s 11 pre-built flows, including double-confirm COD orders and convert COD to prepaid, are free on every plan, read 3 December 2026. Editing a pre-built flow turns it into a premium flow at $5.99 a month. TopEdge AI includes COD confirmation on every plan and COD to prepaid from Growth.
+- **Is Zoko cheaper than TopEdge AI?** It depends on your conversation count, because the two tools bill different units. At 1,000 conversations Zoko Starter is about ₹6,018 a month before Meta fees, and at 5,000 Plus is about ₹7,406. TopEdge AI Launch is ₹1,999 including GST for 100 orders. Compare the number your store can predict.
+- **Will I lose my approved WhatsApp templates if I switch from Zoko?** No. Templates belong to your WhatsApp Business Account, not to Zoko, so they survive a switch as long as the new tool connects to the same account. A template library that looks empty after a switch usually means the wrong account was connected, not that anything was deleted.
+- **How do I switch from Zoko without disrupting live orders?** Keep Zoko running while you connect the new tool to a test store. Submit the templates you actually use, then run one real order and one real abandoned checkout end to end. Move live traffic only when both send the right message to a real phone, and never in the two weeks before a sale.
 
 ### Best Getgabs Alternative for Shopify India 2026
 
