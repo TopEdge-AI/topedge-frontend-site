@@ -1,0 +1,62 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-03",
+ "results": [
+  {
+   "route": "/blog",
+   "hard": [],
+   "soft": [],
+   "words": [
+    559,
+    559
+   ]
+  },
+  {
+   "route": "/blog/interakt-pricing-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2274,
+    2274
+   ]
+  },
+  {
+   "route": "/blog/wati-pricing-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2286,
+    2286
+   ]
+  },
+  {
+   "route": "/blog/aisensy-pricing-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2353,
+    2353
+   ]
+  },
+  {
+   "route": "/blog/gokwik-pricing-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2387,
+    2387
+   ]
+  },
+  {
+   "route": "/blog/gallabox-pricing-india",
+   "hard": [],
+   "soft": [
+    "ogImage: \"https://topedgeai.com/blog/gallabox-pricing-india.jpg\" → \"https://topedgeai.com/blog/gallabox-pricing-india-v2.jpg\""
+   ],
+   "words": [
+    1770,
+    1770
+   ]
+  }
+ ]
+}

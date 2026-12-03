@@ -3959,10 +3959,10 @@ ${faqHtml(GOKWIK_PRICING_FAQS, 'Frequently asked questions about GoKwik pricing'
     readTime: '8 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
-    image: '/blog/gallabox-pricing-india.jpg',
-    imageWebp: '/blog/gallabox-pricing-india.webp',
+    image: '/blog/gallabox-pricing-india-v2.jpg',
+    imageWebp: '/blog/gallabox-pricing-india-v2.webp',
     imageAlt:
-      'Gallabox pricing in India cover: Basic ₹2,999 a month billed quarterly, and ₹0.9926 marketing rate, 15% over Meta',
+      'Gallabox pricing in India: Basic plan ₹2,999 a month billed quarterly and a 15% markup over Meta, with TopEdge AI founder',
     keywords: [
       'gallabox pricing',
       'gallabox pricing india',

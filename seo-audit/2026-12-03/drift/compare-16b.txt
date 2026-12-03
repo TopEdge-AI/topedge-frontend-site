@@ -1,0 +1,6 @@
+== compare/getgabs
+{'total_rules': 17, 'triggered': 3, 'critical': 0, 'warning': 2, 'info': 1}
+== blog/zoko-alternative-shopify-india
+{'total_rules': 17, 'triggered': 5, 'critical': 0, 'warning': 3, 'info': 2}
+== blog/interakt-pricing-india
+{'total_rules': 17, 'triggered': 5, 'critical': 0, 'warning': 3, 'info': 2}
