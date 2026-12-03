@@ -1,0 +1,60 @@
+== blog/whatsapp-automation-for-shopify
+    "critical": 0,
+    "warning": 1,
+    "info": 1
+      "severity": "WARNING",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+      "severity": "INFO",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+      "severity": "CRITICAL",
+      "message": "Schema presence unchanged."
+      "severity": "CRITICAL",
+      "message": "Canonical URL unchanged."
+      "severity": "CRITICAL",
+      "message": "Canonical tag presence unchanged."
+      "severity": "CRITICAL",
+== blog/shopify-whatsapp-automation-what-to-automate-first
+    "critical": 2,
+    "warning": 3,
+    "info": 2
+      "severity": "CRITICAL",
+      "message": "Canonical URL changed from 'https://topedgeai.com/blog/shopify-whatsapp-automation-what-to-automate-first' to 'https://topedgeai.com/blog/whatsapp-automation-for-shopify'. Verify this is intentional."
+      "severity": "CRITICAL",
+      "message": "H1 changed significantly (similarity: 36%). Verify keyword targeting is preserved."
+      "severity": "WARNING",
+      "message": "Title tag text has changed. Monitor CTR in Search Console over 2 weeks."
+      "severity": "WARNING",
+      "message": "Meta description has changed. Verify it includes target keywords and CTA."
+      "severity": "WARNING",
+      "message": "Schema/JSON-LD content has been modified. Validate with /seo schema."
+      "severity": "INFO",
+== blog/whatsapp-abandoned-cart-recovery-shopify
+    "critical": 0,
+    "warning": 0,
+    "info": 1
+      "severity": "INFO",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+      "severity": "CRITICAL",
+      "message": "Schema presence unchanged."
+      "severity": "CRITICAL",
+      "message": "Canonical URL unchanged."
+      "severity": "CRITICAL",
+      "message": "Canonical tag presence unchanged."
+      "severity": "CRITICAL",
+      "message": "Robots directives unchanged regarding noindex."
+      "severity": "CRITICAL",
+== blog/shopify-automation-checklist-whatsapp-cart-recovery
+    "critical": 0,
+    "warning": 0,
+    "info": 1
+      "severity": "INFO",
+      "message": "Page content has changed (HTML body hash differs from baseline)."
+      "severity": "CRITICAL",
+      "message": "Schema presence unchanged."
+      "severity": "CRITICAL",
+      "message": "Canonical URL unchanged."
+      "severity": "CRITICAL",
+      "message": "Canonical tag presence unchanged."
+      "severity": "CRITICAL",
+      "message": "Robots directives unchanged regarding noindex."
+      "severity": "CRITICAL",
