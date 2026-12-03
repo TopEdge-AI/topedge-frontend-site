@@ -469,7 +469,7 @@ export const SEO_TOPICS: Record<string, SeoTopic> = {
       { label: 'Journey examples', href: '/whatsapp-journey-examples' },
       { label: 'Meta India rate card', href: '/pricing/meta-rates' },
       { label: 'WhatsApp API pricing in India', href: '/blog/whatsapp-business-api-pricing-india' },
-      { label: 'What to automate first', href: '/blog/shopify-whatsapp-automation-what-to-automate-first' },
+      { label: 'What to automate first', href: '/blog/whatsapp-automation-for-shopify#what-to-automate-in-the-order-that-pays' },
       { label: 'Compare the alternatives', href: '/compare/alternatives' },
       { label: 'Pricing', href: '/pricing' },
     ],

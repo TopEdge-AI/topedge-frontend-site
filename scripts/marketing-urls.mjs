@@ -98,7 +98,6 @@ export const BLOG_SLUGS = [
   'best-shopify-app-for-abandoned-cart-recovery-india',
   'whatsapp-automation-for-shopify',
   'best-whatsapp-apps-for-shopify',
-  'shopify-whatsapp-automation-what-to-automate-first',
   'ecommerce-automation-whatsapp-vs-email-india',
   'meta-whatsapp-cloud-api-shopify-templates',
   'whatsapp-shared-inbox-shopify-order-context',

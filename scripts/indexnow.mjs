@@ -86,7 +86,6 @@ const CHANGED_OCT_CONTENT = [
   '/blog/how-to-choose-whatsapp-app-shopify-app-store',
   '/blog/cod-rto-benchmark-india-2026',
   '/blog/organic-vs-paid-ecommerce-marketing-2026',
-  '/blog/shopify-whatsapp-automation-what-to-automate-first',
   '/blog/best-whatsapp-automation-tools-shopify-india',
 ];
 

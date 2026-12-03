@@ -1,0 +1,124 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-03",
+ "results": [
+  {
+   "route": "/blog",
+   "hard": [],
+   "soft": [],
+   "words": [
+    562,
+    562
+   ]
+  },
+  {
+   "route": "/whatsapp-festival-templates",
+   "hard": [],
+   "soft": [],
+   "words": [
+    3606,
+    3606
+   ]
+  },
+  {
+   "route": "/whatsapp-festival-templates/diwali",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1259,
+    1259
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-abandoned-cart-recovery-shopify",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /blog/shopify-whatsapp-automation-what-to-automate-first"
+   ],
+   "words": [
+    5745,
+    5742
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-automation-for-shopify",
+   "hard": [],
+   "soft": [
+    "h3 added (2): What not to automate first · Your first 30 days of Shopify WhatsApp automation",
+    "internal links removed (1): /blog/shopify-whatsapp-automation-what-to-automate-first"
+   ],
+   "words": [
+    4414,
+    4631
+   ]
+  },
+  {
+   "route": "/blog/shopify-automation-checklist-whatsapp-cart-recovery",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /blog/shopify-whatsapp-automation-what-to-automate-first"
+   ],
+   "words": [
+    1651,
+    1651
+   ]
+  },
+  {
+   "route": "/blog/best-whatsapp-automation-tools-shopify-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2599,
+    2599
+   ]
+  },
+  {
+   "route": "/blog/what-is-ecommerce-automation-shopify-whatsapp",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /blog/shopify-whatsapp-automation-what-to-automate-first",
+    "internal links added (1): /blog/organic-vs-paid-ecommerce-marketing-2026"
+   ],
+   "words": [
+    1490,
+    1491
+   ]
+  },
+  {
+   "route": "/blog/rto-meaning-ecommerce",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1827,
+    1827
+   ]
+  },
+  {
+   "route": "/blog/best-shipping-aggregators-logistics-tools-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    3443,
+    3443
+   ]
+  },
+  {
+   "route": "/blog/best-shopify-development-companies-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    3750,
+    3750
+   ]
+  },
+  {
+   "route": "/partners",
+   "hard": [],
+   "soft": [],
+   "words": [
+    796,
+    796
+   ]
+  }
+ ]
+}

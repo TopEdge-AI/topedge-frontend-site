@@ -88,13 +88,15 @@ export function SecHead({
   );
 }
 
-/* ——— Logo strip ——— */
+/* ——— Logo strip ———
+ * w/h are each PNG's intrinsic size (L9, 3 Dec 2026); partners.css sets
+ * height 30px and width auto, so they only reserve the aspect ratio. */
 const LOGOS = [
-  { name: 'Delitech Smart Home', src: '/trust/delitech-white.png' },
-  { name: 'Apex Light', src: '/trust/apex-white.png' },
-  { name: 'ajeeb', src: '/trust/ajeeb-black.png' },
-  { name: 'Ecom', src: '/trust/ecom-black.png' },
-  { name: 'Oleez Online', src: '/trust/oleez-black.png' },
+  { name: 'Delitech Smart Home', src: '/trust/delitech-white.png', w: 530, h: 131 },
+  { name: 'Apex Light', src: '/trust/apex-white.png', w: 444, h: 184 },
+  { name: 'ajeeb', src: '/trust/ajeeb-black.png', w: 177, h: 96 },
+  { name: 'Ecom', src: '/trust/ecom-black.png', w: 100, h: 96 },
+  { name: 'Oleez Online', src: '/trust/oleez-black.png', w: 291, h: 96 },
 ];
 
 export function PartnerLogos() {
@@ -104,7 +106,7 @@ export function PartnerLogos() {
       <ul className="pk-logos__list">
         {LOGOS.map((l) => (
           <li key={l.name}>
-            <img src={l.src} alt={l.name} loading="lazy" decoding="async" />
+            <img src={l.src} alt={l.name} width={l.w} height={l.h} loading="lazy" decoding="async" />
           </li>
         ))}
       </ul>

@@ -1049,7 +1049,7 @@ ${faqHtml(SEO_EXPERTS_FAQS)}
     image: '/blog/best-shopify-development-companies-india-cover.jpg',
     imageWebp: '/blog/best-shopify-development-companies-india-cover.webp',
     imageAlt:
-      'Shopify development companies in India: a founder beside a Shopify store build, a Partner Directory verified badge and 10 agencies audited',
+      'Shopify development companies in India: a founder, a store build, a Partner Directory verified badge and 10 agencies audited',
     keywords: [
       'shopify development company india',
       'shopify development companies in india',

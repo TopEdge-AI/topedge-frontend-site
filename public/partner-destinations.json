@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T10:37:46.109Z",
+  "generatedAt": "2026-12-03T05:29:04.450Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -146,11 +146,6 @@
     {
       "path": "/blog/best-whatsapp-apps-for-shopify",
       "label": "Best WhatsApp Apps for Shopify in 2026",
-      "group": "blog"
-    },
-    {
-      "path": "/blog/shopify-whatsapp-automation-what-to-automate-first",
-      "label": "What to Automate First on Shopify WhatsApp",
       "group": "blog"
     },
     {

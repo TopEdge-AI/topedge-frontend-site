@@ -364,7 +364,7 @@ export const blogPosts: BlogPost[] = [
 <p>If analysis shows abandonments cluster around surprise shipping fees or payment failures, fix checkout first. Recovery messages cannot permanently patch a broken checkout, and paying ₹0.8631 a message to work around a problem you could fix once, for free, is a bad trade repeated daily.</p>
 <p><strong>Spend twenty minutes in the data before you spend anything on software.</strong> Shopify’s abandoned checkouts list in your admin shows every incomplete checkout with its email status and contents. Read the last hundred. If a meaningful share carry a payment error, no sequence will fix your month, because those customers tried to pay and your gateway refused them. If they cluster on a single high-shipping pincode band or a particular SKU, the problem has an address and a fix.</p>
 <p>Baymard’s review of 50 published studies puts documented cart abandonment at <strong>70.22%</strong> on average, and a large share of the stated reasons are structural: unexpected cost at checkout, forced account creation, a slow or distrusted payment step. Those are checkout problems wearing an abandonment costume. Recovery earns its keep on the remainder, the shoppers who genuinely hesitated and can be talked round.</p>
-<p>If you are sequencing what to automate after cart recovery, use <a href="/blog/shopify-whatsapp-automation-what-to-automate-first">Shopify WhatsApp: what to automate first</a> and the <a href="/blog/shopify-automation-checklist-whatsapp-cart-recovery">Shopify WhatsApp automation checklist</a>.</p>
+<p>If you are sequencing what to automate after cart recovery, use <a href="/blog/whatsapp-automation-for-shopify#what-to-automate-in-the-order-that-pays">what to automate first on Shopify WhatsApp</a> and the <a href="/blog/shopify-automation-checklist-whatsapp-cart-recovery">Shopify WhatsApp automation checklist</a>.</p>
 
 
 <h2>How to measure WhatsApp abandoned cart recovery</h2>
@@ -482,111 +482,9 @@ export const blogPosts: BlogPost[] = [
 
 
 <p>Shopify abandoned cart recovery is not a single email template. Detect the right abandonment event, message on channels customers actually use, respect WhatsApp consent and template rules, suppress completed purchases, and answer replies like a store, not a broadcast tool.</p>
-<p>Put a WhatsApp recovery journey live from <a href="/features/journeys">Journeys</a>, size it with the <a href="/tools/cart-recovery-calculator">cart recovery calculator</a>, compare tools in <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery India</a>, review <a href="/pricing">pricing</a>, or <a href="/signup">start free</a>. Related: <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a> (pillar), <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/shopify-whatsapp-automation-what-to-automate-first">what to automate first</a>, <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation</a>, <a href="/blog/whatsapp-shared-inbox-shopify-order-context">shared inbox with Shopify orders</a>.</p>
+<p>Put a WhatsApp recovery journey live from <a href="/features/journeys">Journeys</a>, size it with the <a href="/tools/cart-recovery-calculator">cart recovery calculator</a>, compare tools in <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery India</a>, review <a href="/pricing">pricing</a>, or <a href="/signup">start free</a>. Related: <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a> (pillar), <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation</a>, <a href="/blog/whatsapp-shared-inbox-shopify-order-context">shared inbox with Shopify orders</a>.</p>
 <p>Before you send a single reminder, set up consent properly: <a href="/blog/whatsapp-opt-in-shopify-india">WhatsApp opt-in for Shopify India</a>.</p>
 <p class="mkt-blog-footnote">Baymard average cart abandonment rate (70.22%) from <a href="https://baymard.com/blog/cart-abandonment-rate" target="_blank" rel="noopener noreferrer">baymard.com/lists/cart-abandonment-rate</a> (updated Sep 22, 2025). Shopify abandoned-checkout timing and suppression rules from <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify Help Center</a>. WhatsApp opt-in, templates, and marketing category examples from Meta WhatsApp Business Platform docs; template quality ratings and messaging limits re-read 22 November 2026. Shopify Messaging WhatsApp scope and price from Shopify’s Changelog and Help Center, read 20 November 2026. Re-check Meta and Shopify docs before production launches. Policies and defaults change.</p>
-`,
-  },
-  {
-    id: 2,
-    title: 'What to Automate First on Shopify WhatsApp',
-    description:
-      'What to automate first on Shopify WhatsApp: abandoned cart, then COD confirmation, order updates and campaigns, in a 14-day rollout for Indian D2C stores.',
-    summary: [
-      'What to automate first on Shopify WhatsApp: abandoned cart recovery, then COD confirmation, then order updates, then campaigns. Each step funds the next. A cart sequence plus COD confirmation, gated on approved Meta templates, is a realistic goal for the first 14 days, and it is the order TopEdge AI recommends for Indian D2C stores.',
-      'Connect Shopify before you write a single template, because the template needs order variables that only the connection supplies.',
-      'Do not start with campaigns. A marketing blast to an audience you have not warmed is the fastest route to a poor quality rating.',
-    ],
-    slug: 'shopify-whatsapp-automation-what-to-automate-first',
-    date: '2026-09-02',
-    updated: '2026-10-21',
-    readTime: '11 min',
-    category: 'Ecommerce automation',
-    author: 'Moksh Patel',
-    image: '/blog/shopify-whatsapp-automation-what-to-automate-first.jpg',
-    imageWebp: '/blog/shopify-whatsapp-automation-what-to-automate-first.webp',
-    imageAlt:
-      'What to automate first on Shopify WhatsApp: cart recovery, order updates, shipping updates and post-purchase nurture, rolled out in stages',
-    keywords: [
-      'Shopify WhatsApp automation',
-      'WhatsApp automation',
-      'ecommerce automation India',
-      'WhatsApp for Shopify',
-      'what to automate first Shopify',
-    ],
-    faqs: [
-      {
-        question: 'What should I automate first on Shopify WhatsApp?',
-        answer:
-          'Start with abandoned cart recovery, then COD confirmation, then order/shipping updates. Campaigns and heavy AI come after transactional paths are stable and Meta templates are APPROVED.',
-      },
-      {
-        question: 'Why not start with marketing campaigns?',
-        answer:
-          'Marketing templates need clean opt-in and a quality rating you have already earned. Cart and COD journeys prove Shopify sync, template gating, and inbox handoff before you scale broadcasts.',
-      },
-      {
-        question: 'What do I need before publishing the first journey?',
-        answer:
-          'Shopify OAuth with carts/orders/catalog, WhatsApp Cloud API connected, and APPROVED utility templates for cart, COD, and shipping. Draft or PENDING templates should never send to customers.',
-      },
-      {
-        question: 'How long until WhatsApp automation shows revenue?',
-        answer:
-          'Plan on about 14 days. Connecting Shopify and Meta takes a day and Meta template review is the usual wait, so a gated cart sequence plus COD confirmation is a realistic first goal once templates clear.',
-      },
-    ],
-    content: `
-<p><strong>Shopify WhatsApp automation</strong> is not “send more broadcasts.” It is wiring store events (carts, orders, COD flags, fulfillments) to Meta-approved WhatsApp messages and a shared inbox your team can trust. Brands that automate in the wrong order burn template quality and support capacity before revenue shows up. For the full operating-system view, read <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>.</p>
-
-<h2>Automate in this order (and why)</h2>
-<ol>
-<li><strong>Abandoned cart recovery</strong>: Fastest path to attributable ₹ for most catalogs. See the <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">cart recovery playbook</a>.</li>
-<li><strong>COD confirmation</strong>: Protects margin before you scale Meta ads. Phantom COD orders destroy contribution margin faster than weak creative.</li>
-<li><strong>Order and shipping updates</strong>: Kills WISMO tickets so agents handle exceptions, not “where is my order?”</li>
-<li><strong>Post-purchase nurture / replenishment</strong>: Only after transactional paths are stable.</li>
-<li><strong>Campaigns and drops</strong>: Last. Marketing templates need clean audiences, opt-in hygiene, and a quality rating you have already earned.</li>
-</ol>
-
-<h2>Connect Shopify before you write a single template</h2>
-<p>Copy without live data becomes another generic chatbot. OAuth sync should expose carts, orders, payment method, and catalog truth so every automation stays accurate. Start from the <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a> overview, then map events into <a href="/features/journeys">Journeys</a> and branching in <a href="/features/flow-builder">Flow Builder</a>.</p>
-<ul>
-<li>Phone numbers normalized for Cloud API</li>
-<li>SKU and price pulled at send time, not hard-coded in templates</li>
-<li>COD vs prepaid as journey conditions, not one tone for everyone</li>
-</ul>
-
-<h2>Template and inbox foundations (week zero)</h2>
-<p>Before you celebrate automation volume, finish two boring jobs:</p>
-<ol>
-<li>Submit and wait for APPROVED utility templates for cart, COD, and shipping. Manage them in <a href="/features/meta-manager">Meta Manager</a>.</li>
-<li>Put the team on a shared inbox with order context via <a href="/features">Live Chat</a>. Automation that cannot escalate cleanly will create angry buyers.</li>
-</ol>
-<blockquote><p>If humans cannot see the order next to the thread, your “automation stack” is still a screenshot workflow.</p></blockquote>
-<p>Both jobs are unglamorous and both are gating, in the literal sense that the work after them cannot start. A journey built on a PENDING template does not send; it queues, silently, and you find out on launch day when the recovery numbers are zero.</p>
-<p><strong>Template review is dead time you can spend.</strong> Approval ranges from minutes to a couple of days with no way to hurry it, so submit on hour one and use the wait to draft journeys, write inbox macros and agree who answers replies. Teams that treat review as a blocker lose a week; teams that treat it as a background process lose nothing.</p>
-<p><strong>The inbox requirement is specifically order context, not a chat window.</strong> Any tool can show you a message. The question is whether the agent can see the order, its status and its line items beside the thread. Without that, every reply means opening Shopify admin in another tab, which is precisely the manual work you are paying to remove, now with an extra subscription attached.</p>
-
-<h2>What not to automate first</h2>
-<ul>
-<li>Heavy discount blasts to cold lists</li>
-<li>AI that invents prices or stock</li>
-<li>Complex multi-branch flows before a simple 3-step cart sequence works</li>
-<li>Instagram campaigns before WhatsApp transactional paths are stable</li>
-</ul>
-<p>These share one failure mode: they all spend the asset you have not finished building, which is the standing of your WhatsApp number with both Meta and your customers.</p>
-<p>Meta scores every business number on recipient reaction, and blocks and reports pull that score down. The punishment is not aimed at the message that caused it. A throttled number restricts your order confirmations and COD checks too, which means a discount blast to a cold list can cost you the transactional messaging that was actually making money. Earn the number’s reputation on messages people want before you spend it on messages they did not ask for. For a transactional flow to start with, see the <a href="/whatsapp-journey-examples/order-status-updates">order status updates journey example</a>.</p>
-<p>The complexity point is separate and just as practical. A twelve-node flow built in week one encodes guesses about customer behaviour you have not observed yet. Run the simple version, read the replies for a month, then build branches for the objections that actually showed up rather than the ones you imagined.</p>
-
-<h2>A 30-day operator plan</h2>
-<p><strong>Days 1–7:</strong> Connect Shopify + Meta, submit core templates, publish cart recovery gated on approval.<br />
-<strong>Days 8–14:</strong> Ship COD confirmation; measure confirmation rate and RTO trend.<br />
-<strong>Days 15–21:</strong> Add shipping updates; watch WISMO ticket volume drop.<br />
-<strong>Days 22–30:</strong> Tune timing and offers; only then test one marketing campaign to engaged buyers.</p>
-
-<p>If you are deciding what to sell before you decide what to automate, <a href="/blog/trending-products-to-sell-online-india-2026">the top five product categories for 2026</a> covers realistic margins, repeat-purchase behaviour and saturation by category.</p>
-<p>Need the 15-minute setup list? Use the <a href="/blog/shopify-automation-checklist-whatsapp-cart-recovery">Shopify automation checklist</a>. Compare tools on <a href="/compare">compare</a>, or talk to us via <a href="/contact">contact</a>. Pricing is on <a href="/pricing">/pricing</a>.</p>
-<p class="mkt-blog-footnote">Sources and further reading. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>. Opt-in requirements: <a href="https://whatsappbusiness.com/policy/" target="_blank" rel="noopener noreferrer">the WhatsApp Business Messaging Policy</a>. India RTO benchmarks (410M+ shipments, 6,000+ brands): <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a>.</p>
 `,
   },
   {
@@ -968,7 +866,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/shopify-automation-checklist-whatsapp-cart-recovery.jpg',
     imageWebp: '/blog/shopify-automation-checklist-whatsapp-cart-recovery.webp',
     imageAlt:
-      'Shopify WhatsApp go-live checklist with templates approved, flows approved, opt-in confirmed and domain verified before launch',
+      'Shopify WhatsApp go-live checklist: templates approved, flows approved, opt-in confirmed and domain verified before launch',
     keywords: [
       'Shopify automation checklist',
       'WhatsApp automation checklist',
@@ -1064,7 +962,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 
 <p>For the wider operational picture beyond WhatsApp (inventory, support, fulfilment handoffs and cross-system sync), see <a href="/blog/how-to-automate-ecommerce-store-india">how to automate your ecommerce store in India</a>.</p>
-<p>Prioritize what comes next with <a href="/blog/shopify-whatsapp-automation-what-to-automate-first">what to automate first</a>. See <a href="/pricing">pricing</a>, social proof on <a href="/customers">customers</a>, or <a href="/contact">contact</a> for onboarding help.</p>
+<p>Prioritize what comes next with <a href="/blog/whatsapp-automation-for-shopify#what-to-automate-in-the-order-that-pays">what to automate first</a>. See <a href="/pricing">pricing</a>, social proof on <a href="/customers">customers</a>, or <a href="/contact">contact</a> for onboarding help.</p>
 <p class="mkt-blog-footnote">Sources and further reading. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>. How Shopify defines and recovers an abandoned checkout: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify’s abandoned checkout documentation</a>.</p>
 `,
   },
@@ -1087,7 +985,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/best-whatsapp-automation-tools-shopify-india.jpg',
     imageWebp: '/blog/best-whatsapp-automation-tools-shopify-india.webp',
     imageAlt:
-      'Best WhatsApp automation for Shopify India, with a platform comparison rating automation, integration, ease of use and support 4.8 out of 5',
+      'Best WhatsApp automation for Shopify India: a platform comparison rating automation, integration, ease of use and support',
     keywords: [
       'best WhatsApp automation tools',
       'WhatsApp Shopify India',
@@ -1340,7 +1238,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation.jpg',
     imageWebp: '/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation.webp',
     imageAlt:
-      'How to reduce RTO on a COD order: a WhatsApp confirmation for a ₹1,249 Shopify order and a warehouse hold until the buyer replies',
+      'How to reduce RTO on a COD order: a WhatsApp confirmation for a ₹1,249 Shopify order and a warehouse hold until a reply',
     keywords: [
       'how to reduce RTO',
       'how to reduce RTO in ecommerce',
@@ -1707,7 +1605,7 @@ export const blogPosts: BlogPost[] = [
 <p>Cart recovery first, then COD confirmation, then shipping updates, then campaigns. That order protects revenue and margin before you scale broadcasts.</p>
 <p>The sequence follows payback, not difficulty. Cart recovery reaches people who already chose a product, so it converts faster than anything else you can switch on. COD confirmation protects margin rather than creating revenue, which makes it less exciting and frequently more profitable, because a cancelled bad order saves the full round trip while a recovered cart only earns the margin on one sale.</p>
 <p><strong>One honest exception.</strong> If cash on delivery is more than about half your order book and your RTO rate is in double digits, invert the first two. At that shape you are losing more on refused parcels than you are leaving in abandoned carts, and the ₹0.1150 utility message that prevents a dispatch beats the ₹0.8631 marketing message that chases a cart.</p>
-<p>Full rationale in <a href="/blog/shopify-whatsapp-automation-what-to-automate-first">what to automate first</a>, with a setup list in the <a href="/blog/shopify-automation-checklist-whatsapp-cart-recovery">automation checklist</a>.</p>
+<p>Full rationale in <a href="/blog/whatsapp-automation-for-shopify#what-to-automate-in-the-order-that-pays">what to automate first</a>, with a setup list in the <a href="/blog/shopify-automation-checklist-whatsapp-cart-recovery">automation checklist</a>.</p>
 
 <h2>Who owns it inside the brand</h2>
 <ul>
@@ -1920,7 +1818,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/zoko-alternative-shopify-india.jpg',
     imageWebp: '/blog/zoko-alternative-shopify-india.webp',
     imageAlt:
-      'Zoko alternative for Shopify India, with predictable INR billing and zero hidden WhatsApp fees beside revenue and growth figures',
+      'Zoko alternative for Shopify India: predictable INR billing and zero hidden WhatsApp fees beside revenue and growth figures',
     keywords: [
       'Zoko alternative',
       'Zoko alternative Shopify',
@@ -2616,7 +2514,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/whatsapp-business-api-pricing-india.jpg',
     imageWebp: '/blog/whatsapp-business-api-pricing-india.webp',
     imageAlt:
-      'WhatsApp Business API pricing in India, with marketing conversations at ₹0.8631 and utility, authentication and service rates at 0% vendor markup',
+      'WhatsApp Business API pricing in India: marketing at ₹0.8631, and utility, authentication and service at 0% vendor markup',
     keywords: [
       'WhatsApp Business API pricing India',
       'WhatsApp API pricing',
@@ -3001,14 +2899,14 @@ export const blogPosts: BlogPost[] = [
     ],
     slug: 'whatsapp-automation-for-shopify',
     date: '2026-09-21',
-    updated: '2026-11-20',
+    updated: '2026-12-03',
     readTime: '17 min',
     category: 'Ecommerce automation',
     author: 'Moksh Patel',
     image: '/blog/whatsapp-automation-for-shopify.jpg',
     imageWebp: '/blog/whatsapp-automation-for-shopify.webp',
     imageAlt:
-      'WhatsApp automation for Shopify India, with automated journeys linking a Shopify order to WhatsApp messages, tags and tracking',
+      'WhatsApp automation for Shopify India: automated journeys linking a Shopify order to WhatsApp messages, tags and tracking',
     inlineImages: [
       {
         afterHeading: '2. COD Confirmation',
@@ -3067,6 +2965,11 @@ export const blogPosts: BlogPost[] = [
         question: 'Is WhatsApp marketing on Shopify worth it?',
         answer:
           'Yes when customers already use WhatsApp, you collect opt-in properly and someone answers replies. It is weaker when opt-in is thin, templates sit unapproved, or campaigns start before order updates work.',
+      },
+      {
+        question: 'What should I automate first on Shopify WhatsApp?',
+        answer:
+          'Abandoned cart recovery first, then COD confirmation if you take COD orders, then order and shipping updates, with campaigns last. Cart recovery wins back sales the customer nearly made, and COD confirmation stops bad orders before you pay to ship them. Campaigns wait until your number has a record of messages customers wanted, because blocks and reports count against it.',
       },
     ],
     content: `
@@ -3217,7 +3120,12 @@ export const blogPosts: BlogPost[] = [
 <p>In India this is the shortest distance between attention and a conversation. A viewer who comments a keyword gets a message and is somewhere you can answer the question that would otherwise have ended the visit, without leaving the app, hunting for a bio link or waiting on a page load.</p>
 <p>If the Instagram commenter and the WhatsApp number resolve to one profile, a later order, a support reply and a win-back all attach to the same person. If they do not, you have paid for an anonymous lead twice.</p>
 
-<p>The order that works for most stores: cart recovery, then COD confirmation if you sell COD, then order and shipping updates, then support automation, with campaigns last. Why that order: <a href="/blog/shopify-whatsapp-automation-what-to-automate-first">what to automate first</a>. Checklist: <a href="/blog/shopify-automation-checklist-whatsapp-cart-recovery">Shopify WhatsApp automation checklist</a>.</p>
+<p>The order that works for most stores: cart recovery, then COD confirmation if you sell COD, then order and shipping updates, then support automation, with campaigns last. The <a href="/blog/shopify-automation-checklist-whatsapp-cart-recovery">Shopify WhatsApp automation checklist</a> turns that order into a go-live list.</p>
+
+<h3>What not to automate first</h3>
+<p>Three things look like quick wins and are not: discount blasts to cold lists, AI that answers without your catalogue and order data, and multi-branch flows before a three-step cart sequence works.</p>
+<p>The first two spend the standing of your WhatsApp number before you have earned it. Blocks and reports count against the same number that sends your order updates and COD checks, so one careless broadcast can cost you the messages that were making money.</p>
+<p>The third encodes guesses. Run the simple sequence for a month, read the replies, then build branches for the objections customers actually raised.</p>
 
 <h2>WhatsApp Business app vs the WhatsApp Business Platform</h2>
 <div class="mkt-blog-table-wrap">
@@ -3307,6 +3215,15 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Measure outcomes</strong>: recovered revenue, confirmation rate and WISMO volume, not opens.</li>
 </ol>
 <p>On TopEdge AI these steps map to <a href="/features/journeys">Journeys</a>, <a href="/features/opt-in-tools">Opt-in tools</a>, <a href="/features">Live Chat</a> and <a href="/features/meta-manager">Meta Manager</a>.</p>
+
+<h3>Your first 30 days of Shopify WhatsApp automation</h3>
+<ol>
+<li>Days 1 to 7: connect Shopify and Meta, submit your templates on day one, and publish cart recovery so it starts sending the moment its template is approved.</li>
+<li>Days 8 to 14: switch on COD confirmation, then watch the confirmation rate and your RTO trend.</li>
+<li>Days 15 to 21: add shipping updates and watch “where is my order?” tickets fall.</li>
+<li>Days 22 to 30: tune timing, then test one marketing campaign on customers who have already bought.</li>
+</ol>
+<p>Use Meta’s review time well. Draft journeys, write inbox replies and agree who answers while templates wait, because a template that is still pending cannot be sent.</p>
 
 <h2>Important WhatsApp Opt-In &amp; Messaging Rules</h2>
 <ul>
@@ -3758,7 +3675,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/organic-vs-paid-ecommerce-marketing-2026.jpg',
     imageWebp: '/blog/organic-vs-paid-ecommerce-marketing-2026.webp',
     imageAlt:
-      'Organic vs paid ecommerce marketing in India, comparing channel performance and growth against a combined organic and paid strategy',
+      'Organic vs paid ecommerce marketing in India: channel performance and growth compared with a combined strategy',
     keywords: [
       'organic vs paid marketing ecommerce',
       'organic vs paid ecommerce marketing 2026',
@@ -4001,7 +3918,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/cod-rto-benchmark-india-2026.jpg',
     imageWebp: '/blog/cod-rto-benchmark-india-2026.webp',
     imageAlt:
-      'COD and RTO benchmarks for Indian D2C in 2026, with an RTO loss of ₹180 to ₹240 per returned order shown beside order analytics',
+      'COD and RTO benchmarks for Indian D2C in 2026: an RTO loss of ₹180 to ₹240 per returned order beside order analytics',
     keywords: [
       'RTO rate in India by category',
       'average RTO rate in India',
@@ -4899,7 +4816,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/organic-ecommerce-leads-short-form-video.jpg',
     imageWebp: '/blog/organic-ecommerce-leads-short-form-video.webp',
     imageAlt:
-      'Instagram Reels and YouTube Shorts turned into Shopify ecommerce leads, with a comment-to-DM keyword trigger routing viewers into WhatsApp',
+      'Instagram Reels and YouTube Shorts turned into Shopify leads: a comment-to-DM keyword trigger routing viewers to WhatsApp',
     keywords: [
       'organic ecommerce leads',
       'Instagram Reels ecommerce',
@@ -5088,7 +5005,7 @@ export const blogPosts: BlogPost[] = [
     image: '/blog/trending-products-to-sell-online-india-2026.jpg',
     imageWebp: '/blog/trending-products-to-sell-online-india-2026.webp',
     imageAlt:
-      'Top 5 product categories to sell online in India in 2026, spanning home and living, beauty, wellness and pet supplies at 55-75% gross margin',
+      'Top 5 categories to sell online in India in 2026: home and living, beauty, wellness and pet supplies at 55-75% gross margin',
     keywords: [
       'trending products to sell online 2026',
       'what to sell online in India',

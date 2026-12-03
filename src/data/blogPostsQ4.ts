@@ -2325,7 +2325,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid')}
 <li><strong>Measuring opens.</strong> Opens are not orders. Recovered revenue by step, or it did not happen.</li>
 <li><strong>Sending three aggressive messages to cold cart abandoners.</strong> They were price-checking. You are paying ₹2.59 to annoy them.</li>
 <li><strong>Never answering replies.</strong> A message that asks "need help?" and then goes silent is worse than no message.</li>
-<li><strong>Launching campaigns before recovery works.</strong> Broadcast is the thing you earn. Order of operations: <a href="/blog/shopify-whatsapp-automation-what-to-automate-first">what to automate first</a>.</li>
+<li><strong>Launching campaigns before recovery works.</strong> Broadcast is the thing you earn. Order of operations: <a href="/blog/whatsapp-automation-for-shopify#what-to-automate-in-the-order-that-pays">what to automate first</a>.</li>
 </ol>
 
 <h2>How to choose in twenty minutes</h2>
@@ -2760,7 +2760,7 @@ ${faqHtml(INTERAKT_PRICING_FAQS)}
     image: '/blog/wati-pricing-india-v2.jpg',
     imageWebp: '/blog/wati-pricing-india-v2.webp',
     imageAlt:
-      'WATI pricing in India: plan cards, extra user at ₹1,299 a month and an audited message markup badge, with TopEdge AI founder Moksh Patel',
+      'WATI pricing in India: plan cards, an extra user at ₹1,299 a month, a message markup badge and TopEdge AI founder Moksh Patel',
     keywords: [
       'wati pricing',
       'wati pricing india',
@@ -3071,7 +3071,7 @@ ${faqHtml(AISENSY_PRICING_FAQS, 'Frequently asked questions about AiSensy pricin
     image: '/blog/rto-meaning-ecommerce.jpg',
     imageWebp: '/blog/rto-meaning-ecommerce.webp',
     imageAlt:
-      'RTO in ecommerce: a parcel and a delivery van on a return loop, an RTO cost card reading ₹240 per parcel and a Status: NDR Raised badge',
+      'RTO in ecommerce: a parcel and van on a return loop, an RTO cost card at ₹240 per parcel and a Status: NDR Raised badge',
     keywords: [
       'rto in ecommerce',
       'rto full form in ecommerce',
@@ -3272,7 +3272,7 @@ ${faqHtml(WHATSAPP_BUTTON_FAQS)}
     image: '/blog/best-shipping-aggregators-logistics-tools-india.jpg',
     imageWebp: '/blog/best-shipping-aggregators-logistics-tools-india.webp',
     imageAlt:
-      '10 best shipping aggregators in India: courier logos for Delhivery, Ekart, XpressBees and Ecom Express beside Courier Assigned and NDR Automated status cards',
+      'Shipping aggregators in India: Delhivery, Ekart, XpressBees and Ecom Express logos, Courier Assigned and NDR Automated cards',
     keywords: [
       'shipping aggregator india',
       'best shipping aggregator in india 2027',

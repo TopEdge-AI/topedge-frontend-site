@@ -10,6 +10,9 @@ import { festivalImage } from '../../data/festivalImages';
  * missing entry renders the drawn mark, and a URL that 404s or gets blocked by
  * a hotlink rule falls back to the same mark at runtime rather than leaving a
  * grey box on a public page.
+ *
+ * width/height are the scenes' intrinsic 320x180 (L9, 3 Dec 2026): CSS sizes
+ * the box, the attributes only give the browser an aspect ratio before load.
  */
 export default function FestivalImage({
   catalogName,
@@ -31,6 +34,8 @@ export default function FestivalImage({
         src={src}
         alt=""
         aria-hidden
+        width={320}
+        height={180}
         loading="lazy"
         decoding="async"
         onError={() => setFailed(true)}
@@ -67,6 +72,8 @@ export function FestivalThumb({
         src={src}
         alt=""
         aria-hidden
+        width={320}
+        height={180}
         loading="lazy"
         decoding="async"
         onError={() => setFailed(true)}

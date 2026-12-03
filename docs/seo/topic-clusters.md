@@ -20,7 +20,7 @@ Last refreshed: **2026-09-21**
 
 ### T1 — Cart recovery / Journeys
 - Pillar: `/features/journeys`
-- Support: `/blog/whatsapp-abandoned-cart-recovery-shopify`, `/blog/whatsapp-automation-for-shopify`, `/blog/shopify-whatsapp-automation-what-to-automate-first`, `/blog/shopify-automation-checklist-whatsapp-cart-recovery`, `/features/flow-builder`, `/features/campaigns`
+- Support: `/blog/whatsapp-abandoned-cart-recovery-shopify`, `/blog/whatsapp-automation-for-shopify`, `/blog/shopify-automation-checklist-whatsapp-cart-recovery`, `/features/flow-builder`, `/features/campaigns`
 - Commercial: `/pricing`, `/`, `/blog/best-whatsapp-apps-for-shopify`
 
 ### T2 — COD / RTO
