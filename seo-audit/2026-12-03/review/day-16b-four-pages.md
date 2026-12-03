@@ -35,7 +35,7 @@ Owner: write "Reviewed <name> <date>" on the first line after reading this and t
 - Competitor facts, read 3 Dec 2026: quarterly ₹2,999 / ₹6,999 / ₹16,999, yearly ₹2,399 / ₹5,599 / ₹13,599 a month; users 3 (hard cap) / 6 / 10, extras ₹1,200 / ₹1,500; INR rate card ₹0.9926 marketing, ₹0.1323 other; FAQ "reflected on your invoice with our markup"; no GST line; Shopify listing 4.2 from 5, add-on ₹462.89 a month, yearly Growth / Scale / Pro ₹98,872.41 / ₹2,18,852.41 / ₹4,18,819.09.
 - Our arithmetic: 0.9926 / 0.8631 = 1.150; message line at 100 / 500 / 1,500 orders ₹2,024.89 / ₹10,389.05 / ₹31,431.75; Basic quarterly bill ₹5,024 / ₹13,388 / ₹34,431; gap at 500 vs TopEdge AI Growth (₹12,422 before GST) ₹966 = markup ₹1,356 − plan difference ₹390 (₹3,389 − ₹2,999).
 - Inbound links added: /blog/aisensy-alternative-shopify-india, /blog/interakt-pricing-india, /blog/whatsapp-business-api-pricing-india.
-- Cover: made from today's figures with the real logo, no face, no badge (your own cover can replace it once saved to disk; see below).
+- Cover: replaced by your own in Day 16c (see below).
 
-## Cover you sent (open)
-You confirmed the man on your Gallabox cover is a real founder. The image pasted in chat never reached the disk, so it is not live yet. Save it as public/blog/gallabox-cover-source.png; it will go in with the real logo and without the "Meta Business Partner" badge (still unverified, H4).
+## Cover you sent (closed, Day 16c)
+Live 3 Dec 2026 as /blog/gallabox-pricing-india-v2.jpg and .webp, with the real logo, corrected labels and without the "Meta Business Partner" badge (still unverified, H4). Source and script: `seo-audit/2026-12-03/cover/`.
