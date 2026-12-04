@@ -106,3 +106,15 @@ message, not a sourced claim about how UPI works.
 - dist audit: one H1, self canonical, 5 JSON-LD blocks all parse (FAQPage, BreadcrumbList,
   Organization, BlogPosting, VideoObject), no Product, alt on all 17 images, no em dash in copy
 - preview at 1440 and 375: no overflow, video 16:9, tables scroll in their own container
+
+## After deploy (4 Dec 2026, c662ccd, live in about 220 s)
+
+- All changed URLs HTTP 200; H1, canonical and the 5 JSON-LD blocks correct live
+- te-track still present on /privacy (3 hits), so the local-build trap did not fire
+- drift compare against baseline 102: **0 critical**; 5 triggered findings, all intended
+  (title, description, schema modified, H2 15 to 21, content hash)
+- **Rich Results Test, live URL, 4 Dec 2026: 4 valid items, 0 errors — Articles,
+  Breadcrumbs, Organisation, Videos.** The VideoObject is eligible for a video result.
+  (FAQ is not listed: Google retired FAQ rich results in June 2026. The FAQPage markup stays
+  for AI answers.)
+- IndexNow: repo script HTTP 200, OpenSEO submitted 1 URL
