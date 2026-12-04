@@ -3100,3 +3100,119 @@
     transition: none;
   }
 }
+
+/* ===================================================================
+   Embedded video (click-to-play facade)
+   ===================================================================
+   Added 4 Dec 2026 for the COD-to-prepaid post. The stored HTML holds an
+   anchor to the watch page over a local poster; bindBlogVideo swaps in the
+   iframe on click, so nothing from youtube.com loads until a reader asks
+   for it. The 16:9 box is reserved up front, so the swap shifts no layout.
+   =================================================================== */
+
+.mkt-blog-prose .mkt-blog-video {
+  display: block;
+  margin: calc(var(--mkt-blog-rhythm, 1.05em) * 1.8) 0;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--mkt-border);
+  border-radius: 14px;
+  background: #0c1222;
+  text-decoration: none;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell picture,
+.mkt-blog-prose .mkt-blog-video__shell img,
+.mkt-blog-prose .mkt-blog-video__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell img {
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+  transition: transform 220ms ease, opacity 220ms ease;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell:hover img {
+  transform: scale(1.015);
+  opacity: 0.92;
+}
+
+/* Play affordance: a solid disc, not a translucent wash, so it stays legible
+   over the light frames of the poster. */
+.mkt-blog-prose .mkt-blog-video__play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.mkt-blog-prose .mkt-blog-video__play span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background: var(--mkt-violet);
+  box-shadow: 0 10px 30px rgba(12, 18, 34, 0.35);
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell:hover .mkt-blog-video__play span {
+  transform: scale(1.06);
+  background: var(--mkt-violet-hover);
+}
+
+.mkt-blog-prose .mkt-blog-video__shell:focus-visible {
+  outline: 3px solid var(--mkt-violet);
+  outline-offset: 3px;
+}
+
+.mkt-blog-prose .mkt-blog-video__play svg {
+  width: 24px;
+  height: 24px;
+  margin-left: 3px;
+  fill: #ffffff;
+}
+
+.mkt-blog-prose .mkt-blog-video__cap {
+  margin-top: 0.75rem;
+  font-size: var(--mkt-blog-small, 0.875em);
+  line-height: 1.6;
+  color: var(--mkt-faint);
+}
+
+@media (max-width: 640px) {
+  .mkt-blog-prose .mkt-blog-video__play span {
+    width: 54px;
+    height: 54px;
+  }
+
+  .mkt-blog-prose .mkt-blog-video__play svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkt-blog-prose .mkt-blog-video__shell img,
+  .mkt-blog-prose .mkt-blog-video__play span {
+    transition: none;
+  }
+
+  .mkt-blog-prose .mkt-blog-video__shell:hover img {
+    transform: none;
+  }
+}

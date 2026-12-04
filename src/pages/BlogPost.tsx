@@ -16,6 +16,7 @@ import {
 } from '../marketing/data/contentDates';
 import {
   bindBlogTables,
+  bindBlogVideo,
   enhanceBlogHtml,
   extractToc,
   splitNumericRanges,
@@ -64,7 +65,10 @@ export default function BlogPost() {
     const unbindTables = bindBlogTables(proseRef.current);
     // Calculators render their own table, outside the responsive table pass.
     const unbindCalcs = bindCalculators(proseRef.current);
+    // Swaps the poster facade for the real player on the first click.
+    const unbindVideo = bindBlogVideo(proseRef.current);
     return () => {
+      unbindVideo();
       unbindCalcs();
       unbindTables();
     };
@@ -178,6 +182,38 @@ export default function BlogPost() {
                 // Audit and Search Console, 7 Nov 2026). A plain ListItem with
                 // name, url and description is valid and claims nothing extra.
               })),
+            })}
+          </script>
+        ) : null}
+        {/*
+          A post only carries VideoObject when the video is ours and is part of
+          the section it sits in. The India SERP for this post's question
+          returns a video block, a short-video block and a YouTube watch page
+          in the organic ten (read 4 Dec 2026), so the markup is describing a
+          result type the query actually has, not fishing for one.
+
+          thumbnailUrl points at our own poster file rather than i.ytimg.com so
+          Google fetches an image we serve. embedUrl is the player; contentUrl
+          is deliberately absent, because we do not host the file.
+        */}
+        {post.video ? (
+          <script type="application/ld+json">
+            {JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'VideoObject',
+              '@id': `${canonical}#video`,
+              name: post.video.name,
+              description: post.video.description,
+              // Bare dates are rejected by Google's Video report, so emit IST.
+              uploadDate: /T/.test(post.video.uploadDate)
+                ? post.video.uploadDate
+                : `${post.video.uploadDate}T00:00:00+05:30`,
+              duration: post.video.duration,
+              thumbnailUrl: [`${SITE_URL}${post.video.poster}`],
+              embedUrl: `https://www.youtube.com/embed/${post.video.youtubeId}`,
+              publisher: ORG_REF,
+              inLanguage: 'en-IN',
+              isFamilyFriendly: true,
             })}
           </script>
         ) : null}

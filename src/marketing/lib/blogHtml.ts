@@ -392,8 +392,13 @@ function splitLongParagraphs(root: HTMLElement) {
  * text and headings are untouched, so the contents rail, anchors and the
  * ItemList schema read exactly as before.
  */
+// "Skip if" and the message-level labels joined on 4 Dec 2026. A run of
+// labelled paragraphs becomes one spec grid (blog SOP 3B); until today
+// "Skip if" sat between "Best for" and "Price" without matching, which broke
+// the run in three and rendered the honest exclusion line as loose prose on
+// every post that carries one.
 const FACT_LABEL =
-  /^(best for|good for|pricing|price|price from|ai|rating|trial|free trial|type|based in|shopify tier|partner since|team size|active projects|top markets|verified clients|known for|support|ask them)$/i;
+  /^(best for|good for|skip if|not for|pricing|price|price from|cost|meta category|sent when|ai|rating|trial|free trial|type|based in|shopify tier|partner since|team size|active projects|top markets|verified clients|known for|support|ask them)$/i;
 
 /** The bold lead-in label of a plain paragraph ("Pricing" for <p><strong>Pricing:</strong> …</p>). */
 function leadLabel(el: Element | null): string | null {
@@ -602,4 +607,40 @@ export function bindBlogTables(prose: HTMLElement): () => void {
     ro.disconnect();
     scrollers.forEach((s) => s.removeEventListener('scroll', onScroll));
   };
+}
+
+/**
+ * Click-to-play facade for an embedded YouTube video.
+ *
+ * The stored HTML ships a real anchor to the watch page wrapped around a local
+ * poster, so a reader with no JavaScript, and every crawler, gets a working
+ * link and a described image. This swaps that anchor for the iframe on the
+ * first click, which is the only point at which YouTube's player is worth its
+ * weight. Returns a cleanup function.
+ */
+export function bindBlogVideo(prose: HTMLElement): () => void {
+  const mounts = [...prose.querySelectorAll<HTMLElement>('.mkt-blog-video[data-youtube]')];
+  if (!mounts.length) return () => {};
+
+  const onClick = (event: Event) => {
+    const mount = event.currentTarget as HTMLElement;
+    const id = mount.dataset.youtube;
+    if (!id || mount.dataset.playing === 'true') return;
+    event.preventDefault();
+    mount.dataset.playing = 'true';
+    const frame = document.createElement('iframe');
+    // nocookie host: the reader has pressed play, but they have not agreed to
+    // be profiled for it.
+    frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&modestbranding=1`;
+    frame.title = mount.dataset.videoTitle || 'Video';
+    frame.loading = 'lazy';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen = true;
+    frame.className = 'mkt-blog-video__frame';
+    const shell = mount.querySelector('.mkt-blog-video__shell') ?? mount;
+    shell.replaceChildren(frame);
+  };
+
+  mounts.forEach((m) => m.addEventListener('click', onClick));
+  return () => mounts.forEach((m) => m.removeEventListener('click', onClick));
 }

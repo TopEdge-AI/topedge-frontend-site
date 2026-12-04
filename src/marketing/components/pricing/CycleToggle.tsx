@@ -77,6 +77,12 @@ export default function CycleToggle({
             key={c.id}
             type="button"
             role="tab"
+            id={`mkt-cycle-tab-${c.id}`}
+            // Both cycles re-price the one plan grid rather than swapping in a
+            // separate panel each, so both tabs point at it (L8: the tablist
+            // shipped with no aria-controls at all, leaving a screen reader
+            // with two selectable tabs and nothing named as their target).
+            aria-controls="plans"
             aria-selected={value === c.id}
             ref={(el) => {
               btnRefs.current[c.id] = el;

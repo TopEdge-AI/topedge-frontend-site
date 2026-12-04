@@ -2877,3 +2877,41 @@ h1 {
   --hl-bg: var(--hl-bg-hero);
   --hl-fg: var(--hl-fg-hero);
 }
+
+/* ===================================================================
+   Skip link (L8)
+   ===================================================================
+   Off-screen until focused, then it lands as a normal control at the
+   top left. Not display:none and not aria-hidden: both would take it
+   out of the tab order, which is the one thing it exists for.
+   =================================================================== */
+.mkt-skip-link {
+  position: absolute;
+  left: 12px;
+  top: -999px;
+  z-index: 100;
+  pointer-events: auto;
+  padding: 10px 16px;
+  border: 1px solid var(--mkt-violet);
+  border-radius: var(--mkt-radius-control, 12px);
+  background: #ffffff;
+  color: var(--mkt-violet);
+  font-family: var(--mkt-font);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(12, 18, 34, 0.18);
+}
+
+.mkt-skip-link:focus-visible,
+.mkt-skip-link:focus {
+  top: 12px;
+  outline: 3px solid var(--mkt-violet);
+  outline-offset: 2px;
+}
+
+/* The fixed navbar would otherwise cover the heading the skip link jumps to. */
+#main-content {
+  scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 16px);
+}

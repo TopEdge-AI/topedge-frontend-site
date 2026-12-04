@@ -83,6 +83,40 @@ export interface BlogPost {
    * Only real assets. Never a mocked screenshot, an invented dashboard or a
    * chart built from numbers nobody measured.
    */
+  /**
+   * A YouTube video that is genuinely part of this post's main content.
+   *
+   * The India SERP for "how to convert cod orders to prepaid" (read 4 Dec
+   * 2026) carries a video block, a short-video block and a YouTube watch page
+   * at organic 5, so a post on that query that ships no video is competing
+   * without one of the result types the query returns.
+   *
+   * Rendered as a click-to-play facade: a local poster and a real link to the
+   * watch page, with the iframe swapped in on click. A cold YouTube iframe
+   * costs roughly half a megabyte of third-party script on a page whose
+   * JavaScript budget was cut deliberately (H7), and it would load for every
+   * reader including the ones who never press play.
+   *
+   * Only a video that is ours and that shows the thing the section describes.
+   * `poster` is a file on our own domain, not an i.ytimg.com URL, so schema's
+   * thumbnailUrl stays crawlable and the LCP candidate stays first-party.
+   */
+  video?: {
+    /** YouTube video id, e.g. "bqZop0NUxU4". */
+    youtubeId: string;
+    name: string;
+    description: string;
+    /** ISO date the video was published on YouTube. */
+    uploadDate: string;
+    /** ISO 8601 duration, measured from the player, e.g. "PT2M40S". */
+    duration: string;
+    poster: string;
+    posterWebp?: string;
+    posterAlt: string;
+    /** Visible caption under the player. */
+    caption?: string;
+  };
+
   inlineImages?: {
     afterHeading: string;
     src: string;

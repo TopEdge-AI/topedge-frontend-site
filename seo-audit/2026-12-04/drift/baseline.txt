@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "baseline_id": 102,
+  "url": "https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india",
+  "timestamp": "2026-12-04T06:01:13.412644+00:00",
+  "summary": {
+    "title": "COD to Prepaid Conversion on WhatsApp (2027) | TopEdge AI",
+    "meta_description": "COD to prepaid conversion on WhatsApp for Shopify India: about \u20b968 saved per con...",
+    "canonical": "https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1": "COD to Prepaid Conversion on WhatsApp (2027)",
+    "h2_count": 15,
+    "h3_count": 10,
+    "schema_count": 4,
+    "og_tag_count": 8,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "4dfb931f6cd7..."
+  }
+}

@@ -143,7 +143,13 @@ export default function PricingPage() {
 
           {/* One framed block: four plan cells sharing hairlines, the GST note
               as its footer row. */}
-          <section className="mkt-pricing__plans fx-sec fx-sec--flush" id="plans" aria-label="Plans" data-section="pricing-plans">
+          <section
+            className="mkt-pricing__plans fx-sec fx-sec--flush"
+            id="plans"
+            role="tabpanel"
+            aria-labelledby={`mkt-cycle-tab-${cycle}`}
+            data-section="pricing-plans"
+          >
             <PlanGrid plans={catalog.plans} cycle={cycle} />
             <div className="mkt-pricing__footnote">
               <p className="mkt-gst">{GST_FOOTNOTE}</p>

@@ -21,6 +21,8 @@
  *   - the page has a <video> whose src (or child <source>) matches contentUrl,
  *   - contentUrl resolves to a file that exists in dist,
  *   - the thumbnail resolves to a file that exists in dist,
+ *   - or, for a video hosted on YouTube, embedUrl names a video the page
+ *     actually carries,
  *   - name, description, uploadDate and duration are all present,
  *   - and no two pages claim the same contentUrl.
  *
@@ -99,13 +101,20 @@ function playerSources(html) {
   return found;
 }
 
-const REQUIRED = ['name', 'description', 'uploadDate', 'duration', 'contentUrl', 'thumbnailUrl'];
+// Self-hosted films name a contentUrl we serve. A VideoObject for a video
+// hosted on YouTube (added 4 Dec 2026 for the COD-to-prepaid post) names an
+// embedUrl instead: we do not serve the file, and inventing a contentUrl for
+// one we do not host is exactly the "Google fetched the file and found
+// nothing" failure this script exists to stop. Google requires one of the
+// two, so each shape is checked against its own rules below.
+const REQUIRED_COMMON = ['name', 'description', 'uploadDate', 'duration', 'thumbnailUrl'];
 
 function main() {
   if (!fs.existsSync(dist)) throw new Error('dist/ not found — run the build first');
   const problems = [];
   const claims = new Map(); // contentUrl -> [pages]
   let pagesWithVideo = 0;
+  let hosted = 0; // VideoObjects pointing at a player we do not serve (YouTube)
 
   for (const file of htmlFiles()) {
     const rel = `/${path.relative(dist, file)}`.replace(/\.html$/, '');
@@ -116,11 +125,41 @@ function main() {
     const sources = playerSources(html);
 
     for (const node of nodes) {
-      for (const f of REQUIRED) {
+      for (const f of REQUIRED_COMMON) {
         if (!node[f] || (Array.isArray(node[f]) && !node[f].length)) {
           problems.push(`${rel}: VideoObject missing "${f}"`);
         }
       }
+      if (!node.contentUrl && !node.embedUrl) {
+        problems.push(`${rel}: VideoObject needs either "contentUrl" (a file we serve) or "embedUrl" (a hosted player)`);
+      }
+
+      // Thumbnail must be a file in dist for both shapes: a crawler that
+      // cannot fetch the thumbnail gets no video result either way.
+      const thumbsAll = Array.isArray(node.thumbnailUrl) ? node.thumbnailUrl : [node.thumbnailUrl];
+      for (const t of thumbsAll.filter(Boolean)) {
+        const tl = toLocal(t);
+        if (!fs.existsSync(path.join(dist, tl.replace(/^\//, '')))) {
+          problems.push(`${rel}: VideoObject thumbnailUrl ${tl} does not exist in dist`);
+        }
+      }
+
+      // Hosted player: the page must actually carry that video, so the URL is
+      // a watch page rather than markup pointing somewhere else.
+      if (!node.contentUrl && node.embedUrl) {
+        const id = /(?:embed\/|v=|youtu\.be\/)([A-Za-z0-9_-]{6,})/.exec(node.embedUrl)?.[1];
+        if (!id) {
+          problems.push(`${rel}: VideoObject embedUrl ${node.embedUrl} is not a recognised player URL`);
+        } else if (!html.includes(id)) {
+          problems.push(
+            `${rel}: VideoObject embedUrl names ${id} but no player or link for it is in the page HTML — ` +
+              `this is the "Video isn't on a watch page" bug`,
+          );
+        }
+        hosted += 1;
+        continue;
+      }
+
       const content = toLocal(node.contentUrl);
       if (!content) continue;
 
@@ -135,13 +174,6 @@ function main() {
       // (2) the file must exist
       if (!fs.existsSync(path.join(dist, content.replace(/^\//, '')))) {
         problems.push(`${rel}: VideoObject contentUrl ${content} does not exist in dist`);
-      }
-      const thumbs = Array.isArray(node.thumbnailUrl) ? node.thumbnailUrl : [node.thumbnailUrl];
-      for (const t of thumbs.filter(Boolean)) {
-        const tl = toLocal(t);
-        if (!fs.existsSync(path.join(dist, tl.replace(/^\//, '')))) {
-          problems.push(`${rel}: VideoObject thumbnailUrl ${tl} does not exist in dist`);
-        }
       }
       // (3) one clip, one watch page
       if (!claims.has(content)) claims.set(content, []);
@@ -165,8 +197,8 @@ function main() {
     process.exit(1);
   }
   console.log(
-    `✓ video markup check passed — ${claims.size} VideoObject(s) on ${pagesWithVideo} page(s), ` +
-      `each embedded in a real player, each unique to one URL`,
+    `✓ video markup check passed — ${claims.size} self-hosted and ${hosted} hosted VideoObject(s) ` +
+      `on ${pagesWithVideo} page(s), each embedded in a real player, each unique to one URL`,
   );
 }
 

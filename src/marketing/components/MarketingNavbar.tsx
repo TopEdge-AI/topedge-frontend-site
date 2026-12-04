@@ -235,6 +235,14 @@ export default function MarketingNavbar() {
 
   return (
     <header className="mkt-nav pointer-events-none fixed inset-x-0 top-0 z-50">
+      {/*
+        First thing in the tab order, visible only on focus (L8). Without it a
+        keyboard user tabbed through the announcement bar, the wordmark, six
+        nav items and two buttons on every page before reaching the content.
+      */}
+      <a className="mkt-skip-link" href="#main-content">
+        Skip to main content
+      </a>
       <MarketingAnnouncement />
       <div className="mkt-nav__shell pointer-events-none">
         <div
