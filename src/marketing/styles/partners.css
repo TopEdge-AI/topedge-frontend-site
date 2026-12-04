@@ -1585,3 +1585,561 @@
     transition: none;
   }
 }
+
+/* ===================================================================
+   Deck library (3 Dec 2026)
+   The two partner decks on /partners: a cell grid of covers, and the
+   full-screen slide viewer behind them. Flat surfaces, hairline
+   dividers, one violet. Nothing here lifts or glows on hover; the
+   cover tint and the tag are the whole hover state.
+   =================================================================== */
+
+.pk .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.pk-decks {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin-top: clamp(2rem, 4vw, 3rem);
+  border: 1px solid var(--pk-line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.pk-deck {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.pk-deck + .pk-deck {
+  border-top: 1px solid var(--pk-line);
+}
+
+/* ——— Cover: the deck's own first slide, not a stand-in ——— */
+.pk-deck__cover {
+  position: relative;
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--pk-line);
+  background: #f4f1fb;
+  cursor: pointer;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.pk-deck__cover img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.pk-deck__cover::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(91, 33, 182, 0);
+  transition: background 0.18s ease;
+}
+
+.pk-deck__cover:hover::after,
+.pk-deck__cover:focus-visible::after {
+  background: rgba(91, 33, 182, 0.06);
+}
+
+.pk-deck__cover:focus-visible {
+  outline: 2px solid var(--pk-violet);
+  outline-offset: -2px;
+}
+
+.pk-deck__cover-tag {
+  position: absolute;
+  left: 0.9rem;
+  bottom: 0.9rem;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--pk-line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--pk-ink);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.pk-deck__cover:hover .pk-deck__cover-tag,
+.pk-deck__cover:focus-visible .pk-deck__cover-tag {
+  border-color: var(--pk-violet);
+  background: var(--pk-violet);
+  color: #fff;
+}
+
+/* ——— Card body ——— */
+.pk-deck__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: clamp(1.5rem, 3vw, 2.1rem);
+}
+
+.pk-deck__eyebrow {
+  margin: 0 0 0.6rem;
+  color: var(--pk-violet);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.pk-deck__title {
+  margin: 0 0 0.5rem;
+  color: var(--pk-ink);
+  font-size: clamp(1.15rem, 2vw, 1.35rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.pk-deck__summary {
+  margin: 0 0 1.25rem;
+  color: var(--pk-body);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.pk-deck__covers {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--pk-line);
+}
+
+.pk-deck__covers li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--pk-line);
+  color: var(--pk-body);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.pk-deck__mark {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin-top: 0.15rem;
+  border-radius: 999px;
+  background: #f0e9ff;
+  color: var(--pk-deep);
+}
+
+.pk-deck__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.1rem;
+  margin-top: auto;
+}
+
+.pk-deck__open {
+  cursor: pointer;
+}
+
+.pk-deck__get {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--pk-body);
+  font-size: 0.88rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.pk-deck__get:hover {
+  color: var(--pk-deep);
+}
+
+.pk-deck__get svg {
+  color: var(--pk-violet);
+}
+
+.pk-deck__size {
+  color: var(--pk-muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.pk-deck__size::before {
+  content: '· ';
+}
+
+.pk-deck__meta {
+  margin: 1rem 0 0;
+  color: var(--pk-muted);
+  font-size: 0.78rem;
+}
+
+@media (min-width: 900px) {
+  .pk-decks {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pk-deck + .pk-deck {
+    border-top: 0;
+    border-left: 1px solid var(--pk-line);
+  }
+}
+
+/* ===================================================================
+   Deck viewer
+   =================================================================== */
+
+.pk-dv {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(0.75rem, 2vw, 1.75rem);
+}
+
+.pk-dv:focus {
+  outline: none;
+}
+
+.pk-dv__scrim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: rgba(12, 18, 34, 0.74);
+  cursor: default;
+  animation: pk-dv-fade 0.2s ease both;
+}
+
+@keyframes pk-dv-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.pk-dv__frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: min(1180px, 100%);
+  max-height: 100%;
+  border-radius: 20px;
+  background: #fff;
+  overflow: hidden;
+  animation: pk-dv-in 0.24s cubic-bezier(0.16, 0.84, 0.22, 1) both;
+}
+
+@keyframes pk-dv-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.pk-dv__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem clamp(0.9rem, 2vw, 1.3rem);
+  border-bottom: 1px solid var(--pk-line);
+}
+
+.pk-dv__id {
+  min-width: 0;
+}
+
+.pk-dv__title {
+  margin: 0;
+  color: var(--pk-ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pk-dv__count {
+  margin: 0.15rem 0 0;
+  color: var(--pk-muted);
+  font-size: 0.78rem;
+}
+
+.pk-dv__bar-actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pk-dv__get {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  height: 2.3rem;
+  padding: 0 0.85rem;
+  border: 1px solid var(--pk-line);
+  border-radius: 999px;
+  color: var(--pk-ink);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.pk-dv__get:hover {
+  border-color: var(--pk-violet);
+  color: var(--pk-deep);
+}
+
+.pk-dv__get svg {
+  color: var(--pk-violet);
+}
+
+.pk-dv__get-size {
+  color: var(--pk-muted);
+  font-size: 0.76rem;
+}
+
+.pk-dv__close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.3rem;
+  height: 2.3rem;
+  padding: 0;
+  border: 1px solid var(--pk-line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--pk-ink);
+  cursor: pointer;
+}
+
+.pk-dv__close:hover {
+  border-color: var(--pk-violet);
+  color: var(--pk-deep);
+}
+
+/* ——— Stage ——— */
+.pk-dv__stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(0.6rem, 1.6vw, 1.1rem);
+  background: #faf9fd;
+  touch-action: pan-y;
+}
+
+.pk-dv__slide {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: calc(100dvh - 16rem);
+  border: 1px solid var(--pk-line);
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.pk-dv__slide img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.22s ease;
+}
+
+.pk-dv__slide img.is-on {
+  opacity: 1;
+}
+
+.pk-dv__arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  padding: 0;
+  transform: translateY(-50%);
+  border: 1px solid var(--pk-line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--pk-ink);
+  cursor: pointer;
+  transition:
+    border-color 0.18s ease,
+    color 0.18s ease,
+    opacity 0.18s ease;
+}
+
+.pk-dv__arrow:hover:not(:disabled) {
+  border-color: var(--pk-violet);
+  color: var(--pk-deep);
+}
+
+.pk-dv__arrow:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.pk-dv__arrow--prev {
+  left: clamp(0.4rem, 1.4vw, 1.1rem);
+}
+
+.pk-dv__arrow--next {
+  right: clamp(0.4rem, 1.4vw, 1.1rem);
+}
+
+/* ——— Thumbnail rail ——— */
+.pk-dv__rail {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.75rem clamp(0.9rem, 2vw, 1.3rem);
+  border-top: 1px solid var(--pk-line);
+  overflow-x: auto;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+}
+
+.pk-dv__thumb {
+  flex: none;
+  width: 6.5rem;
+  padding: 0;
+  border: 1px solid var(--pk-line);
+  border-radius: 7px;
+  background: #fff;
+  cursor: pointer;
+  overflow: hidden;
+  opacity: 0.6;
+  transition:
+    opacity 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.pk-dv__thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.pk-dv__thumb:hover {
+  opacity: 1;
+}
+
+.pk-dv__thumb[data-active='true'] {
+  border-color: var(--pk-violet);
+  box-shadow: 0 0 0 1px var(--pk-violet);
+  opacity: 1;
+}
+
+/* Phones: a 16:9 slide is about 210px tall at 375px wide, so a full-height
+   sheet would be four fifths empty. The viewer is a centred card the height of
+   its own content instead, and the page can still be pinch-zoomed to read a
+   dense slide. */
+@media (max-width: 719px) {
+  .pk-dv {
+    padding: 0.75rem;
+  }
+
+  .pk-dv__frame {
+    width: 100%;
+    max-height: calc(100% - 1.5rem);
+    border-radius: 16px;
+  }
+
+  .pk-dv__slide {
+    max-height: none;
+  }
+
+  .pk-dv__arrow {
+    width: 2.2rem;
+    height: 2.2rem;
+  }
+
+  .pk-dv__arrow--prev {
+    left: 0.3rem;
+  }
+
+  .pk-dv__arrow--next {
+    right: 0.3rem;
+  }
+
+  .pk-dv__get-text {
+    display: none;
+  }
+
+  .pk-dv__rail {
+    gap: 0.4rem;
+    padding: 0.55rem 0.7rem;
+  }
+
+  .pk-dv__thumb {
+    width: 4.2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pk-dv__scrim,
+  .pk-dv__frame {
+    animation: none;
+  }
+
+  .pk-dv__slide img,
+  .pk-dv__arrow,
+  .pk-dv__thumb,
+  .pk-deck__cover::after,
+  .pk-deck__cover-tag {
+    transition: none;
+  }
+}

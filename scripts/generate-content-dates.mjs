@@ -126,6 +126,19 @@ const contact = maxIso(
   isoDateFromMtime('src/pages/Contact.tsx'),
   isoDateFromMtime('src/marketing/styles/contact.css'),
 );
+/**
+ * /partners fell through to `featurePages` too, so editing a product page moved
+ * the partner page's lastmod and editing the partner page moved nothing. Same
+ * bug as /privacy and /terms above (audit TE-022). The terms page is tracked
+ * apart from the program page: they change for different reasons.
+ */
+const partners = maxIso(
+  isoDateFromMtime('src/marketing/pages/PartnersPage.tsx'),
+  isoDateFromMtime('src/marketing/data/partners.ts'),
+  isoDateFromMtime('src/marketing/data/decks.ts'),
+  isoDateFromMtime('src/marketing/styles/partners.css'),
+);
+const partnersTerms = isoDateFromMtime('src/marketing/pages/PartnersTermsPage.tsx');
 const about = isoDateFromMtime('src/pages/About.tsx');
 const integrations = isoDateFromMtime('src/marketing/pages/IntegrationsPage.tsx');
 
@@ -141,6 +154,8 @@ const payload = {
   contact,
   about,
   integrations,
+  partners,
+  partnersTerms,
   blogBySlug,
 };
 

@@ -1,6 +1,6 @@
-import { Check, Lock } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { motion, useReducedMotion } from 'framer-motion';
+import { ArrowRight, Gauge, Rocket, Sparkles, TrendingUp, type LucideIcon } from 'lucide-react';
 import {
   CatalogPlan,
   BillingCycle,
@@ -13,27 +13,56 @@ import {
 } from '../../lib/billingCatalog';
 import PriceRoll from './PriceRoll';
 
-function planLimits(plan: CatalogPlan) {
+/**
+ * The plan block on /pricing.
+ *
+ * Rebuilt 3 Dec 2026. What changed and why:
+ *
+ * 1. The free trial left the grid. Four equal cells made every one of them too
+ *    narrow for the price to carry the card, and the trial is not a fourth
+ *    plan: it is the way into the three. It is now the row above them, which
+ *    reads in one line and gives each plan a third of the width.
+ * 2. Limits are rows of label and value, not a tick list. "Journey Branch" with
+ *    "Not on Launch" beside it answers the question a tick cannot: what do I
+ *    lose by going down a plan. The gate stays in text, never in an icon, so a
+ *    crawler or an AI engine cannot read a locked row as included.
+ * 3. The price says what it includes. INR plan prices carry 18% GST, so every
+ *    card says so under the figure instead of leaving it to a footnote.
+ */
+
+type LimitRow = { label: string; value: string; locked?: boolean };
+
+function planLimits(plan: CatalogPlan): LimitRow[] {
   const f = plan.features;
-  // Locked rows carry the gate in text, not only in the lock icon, which is
-  // aria-hidden: crawlers and AI engines read the bare label as "included".
-  const gated = (label: string, on: boolean) => ({
-    text: on ? label : `${label}: not on ${plan.displayName}`,
-    locked: !on,
-  });
+  const gate = (label: string, on: boolean): LimitRow =>
+    on
+      ? { label, value: 'Included' }
+      : { label, value: `Not on ${plan.displayName}`, locked: true };
   return [
     {
-      text: `${Number(plan.ordersPerCycle).toLocaleString('en-IN')} orders / month`,
-      locked: false,
+      label: 'Orders a month',
+      value: Number(plan.ordersPerCycle).toLocaleString('en-IN'),
     },
     {
-      text: `${Number(plan.campaignEmailSendsPerCycle).toLocaleString('en-IN')} campaign + email sends / month`,
-      locked: false,
+      label: 'Campaign and email sends',
+      value: Number(plan.campaignEmailSendsPerCycle).toLocaleString('en-IN'),
     },
-    gated('Journey Branch', !!f.journeyBranch),
-    gated('COD to prepaid', !!f.journeyCodPrepaid),
-    { text: dispatchLabel(f.dispatchPriority), locked: false },
+    gate('Journey Branch', !!f.journeyBranch),
+    gate('COD to prepaid', !!f.journeyCodPrepaid),
+    { label: 'Send priority', value: dispatchLabel(f.dispatchPriority) },
   ];
+}
+
+/**
+ * The headline figure is the rate you pay per month on the selected cycle, so
+ * "a month" alone misstates a yearly or quarterly plan. Five separate AI runs
+ * (2026-09-30) quoted the yearly rate as the month-to-month price; see
+ * seo-audit/ TE-002. Prices include 18% GST (owner, 25 Nov 2026).
+ */
+function periodLabel(cycle: BillingCycle) {
+  if (cycle === 'yearly') return 'a month, billed yearly, GST included';
+  if (cycle === 'quarterly') return 'a month, billed quarterly, GST included';
+  return 'a month, GST included';
 }
 
 function PerDayBadge({ label, replayKey }: { label?: string | null; replayKey: string }) {
@@ -46,34 +75,54 @@ function PerDayBadge({ label, replayKey }: { label?: string | null; replayKey: s
   return (
     <span className="mkt-plan__day">
       <PriceRoll value={`~${amount}`} size="xs" replayKey={replayKey} />
-      <span className="mkt-plan__day-suffix">/day</span>
+      <span className="mkt-plan__day-suffix">a day</span>
     </span>
   );
 }
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
-function PlanFeatures({
-  kicker,
-  items,
-}: {
-  kicker: string;
-  items: { text: string; locked: boolean }[];
-}) {
+/**
+ * One mark per plan on its button, so the three actions read apart at a
+ * glance instead of being three identical pills with different words.
+ * The arrow is the same on all three: it says where the button goes.
+ */
+const PLAN_ICON: Record<string, LucideIcon> = {
+  trial: Sparkles,
+  launch: Rocket,
+  growth: TrendingUp,
+  scale: Gauge,
+};
+
+function CtaFace({ slug, label }: { slug: string; label: string }) {
+  const Icon = PLAN_ICON[slug] || Sparkles;
+  return (
+    <>
+      <span className="mkt-plan__cta-icon" aria-hidden>
+        <Icon size={15} strokeWidth={2} />
+      </span>
+      <span className="mkt-plan__cta-label">{label}</span>
+      <span className="mkt-plan__cta-arrow" aria-hidden>
+        <ArrowRight size={15} strokeWidth={2.2} />
+      </span>
+    </>
+  );
+}
+
+function PlanLimits({ kicker, rows }: { kicker: string; rows: LimitRow[] }) {
   return (
     <div className="mkt-plan__features">
-      <p className="mkt-plan__kicker">{kicker}</p>
+      {/* The catalog writes the kicker as a lead-in to a list: "Core limits:",
+          "Everything in Launch, plus:". These are rows in a table now, so it is
+          a heading: the trailing "plus" and the colon go. */}
+      <p className="mkt-plan__kicker">
+        {kicker.replace(/,?\s*plus\s*:?\s*$/i, '').replace(/\s*:\s*$/, '')}
+      </p>
       <ul className="mkt-plan__meters">
-        {items.map((row) => (
-          <li key={row.text} className={row.locked ? 'is-locked' : undefined}>
-            <span className="mkt-plan__mark" aria-hidden>
-              {row.locked ? (
-                <Lock size={11} strokeWidth={2.25} />
-              ) : (
-                <Check size={11} strokeWidth={2.5} />
-              )}
-            </span>
-            <span>{row.text}</span>
+        {rows.map((row) => (
+          <li key={row.label} className={row.locked ? 'is-locked' : undefined}>
+            <span className="mkt-plan__meter-label">{row.label}</span>
+            <span className="mkt-plan__meter-value">{row.value}</span>
           </li>
         ))}
       </ul>
@@ -81,60 +130,74 @@ function PlanFeatures({
   );
 }
 
-function TrialCard({ delay = 0, compact = false }: { delay?: number; compact?: boolean }) {
+/**
+ * The trial, as the row above the plans.
+ *
+ * `compact` keeps the old card shape for the teaser grid other pages render.
+ */
+export function TrialCard({ compact = false }: { compact?: boolean }) {
   const reduceMotion = useReducedMotion();
   const signupTo = marketingSignupPath();
-  const trialLimits = [
-    { text: `${TRIAL.days} days free`, locked: false },
-    { text: `${TRIAL.orders} orders`, locked: false },
-    { text: `${TRIAL.sends} campaign + email sends`, locked: false },
-    { text: 'No card on this site', locked: false },
-    { text: 'Pay later in dashboard', locked: false },
+  const facts = [
+    `${TRIAL.days} days free`,
+    `${TRIAL.orders} orders`,
+    `${TRIAL.sends} campaign and email sends`,
+    'No card on this site',
+    'Pay later in the dashboard',
   ];
-
-  const panel = (
-    <div className="mkt-plan__panel">
-      <div className="mkt-plan__title-row">
-        <h2 className="mkt-plan__name">Free trial</h2>
-        <span className="mkt-plan__badge mkt-plan__badge--trial">No card here</span>
-      </div>
-      <div className="mkt-plan__price-row">
-        <p className="mkt-plan__price">
-          <PriceRoll value="₹0" suffix="" size="lg" replayKey="trial" />
-        </p>
-        <span className="mkt-plan__period">{TRIAL.days} days</span>
-      </div>
-      <p className="mkt-plan__blurb">{planBlurb('trial')}</p>
-      {!compact ? (
-        <Link className="mkt-plan__cta mkt-plan__cta--ghost" to={signupTo} data-cta-id="pricing.plan.trial" data-plan="trial">
-          Start free trial
-        </Link>
-      ) : null}
-    </div>
-  );
 
   if (compact) {
     return (
       <Link to="/pricing" className="mkt-plan mkt-plan--trial mkt-plan--teaser">
-        <div className="mkt-plan__shell">{panel}</div>
+        <div className="mkt-plan__shell">
+          <div className="mkt-plan__panel">
+            <div className="mkt-plan__title-row">
+              <h2 className="mkt-plan__name">Free trial</h2>
+              <span className="mkt-plan__badge mkt-plan__badge--trial">No card here</span>
+            </div>
+            <div className="mkt-plan__price-row">
+              <p className="mkt-plan__price">
+                <PriceRoll value="₹0" suffix="" size="lg" replayKey="trial" />
+              </p>
+              <span className="mkt-plan__period">{TRIAL.days} days</span>
+            </div>
+            <p className="mkt-plan__blurb">{planBlurb('trial')}</p>
+          </div>
+        </div>
       </Link>
     );
   }
 
   return (
-    <motion.article
-      className="mkt-plan mkt-plan--trial"
+    <motion.section
+      className="mkt-trialrow"
       aria-label="Free trial"
-      initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+      initial={reduceMotion ? false : { opacity: 0, y: 12 }}
       whileInView={reduceMotion ? undefined : { opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
-      transition={{ duration: 0.42, delay: reduceMotion ? 0 : delay, ease }}
+      viewport={{ once: true, amount: 0.3 }}
+      transition={{ duration: 0.4, ease }}
     >
-      <div className="mkt-plan__shell">
-        {panel}
-        <PlanFeatures kicker={planFeatureKicker('trial')} items={trialLimits} />
+      <div className="mkt-trialrow__lead">
+        <div className="mkt-trialrow__title-row">
+          <h2 className="mkt-plan__name mkt-trialrow__name">Free trial</h2>
+          <span className="mkt-trialrow__badge">No card on this site</span>
+        </div>
+        <p className="mkt-trialrow__blurb">{planBlurb('trial')}</p>
       </div>
-    </motion.article>
+      <ul className="mkt-trialrow__facts">
+        {facts.map((fact) => (
+          <li key={fact}>{fact}</li>
+        ))}
+      </ul>
+      <Link
+        className="mkt-trialrow__cta"
+        to={signupTo}
+        data-cta-id="pricing.plan.trial"
+        data-plan="trial"
+      >
+        <CtaFace slug="trial" label="Start free trial" />
+      </Link>
+    </motion.section>
   );
 }
 
@@ -174,25 +237,10 @@ function PlanCard({
             replayKey={`${slug}-${cycle}`}
           />
         </p>
-        {/* The headline figure is the yearly-billing rate when the yearly cycle
-            is active, so "per month" alone misstates it. Five separate AI runs
-            (2026-09-30) quoted ₹1,599/₹3,199/₹5,199 as the month-to-month price.
-            See seo-audit/ TE-002. */}
-        <span className="mkt-plan__period">
-          {cycle === 'monthly' ? 'per month' : 'per month, billed yearly'}
-        </span>
+        <span className="mkt-plan__period">{periodLabel(cycle)}</span>
       </div>
       {pricing.showPerDay || cycle === 'monthly' ? (
         <PerDayBadge label={pricing.perDayLabel} replayKey={`${slug}-${cycle}-day`} />
-      ) : null}
-      {/* Always rendered, blank on monthly: the slot reserves its own height so
-          switching billing cycle does not shift the grid and everything below it. */}
-      {!compact ? (
-        <p className="mkt-plan__billing-note">
-          {/* Owner, 22 Nov 2026: no long billing line under the price; the
-              "per month, billed yearly" label beside the price carries it. */}
-          {'\u00a0'}
-        </p>
       ) : null}
       <p className="mkt-plan__blurb">{planBlurb(slug)}</p>
       {!compact ? (
@@ -202,7 +250,7 @@ function PlanCard({
           data-cta-id={`pricing.plan.${slug}`}
           data-plan={slug}
         >
-          {`Choose ${plan.displayName}`}
+          <CtaFace slug={slug} label={`Choose ${plan.displayName}`} />
         </Link>
       ) : null}
     </div>
@@ -226,7 +274,7 @@ function PlanCard({
     >
       <div className="mkt-plan__shell">
         {panel}
-        <PlanFeatures kicker={planFeatureKicker(slug)} items={limits} />
+        <PlanLimits kicker={planFeatureKicker(slug)} rows={limits} />
       </div>
     </motion.article>
   );
@@ -245,9 +293,9 @@ export default function PlanGrid({
 
   return (
     <div className={`mkt-plans-wrap${compact ? ' mkt-plans-wrap--teaser' : ''}`}>
-      <div className={`mkt-plans${compact ? '' : ' mkt-plans--with-trial'}`}>
-        {!compact ? <TrialCard delay={0} /> : null}
-
+      {!compact ? <TrialCard /> : null}
+      <div className="mkt-plans">
+        {compact ? <TrialCard compact /> : null}
         {plans.map((plan, index) => (
           <PlanCard
             key={plan.slug}

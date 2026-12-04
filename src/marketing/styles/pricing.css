@@ -2765,3 +2765,482 @@
     transition: none !important;
   }
 }
+
+/* ===================================================================
+   Plan block, rebuilt 3 Dec 2026
+   One framed block of three cells sharing hairlines, the trial as the
+   row above it. Flat surfaces, one violet, no per-plan pastel tints
+   and no hover lift. This layer sits last on purpose: it wins over the
+   older card rules above without editing them.
+   =================================================================== */
+
+/* ——— Free trial, the row above the plans ——— */
+.mkt-pricing.fx .mkt-trialrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+  margin: 0 0 1rem;
+  padding: 1.15rem clamp(1.1rem, 2.2vw, 1.6rem);
+  border: 1px solid var(--fx-line);
+  border-radius: 18px;
+  background: var(--fx-tint);
+}
+
+.mkt-pricing.fx .mkt-trialrow__lead {
+  flex: 1 1 15rem;
+  min-width: 0;
+}
+
+.mkt-pricing.fx .mkt-trialrow__title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.mkt-pricing.fx .mkt-trialrow__name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.mkt-pricing.fx .mkt-trialrow__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.6rem;
+  border: 1px solid #ddd6fe;
+  border-radius: 999px;
+  background: #fff;
+  color: #6d28d9;
+  font-size: 0.68rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.mkt-pricing.fx .mkt-trialrow__blurb {
+  margin: 0.3rem 0 0;
+  color: var(--fx-muted);
+  font-size: 0.85rem;
+}
+
+.mkt-pricing.fx .mkt-trialrow__facts {
+  display: flex;
+  flex: 1 1 22rem;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--fx-body);
+  font-size: 0.85rem;
+}
+
+.mkt-pricing.fx .mkt-trialrow__facts li {
+  position: relative;
+  padding-left: 0.85rem;
+}
+
+.mkt-pricing.fx .mkt-trialrow__facts li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: #b9a4f5;
+}
+
+.mkt-pricing.fx .mkt-trialrow__cta {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0 1.4rem;
+  border: 1px solid #ddd6fe;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--mkt-ink);
+  font-size: 0.9rem;
+  font-weight: 550;
+  text-decoration: none;
+  transition:
+    border-color 0.16s ease,
+    color 0.16s ease;
+}
+
+.mkt-pricing.fx .mkt-trialrow__cta:hover {
+  border-color: var(--mkt-violet);
+  color: var(--fx-deep);
+}
+
+/* ——— The three plans, one bordered block ——— */
+.mkt-pricing.fx .mkt-plans {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  border: 1px solid var(--fx-line);
+  border-radius: 20px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.mkt-pricing.fx .mkt-plan {
+  transform: none;
+  transition: none;
+}
+
+.mkt-pricing.fx .mkt-plan + .mkt-plan {
+  border-left: 1px solid var(--fx-line);
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__shell,
+.mkt-pricing.fx .mkt-plan:hover .mkt-plan__shell {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__panel,
+.mkt-pricing.fx .mkt-plan:hover .mkt-plan__panel,
+.mkt-pricing.fx .mkt-plan--launch .mkt-plan__panel,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__panel,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__panel {
+  align-items: stretch;
+  padding: clamp(1.4rem, 2.4vw, 1.9rem) clamp(1.2rem, 2.2vw, 1.75rem) 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: left;
+}
+
+/* ——— Name, price, period ——— */
+.mkt-pricing.fx .mkt-plan .mkt-plan__name {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__badge {
+  border-color: #ddd6fe;
+  background: #f3efff;
+  color: #6d28d9;
+  font-size: 0.66rem;
+  font-weight: 600;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__price-row {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  margin-top: 0.9rem;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-price--lg {
+  font-size: clamp(2.35rem, 3.6vw, 3rem);
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__period {
+  font-size: 0.82rem;
+  font-weight: 450;
+  color: var(--fx-muted);
+}
+
+/* The per-day figure is a footnote to the price, not a chip. */
+.mkt-pricing.fx .mkt-plan .mkt-plan__day {
+  margin-top: 0.55rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--fx-muted);
+  font-size: 0.75rem;
+  font-weight: 450;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__day-suffix {
+  margin-left: 0.25rem;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__blurb {
+  margin-top: 0.9rem;
+  min-height: 3em;
+  color: var(--fx-muted);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+/* ——— Call to action ——— */
+.mkt-pricing.fx .mkt-plan .mkt-plan__cta {
+  min-height: 2.85rem;
+  margin-top: 1.15rem;
+  font-size: 0.9rem;
+  font-weight: 550;
+  box-shadow: none;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__cta--ghost {
+  border-color: #ddd6fe;
+  background: #fff;
+  color: var(--mkt-ink);
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__cta--ghost:hover {
+  border-color: var(--mkt-violet);
+  background: #fff;
+  color: var(--fx-deep);
+  box-shadow: none;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__cta--solid {
+  border-color: #fff;
+  background: #fff;
+  color: #5b21b6;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__cta--solid:hover {
+  border-color: #fff;
+  background: #f3efff;
+  color: #4c1d95;
+}
+
+/* ——— Limits: label on the left, what you get on the right ——— */
+.mkt-pricing.fx .mkt-plan .mkt-plan__features {
+  padding: 1.5rem clamp(1.2rem, 2.2vw, 1.75rem) clamp(1.4rem, 2.4vw, 1.9rem);
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__kicker {
+  margin: 0 0 0.35rem;
+  padding: 0;
+  color: var(--mkt-ink);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__meters {
+  padding: 0;
+  font-size: 0.85rem;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__meters li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--fx-line);
+  color: var(--fx-body);
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__meters li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__meter-label {
+  min-width: 0;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__meter-value {
+  flex: none;
+  color: var(--mkt-ink);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums lining-nums;
+  text-align: right;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__meters li.is-locked {
+  color: var(--fx-muted);
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__meters li.is-locked .mkt-plan__meter-value {
+  color: var(--fx-muted);
+  font-weight: 450;
+}
+
+/* ——— The one plan we point at ——— */
+.mkt-pricing.fx .mkt-plan--emphasis {
+  background: var(--mkt-violet);
+}
+
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__name,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-price--lg,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__kicker,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__meter-value {
+  color: #fff;
+}
+
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__period,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__blurb,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__day,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__meters li {
+  color: #ded0ff;
+}
+
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__badge {
+  border-color: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+}
+
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__meters li {
+  border-bottom-color: rgba(255, 255, 255, 0.22);
+}
+
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__meters li.is-locked,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__meters li.is-locked .mkt-plan__meter-value {
+  color: #c3aef5;
+}
+
+/* ——— Narrow screens ——— */
+@media (max-width: 1023px) {
+  .mkt-pricing.fx .mkt-plan .mkt-plan__blurb {
+    min-height: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .mkt-pricing.fx .mkt-plans {
+    grid-template-columns: 1fr;
+    max-width: 30rem;
+    margin: 0 auto;
+    gap: 0;
+  }
+
+  .mkt-pricing.fx .mkt-plan + .mkt-plan {
+    border-left: 0;
+    border-top: 1px solid var(--fx-line);
+  }
+
+  .mkt-pricing.fx .mkt-plan--emphasis + .mkt-plan {
+    border-top-color: var(--fx-line);
+  }
+
+  .mkt-pricing.fx .mkt-trialrow {
+    max-width: 30rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .mkt-pricing.fx .mkt-trialrow__cta {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkt-pricing.fx .mkt-trialrow__cta,
+  .mkt-pricing.fx .mkt-plan .mkt-plan__cta {
+    transition: none;
+  }
+}
+
+/* ——— Plan buttons: a mark for the plan, an arrow for where it goes ———
+   Owner, 3 Dec 2026: asked for an icon and an arrow inside these buttons.
+   That is the one documented exception to "no arrows inside buttons" in
+   docs/DESIGN-SYSTEM.md, and it stays scoped to the plan grid. */
+.mkt-pricing.fx .mkt-plan .mkt-plan__cta,
+.mkt-pricing.fx .mkt-trialrow__cta {
+  position: relative;
+  gap: 0.55rem;
+  padding: 0 1.1rem;
+  overflow: hidden;
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    color 0.18s ease;
+}
+
+.mkt-pricing.fx .mkt-plan__cta-icon,
+.mkt-pricing.fx .mkt-plan__cta-arrow {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.mkt-pricing.fx .mkt-plan__cta-label {
+  min-width: 0;
+}
+
+/* The icon holds its place, the arrow leans a step into it on hover. */
+.mkt-pricing.fx .mkt-plan__cta-icon {
+  opacity: 0.85;
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.18s ease;
+}
+
+.mkt-pricing.fx .mkt-plan__cta-arrow {
+  margin-left: auto;
+  opacity: 0.6;
+  transform: translateX(-2px);
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.18s ease;
+}
+
+.mkt-pricing.fx .mkt-plan__cta:hover .mkt-plan__cta-arrow,
+.mkt-pricing.fx .mkt-plan__cta:focus-visible .mkt-plan__cta-arrow,
+.mkt-pricing.fx .mkt-trialrow__cta:hover .mkt-plan__cta-arrow,
+.mkt-pricing.fx .mkt-trialrow__cta:focus-visible .mkt-plan__cta-arrow {
+  opacity: 1;
+  transform: translateX(2px);
+}
+
+.mkt-pricing.fx .mkt-plan__cta:hover .mkt-plan__cta-icon,
+.mkt-pricing.fx .mkt-trialrow__cta:hover .mkt-plan__cta-icon {
+  opacity: 1;
+  transform: scale(1.06);
+}
+
+.mkt-pricing.fx .mkt-plan__cta:active,
+.mkt-pricing.fx .mkt-trialrow__cta:active {
+  transform: translateY(1px);
+}
+
+/* A single sweep of light across the one plan we point at, on hover only. */
+.mkt-pricing.fx .mkt-plan__cta--solid::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    rgba(124, 58, 237, 0.14) 45%,
+    transparent 70%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.mkt-pricing.fx .mkt-plan__cta--solid:hover::after {
+  transform: translateX(120%);
+}
+
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__cta-icon,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__cta-arrow {
+  color: #5b21b6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkt-pricing.fx .mkt-plan__cta-icon,
+  .mkt-pricing.fx .mkt-plan__cta-arrow,
+  .mkt-pricing.fx .mkt-plan__cta--solid::after {
+    transition: none;
+  }
+
+  .mkt-pricing.fx .mkt-plan__cta--solid:hover::after {
+    transform: translateX(-120%);
+  }
+
+  .mkt-pricing.fx .mkt-plan__cta:active,
+  .mkt-pricing.fx .mkt-trialrow__cta:active {
+    transform: none;
+  }
+}

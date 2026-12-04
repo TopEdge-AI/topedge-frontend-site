@@ -9,6 +9,7 @@ import MarketingCtaBand from '../components/MarketingCtaBand';
 import ProofBadges from '../components/ProofBadges';
 import FaqAccordion from '../components/topic/FaqAccordion';
 import PartnerCalculator from '../components/partners/PartnerCalculator';
+import DeckLibrary from '../components/partners/DeckLibrary';
 import {
   PartnerLogos,
   PartnerPayouts,
@@ -154,6 +155,7 @@ export default function PartnersPage() {
           <PartnerTierLadder />
           <PartnerSteps />
           <PartnerPayouts plans={plans} />
+          <DeckLibrary />
 
           <Reveal className="pk-sec" labelledBy="partners-faq">
             <SecHead

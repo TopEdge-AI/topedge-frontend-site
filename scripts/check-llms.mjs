@@ -79,6 +79,14 @@ for (const name of FILES) {
   for (const u of urls) {
     // The two generated text files reference each other and the sitemap.
     if (/\/(llms\.txt|llms-full\.txt|sitemap\.xml|robots\.txt)$/.test(u)) continue;
+    // Downloadable assets are not pages, so they are not in the sitemap and
+    // never will be. They still have to exist: a dead link in llms.txt is
+    // worse than no link, because the agent quoting it cannot tell.
+    if (u.startsWith(`${SITE}/decks/`)) {
+      const asset = path.join(root, 'public', u.slice(SITE.length + 1));
+      if (!fs.existsSync(asset)) errors.push(`${name}: ${u} is not in public/`);
+      continue;
+    }
     if (u === SITE) {
       errors.push(`${name}: bare "${u}" — use ${SITE}/ so the root matches the sitemap`);
       continue;

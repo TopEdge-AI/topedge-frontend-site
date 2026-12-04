@@ -67,6 +67,7 @@ const { PRODUCT_PAGES: PRODUCT_PAGE_MAP } = await loadTs('src/marketing/data/pro
 const PRODUCT_PAGES = Object.values(PRODUCT_PAGE_MAP);
 const identity = await loadTs('src/marketing/legal/companyIdentity.ts');
 const partners = await loadTs('src/marketing/data/partners.ts');
+const { DECKS } = await loadTs('src/marketing/data/decks.ts');
 
 /** The partner program, from src/marketing/data/partners.ts (the page's own source). */
 function partnerLines() {
@@ -75,6 +76,12 @@ function partnerLines() {
   ).join(', ');
   return [
     `- [TopEdge AI Partner Program](${url(partners.PARTNERS_PATH)}): agencies, freelancers, creators and Shopify consultants earn recurring commission on every payment a referred client makes on a paid plan billed by TopEdge AI, calculated before GST: ${tiers}. Each commission goes through a ${partners.PARTNER_HOLD_DAYS}-day check period, then it is approved and paid on the ${partners.PARTNER_PAYOUT_DAY}st of the next month by UPI or bank transfer, with no minimum payout. Referral links are remembered for ${partners.PARTNER_COOKIE_DAYS} days, last partner click wins. Free to join at ${partners.PARTNER_PORTAL_URL}.`,
+    // The decks answer "what exactly do I earn" in full, and an agent that
+    // cannot find them falls back to guessing from the page summary.
+    ...DECKS.map(
+      (d) =>
+        `- [${d.title}](${assetUrl(d.pdfPath)}): PDF, ${d.slides.length} slides, updated ${d.updated}. ${d.audience}. ${d.summary} Readable slide by slide on ${url(partners.PARTNERS_PATH)}.`,
+    ),
   ];
 }
 
@@ -129,6 +136,18 @@ function url(p) {
     );
   }
   return abs;
+}
+
+/**
+ * A downloadable file, not a page: it is never in the sitemap, so url() would
+ * reject it. It still has to exist, and check-llms.mjs holds it to that.
+ */
+function assetUrl(p) {
+  const rel = String(p).replace(/^\//, '');
+  if (!fs.existsSync(path.join(root, 'public', rel))) {
+    throw new Error(`generate-llms: ${p} is not in public/`);
+  }
+  return `${SITE}/${rel}`;
 }
 
 const gstLine = GST_FOOTNOTE;

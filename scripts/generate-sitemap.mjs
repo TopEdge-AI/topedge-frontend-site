@@ -57,6 +57,8 @@ function lastmodFor(p) {
   if (p === '/contact') return dates.contact || dates.featurePages;
   if (p === '/about') return dates.about || dates.featurePages;
   if (p === '/integrations') return dates.integrations || dates.featurePages;
+  if (p === '/partners') return dates.partners || dates.featurePages;
+  if (p === '/partners/terms') return dates.partnersTerms || dates.featurePages;
   // Both multi-vendor boards are built from the same approved cells, so they
   // share one content date.
   if (p.startsWith('/compare/topedge-vs-')) return dates.compareThreeWay;

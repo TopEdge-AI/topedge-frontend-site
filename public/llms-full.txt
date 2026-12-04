@@ -585,6 +585,8 @@ Most problems are one of four things: a journey left in Draft, a template not Ap
 ## Partner program
 
 - [TopEdge AI Partner Program](https://topedgeai.com/partners): agencies, freelancers, creators and Shopify consultants earn recurring commission on every payment a referred client makes on a paid plan billed by TopEdge AI, calculated before GST: 20% for 1 to 4 paying clients, 30% for 5 to 9 paying clients, 40% for 10 or more paying clients. Each commission goes through a 7-day check period, then it is approved and paid on the 1st of the next month by UPI or bank transfer, with no minimum payout. Referral links are remembered for 90 days, last partner click wins. Free to join at https://partners.topedgeai.com.
+- [Partner program deck](https://topedgeai.com/decks/topedge-ai-partner-program-deck.pdf): PDF, 16 slides, updated 2026-12-03. For agencies, freelancers, creators and consultants. The whole referral offer in sixteen slides: the rates, the tiers, what each plan pays you and how a payout reaches your bank. Readable slide by slide on https://topedgeai.com/partners.
+- [Agency proposal deck](https://topedgeai.com/decks/topedge-ai-agency-proposal-deck.pdf): PDF, 11 slides, updated 2026-12-03. For agencies that build and launch Shopify stores. The managed track for agencies that build and launch stores: your client pays one yearly price, we run the suite after handover, and you keep the relationship. Readable slide by slide on https://topedgeai.com/partners.
 
 ## Compare boards
 
