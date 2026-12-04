@@ -43,7 +43,30 @@ const dist = path.join(root, 'dist');
 const SITE = 'https://topedgeai.com';
 
 const basePath = (u) => String(u || '').split('?')[0];
-const toLocal = (u) => basePath(u).replace(SITE, '');
+
+/**
+ * Films are served from the media CDN (S3 + CloudFront) when mediaCdn.json
+ * lists them, so both the <source src> on the page and the contentUrl in the
+ * markup can be absolute CDN URLs. Strip that origin as well as our own, so a
+ * CDN-served film still resolves to the repo path and the checks below (the
+ * player names it, the file exists, one page claims it) keep working.
+ */
+const CDN_ORIGIN = (() => {
+  try {
+    const m = JSON.parse(
+      fs.readFileSync(path.join(root, 'src/marketing/data/generated/mediaCdn.json'), 'utf8'),
+    );
+    return String(m.origin || '').replace(/\/$/, '');
+  } catch {
+    return '';
+  }
+})();
+
+const toLocal = (u) => {
+  let v = basePath(u).replace(SITE, '');
+  if (CDN_ORIGIN && v.startsWith(CDN_ORIGIN)) v = v.slice(CDN_ORIGIN.length);
+  return v;
+};
 
 function htmlFiles() {
   const out = [];
@@ -89,14 +112,14 @@ function playerSources(html) {
   for (const m of html.matchAll(/<video\b[^>]*>([\s\S]*?)<\/video>/gi)) {
     const [tag] = m[0].match(/<video\b[^>]*>/i) || [''];
     const direct = tag.match(/\ssrc=["']([^"']+)["']/i);
-    if (direct) found.add(basePath(direct[1]));
+    if (direct) found.add(toLocal(direct[1]));
     for (const s of m[1].matchAll(/<source\b[^>]*\ssrc(?:Set)?=["']([^"']+)["']/gi)) {
-      found.add(basePath(s[1]));
+      found.add(toLocal(s[1]));
     }
   }
   // Self-closing <video src=... /> with no closing tag.
   for (const m of html.matchAll(/<video\b[^>]*\ssrc=["']([^"']+)["'][^>]*\/?>/gi)) {
-    found.add(basePath(m[1]));
+    found.add(toLocal(m[1]));
   }
   return found;
 }
@@ -115,6 +138,7 @@ function main() {
   const claims = new Map(); // contentUrl -> [pages]
   let pagesWithVideo = 0;
   let hosted = 0; // VideoObjects pointing at a player we do not serve (YouTube)
+  const pagesCarryingVideo = new Set();
 
   for (const file of htmlFiles()) {
     const rel = `/${path.relative(dist, file)}`.replace(/\.html$/, '');
@@ -122,6 +146,7 @@ function main() {
     const nodes = videoNodes(html);
     if (!nodes.length) continue;
     pagesWithVideo += 1;
+    pagesCarryingVideo.add(rel);
     const sources = playerSources(html);
 
     for (const node of nodes) {
@@ -178,6 +203,30 @@ function main() {
       // (3) one clip, one watch page
       if (!claims.has(content)) claims.set(content, []);
       claims.get(content).push(rel);
+    }
+  }
+
+  // (4) the video sitemap and the page markup must name the same videos.
+  // They are generated from one JSON, so a mismatch means one of them was
+  // hand-edited or a generator did not re-run.
+  const sitemapFile = path.join(dist, 'sitemap.xml');
+  if (fs.existsSync(sitemapFile)) {
+    const xml = fs.readFileSync(sitemapFile, 'utf8');
+    const inSitemap = new Set();
+    for (const m of xml.matchAll(/<url><loc>([^<]+)<\/loc>[\s\S]*?<\/url>/g)) {
+      if (m[0].includes('<video:video>')) {
+        inSitemap.add(m[1].replace(SITE, '').replace(/\/$/, '') || '/');
+      }
+    }
+    for (const page of pagesCarryingVideo) {
+      if (!inSitemap.has(page)) {
+        problems.push(`${page}: carries VideoObject but has no <video:video> entry in sitemap.xml`);
+      }
+    }
+    for (const page of inSitemap) {
+      if (!pagesCarryingVideo.has(page)) {
+        problems.push(`${page}: has a <video:video> sitemap entry but the page carries no VideoObject`);
+      }
     }
   }
 

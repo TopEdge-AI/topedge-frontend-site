@@ -73,6 +73,106 @@ function lastmodFor(p) {
   return dates.featurePages;
 }
 
+
+/**
+ * Video sitemap entries, from the same JSON the feature pages emit VideoObject
+ * from (src/marketing/data/featureFilms.json) plus any blog post carrying a
+ * `video`. Google documents the video extension as a discovery route for
+ * videos it would otherwise have to find by rendering the page
+ * (developers.google.com/search/docs/crawling-indexing/sitemaps/video-sitemaps).
+ *
+ * `content_loc` is the film's bytes on the media CDN, the same URL the page's
+ * <source> names. For the YouTube film we do not host the bytes, so that entry
+ * uses `player_loc` instead, which is what Google asks for in that case.
+ */
+function loadFilmVideos() {
+  const byPath = new Map();
+  const filmsPath = path.join(root, 'src/marketing/data/featureFilms.json');
+  const cdnPath = path.join(root, 'src/marketing/data/generated/mediaCdn.json');
+  if (!fs.existsSync(filmsPath)) return byPath;
+  const { version, films } = JSON.parse(fs.readFileSync(filmsPath, 'utf8'));
+  let origin = '';
+  let cdnFiles = new Set();
+  if (fs.existsSync(cdnPath)) {
+    const m = JSON.parse(fs.readFileSync(cdnPath, 'utf8'));
+    origin = String(m.origin || '').replace(/\/$/, '');
+    cdnFiles = new Set(m.files || []);
+  }
+  for (const film of Object.values(films)) {
+    const onCdn = origin && cdnFiles.has(film.src);
+    byPath.set(film.page, {
+      title: film.name,
+      description: film.description,
+      thumbnail: `${SITE}${film.poster}`,
+      contentLoc: `${onCdn ? origin : SITE}${film.src}?v=${version}`,
+      duration: isoToSeconds(film.duration),
+      publicationDate: film.uploadDate,
+    });
+  }
+  return byPath;
+}
+
+/** "PT2M40S" -> 160. Google's video sitemap wants seconds, not ISO 8601. */
+function isoToSeconds(iso) {
+  const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(String(iso || ''));
+  if (!m) return null;
+  return Number(m[1] || 0) * 3600 + Number(m[2] || 0) * 60 + Number(m[3] || 0);
+}
+
+/** Blog posts that embed a video of ours (BlogPost `video`). */
+function loadBlogVideos() {
+  const byPath = new Map();
+  for (const file of ['blogPostsQ4.ts', 'blogPosts.ts', 'blogPostsRoundups.ts']) {
+    const f = path.join(root, 'src/data', file);
+    if (!fs.existsSync(f)) continue;
+    const src = fs.readFileSync(f, 'utf8');
+    // `video:` sits above `slug:` in the post object, so read the block first
+    // and then take the next slug after it.
+    for (const m of src.matchAll(/video:\s*\{([\s\S]*?)\n    \},([\s\S]*?)slug:\s*'([^']+)'/g)) {
+      const blk = m[1];
+      const slug = m[3];
+      const g = (k) => (blk.match(new RegExp(k + ":\\s*'([^']*)'")) || [])[1];
+      const id = g('youtubeId');
+      if (!id) continue;
+      byPath.set(`/blog/${slug}`, {
+        title: g('name'),
+        description: g('description'),
+        thumbnail: `${SITE}${g('poster')}`,
+        playerLoc: `https://www.youtube.com/embed/${id}`,
+        duration: isoToSeconds(g('duration')),
+        publicationDate: g('uploadDate'),
+      });
+    }
+  }
+  return byPath;
+}
+
+const xmlEscape = (s) =>
+  String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+function videoBlock(v) {
+  if (!v) return '';
+  const loc = v.contentLoc
+    ? `      <video:content_loc>${xmlEscape(v.contentLoc)}</video:content_loc>`
+    : `      <video:player_loc>${xmlEscape(v.playerLoc)}</video:player_loc>`;
+  return (
+    `\n    <video:video>\n` +
+    `      <video:thumbnail_loc>${xmlEscape(v.thumbnail)}</video:thumbnail_loc>\n` +
+    `      <video:title>${xmlEscape(v.title)}</video:title>\n` +
+    `      <video:description>${xmlEscape(v.description)}</video:description>\n` +
+    `${loc}\n` +
+    (v.duration ? `      <video:duration>${v.duration}</video:duration>\n` : '') +
+    (v.publicationDate
+      ? `      <video:publication_date>${v.publicationDate}</video:publication_date>\n`
+      : '') +
+    `      <video:family_friendly>yes</video:family_friendly>\n` +
+    `      <video:live>no</video:live>\n` +
+    `    </video:video>\n  `
+  );
+}
+
+const videosByPath = new Map([...loadFilmVideos(), ...loadBlogVideos()]);
+
 /**
  * Canonical locs: no trailing slash (matches React Router + MarketingSEO).
  * Prerender writes `path.html` so Netlify serves these with HTTP 200 (no slash redirect).
@@ -82,15 +182,16 @@ const urls = paths
   .map((p) => {
     const loc = p === '/' ? `${SITE}/` : `${SITE}${p}`;
     const changefreq = p === '/' || p === '/blog' || p === '/docs' ? 'weekly' : 'monthly';
-    return `  <url><loc>${loc}</loc><lastmod>${lastmodFor(p)}</lastmod><changefreq>${changefreq}</changefreq><priority>${priorityFor(p)}</priority></url>`;
+    const video = videoBlock(videosByPath.get(p));
+    return `  <url><loc>${loc}</loc><lastmod>${lastmodFor(p)}</lastmod><changefreq>${changefreq}</changefreq><priority>${priorityFor(p)}</priority>${video}</url>`;
   })
   .join('\n');
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
 ${urls}
 </urlset>
 `;
 
 fs.writeFileSync(out, xml, 'utf8');
-console.log(`✅ Wrote ${out} (${paths.length} URLs, truthful lastmod)`);
+console.log(`✅ Wrote ${out} (${paths.length} URLs, ${videosByPath.size} with video, truthful lastmod)`);

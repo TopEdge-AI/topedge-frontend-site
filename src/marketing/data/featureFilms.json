@@ -1,0 +1,113 @@
+{
+  "version": "20261119d",
+  "films": {
+    "flow-builder": {
+      "page": "/features/flow-builder",
+      "src": "/marketing/feature-clips/home/flow.mp4",
+      "poster": "/marketing/feature-clips/home/flow-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "The TopEdge AI WhatsApp flow builder for Shopify",
+      "description": "A silent product film of the TopEdge AI flow builder: a Shopify order arriving, the branch that reads it, and the WhatsApp message the branch sends."
+    },
+    "opt-in-tools": {
+      "page": "/features/opt-in-tools",
+      "src": "/marketing/feature-clips/home/optin.mp4",
+      "poster": "/marketing/feature-clips/home/optin-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-11-17",
+      "name": "WhatsApp opt-in popups for a Shopify store",
+      "description": "A silent product film of the TopEdge AI opt-in tools: the popup a shopper sees on a Shopify storefront and the consented WhatsApp contact it creates."
+    },
+    "campaigns": {
+      "page": "/features/campaigns",
+      "src": "/marketing/feature-clips/home/campaigns.mp4",
+      "poster": "/marketing/feature-clips/home/campaigns-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "WhatsApp broadcast campaigns for Shopify, measured in rupees",
+      "description": "A silent product film of the TopEdge AI campaigns screen: building a WhatsApp broadcast to a Shopify segment and the revenue reporting beside it."
+    },
+    "audience-crm": {
+      "page": "/features/audience-crm",
+      "src": "/marketing/feature-clips/home/identity.mp4",
+      "poster": "/marketing/feature-clips/home/identity-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "The WhatsApp CRM for Shopify: one shopper, every order",
+      "description": "A silent product film of the TopEdge AI audience CRM: a single shopper profile joining a WhatsApp number to the Shopify orders behind it."
+    },
+    "journeys": {
+      "page": "/features/journeys",
+      "src": "/marketing/feature-clips/journeys/h.mp4",
+      "poster": "/marketing/feature-clips/journeys/h-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "Shopify WhatsApp journeys for carts and COD",
+      "description": "A silent product film of the TopEdge AI journey builder: an abandoned cart and a cash-on-delivery order each taking their own WhatsApp path."
+    },
+    "tracking-pixel": {
+      "page": "/features/analytics",
+      "src": "/marketing/feature-clips/home/pixel.mp4",
+      "poster": "/marketing/feature-clips/home/pixel-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "The Shopify visitor tracking pixel in TopEdge AI",
+      "description": "A silent product film of the TopEdge AI tracking pixel: a Shopify storefront visit being recognised and the browsing it reports back."
+    },
+    "ai-brain": {
+      "page": "/features/ai-brain",
+      "src": "/marketing/feature-clips/brain/h.mp4",
+      "poster": "/marketing/feature-clips/brain/h-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "A WhatsApp AI agent for Shopify, on your own keys",
+      "description": "A silent product film of the TopEdge AI agent: a shopper question on WhatsApp answered from the store catalogue, with the model keys set by the merchant."
+    },
+    "meta-manager": {
+      "page": "/features/meta-manager",
+      "src": "/marketing/feature-clips/meta/h.mp4",
+      "poster": "/marketing/feature-clips/meta/h-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "WhatsApp template approval inside TopEdge AI",
+      "description": "A silent product film of the TopEdge AI Meta manager: a WhatsApp template written, submitted to Meta and waiting on its approval state."
+    },
+    "chat-rules": {
+      "page": "/features/chat-rules",
+      "src": "/marketing/feature-clips/rules/h.mp4",
+      "poster": "/marketing/feature-clips/rules/h-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "WhatsApp chat routing rules for a Shopify support team",
+      "description": "A silent product film of the TopEdge AI chat rules: an incoming WhatsApp conversation being routed to the right inbox by rule."
+    },
+    "warranty": {
+      "page": "/features/warranty",
+      "src": "/marketing/feature-clips/warranty/h.mp4",
+      "poster": "/marketing/feature-clips/warranty/h-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "Shopify warranty registration on WhatsApp",
+      "description": "A silent product film of TopEdge AI warranty registration: a buyer registering a product on WhatsApp and the record it writes against the Shopify order."
+    },
+    "profit-loss": {
+      "page": "/features/profit-loss",
+      "src": "/marketing/feature-clips/home/profit.mp4",
+      "poster": "/marketing/feature-clips/home/profit-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "Shopify profit and loss for India in TopEdge AI",
+      "description": "A silent product film of the TopEdge AI profit and costs screen: Shopify revenue with shipping, COD and message costs taken off it."
+    },
+    "intent-detection": {
+      "page": "/features/intent-detection",
+      "src": "/marketing/feature-clips/home/intent.mp4",
+      "poster": "/marketing/feature-clips/home/intent-poster.jpg",
+      "duration": "PT12S",
+      "uploadDate": "2026-11-17",
+      "name": "WhatsApp intent detection before the AI spends tokens",
+      "description": "A silent product film of TopEdge AI intent detection: an incoming WhatsApp message being classified and routed before any model is called."
+    }
+  }
+}

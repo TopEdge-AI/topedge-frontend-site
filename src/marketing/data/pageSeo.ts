@@ -562,7 +562,10 @@ export function videoObjectJsonLd(demo: {
   poster: string;
   duration?: string;
 }) {
-  const abs = (p: string) => `${SITE_URL}${p.split('?')[0]}`;
+  // A film served from the media CDN arrives here already absolute. Prefixing
+  // SITE_URL to it would name a file we do not serve, which is the "Google
+  // fetched the file and found nothing" failure all over again.
+  const abs = (p: string) => (/^https?:\/\//i.test(p) ? p.split('?')[0] : `${SITE_URL}${p.split('?')[0]}`);
   return {
     '@context': 'https://schema.org',
     '@type': 'VideoObject',

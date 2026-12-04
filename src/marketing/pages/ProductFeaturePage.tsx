@@ -29,6 +29,8 @@ import { PrimaryButton, GhostButton } from '../components/ui';
 import { ScenesContext, ScenePlaceholder, usePageScenes, useScene } from '../components/visuals';
 import { AccentContext, MeshContext, SceneSlotContext } from '../components/visuals/kit';
 import { FeatureClip, clipFor, hasClips } from '../components/visuals/clips';
+import { FEATURE_FILM_VERSION, featureFilmFor } from '../data/featureFilms';
+import { mediaUrl } from '../lib/media';
 import '../styles/product-feature.css';
 import '../styles/feature-premium.css';
 
@@ -169,6 +171,10 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
   // used to carry is no longer on the page, so it gets no VideoObject either.
   const heroClip = clipFor(page.id, 'h');
   const heroDemo = !heroClip && page.hero.kind === 'video' ? demoAssetBySrc(page.hero.src) : undefined;
+  // The launch film that replaced that screen recording, described for search
+  // (featureFilms.ts). Until 4 Dec 2026 a page with a clip emitted no video
+  // markup at all, so twelve product films were invisible to Google.
+  const heroFilm = heroClip ? featureFilmFor(page.id) : undefined;
   // Pages whose every slot plays a film skip the coded-scene chunk entirely.
   const scenes = usePageScenes(hasClips(page.id) ? '' : page.id);
   const HeroScene =
@@ -219,6 +225,19 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
           // eligible for a video result. Only pages whose clip this catalog
           // describes get markup — no invented names or dates.
           ...(heroDemo ? [videoObjectJsonLd(heroDemo)] : []),
+          ...(heroFilm
+            ? [
+                videoObjectJsonLd({
+                  name: heroFilm.name,
+                  description: heroFilm.description,
+                  uploadDate: heroFilm.uploadDate,
+                  // Same URL the <video> on this page loads, CDN included.
+                  src: mediaUrl(`${heroFilm.src}?v=${FEATURE_FILM_VERSION}`),
+                  poster: heroFilm.poster,
+                  duration: heroFilm.duration,
+                }),
+              ]
+            : []),
         ]}
       />
       <MarketingPage className="mkt-pf fx">
