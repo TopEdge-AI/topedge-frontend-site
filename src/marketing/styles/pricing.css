@@ -3244,3 +3244,140 @@
     transform: none;
   }
 }
+
+/* ===================================================================
+   Plan cards, centred (owner, 4 Dec 2026)
+   Everything in a plan cell reads down the middle, the button keeps
+   its icon and arrow next to the words rather than pinned to the
+   edges, and the three cells carry three surfaces: Launch on lilac,
+   Growth on violet, Scale on ink.
+   =================================================================== */
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__panel,
+.mkt-pricing.fx .mkt-plan--launch .mkt-plan__panel,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__panel,
+.mkt-pricing.fx .mkt-plan--emphasis .mkt-plan__panel {
+  align-items: center;
+  text-align: center;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__title-row {
+  justify-content: center;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__price-row {
+  align-items: center;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__day {
+  align-self: center;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__blurb,
+.mkt-pricing.fx .mkt-plan .mkt-plan__period {
+  text-align: center;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__features {
+  text-align: center;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__kicker {
+  text-align: center;
+}
+
+/* Each limit is one centred line: the label, then the figure. */
+.mkt-pricing.fx .mkt-plan .mkt-plan__meters li {
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__meter-value {
+  text-align: center;
+}
+
+/* The arrow belongs to the words, not to the far edge of the pill. */
+.mkt-pricing.fx .mkt-plan__cta-arrow {
+  margin-left: 0;
+}
+
+.mkt-pricing.fx .mkt-plan .mkt-plan__cta,
+.mkt-pricing.fx .mkt-trialrow__cta {
+  justify-content: center;
+  gap: 0.45rem;
+}
+
+/* ——— Launch: lilac ——— */
+.mkt-pricing.fx .mkt-plan--launch {
+  background: #f3efff;
+}
+
+.mkt-pricing.fx .mkt-plan--launch .mkt-plan__meters li {
+  border-bottom-color: #e2d8fa;
+}
+
+.mkt-pricing.fx .mkt-plan--launch .mkt-plan__cta--ghost {
+  border-color: #d8ccf8;
+  background: #fff;
+}
+
+.mkt-pricing.fx .mkt-plan--launch .mkt-plan__cta--ghost:hover {
+  border-color: var(--mkt-violet);
+  background: #fff;
+}
+
+/* ——— Scale: ink, reversed ——— */
+.mkt-pricing.fx .mkt-plan--scale {
+  background: #0c1222;
+}
+
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__name,
+.mkt-pricing.fx .mkt-plan--scale .mkt-price--lg,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__kicker,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__meter-value {
+  color: #fff;
+}
+
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__period,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__blurb,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__day,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__meters li {
+  color: #c7cbd6;
+}
+
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__meters li {
+  border-bottom-color: rgba(255, 255, 255, 0.16);
+}
+
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__meters li.is-locked,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__meters li.is-locked .mkt-plan__meter-value {
+  color: #8a91a1;
+}
+
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__cta--ghost {
+  border-color: rgba(255, 255, 255, 0.28);
+  background: transparent;
+  color: #fff;
+}
+
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__cta--ghost:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__cta-icon,
+.mkt-pricing.fx .mkt-plan--scale .mkt-plan__cta-arrow {
+  color: #fff;
+}
+
+/* Three filled cells need no dividers between them. */
+.mkt-pricing.fx .mkt-plan + .mkt-plan {
+  border-left-color: transparent;
+}
+
+@media (max-width: 900px) {
+  .mkt-pricing.fx .mkt-plan + .mkt-plan {
+    border-top-color: transparent;
+  }
+}
