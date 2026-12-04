@@ -66,6 +66,24 @@ export function clipFor(pageId: string, slot: string): Clip | null {
   return null;
 }
 
+/**
+ * True while the Playwright prerender is rendering the page.
+ *
+ * The hero swaps itself for a still image when its last <source> fires an
+ * error. That is the right behaviour in a browser, and the wrong thing to
+ * freeze into the saved HTML: the prerender container does not always finish
+ * fetching a film from the media CDN, and when it did not, every feature page
+ * shipped the fallback <img> and no <video> at all. Googlebot therefore saw no
+ * video on any feature page (checked live, 4 Dec 2026). The flag is set by
+ * scripts/prerender-marketing.mjs before any page script runs.
+ */
+function isPrerender() {
+  return (
+    typeof window !== 'undefined' &&
+    Boolean((window as Window & { __TOPEDGE_PRERENDER__?: boolean }).__TOPEDGE_PRERENDER__)
+  );
+}
+
 const PHONE = '(max-width: 640px)';
 const PHONE_HERO = '(max-width: 767px)';
 const REDUCED = '(prefers-reduced-motion: reduce)';
@@ -114,7 +132,10 @@ function HeroClip({ clip, label, fallback }: { clip: Clip; label: string; fallba
     v.muted = true;
     v.play().catch(() => {});
     const last = v.querySelector('source:last-of-type');
-    const onError = () => setFailed(true);
+    // Keep the player in the saved HTML even if this one fetch did not land.
+    const onError = () => {
+      if (!isPrerender()) setFailed(true);
+    };
     last?.addEventListener('error', onError);
     // Stop decoding once it scrolls away; resume on return.
     const io = new IntersectionObserver(([e]) => (e.isIntersecting ? v.play().catch(() => {}) : v.pause()), { threshold: 0 });
