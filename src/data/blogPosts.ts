@@ -3561,6 +3561,19 @@ export const blogPosts: BlogPost[] = [
       'WhatsApp Business API Shopify',
       'WhatsApp automation software Shopify',
     ],
+    itemList: [
+      { name: 'TopEdge AI', url: 'https://apps.shopify.com/topedge-ai', description: 'All-in-one D2C software for Shopify stores. Cart recovery, COD confirmation and an inbox on one record, from ₹1,999 a month including GST, with 0% markup on Meta\'s rates.' },
+      { name: 'Getgabs', url: 'https://apps.shopify.com/getgabs-whatsapp-chatbot-api', description: 'Lowest published rupee plans at 0% markup, but Shopify cart reminders and order updates start on Plus at ₹1,499 a month, not the ₹699 Basic.' },
+      { name: 'Zoko', url: 'https://apps.shopify.com/whatsapp-button-chat', description: 'Built for selling from a catalogue inside the WhatsApp thread. Billed in USD from $49.99, with $0.015 per conversation on Starter.' },
+      { name: 'Interakt', url: 'https://apps.shopify.com/interakt-marketing', description: 'Suits teams already on Interakt\'s web plans. Cart reminders and Shopify workflow actions are listed only on Premier at $99 a month.' },
+      { name: 'DelightChat', url: 'https://apps.shopify.com/delightchat-ecommerce-customer-service', description: 'A shared inbox first, from $29 a month with 500 human-replied tickets. It adds WhatsApp charges without publishing the India rate.' },
+      { name: 'Dondy', url: 'https://apps.shopify.com/dondy-marketing-ai', description: 'The cheapest way to test WhatsApp: a free chat button. Automated recovery and the official API start at $79.99 a month.' },
+      { name: 'WATI', url: 'https://apps.shopify.com/wati-abandonedcart-recovery', description: 'Best when several agents share one number, from ₹2,999 a month. Its Growth rate card adds about 20% to Meta\'s India marketing rate.' },
+      { name: 'AiSensy', url: 'https://apps.shopify.com/aisensy-whatsapp-marketing', description: 'Built for broadcast volume in India. Charges ₹1.09 per marketing message against Meta\'s ₹0.8631, about 26% above the rate it resells.' },
+      { name: 'Updatrr', url: 'https://apps.shopify.com/prizma-updatrr', description: 'A light Shopify-native app from $29.99 a month that states it adds no markup on Meta\'s conversation fees. India rates sit inside the dashboard.' },
+      { name: 'Bitespeed', url: 'https://apps.shopify.com/bitespeed-fb-messenger-chatbot', description: 'Publishes no price. Its pricing page redirects to a demo request, so the figure is negotiated per account.' },
+      { name: 'WhatsApp by Meta', url: 'https://apps.shopify.com/whatsapp', description: 'Free to install, with Meta billing each message. No COD confirmation, no branching journeys and no team inbox, so a COD-heavy store needs more.' },
+    ],
     faqs: [
       {
         question: 'What is the best WhatsApp app for Shopify?',

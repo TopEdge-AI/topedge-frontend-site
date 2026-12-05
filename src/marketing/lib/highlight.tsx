@@ -25,7 +25,18 @@ export function highlightTitle(
   const text = title.trim();
   // `stacked` sets the highlighted phrase on its own line under the lead-in, the
   // way the closing CTA card and the review wall set their titles.
-  const gap = stacked ? <br /> : ' ';
+  // A bare <br/> is not a word boundary to a text extractor, so a stacked title
+  // came out of AI answers and page-text tools as "yourShopify store". The
+  // space before the break restores the boundary and collapses invisibly at the
+  // end of a rendered line, so nothing moves on screen (GEO audit, 5 Dec 2026).
+  const gap = stacked ? (
+    <>
+      {' '}
+      <br />
+    </>
+  ) : (
+    ' '
+  );
 
   if (phrase) {
     const i = text.indexOf(phrase);
