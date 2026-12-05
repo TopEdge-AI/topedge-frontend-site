@@ -2,6 +2,11 @@
 name: topedge-positioning
 description: How TopEdge AI describes itself on every page, post, schema field, listing and llms file. Use before writing any copy that names TopEdge AI, any "where TopEdge AI fits" section, any meta description, Organization or SoftwareApplication schema, directory listing or About text.
 ---
+> **Precedence (5 December 2026).** `seo-audit/DAILY-PROMPT.md` is the one source of truth for
+> the rules. Where this skill disagrees with it, DAILY-PROMPT wins. This file is how-to for its
+> page type; it must not restate a global rule, because a restated rule drifts. If you find a
+> rule here that contradicts DAILY-PROMPT, fix it here and tell the owner.
+
 
 # TopEdge AI positioning (owner, 22 Nov 2026)
 

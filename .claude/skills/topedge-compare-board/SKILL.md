@@ -2,6 +2,11 @@
 name: topedge-compare-board
 description: Refresh a TopEdge AI two-way comparison board (/compare/<competitor>) to the 24 Nov 2026 template modelled on WATI's vs pages, with dated competitor facts, keyword-safe titles, a numbered FAQ and the capability board kept as it is. Use for PLAN-AND-LOG section 3c (Track C) or any request to improve a compare page.
 ---
+> **Precedence (5 December 2026).** `seo-audit/DAILY-PROMPT.md` is the one source of truth for
+> the rules. Where this skill disagrees with it, DAILY-PROMPT wins. This file is how-to for its
+> page type; it must not restate a global rule, because a restated rule drifts. If you find a
+> rule here that contradicts DAILY-PROMPT, fix it here and tell the owner.
+
 
 # TopEdge AI compare board refresh (Track C)
 

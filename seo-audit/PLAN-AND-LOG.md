@@ -2,6 +2,31 @@
 
 **This file is the one plan and the one log.** From 24 Nov 2026 the plan runs to Day 37: section 8 holds the 30-day plan, the working method and the care list, written from the full audit in `2026-11-24/full-audit/`. It lives in the repo so every Claude account and session can read it. Every session reads it first and writes its day's log row at the end. It replaces the claude.ai docs (NNh35xPQKRDFbPQFoPyrEz and Rapg6dht2P14bug5nC7xH4) and `2026-11-15/00-AUDIT-AND-14-DAY-PLAN.md` from Day 1 below. Research from 15 Nov in `2026-11-15/` still stands.
 
+## 0. Which file wins (read this first, added 5 December 2026)
+
+**`seo-audit/DAILY-PROMPT.md` is the one source of truth for the rules.** This file is the plan,
+the day rows and the log. Where the two disagree on a rule, DAILY-PROMPT wins. Nothing here
+should restate a rule from there; a restated rule drifts, which is exactly what happened to the
+"Meta Business Partner" badge on 5 December 2026.
+
+**Sections 1 to 4 below are superseded and kept only as history.** They are the 15-day plan that
+ran from 18 November. The live plan is **section 8**:
+
+| What you want | Where it is now | Superseded |
+|---|---|---|
+| The rules | `DAILY-PROMPT.md` | section 8.6 no longer restates them |
+| Today's page and track | **8.3** (Days 18 to 37) and **8.8** (Track F) | section 3 (the 15 days) |
+| Targets | **8.4** (Day 37) | section 4 (2 Dec) |
+| How a session works | **8.5** | section 2 |
+| New blog post queue | **8.7** | |
+| The daily log | **section 5**, newest first. Still live, never delete a row | |
+| Landing page map | **3b**, still live | |
+| Compare board schedule | **3c**, all 13 done, accuracy refreshes only | |
+
+Dated folders under `seo-audit/<date>/` are evidence, never rules.
+
+---
+
 ## 1. Goal
 
 Move our ICP pages that already rank on Google pages 2 to 5 (average position 11 to 50) up to page 1. No new pages for impressions' sake.
@@ -18,7 +43,7 @@ Move our ICP pages that already rank on Google pages 2 to 5 (average position 11
 - **Home page and feature pages are frozen** except for factual corrections, and a title or H1 fix when a feature page is the owner of a landing-page keyword (only /features/cod-confirmation today). Ranking work happens on blog posts and landing pages, the way most SaaS sites do it.
 - **Google policies:** every page passes the people-first gate and the spam-policy table in `2026-11-20/01-google-ai-content-guidance.md` section 7. Doorway abuse is the specific risk for landing pages: each one must answer its own query fully and differ in substance.
 
-## 2. Every day, in this order
+## 2. Every day, in this order (SUPERSEDED by 8.5; kept as history)
 
 1. **Read** this file (plan, last log row, open items), memory, then `git fetch`, `git status` and `git log` (other sessions push to the same branch).
 2. **Search Console (OpenSEO, free):** index state of yesterday's page (`inspect_urls`); its queries since the change; refresh the striking-distance list: `get_search_console_performance`, dimensions query + page, country = ind, last 28 days, minPosition 8, minImpressions 3, excluding "spa". Re-rank the remaining days if a page moved.
@@ -42,7 +67,7 @@ Move our ICP pages that already rank on Google pages 2 to 5 (average position 11
 10. **Index:** `npm run indexnow -- <urls>`, OpenSEO `submit_indexnow_urls` (Bing, Yandex and others), and the owner's Search Console Request indexing list (full URLs).
 11. **Log:** add the day's row to section 5 and tick its status in section 3. Update memory only with new facts.
 
-## 3. The 15 days
+## 3. The 15 days (SUPERSEDED by 8.3; all rows Done, kept as history)
 
 **Day numbers are the owner's count: Day 1 = 15 Nov, Day 2 = 16 Nov, Day 3 = 18 Nov, one number per working session.** When the owner says "Day N", run the row labelled Day N. If that row is already Done, run the first row below it that is not Done and say so in one line. Days 1 and 2 ran the 15 Nov plan (section 7). Scorecards: every Monday, Day 10 (25 Nov) and Day 17 (2 Dec).
 
@@ -120,7 +145,7 @@ The owner asked for every comparison page to match the structure of WATI's own v
 | 12 | /compare/topedge-vs-wati-vs-interakt-vs-aisensy (four-way; "wati vs aisensy" 48 impressions @ 33.7 is rival-vs-rival, accuracy only) | 10 | Done 27 Nov (title now leads with TopEdge AI) |
 | 13 | /compare hub and /compare/alternatives (hub copy, board cards show each board's date) | 11 | Done 28 Nov (cards and hero chip show each board's read date; index rows rebuilt from this week's readings with a Read column and links to each alternatives post) |
 
-## 4. Targets for 2 Dec (Estimates, not promises)
+## 4. Targets for 2 Dec (SUPERSEDED by 8.4; read on the Day 17 scorecard, kept as history)
 
 | Measure | 18 Nov baseline | Target |
 |---|---|---|
@@ -257,7 +282,7 @@ Stop rule (kept from 15 Nov): if India commercial impressions are flat two weeks
 - [ ] Note (no action needed unless you want it): without WebGL the home page falls to the error screen in a browser; visitors still see the prerendered page, so it is masked. A fix touches the home hero, which is frozen.
 - [x] The RTO benchmark cover carries the "Meta Business Partner" badge. Correct: H4 closed 5 Dec 2026, the badge stays.
 
-## 7. History
+## 7. History (the 15 Nov plan, kept as history)
 
 - 15 and 16 Nov: the 15 Nov plan's Days 1 and 2 shipped (`2026-11-15/00-AUDIT-AND-14-DAY-PLAN.md`, Progress log).
 - 17 Nov: a cloud session ran the 10 Nov plan's Day 7 (RTO hub): shipping aggregators post, NDR section, Bitespeed pricing section, blog list cards, plus many feature-page films. It used the older 10 Nov plan's numbers and has no number in the owner's count.
@@ -416,16 +441,21 @@ Existing posts that already own the core topics (improve them in Track A, never 
 
 ### 8.6 What to take care of
 
-- **Google AI-content rules (owner, 30 Nov 2026: "we can't afford a penalty").** Every changed page passes the penalty-safety gate in `.claude/skills/google-search-policies/SKILL.md`, now including step 8 (human sign-off file in `seo-audit/<date>/review/`, signed by the owner within 24 hours, reverted if unsigned after 48), step 9 (one blog and one landing page a day at most) and step 10 (no invented authors or AI headshots). Google re-read 30 Nov: AI use is fine; unreviewed, inaccurate or mass-produced pages are what get hit, and titles, descriptions, schema and alt text must be reviewed too.
-- **Getgabs stays at #2 on /blog/best-whatsapp-apps-for-shopify (owner, 2 Dec 2026).** Do not move, demote or remove it in the table or the reviews; re-read its prices when the post is touched and keep the entry honest (Skip if line). Never mention why in published copy.
-- **The "Meta Business Partner" badge is confirmed (owner, 5 December 2026). Finding H4 is closed.** Leave it on covers, in the footer and anywhere else it appears. Do not strip it from an image, and do not raise it again as an open item. On 5 December a session removed it from the best-whatsapp-apps cover under the old "until I confirm it" rule and the owner reversed that the same day.
-- **Never** change a film, a video or a screenshot; never invent a review, a customer, a number or an author; never add Product schema; never use a humaniser.
-- Home and feature page copy is frozen except factual fixes. Their layout may follow the design system.
-- The capability board on compare pages stays as it is. Editing `compareCompetitors.ts` or `compareFeatureMatrix.ts` re-dates every older board.
-- Blog article bodies keep the 22 Nov SOP: always-open numbered FAQ cards, the plain yellow Direct answer box, the contents rail.
-- `/privacy`, `/terms` and the two landing pages are static HTML. Landing pages are generated by `scripts/generate-landing-pages.mjs` from `scripts/lp/`; edit the generator, never the output.
-- A new blog post needs four places to agree (post data, `BLOG_SLUGS`, both cover files, `sources.ts`).
-- Use 2027 in new or rewritten titles, descriptions and headings. Keep reading dates as read.
-- No em dashes. One contact email: team@topedgeai.com. Always "TopEdge AI".
-- Do not target chatbot, bulk sender, BSP or Meta Flows keywords, or rival-versus-rival queries.
-- The Yearly default on `/pricing` was chosen to protect annual plans. Do not change it without the owner (finding H5).
+**The rules are in `seo-audit/DAILY-PROMPT.md` and only there.** This section used to restate
+about a dozen of them. On 5 December 2026 one of those copies (the "Meta Business Partner" badge)
+had gone stale and a correct badge was stripped off a live cover because of it, so the copies are
+gone. Read DAILY-PROMPT sections 3 (business facts), 4 (truth rules), 5 (keyword rules), 7
+(on-page standard) and 10 (code, media and deploy) before you touch anything.
+
+Only two things live here, because they are plan decisions rather than rules and are written
+nowhere else:
+
+- **The capability board on compare pages stays as it is.** Editing `compareCompetitors.ts` or
+  `compareFeatureMatrix.ts` re-dates every older board, so a one-line change shows up as thirteen
+  pages updated today.
+- **The Yearly default on `/pricing` was chosen to protect annual plans (finding H5).** Do not
+  change it without the owner.
+
+Everything the owner has decided since 18 November is in the day rows above and in section 5. A
+decision that becomes a standing rule goes into DAILY-PROMPT, not back into this list.
+

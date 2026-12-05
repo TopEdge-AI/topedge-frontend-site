@@ -2,6 +2,11 @@
 name: google-search-policies
 description: Check any TopEdge AI page, plan or tactic against Google's spam policies, its AI-content guidance and the people-first rules before publishing. Use before writing or changing any page, when someone asks how to avoid a Google penalty or "AI detection", or when an SEO, AEO or GEO tactic is proposed.
 ---
+> **Precedence (5 December 2026).** `seo-audit/DAILY-PROMPT.md` is the one source of truth for
+> the rules. Where this skill disagrees with it, DAILY-PROMPT wins. This file is how-to for its
+> page type; it must not restate a global rule, because a restated rule drifts. If you find a
+> rule here that contradicts DAILY-PROMPT, fix it here and tell the owner.
+
 
 # Google search policies for TopEdge AI
 
@@ -36,7 +41,7 @@ Evidence and Google's sources: `seo-audit/2026-11-26/05-penalty-safety.md`. Site
 2. **Fact-check.** Build, then `node seo-audit/tools/fact-check.mjs dist <route> --out seo-audit/<date>/fact-check/<page>.md`. Every UNTRACED number must be (a) our arithmetic shown on the page, re-done by hand, (b) a count or a date, or (c) given a `sources.ts` entry read that day. Read every SOURCE sentence too: a matched number can still sit in a wrong sentence. Titles, descriptions, alt text and schema are in scope (Google names all four). Images: the alt must describe what is really in the image.
 3. **People-first and AI-pattern.** `people-first-audit.mjs` before and after (no new flag), plus claude-seo `content_quality.py` on the built HTML (AI-pattern 0, filler 0). Never use humaniser or paraphrasing tools.
 4. **Spam policies for the page type.** Landing page: doorway abuse (answers its own query; body shares at most a CTA with sibling pages). Any batch: scaled content (one blog and one landing page a day at most). Off-page: link spam (no bought, traded or seeded links). Third-party content: site reputation abuse (none on our domain). Scripts: no back-button handlers (`pushState`, `popstate`, `beforeunload` traps).
-5. **Honesty.** Real byline (Moksh Patel or Smit Tilva). Visible Updated date moves only for a substantial content change. Competitor facts read that day and dated. An honest-limits section. No partnership, badge or certification on a page or image unless it is verified (the Meta Business Partner badge is unverified until the owner confirms it: finding H4).
+5. **Honesty.** Real byline (Moksh Patel or Smit Tilva). Visible Updated date moves only for a substantial content change. Competitor facts read that day and dated. An honest-limits section. No partnership, badge or certification on a page or image unless it is verified. **The “Meta Business Partner” badge is verified: the owner confirmed it on 5 December 2026, finding H4 is closed, and it must never be stripped from a page, a footer or a cover image.**
 6. **Technical.** `npm run build:netlify` exit 0, dist audit (one H1, one canonical, JSON-LD parses, no Product type), `seo-diff.mjs` shows only intended title, description or H1 changes, sitemap and llms list the page.
 7. **Monthly (first session of each month).** Search Console Manual actions, Security issues, AI controls ("Search generative AI: Include") and Page indexing, read only. Log the result in PLAN-AND-LOG.
 

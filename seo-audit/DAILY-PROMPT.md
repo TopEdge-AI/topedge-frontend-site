@@ -1,7 +1,27 @@
-# Daily prompt (version 8, 2 Dec 2026)
+# Daily prompt (version 9, 5 December 2026)
 
-Paste everything below the line into a new session each day. Change only N and the date. N is the owner's own count (Day 1 = 15 Nov 2026; Day 15 ran on 2 Dec, so the next is **Day 16**). Run the row labelled Day N in `seo-audit/PLAN-AND-LOG.md`. If that row is already Done, run the first row below it that is not Done and say so in one line. Never restart the count, never run two days in one session.
+**This file is the one source of truth for the rules.** Where it disagrees with
+`PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
+older `seo-audit/<date>/` folder, **this file wins**. The other files hold the plan, the log and
+the how-to; they must not restate a rule from here, because a restated rule drifts. On 5 December
+2026 a stale copy of the badge rule in two other files caused a correct badge to be stripped from
+a live cover; that is why this precedence exists.
 
+Order of precedence, highest first:
+1. What the owner says in chat today.
+2. This file.
+3. `PLAN-AND-LOG.md` sections 8.1 to 8.8 (the plan, the day rows and the log).
+4. The project skills in `.claude/skills/` (how to build each page type).
+5. The account blog SOP skill (layout and editorial), except where section 5 here overrides it.
+
+Anything in `seo-audit/<date>/` is dated evidence, never a rule. Memory is point-in-time: verify
+against the code, and this file wins over memory.
+
+Paste everything below the line into a new session each day. Change only N and the date. N is the
+owner's own count (Day 1 = 15 Nov 2026; **Day 18 ran on 5 Dec, so the next is Day 19**). Run the
+row labelled Day N in `seo-audit/PLAN-AND-LOG.md` section 8.3, and the Day N row in section 8.8
+(Track F). If a row is already Done, run the first row below it that is not Done and say so in one
+line. Never restart the count, never run two days in one session.
 ---
 
 Continue TopEdge SEO, Day [N]. Today's date: [DD/MM/YY].
