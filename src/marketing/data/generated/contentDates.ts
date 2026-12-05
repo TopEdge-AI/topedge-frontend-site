@@ -8,7 +8,7 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-03',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-04',
+  blogPosts: '2026-12-05',
   /** Last edit of feature / product page content. */
   featurePages: '2026-11-25',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -16,7 +16,7 @@ export const CONTENT_DATES = {
 } as const;
 
 export const BLOG_DATES_BY_SLUG = {
-  "whatsapp-abandoned-cart-recovery-shopify": "2026-11-22",
+  "whatsapp-abandoned-cart-recovery-shopify": "2026-12-05",
   "ecommerce-automation-whatsapp-vs-email-india": "2026-10-21",
   "meta-whatsapp-cloud-api-shopify-templates": "2026-10-21",
   "whatsapp-shared-inbox-shopify-order-context": "2026-10-21",
@@ -32,7 +32,7 @@ export const BLOG_DATES_BY_SLUG = {
   "whatsapp-business-api-pricing-india": "2026-11-30",
   "dondy-alternative-shopify-india": "2026-11-08",
   "whatsapp-automation-for-shopify": "2026-12-03",
-  "best-whatsapp-apps-for-shopify": "2026-12-02",
+  "best-whatsapp-apps-for-shopify": "2026-12-05",
   "organic-vs-paid-ecommerce-marketing-2026": "2026-10-21",
   "cod-rto-benchmark-india-2026": "2026-11-29",
   "profitable-ecommerce-business-india": "2026-10-21",
@@ -47,7 +47,7 @@ export const BLOG_DATES_BY_SLUG = {
   "whatsapp-opt-in-shopify-india": "2026-10-21",
   "updatrr-alternative-shopify-india": "2026-11-08",
   "cod-to-prepaid-whatsapp-shopify-india": "2026-12-04",
-  "best-shopify-app-for-abandoned-cart-recovery-india": "2026-12-02",
+  "best-shopify-app-for-abandoned-cart-recovery-india": "2026-12-05",
   "ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution": "2026-11-01",
   "interakt-pricing-india": "2026-12-03",
   "wati-pricing-india": "2026-11-15",

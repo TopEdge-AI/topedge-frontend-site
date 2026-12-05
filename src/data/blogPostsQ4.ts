@@ -463,6 +463,11 @@ const BEST_CART_APP_FAQS: Faq[] = [
     answer:
       'Four things, in writing: which Shopify events it subscribes to, what cancels a pending send, where opt-in is stored and whether you can export it, and what it adds to Meta’s per-message rate. An app that cannot answer the last two is a compliance risk and a budget risk.',
   },
+  {
+    question: 'Do cart recovery plans flex with seasonal volume, and do unused credits roll over?',
+    answer:
+      'Mostly no. Flat plans such as TopEdge AI’s ₹1,999, ₹3,999 and ₹6,499 a month carry an order cap of 100, 800 and 1,500 a month, so a November peak means moving up a plan for that month rather than buying credits. Per-message pricing flexes on its own, because you only pay Meta’s ₹0.8631 for messages you actually send, and nothing is banked to expire. Ask any vendor selling message or conversation credits whether unused ones expire at the month end, because most do.',
+  },
 ];
 
 const FUNNEL_FAQS: Faq[] = [
@@ -2113,7 +2118,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid con
     ],
     slug: 'best-shopify-app-for-abandoned-cart-recovery-india',
     date: '2026-10-30',
-    updated: '2026-12-02',
+    updated: '2026-12-05',
     readTime: '18 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -2323,6 +2328,78 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid con
 <li>recovered revenue attributed to a step you can tune</li>
 </ul>
 <p>If none of those five matter to your store, you do not need an app. Saying so costs us a sale and saves you a subscription.</p>
+
+<h2 id="how-much-do-cart-abandonment-tools-cost">How much do cart abandonment tools cost, and how are cart recovery apps priced?</h2>
+<p>A cart recovery app for an Indian Shopify store costs the plan plus the messages. For a mid-size store at 500 to 1,500 orders a month that is roughly <strong>₹1,500 to ₹6,499</strong> a month for the plan and <strong>₹1,000 to ₹3,100</strong> a month for the reminders.</p>
+<p>The plan is the number vendors advertise. The messages are the number that decides what you actually pay, because they scale with your traffic and the plan does not.</p>
+<p>There are seven pricing shapes in this market, and they behave very differently as a store grows. Prices below were read on each vendor’s live page or Shopify App Store listing on the date shown.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead>
+<tr>
+<th>Pricing shape</th>
+<th>What you are charged for</th>
+<th>Published example, with the date it was read</th>
+<th>What happens when your volume doubles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Flat plan in rupees</strong></td>
+<td>One monthly price, usually with an order cap</td>
+<td>TopEdge AI ₹1,999, ₹3,999 and ₹6,499 a month including 18% GST, capped at 100, 800 and 1,500 orders a month (read 5 December 2026). AiSensy Basic ₹1,500; WATI Growth ₹2,999 (read 24 November 2026)</td>
+<td>Nothing, until you cross the order cap</td>
+</tr>
+<tr>
+<td><strong>Flat plan in dollars</strong></td>
+<td>One monthly price, billed by Shopify in USD</td>
+<td>Interakt $21, $41, $51 and $99; Updatrr $29.99, $49.99 and $99.99; Zoko $49.99, $79.99 and $139.99 (read 24 to 25 November 2026)</td>
+<td>Nothing, but the rupee cost moves every month while your revenue stays in rupees</td>
+</tr>
+<tr>
+<td><strong>Per message, on top of the plan</strong></td>
+<td>Meta’s rate for each delivered message, plus any markup the app adds</td>
+<td>Meta India: ₹0.8631 marketing, ₹0.1150 utility. AiSensy ₹1.09 per marketing message; WATI Growth ₹1.0357 (read 24 November 2026). TopEdge AI adds 0%</td>
+<td>Doubles exactly, and a markup doubles with it</td>
+</tr>
+<tr>
+<td><strong>Per conversation</strong></td>
+<td>A fee each time a thread opens, whatever it contains</td>
+<td>Zoko Starter adds $0.015 per conversation with no cap (read 25 November 2026)</td>
+<td>Doubles, with no ceiling</td>
+</tr>
+<tr>
+<td><strong>Per contact</strong></td>
+<td>The size of your list, not the number of sends</td>
+<td>Wiz AI is free to 500 active contacts, then about ₹2,786 a month on Shopify’s estimate, rising with contacts (read 2 December 2026)</td>
+<td>Rises as the list grows, even in a month when you send less</td>
+</tr>
+<tr>
+<td><strong>Revenue share</strong></td>
+<td>A percentage of attributed order value</td>
+<td>Zoko sells a metered add-on at $24.99 a month plus 3% of order value (read 25 November 2026)</td>
+<td>Doubles with revenue. 3% of ₹10 lakh in attributed orders is ₹30,000 a month</td>
+</tr>
+<tr>
+<td><strong>Per resolution</strong></td>
+<td>A fee for each closed conversation</td>
+<td>Zoko’s other add-on, $24.99 a month plus $0.09 per resolution (read 25 November 2026)</td>
+<td>Rises as recovery works, because a working sequence creates replies</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3>What a mid-size Indian store actually pays, in rupees</h3>
+<p>Take a store at <strong>500 orders a month</strong>. Assume 600 abandoned checkouts and a two-step reminder sequence, so 1,200 delivered marketing messages.</p>
+<ul>
+<li>At Meta’s India marketing rate of ₹0.8631: 1,200 × ₹0.8631 = <strong>₹1,035.72</strong> a month in messages.</li>
+<li>At AiSensy’s published ₹1.09: 1,200 × ₹1.09 = <strong>₹1,308</strong>, which is <strong>₹272.28 more</strong> a month for exactly the same messages.</li>
+<li>At 1,500 orders a month, assume 1,800 abandoned checkouts and the same two steps: 3,600 × ₹0.8631 = <strong>₹3,107.16</strong>.</li>
+</ul>
+<p>Those three lines are our arithmetic from the published rates, not a vendor claim. The abandoned-checkout counts are assumptions, so put your own number from the Shopify admin in their place.</p>
+<div class="mkt-blog-callout">
+<p><strong>TopEdge AI insight.</strong> Six of these seven shapes cost you more when you grow, and only one of them costs you more when you <em>succeed</em>. Revenue share and per-resolution pricing both rise because recovery worked: more recovered orders, more replies, a bigger bill. A flat plan plus Meta’s pass-through rate is the only combination where a better-performing sequence does not get more expensive per recovered cart. Ask for the markup and the metered add-ons in writing before you compare any two plan prices.</p>
+</div>
 
 <h2>Best Shopify apps for abandoned cart recovery in India, ranked</h2>
 <p>Ranked for an Indian D2C store on Shopify, which is a specific buyer: COD-heavy, WhatsApp-native, price-sensitive on per-message cost, and usually running one person on replies rather than a support team. TopEdge AI is our own app, listed first; every app is judged on the four tests above.</p>

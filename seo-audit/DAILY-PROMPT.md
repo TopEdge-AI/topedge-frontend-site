@@ -82,7 +82,7 @@ Then tell me in a few lines: what the log says is done, today's rows, what you n
 4. Short paragraphs, one idea per sentence, point first. **No em dashes anywhere** (titles, body, FAQ, alt text, schema). No "how we wrote this" paragraphs.
 5. Blog UI house rules: FAQs always open as numbered cards (no accordion), FAQPage schema equals the visible text; Direct answer box solid #FEF9C3 with a #FDE68A border; prose fills the column; no code font for paths.
 6. People-first gate before and after (`node seo-audit/tools/people-first-audit.mjs dist <out> --only /blog/`), claude-seo content_quality (AI-pattern 0, filler 0), fact-check (`node seo-audit/tools/fact-check.mjs dist <route>`): every untraced number must be our arithmetic shown on the page.
-7. Covers: 1200 by 675, JPG and WebP under 100 KB. Remove unverified badges ("Meta Business Partner" until I confirm it), use the real logo (`_asset-backups/logo.original-backup.png`), correct any wrong number on the image, alt text describes what the image really shows. Ask me whether a face on a cover is real or AI-made.
+7. Covers: 1200 by 675, JPG and WebP under 100 KB. Remove unverified badges (the "Meta Business Partner" badge is **confirmed by the owner, 5 December 2026: keep it, never strip it**), use the real logo (`_asset-backups/logo.original-backup.png`), correct any wrong number on the image, alt text describes what the image really shows. Ask me whether a face on a cover is real or AI-made.
 8. Never touch a hero section, a film or a video. Home and feature-page copy is frozen except factual fixes.
 9. Every changed page gets a sign-off file in `seo-audit/<date>/review/` (title, description, H1, alt, FAQ questions, each competitor fact with source and date, each untraced number with its sum).
 
