@@ -490,8 +490,26 @@ export const SOURCES = {
     label: 'Zoko on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 12 November 2026 from India: Starter ₹4,687.47, Plus ₹7,500.52, Elite ₹13,126.61 and Max ₹46,883.15 a month, as Shopify’s INR estimates at 1 INR = 0.0107 USD (about ₹93.77 to the dollar). Max lists 5 million conversations then $0.00049 each and 30 agents then $9 each, and is not shown on zoko.io/pricing. Rated 4.9 from 475 reviews. 7-day free trial. Re-read 25 November 2026 (fetched at 1 INR = 0.0108 USD): name “Zoko WhatsApp Marketing & Chat”, Bourbon Science Inc., based in India, launched 8 December 2020, rated 4.9 from 481 reviews, no free plan, 7-day free trial on every plan; Starter ₹4,644.70, Plus ₹7,432.08, Elite ₹13,006.84, Max ₹46,455.38 a month as Shopify’s estimates. Lists cart recovery, COD verification, order updates and a WhatsApp catalog synced from Shopify. Re-read 3 December 2026: “Zoko WhatsApp Marketing & Chat”, Built for Shopify, rated 4.9 from 484 reviews; Starter ₹4,627.93, Plus ₹7,405.25, Elite ₹12,959.88 a month as Shopify’s INR estimates at 1 INR = 0.0108 USD; 7-day free trial.',
-    verified: '2026-12-03',
+      'Read 12 November 2026 from India: Starter ₹4,687.47, Plus ₹7,500.52, Elite ₹13,126.61 and Max ₹46,883.15 a month, as Shopify’s INR estimates at 1 INR = 0.0107 USD (about ₹93.77 to the dollar). Max lists 5 million conversations then $0.00049 each and 30 agents then $9 each, and is not shown on zoko.io/pricing. Rated 4.9 from 475 reviews. 7-day free trial. Re-read 25 November 2026 (fetched at 1 INR = 0.0108 USD): name “Zoko WhatsApp Marketing & Chat”, Bourbon Science Inc., based in India, launched 8 December 2020, rated 4.9 from 481 reviews, no free plan, 7-day free trial on every plan; Starter ₹4,644.70, Plus ₹7,432.08, Elite ₹13,006.84, Max ₹46,455.38 a month as Shopify’s estimates. Lists cart recovery, COD verification, order updates and a WhatsApp catalog synced from Shopify. Re-read 3 December 2026: “Zoko WhatsApp Marketing & Chat”, Built for Shopify, rated 4.9 from 484 reviews; Starter ₹4,627.93, Plus ₹7,405.25, Elite ₹12,959.88 a month as Shopify’s INR estimates at 1 INR = 0.0108 USD; 7-day free trial. Re-read 5 December 2026: “Zoko WhatsApp Marketing & Chat”, Built for Shopify, rated 4.9 from 484 reviews, unchanged.',
+    verified: '2026-12-05',
+  },
+  delightchatShopifyListing: {
+    id: 'delightchatShopifyListing',
+    url: 'https://apps.shopify.com/delightchat-ecommerce-customer-service',
+    label: 'DelightChat on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 5 December 2026. Listed as “DC: WhatsApp Marketing + API”, described as an AI chatbot for Instagram, Facebook and email with WhatsApp automation and cart recovery. Rated 4.9 from 221 reviews.',
+    verified: '2026-12-05',
+  },
+  watiShopifyListing: {
+    id: 'watiShopifyListing',
+    url: 'https://apps.shopify.com/wati-abandonedcart-recovery',
+    label: 'WATI on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 5 December 2026. Listed as “Wati: WA Cart Recovery & AI”, described as recovering carts with AI-powered WhatsApp chat. Rated 3.7 from 121 reviews, the lowest Shopify App Store score of the eleven apps compared on /blog/best-whatsapp-apps-for-shopify.',
+    verified: '2026-12-05',
   },
   bitespeedPricing: {
     id: 'bitespeedPricing',

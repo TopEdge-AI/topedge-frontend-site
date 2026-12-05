@@ -1000,17 +1000,18 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 8,
-    title: 'Best WhatsApp Commerce Tools for Shopify (2026)',
+    title: 'WhatsApp Automation Tools: Shopify India 2027',
     description:
-      'Best WhatsApp commerce tools for Shopify India in 2026: TopEdge AI, WATI, AiSensy, Interakt, Bitespeed, Zoko, Getgabs, Kanal and Dondy on cost and COD.',
+      'WhatsApp automation tools for Shopify India, priced at 500 orders a month: TopEdge AI, Zoko, Getgabs, Interakt, AiSensy, WATI, Bitespeed, Kanal and Dondy.',
     summary: [
-      'The best WhatsApp commerce tools for Shopify India in 2026 are judged on four things: Meta markup, COD handling, metered or flat pricing, and what stays gated after free install. TopEdge AI, our own app, fits COD-heavy D2C stores at 0% Meta markup from ₹1,999 a month. Zoko, Getgabs, Interakt, AiSensy and Dondy each win specific jobs.',
+      'Judge a WhatsApp automation tool on four things: Meta markup, COD handling, metered against flat pricing, and what stays gated after a free install.',
+      'TopEdge AI, our own app, fits COD-heavy D2C stores at 0% Meta markup from ₹1,999 a month including GST. Zoko, Getgabs, Interakt, AiSensy and Dondy each win a specific job.',
       'The cost table prices TopEdge AI, Interakt, AiSensy, Zoko and Dondy at 500 orders and 10,000 marketing messages a month, so you see the total bill rather than the plan fee. Bitespeed publishes no price.',
       'Ask for a live demo of a COD confirmation firing on a real order. A vendor who can only show slides cannot show you the part that actually breaks.',
     ],
     slug: 'best-whatsapp-automation-tools-shopify-india',
     date: '2026-09-08',
-    updated: '2026-11-07',
+    updated: '2026-12-05',
     readTime: '16 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -2902,6 +2903,21 @@ export const blogPosts: BlogPost[] = [
         answer:
           'When you want 0% Meta markup, flat order-based plans and native COD to prepaid. Keep Dondy if the free widget, Klaviyo and Elite AI matter more than the rate-card markup.',
       },
+      {
+        question: 'Is Dondy free for a Shopify store?',
+        answer:
+          'Partly. The free plan is a WhatsApp chat button, not messaging. Manual cart recovery and manual order confirmations start on Pro, and automated recovery with the official WhatsApp Business API starts at $79.99 a month, with the AI chatbot at $159.99. Read 25 November 2026.',
+      },
+      {
+        question: 'Does Dondy do COD confirmation for Indian stores?',
+        answer:
+          'Its Shopify listing names COD verification among the chat features, read 5 December 2026. What the listing does not publish is an India message rate: it shows United States rates only. Get the India figure in writing before you build a COD flow on it, because the per-message cost is the part that scales with your orders.',
+      },
+      {
+        question: 'How does Dondy\'s rating compare with the other WhatsApp apps for Shopify?',
+        answer:
+          'Dondy is rated 4.9 from 835 reviews on the Shopify App Store, 767 of them five-star, with the Built for Shopify badge, re-read 5 December 2026. That is the second-largest review count of the apps we track, behind Meta\'s own app at 1,021. A high score on a chat-button app is not evidence about its automation tier, which is a different product at $79.99 a month.',
+      },
     ],
     itemList: [
       {
@@ -2995,6 +3011,18 @@ export const blogPosts: BlogPost[] = [
 <details>
 <summary>When is TopEdge AI the better Dondy alternative for Shopify India?</summary>
 <p>When you want 0% Meta markup, flat order-based plans and native COD to prepaid. Keep Dondy if the free widget, Klaviyo and Elite AI matter more than the rate-card markup.</p>
+</details>
+<details>
+<summary>Is Dondy free for a Shopify store?</summary>
+<p>Partly. The free plan is a WhatsApp chat button, not messaging. Manual cart recovery and manual order confirmations start on Pro, and automated recovery with the official WhatsApp Business API starts at $79.99 a month, with the AI chatbot at $159.99. Read 25 November 2026.</p>
+</details>
+<details>
+<summary>Does Dondy do COD confirmation for Indian stores?</summary>
+<p>Its Shopify listing names COD verification among the chat features, read 5 December 2026. What the listing does not publish is an India message rate: it shows United States rates only. Get the India figure in writing before you build a COD flow on it, because the per-message cost is the part that scales with your orders.</p>
+</details>
+<details>
+<summary>How does Dondy's rating compare with the other WhatsApp apps for Shopify?</summary>
+<p>Dondy is rated 4.9 from 835 reviews on the Shopify App Store, 767 of them five-star, with the Built for Shopify badge, re-read 5 December 2026. That is the second-largest review count of the apps we track, behind Meta's own app at 1,021. A high score on a chat-button app is not evidence about its automation tier, which is a different product at $79.99 a month.</p>
 </details>
 </div>
 
@@ -3677,6 +3705,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Price:</strong> Starter $49.99, Plus $79.99 and Elite $139.99 a month, billed in USD; Meta's fees paid directly to Meta.</p>
 <p><strong>Best for:</strong> brands that sell by sending a catalogue and taking the order inside the WhatsApp thread, rather than driving the shopper back to the website.</p>
 <p><strong>Skip if:</strong> your cost has to be predictable in rupees. There is no INR plan, Starter adds $0.015 to every conversation with no cap, and the order-taking agent charges 3% of order value on top.</p>
+<p><strong>Rating:</strong> 4.9 from 484 reviews on the Shopify App Store, with the Built for Shopify badge (re-read 5 December 2026).</p>
 <p><a href="https://www.zoko.io/pricing" target="_blank" rel="noopener noreferrer">Zoko's pricing</a> has changed shape. Starter adds $0.015 to every conversation, with unlimited agents. Plus covers the first 5,000 conversations a month at no markup, then $0.00199 each, with five agents included and $15 for each one after. Every plan gets 11 free pre-built flows, including abandoned checkout recovery, double confirmation of COD orders and COD to prepaid. Editing a pre-built flow turns it into a premium flow at $5.99 a month.</p>
 <p>The add-ons are what to model. AI agents cost $24.99 a month plus $0.09 per resolution, and the order-taking agent $24.99 plus 3% of order value. On ₹10 lakh of chat orders a month, 3% is ₹30,000. <a href="/compare/zoko">TopEdge AI vs Zoko</a> · <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>.</p>
 
@@ -3693,6 +3722,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Trial:</strong> 14 days, no card.</p>
 <p><strong>Best for:</strong> a support-first team whose main problem is several people answering one WhatsApp number with the Shopify order in view.</p>
 <p><strong>Skip if:</strong> you need the India per-message rate before you commit. The pricing page adds WhatsApp charges on top without stating the figure, and billing is in USD.</p>
+<p><strong>Rating:</strong> 4.9 from 221 reviews on the Shopify App Store, where it is listed as “DC: WhatsApp Marketing + API” (read 5 December 2026).</p>
 <p><a href="https://www.delightchat.io/pricing" target="_blank" rel="noopener noreferrer">DelightChat</a> is built around the shared inbox. Startup includes 500 tickets and 5 team members, and a ticket is billed only when a human replies, so replies your automations handle do not count. Every plan now lists abandoned cart and checkout recovery, COD verification and COD to prepaid, which earlier versions of this page did not credit.</p>
 <p>The pricing page adds WhatsApp charges on top without stating the rate, so ask for the India per-message figure in writing.</p>
 
@@ -3707,6 +3737,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Price:</strong> Growth ₹2,999, Pro ₹6,499 and Business ₹18,499 a month on monthly billing; ₹2,699, ₹5,799 and ₹16,799 quarterly; ₹2,199, ₹4,899 and ₹14,799 annual.</p>
 <p><strong>Best for:</strong> a desk of three to seven agents who need to share one WhatsApp number without colliding.</p>
 <p><strong>Skip if:</strong> carts are the leak. You would be paying a helpdesk to do a journeys job, and the Growth rate card adds about 20% to Meta's India marketing rate.</p>
+<p><strong>Rating:</strong> 3.7 from 121 reviews on the Shopify App Store, where its cart recovery app is listed as “Wati: WA Cart Recovery & AI” (read 5 December 2026). That is the lowest score of the eleven apps on this page, and it is on the cart recovery app rather than the inbox WATI is known for.</p>
 <p>On <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI's pricing page</a> the seat line decides the bill. Growth includes 3 users; Pro and Business include 5, then charge ₹1,299 and ₹2,199 per extra user a month, so a seven-person desk on monthly Pro is ₹9,097 before a message is sent. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI's Growth rate card</a> charges ₹1.0357 per India marketing message, 20% over Meta. <a href="/blog/wati-pricing-india">WATI pricing in India</a> · <a href="/compare/wati">TopEdge AI vs WATI</a>.</p>
 
 <h3>8. AiSensy: best for broadcast volume in India</h3>

@@ -21,7 +21,7 @@ export const BLOG_DATES_BY_SLUG = {
   "meta-whatsapp-cloud-api-shopify-templates": "2026-10-21",
   "whatsapp-shared-inbox-shopify-order-context": "2026-10-21",
   "shopify-automation-checklist-whatsapp-cart-recovery": "2026-10-21",
-  "best-whatsapp-automation-tools-shopify-india": "2026-11-07",
+  "best-whatsapp-automation-tools-shopify-india": "2026-12-05",
   "how-to-reduce-rto-with-whatsapp-cod-confirmation": "2026-11-26",
   "what-is-ecommerce-automation-shopify-whatsapp": "2026-10-21",
   "ai-whatsapp-chatbot-for-shopify-india": "2026-10-21",
