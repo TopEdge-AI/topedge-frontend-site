@@ -33,3 +33,15 @@
       "rule": "h2_structure_changed",
       "severity": "INFO",
       "message": "H2 heading structure changed (17 -> 17 headings)."
+=== https://topedgeai.com/blog/best-whatsapp-automation-tools-shopify-india
+    "critical": 0,
+    "warning": 3,
+      "rule": "title_changed",
+      "rule": "meta_description_changed",
+      "rule": "schema_modified",
+=== https://topedgeai.com/blog/dondy-alternative-shopify-india
+    "critical": 0,
+    "warning": 1,
+      "rule": "schema_modified",
+      "rule": "content_hash_changed",
+      "rule": "schema_removed",
