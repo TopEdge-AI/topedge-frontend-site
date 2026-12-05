@@ -1,0 +1,35 @@
+=== https://topedgeai.com/blog/best-whatsapp-apps-for-shopify
+    3 WARNING finding(s)
+  "status": "ok",
+    "critical": 0,
+    "warning": 3,
+      "rule": "title_changed",
+      "severity": "WARNING",
+=== https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify
+    1 WARNING finding(s)
+  "status": "ok",
+    "critical": 0,
+    "warning": 1,
+      "severity": "WARNING",
+      "rule": "h2_structure_changed",
+=== https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india
+    1 WARNING finding(s)
+  "status": "ok",
+    "critical": 0,
+    "warning": 1,
+      "severity": "WARNING",
+      "rule": "h2_structure_changed",
+=== https://topedgeai.com/shopify-whatsapp-order-notifications
+    1 WARNING finding(s)
+  "status": "ok",
+    "critical": 0,
+    "warning": 1,
+      "severity": "WARNING",
+      "rule": "h2_structure_changed",
+=== https://topedgeai.com/blog/whatsapp-automation-for-shopify
+  "status": "ok",
+    "critical": 0,
+    "warning": 0,
+      "rule": "h2_structure_changed",
+      "severity": "INFO",
+      "message": "H2 heading structure changed (17 -> 17 headings)."

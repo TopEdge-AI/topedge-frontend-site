@@ -173,6 +173,8 @@ Getgabs, all re-read 5 Dec or already dated in `sources.ts`. ₹517.50 and ₹67
 | `fact-check.mjs`, 4 routes | every untraced number is arithmetic shown on the page, listed above |
 | Preview at 1440 | rendered, no overflow |
 | claude-seo `drift_baseline.py` | captured for 5 live pages before any edit |
+| Preview at 375 px | page scrollWidth 375 = clientWidth, no sideways page scroll; the one overflowing element is a blog table inside its `.mkt-blog-table-wrap` scroll container, which is the approved pattern |
+| Google Rich Results Test, the four Day 16b pages (carry-over from 3 Dec) | **all pass, 0 errors**, crawled live 5 Dec 2026: /blog/gallabox-pricing-india 3 valid (Articles, Breadcrumbs, Organisation), /compare/getgabs 3 valid, /blog/zoko-alternative-shopify-india 4 valid (plus Carousels), /blog/interakt-pricing-india 3 valid. FAQPage is not listed as a rich result on any of them, which is expected: Google withdrew FAQ rich results for most sites in 2023, and the markup still feeds AI answers |
 
 ## Not run, and why
 - claude-seo `seo-cluster`, `seo-plan`, `seo-programmatic`, `seo-hreflang`: no new page, no new
@@ -185,3 +187,29 @@ Getgabs, all re-read 5 Dec or already dated in `sources.ts`. ₹517.50 and ₹67
   of 6,310 impressions and 45 clicks still stands**. I have not replaced it with a figure I could
   not verify.
 - Zoko, DelightChat and WATI App Store ratings: slugs 404, not guessed.
+
+---
+
+## Live, after deploy (181e28c, 5 December 2026)
+
+| Check | Result |
+|---|---|
+| Six changed URLs | all 200, correct titles, new text present on every one |
+| claude-seo `drift_compare.py`, 5 baselined pages | **0 critical on all five.** Warnings are the intended changes: title_changed on the best-apps post (3), h2_structure_changed on the cart post, the cart-app post and the landing page (1 each); the pillar logged it as INFO |
+| Rich Results Test, live, today's pages | /blog/best-whatsapp-apps-for-shopify 3 valid, /blog/whatsapp-abandoned-cart-recovery-shopify 3 valid, /shopify-whatsapp-order-notifications 2 valid. **0 errors** |
+| Rich Results Test, the four Day 16b pages (carry-over) | all pass, **0 errors** |
+| IndexNow | repo script HTTP 200, OpenSEO submitted 6 URLs |
+
+## Open for the owner
+
+1. **The cover has a face.** Rule 7.7 says to ask whether a face on a cover is real or AI-made.
+   The owner confirmed on 3 December that the man on the Gallabox cover is a real founder; this is
+   a different image from 27 October and has not been confirmed. Please confirm or replace.
+2. **The cover's background dashboard shows "Total Revenue ₹24,85,000".** It is blurred decoration,
+   but it is a merchant-style figure on our own cover and we publish no merchant results. Left as
+   it is, the same way the Gallabox cover's background chart was left on 3 December. Say if you
+   want it removed.
+3. **/blog/best-whatsapp-automation-tools-shopify-india is titled "Best WhatsApp Commerce Tools for
+   Shopify (2026)".** That is an exact-phrase title competing with the owner post for the
+   85-impression query, on a page with 25 impressions in 3 months. I reworded its FAQ today but did
+   not touch the title, because the title decision belongs to you. It is also still on 2026.
