@@ -213,3 +213,111 @@ Getgabs, all re-read 5 Dec or already dated in `sources.ts`. ₹517.50 and ₹67
    Shopify (2026)".** That is an exact-phrase title competing with the owner post for the
    85-impression query, on a page with 25 impressions in 3 months. I reworded its FAQ today but did
    not touch the title, because the title decision belongs to you. It is also still on 2026.
+
+---
+
+# Day 18b, same day: the four not-done items plus the retitle (owner asked in chat)
+
+## 1. The three missing App Store ratings: found, and my earlier reason was wrong
+
+I reported Zoko, DelightChat and WATI as "slugs 404, not guessed". That was a bad check. I had
+guessed slugs (`zoko`, `wati`, `delightchat`) instead of looking them up. The App Store sitemap
+index at apps.shopify.com/sitemap.xml lists every app; the English file has 26,652 URLs and all
+three are in it.
+
+Worse, **Zoko's listing was already in `sources.ts`** as `zokoShopifyListing`, read 3 December,
+with the rating on it. I had the number in the repo and said I could not verify it.
+
+| App | Shopify App Store slug | Rating, read 5 Dec 2026 |
+|---|---|---|
+| Zoko | `whatsapp-button-chat` | **4.9 from 484**, Built for Shopify |
+| DelightChat | `delightchat-ecommerce-customer-service` ("DC: WhatsApp Marketing + API") | **4.9 from 221** |
+| WATI | `wati-abandonedcart-recovery` ("Wati: WA Cart Recovery & AI") | **3.7 from 121** |
+
+WATI's 3.7 is the lowest of the eleven apps on the page, and it is on its cart recovery app rather
+than the shared inbox WATI is known for. That is said plainly in its entry.
+
+**All 11 entries now carry Best for, Skip if and a dated rating**, verified in the built HTML.
+Two new `sources.ts` entries: `delightchatShopifyListing`, `watiShopifyListing`.
+
+## 2. Dondy: 3 FAQs to 6, from real questions
+
+I argued yesterday that padding it would be invented filler. That part stands, but "no demand"
+was too quick a conclusion. Three real questions existed:
+
+- The page already draws `$0.0118` (3 impressions at position 7), which is Meta's India USD rate.
+  Someone is asking what Dondy charges per message against Meta.
+- The live India SERP for "dondy whatsapp shopify alternative" (read 5 Dec) shows Google's own AI
+  Overview framing the decision as three tradeoffs: Meta message fees, COD and shipping, and
+  channel focus. Google's follow-up chips are "Abandoned cart recovery", "Order & COD updates",
+  "AI chat & support", "Low monthly cost".
+
+The three new FAQs answer exactly those, from figures already on the page or re-read today: the
+free plan is a chat button only with automation from $79.99; the listing names COD verification
+but publishes United States rates only; and 4.9 from 835 reviews, re-read today, with the caveat
+that a score on a chat-button app says nothing about the $79.99 automation tier.
+
+No question was invented. Six is the SOP minimum and the page now meets it honestly.
+
+## 3. Generative AI features report: loaded on retry
+
+| Measure, 3 months to 2 Dec | 2 Dec reading | 5 Dec reading |
+|---|---|---|
+| AI-features impressions | 6,310 | **7,400** |
+| AI-features clicks | 45 | **51** |
+| CTR | | 0.7% |
+
+Today's pages inside that total:
+
+| Page | AI clicks | AI impressions |
+|---|---|---|
+| /blog/best-whatsapp-apps-for-shopify | 1 | 104 |
+| /blog/whatsapp-abandoned-cart-recovery-shopify | 0 | 83 (+4 on the trailing-slash URL) |
+| /blog/best-whatsapp-automation-tools-shopify-india | 0 | 42 (+20 on the trailing-slash URL) |
+| /blog/best-shopify-app-for-abandoned-cart-recovery-india | 0 | 32 |
+| /shopify-whatsapp-order-notifications | 0 | 6 |
+
+**291 AI impressions, 1 click.** The strongest AI pages are the shipping aggregator post (10
+clicks, 1,897 impressions) and /about (8 clicks on 213 impressions, a 3.8% CTR, the best on the
+site). Trailing-slash URLs are reported separately and carry real impressions, which is worth
+remembering when reading any per-page AI figure.
+
+## 4. claude-seo verify pass: run
+
+`content_quality.py` on the built HTML of five pages:
+
+| Page | Overall | Filler | AI pattern |
+|---|---|---|---|
+| best-whatsapp-apps-for-shopify | 95 | 0 | 0 |
+| whatsapp-abandoned-cart-recovery-shopify | 95 | 0 | 0 |
+| best-shopify-app-for-abandoned-cart-recovery-india | 95 | 0 | 0 |
+| best-whatsapp-automation-tools-shopify-india | 95 | 0 | 0 |
+| dondy-alternative-shopify-india | 94 | 0 | 0 |
+
+The gate wants AI-pattern 0 and filler 0. Both met on all five.
+`people-first` re-run after the change: 45 pages, 7 flagged, **the same 7 as before, none gained**.
+
+## 5. The retitle
+
+`/blog/best-whatsapp-automation-tools-shopify-india` was titled "Best WhatsApp Commerce Tools for
+Shopify (2026)". Three problems in one title: it used the owner post's exact query phrase, it did
+not match its own slug ("automation tools"), and it still said 2026.
+
+| Field | Before | After |
+|---|---|---|
+| Title | Best WhatsApp Commerce Tools for Shopify (2026) | WhatsApp Automation Tools: Shopify India 2027 (58 with the suffix) |
+| Description | "Best WhatsApp commerce tools for Shopify India in 2026: ..." | "WhatsApp automation tools for Shopify India, priced at 500 orders a month: ..." (154) |
+| H1 | same as title | same as title |
+| Summary bullet 1 | one 56-word bullet repeating the owner's phrase | split into two one-insight bullets |
+
+`updated` moved to 2026-12-05 because the title, description, H1 and summary all changed.
+
+**What this does not fix.** The pillar still outranks the owner post on both split queries. Taking
+the phrase out of a third page's title removes one competitor; it does not give the owner post the
+links and age the pillar has. Judge it on the next Monday re-run, not on the change itself.
+
+## Checks on the second build
+Build exit 0. Dist audit on the three newly changed pages: 1 H1, 1 canonical, JSON-LD parses, no
+Product, 0 missing alt, titles 58 to 60, descriptions 146 to 154. seo-diff: 1 hard change (the
+intended retitle), 1 other (Dondy's three new FAQs, +194 words), 1 identical. All four inline-FAQ
+posts verified schema-equals-visible: 9, 6, 6 and 8 questions.
