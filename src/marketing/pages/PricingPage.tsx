@@ -153,6 +153,11 @@ export default function PricingPage() {
             <PlanGrid plans={catalog.plans} cycle={cycle} />
             <div className="mkt-pricing__footnote">
               <p className="mkt-gst">{GST_FOOTNOTE}</p>
+              <p className="mkt-gst">
+                Not sure yet?{' '}
+                <Link to="/whatsapp-app-for-shopify">See what the app does before you pick a plan</Link>, with the
+                four ways a Shopify store can run WhatsApp side by side.
+              </p>
               {catalogFetchFailed ? (
                 <p className="mkt-fallback">
                   Live pricing is unavailable right now · showing our last published prices

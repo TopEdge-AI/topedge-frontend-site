@@ -282,6 +282,20 @@ export default function FeaturesPage() {
             </div>
           </section>
 
+          <section className="mkt-fx__section fx-sec" aria-labelledby="mkt-fx-suite">
+            <div className="mkt-fx__head fx-head">
+              <h2 id="mkt-fx-suite" className="fx-head__title">
+                Comparing this against <span className="mkt-fx__hl">the free options</span>
+              </h2>
+              <p className="fx-head__sub">
+                Meta publishes a free WhatsApp app and Shopify Messaging is already in your admin. Both send. Neither
+                confirms a COD order before dispatch.{' '}
+                <Link to="/whatsapp-app-for-shopify">See the full WhatsApp suite for Shopify</Link>, where all four
+                options sit in one table with the prices we read off each vendor's own page.
+              </p>
+            </div>
+          </section>
+
           <MarketingCtaBand
             title="See it live on your store"
             subtitle="Start free. About 30 minutes of setup. Meta verification and template review are the wait."

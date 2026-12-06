@@ -1,0 +1,124 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-06",
+ "results": [
+  {
+   "route": "/pricing",
+   "hard": [],
+   "soft": [],
+   "words": [
+    982,
+    1008
+   ]
+  },
+  {
+   "route": "/features",
+   "hard": [],
+   "soft": [
+    "h2 added (1): Comparing this against the free options",
+    "words: 562 → 616 (+54)"
+   ],
+   "words": [
+    562,
+    616
+   ]
+  },
+  {
+   "route": "/blog/best-whatsapp-automation-tools-shopify-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2945,
+    2976
+   ]
+  },
+  {
+   "route": "/blog/how-to-choose-whatsapp-app-shopify-app-store",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2555,
+    2586
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-business-api-pricing-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    3837,
+    3871
+   ]
+  },
+  {
+   "route": "/blog/profitable-ecommerce-business-india",
+   "hard": [
+    "title: \"Ecommerce Profit Margins in India 2026: CAC, RTO & COD\" → \"Is Ecommerce Profitable in India? 2027 Margins, CAC, RTO\"",
+    "description: \"What ecommerce profit margins in India actually look like in 2026, what it costs to start, and how to protect margin against RTO, CAC and shipping.\" → \"Is ecommerce profitable in India? Yes, on the right numbers. 2027 net margins, what kills them, and the arithmetic on one ₹799 order.\"",
+    "h1: \"Ecommerce Profit Margins in India 2026: CAC, RTO & COD\" → \"Is Ecommerce Profitable in India? 2027 Margins, CAC, RTO\""
+   ],
+   "soft": [
+    "ogTitle: \"Ecommerce Profit Margins in India 2026: CAC, RTO & COD\" → \"Is Ecommerce Profitable in India? 2027 Margins, CAC, RTO\"",
+    "h2 removed (3): What makes an ecommerce business profitable in India? · Ecommerce marketing in India: channels that drive sales in 2026 · Common questions",
+    "h2 added (4): Is ecommerce business profitable in India? · Ecommerce marketing in India: channels that drive sales in 2027 · How much monthly income does an ecommerce business in India actually make? · Frequently asked questions about ecommerce profitability in India",
+    "h3 removed (1): Is dropshipping profitable in India in 2026?",
+    "h3 added (3): Is ecommerce business profitable in India in 2027? · How much monthly income can an ecommerce business in India make? · Is dropshipping profitable in India in 2027?",
+    "internal links removed (1): /blog/rto-meaning-ecommerce",
+    "internal links added (2): /blog/cod-to-prepaid-whatsapp-shopify-india, /blog/interakt-pricing-india",
+    "words: 4812 → 5385 (+573)"
+   ],
+   "words": [
+    4812,
+    5385
+   ]
+  },
+  {
+   "route": "/whatsapp-app-for-shopify",
+   "hard": [],
+   "soft": [
+    "h2 added (1): Your options for WhatsApp on Shopify",
+    "words: 1700 → 1961 (+261)"
+   ],
+   "words": [
+    1700,
+    1961
+   ]
+  },
+  {
+   "route": "/whatsapp-abandoned-cart-recovery-app",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1262,
+    1262
+   ]
+  },
+  {
+   "route": "/shopify-whatsapp-order-notifications",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1824,
+    1824
+   ]
+  },
+  {
+   "route": "/rto-reduction-shopify",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1422,
+    1422
+   ]
+  },
+  {
+   "route": "/shopify-whatsapp-integration",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1529,
+    1529
+   ]
+  }
+ ]
+}

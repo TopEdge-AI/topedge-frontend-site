@@ -779,7 +779,7 @@ ${verdict(`<p><strong>The best WATI alternative for Shopify India is a Shopify-n
 
 <h2>Where does TopEdge AI fit?</h2>
 <p>TopEdge AI is our own app, so weigh this section as the vendor talking. It is built around Shopify D2C in India: plans from ₹1,999 a month including GST (₹1,599 billed yearly) on topedgeai.com, or $19 a month on the Shopify App Store, Meta messages billed at Meta rates with no TopEdge AI markup, <a href="/features/journeys">cart recovery and COD journeys</a>, <a href="/features">Live Chat with order context</a> and unified customer identity across numbers. We are not trying to out-support a dedicated helpdesk product.</p>
-<p>See the line-by-line board on <a href="/compare/wati">TopEdge AI vs WATI</a> and plan details on <a href="/pricing">pricing</a>.</p>
+<p>See the line-by-line board on <a href="/compare/wati">TopEdge AI vs WATI</a> and plan details on <a href="/pricing">a flat plan with 0 percent Meta markup</a>.</p>
 
 <h2>How do you test a switch in one afternoon?</h2>
 <ol>
@@ -3045,7 +3045,7 @@ ${faqHtml(FUNNEL_FAQS)}
 
 ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pricing')}
 
-<p class="mkt-blog-footnote">Sources, read 3 December 2026: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt pricing page</a> (monthly, quarterly and yearly views), <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt on the Shopify App Store</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. TopEdge AI prices from our <a href="/pricing">pricing page</a>.</p>
+<p class="mkt-blog-footnote">Sources, read 3 December 2026: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt pricing page</a> (monthly, quarterly and yearly views), <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt on the Shopify App Store</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. TopEdge AI prices from our <a href="/pricing">published plan prices including 18% GST</a>.</p>
 `,
   },
   {
@@ -3190,7 +3190,7 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
 <li><strong>You need a CRM link.</strong> Pro lists HubSpot and Business lists Salesforce.</li>
 <li><strong>Your order volume is high and your team is small.</strong> WATI publishes no order cap. TopEdge AI plans cap at 100, 800 and 1,500 orders a month.</li>
 </ul>
-<p>A Shopify-only app fits better when most of your sends are order, shipping and COD updates, where WATI runs 30% above Meta on Growth and Pro, or when you want <a href="/features/cod-confirmation">WhatsApp COD confirmation for Shopify</a> and <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> working without building chatbot rules. Our <a href="/compare/wati">TopEdge AI vs WATI board</a> lists the features side by side, the four-way <a href="/compare/topedge-vs-wati-vs-interakt-vs-aisensy">WATI vs Interakt vs AiSensy</a> board adds the other two, and <a href="/pricing">TopEdge AI pricing</a> shows what each plan includes.</p>
+<p>A Shopify-only app fits better when most of your sends are order, shipping and COD updates, where WATI runs 30% above Meta on Growth and Pro, or when you want <a href="/features/cod-confirmation">WhatsApp COD confirmation for Shopify</a> and <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> working without building chatbot rules. Our <a href="/compare/wati">TopEdge AI vs WATI board</a> lists the features side by side, the four-way <a href="/compare/topedge-vs-wati-vs-interakt-vs-aisensy">WATI vs Interakt vs AiSensy</a> board adds the other two, and <a href="/pricing">a flat fee with Meta rates at cost</a> shows what each plan includes.</p>
 <p>If the Meta line is the part you want to understand first, start with <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>.</p>
 
 ${faqHtml(WATI_PRICING_FAQS)}

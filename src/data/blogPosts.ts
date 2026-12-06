@@ -613,7 +613,7 @@ export const blogPosts: BlogPost[] = [
 <p>WhatsApp conversation categories have different Meta rates and different rules, and the gap between them is wide enough to change which channel you pick for a given job. In India: <strong>₹0.8631</strong> per delivered marketing template, <strong>₹0.1150</strong> per utility or service message, and the first 1,000 service messages a month per business number free since 1 October 2026.</p>
 <p>That seven-to-one ratio between marketing and utility is the single most useful fact in this comparison. Order and delivery updates are utility, so running them on WhatsApp costs roughly ₹0.345 for a three-update order, which is trivially affordable at any volume. Cart recovery is marketing, so the same three messages cost ₹2.59. The channel decision is not WhatsApp against email, it is per message type.</p>
 <p><strong>Email is not free either, it is just billed elsewhere.</strong> You pay per contact rather than per send, which inverts the economics: email gets cheaper as you send more to the same list and more expensive as the list grows, while WhatsApp does the opposite. A 50,000-contact list you mail twice a month costs the same as one you mail twice a year.</p>
-<p>Model both against what they protect, not what they cost. A utility programme that cuts RTO by two points on a COD-heavy book is worth multiples of its own message spend, and that comparison never appears on a pricing page. Transparent footnotes on <a href="/pricing">pricing</a> help finance forecast.</p>
+<p>Model both against what they protect, not what they cost. A utility programme that cuts RTO by two points on a COD-heavy book is worth multiples of its own message spend, and that comparison never appears on a pricing page. Transparent footnotes on <a href="/pricing">what each plan covers and what Meta bills separately</a> help finance forecast.</p>
 
 <h2>A practical split for the first 90 days</h2>
 <p><strong>Days 1–30:</strong> Put cart + COD + shipping on WhatsApp; keep email for newsletters only.<br />
@@ -994,7 +994,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 
 <p>For the wider operational picture beyond WhatsApp (inventory, support, fulfilment handoffs and cross-system sync), see <a href="/blog/how-to-automate-ecommerce-store-india">how to automate your ecommerce store in India</a>.</p>
-<p>Prioritize what comes next with <a href="/blog/whatsapp-automation-for-shopify#what-to-automate-in-the-order-that-pays">what to automate first</a>. See <a href="/pricing">pricing</a>, social proof on <a href="/customers">customers</a>, or <a href="/contact">contact</a> for onboarding help.</p>
+<p>Prioritize what comes next with <a href="/blog/whatsapp-automation-for-shopify#what-to-automate-in-the-order-that-pays">what to automate first</a>. See <a href="/pricing">plans from ₹1,999 a month including GST</a>, social proof on <a href="/customers">customers</a>, or <a href="/contact">contact</a> for onboarding help.</p>
 <p class="mkt-blog-footnote">Sources and further reading. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>. How Shopify defines and recovers an abandoned checkout: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify’s abandoned checkout documentation</a>.</p>
 `,
   },
@@ -1170,6 +1170,7 @@ export const blogPosts: BlogPost[] = [
 </table>
 </div>
 <p>Read it for shape rather than for a winner. At this volume the Meta line is roughly <strong>69%</strong> of a 0% markup bill, which means two things follow: a subscription gap of a thousand rupees barely registers, and a percentage markup on the Meta line is the only fee that grows with your best month. If a vendor does not publish what it adds per message, that is the question to ask before the demo.</p>
+<p>For the four options an Indian store actually chooses between, including the two free ones, see <a href="/whatsapp-app-for-shopify">the full WhatsApp suite for Shopify</a>.</p>
 <p class="mkt-blog-footnote">Meta rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's pricing documentation</a>. Competitor figures from each vendor's own published page: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt</a> and <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy</a> read 7 November 2026, <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">Dondy</a> 8 November 2026 and <a href="https://apps.shopify.com/whatsapp-button-chat" target="_blank" rel="noopener noreferrer">Zoko's Shopify listing</a> 21 October 2026. Bitespeed publishes no prices. Dollar prices are converted at ₹93.92, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026, and move with it. These are modelled totals on one volume assumption, not quotes: run the same arithmetic on your real order count and send volume before choosing.</p>
 
 <h2>What does “best” mean for Indian D2C?</h2>
@@ -1256,7 +1257,7 @@ export const blogPosts: BlogPost[] = [
 </div>
 
 <p>For single-vendor comparisons, see <a href="/blog/zoko-alternative-shopify-india">Zoko alternatives</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternatives</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternatives</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternatives</a>, or work through <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">how to choose a WhatsApp app from the Shopify App Store</a>.</p>
-<p>See <a href="/pricing">pricing</a>, <a href="/integrations">integrations</a>, and <a href="/customers">customer outcomes</a>. Prefer a walkthrough? <a href="/contact">Contact</a>.</p>
+<p>See <a href="/pricing">what a plan costs at 100, 800 and 1,500 orders</a>, <a href="/integrations">integrations</a>, and <a href="/customers">customer outcomes</a>. Prefer a walkthrough? <a href="/contact">Contact</a>.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a> and <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>.</p>
 <p class="mkt-blog-footnote">Snapshots as of September 2026 from vendor pricing pages / Shopify listings used on our compare pages. Always re-check live. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
 `,
@@ -1667,7 +1668,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <p>Once the concept is clear, the operational version is <a href="/blog/how-to-automate-ecommerce-store-india">how to automate your ecommerce store in India</a>: what to automate in what order, the tool stack by layer, and the mistakes that make people abandon automation after one attempt.</p>
-<p>Compare approaches on <a href="/compare">compare</a>, check <a href="/pricing">pricing</a>, or <a href="/contact">contact</a> us. For channel strategy, read <a href="/blog/ecommerce-automation-whatsapp-vs-email-india">WhatsApp vs email for D2C India</a>.</p>
+<p>Compare approaches on <a href="/compare">compare</a>, check <a href="/pricing">the flat monthly fee and the order caps</a>, or <a href="/contact">contact</a> us. For channel strategy, read <a href="/blog/ecommerce-automation-whatsapp-vs-email-india">WhatsApp vs email for D2C India</a>.</p>
 
 <p>Related: <a href="/blog/how-to-automate-ecommerce-store-india">how to automate your ecommerce store in India</a> and <a href="/blog/whatsapp-opt-in-shopify-india">WhatsApp opt-in for Shopify India</a>.</p>
 <p class="mkt-blog-footnote">Sources and further reading. How Shopify defines and recovers an abandoned checkout: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify’s abandoned checkout documentation</a>. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
@@ -2611,6 +2612,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Build on <a href="/features/journeys">Journeys</a> when you are ready, or <a href="/contact">contact</a> for a walkthrough.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a> and <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>.</p>
+<p>Worked through that checklist ourselves, the honest answer is that we win on order-level jobs and lose on breadth of channels: <a href="/whatsapp-app-for-shopify">our own WhatsApp app for Shopify, evaluated against that checklist</a>.</p>
 <p class="mkt-blog-footnote">App Store prices, review counts, and plan names change. Re-check the vendor listing and pricing page the day you install. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. How Shopify defines and recovers an abandoned checkout: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify’s abandoned checkout documentation</a>.</p>
 `,
   },
@@ -2847,6 +2849,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>You need COD to prepaid on the entry plan.</strong> It sits on Growth and above. Price the Growth plan, not Launch, if you need that flow.</li>
 </ul>
 <p>We are also a young product with a small review base, so read the listing before you install.</p>
+<p>If you want the rate card next to what a flat plan actually covers, that sits on <a href="/whatsapp-app-for-shopify">our own WhatsApp app for Shopify</a>, with Meta's free app and Shopify Messaging in the same table.</p>
 
 <h2 id="checklist">What to check before you commit</h2>
 <ol>
@@ -3473,7 +3476,7 @@ export const blogPosts: BlogPost[] = [
 <li><a href="/features/ai-brain">AI Brain</a>: optional answers grounded in your catalogue, with intent routing</li>
 <li><a href="/features/meta-manager">Meta Manager</a>: create, sync and track templates</li>
 </ul>
-<p>Plans: <a href="/pricing">pricing</a>. Side-by-side boards: <a href="/compare">compare</a>.</p>
+<p>Plans: <a href="/pricing">three plans, 30+ features on all of them</a>. Side-by-side boards: <a href="/compare">compare</a>.</p>
 
 <h2>Frequently asked questions about WhatsApp automation for Shopify</h2>
 <div class="mkt-blog-faq">
@@ -3511,7 +3514,7 @@ export const blogPosts: BlogPost[] = [
 </details>
 </div>
 
-<p>Start with one journey that pays for itself, usually COD confirmation or abandoned checkout, and add the rest once delivery and replies look clean. Next: <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a>, <a href="/features/journeys">Journeys</a>, <a href="/pricing">pricing</a>, or <a href="/signup">start free</a>. Two prerequisites most teams skip: <a href="/blog/whatsapp-opt-in-shopify-india">opt-in</a> and <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">template approval</a>.</p>
+<p>Start with one journey that pays for itself, usually COD confirmation or abandoned checkout, and add the rest once delivery and replies look clean. Next: <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a>, <a href="/features/journeys">Journeys</a>, <a href="/pricing">what the whole suite costs a month</a>, or <a href="/signup">start free</a>. Two prerequisites most teams skip: <a href="/blog/whatsapp-opt-in-shopify-india">opt-in</a> and <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">template approval</a>.</p>
 <p class="mkt-blog-footnote">Sources: Shopify Messaging’s WhatsApp automations from the <a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog</a> (28 October 2026), and its templates and India prices from the Shopify Help Center, both read 20 November 2026. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, re-read 16 November 2026. Prices change, so re-check before you budget.</p>
 `,
   },
@@ -4098,7 +4101,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>For the organic channel in most detail, see <a href="/blog/organic-ecommerce-leads-short-form-video">generating organic ecommerce leads from Reels and Shorts</a>: hooks, posting cadence, comment-to-DM capture and how to actually attribute the revenue. If you are still sizing up the unit economics behind either channel, start with <a href="/blog/profitable-ecommerce-business-india">profitable ecommerce in India</a>, and check where your paid clicks leak against the <a href="/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution">2026 ecommerce funnel benchmarks</a>.</p>
 <p>If organic is the asset you have decided to build, the people and free references worth starting from are in <a href="/blog/shopify-seo-experts">the Shopify SEO experts and resources worth your time</a>, which also carries the five Shopify-specific questions to vet any consultant with.</p>
-<p>Build the asset first, then scale: <a href="/features/journeys">Journeys</a> · <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">cart recovery</a> · <a href="/pricing">pricing</a> · <a href="/signup">start free</a>.</p>
+<p>Build the asset first, then scale: <a href="/features/journeys">Journeys</a> · <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">cart recovery</a> · <a href="/pricing">plans and order caps</a> · <a href="/signup">start free</a>.</p>
 <p class="mkt-blog-footnote">This is an operating playbook, not a guarantee of results. How Shopify defines and recovers an abandoned checkout: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify’s abandoned checkout documentation</a>.</p>
 `,
   },
@@ -4314,17 +4317,18 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 23,
-    title: 'Ecommerce Profit Margins in India 2026: CAC, RTO & COD',
+    title: 'Is Ecommerce Profitable in India? 2027 Margins, CAC, RTO',
     description:
-      'What ecommerce profit margins in India actually look like in 2026, what it costs to start, and how to protect margin against RTO, CAC and shipping.',
+      'Is ecommerce profitable in India? Yes, on the right numbers. 2027 net margins, what kills them, and the arithmetic on one ₹799 order.',
     summary: [
-      'Ecommerce profit margins in India for a well-run D2C brand sit around 15 to 25 percent net, while gross margin runs 40 to 70 percent by category. You can do ₹10 lakh a month in revenue and still lose money once RTO and CAC are counted. TopEdge AI protects the RTO line with WhatsApp COD confirmation before dispatch.',
-      'The four numbers that decide it: CAC, RTO, shipping cost per order and AOV, worked through on a real ₹799 kurta line by line.',
+      'Yes, ecommerce is profitable in India, but on four numbers rather than on revenue. A well-run D2C brand nets 15 to 25 percent; gross margin runs 40 to 70 percent by category and is not profit.',
+      'Worked below on 500 orders a month of a ₹799 kurta: ₹3,99,500 booked, ₹2,79,650 actually collected at a 30 percent RTO rate, and about ₹17,150 of operating profit. Every step of that sum is on the page.',
+      'The same 500 orders at a 21 percent RTO rate leave about ₹40,505. Returns, not ad spend, are usually the largest single lever on an Indian COD book.',
       'Validate with ₹3,000 to ₹5,000 of Meta spend to a basic product page. If nothing happens after ₹5,000, move on to the next product.',
     ],
     slug: 'profitable-ecommerce-business-india',
     date: '2026-10-04',
-    updated: '2026-10-21',
+    updated: '2026-12-06',
     readTime: '14 min',
     category: 'Strategy',
     author: 'Smit Tilva',
@@ -4333,6 +4337,9 @@ export const blogPosts: BlogPost[] = [
     imageAlt:
       'Ecommerce profit margins in India, with a 22% net margin after CAC and RTO costs are accounted for on a rising growth curve',
     keywords: [
+      'is ecommerce profitable in india',
+      'is ecommerce business profitable in india',
+      'ecommerce business monthly income india',
       'profitable ecommerce business India',
       'ecommerce profit margin India',
       'how to start ecommerce business in India',
@@ -4346,7 +4353,18 @@ export const blogPosts: BlogPost[] = [
       'is dropshipping profitable in India',
       'ecommerce profit margins by category',
     ],
+    faqHeading: 'Frequently asked questions about ecommerce profitability in India',
     faqs: [
+      {
+        question: 'Is ecommerce business profitable in India in 2027?',
+        answer:
+          'Yes, on four numbers: CAC, RTO rate, true shipping cost per order and AOV. A well-run D2C brand nets 15 to 25 percent. The table above shows 500 orders of a ₹799 product leaving about ₹17,150 at a 30 percent RTO rate and ₹40,505 at 21 percent.',
+      },
+      {
+        question: 'How much monthly income can an ecommerce business in India make?',
+        answer:
+          'Less than the revenue figure suggests. On 500 orders a month of a ₹799 product you book ₹3,99,500 and collect ₹2,79,650 at a 30 percent RTO rate, which leaves roughly ₹17,150 of operating profit on illustrative product and ad costs. Collected revenue is the number to plan on.',
+      },
       {
         question: 'What is a good profit margin for an ecommerce business in India?',
         answer:
@@ -4358,7 +4376,7 @@ export const blogPosts: BlogPost[] = [
           'A realistic minimum to launch a small D2C brand is roughly ₹50,000 to ₹80,000, covering initial inventory, store setup, basic packaging, product photos and a first round of ad testing. The more important number is runway: budget to operate for three to four months without expecting profit.',
       },
       {
-        question: 'Is dropshipping profitable in India in 2026?',
+        question: 'Is dropshipping profitable in India in 2027?',
         answer:
           'Rarely as a long-term model. International dropshipping often means 12 to 15 day delivery when Indian buyers expect two to four days, which drives cancellations and returns, and domestic dropshipping runs thin margins against the same products on Meesho. Treat it as a product testing method, not a business.',
       },
@@ -4381,13 +4399,18 @@ export const blogPosts: BlogPost[] = [
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>A <strong>profitable ecommerce business in India</strong> is built by knowing the full cost of each order before scaling, not after. Add product cost, shipping, payment gateway fees, platform fees, ad spend and the cost of returned orders. What is left is real profit per order. For a well-run D2C brand, <strong>15 to 25 percent net margin</strong> is healthy. The three biggest margin killers in India are RTO on COD orders, customer acquisition cost that is too high for the order value, and heavy discounting.</p>
+<p><strong>Yes. Ecommerce is profitable in India, on four numbers.</strong></p>
+<p>A well-run D2C brand nets <strong>15 to 25 percent</strong>. Below 10 percent, something structural is wrong.</p>
+<p>The four numbers are CAC, RTO rate, true shipping cost per order and AOV. Nothing else decides it.</p>
+<p>Revenue is not one of them. On 500 orders a month of a ₹799 product you book ₹3,99,500 and collect ₹2,79,650 at a 30 percent RTO rate. About ₹17,150 of that is operating profit. The full sum is in the table below.</p>
+<p>The three things that kill margin here are RTO on COD orders, a CAC too high for the order value, and discounting.</p>
 </details>
 
-<p>A lot of people who start selling online in India focus on one thing: getting sales. Sales feel good. But sales and profit are two different things, and confusing them is one of the most common reasons online businesses close within their first year.</p>
+<p>A lot of people who start selling online in India focus on one thing: getting sales. Sales feel good. But sales and profit are two different things, and confusing them is one of the most common reasons online businesses close within their first year. More of our operator guides sit on the <a href="/blog">TopEdge AI blog</a>.</p>
 <p>You can do ₹10 lakh in revenue a month and still lose money. This happens more often than people admit. Once you add product cost, shipping, returns, ads and platform fees, many sellers are left with almost nothing.</p>
 
-<h2>What makes an ecommerce business profitable in India?</h2>
+<h2>Is ecommerce business profitable in India?</h2>
+<p><strong>Yes, for brands that know the full cost of an order before they scale it.</strong> Not after.</p>
 <p>Profitability comes down to understanding what each order really costs you. Not just the product cost. Every single thing that touches that order has a price.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -4601,7 +4624,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 <p>Reducing RTO by even eight to ten percentage points can improve monthly profitability more than doubling ad spend would. For the mechanics, see <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a> and the <a href="/blog/cod-rto-benchmark-india-2026">COD and RTO benchmarks for India</a>.</p>
 
-<h2>Ecommerce marketing in India: channels that drive sales in 2026</h2>
+<h2>Ecommerce marketing in India: channels that drive sales in 2027</h2>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead>
@@ -4665,6 +4688,40 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Support time is a real cost line.</strong> ₹32 per WISMO interaction at a 40% touch rate adds ₹13 to every order. Proactive shipping updates cut the touch rate, which is a margin argument for automation rather than a convenience one.</li>
 </ul>
 <p>Run this on your own best-selling SKU before you price your next one. If your category sits at the higher 35% RTO band in the <a href="/blog/cod-rto-benchmark-india-2026">2026 RTO benchmark</a>, the amortised line rises and a branded corrugated box pushes the total past ₹212.</p>
+<h2>How much monthly income does an ecommerce business in India actually make?</h2>
+<p><strong>Far less than the revenue figure, and the gap is almost all RTO.</strong></p>
+<p>Here is the ₹799 kurta above carried to a month at 500 orders. The product cost and the CAC are illustrative inputs: put your own two numbers in their place. Every other line comes from the table above.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>At a 30% RTO rate</th>
+<th>At a 21% RTO rate</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Orders shipped</td><td>500</td><td>500</td></tr>
+<tr><td>Revenue booked (500 &times; ₹799)</td><td>₹3,99,500</td><td>₹3,99,500</td></tr>
+<tr><td>Orders delivered and paid for</td><td>350</td><td>395</td></tr>
+<tr><td><strong>Revenue actually collected</strong></td><td><strong>₹2,79,650</strong></td><td><strong>₹3,15,605</strong></td></tr>
+<tr><td>Product cost (delivered units &times; ₹280, illustrative)</td><td>₹98,000</td><td>₹1,10,600</td></tr>
+<tr><td>True fulfilment cost (500 shipped &times; ₹179)</td><td>₹89,500</td><td>₹89,500</td></tr>
+<tr><td>Ad spend (500 &times; ₹150 CAC, illustrative)</td><td>₹75,000</td><td>₹75,000</td></tr>
+<tr><td><strong>Operating profit</strong></td><td><strong>₹17,150</strong></td><td><strong>₹40,505</strong></td></tr>
+<tr><td>As a share of collected revenue</td><td>6.1%</td><td>12.8%</td></tr>
+</tbody>
+</table>
+</div>
+<p>Four things in that table are worth sitting with.</p>
+<ul>
+<li><strong>Nine points of RTO were worth ₹23,355 a month</strong> (₹40,505 less ₹17,150) on the same traffic, the same ad spend and the same product. Nothing was sold harder. The orders were simply confirmed before dispatch.</li>
+<li><strong>The ₹89,500 fulfilment line does not fall when RTO falls.</strong> You still shipped 500 parcels. What changes is how many of them got paid for, which is why RTO shows up as a revenue problem rather than a cost one.</li>
+<li><strong>Ad spend is charged on 500 orders and collected on 350.</strong> Your real CAC at a 30 percent RTO rate is ₹214 a paying customer (₹150 divided by a 0.70 delivery rate), not the ₹150 your ads manager reports. Divide reported CAC by your delivery rate before you judge a campaign. For what clicks cost in your category, see <a href="/blog/facebook-ads-cost-india-by-category">Facebook ads cost in India by category</a>.</li>
+<li><strong>₹3,99,500 of revenue produced ₹17,150 of profit.</strong> That is the arithmetic behind every founder who says ecommerce in India does not pay. It pays at the second column.</li>
+</ul>
+<p>Two of those four lines are ours to move. We built <a href="/features/cod-confirmation">WhatsApp COD confirmation</a> for the delivery rate and <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">COD to prepaid</a> for the collection risk, on <a href="/pricing">a flat monthly fee with Meta's rates at cost</a>. The honest caveat is that no tool fixes a product nobody wants or a CAC above your margin.</p>
+
 
 <h2>How much does it cost to start an ecommerce business in India?</h2>
 <div class="mkt-blog-table-wrap">

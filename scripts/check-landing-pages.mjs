@@ -236,7 +236,10 @@ must(/prefers-reduced-motion[\s\S]*?\.btn:after,\.mkt-plan__cta:after\{display:n
 // Two headings end on a name rather than a phrase, so the chip carries the
 // mark as well as the word and the pair reads as one thing.
 const tpHead = (markup.match(/<h2[^>]*>[^<]*What sellers[\s\S]*?<\/h2>/) || [''])[0];
-must(/class="chip chip--mark"[^>]*>\s*<svg[\s\S]*?#00b67a/.test(tpHead), "the Trustpilot heading no longer carries Trustpilot's star");
+// The star moved into the page's <symbol> sprite on 6 Dec 2026, so the test is
+// that the chip references it and that the symbol still paints Trustpilot's green.
+must(/class="chip chip--mark"[^>]*>\s*<svg[^>]*><use href="#gs"\/>/.test(tpHead), "the Trustpilot heading no longer carries Trustpilot's star");
+must(/<symbol id="gs"[^>]*fill="#00b67a"/.test(html), 'the sprite star is no longer Trustpilot green');
 const swHead = (markup.match(/<h2[^>]*>[\s\S]*?Switch to[\s\S]*?<\/h2>/) || [''])[0];
 // The chip carries the mark and the name, so the mark's alt is empty: with
 // both set a screen reader hears "TopEdge AI TopEdge AI".
@@ -445,7 +448,7 @@ must(/trustpilot\.com\/review\/topedgeai\.com/.test(starRow), 'the rating does n
 // green star is the half of the lockup a reader recognises without reading.
 const lockup = (starRow.match(/<a class="tp"[\s\S]*?<\/a>/) || [''])[0];
 must(lockup !== '', 'the Trustpilot name is not set as its lockup');
-must(/<svg[\s\S]*fill="#00b67a"/.test(lockup), 'the lockup has lost the green star');
+must(/<svg[^>]*><use href="#gs"\/>/.test(lockup), 'the lockup has lost the green star');
 must(/\.tp\{[^}]*color:#191919/.test(html), 'the Trustpilot wordmark is painted in a colour that is not theirs');
 must(!/[❤♥💖]|&#10084;/.test(markup), 'an emoji is back in the trust copy');
 

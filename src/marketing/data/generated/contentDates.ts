@@ -8,11 +8,11 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-03',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-05',
+  blogPosts: '2026-12-06',
   /** Last edit of feature / product page content. */
   featurePages: '2026-11-25',
   /** Last edit of published plan catalog (pricing Offers). */
-  pricing: '2026-12-04',
+  pricing: '2026-12-06',
 } as const;
 
 export const BLOG_DATES_BY_SLUG = {
@@ -35,7 +35,7 @@ export const BLOG_DATES_BY_SLUG = {
   "best-whatsapp-apps-for-shopify": "2026-12-05",
   "organic-vs-paid-ecommerce-marketing-2026": "2026-10-21",
   "cod-rto-benchmark-india-2026": "2026-11-29",
-  "profitable-ecommerce-business-india": "2026-10-21",
+  "profitable-ecommerce-business-india": "2026-12-06",
   "how-to-automate-ecommerce-store-india": "2026-10-21",
   "organic-ecommerce-leads-short-form-video": "2026-10-21",
   "trending-products-to-sell-online-india-2026": "2026-10-21",

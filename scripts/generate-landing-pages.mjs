@@ -588,8 +588,34 @@ function planMeters(p) {
   ];
 }
 
-const TICK = '<svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
-const LOCK = '<svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+/*
+ * The tick and the lock are drawn once each and referenced after that.
+ *
+ * They are the two glyphs this generator repeats: the tick closes the three
+ * hero anchors and marks every included row on all three plan cards, the lock
+ * marks the rows a plan does not include. On the platform page that was 16
+ * copies of a 200-byte svg and 2 of a 259-byte one, about 3.4 KB of the same
+ * two paths. A <symbol> plus a <use> per instance carries the same pixels for
+ * roughly 1.9 KB less, which is what paid for the options table added on
+ * 6 December 2026 (MAX_BYTES above: find the waste before moving the budget).
+ *
+ * stroke="currentColor" still resolves against the <use> site, so a tick
+ * inside a locked row stays the colour that row sets, as it did inline.
+ */
+const SPRITE =
+  '<svg width="0" height="0" aria-hidden="true" style="position:absolute">' +
+  '<symbol id="gt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>' +
+  '<symbol id="gl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>' +
+  '<symbol id="gx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>' +
+  '<symbol id="gc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>' +
+  // Trustpilot's star keeps Trustpilot's own green on the symbol, so a <use>
+  // of it cannot be repainted in our violet by a parent's color.
+  '<symbol id="gs" viewBox="0 0 24 24" fill="#00b67a"><path d="M12 1.6l3.1 7.2 7.8.6-5.9 5.1 1.8 7.6L12 18l-6.8 4.1 1.8-7.6L1.1 9.4l7.8-.6z"/></symbol>' +
+  '<symbol id="gb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></symbol>' +
+  '</svg>';
+const glyph = (id, px = 11) => `<svg width="${px}" height="${px}" aria-hidden="true"><use href="#${id}"/></svg>`;
+const TICK = glyph('gt');
+const LOCK = glyph('gl');
 
 function planCards(slug) {
   return plans
@@ -655,6 +681,61 @@ function planCards(slug) {
  * show the same numbers and the same three reviews. Two copies of a sourced
  * figure is one copy that goes stale; `asOf` is when a human last looked.
  */
+/*
+ * "Your options", the block the 24 November audit asked for (finding H10).
+ *
+ * The query this page is trying to hold, "whatsapp app for shopify", is held
+ * in India by listicles and by App Store listings, not by vendor pages: the
+ * searcher is choosing between options, and a page that only argues for one
+ * of them answers a different question. So the page names all four, including
+ * the two free ones, and says where each stops.
+ *
+ * Two columns on purpose. A four-by-three grid of prose is unreadable at
+ * 375px, and this is the same `.perm` table the integration page uses, so it
+ * adds markup and no new CSS.
+ *
+ * No row carries a star rating. check-landing-pages.mjs allows only the scores
+ * in socialProof.json on this page, and a competitor's 4.4 printed beside our
+ * own score reads as a trust comparison when the row is about capability.
+ *
+ * Every competitor line is a dated reading from src/data/sources.ts, not a
+ * recollection: metaWhatsAppShopifyApp (5 December 2026),
+ * shopifyMessagingWhatsAppPricing and shopifyMessagingAutomationTemplates
+ * (20 November 2026), shopifyCustomerNotifications (25 November 2026). The
+ * broadcast-first row names no vendor price, because a price on this page has
+ * to be re-read the day it is stated and a category cannot be re-read.
+ * Our own row is built from the catalog, so it cannot drift from the plans
+ * two sections below it.
+ */
+const optionRow = (name, body) =>
+  `<tr><th scope="row">${name}</th><td>${body}</td></tr>`;
+const optionsHtml = `<table class="perm">
+<caption>WhatsApp on a Shopify store in India: what each option does and costs</caption>
+<thead><tr><th scope="col">Option</th><th scope="col">What it does, and what it costs</th></tr></thead>
+<tbody>
+${optionRow(
+  'Meta&rsquo;s own WhatsApp app',
+  'Free to install, read 5 December 2026. Order updates and abandoned cart messages to shoppers who opt in, from Meta&rsquo;s own templates. Meta bills the messages separately, in USD. COD confirmation is not on the listing.',
+)}
+${optionRow(
+  'Shopify Messaging',
+  'Already in your admin. WhatsApp automations cover abandoned browse, cart and checkout, and reach marketing subscribers only. India rates read 20 November 2026: $0.024 a marketing message, $0.0014 a service message, 1,000 service messages free a month. Shopify&rsquo;s own order notifications do not send on WhatsApp.',
+)}
+${optionRow(
+  'A broadcast-first WhatsApp tool',
+  'Campaigns, templates and a shared inbox, usually billed per message or per conversation above Meta&rsquo;s fees. Strong at sending. Order-level work such as confirming a COD order before dispatch is an add-on, or missing.',
+)}
+${optionRow(
+  'TopEdge AI',
+  `Cart recovery, COD confirmation, COD to prepaid, order updates and journeys in one suite. ${plans
+    .map((p) => esc(p.monthlyPriceLabel))
+    .join(', ')} a month including 18% GST, covering ${plans
+    .map((p) => INR(p.ordersPerCycle))
+    .join(', ')} orders. 0% markup on Meta&rsquo;s rates, which Meta bills to your own account. ${TRIAL.days}-day free trial.`,
+)}
+</tbody>
+</table>`;
+
 const TRUSTPILOT = SOCIAL_PROOF.trustpilot;
 
 const TP_GREEN = '#00b67a';
@@ -662,16 +743,16 @@ const TP_GREY = '#dcdce6';
 const STAR_PATH = 'M12 1.6l3.1 7.2 7.8.6-5.9 5.1 1.8 7.6L12 18l-6.8 4.1 1.8-7.6L1.1 9.4l7.8-.6z';
 // One star glyph for the whole page: the review cards mark and the lockup next
 // to the rating draw the same file, so the mark cannot drift between them.
-const TP_STAR = `<svg viewBox="0 0 24 24" width="14" height="14" fill="${TP_GREEN}" aria-hidden="true"><path d="${STAR_PATH}"/></svg>`;
+const TP_STAR = glyph('gs', 14);
 
 function iconChip(name) {
   return `<span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg></span>`;
 }
 
-const XMARK =
-  '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
-const CHECK =
-  '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>';
+// The cross and the tick in the comparison rows, four of each, from the same
+// sprite as the plan-card tick (see SPRITE above).
+const XMARK = glyph('gx', 15);
+const CHECK = glyph('gc', 15);
 
 const switchRows = (rows) =>
   rows
@@ -1135,7 +1216,7 @@ const badgesHtml = BADGES.map(
  */
 const FREE_NOTE = `<span class="free" aria-hidden="true"><img src="/lp/free-arrow.webp" width="140" height="55" alt="" decoding="async"><b>Free for ${TRIAL.days} days</b></span>`;
 
-const SHOPIFY_BUTTON = `<a class="btn btn-out" data-cta="shopify" href="${SHOPIFY_URL}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg>Install on Shopify</a>`;
+const SHOPIFY_BUTTON = `<a class="btn btn-out" data-cta="shopify" href="${SHOPIFY_URL}" target="_blank" rel="noopener">${glyph('gb', 17)}Install on Shopify</a>`;
 
 
 const VIDEO = {
@@ -1854,6 +1935,7 @@ for (const page of PAGES) {
       (f, i) => `      <details class="fq"><summary><span>${i + 1}. ${esc(f.q)}</span><i aria-hidden="true"></i></summary><p>${esc(f.a)}</p></details>`,
     ).join('\n'),
     LAUNCH_YEARLY: esc(planPricing(plans[0], 'yearly').effectiveMonthlyLabel),
+    OPTIONS: optionsHtml,
     TRIAL_DAYS: String(TRIAL.days),
     MIGRATION_H: esc(MIGRATION.h),
     MIGRATION_P: esc(MIGRATION.p),
@@ -1887,6 +1969,7 @@ ${headSeo(page)}
 <style>${purgeCss(css + variantCss, usedClasses([body, analytics], [behavior, attribution]))}</style>
 </head>
 <body${MEDIA_ORIGIN ? ` data-cdn="${MEDIA_ORIGIN}"` : ''}>
+${SPRITE}
 ${body}
 ${analytics}<script>
 ${behavior}
