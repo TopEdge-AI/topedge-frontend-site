@@ -63,6 +63,25 @@ const lpDir = path.join(__dirname, 'lp');
 // first thing to try.
 const MAX_BYTES = 100 * 1024;
 
+// 6 December 2026. A Netlify build failed this check at 102,429 bytes on a page
+// that measured 102,210 on a laptop. Nothing was wrong with either number: the
+// page embeds env Vite resolves (VITE_DASH_URL, VITE_GOOGLE_ADS_ID,
+// VITE_GOOGLE_ADS_LP_CTA_LABEL, VITE_META_PIXEL_ID and friends), and a laptop's
+// .env carries almost none of them. So a local run is systematically SMALLER
+// than the deploy, and shaving to MAX_BYTES locally ships a page that is over.
+//
+// ENV_ALLOWANCE is the gap, measured from that failure (219 bytes) and rounded
+// up to a round kilobyte. Local runs fail at MAX_BYTES - ENV_ALLOWANCE so the
+// build breaks on the machine that can fix it. Netlify itself has the real env,
+// so there the allowance is nil and the full budget applies.
+//
+// If you add an env-driven string to this page, re-measure the gap; do not
+// raise the allowance to make room for content. Content still has to find its
+// own waste, as the note above says.
+const ON_NETLIFY = Boolean(process.env.NETLIFY);
+const ENV_ALLOWANCE = ON_NETLIFY ? 0 : 1024;
+const BUDGET = MAX_BYTES - ENV_ALLOWANCE;
+
 const { FALLBACK_CATALOG, TRIAL, planBlurb, planFeatureKicker, dispatchLabel, planPricing, DASH_SIGNUP } =
   await loadBillingCatalog();
 const plans = FALLBACK_CATALOG.plans;
@@ -607,15 +626,32 @@ const SPRITE =
   '<symbol id="gt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>' +
   '<symbol id="gl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>' +
   '<symbol id="gx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>' +
-  '<symbol id="gc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>' +
   // Trustpilot's star keeps Trustpilot's own green on the symbol, so a <use>
   // of it cannot be repainted in our violet by a parent's color.
   '<symbol id="gs" viewBox="0 0 24 24" fill="#00b67a"><path d="M12 1.6l3.1 7.2 7.8.6-5.9 5.1 1.8 7.6L12 18l-6.8 4.1 1.8-7.6L1.1 9.4l7.8-.6z"/></symbol>' +
   '<symbol id="gb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></symbol>' +
   '</svg>';
-const glyph = (id, px = 11) => `<svg width="${px}" height="${px}" aria-hidden="true"><use href="#${id}"/></svg>`;
-const TICK = glyph('gt');
-const LOCK = glyph('gl');
+// 6 December 2026. The width/height pair cost 12 bytes on every one of the 44
+// glyphs this page renders. The size now comes from a class, and GLYPH_CSS
+// below carries the four sizes we actually use. Netlify builds this page with
+// a different env to a laptop (VITE_DASH_URL, the Ads CTA label), so its bytes
+// differ from a local run: leave real headroom, never shave to the budget.
+const GLYPH_PX = { g1: 11, g2: 14, g3: 15, g4: 17 };
+const GLYPH_CSS = Object.entries(GLYPH_PX)
+  .map(([c, px]) => `.${c}{width:${px}px;height:${px}px}`)
+  .join('');
+const GLYPH_CLASS = Object.fromEntries(Object.entries(GLYPH_PX).map(([c, px]) => [px, c]));
+const glyph = (id, px = 11) => {
+  const c = GLYPH_CLASS[px];
+  if (!c) throw new Error(`glyph(${id}): no class for ${px}px. Add it to GLYPH_PX.`);
+  return `<svg class="${c}" aria-hidden="true"><use href="#${id}"/></svg>`;
+};
+// For a glyph whose parent already carries aria-hidden="true": the attribute
+// inherits to descendants, so repeating it is 19 bytes a glyph for nothing.
+const glyphIn = (id, px = 11) => glyph(id, px).replace(' aria-hidden="true"', '');
+// Both sit inside <span class="mkt-plan__mark" aria-hidden="true">.
+const TICK = glyphIn('gt');
+const LOCK = glyphIn('gl');
 
 function planCards(slug) {
   return plans
@@ -710,20 +746,20 @@ function planCards(slug) {
 const optionRow = (name, body) =>
   `<tr><th scope="row">${name}</th><td>${body}</td></tr>`;
 const optionsHtml = `<table class="perm">
-<caption>WhatsApp on a Shopify store in India: what each option does and costs</caption>
+<caption>WhatsApp on a Shopify store in India: what each option costs</caption>
 <thead><tr><th scope="col">Option</th><th scope="col">What it does, and what it costs</th></tr></thead>
 <tbody>
 ${optionRow(
   'Meta&rsquo;s own WhatsApp app',
-  'Free to install, read 5 December 2026. Order updates and abandoned cart messages to shoppers who opt in, from Meta&rsquo;s own templates. Meta bills the messages separately, in USD. COD confirmation is not on the listing.',
+  'Free to install, read 5 December 2026. Order updates and abandoned cart messages to shoppers who opt in, from Meta&rsquo;s own templates. Meta bills the messages separately, in USD. No COD confirmation on the listing.',
 )}
 ${optionRow(
   'Shopify Messaging',
-  'Already in your admin. WhatsApp automations cover abandoned browse, cart and checkout, and reach marketing subscribers only. India rates read 20 November 2026: $0.024 a marketing message, $0.0014 a service message, 1,000 service messages free a month. Shopify&rsquo;s own order notifications do not send on WhatsApp.',
+  'Already in your admin. WhatsApp automations cover abandoned browse, cart and checkout, and reach marketing subscribers only. India rates read 20 November 2026: $0.024 a marketing message, $0.0014 a service message, 1,000 service messages free a month. Its order notifications do not send on WhatsApp.',
 )}
 ${optionRow(
   'A broadcast-first WhatsApp tool',
-  'Campaigns, templates and a shared inbox, usually billed per message or per conversation above Meta&rsquo;s fees. Strong at sending. Order-level work such as confirming a COD order before dispatch is an add-on, or missing.',
+  'Campaigns, templates and a shared inbox, usually billed per message or per conversation above Meta&rsquo;s fees. Strong at sending. Order-level work such as confirming a COD order before dispatch is an add-on, or absent.',
 )}
 ${optionRow(
   'TopEdge AI',
@@ -731,7 +767,7 @@ ${optionRow(
     .map((p) => esc(p.monthlyPriceLabel))
     .join(', ')} a month including 18% GST, covering ${plans
     .map((p) => INR(p.ordersPerCycle))
-    .join(', ')} orders. 0% markup on Meta&rsquo;s rates, which Meta bills to your own account. ${TRIAL.days}-day free trial.`,
+    .join(', ')} orders. 0% markup on Meta&rsquo;s rates, billed to your own account. ${TRIAL.days}-day free trial.`,
 )}
 </tbody>
 </table>`;
@@ -752,7 +788,9 @@ function iconChip(name) {
 // The cross and the tick in the comparison rows, four of each, from the same
 // sprite as the plan-card tick (see SPRITE above).
 const XMARK = glyph('gx', 15);
-const CHECK = glyph('gc', 15);
+// gc was the same path as gt at stroke-width 2.6 against 2.5, which nobody can
+// see at 15px. One symbol now serves both, 6 December 2026.
+const CHECK = glyph('gt', 15);
 
 const switchRows = (rows) =>
   rows
@@ -1966,7 +2004,7 @@ for (const page of PAGES) {
 ${headSeo(page)}
 <meta name="theme-color" content="#7C3AED">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
-<style>${purgeCss(css + variantCss, usedClasses([body, analytics], [behavior, attribution]))}</style>
+<style>${purgeCss(css + variantCss + GLYPH_CSS, usedClasses([body, analytics], [behavior, attribution]))}</style>
 </head>
 <body${MEDIA_ORIGIN ? ` data-cdn="${MEDIA_ORIGIN}"` : ''}>
 ${SPRITE}
@@ -1989,7 +2027,11 @@ ${attribution.replaceAll('{{SLUG}}', page.attr).replaceAll('{{ADS_SEND_TO}}', AD
   // an element. Byte budget still measures the real, whole file.
   const markup = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, '');
   const problems = [];
-  if (bytes > MAX_BYTES) problems.push(`${bytes} bytes exceeds the ${MAX_BYTES} byte budget`);
+  if (bytes > BUDGET)
+    problems.push(
+      `${bytes} bytes exceeds the ${BUDGET} byte budget` +
+        (ENV_ALLOWANCE ? ` (${MAX_BYTES} less a ${ENV_ALLOWANCE} byte allowance for the env Netlify has and this machine does not)` : ''),
+    );
   if (page.index) {
     if (!html.includes(`<link rel="canonical" href="${SITE}/${page.out}">`)) problems.push('missing canonical');
     if ((markup.match(/<h1\b/g) || []).length !== 1) problems.push('needs exactly one h1');
