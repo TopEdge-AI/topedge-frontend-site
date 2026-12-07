@@ -31,7 +31,23 @@ export type CompareRefresh = {
   closeTitle?: string;
   /** Phrase inside closeTitle that gets the lilac highlight. */
   closeHighlight?: string;
+  /** Section headings for boards where the default “switch from X” wording does not fit. */
+  switchHeading?: CompareHeading;
+  shortHeading?: CompareHeading;
+  costHeading?: CompareHeading;
+  stepsHeading?: CompareHeading;
+  /** Optional cost table: the volume at which one side becomes cheaper. */
+  breakEven?: {
+    title: string;
+    highlight: string;
+    intro: string;
+    columns: string[];
+    rows: string[][];
+    note: string;
+  };
 };
+
+export type CompareHeading = { text: string; highlight: string };
 
 const TE_PRICE = '₹1,999, ₹3,999 or ₹6,499 a month incl. GST on topedgeai.com, or $19, $39 or $65 billed by Shopify';
 
@@ -898,5 +914,104 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
           'TopEdge AI, once COD confirmation and the prepaid switch matter: both are built in, on order-based rupee plans. Gupshup fits a brand that wants many channels from one wallet and sends few messages. Our alternatives index lists more tools.',
       },
     ],
+  },
+  'shopify-messaging': {
+    updated: '2026-12-07',
+    heroSub:
+      'Shopify’s own app sends WhatsApp marketing with no monthly fee. TopEdge AI adds COD confirmation and order updates, at Meta’s message rates.',
+    verdict:
+      'Use Shopify Messaging if you mostly want email plus a few hundred WhatsApp reminders a month: it has no app fee and costs $0.024 per WhatsApp marketing message in India. Use TopEdge AI, our own app, if you ship COD: it confirms orders and sends order updates on WhatsApp, which Shopify Messaging’s help pages do not offer. On marketing messages alone, our ₹1,999 Launch plan becomes cheaper at about 1,218 a month. Shopify’s pages were read on 7 December 2026.',
+    switchHeading: { text: 'What changes when you use TopEdge AI instead of Shopify Messaging', highlight: 'What changes' },
+    switchReasons: [
+      {
+        title: 'COD orders get confirmed',
+        body: 'TopEdge AI asks the buyer to confirm a COD order on WhatsApp before you ship, on every plan. Shopify Messaging’s three WhatsApp automations all run before a purchase: abandoned browse, cart and checkout.',
+      },
+      {
+        title: 'Order updates go on WhatsApp',
+        body: 'Shopify’s WhatsApp price list has two kinds of message, marketing and service. Order updates are a third kind, utility, which Meta prices at ₹0.1150 in India. TopEdge AI sends them at that rate.',
+      },
+      {
+        title: 'Each reminder costs less',
+        body: 'A WhatsApp reminder costs $0.024 through Shopify, about ₹2.25 at ₹93.92 to the dollar. Through TopEdge AI it costs Meta’s ₹0.8631 plus your plan, so the saving depends on how many you send.',
+      },
+    ],
+    breakEven: {
+      title: 'When does TopEdge AI cost less than Shopify Messaging?',
+      highlight: 'cost less',
+      intro:
+        'Each WhatsApp marketing message is about ₹1.39 cheaper through TopEdge AI (₹2.25 less ₹0.86). Divide the plan price by that and you get the number of messages that pays for the plan.',
+      columns: ['TopEdge AI plan, before GST', 'Cheaper than Shopify above'],
+      rows: [
+        ['Launch, ₹1,694, up to 100 orders', '1,218 messages a month'],
+        ['Growth, ₹3,389, up to 800 orders', '2,437 messages a month'],
+        ['Scale, ₹5,508, up to 1,500 orders', '3,960 messages a month'],
+      ],
+      note:
+        'Example: a store with 500 orders that sends 1,000 reminders pays Shopify about ₹2,254. On TopEdge AI Growth it pays ₹3,389 plus ₹863 to Meta, or ₹4,252. Shopify is ₹1,998 cheaper there, so pay for TopEdge AI only if COD confirmation and order updates are worth more than that to you.',
+    },
+    shortHeading: { text: 'Shopify Messaging limits to know before you connect a number', highlight: 'limits to know' },
+    fallsShort: [
+      {
+        title: 'A saved card can block your account',
+        body: 'Shopify says a WhatsApp Business Account with a payment method on file cannot be connected. You need a new account. If another provider holds your account, you must disconnect it first.',
+      },
+      {
+        title: 'The wrong date can pause your sending',
+        body: 'Disconnect from another provider in the first 4 or last 3 days of a month, and Shopify says you cannot send WhatsApp marketing until the first day of the next month.',
+      },
+      {
+        title: 'SMS does not cover India',
+        body: 'India is not among the 12 countries on Shopify Messaging’s SMS price list. For an Indian store, “email, SMS and WhatsApp” means email and WhatsApp.',
+      },
+    ],
+    betterPick: [
+      'You want no monthly fee: Shopify Messaging is free to install, with 10,000 free emails a month and free abandoned checkout emails.',
+      'Email is your main channel: TopEdge AI counts emails inside each plan’s send limit, starting at 3,000 a month on Launch.',
+      'You are mostly prepaid and send fewer WhatsApp reminders than the numbers in the table above.',
+      'You want an app with a track record: Shopify Messaging is rated 4.8 from 5,004 App Store reviews. TopEdge AI is newer, with only a few public reviews.',
+    ],
+    costHeading: { text: 'Shopify Messaging and TopEdge AI prices in India', highlight: 'prices in India' },
+    priceRows: [
+      { label: 'Monthly fee', topedge: 'From ₹1,999 incl. GST on our site, or $19 on the App Store', competitor: 'None; needs a paid Shopify plan' },
+      { label: 'WhatsApp marketing message', topedge: '₹0.8631, Meta’s rate', competitor: '$0.024, about ₹2.25' },
+      { label: 'WhatsApp order update', topedge: '₹0.1150, Meta’s rate', competitor: 'Not on its price list' },
+      { label: 'Emails', topedge: 'Inside the plan: 3,000, 15,000 or 30,000 sends', competitor: '10,000 a month free, then $1 per 1,000' },
+      { label: 'Who bills you', topedge: 'Us in INR or Shopify in USD, and Meta for messages', competitor: 'Shopify, on one USD bill' },
+      { label: 'Trying it', topedge: '14 days, 20 orders, 200 sends', competitor: '25 free test messages a week' },
+    ],
+    priceNote:
+      'Shopify’s prices are from its Help Center pages on WhatsApp, email and SMS pricing. Dollar prices use ₹93.92, the European Central Bank reference rate for 6 November 2026. Send limits on TopEdge AI cover campaigns and emails together.',
+    stepsHeading: { text: 'How to choose between Shopify Messaging and TopEdge AI', highlight: 'How to choose' },
+    switchSteps: [
+      { title: 'Count your COD orders', body: 'If most orders are prepaid, confirmation saves you little and Shopify Messaging may be enough.' },
+      { title: 'Count your reminders', body: 'Check last month’s abandoned checkouts in Shopify, then keep only shoppers who opted in to WhatsApp. Both apps need that opt-in.' },
+      { title: 'Compare one month', body: 'Multiply your reminders by ₹2.25 for Shopify. For TopEdge AI, multiply by ₹0.8631 and add the plan price.' },
+      { title: 'Keep email either way', body: 'You can leave Shopify Messaging on for email and use TopEdge AI for WhatsApp. Turn off one app’s cart reminders so shoppers do not get two.' },
+    ],
+    faqs: [
+      {
+        question: 'Does Shopify Messaging work with WhatsApp in India?',
+        answer:
+          'Yes. Shopify Messaging can send WhatsApp marketing to customers in India who opted in, at $0.024 a message (read 7 December 2026). Your store needs a paid Shopify plan and a WhatsApp Business Account connected through Meta.',
+      },
+      {
+        question: 'Can Shopify Messaging confirm COD orders on WhatsApp?',
+        answer:
+          'Its help pages list no COD confirmation. The ready-made WhatsApp automations cover abandoned browse, cart and checkout, and they go only to marketing subscribers. TopEdge AI confirms COD orders on every plan.',
+      },
+      {
+        question: 'Is Shopify Messaging free?',
+        answer:
+          'The app is free to install and includes 10,000 emails a month. WhatsApp is not free: Shopify charges $0.024 per marketing message in India and adds it to your Shopify bill.',
+      },
+      {
+        question: 'Can I use Shopify Messaging and TopEdge AI together?',
+        answer:
+          'Yes, with Shopify Messaging for email and TopEdge AI for WhatsApp. We do not recommend connecting one WhatsApp account to both: Shopify tells merchants to disconnect an account from its current provider before connecting it.',
+      },
+    ],
+    closeTitle: 'Confirm your next COD order on WhatsApp',
+    closeHighlight: 'on WhatsApp',
   },
 };

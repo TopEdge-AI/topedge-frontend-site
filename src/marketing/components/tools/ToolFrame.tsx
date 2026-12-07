@@ -197,6 +197,38 @@ function BlockRow({ block }: { block: Exclude<TopicBlock, Callout> }) {
         </section>
       );
 
+    case 'specTable':
+      return (
+        <section id={block.id} className="mkt-toolpage__sec fx-sec" data-kind={block.kind}>
+          <ToolHead title={block.h2} accent={block.accent} sub={block.intro} />
+          <table className="mkt-toolpage__table">
+            <thead>
+              <tr>
+                {block.columns.map((c) => (
+                  <th key={c} scope="col">
+                    {c}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {block.rows.map((r) => (
+                <tr key={r.label}>
+                  <th scope="row">
+                    {r.label}
+                    {r.note ? <span>{r.note}</span> : null}
+                  </th>
+                  {r.cells.map((cell, i) => (
+                    <td key={i}>{cell}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          {block.footnote ? <p className="mkt-toolpage__table-note">{block.footnote}</p> : null}
+        </section>
+      );
+
     case 'prose': {
       const paras = Array.isArray(block.body) ? block.body : [block.body];
       return (

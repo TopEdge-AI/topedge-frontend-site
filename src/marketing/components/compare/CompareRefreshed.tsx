@@ -1,5 +1,5 @@
 import MarketingCtaBand from '../MarketingCtaBand';
-import type { CompareRefresh } from '../../data/compareRefresh';
+import type { CompareHeading, CompareRefresh } from '../../data/compareRefresh';
 import { COMPANY_WHATSAPP_URL } from '../../legal/companyIdentity';
 
 /**
@@ -26,6 +26,18 @@ function dateLabel(iso: string) {
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 }
 
+function Heading({ text, highlight }: CompareHeading) {
+  const at = text.indexOf(highlight);
+  if (at < 0) return <>{text}</>;
+  return (
+    <>
+      {text.slice(0, at)}
+      <span className="mkt-cmp__hl">{highlight}</span>
+      {text.slice(at + highlight.length)}
+    </>
+  );
+}
+
 export default function CompareRefreshed({ refresh, name, part }: Props) {
   if (part === 'top') {
     return (
@@ -42,7 +54,12 @@ export default function CompareRefreshed({ refresh, name, part }: Props) {
         <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-switch">
           <div className="mkt-cmp__block-head fx-head">
             <h2 id="cmp-switch" className="fx-head__title">
-              Why Shopify brands switch from {name} to <span className="mkt-cmp__hl">TopEdge AI</span>
+              <Heading
+                {...(refresh.switchHeading ?? {
+                  text: `Why Shopify brands switch from ${name} to TopEdge AI`,
+                  highlight: 'TopEdge AI',
+                })}
+              />
             </h2>
           </div>
           <div className="mkt-cmp__why fx-cells fx-cells--bleed">
@@ -59,6 +76,39 @@ export default function CompareRefreshed({ refresh, name, part }: Props) {
             ))}
           </div>
         </section>
+
+        {refresh.breakEven ? (
+          <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-break-even">
+            <div className="mkt-cmp__block-head fx-head">
+              <h2 id="cmp-break-even" className="fx-head__title">
+                <Heading text={refresh.breakEven.title} highlight={refresh.breakEven.highlight} />
+              </h2>
+              <p className="fx-head__sub">{refresh.breakEven.intro}</p>
+            </div>
+            <div className="mkt-cmp__cost-wrap">
+              <table className="mkt-cmp__cost mkt-cmp__cost--fit">
+                <thead>
+                  <tr>
+                    {refresh.breakEven.columns.map((c) => (
+                      <th key={c} scope="col">{c}</th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {refresh.breakEven.rows.map(([label, ...cells]) => (
+                    <tr key={label}>
+                      <th scope="row">{label}</th>
+                      {cells.map((c) => (
+                        <td key={c}>{c}</td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mkt-cmp__fine">{refresh.breakEven.note}</p>
+          </section>
+        ) : null}
       </>
     );
   }
@@ -80,7 +130,12 @@ export default function CompareRefreshed({ refresh, name, part }: Props) {
       <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-short">
         <div className="mkt-cmp__block-head fx-head">
           <h2 id="cmp-short" className="fx-head__title">
-            Where {name} falls short and <span className="mkt-cmp__hl">TopEdge AI</span> does better
+            <Heading
+              {...(refresh.shortHeading ?? {
+                text: `Where ${name} falls short and TopEdge AI does better`,
+                highlight: 'TopEdge AI',
+              })}
+            />
           </h2>
         </div>
         <div className="mkt-cmp__gaps fx-cells fx-cells--bleed">
@@ -111,7 +166,7 @@ export default function CompareRefreshed({ refresh, name, part }: Props) {
       <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-cost">
         <div className="mkt-cmp__block-head fx-head">
           <h2 id="cmp-cost" className="fx-head__title">
-            TopEdge AI vs {name} <span className="mkt-cmp__hl">pricing</span>
+            <Heading {...(refresh.costHeading ?? { text: `TopEdge AI vs ${name} pricing`, highlight: 'pricing' })} />
           </h2>
         </div>
         <div className="mkt-cmp__cost-wrap">
@@ -142,7 +197,9 @@ export default function CompareRefreshed({ refresh, name, part }: Props) {
       <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-steps">
         <div className="mkt-cmp__block-head fx-head">
           <h2 id="cmp-steps" className="fx-head__title">
-            How to switch from {name} in <span className="mkt-cmp__hl">four steps</span>
+            <Heading
+              {...(refresh.stepsHeading ?? { text: `How to switch from ${name} in four steps`, highlight: 'four steps' })}
+            />
           </h2>
         </div>
         <ol className="mkt-cmp__steps fx-cells fx-cells--bleed fx-cells--4">

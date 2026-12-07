@@ -48,7 +48,20 @@ const priorityFor = (p) => {
   return '0.8';
 };
 
+/**
+ * Each two-way board's own read date (compareRefresh.ts `updated`), the date the
+ * page shows. Without it, adding one board moved the lastmod of all of them.
+ */
+const compareBoardDates = new Map(
+  [
+    ...fs
+      .readFileSync(path.join(root, 'src/marketing/data/compareRefresh.ts'), 'utf8')
+      .matchAll(/^  '?([a-z-]+)'?: \{\n    updated: '(\d{4}-\d{2}-\d{2})'/gm),
+  ].map(([, slug, updated]) => [`/compare/${slug}`, updated]),
+);
+
 function lastmodFor(p) {
+  if (compareBoardDates.has(p)) return compareBoardDates.get(p);
   if (docDates.has(p)) return docDates.get(p);
   if (p === '/') return dates.home || dates.featurePages;
   if (p === '/pricing') return dates.pricing;
@@ -62,6 +75,7 @@ function lastmodFor(p) {
   // Both multi-vendor boards are built from the same approved cells, so they
   // share one content date.
   if (p.startsWith('/compare/topedge-vs-')) return dates.compareThreeWay;
+  if (p === '/compare/alternatives') return dates.compareAlternatives || dates.compareTwoWay;
   if (p.startsWith('/compare/')) return dates.compareTwoWay;
   if (p.startsWith('/blog/')) {
     const slug = p.slice('/blog/'.length);

@@ -132,6 +132,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 - [TopEdge AI vs Dondy](https://topedgeai.com/compare/dondy): TopEdge AI vs Dondy for Shopify India, read 25 Nov 2026: Meta’s ₹0.8631 rate at 0% markup vs Dondy’s $0.01888 India rate and $79.99 automation.
 - [TopEdge AI vs Updatrr](https://topedgeai.com/compare/updatrr): TopEdge AI vs Updatrr for Shopify India, read 26 Nov 2026: ₹1,999 INR plans and a 14-day trial vs Updatrr’s $29.99 USD plans, with AI on $99.99.
 - [TopEdge AI vs Gupshup](https://topedgeai.com/compare/gupshup): TopEdge AI vs Gupshup for Shopify India, read 27 Nov 2026: COD journeys at Meta’s rates against a ₹0 wallet charging ₹1.15 a marketing message.
+- [TopEdge AI vs Shopify Messaging](https://topedgeai.com/compare/shopify-messaging): TopEdge AI vs Shopify Messaging for Indian stores, read 7 Dec 2026: $0.024 a WhatsApp message with no app fee, or Meta’s rate plus COD confirmation.
 
 ## Playbooks
 
@@ -183,7 +184,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Canonical URL directory
 
-All 174 indexable URLs on this domain, no trailing slash except the root.
+All 175 indexable URLs on this domain, no trailing slash except the root.
 
 - https://topedgeai.com/
 - https://topedgeai.com/pricing
@@ -230,6 +231,7 @@ All 174 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/compare/dondy
 - https://topedgeai.com/compare/updatrr
 - https://topedgeai.com/compare/gupshup
+- https://topedgeai.com/compare/shopify-messaging
 - https://topedgeai.com/compare/alternatives
 - https://topedgeai.com/tools
 - https://topedgeai.com/tools/best-whatsapp-tool-for-shopify

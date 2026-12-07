@@ -172,7 +172,7 @@ export const blogPosts: BlogPost[] = [
 </table>
 </div>
 <p>Source for the price row: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing</a> (read 20 November 2026) and <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s rate card</a> (re-read 16 November 2026). At the 1 INR = 0.0106 USD rate Shopify used on our own listing on 9 November, $0.024 is about ₹2.26, so Shopify’s per-message price is roughly 2.6 times Meta’s (Estimate: the exchange rate moves).</p>
-<p><strong>When Shopify is enough:</strong> most of your buyers subscribe to marketing, you sell mostly prepaid, and you only need reminders. <strong>When it is not:</strong> COD is a large share of orders, you want <a href="/shopify-whatsapp-order-notifications">order updates on WhatsApp</a> from the same number, or many checkouts come from shoppers who never ticked the marketing box.</p>
+<p><strong>When Shopify is enough:</strong> most of your buyers subscribe to marketing, you sell mostly prepaid, and you only need reminders. <strong>When it is not:</strong> COD is a large share of orders, you want <a href="/shopify-whatsapp-order-notifications">order updates on WhatsApp</a> from the same number, or many checkouts come from shoppers who never ticked the marketing box. The full costs are in <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a>.</p>
 
 <h2>How WhatsApp abandoned cart recovery works on Shopify</h2>
 <p>WhatsApp abandoned cart recovery works when four conditions line up:</p>
@@ -3196,7 +3196,7 @@ export const blogPosts: BlogPost[] = [
 </table>
 </div>
 <p>Shopify’s India price comes from its <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">WhatsApp pricing page</a>, read 20 November 2026. It is about twice Meta’s own USD list rate for India, $0.0118 a marketing message from 1 October 2026.</p>
-<p><strong>Where Shopify Messaging is enough.</strong> A mostly prepaid store that only wants cart and checkout reminders to its marketing subscribers, and likes having one Shopify bill. At 100 reminders a month Shopify charges $2.40, far less than any app plan.</p>
+<p><strong>Where Shopify Messaging is enough.</strong> A mostly prepaid store that only wants cart and checkout reminders to its marketing subscribers, and likes having one Shopify bill. At 100 reminders a month Shopify charges $2.40, far less than any app plan. <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a> shows the volume where that flips.</p>
 <p><strong>Where it is not.</strong> COD. Shopify’s WhatsApp help pages describe nothing for confirming a COD order before it ships, or for order and delivery updates, and in India those are the messages that save money. They are also about seven times cheaper per message than a reminder, because Meta prices them as utility. Opt-in is the other limit: automations reach marketing subscribers only, so <a href="/blog/whatsapp-opt-in-shopify-india">how you collect WhatsApp opt-in</a> decides your reach on either route.</p>
 
 <h2>How a Shopify event becomes a WhatsApp message</h2>
@@ -3647,7 +3647,7 @@ export const blogPosts: BlogPost[] = [
 <li>A shared inbox where the team answers replies with the order in view</li>
 <li>Broadcasts to customers who opted in</li>
 </ul>
-<p>There are three ways to get there. Meta's free official app sends order updates and cart reminders. <a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Messaging</a> has sent WhatsApp cart and checkout reminders from inside Shopify since 28 October 2026, billed by Shopify at <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">$0.024 per marketing message in India</a>. A third-party app adds the rest: COD confirmation, journeys that branch on the reply, an inbox and campaigns. The ranking below covers all of them.</p>
+<p>There are three ways to get there. Meta's free official app sends order updates and cart reminders. <a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Messaging</a> has sent WhatsApp cart and checkout reminders from inside Shopify since 28 October 2026, billed by Shopify at <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">$0.024 per marketing message in India</a>. A third-party app adds the rest: COD confirmation, journeys that branch on the reply, an inbox and campaigns. The ranking below covers all of them, and <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a> compares the built-in option on its own.</p>
 
 <h2>What should you look for in a WhatsApp app for Shopify?</h2>
 <p>Look for three things: the Shopify event your main job needs, what the app adds to Meta's message rate, and who answers the replies.</p>

@@ -1425,7 +1425,7 @@ ${faqHtml(SEO_EXPERTS_FAQS)}
 </table>
 </div>
 
-<p>Shopify Messaging facts are from <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing page</a>, read 20 November 2026. If you only need email and a WhatsApp nudge to subscribers, Shopify is enough and you should not pay for more.</p>
+<p>Shopify Messaging facts are from <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing page</a>, read 20 November 2026. If you only need email and a WhatsApp nudge to subscribers, Shopify is enough and you should not pay for more. See <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a> for the costs.</p>
 
 <p>This is where we fit, and only here. TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Cart recovery and COD confirmation are two of its modules, next to campaigns, a shopper CRM, live chat and profit reporting. It is not an agency and does not build stores. Plans are Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including GST, billed in INR on our website, or $19, $39 and $65 a month billed by Shopify in USD on the App Store. See <a href="/pricing">TopEdge AI pricing</a>, the <a href="/whatsapp-abandoned-cart-recovery-app">WhatsApp abandoned cart recovery app</a> and <a href="/features/cod-confirmation">COD confirmation on WhatsApp</a>. For a side-by-side of every recovery tool, read <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">the best Shopify app for abandoned cart recovery in India</a>.</p>
 

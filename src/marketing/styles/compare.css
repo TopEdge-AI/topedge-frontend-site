@@ -4068,3 +4068,8 @@
     transition: none;
   }
 }
+
+/* Two short columns: fits a phone, so no sideways scroll. */
+.mkt-cmp.fx .mkt-cmp__cost--fit {
+  min-width: 0;
+}

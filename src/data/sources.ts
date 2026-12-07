@@ -1431,8 +1431,8 @@ export const SOURCES = {
     label: 'Shopify Changelog: WhatsApp marketing automations in Shopify Messaging',
     publisher: 'Shopify',
     claim:
-      'Read 20 November 2026. Dated 28 October 2026, titled "Create WhatsApp marketing automations in Shopify Messaging": merchants can send automated WhatsApp messages, with pre-built templates for abandoned browse, abandoned cart and abandoned checkout, and can add WhatsApp messages to custom automations. Set up from Messaging > Automations. States no eligibility rules or prices.',
-    verified: '2026-11-20',
+      'Read 20 November 2026. Dated 28 October 2026, titled "Create WhatsApp marketing automations in Shopify Messaging": merchants can send automated WhatsApp messages, with pre-built templates for abandoned browse, abandoned cart and abandoned checkout, and can add WhatsApp messages to custom automations. Set up from Messaging > Automations. States no eligibility rules or prices. Re-read 7 December 2026, unchanged.',
+    verified: '2026-12-07',
   },
   shopifyMessagingAutomationTemplates: {
     id: 'shopifyMessagingAutomationTemplates',
@@ -1440,8 +1440,17 @@ export const SOURCES = {
     label: 'Shopify Help Center: creating marketing automations',
     publisher: 'Shopify',
     claim:
-      'Read 20 November 2026. Convert abandoned product browse, Recover abandoned cart and Recover abandoned checkout support email, SMS and WhatsApp. Welcome, post-purchase and customer appreciation templates are email only. Meta must approve WhatsApp templates before they send. Automations go to marketing subscribers only, and for WhatsApp this cannot be changed to all customers. Abandoned checkout SMS and WhatsApp messages are charged.',
-    verified: '2026-11-20',
+      'Read 20 November 2026. Convert abandoned product browse, Recover abandoned cart and Recover abandoned checkout support email, SMS and WhatsApp. Welcome, post-purchase and customer appreciation templates are email only. Meta must approve WhatsApp templates before they send. Automations go to marketing subscribers only, and for WhatsApp this cannot be changed to all customers. Abandoned checkout SMS and WhatsApp messages are charged. Re-read 7 December 2026, unchanged: abandoned browse, cart and checkout on email, SMS and WhatsApp; welcome, post-purchase and appreciation email only; WhatsApp automations reach marketing subscribers only.',
+    verified: '2026-12-07',
+  },
+  shopifyMessagingSetup: {
+    id: 'shopifyMessagingSetup',
+    url: 'https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/setup',
+    label: 'Shopify Help Center: setting up WhatsApp in Shopify Messaging',
+    publisher: 'Shopify',
+    claim:
+      'Read 7 December 2026, with the requirements, campaigns, email pricing and SMS pricing pages beside it. An existing WhatsApp Business Account must first be disconnected from its other provider; one with a payment method on file cannot be connected. Disconnecting in the first 4 or last 3 days of a month stops WhatsApp marketing until the first day of the next month. WhatsApp campaigns: no video headers or carousel cards; 25 free test messages a week; needs an active paid Shopify plan. Email: 10,000 free a month, then $1 per 1,000; abandoned checkout emails free. SMS price list: 12 countries, India not among them. App Store listing the same day: free to install, rated 4.8 from 5,004 reviews.',
+    verified: '2026-12-07',
   },
   shopifyMessagingWhatsAppPricing: {
     id: 'shopifyMessagingWhatsAppPricing',
@@ -1449,8 +1458,8 @@ export const SOURCES = {
     label: 'Shopify Help Center: WhatsApp pricing in Shopify Messaging',
     publisher: 'Shopify',
     claim:
-      'Read 20 November 2026. India: $0.024 USD per marketing message and $0.0014 USD per service message. Marketing covers campaign messages, confirmations to new subscribers and automated keyword replies; service covers replies inside the 24-hour customer service window. 1,000 service messages a month free per WhatsApp Business Account, shared across connected platforms; up to 25 test messages a week free. Charged per message, billed monthly on the Shopify bill as "WhatsApp"; from 1 October 2026 service messages past the free threshold are charged too. No utility category is listed.',
-    verified: '2026-11-20',
+      'Read 20 November 2026. India: $0.024 USD per marketing message and $0.0014 USD per service message. Marketing covers campaign messages, confirmations to new subscribers and automated keyword replies; service covers replies inside the 24-hour customer service window. 1,000 service messages a month free per WhatsApp Business Account, shared across connected platforms; up to 25 test messages a week free. Charged per message, billed monthly on the Shopify bill as "WhatsApp"; from 1 October 2026 service messages past the free threshold are charged too. No utility category is listed. Re-read 7 December 2026: India $0.024 marketing and $0.0014 service; unchanged.',
+    verified: '2026-12-07',
   },
 
   shopifyPartnerDirectory: {

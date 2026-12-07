@@ -1,0 +1,72 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-07",
+ "results": [
+  {
+   "route": "/compare",
+   "hard": [],
+   "soft": [
+    "h3 added (1): TopEdge AI vs Shopify Messaging",
+    "internal links added (1): /compare/shopify-messaging"
+   ],
+   "words": [
+    546,
+    561
+   ]
+  },
+  {
+   "route": "/compare/wati",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /compare/shopify-messaging"
+   ],
+   "words": [
+    1733,
+    1733
+   ]
+  },
+  {
+   "route": "/compare/shopify-messaging",
+   "hard": [],
+   "soft": [
+    "live returned HTTP 404 (new page, or not deployed yet)"
+   ]
+  },
+  {
+   "route": "/tools/cart-recovery-calculator",
+   "hard": [],
+   "soft": [
+    "h2 added (1): Is cart recovery worth it? Two stores worked out",
+    "h3 added (1): How many abandoned carts do I need before cart recovery is worth paying for?",
+    "internal links added (1): /compare/shopify-messaging",
+    "words: 793 → 1023 (+230)"
+   ],
+   "words": [
+    793,
+    1023
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-automation-for-shopify",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /compare/shopify-messaging"
+   ],
+   "words": [
+    4948,
+    4959
+   ]
+  },
+  {
+   "route": "/blog/best-whatsapp-apps-for-shopify",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /compare/shopify-messaging"
+   ],
+   "words": [
+    5744,
+    5757
+   ]
+  }
+ ]
+}

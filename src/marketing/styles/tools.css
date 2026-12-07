@@ -2566,3 +2566,55 @@
     transition: none;
   }
 }
+
+/* Worked-example table under a tool. Three short columns, so it fits 375px unscrolled. */
+.mkt-toolpage__table {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+.mkt-toolpage__table th,
+.mkt-toolpage__table td {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--mkt-border);
+  text-align: left;
+  vertical-align: top;
+  color: var(--mkt-body-2);
+  font-weight: 400;
+}
+.mkt-toolpage__table thead th {
+  background: #faf9ff;
+  color: var(--mkt-ink);
+  font-weight: 600;
+}
+.mkt-toolpage__table tbody th {
+  color: var(--mkt-ink);
+  font-weight: 500;
+}
+.mkt-toolpage__table tbody th span {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--mkt-body-2);
+}
+.mkt-toolpage__table-note {
+  max-width: 760px;
+  margin: 0.9rem auto 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--mkt-body-2);
+}
+@media (max-width: 640px) {
+  .mkt-toolpage__table {
+    font-size: 0.84rem;
+  }
+  .mkt-toolpage__table th,
+  .mkt-toolpage__table td {
+    padding: 0.6rem 0.6rem;
+  }
+}

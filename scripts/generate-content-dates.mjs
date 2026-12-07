@@ -93,6 +93,10 @@ const pricingPage = maxIso(
 );
 
 const compareTwoWay = maxIso(compareCompetitors, compareFeatureMatrix);
+const compareAlternatives = maxIso(
+  isoDateFromMtime('src/marketing/data/compareAlternatives.ts'),
+  isoDateFromMtime('src/marketing/pages/CompareAlternativesPage.tsx'),
+);
 const compareThreeWay = maxIso(compareThreeWayPage, compareFeatureMatrix);
 const featurePages = maxIso(features, productPages);
 const home = maxIso(
@@ -144,6 +148,7 @@ const integrations = isoDateFromMtime('src/marketing/pages/IntegrationsPage.tsx'
 
 const payload = {
   compareTwoWay,
+  compareAlternatives,
   compareThreeWay,
   blogPosts,
   featurePages,

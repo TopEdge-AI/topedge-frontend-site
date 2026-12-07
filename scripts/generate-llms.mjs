@@ -240,7 +240,7 @@ const CORE = [
 
 const COMPARE_ORDER = [
   'wati', 'aisensy', 'interakt', 'bitespeed', 'zoko',
-  'getgabs', 'kanal', 'dondy', 'updatrr', 'gupshup',
+  'getgabs', 'kanal', 'dondy', 'updatrr', 'gupshup', 'shopify-messaging',
 ];
 
 function compareLines() {

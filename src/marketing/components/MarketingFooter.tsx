@@ -116,6 +116,7 @@ const columns: { title: string; links: FootLink[] }[] = [
       { label: 'TopEdge AI vs Kanal', href: '/compare/kanal' },
       { label: 'TopEdge AI vs Getgabs', href: '/compare/getgabs' },
       { label: 'TopEdge AI vs Updatrr', href: '/compare/updatrr' },
+      { label: 'TopEdge AI vs Shopify Messaging', href: '/compare/shopify-messaging' },
       { label: 'All alternatives', href: '/compare/alternatives' },
     ],
   },

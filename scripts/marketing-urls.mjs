@@ -67,6 +67,7 @@ export const COMPARE_SLUGS = [
   'dondy',
   'updatrr',
   'gupshup',
+  'shopify-messaging',
   'alternatives',
 ];
 

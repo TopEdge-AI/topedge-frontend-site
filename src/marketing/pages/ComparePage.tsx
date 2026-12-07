@@ -39,6 +39,7 @@ const VERBATIM_ONLY = new Set([
   'kanal',
   'dondy',
   'gupshup',
+  'shopify-messaging',
 ]);
 
 /**

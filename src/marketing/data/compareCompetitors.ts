@@ -466,6 +466,80 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
       { label: 'TopEdge AI pricing', href: '/pricing' },
     ],
   },
+  'shopify-messaging': {
+    slug: 'shopify-messaging',
+    name: 'Shopify Messaging',
+    shortName: 'Shopify Messaging',
+    website: 'https://apps.shopify.com/shopify-messaging',
+    logo: '/marketing/compare/compare-logo-shopify.svg',
+    logoAlt: 'Shopify logo',
+    accent: '#5e8e3e',
+    brandTag: 'Shopify’s own email and WhatsApp app',
+    title: 'TopEdge AI vs Shopify Messaging (2027): WhatsApp, COD & Cost',
+    description:
+      'TopEdge AI vs Shopify Messaging for Indian stores, read 7 Dec 2026: $0.024 a WhatsApp message with no app fee, or Meta’s rate plus COD confirmation.',
+    keywords:
+      'TopEdge AI vs Shopify Messaging, Shopify Messaging WhatsApp India, Shopify Messaging WhatsApp pricing, Shopify Messaging COD confirmation',
+    h1: 'TopEdge AI vs Shopify Messaging',
+    subtitle: 'TopEdge AI vs Shopify Messaging for Indian Shopify stores, read 7 December 2026.',
+    researchAsOf: 'Dec 2026',
+    // Kept here, not in compareFeatureMatrix.ts: that file's date feeds the
+    // multi-vendor boards, and adding this board changes nothing on them.
+    matrix: [
+      {
+        label: 'Abandoned cart reminders on WhatsApp',
+        topedge: 'Yes, to opted-in shoppers',
+        competitor: 'Yes, to WhatsApp marketing subscribers',
+      },
+      {
+        label: 'COD order confirmation',
+        description: 'Asking the buyer to confirm before you ship.',
+        topedge: 'Yes, on every plan',
+        competitor: 'Not listed in its help pages',
+      },
+      {
+        label: 'COD to prepaid',
+        description: 'Asking a COD buyer to pay online.',
+        topedge: 'Yes, on Growth and Scale',
+        competitor: 'Not listed in its help pages',
+      },
+      {
+        label: 'Order and shipping updates',
+        topedge: 'On WhatsApp',
+        competitor: 'Not through Messaging. Shopify’s own store notifications send these by email, and by SMS in supported countries',
+      },
+      {
+        label: 'WhatsApp campaigns',
+        topedge: 'Yes',
+        competitor: 'Yes, with text, image or product headers. No video headers or carousels',
+      },
+      {
+        label: 'Replying to customers',
+        topedge: 'Shared WhatsApp inbox and AI replies',
+        competitor: 'Automatic keyword replies. Shopify Inbox is a separate app for store chat',
+      },
+      {
+        label: 'Welcome, thank-you and win-back messages',
+        topedge: 'WhatsApp and email journeys',
+        competitor: 'Ready-made templates are email only',
+      },
+      {
+        label: 'Email marketing',
+        topedge: 'Yes, inside the plan’s send limit',
+        competitor: 'Yes, 10,000 emails a month free',
+      },
+    ],
+    matrixNote:
+      'Shopify Messaging read 7 December 2026 in the Shopify Help Center (WhatsApp requirements, setup, pricing and campaigns, marketing automations, email and SMS pricing) and on its App Store listing. “Not listed” means we did not find it on those pages. We have not tested Shopify Messaging’s WhatsApp on a live store.',
+    related: [
+      { label: 'WhatsApp automation for Shopify', href: '/blog/whatsapp-automation-for-shopify' },
+      { label: 'Best WhatsApp apps for Shopify', href: '/blog/best-whatsapp-apps-for-shopify' },
+      { label: 'COD confirmation', href: '/features/cod-confirmation' },
+      { label: 'Cart recovery calculator', href: '/tools/cart-recovery-calculator' },
+      { label: 'All comparisons', href: '/compare' },
+      { label: 'TopEdge AI pricing', href: '/pricing' },
+    ],
+  },
 };
 
 /*

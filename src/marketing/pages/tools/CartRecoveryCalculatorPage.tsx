@@ -4,6 +4,11 @@ import type { TopicBlock } from '../../components/topic/TopicBlocks';
 
 const FAQS = [
   {
+    question: 'How many abandoned carts do I need before cart recovery is worth paying for?',
+    answer:
+      'Enough that the profit on recovered orders covers the plan and the messages. Divide the monthly plan plus message cost by your profit per order. If an order leaves you ₹375 and recovery costs ₹4,166 a month, you need 12 recovered orders: 4% of 300 abandoned checkouts.',
+  },
+  {
     question: 'How many abandoned carts can WhatsApp recover?',
     answer:
       'It varies a lot by store, product and price, and we do not know of an independent Indian benchmark worth quoting. That is why the calculator asks for your own estimate. Start with a conservative figure, run the sequence for a month, then put in your real number.',
@@ -25,7 +30,31 @@ const FAQS = [
   },
 ];
 
+// Meta marketing rate ₹0.8631; plan prices before GST from the billing catalog
+// (Launch ₹1,694, Growth ₹3,389). Order value, profit share and recovery share
+// are made-up inputs and the page says so.
 const BLOCKS: TopicBlock[] = [
+  {
+    kind: 'specTable',
+    id: 'worked-example',
+    h2: 'Is cart recovery worth it? Two stores worked out',
+    accent: 'worth it',
+    intro:
+      'The calculator shows recovered revenue. Profit is what pays for the app, so this example takes off the plan and the messages too. Both stores are made up: use your own numbers.',
+    columns: ['Each month', 'Small store', 'Growing store'],
+    rows: [
+      { label: 'Abandoned checkouts you can message', cells: ['60', '300'] },
+      { label: 'Orders recovered at 10%', cells: ['6', '30'] },
+      { label: 'Profit per order', note: '25% of the order value, after product, shipping and returns', cells: ['₹200 on ₹800', '₹375 on ₹1,500'] },
+      { label: 'Profit from recovered orders', cells: ['₹1,200', '₹11,250'] },
+      { label: 'Three reminders each, Meta fees', cells: ['₹155', '₹777'] },
+      { label: 'TopEdge AI plan before GST', cells: ['₹1,694 (Launch)', '₹3,389 (Growth)'] },
+      { label: 'Left over', cells: ['Loss of ₹649', '₹7,084'] },
+      { label: 'Recovered orders needed to break even', cells: ['10 of 60', '12 of 300'] },
+    ],
+    footnote:
+      'The small store should not pay for cart recovery alone. Shopify’s free abandoned checkout email is the better start until volume grows.',
+  },
   {
     kind: 'figures',
     id: 'numbers',
@@ -76,6 +105,14 @@ const BLOCKS: TopicBlock[] = [
     title: 'See the full cart recovery journey',
     body: 'The three reminders, word for word, with their timing and what each one costs.',
     link: { label: 'Open the journey', href: '/whatsapp-journey-examples/abandoned-cart-recovery' },
+  },
+  {
+    kind: 'callout',
+    id: 'shopify-messaging',
+    tone: 'note',
+    title: 'Can Shopify send the reminders itself?',
+    body: 'Yes. Shopify Messaging sends WhatsApp cart reminders with no monthly fee, at a higher price per message.',
+    link: { label: 'Compare TopEdge AI and Shopify Messaging', href: '/compare/shopify-messaging' },
   },
 ];
 
