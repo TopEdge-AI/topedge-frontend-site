@@ -1254,9 +1254,9 @@ const SHOPIFY_BUTTON = `<a class="btn btn-out" data-cta="shopify" href="${SHOPIF
 
 
 const VIDEO = {
-  lg: cdnShort('/marketing/demos/topedge-launch-v5.mp4'),
-  sm: cdnShort('/marketing/demos/topedge-launch-v5-mobile.mp4'),
-  poster: '/marketing/demos/topedge-launch-poster-v5.webp',
+  lg: cdnShort('/marketing/demos/topedge-launch-v6.mp4'),
+  sm: cdnShort('/marketing/demos/topedge-launch-v6-mobile.mp4'),
+  poster: '/marketing/demos/topedge-launch-poster-v6.webp',
   label: 'TopEdge AI launch film: turning Shopify visitors into WhatsApp contacts, recovering abandoned carts, and confirming COD orders before dispatch.',
 };
 
@@ -1599,6 +1599,67 @@ const INTEG = {
  * string, so running ads keep their UTMs and click ids. `attr` is the lp= value
  * attribution sends, kept as it was so reporting does not break.
  */
+/**
+ * /lp/suite: the one Meta ad page for the whole suite (owner, 7 Dec 2026). No form and no
+ * menu: every button opens WhatsApp with the first message typed, and the chatbot takes over.
+ * It has its own body, CSS and JS (scripts/lp/suite.*) and is noindex, because the home page
+ * already owns this intent in search. WhatsApp links carry data-cta-id and never data-cta:
+ * attribution.js counts every data-cta as a trial click and would send an Ads conversion.
+ */
+const SUITE_WA = `https://wa.me/${COMPANY_PHONE_E164}?text=${encodeURIComponent('Hi TopEdge AI, I saw your ad. I want to see it on my Shopify store.')}`;
+const SUITE_CARDS = [
+  ['pixel', 'See who is in your store', 'What they viewed, where they came from and where they left.'],
+  ['optin', 'Get their WhatsApp number', 'An offer popup turns a visitor into a contact you can message.'],
+  ['cart', 'Bring back the cart', 'Reminders go out on WhatsApp and stop when they buy.'],
+  ['cod', 'Confirm COD before you ship', 'The buyer says yes on WhatsApp, or pays online instead.'],
+  ['campaigns', 'Sell to them again', 'Pick a segment, see the cost, then send.'],
+  ['profit', 'Know what you really kept', 'Your profit after costs, not just your sales.'],
+];
+const SUITE_FAQS = [
+  { q: 'Do I need a developer?', a: 'No. You connect your Shopify store and your WhatsApp number, and our team helps you set it up.' },
+  { q: 'Do I keep my own WhatsApp number?', a: 'Yes. The number and the message templates stay yours, in your own Meta account.' },
+  { q: 'What do WhatsApp messages cost?', a: 'Meta charges per message. In India that is ₹0.8631 for a marketing message and ₹0.1150 for an order update. We add nothing on top.' },
+  { q: 'What happens after the free trial?', a: 'You choose a plan or you stop. The trial runs 14 days with 20 orders and 200 sends, and we do not ask for a card.' },
+];
+function suiteMap() {
+  const tp = '<span class="tp"><svg aria-hidden="true"><use href="#gs"/></svg>Trustpilot</span>';
+  const brands = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
+  const quotes = SOCIAL_PROOF.trustpilot.quotes;
+  const krunal = SOCIAL_PROOF.reviews.find((r) => r.author === 'Krunal Patel');
+  return {
+    WA: esc(SUITE_WA),
+    FILM_LG: cdnShort('/marketing/demos/topedge-launch-v6.mp4'),
+    FILM_SM: cdnShort('/marketing/demos/topedge-launch-v6-portrait.mp4'),
+    FILM_POSTER: '/marketing/demos/topedge-launch-poster-v6.webp',
+    FILM_POSTER_SM: '/marketing/demos/topedge-launch-poster-v6-portrait.webp',
+    BRANDS: [0, 1, 2, 3]
+      .flatMap((copy) =>
+        brands.map(
+          (b) => `<li${copy ? ' aria-hidden="true"' : ''}><img src="${b.src}" alt="${copy ? '' : esc(b.name)}" width="${b.w}" height="112" decoding="async"></li>`,
+        ),
+      )
+      .join(''),
+    TP: tp,
+    Q0_TEXT: esc(quotes[0].text),
+    Q0_AUTHOR: esc(quotes[0].author),
+    REVIEWS: [quotes[2], quotes[1], krunal]
+      .map((q) => `<blockquote class="rv"><p>${esc(q.text)}</p><footer>${esc(q.author)}${tp}</footer></blockquote>`)
+      .join(''),
+    CARDS: SUITE_CARDS.map(([film, h, p]) => {
+      const f = homeFilm(film);
+      return `<article class="card"><video class="clip" muted loop playsinline preload="none" poster="${f.posterSm}" data-src="${f.sm}" width="720" height="900" aria-label="${esc(h)}"></video><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`;
+    }).join('\n'),
+    PLANS: plans
+      .map(
+        (p) => `<li class="pl${p.emphasis ? ' pop' : ''}"><p class="pl-n">${esc(p.displayName)}${p.emphasis ? '<i>Most popular</i>' : ''}</p><p class="pl-p">${esc(p.monthlyPriceLabel)}<small> a month</small></p><p class="pl-d">${INR(p.ordersPerCycle)} orders a month<br>${p.features.journeyCodPrepaid ? 'COD confirmation and COD to prepaid' : 'COD confirmation'}</p></li>`,
+      )
+      .join(''),
+    ADDRESS: ADDRESS_LINES.map(esc).join('<br>'),
+    GSTIN: identity('COMPANY_GSTIN'),
+    FAQS: SUITE_FAQS.map((f) => `<details class="fq"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('\n'),
+  };
+}
+
 const PAGES = [
   {
     slug: 'shopify-whatsapp',
@@ -1692,6 +1753,23 @@ const PAGES = [
     steps: INTEG.steps.map((x, i) => ({ mark: `<span class="stp-n">${i + 1}</span>`, h: x.h, p: x.p })),
     faqs: INTEG.faqs,
     extra: INTEG,
+  },
+  {
+    slug: 'suite',
+    attr: 'suite',
+    template: 'suite',
+    out: 'lp/suite',
+    index: false,
+    own: suiteMap,
+    title: 'TopEdge AI: the all-in-one suite for Shopify stores',
+    description: 'Recover carts, confirm COD and sell again on WhatsApp. Chat with the TopEdge AI team. 14 days free, no card.',
+    name: 'TopEdge AI suite',
+    hero: { lead: '', mark: '', sub: '' },
+    variants: {},
+    pillars: [],
+    bento: [],
+    steps: [],
+    faqs: [],
   },
 ];
 
@@ -1988,7 +2066,10 @@ for (const page of PAGES) {
     PAGE_COST: page.extra ? costHtml(page.extra.cost) : '',
     LEGAL_NAME: esc(LEGAL_NAME),
     COMPANY_EMAIL: esc(COMPANY_EMAIL),
+    ...(page.own ? page.own() : {}),
   });
+  const pageCss = page.own ? squashCss(fs.readFileSync(path.join(lpDir, `${page.template}.css`), 'utf8')) : css + variantCss + GLYPH_CSS;
+  const pageJs = page.own ? squashJs(fs.readFileSync(path.join(lpDir, `${page.template}.js`), 'utf8')) : behavior;
 
   const html = squashHtml(`<!doctype html>
 <html lang="en-IN">
@@ -2000,13 +2081,13 @@ for (const page of PAGES) {
 ${headSeo(page)}
 <meta name="theme-color" content="#7C3AED">
 <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
-<style>${purgeCss(css + variantCss + GLYPH_CSS, usedClasses([body, analytics], [behavior, attribution]))}</style>
+<style>${purgeCss(pageCss, usedClasses([body, analytics], [pageJs, attribution]))}</style>
 </head>
 <body${MEDIA_ORIGIN ? ` data-cdn="${MEDIA_ORIGIN}"` : ''}>
 ${SPRITE}
 ${body}
 ${analytics}<script>
-${behavior}
+${pageJs}
 </script>
 <script>
 ${attribution.replaceAll('{{SLUG}}', page.attr).replaceAll('{{ADS_SEND_TO}}', ADS_SEND_TO).replaceAll('{{SIGNUP_URL}}', DASH_SIGNUP).replaceAll('{{PARTNERS_API}}', PARTNERS_API)}${trackingJs ? `\n${trackingJs}` : ''}

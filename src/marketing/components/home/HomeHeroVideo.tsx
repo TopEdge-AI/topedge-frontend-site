@@ -3,9 +3,9 @@ import { mediaUrl } from '../../lib/media';
 
 // Film files come from the media CDN when uploaded (lib/media.ts); the poster
 // stays on this origin because it is the LCP image and is preloaded here.
-const DESKTOP_SRC = mediaUrl('/marketing/demos/topedge-launch-v5.mp4');
-const MOBILE_SRC = mediaUrl('/marketing/demos/topedge-launch-v5-mobile.mp4');
-const POSTER = '/marketing/demos/topedge-launch-poster-v5.webp';
+const DESKTOP_SRC = mediaUrl('/marketing/demos/topedge-launch-v6.mp4');
+const MOBILE_SRC = mediaUrl('/marketing/demos/topedge-launch-v6-mobile.mp4');
+const POSTER = '/marketing/demos/topedge-launch-poster-v6.webp';
 
 /** Small-screen cut is 1280x720 and ~7.4 MB against ~18.2 MB for the desktop file. */
 const MOBILE_QUERY = '(max-width: 960px)';

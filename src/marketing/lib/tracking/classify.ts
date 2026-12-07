@@ -152,6 +152,7 @@ const STATIC_LANDING = new Set([
   '/shopify-whatsapp-order-notifications',
   '/rto-reduction-shopify',
   '/shopify-whatsapp-integration',
+  '/lp/suite',
 ]);
 
 /** The page type for a path. `notFound` wins over everything. */

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T16:36:29.464Z",
+  "generated": "2026-12-07T17:09:29.419Z",
   "files": [
     {
       "path": "/marketing/demos/cart-recovery-mobile.mp4",
@@ -74,16 +74,24 @@
       "bytes": 5939013
     },
     {
-      "path": "/marketing/demos/topedge-launch-poster-v5.webp",
+      "path": "/marketing/demos/topedge-launch-poster-v6-portrait.webp",
+      "bytes": 46780
+    },
+    {
+      "path": "/marketing/demos/topedge-launch-poster-v6.webp",
       "bytes": 42448
     },
     {
-      "path": "/marketing/demos/topedge-launch-v5-mobile.mp4",
-      "bytes": 7392637
+      "path": "/marketing/demos/topedge-launch-v6-mobile.mp4",
+      "bytes": 9365202
     },
     {
-      "path": "/marketing/demos/topedge-launch-v5.mp4",
-      "bytes": 18201393
+      "path": "/marketing/demos/topedge-launch-v6-portrait.mp4",
+      "bytes": 7934586
+    },
+    {
+      "path": "/marketing/demos/topedge-launch-v6.mp4",
+      "bytes": 23025445
     },
     {
       "path": "/marketing/feature-clips/brain/h4-m-poster.jpg",
@@ -812,22 +820,6 @@
     {
       "path": "/marketing/feature-clips/home/optin4.mp4",
       "bytes": 2893939
-    },
-    {
-      "path": "/marketing/feature-clips/home/pixel4-mobile-poster.jpg",
-      "bytes": 56522
-    },
-    {
-      "path": "/marketing/feature-clips/home/pixel4-mobile.mp4",
-      "bytes": 1252247
-    },
-    {
-      "path": "/marketing/feature-clips/home/pixel4-poster.jpg",
-      "bytes": 88740
-    },
-    {
-      "path": "/marketing/feature-clips/home/pixel4.mp4",
-      "bytes": 2479418
     },
     {
       "path": "/marketing/feature-clips/home/pixel5-mobile-poster.jpg",
