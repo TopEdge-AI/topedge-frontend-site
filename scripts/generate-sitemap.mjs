@@ -104,7 +104,7 @@ function loadFilmVideos() {
   const filmsPath = path.join(root, 'src/marketing/data/featureFilms.json');
   const cdnPath = path.join(root, 'src/marketing/data/generated/mediaCdn.json');
   if (!fs.existsSync(filmsPath)) return byPath;
-  const { version, films } = JSON.parse(fs.readFileSync(filmsPath, 'utf8'));
+  const { films } = JSON.parse(fs.readFileSync(filmsPath, 'utf8'));
   let origin = '';
   let cdnFiles = new Set();
   if (fs.existsSync(cdnPath)) {
@@ -118,7 +118,7 @@ function loadFilmVideos() {
       title: film.name,
       description: film.description,
       thumbnail: `${SITE}${film.poster}`,
-      contentLoc: `${onCdn ? origin : SITE}${film.src}?v=${version}`,
+      contentLoc: `${onCdn ? origin : SITE}${film.src}`,
       duration: isoToSeconds(film.duration),
       publicationDate: film.uploadDate,
     });

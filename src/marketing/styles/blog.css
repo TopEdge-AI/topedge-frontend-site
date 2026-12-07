@@ -660,11 +660,8 @@
   margin-top: 1rem;
 }
 
-/* Lenis (desktop) applies its own anchor offset and also reads scroll-margin, so only set it where Lenis is off. */
-@media (max-width: 900px) {
-  .mkt-blog-prose [id] {
-    scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 1.5rem);
-  }
+.mkt-blog-prose [id] {
+  scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 1.5rem);
 }
 
 .mkt-blog-prose ul,
@@ -2921,14 +2918,6 @@
 .mkt-blog-article.fx {
   --fx-max: 1440px;
   --mkt-blog-gut: calc(1.25rem + clamp(0px, (100vw - 1400px) / 2, 1.25rem));
-}
-
-/* The rails only show once they clear the window edge. */
-@media (max-width: 1460px) {
-  .mkt-blog-article.fx .fx-shell {
-    border-left: 0;
-    border-right: 0;
-  }
 }
 
 /* --- Post: header block as a split row --- */

@@ -45,17 +45,17 @@ for (const f of textFiles) {
 
 // 2. Home films.
 const hf = fs.readFileSync(path.join(root, 'src/marketing/data/homeFeatureMedia.ts'), 'utf8');
-const homeNames = [...hf.matchAll(/film\('([a-z-]+)'\)/g)].map((m) => m[1]);
-for (const n of homeNames) for (const suf of ['.mp4', '-mobile.mp4', '-poster.jpg', '-mobile-poster.jpg']) add(`/marketing/feature-clips/home/${n}${suf}`);
+const homeNames = [...hf.matchAll(/film\('([a-z-]+)'(?:, (\d+))?\)/g)];
+for (const [, n, ed = '4'] of homeNames) for (const suf of ['.mp4', '-mobile.mp4', '-poster.jpg', '-mobile-poster.jpg']) add(`/marketing/feature-clips/home/${n}${ed}${suf}`);
 
 // 3. Feature clips.
 const clips = fs.readFileSync(path.join(root, 'src/marketing/components/visuals/clips.tsx'), 'utf8');
-for (const m of clips.matchAll(/'?([a-z-]+)'?: \{ dir: '([a-z]+)'(?:, film: '([a-z]+)')?, tiles: (\d+), shows: (\d+) \}/g)) {
-  const [, , dir, film, tiles, shows] = m;
-  const slots = ['h', ...Array.from({ length: +tiles }, (_, i) => `t${i + 1}`), ...Array.from({ length: +shows }, (_, i) => `s${i + 1}`)];
+for (const m of clips.matchAll(/'?([a-z-]+)'?: \{ dir: '([a-z]+)'(?:, film: '([a-z]+)')?(?:, ed: (\d+))?, tiles: (\d+), shows: (\d+) \}/g)) {
+  const [, , dir, film, ed = '4', tiles, shows] = m;
+  const slots = [`h${ed}`, ...Array.from({ length: +tiles }, (_, i) => `t${i + 1}`), ...Array.from({ length: +shows }, (_, i) => `s${i + 1}`)];
   const files = fs.existsSync(path.join(pub, 'marketing/feature-clips', dir)) ? fs.readdirSync(path.join(pub, 'marketing/feature-clips', dir)) : [];
   for (const slot of slots) for (const f of files) if (f.startsWith(`${slot}.`) || f.startsWith(`${slot}-`)) add(`/marketing/feature-clips/${dir}/${f}`);
-  if (film) for (const suf of ['.mp4', '-poster.jpg']) add(`/marketing/feature-clips/home/${film}${suf}`);
+  if (film) for (const suf of ['.mp4', '-poster.jpg']) add(`/marketing/feature-clips/home/${film}${ed}${suf}`);
 }
 
 const list = [...used].sort().map((p) => ({ path: p, bytes: fs.statSync(path.join(pub, p)).size }));

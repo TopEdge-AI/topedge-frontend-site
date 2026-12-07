@@ -22,8 +22,7 @@ type Clip = {
 
 const DIR = '/marketing/feature-clips';
 const V = '20261118a';
-/** Hero films (launch films) version, separate so slot clips keep their cache. */
-const HV = '20261119d';
+/** Hero films carry their edition in the file name (h4, cart4), so they need no version query. */
 
 /**
  * Clips by page slot: `${pageId}:h` (hero), `:t1..` (bento tiles), `:s1..` (showcase
@@ -31,18 +30,18 @@ const HV = '20261119d';
  * several slots, and some rows have no image at all.
  */
 /**
- * Every page's hero is a launch film (video/src/comps/launch*.tsx). Pages whose
+ * Every page's hero is a launch film (Remotion, film project src/k/site). Pages whose
  * story is also on the home page share that home film for desktop (`film`);
  * the rest have their own `h.mp4`. Each hero also has a 4:3 phone cut, `h-m.mp4`.
  */
-type PageClips = { dir: string; film?: string; tiles: number; shows: number };
+type PageClips = { dir: string; film?: string; /** edition number in the hero's file names */ ed?: number; tiles: number; shows: number };
 const PAGES: Record<string, PageClips> = {
   'flow-builder': { dir: 'flow', film: 'flow', tiles: 3, shows: 3 },
   'opt-in-tools': { dir: 'optin', film: 'optin', tiles: 3, shows: 4 },
   campaigns: { dir: 'campaigns', film: 'campaigns', tiles: 3, shows: 3 },
   'audience-crm': { dir: 'crm', film: 'identity', tiles: 3, shows: 3 },
   journeys: { dir: 'journeys', tiles: 3, shows: 3 },
-  'tracking-pixel': { dir: 'pixel', film: 'pixel', tiles: 3, shows: 3 },
+  'tracking-pixel': { dir: 'pixel', film: 'pixel', ed: 5, tiles: 3, shows: 3 },
   'ai-brain': { dir: 'brain', tiles: 3, shows: 3 },
   'meta-manager': { dir: 'meta', tiles: 3, shows: 3 },
   'chat-rules': { dir: 'rules', tiles: 3, shows: 3 },
@@ -59,7 +58,7 @@ export function clipFor(pageId: string, slot: string): Clip | null {
   const p = PAGES[pageId];
   if (!p) return null;
   const base = `${DIR}/${p.dir}/${slot}`;
-  if (slot === 'h') return { base, hero: true, film: p.film };
+  if (slot === 'h') return { base: `${base}${p.ed ?? 4}`, hero: true, film: p.film && `${p.film}${p.ed ?? 4}` };
   const n = Number(slot.slice(1));
   if (slot[0] === 't') return n >= 1 && n <= p.tiles ? { base } : null;
   if (slot[0] === 's') return n >= 1 && n <= p.shows ? { base, square: true } : null;
@@ -110,16 +109,17 @@ function useMedia(q: string) {
 function HeroClip({ clip, label, fallback }: { clip: Clip; label: string; fallback: ReactNode }) {
   const box = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
-  const q = `?v=${HV}`;
   const b = clip.base;
   // Desktop: the shared home film when the page has one, else the page's own.
   const main = clip.film ? `${DIR}/home/${clip.film}` : b;
-  // Every launch film opens on its empty stage, so the 16:9 poster also reads
-  // correctly cropped into the 4:3 phone frame before playback starts.
+  // Films open on a composed frame, so each crop needs its own first frame: the
+  // still sits behind a poster-less (transparent until its first frame) video.
+  const alt = label.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
   const html =
-    `<video class="fclip__media" autoplay muted loop playsinline preload="auto" poster="${main}-poster.jpg${q}" aria-hidden="true">` +
-    `<source src="${mediaUrl(`${b}-m.mp4`)}${q}" type="video/mp4" media="${PHONE_HERO}">` +
-    `<source src="${mediaUrl(`${main}.mp4`)}${q}" type="video/mp4"></video>`;
+    `<picture><source srcset="${b}-m-poster.jpg" media="${PHONE_HERO}"><img class="fclip__media" src="${main}-poster.jpg" alt="${alt}" fetchpriority="high" width="1600" height="900"></picture>` +
+    `<video class="fclip__media" autoplay muted loop playsinline preload="auto" aria-hidden="true">` +
+    `<source src="${mediaUrl(`${b}-m.mp4`)}" type="video/mp4" media="${PHONE_HERO}">` +
+    `<source src="${mediaUrl(`${main}.mp4`)}" type="video/mp4"></video>`;
 
   useEffect(() => {
     const v = box.current?.querySelector('video');

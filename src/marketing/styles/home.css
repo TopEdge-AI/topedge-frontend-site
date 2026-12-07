@@ -5666,7 +5666,7 @@ html body .home-sticky .home-sticky__static-copy .home-sticky__body {
   margin-top: 1.6rem;
 }
 
-/* The film's band: flat tint to the rails, hairline above. */
+/* The film's band. */
 .home-page.fx .home-sticky .home-sticky__static-scene {
   width: 100%;
   max-width: none;
@@ -5681,6 +5681,375 @@ html body .home-sticky .home-sticky__static-copy .home-sticky__body {
   border: 0;
   border-radius: 18px;
   box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.06);
+}
+
+/* --- Feature bento: two equal cards, each on its own soft colour, then
+   one set of tabs. --- */
+.home-page.fx .home-fb {
+  padding: var(--home-sec) var(--fx-gut);
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.home-page.fx .home-fb__head {
+  margin: 0 auto var(--home-head-gap);
+  text-align: center;
+  font-family: var(--mkt-font);
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+  color: var(--mkt-ink);
+  text-wrap: balance;
+}
+
+.home-page.fx .home-fb__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.4vw, 1.25rem);
+}
+
+.home-page.fx .home-fb__tile {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.25rem, 2.2vw, 2rem);
+  padding: clamp(1.25rem, 2.4vw, 2rem);
+  border-radius: 28px;
+  color: var(--mkt-ink);
+  text-decoration: none;
+  transition: box-shadow 0.35s;
+}
+
+.home-page.fx .home-fb__tile--mint {
+  background: #e6f3ea;
+}
+
+.home-page.fx .home-fb__tile--sand {
+  background: #faeedd;
+}
+
+.home-page.fx .home-fb__tile:focus-visible {
+  outline: 3px solid var(--mkt-ink);
+  outline-offset: 3px;
+}
+
+@media (hover: hover) {
+  .home-page.fx .home-fb__tile:hover {
+    box-shadow: 0 24px 50px -28px rgba(24, 18, 50, 0.3);
+  }
+
+  .home-page.fx .home-fb__tile:hover .home-fb__cta svg {
+    transform: translateX(3px);
+  }
+}
+
+.home-page.fx .home-fb__title,
+.home-page.fx .home-ft__title {
+  margin: 0;
+  font-family: var(--mkt-font);
+  font-size: clamp(1.25rem, 1.9vw, 1.6rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--mkt-ink);
+}
+
+.home-page.fx .home-fb__body,
+.home-page.fx .home-ft__body {
+  max-width: 26rem;
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--fx-body);
+}
+
+.home-page.fx .home-fb__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.home-page.fx .home-fb__cta svg {
+  transition: transform 0.25s ease;
+}
+
+/* The drawings (HomeBentoScenes.tsx). */
+.home-page.fx .hb-scene {
+  display: block;
+  width: min(100%, 27.5rem);
+  height: auto;
+  margin: auto auto 0;
+  overflow: visible;
+  font-family: var(--mkt-font);
+}
+
+.home-page.fx .hb-box {
+  fill: #fff;
+  filter: drop-shadow(0 6px 12px rgba(24, 18, 50, 0.08));
+}
+
+.home-page.fx .hb-title {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  fill: var(--mkt-ink);
+}
+
+.home-page.fx .hb-ask {
+  font-size: 13.5px;
+  font-weight: 500;
+  fill: var(--mkt-ink);
+}
+
+.home-page.fx .hb-sub {
+  font-size: 11.5px;
+}
+
+.home-page.fx .hb-run {
+  fill: none;
+  stroke: #15803d;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 5 6;
+  animation: hb-run 0.9s linear infinite;
+}
+
+.home-page.fx .hb-ring {
+  fill: none;
+  stroke: #15803d;
+  stroke-width: 2;
+}
+
+.home-page.fx .home-fb__tile--sand .hb-run,
+.home-page.fx .home-fb__tile--sand .hb-ring {
+  stroke: #c2570c;
+}
+
+.home-page.fx .hb-on {
+  opacity: 0;
+  animation: hb-on 9s linear infinite;
+}
+
+.home-page.fx .hb-on--1 {
+  animation-delay: 3s;
+}
+
+.home-page.fx .hb-on--2 {
+  animation-delay: 6s;
+}
+
+.home-page.fx .hb-rise {
+  animation: hb-rise 3s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@keyframes hb-run {
+  to {
+    stroke-dashoffset: -22;
+  }
+}
+
+/* Neighbours overlap for a moment, so the reply card never blinks out. */
+@keyframes hb-on {
+  0% {
+    opacity: 0;
+  }
+  4%,
+  33% {
+    opacity: 1;
+  }
+  36%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes hb-rise {
+  0% {
+    transform: translateY(10px);
+  }
+  22%,
+  100% {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page.fx .hb-run,
+  .home-page.fx .hb-rise,
+  .home-page.fx .hb-on {
+    animation: none;
+  }
+
+  .home-page.fx .hb-on--0 {
+    opacity: 1;
+  }
+}
+
+/* --- Tabs that play themselves --- */
+.home-page.fx .home-ft {
+  margin-top: clamp(0.75rem, 1.4vw, 1.25rem);
+  overflow: hidden;
+  border: 1px solid var(--fx-line);
+  border-radius: 28px;
+  background: #fff;
+}
+
+.home-page.fx .home-ft__tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.home-page.fx .home-ft__tab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 56px;
+  padding: 0.6rem;
+  border: 0;
+  background: #faf9fc;
+  font-family: var(--mkt-font);
+  font-size: 1.02rem;
+  letter-spacing: -0.015em;
+  color: var(--fx-muted);
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s;
+}
+
+.home-page.fx .home-ft__tab + .home-ft__tab {
+  border-left: 1px solid var(--fx-line);
+}
+
+.home-page.fx .home-ft__tab svg {
+  flex: none;
+}
+
+.home-page.fx .home-ft__tab:hover {
+  color: var(--mkt-ink);
+}
+
+.home-page.fx .home-ft__tab[aria-selected='true'] {
+  background: #fff;
+  color: var(--mkt-ink);
+  font-weight: 500;
+}
+
+.home-page.fx .home-ft__tab:focus-visible {
+  outline: 2px solid var(--mkt-ink);
+  outline-offset: -4px;
+}
+
+.home-page.fx .home-ft__bar {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: #7c3aed;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+.home-page.fx .home-ft__panel {
+  display: none;
+  padding: clamp(1.25rem, 2.2vw, 2rem);
+}
+
+.home-page.fx .home-ft__panel.is-open {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.75rem);
+  animation: home-ft-in 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes home-ft-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page.fx .home-ft__panel.is-open {
+    animation: none;
+  }
+}
+
+.home-page.fx .home-ft__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.35rem;
+}
+
+.home-page.fx .home-ft__cta {
+  flex: none;
+}
+
+.home-page.fx .home-ft__film {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.home-page.fx .home-ft__film img,
+.home-page.fx .home-ft__film video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Phones (and the portrait cut, which starts at 900px): one column. */
+@media (max-width: 900px) {
+  .home-page.fx .home-ft__panel.is-open {
+    display: block;
+  }
+
+  .home-page.fx .home-ft {
+    border-radius: 24px;
+  }
+
+  .home-page.fx .home-ft__tab {
+    flex-direction: column;
+    gap: 0.3rem;
+    font-size: 0.875rem;
+    line-height: 1.2;
+  }
+
+  .home-page.fx .home-ft__panel {
+    padding: 1.15rem 10px 10px;
+  }
+
+  .home-page.fx .home-ft__copy {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.9rem;
+    margin-bottom: 1.1rem;
+    padding: 0 0.6rem;
+  }
+
+  .home-page.fx .home-ft__film {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+@media (max-width: 720px) {
+  .home-page.fx .home-fb__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-page.fx .home-fb__tile {
+    border-radius: 24px;
+  }
 }
 
 /* --- CRM: three cells that share their hairlines --- */

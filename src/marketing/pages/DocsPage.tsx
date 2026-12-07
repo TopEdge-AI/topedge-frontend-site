@@ -135,7 +135,7 @@ export default function DocsPage() {
       <div className="fx-shell docs-frame">
       <div className="docs-layout">
         <aside className="docs-sidebar" aria-label="Documentation navigation">
-          <div className="docs-sidebar__inner" data-lenis-prevent>
+          <div className="docs-sidebar__inner">
             <Link to="/docs" className="docs-sidebar__home">
               TopEdge AI <span>Docs</span>
             </Link>
@@ -295,7 +295,7 @@ export default function DocsPage() {
         </div>
 
         <aside className="docs-rail" aria-label="On this page">
-          <div className="docs-rail__inner" data-lenis-prevent>
+          <div className="docs-rail__inner">
             <DocsToc entries={toc} />
             {dashboardUrl && article.dashboard ? (
               <a className="docs-rail__cta" href={dashboardUrl} target="_blank" rel="noopener noreferrer">
@@ -326,7 +326,7 @@ export default function DocsPage() {
             aria-label="Close menu"
             onClick={() => setSheetOpen(false)}
           />
-          <div className="docs-sheet__panel" data-lenis-prevent>
+          <div className="docs-sheet__panel">
             <div className="docs-sheet__head">
               <Link to="/docs" className="docs-sidebar__home" onClick={() => setSheetOpen(false)}>
                 TopEdge AI <span>Docs</span>

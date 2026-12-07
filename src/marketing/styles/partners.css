@@ -17,8 +17,6 @@
 .pk-shell {
   max-width: 1240px;
   margin: 0 auto;
-  border-left: 1px solid var(--pk-line);
-  border-right: 1px solid var(--pk-line);
 }
 
 /* ——— Buttons ———

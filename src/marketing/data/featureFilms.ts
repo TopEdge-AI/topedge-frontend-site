@@ -48,14 +48,10 @@ export type FeatureFilm = {
 };
 
 /**
- * Hero film version, kept in step with `HV` in components/visuals/clips.tsx.
- *
  * The data lives in `featureFilms.json` rather than in this file so that
  * `scripts/generate-sitemap.mjs` reads exactly what the pages emit. A video
  * sitemap that disagrees with the page's own markup is worse than no sitemap.
  */
-export const FEATURE_FILM_VERSION: string = films.version;
-
 export const FEATURE_FILMS: Record<string, FeatureFilm> = films.films;
 
 export const featureFilmFor = (pageId: string): FeatureFilm | undefined => FEATURE_FILMS[pageId];

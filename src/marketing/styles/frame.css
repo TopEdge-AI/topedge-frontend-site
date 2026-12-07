@@ -2,8 +2,8 @@
  * The framed page system (24 Nov 2026).
  *
  * One layout language for every marketing page, lifted from /partners: a
- * single centred column with a hairline rail down each side, hairline rows
- * between sections, cell grids that share their dividers, flat cards, and one
+ * single centred column (no side rails: the owner had them removed on
+ * 7 Dec 2026), hairline rows between sections, cell grids that share their dividers, flat cards, and one
  * violet dither stage behind product visuals. No drop-shadow card stacks, no
  * rainbow pastel washes: colour is violet, lilac and ink only.
  *
@@ -43,16 +43,6 @@
 .fx-shell {
   max-width: var(--fx-max);
   margin: 0 auto;
-  border-left: 1px solid var(--fx-line);
-  border-right: 1px solid var(--fx-line);
-}
-
-/* Under 1240px the rails would sit on the window edge; drop them. */
-@media (max-width: 1239px) {
-  .fx-shell {
-    border-left: 0;
-    border-right: 0;
-  }
 }
 
 /* ——— Rows and sections ——— */

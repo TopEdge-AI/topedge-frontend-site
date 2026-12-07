@@ -13,9 +13,7 @@ import { Helmet, HelmetProvider } from 'react-helmet-async';
 import MarketingNavbar from './marketing/components/MarketingNavbar';
 import MarketingFooter from './marketing/components/MarketingFooter';
 import MarketingConvertPrompt from './marketing/components/MarketingConvertPrompt';
-import MarketingSmoothScroll, {
-  SmoothScrollToTop,
-} from './marketing/components/effects/MarketingSmoothScroll';
+import ScrollToTop from './marketing/components/effects/ScrollToTop';
 import MarketingPageLoader from './marketing/components/MarketingPageLoader';
 import Analytics from './marketing/components/Analytics';
 import ConsentBanner from './marketing/components/ConsentBanner';
@@ -220,16 +218,14 @@ const App: React.FC = () => {
     <HelmetProvider>
         <AppErrorBoundary>
           <Router future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
-              <MarketingSmoothScroll>
-                <SmoothScrollToTop />
-                <Analytics />
-                <ConsentBanner />
-                <Layout>
-                  <React.Suspense fallback={<MarketingPageLoader />}>
-                    <RouteOutlet />
-                  </React.Suspense>
-                </Layout>
-              </MarketingSmoothScroll>
+              <ScrollToTop />
+              <Analytics />
+              <ConsentBanner />
+              <Layout>
+                <React.Suspense fallback={<MarketingPageLoader />}>
+                  <RouteOutlet />
+                </React.Suspense>
+              </Layout>
           </Router>
         </AppErrorBoundary>
     </HelmetProvider>

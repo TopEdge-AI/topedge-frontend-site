@@ -1987,11 +1987,11 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       'Shopify COD app, COD app Shopify, COD verification Shopify, WhatsApp COD confirmation Shopify, COD confirmation WhatsApp India, reduce RTO Shopify, COD to prepaid WhatsApp',
     hero: {
       kind: 'video',
-      src: '/marketing/feature-clips/home/cod.mp4?v=20261119d',
-      poster: '/marketing/feature-clips/home/cod-poster.jpg?v=20261119d',
+      src: '/marketing/feature-clips/home/cod4.mp4',
+      poster: '/marketing/feature-clips/home/cod4-poster.jpg',
       // Phones play the same 16:9 film (the portrait home cut crops badly in
       // this frame); setting mobileSrc is what lets phones autoplay it.
-      mobileSrc: '/marketing/feature-clips/home/cod.mp4?v=20261119d',
+      mobileSrc: '/marketing/feature-clips/home/cod4.mp4',
       label: 'A Shopify cash on delivery order confirmed on WhatsApp in TopEdge AI',
       glow: 'emerald',
     },

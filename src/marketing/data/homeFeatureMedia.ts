@@ -12,22 +12,23 @@ export type DemoVideo = {
 };
 
 /**
- * Code-rendered launch films (video/, src/comps/launch*.tsx): one per home story,
- * 1600x900 on desktop and a portrait 720x900 cut composed for phones.
+ * Code-rendered feature films (Remotion, src/k/site in the film project): one per
+ * home story, 1600x900 on desktop and a portrait 720x900 cut composed for phones.
+ * The number in each file name is the film's edition: a new render gets a new name, so
+ * no cache and no CDN copy can serve the old one.
  */
-const V = '20261119d';
-const film = (name: string): DemoVideo => ({
-  src: `/marketing/feature-clips/home/${name}.mp4?v=${V}`,
-  mobileSrc: `/marketing/feature-clips/home/${name}-mobile.mp4?v=${V}`,
-  poster: `/marketing/feature-clips/home/${name}-poster.jpg?v=${V}`,
-  mobilePoster: `/marketing/feature-clips/home/${name}-mobile-poster.jpg?v=${V}`,
+const film = (name: string, ed = 4): DemoVideo => ({
+  src: `/marketing/feature-clips/home/${name}${ed}.mp4`,
+  mobileSrc: `/marketing/feature-clips/home/${name}${ed}-mobile.mp4`,
+  poster: `/marketing/feature-clips/home/${name}${ed}-poster.jpg`,
+  mobilePoster: `/marketing/feature-clips/home/${name}${ed}-mobile-poster.jpg`,
 });
 
 export const HOME_FILMS = {
   cart: film('cart'),
   campaigns: film('campaigns'),
   optin: film('optin'),
-  pixel: film('pixel'),
+  pixel: film('pixel', 5),
   cod: film('cod'),
   flow: film('flow'),
   intent: film('intent'),

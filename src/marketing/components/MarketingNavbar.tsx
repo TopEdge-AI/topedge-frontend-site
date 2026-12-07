@@ -21,7 +21,6 @@ import {
   ShoppingCartRemove01Icon,
 } from '@hugeicons/core-free-icons';
 import { cn } from '@/lib/utils';
-import { useLenis } from 'lenis/react';
 import BrandMark from './BrandMark';
 import MarketingAnnouncement from './MarketingAnnouncement';
 import { track } from '../lib/tracking';
@@ -113,7 +112,6 @@ export default function MarketingNavbar() {
   const productRef = useRef<HTMLDivElement>(null);
   const lockY = useRef(0);
   const location = useLocation();
-  const lenis = useLenis();
   const reduceMotion = useReducedMotion();
 
   // nav_menu_open (lib/tracking): once per opening, not per re-render.
@@ -134,27 +132,19 @@ export default function MarketingNavbar() {
   }, [location.pathname]);
 
   useEffect(() => {
-    const readY = () =>
-      lenis?.scroll ?? window.scrollY ?? document.documentElement.scrollTop ?? 0;
-    const sync = () => setScrolled(readY() > 40);
+    const sync = () => setScrolled(window.scrollY > 40);
     sync();
     window.addEventListener('scroll', sync, { passive: true });
-    const unsub = lenis?.on('scroll', sync);
-    return () => {
-      window.removeEventListener('scroll', sync);
-      unsub?.();
-    };
-  }, [lenis]);
+    return () => window.removeEventListener('scroll', sync);
+  }, []);
 
   useEffect(() => {
     if (!open) {
-      lenis?.start();
       setMobileProductOpen(false);
       return;
     }
 
     lockY.current = window.scrollY || document.documentElement.scrollTop || 0;
-    lenis?.stop();
     document.documentElement.classList.add('mkt-nav-locked');
     document.body.style.top = `-${lockY.current}px`;
 
@@ -162,9 +152,8 @@ export default function MarketingNavbar() {
       document.documentElement.classList.remove('mkt-nav-locked');
       document.body.style.top = '';
       window.scrollTo(0, lockY.current);
-      lenis?.start();
     };
-  }, [open, lenis]);
+  }, [open]);
 
   // A click anywhere outside the menu closes it.
   useEffect(() => {
@@ -430,8 +419,6 @@ export default function MarketingNavbar() {
               >
                 <div
                   className="mkt-nav__mobile-scroll"
-                  data-lenis-prevent
-                  data-lenis-prevent-touch
                 >
                   <div className={cn('mkt-nav__mobile-section', mobileProductOpen && 'is-open')}>
                     <button

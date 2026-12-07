@@ -3,18 +3,18 @@ import { mediaUrl } from '../../lib/media';
 
 // Film files come from the media CDN when uploaded (lib/media.ts); the poster
 // stays on this origin because it is the LCP image and is preloaded here.
-const DESKTOP_SRC = mediaUrl('/marketing/demos/topedge-launch-v2.mp4');
-const MOBILE_SRC = mediaUrl('/marketing/demos/topedge-launch-v2-mobile.mp4');
-const POSTER = '/marketing/demos/topedge-launch-poster-v2.webp';
+const DESKTOP_SRC = mediaUrl('/marketing/demos/topedge-launch-v5.mp4');
+const MOBILE_SRC = mediaUrl('/marketing/demos/topedge-launch-v5-mobile.mp4');
+const POSTER = '/marketing/demos/topedge-launch-poster-v5.webp';
 
-/** Small-screen cut is 1280x720 and ~7.6 MB against ~13.4 MB for the desktop file. */
+/** Small-screen cut is 1280x720 and ~7.4 MB against ~18.2 MB for the desktop file. */
 const MOBILE_QUERY = '(max-width: 960px)';
 
 /** Loud enough to hear, quiet enough not to make someone lunge for the tab. */
 const DEFAULT_VOLUME = 0.25;
 
 const LABEL =
-  'TopEdge AI launch film: turning Shopify visitors into WhatsApp contacts and confirming COD orders before dispatch.';
+  'TopEdge AI film: one Shopify shopper leaves her cart, comes back on WhatsApp, pays before dispatch, and the store sees the profit it keeps.';
 
 function SoundOnIcon() {
   return (
@@ -247,8 +247,8 @@ export default function HomeHeroVideo() {
         }
       },
       // threshold 0, not a fraction: at any non-zero threshold the hero sits
-      // right on the boundary on a phone, and sub-pixel scrolling (Lenis runs
-      // smooth scroll here) toggles isIntersecting continuously — which showed
+      // right on the boundary on a phone, and sub-pixel scrolling
+      // toggles isIntersecting continuously — which showed
       // up as the film pausing and resuming several times a second while fully
       // on screen. Pause only when it has genuinely left the viewport.
       { threshold: 0 },

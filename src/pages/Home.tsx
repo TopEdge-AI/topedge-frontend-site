@@ -31,7 +31,7 @@ export default function Home() {
   const seo = PAGE_SEO.home;
   const [belowFoldReady, setBelowFoldReady] = useState(false);
 
-  // Land at top once on mount, do not re-run when Lenis attaches (that felt like scroll fighting).
+  // Land at top once on mount.
   useEffect(() => {
     if (typeof window === 'undefined') return undefined;
     try {
@@ -74,16 +74,15 @@ export default function Home() {
         // LCP element, not the old product still. Preloading the still here
         // would fetch 13-100 KB that nothing on the page renders.
         preloadLcpImage={{
-          href: '/marketing/demos/topedge-launch-poster-v2.webp',
-          imagesrcset: '/marketing/demos/topedge-launch-poster-v2.webp 1280w',
+          href: '/marketing/demos/topedge-launch-poster-v5.webp',
+          imagesrcset: '/marketing/demos/topedge-launch-poster-v5.webp 1280w',
           imagesizes: '(max-width: 960px) 92vw, min(1040px, 92vw)',
           type: 'image/webp',
         }}
       />
 
       {/* `fx` + `.fx-shell`: the framed column every marketing page shares
-          (styles/frame.css). The rails run from the navbar to the footer and
-          each section below is one hairline row; see the "Framed layout"
+          (styles/frame.css). Each section below is one row; see the "Framed layout"
           layer at the end of home.css. */}
       <MarketingPage className="home-page fx !bg-white">
         {/* The hero stays outside the frame, exactly as it was (owner, 24 Nov 2026). */}

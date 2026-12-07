@@ -2915,3 +2915,9 @@ h1 {
 #main-content {
   scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 16px);
 }
+
+/* Native anchor jumps clear the fixed nav. Zero specificity, so any page's own
+   scroll-margin wins. */
+:where(.fx [id]) {
+  scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 1rem);
+}

@@ -29,7 +29,7 @@ import { PrimaryButton, GhostButton } from '../components/ui';
 import { ScenesContext, ScenePlaceholder, usePageScenes, useScene } from '../components/visuals';
 import { AccentContext, MeshContext, SceneSlotContext } from '../components/visuals/kit';
 import { FeatureClip, clipFor, hasClips } from '../components/visuals/clips';
-import { FEATURE_FILM_VERSION, featureFilmFor } from '../data/featureFilms';
+import { featureFilmFor } from '../data/featureFilms';
 import { mediaUrl } from '../lib/media';
 import '../styles/product-feature.css';
 import '../styles/feature-premium.css';
@@ -232,7 +232,7 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
                   description: heroFilm.description,
                   uploadDate: heroFilm.uploadDate,
                   // Same URL the <video> on this page loads, CDN included.
-                  src: mediaUrl(`${heroFilm.src}?v=${FEATURE_FILM_VERSION}`),
+                  src: mediaUrl(heroFilm.src),
                   poster: heroFilm.poster,
                   duration: heroFilm.duration,
                 }),

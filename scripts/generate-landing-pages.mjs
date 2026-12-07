@@ -842,20 +842,16 @@ function pathsHtml(slug) {
   ).join('\n');
 }
 
-/** Home films, versioned with the home page so a re-render busts both caches. */
-const HOME_FILM_V = (fs
-  .readFileSync(path.join(root, 'src/marketing/data/homeFeatureMedia.ts'), 'utf8')
-  .match(/const V = '([^']+)'/) || [])[1];
-if (!HOME_FILM_V) throw new Error('homeFeatureMedia.ts: film version V not found');
+/** Home films. The 4 is the edition (see homeFeatureMedia.ts). */
 const homeFilm = (name) => {
-  const base = `/marketing/feature-clips/home/${name}`;
+  const base = `/marketing/feature-clips/home/${name}4`;
   if (!fs.existsSync(path.join(root, 'public', `${base}.mp4`))) throw new Error(`no home film ${base}.mp4`);
   return {
-    lg: cdnShort(`${base}.mp4?v=${HOME_FILM_V}`),
-    sm: cdnShort(`${base}-mobile.mp4?v=${HOME_FILM_V}`),
+    lg: cdnShort(`${base}.mp4`),
+    sm: cdnShort(`${base}-mobile.mp4`),
     // Posters stay on this origin: on the landing pages they are the above-the-fold image.
-    poster: `${base}-poster.jpg?v=${HOME_FILM_V}`,
-    posterSm: `${base}-mobile-poster.jpg?v=${HOME_FILM_V}`,
+    poster: `${base}-poster.jpg`,
+    posterSm: `${base}-mobile-poster.jpg`,
   };
 };
 
@@ -1258,9 +1254,9 @@ const SHOPIFY_BUTTON = `<a class="btn btn-out" data-cta="shopify" href="${SHOPIF
 
 
 const VIDEO = {
-  lg: cdnShort('/marketing/demos/topedge-launch-v2.mp4'),
-  sm: cdnShort('/marketing/demos/topedge-launch-v2-mobile.mp4'),
-  poster: '/marketing/demos/topedge-launch-poster-v2.webp',
+  lg: cdnShort('/marketing/demos/topedge-launch-v5.mp4'),
+  sm: cdnShort('/marketing/demos/topedge-launch-v5-mobile.mp4'),
+  poster: '/marketing/demos/topedge-launch-poster-v5.webp',
   label: 'TopEdge AI launch film: turning Shopify visitors into WhatsApp contacts, recovering abandoned carts, and confirming COD orders before dispatch.',
 };
 
