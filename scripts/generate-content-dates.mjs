@@ -58,7 +58,7 @@ function maxIso(...dates) {
 
 /** Per-blog-post lastmod from `updated` (preferred) or `date` next to each slug. */
 function blogDatesBySlug() {
-  const src = ['src/data/blogPosts.ts', 'src/data/blogPostsQ4.ts']
+  const src = ['src/data/blogPosts.ts', 'src/data/blogPostsQ4.ts', 'src/data/blogPostsRoundups.ts']
     .map((f) => fs.readFileSync(path.join(root, f), 'utf8'))
     .join('\n');
   const bySlug = {};

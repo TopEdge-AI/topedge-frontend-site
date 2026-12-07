@@ -39,7 +39,7 @@ Folder: `seo-audit/<YYYY-MM-DD>/page-audits/<short-name>/`.
 3. List the real questions for the topic (GSC queries, People Also Ask from the SERP read, question forms in the day's `get_keyword_metrics` call) with their source; they decide the opening question H2, the "which is best for" H3s and the FAQ (DAILY-PROMPT 5.16).
 4. Run `seo-audit/PAGE-ANALYSIS-PROMPT.md`; write `analysis-report.html`, render with `node seo-audit/tools/html-to-pdf.mjs`.
 5. Re-read every competitor price or feature the page states, on the live page, every billing toggle; date the reading; register new hosts in `src/data/sources.ts`.
-6. Implement. On-page standard is DAILY-PROMPT section 5. People-first gate: `node seo-audit/tools/people-first-audit.mjs dist <folder>/people-first --only <route>` before and after; no new flags.
+6. Implement. On-page standard is DAILY-PROMPT section 7. People-first gate: `node seo-audit/tools/people-first-audit.mjs dist <folder>/people-first --only <route>` before and after; no new flags.
 7. Two body-only fixes on other ICP posts.
 
 ## 3. Track B: one landing page (Days 6 to 10)

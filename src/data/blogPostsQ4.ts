@@ -198,39 +198,29 @@ const INTERAKT_PRICING_FAQS: Faq[] = [
 
 const WATI_PRICING_FAQS: Faq[] = [
   {
-    question: 'Is WATI free?',
+    question: 'Is Wati free to use?',
     answer:
-      'No. WATI offers a 7-day free trial with no setup fee, read on 10 November 2026, and the cheapest paid plan in India is Growth at ₹2,999 a month on monthly billing, or ₹2,199 a month billed annually. WhatsApp template messages are charged on top of every plan.',
+      'No. Wati has a 7-day free trial and no setup fee, read on 7 December 2026. After that the cheapest plan in India is Growth, at ₹2,999 a month billed monthly or ₹2,199 a month billed annually. Template messages are charged on top of every plan.',
   },
   {
-    question: 'What is WATI pricing per message in India?',
+    question: 'How much does Wati cost for a Shopify store in India?',
     answer:
-      'WATI’s INR rate cards, dated 1 October 2026, list Growth at ₹1.0357 for marketing, ₹0.1495 for utility and authentication, and ₹0.1380 for service messages to Indian numbers. Pro is ₹0.9926 for marketing and Business ₹0.9667. Meta’s own India rates are ₹0.8631 and ₹0.1150, so WATI is 12% to 20% above Meta on marketing and 20% to 30% above on utility.',
+      'About ₹14,325 a month before GST on Growth for a store with 500 orders a month, on our worked example. That is ₹2,999 for the plan, about ₹469 for the USD 4.99 Shopify add-on and ₹10,857 in messages. If order updates use up Wati’s automation triggers, add about ₹1,000.',
   },
   {
-    question: 'How much does an extra user cost on WATI?',
+    question: 'Is Wati an Indian company?',
     answer:
-      'Extra users cost ₹1,299 a user a month on Pro and ₹2,199 on Business, read on 10 November 2026. Growth includes 3 users and cannot add more, while Pro and Business include 5 users each. A fourth team member therefore means moving from Growth to Pro, which is ₹3,500 a month more on monthly billing.',
+      'No. Wati’s site is run by Clare.ai Limited, and its help centre describes Wati as a software service from a supplier outside India. For an Indian store this changes GST: with a GSTIN on file Wati does not collect it, and you pay it yourself under reverse charge.',
   },
   {
-    question: 'How much does WATI cost for a Shopify store in India?',
+    question: 'Can I cancel Wati and get a refund?',
     answer:
-      'About ₹14,325 a month before GST on Growth for a store with 500 orders a month, on our worked example. That is ₹2,999 for the plan, about ₹469 for the Shopify integration, which WATI lists as an add-on at USD 4.99 a month, and ₹10,857 in messages. Your own message mix will change the last figure.',
+      'You can cancel, but Wati does not refund subscriptions or message credits. It charges no cancellation fee. Growth and Pro can be cancelled from the billing page, while Business customers must contact the billing team at least 3 days before renewal. Read on 7 December 2026.',
   },
   {
-    question: 'Is WATI cheaper on annual billing?',
+    question: 'Is Wati cheaper than Interakt or AiSensy for a Shopify store?',
     answer:
-      'Yes. Read on 10 November 2026, Growth is ₹2,999 a month billed monthly, ₹2,699 billed quarterly and ₹2,199 billed annually; Pro is ₹6,499, ₹5,799 and ₹4,899; Business is ₹18,499, ₹16,799 and ₹14,799. Message rates and extra-user prices do not change with the billing cycle.',
-  },
-  {
-    question: 'Does WATI charge extra for AI credits and automation?',
-    answer:
-      'Only above the monthly allowance. Read on 10 November 2026, Growth includes 2,000 Wati AI credits and 1,000 automation triggers a month, Pro 5,000 credits and 2,000 triggers, and Business 20,000 credits and 5,000 triggers. Beyond that, 2,000 extra AI credits are ₹1,600 a month and 1,000 extra triggers ₹1,000 a month.',
-  },
-  {
-    question: 'Is WATI cheaper than Interakt or AiSensy for a Shopify store?',
-    answer:
-      'Not on our worked bill. At 500 orders a month with the same message mix, WATI Growth comes to about ₹14,325 before GST (read 10 November 2026), against about ₹13,914 on Interakt’s Shopify Growth plan (read 9 November) and ₹12,908 on AiSensy Basic (read 12 November). WATI’s plan price is not the reason; its message rates, 12% to 30% above Meta’s, are.',
+      'Not on our worked bill. At 500 orders a month with the same message mix, Wati Growth comes to about ₹14,325 before GST, against about ₹13,857 on Interakt’s Shopify Growth plan (read 3 December 2026) and ₹12,908 on AiSensy Basic (read 1 December). The difference comes mostly from Wati’s message rates, not its plan fee.',
   },
 ];
 
@@ -3050,25 +3040,25 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
   },
   {
     id: 63,
-    title: 'Wati Pricing in India (2026): Plans and Seats',
+    title: 'Wati Pricing India 2027: Plans and Message Costs',
     description:
-      'Wati pricing read 10 Nov 2026: Growth, Pro and Business in rupees, extra-user costs, message rates above Meta and the bill at 100, 500 and 1,500 orders.',
+      'Wati pricing in India, read 7 Dec 2026: ₹2,999 to ₹18,499 a month, the cost per message, and the wrong prices to ignore.',
     summary: [
-      'WATI’s India plans are Growth ₹2,999, Pro ₹6,499 and Business ₹18,499 a month on monthly billing, read 10 November 2026. Billed annually they are ₹2,199, ₹4,899 and ₹14,799 a month.',
-      'Growth stops at 3 users. A fourth person means Pro, which is ₹3,500 a month more. After 5 users, each extra one is ₹1,299 a month on Pro and ₹2,199 on Business.',
-      'Every message is billed at WATI’s own rate card, 12% to 20% above Meta on marketing and 20% to 30% above on utility. On Growth that is ₹172.60 extra per 1,000 marketing messages.',
-      'A Shopify store with 500 orders a month pays about ₹14,325 before GST on WATI Growth, against ₹12,699 on TopEdge AI Growth from the Shopify App Store and ₹11,850 on Updatrr Growth.',
+      'Wati costs ₹2,999, ₹6,499 or ₹18,499 a month in India. Paid annually, that falls to ₹2,199, ₹4,899 or ₹14,799.',
+      'A fourth team member costs ₹3,500 a month more, because Growth stops at 3 users.',
+      'On Growth, each marketing message costs ₹1.0357. Meta charges ₹0.8631.',
+      'Several Wati prices shown in Google’s AI answer are not on Wati’s pricing page.',
     ],
     slug: 'wati-pricing-india',
     date: '2026-11-10',
-    updated: '2026-11-15',
+    updated: '2026-12-07',
     readTime: '8 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
     image: '/blog/wati-pricing-india-v2.jpg',
     imageWebp: '/blog/wati-pricing-india-v2.webp',
     imageAlt:
-      'WATI pricing in India: plan cards, an extra user at ₹1,299 a month, a message markup badge and TopEdge AI founder Moksh Patel',
+      'Wati pricing in India: plan cards, an extra user at ₹1,299 a month, a message markup badge and TopEdge AI founder Moksh Patel',
     keywords: [
       'wati pricing',
       'wati pricing india',
@@ -3079,21 +3069,18 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
       'wati additional user cost',
       'wati shopify pricing',
     ],
+    faqHeading: 'Frequently asked questions about Wati pricing',
     faqs: WATI_PRICING_FAQS,
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>Wati pricing in India is <strong>₹2,999 (Growth), ₹6,499 (Pro) and ₹18,499 (Business) a month</strong> on monthly billing, read on 10 November 2026. On top sit WATI’s own message rates, <strong>12% to 30% above Meta’s</strong>, and seats: Growth stops at 3 users. A 500-order Shopify store pays about <strong>₹14,325 a month</strong> before GST, against ₹12,699 on TopEdge AI Growth.</p>
+<p>Wati costs <strong>₹2,999 (Growth), ₹6,499 (Pro) or ₹18,499 (Business) a month</strong> in India on monthly billing, read on 7 December 2026. Messages are extra: on Growth, <strong>₹1.0357 per marketing message</strong> and ₹0.1495 per order update. A Shopify store with 500 orders a month pays about <strong>₹14,325 before GST</strong>.</p>
 </details>
 
-<p><strong>Checked 10 November 2026.</strong> We read <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI’s pricing page</a> on monthly, quarterly and annual billing, and the three INR rate cards it links as “View Rate Card”. The rate cards are dated 1 October 2026 and had not changed. Re-check before you pay.</p>
+<p>We read <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">Wati’s pricing page</a> on all three billing tabs on 7 December 2026, plus its three rupee rate cards. <a href="/about">TopEdge AI</a>, our own app, competes with Wati for Shopify stores. Where Wati is cheaper or better, we say so. Already decided to move? See the <a href="/blog/wati-alternative-shopify-india">Wati alternatives for Shopify</a> or the full <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
 
-<p>This page is part of our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>. If you have already decided to move, read the <a href="/blog/wati-alternative-shopify-india">WATI alternative guide</a> instead.</p>
-
-<p>A note on who wrote this: <a href="/about">TopEdge AI</a> sells a competing Shopify app. Where WATI or another tool is cheaper or better below, we say so.</p>
-
-<h2>WATI plan prices on monthly, quarterly and annual billing</h2>
-<p>WATI shows one price per plan and changes it with the billing toggle. Most pages quote only one of the three views, which is why you see different numbers for the same plan.</p>
+<h2>Wati pricing plans: monthly, quarterly and annual</h2>
+<p>Wati shows one price per plan and changes it with the billing toggle. Most pages quote only one of the three views, which is why you see different numbers for the same plan.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Plan</th><th>Billed monthly</th><th>Billed quarterly</th><th>Billed annually</th><th>Users</th></tr></thead>
@@ -3112,8 +3099,26 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
 <li><strong>Business:</strong> volume discounts on broadcasts, 5,000 automation triggers, unlimited AI agents, 20,000 AI credits, multiple numbers and a dedicated CSM.</li>
 </ul>
 
+<h2>Wati prices online that do not match Wati’s own page</h2>
+<p>We searched “wati pricing india” on Google on 7 December 2026 and compared the AI Overview with Wati’s own page. Seven figures did not match.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Item</th><th>Google’s AI Overview said</th><th>Wati’s pricing page said</th></tr></thead>
+<tbody>
+<tr><td><strong>Growth plan</strong></td><td>From ₹1,999</td><td>₹2,199 at the lowest, billed annually</td></tr>
+<tr><td><strong>Pro plan</strong></td><td>From ₹4,499</td><td>₹4,899 at the lowest, billed annually</td></tr>
+<tr><td><strong>Business plan</strong></td><td>From ₹13,499</td><td>₹14,799 at the lowest, billed annually</td></tr>
+<tr><td><strong>Extra user on Growth</strong></td><td>₹699</td><td>Not sold: “No additional users”</td></tr>
+<tr><td><strong>Extra user on Business</strong></td><td>₹3,999</td><td>₹2,199</td></tr>
+<tr><td><strong>1,000 extra triggers</strong></td><td>₹1,600</td><td>₹1,000 (₹1,600 buys 2,000 AI credits)</td></tr>
+<tr><td><strong>Pay-as-you-go plan</strong></td><td>Around ₹999 one-time</td><td>Not listed</td></tr>
+</tbody>
+</table>
+</div>
+<p>AI answers change from search to search, so yours may differ. Before you budget, open Wati’s page and click all three billing tabs: it opened on quarterly prices for us.</p>
+
 <h2>How many people need a login? The seat walkthrough</h2>
-<p>On WATI the plan you need is often set by your team size, not your message volume. Growth cannot add users at any price.</p>
+<p>On Wati the plan you need is often set by your team size, not your message volume. Growth cannot add users at any price.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>People who need a login</th><th>Plan you need</th><th>Subscription a month, billed monthly</th></tr></thead>
@@ -3129,11 +3134,11 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
 <p>So the fourth person costs ₹3,500 a month, because that hire moves you from Growth to Pro. After the fifth, each person adds ₹1,299. On Business each extra person adds ₹2,199.</p>
 <p>For a founder-led store with one or two people replying to customers, seats are not the problem. For a store with a support desk, they are the first thing to price.</p>
 
-<h2>The line most pricing pages skip: WATI’s own message rate card</h2>
-<p>The plan page says broadcasts go at “Standard rates”. The rates themselves are on WATI’s rate cards, and they are above what Meta charges. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India card</a> is ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service.</p>
+<h2>How much does Wati charge per message in India?</h2>
+<p>Wati charges ₹0.9667 to ₹1.0357 for a marketing message and ₹0.1380 to ₹0.1495 for a utility message, depending on your plan. The plan page says broadcasts go at “Standard rates”. The rates themselves are on Wati’s rate cards, and they are above what Meta charges. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India card</a> is ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Message to an Indian number</th><th>Meta</th><th>WATI Growth</th><th>WATI Pro</th><th>WATI Business</th></tr></thead>
+<thead><tr><th>Message to an Indian number</th><th>Meta</th><th>Wati Growth</th><th>Wati Pro</th><th>Wati Business</th></tr></thead>
 <tbody>
 <tr><td>Marketing</td><td>₹0.8631</td><td>₹1.0357 (+20%)</td><td>₹0.9926 (+15%)</td><td>₹0.9667 (+12%)</td></tr>
 <tr><td>Utility</td><td>₹0.1150</td><td>₹0.1495 (+30%)</td><td>₹0.1495 (+30%)</td><td>₹0.1380 (+20%)</td></tr>
@@ -3143,14 +3148,14 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
 </table>
 </div>
 <p>In rupees: on <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">the Growth rate card</a>, every 1,000 marketing messages cost <strong>₹172.60 more</strong> than at Meta’s rate, and every 1,000 utility messages ₹34.50 more. Order, shipping and COD updates are utility messages.</p>
-<p>We got this wrong ourselves. Until 7 November 2026 our own pages said WATI passed Meta’s rate through, because we read “Standard rates” that way. The rate cards say otherwise. For Meta’s full card by category, see our <a href="/pricing/meta-rates">India rate card page</a>.</p>
+<p>For Meta’s full card by category, and a calculator, see our <a href="/pricing/meta-rates">India rate card page</a>.</p>
 
-<h2>A Shopify store’s bill at 100, 500 and 1,500 orders</h2>
-<p><strong>Assumptions, so you can redo this with your own numbers.</strong> Per order we assume 20 marketing messages, 3 utility messages (order confirmed, shipped, delivered) and 6 customer-service replies, with the first 1,000 replies a month free. This is an estimate, not a benchmark. It is the same mix we used on our <a href="/blog/interakt-pricing-india">Interakt pricing page</a> and our <a href="/blog/aisensy-pricing-india">AiSensy pricing page</a>, so the three can be compared row by row.</p>
-<p>WATI lists its Shopify integration as an add-on at USD 4.99 a month, so we add it: about ₹469 at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026.</p>
+<h2>What Wati costs a Shopify store at 100, 500 and 1,500 orders</h2>
+<p><strong>Assumptions, so you can redo this with your own numbers.</strong> Per order we assume 20 marketing messages, 3 utility messages (order confirmed, shipped, delivered) and 6 customer-service replies, with the first 1,000 replies a month free. This is an estimate, not a benchmark. It is the same mix we used on our <a href="/blog/interakt-pricing-india">Interakt pricing page</a> and our <a href="/blog/aisensy-pricing-india">AiSensy pricing page</a>, so you can compare the three.</p>
+<p>Wati lists its Shopify integration as an add-on at USD 4.99 a month, so we add it: about ₹469 at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Orders a month</th><th>TopEdge AI on the Shopify App Store</th><th>TopEdge AI on topedgeai.com</th><th>WATI</th><th>Updatrr Growth</th></tr></thead>
+<thead><tr><th>Orders a month</th><th>TopEdge AI on the Shopify App Store</th><th>TopEdge AI on topedgeai.com</th><th>Wati</th><th>Updatrr Growth</th></tr></thead>
 <tbody>
 <tr><td><strong>100</strong></td><td>₹3,546 (Launch)</td><td>₹3,455 (Launch)</td><td>₹5,584 (Growth)</td><td>₹4,577</td></tr>
 <tr><td><strong>500</strong></td><td>₹12,699 (Growth)</td><td>₹12,422 (Growth)</td><td>₹14,325 (Growth)</td><td>₹11,850</td></tr>
@@ -3158,44 +3163,78 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
 </tbody>
 </table>
 </div>
-<p>TopEdge AI is our own app, so its columns come first; every column uses the same message mix. Monthly billing, before GST, subscription plus messages. WATI’s message line is ₹2,116 at 100 orders, ₹10,857 at 500 and ₹31,555 at 1,500. At Meta’s rate the same messages cost ₹1,761, ₹9,034 and ₹27,331, which is what TopEdge AI and Updatrr pass through.</p>
+<p>TopEdge AI is our own app, so its columns come first; every column uses the same message mix. Monthly billing, before GST, subscription plus messages. Wati’s message line is ₹2,116 at 100 orders, ₹10,857 at 500 and ₹31,555 at 1,500. At Meta’s rate the same messages cost ₹1,761, ₹9,034 and ₹27,331, which is what TopEdge AI and Updatrr pass through.</p>
 <p>We price 1,500 orders on Pro because that mix is 30,000 marketing messages a month and Growth lists 15,000 broadcasts. If your marketing volume stays under that cap, Growth at 1,500 orders works out to about ₹36,315.</p>
 <p>TopEdge AI’s App Store plans are billed by Shopify in US dollars ($19, $39 and $65 a month); the rupee figures are Shopify’s estimates from 9 November 2026. On topedgeai.com the plans are ₹1,999, ₹3,999 and ₹6,499 including 18% GST, so the table uses ₹1,694, ₹3,389 and ₹5,508, the same plans before GST. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s $29.99 Growth plan</a>, read 9 November 2026, is converted at the same ECB rate.</p>
 
 <h3>What the numbers say</h3>
 <ul>
-<li><strong>WATI’s Growth subscription is cheaper than TopEdge AI Growth.</strong> ₹2,999 against about ₹3,665 on the App Store. The plan price is not where WATI costs more.</li>
-<li><strong>The message rates are.</strong> At 500 orders WATI’s rate card adds ₹1,824 a month over Meta’s rate, and the Shopify add-on adds ₹469. Net, WATI comes out ₹1,626 a month above TopEdge AI from the App Store.</li>
+<li><strong>Wati’s Growth subscription is cheaper than TopEdge AI Growth.</strong> ₹2,999 against about ₹3,665 on the App Store. The plan price is not where Wati costs more.</li>
+<li><strong>The message rates are.</strong> At 500 orders Wati’s rate card adds ₹1,823 a month over Meta’s rate, and the Shopify add-on adds ₹469. Net, Wati comes out ₹1,626 a month above TopEdge AI from the App Store.</li>
 <li><strong>Updatrr Growth is the cheapest column at 500 and 1,500 orders.</strong> It states no markup on Meta’s fees and publishes no order limit.</li>
 <li><strong>At 100 orders TopEdge AI Launch is cheapest</strong>, but Launch is capped at 100 orders a month and does not include COD-to-prepaid conversion or Journey Branch. Those start on Growth.</li>
-<li><strong>Annual billing helps WATI.</strong> At ₹2,199 a month, the 500-order bill falls to about ₹13,525.</li>
+<li><strong>Annual billing helps Wati.</strong> At ₹2,199 a month, the 500-order bill falls to about ₹13,525.</li>
 </ul>
 
-<h2>Three limits to check before you pick Growth</h2>
-<ol>
-<li><strong>3 users, fixed.</strong> Covered above. A fourth login means Pro.</li>
-<li><strong>15,000 broadcasts a month.</strong> Pro and Business list unlimited broadcasts.</li>
-<li><strong>1,000 free automation triggers a month.</strong> WATI’s FAQ says a trigger is counted each time a chatbot, keyword or other rule you set up is invoked for a customer, and that beyond your allowance “you will have to respond to your customers manually”. The add-on panel shows 1,000 extra triggers at ₹1,000 a month.</li>
-</ol>
-<p>The page does not say whether a Shopify order update or cart reminder counts as an automation trigger. We have not tested it, so our bill above leaves triggers out. Ask WATI before you buy: at 500 orders the answer changes the bill.</p>
-<p>Other add-ons listed on the page: 2,000 extra Wati AI credits at ₹1,600 a month, and additional WhatsApp numbers at ₹2,499 a number a month.</p>
+<p><strong>Want to test the cheaper message rate?</strong> <a href="https://dash.topedgeai.com/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends, or install it <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">from the Shopify App Store</a>.</p>
 
-<h2>When WATI is the right tool, and when a Shopify-only app is</h2>
-<p>WATI is the better choice when:</p>
+<h2>Do Shopify order updates use up Wati’s automation triggers?</h2>
+<p>Wati’s pricing page does not say. On our 1,500-order example, the answer is worth ₹3,000 a month. Its FAQ counts a trigger each time a chatbot, keyword or “any other rule” runs for a customer. Past your allowance “you will have to respond to your customers manually”, unless you buy a pack.</p>
+<p>So here is the bill both ways. The last column assumes three order updates per order, each using one trigger. Cart reminders and COD messages would add more.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Orders a month</th><th>Triggers used</th><th>Included</th><th>Pack to buy</th><th>Bill if updates are free</th><th>Bill if each is a trigger</th></tr></thead>
+<tbody>
+<tr><td><strong>100</strong></td><td>300</td><td>1,000 (Growth)</td><td>None</td><td>₹5,584</td><td>₹5,584</td></tr>
+<tr><td><strong>500</strong></td><td>1,500</td><td>1,000 (Growth)</td><td>1,000 for ₹1,000</td><td>₹14,325</td><td>₹15,325</td></tr>
+<tr><td><strong>1,500</strong></td><td>4,500</td><td>2,000 (Pro)</td><td>3,000 for ₹3,000</td><td>₹38,522</td><td>₹41,522</td></tr>
+</tbody>
+</table>
+</div>
+<p>Pack prices are from the selector on Wati’s pricing page on 7 December 2026. Ask Wati this before you pay: “Does each Shopify order message count as an automation trigger?” Get the answer in writing.</p>
+
+<h2>Which Wati plan unlocks which Shopify features?</h2>
+<p>Every plan connects to Shopify, with the USD 4.99 a month add-on. The more useful store features start higher up, per <a href="https://www.wati.io/pricing-comparison/" target="_blank" rel="noopener noreferrer">Wati’s plan comparison</a>, read 7 December 2026.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Shopify feature</th><th>Growth</th><th>Pro</th><th>Business</th></tr></thead>
+<tbody>
+<tr><td>Pre-built commerce automations</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>WhatsApp catalog sync</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>On-site opt-in widgets</td><td>No</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Shopify segment sync</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Revenue attribution</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Shopify events in your own automation rules</td><td>No</td><td>No</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<p>If you need Shopify revenue attribution inside Wati, price it at ₹18,499 a month, not ₹2,999.</p>
+
+<h2>GST, payment and wallet rules on Wati’s INR plans</h2>
 <ul>
-<li><strong>You are not on Shopify.</strong> TopEdge AI only works with Shopify stores. WATI works with any business that has a WhatsApp number.</li>
+<li><strong>GST:</strong> add your GSTIN and <a href="https://support.wati.io/en/articles/13168017" target="_blank" rel="noopener noreferrer">Wati does not collect GST</a>. You pay it yourself under reverse charge. Without a GSTIN, Wati adds it to the invoice.</li>
+<li><strong>Payment:</strong> rupee plans are <a href="https://support.wati.io/en/articles/11463403-understand-payment-methods-accepted-at-wati" target="_blank" rel="noopener noreferrer">paid by credit card</a>. Wati warns that debit card renewals can fail. A bank transfer has to be made in dollars.</li>
+<li><strong>Wallet:</strong> Wati asks Indian accounts to <a href="https://support.wati.io/en/articles/11462999-how-to-top-up-or-add-credits-in-wati" target="_blank" rel="noopener noreferrer">keep at least ₹500 in credits</a>. When credits run out, campaigns and automated messages stop.</li>
+<li><strong>Broadcast cap:</strong> Growth stops at 15,000 a month. Pro and Business list no limit.</li>
+<li><strong>Extra numbers:</strong> ₹2,499 a month each, on Business only.</li>
+</ul>
+
+<h2>When Wati is the right tool, and when a Shopify-only app is</h2>
+<p>Wati is the better choice when:</p>
+<ul>
+<li><strong>You are not on Shopify.</strong> TopEdge AI only works with Shopify stores. Wati works with any business that has a WhatsApp number.</li>
 <li><strong>You need one inbox for many channels.</strong> Growth lists WhatsApp, calling, Facebook, Instagram, TikTok, webchat and RCS.</li>
-<li><strong>You sell outside India.</strong> WATI publishes rate cards by country. TopEdge AI is built for Indian D2C brands.</li>
+<li><strong>You sell outside India.</strong> Wati publishes rate cards by country. TopEdge AI is built for Indian D2C brands.</li>
 <li><strong>You want AI agents included.</strong> Every plan carries at least one Astra AI agent and a monthly AI credit allowance.</li>
 <li><strong>You need a CRM link.</strong> Pro lists HubSpot and Business lists Salesforce.</li>
-<li><strong>Your order volume is high and your team is small.</strong> WATI publishes no order cap. TopEdge AI plans cap at 100, 800 and 1,500 orders a month.</li>
+<li><strong>Your order volume is high and your team is small.</strong> Wati publishes no order cap. TopEdge AI plans cap at 100, 800 and 1,500 orders a month.</li>
 </ul>
-<p>A Shopify-only app fits better when most of your sends are order, shipping and COD updates, where WATI runs 30% above Meta on Growth and Pro, or when you want <a href="/features/cod-confirmation">WhatsApp COD confirmation for Shopify</a> and <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> working without building chatbot rules. Our <a href="/compare/wati">TopEdge AI vs WATI board</a> lists the features side by side, the four-way <a href="/compare/topedge-vs-wati-vs-interakt-vs-aisensy">WATI vs Interakt vs AiSensy</a> board adds the other two, and <a href="/pricing">a flat fee with Meta rates at cost</a> shows what each plan includes.</p>
+<p>A Shopify-only app fits better when most of your sends are order, shipping and COD updates, where Wati runs 30% above Meta on Growth and Pro, or when you want <a href="/features/cod-confirmation">WhatsApp COD confirmation for Shopify</a> and <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> working without building chatbot rules. Our <a href="/compare/wati">TopEdge AI vs Wati board</a> lists the features side by side, the four-way <a href="/compare/topedge-vs-wati-vs-interakt-vs-aisensy">Wati vs Interakt vs AiSensy</a> board adds the other two, and <a href="/pricing">a flat fee with Meta rates at cost</a> shows what each plan includes.</p>
 <p>If the Meta line is the part you want to understand first, start with <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>.</p>
 
-${faqHtml(WATI_PRICING_FAQS)}
+${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 
-<p class="mkt-blog-footnote">Sources, read 10 November 2026: <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI pricing page</a> (monthly, quarterly and annual views, add-ons and FAQ) and WATI’s INR rate cards for Growth, Pro and Business, dated 1 October 2026. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a> and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a> read 9 November 2026. Exchange rate from the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> for 6 November 2026. TopEdge AI prices from our <a href="/pricing">pricing page</a>.</p>
+<p class="mkt-blog-footnote">Sources, read 7 December 2026: <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">Wati pricing page</a> (monthly, quarterly and annual views, add-ons and FAQ), its plan comparison and help centre, and Wati’s INR rate cards for Growth, Pro and Business, dated 1 October 2026. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a> and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a> read 9 November 2026. Exchange rate from the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> for 6 November 2026. TopEdge AI prices from our <a href="/pricing">pricing page</a>.</p>
 `,
   },
   {

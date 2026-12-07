@@ -8,7 +8,7 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-03',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-06',
+  blogPosts: '2026-12-07',
   /** Last edit of feature / product page content. */
   featurePages: '2026-11-25',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -50,14 +50,17 @@ export const BLOG_DATES_BY_SLUG = {
   "best-shopify-app-for-abandoned-cart-recovery-india": "2026-12-05",
   "ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution": "2026-11-01",
   "interakt-pricing-india": "2026-12-03",
-  "wati-pricing-india": "2026-11-15",
+  "wati-pricing-india": "2026-12-07",
   "aisensy-pricing-india": "2026-12-01",
   "rto-meaning-ecommerce": "2026-11-17",
   "add-whatsapp-chat-button-shopify": "2026-11-15",
   "best-shipping-aggregators-logistics-tools-india": "2026-11-17",
   "facebook-ads-cost-india-by-category": "2026-12-02",
   "gokwik-pricing-india": "2026-12-02",
-  "gallabox-pricing-india": "2026-12-03"
+  "gallabox-pricing-india": "2026-12-03",
+  "best-shopify-upsell-apps": "2026-11-03",
+  "shopify-seo-experts": "2026-11-03",
+  "best-shopify-development-companies-india": "2026-11-22"
 } as const;
 
 export type ContentDateKey = keyof typeof CONTENT_DATES;
