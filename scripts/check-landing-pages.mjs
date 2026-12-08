@@ -453,56 +453,40 @@ must(/\.tp\{[^}]*color:#191919/.test(html), 'the Trustpilot wordmark is painted 
 must(!/[❤♥💖]|&#10084;/.test(markup), 'an emoji is back in the trust copy');
 
 // --- The band under the hero ---
-// The band is where a customer wordmark can be read at full size; the hero row
-// above shows the same five companies as chips. Each mark needs its own alt
-// here. Older marks are white-on-transparent and newer ones black; the band
-// paints both with brightness(0), so the suffix differs by file.
+// The band is where a customer wordmark can be read at full size. Since 8 Dec 2026 (owner)
+// it carries the same colour logos as the home hero and /lp/suite, from
+// src/marketing/data/trustBrands.json, in their own colours and always moving.
 const strip = (markup.match(/<ul class="trust-marks[^"]*">[\s\S]*?<\/ul>/) || [''])[0];
 must(strip !== '', 'the band under the hero is gone');
-for (const logo of [
-  'delitech-white',
-  'apex-white',
-  'ajeeb-black',
-  'ecom-black',
-  'oleez-black',
-]) {
-  must(strip.includes(`/trust/${logo}.png`), `the band is not showing the ${logo} logo`);
-}
-// The ribbon holds four copies of the five marks so the loop has no seam.
-// Exactly one copy is announced: a screen reader hearing the same five
-// companies four times is worse than hearing them none.
+const trustBrands = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'src', 'marketing', 'data', 'trustBrands.json'), 'utf8'));
+for (const b of trustBrands) must(strip.includes(b.src), `the band is not showing the ${b.name} logo`);
+// Three copies so the loop has no seam (eight logos are wider than the old five, and the
+// page has a byte budget). Exactly one copy is announced: a screen reader hearing the
+// same companies three times is worse than hearing them none.
 const marks = strip.match(/<li[^>]*>\s*<img [^>]*>/g) || [];
-must(marks.length === 20, `expected four copies of five logos in the ribbon, found ${marks.length}`);
+must(marks.length === trustBrands.length * 3, `expected three copies of ${trustBrands.length} logos in the ribbon, found ${marks.length}`);
 const named = marks.filter((m) => !/aria-hidden/.test(m));
-must(named.length === 5, `${named.length} logo copies are announced; exactly one copy should be`);
-for (const m of named) must(/\balt="[^"]{4,}"/.test(m), 'an announced logo in the ribbon has no alt text');
+must(named.length === trustBrands.length, `${named.length} logo copies are announced; exactly one copy should be`);
+for (const m of named) must(/\balt="[^"]{3,}"/.test(m), 'an announced logo in the ribbon has no alt text');
 for (const m of marks.filter((m) => /aria-hidden/.test(m))) {
   must(/\balt=""/.test(m), 'a duplicated logo in the ribbon has alt text; the copies are decoration');
 }
+for (const m of marks) must(/\bwidth="\d+"[^>]*\bheight="112"/.test(m), 'a ribbon logo has no width and height, so the track jumps as it loads');
 must(/<div class="mq"[^>]*aria-label=/.test(markup), 'the ribbon has no label');
 must(/@keyframes mq\{/.test(html) && /animation:mq /.test(html), 'the ribbon does not scroll');
 must(/prefers-reduced-motion[\s\S]*?\.trust-marks\{[^}]*flex-wrap:wrap/.test(html), 'the ribbon still scrolls under reduced motion');
-// Four marks are narrower than a desktop viewport, so one copy has to be longer
-// than the widest window the ribbon gets or the same mark shows twice at once.
-// Full bleed, and the duplicate marks that come with it are the accepted
-// cost: four logos in a capped window is a huddle in the middle of an empty
-// band. What still has to hold is that the track travels exactly one copy, so
-// the loop has no seam, which the sweep measures at every width.
-// 70% of the page on desktop, faded at both ends. Full bleed read as two
-// bars running off the page rather than as a band the page contains, and the
-// narrower window also keeps the track longer than the window at every size,
-// which is what stops a blank opening mid-lap. The sweep measures that.
-must(/@media\(min-width:900px\)[\s\S]*?\.mq\{width:70%\}/.test(html), 'the logo ribbon is no longer 70% of the page on desktop');
+// Wide on desktop (owner, 8 Dec 2026: the 70% band showed too few logos), faded at
+// both ends, and the track travels exactly one of its three copies per lap.
+must(/@media\(min-width:900px\)[\s\S]*?\.mq\{width:min\(88%,76rem\)\}/.test(html), 'the logo ribbon is no longer the wide desktop band');
 must(/\.mq\{[^}]*mask-image:linear-gradient\(90deg,transparent,#000 9%,#000 91%,transparent\)/.test(html), '.mq is not faded at both ends');
-must(/@keyframes mq\{from\{transform:translateX\(0\)\}to\{transform:translateX\(-25%\)\}\}/.test(html), 'the ribbon travel no longer matches its four copies; the loop will jump');
+must(/@keyframes mq\{from\{transform:translateX\(0\)\}to\{transform:translateX\(-33\.3333%\)\}\}/.test(html), 'the ribbon travel no longer matches its three copies; the loop will jump');
 // The band is flat white and the hero's gradient stops on its own edge, so the
 // two meet on a line. The owner asked for the line after seeing the version
 // where the violet bled down into the band and neither surface had an edge.
 must(/\.trust\{[^}]*background:#fff\}/.test(html), 'the band is not flat white; the hero gradient is bleeding into it again');
 must(/\.hero\{[^}]*#a78bfa 82%,#a78bfa 100%\)/.test(html), 'the hero gradient no longer ends on a flat violet, so it has no bottom edge');
-must(/\.trust-marks img\{[^}]*height:34px/.test(html), 'the ribbon marks changed size');
-must(/\.trust-marks img\{[^}]*opacity:\.9\d/.test(html), 'the customer marks faded out again; the owner asked for them properly black');
-must(/\.trust-marks img\{[^}]*filter:brightness\(0\)/.test(html), 'the logos are not painted dark for the white band');
+must(/\.trust-marks img\{[^}]*height:54px/.test(html), 'the ribbon logos changed size');
+must(!/\.trust-marks img\{[^}]*filter:/.test(html), 'the ribbon logos are being recoloured; they show in their own colours');
 // The platform marks answer "who bills me", which is a question asked at a price.
 const badgeRow = (markup.match(/<ul class="badges">[\s\S]*?<\/ul>/) || [''])[0];
 must(badgeRow !== '', 'the platform marks are gone');

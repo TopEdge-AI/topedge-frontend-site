@@ -1218,11 +1218,18 @@ const pillarsHtml = (items) =>
  * the first copy is announced; the rest are aria-hidden, or a screen reader
  * reads the same five companies four times.
  */
-const stripHtml = [0, 1, 2, 3]
+// Owner, 8 Dec 2026: the ribbon now carries the same colour logos as the home hero and
+// /lp/suite (src/marketing/data/trustBrands.json), bigger, wider and always moving.
+const TRUST_BRANDS = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
+// Three copies (eight logos run wider than the old five) keep the page inside its byte
+// budget; base.css moves the track one copy (-33.333%) per lap.
+const stripHtml = [0, 1, 2]
   .flatMap((copy) =>
-    TRUST_LOGOS.map(
-      (l) =>
-        `<li${copy ? ' aria-hidden="true"' : ''}><img src="${l.src}" alt="${copy ? '' : esc(l.alt)}" height="34" loading="lazy" decoding="async"></li>`,
+    TRUST_BRANDS.map(
+      (b) =>
+        copy
+          ? `<li aria-hidden="true"><img src="${b.src}" alt="" width="${b.w}" height="112"></li>`
+          : `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112" decoding="async"></li>`,
     ),
   )
   .join('');
@@ -1632,7 +1639,9 @@ function suiteMap() {
     BRANDS: [0, 1, 2, 3]
       .flatMap((copy) =>
         brands.map(
-          (b) => `<li${copy ? ' aria-hidden="true"' : ''}><img src="${b.src}" alt="${copy ? '' : esc(b.name)}" width="${b.w}" height="112" decoding="async"></li>`,
+          (b) => copy
+          ? `<li aria-hidden="true"><img src="${b.src}" alt="" width="${b.w}" height="112"></li>`
+          : `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112" decoding="async"></li>`,
         ),
       )
       .join(''),
@@ -1762,6 +1771,13 @@ const PAGES = [
     index: false,
     own: suiteMap,
     title: 'TopEdge AI: the all-in-one suite for Shopify stores',
+    ogTitle: 'They almost bought. We bring them back. | TopEdge AI',
+    og: {
+      src: '/og/suite.jpg',
+      w: 1200,
+      h: 630,
+      alt: 'TopEdge AI: they almost bought, we bring them back. Cart recovery and COD confirmation on WhatsApp for Shopify brands.',
+    },
     description: 'Recover carts, confirm COD and sell again on WhatsApp. Message the TopEdge AI team to set it up. 14 days free, no card.',
     name: 'TopEdge AI suite',
     hero: { lead: '', mark: '', sub: '' },
@@ -1821,25 +1837,37 @@ function jsonLdHtml(page) {
 // Same alt as OG_IMAGE_ALT_DEFAULT in src/marketing/data/seoContracts.ts.
 const OG_ALT = 'TopEdge AI, all-in-one D2C software for Shopify stores: order and cart recovery updates on WhatsApp';
 
-function headSeo(page) {
-  if (!page.index) return '<meta name="robots" content="noindex,nofollow">';
-  const url = `${SITE}/${page.out}`;
-  return `<meta name="robots" content="index,follow,max-image-preview:large">
-<link rel="canonical" href="${url}">
-<meta property="og:type" content="website">
+/**
+ * Link-preview tags. Every page gets them, noindex ones included: /lp/suite is pasted into
+ * WhatsApp and ads, and until 8 Dec 2026 it carried no og:image at all, so chat apps showed
+ * a bare link. A page can bring its own picture with `og: { src, w, h, alt }`.
+ */
+function ogTags(page, url) {
+  const og = page.og || { src: '/og-share.jpg', w: 1280, h: 720, alt: OG_ALT };
+  const img = `${SITE}${og.src}`;
+  return `<meta property="og:type" content="website">
 <meta property="og:site_name" content="TopEdge AI">
-<meta property="og:title" content="${esc(page.title)}">
+<meta property="og:title" content="${esc(page.ogTitle || page.title)}">
 <meta property="og:description" content="${esc(page.description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${SITE}/og-share.jpg">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="720">
-<meta property="og:image:alt" content="${esc(OG_ALT)}">
+<meta property="og:image" content="${img}">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="${og.w}">
+<meta property="og:image:height" content="${og.h}">
+<meta property="og:image:alt" content="${esc(og.alt)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(page.title)}">
+<meta name="twitter:title" content="${esc(page.ogTitle || page.title)}">
 <meta name="twitter:description" content="${esc(page.description)}">
-<meta name="twitter:image" content="${SITE}/og-share.jpg">
-<meta name="twitter:image:alt" content="${esc(OG_ALT)}">
+<meta name="twitter:image" content="${img}">
+<meta name="twitter:image:alt" content="${esc(og.alt)}">`;
+}
+
+function headSeo(page) {
+  const url = `${SITE}/${page.out}`;
+  if (!page.index) return `<meta name="robots" content="noindex,nofollow">\n${ogTags(page, url)}`;
+  return `<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="${url}">
+${ogTags(page, url)}
 ${jsonLdHtml(page)}`;
 }
 

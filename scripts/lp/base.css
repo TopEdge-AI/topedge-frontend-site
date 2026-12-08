@@ -417,13 +417,12 @@ section{padding:3.75rem 0}
    viewport, where adding copies only pushes the failure wider. */
 .mq{position:relative;width:calc(100% - 2.5rem);margin:.9rem auto 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
 .trust-marks{display:flex;width:max-content;align-items:center;list-style:none;margin:0;padding:0;animation:mq 42s linear infinite}
-.trust-marks li{flex:none;margin-right:7rem}
+.trust-marks li{flex:none;margin-right:4.5rem}
 .mq:hover .trust-marks{animation-play-state:paused}
 /* The files are white-on-transparent, made for a dark band. brightness(0) gives
    the flat dark mark a logo wall on white wants, with the alpha intact. */
-.trust-marks img{display:block;height:34px;width:auto;max-width:9.5rem;object-fit:contain;filter:brightness(0);opacity:.92;transition:opacity .25s}
-.trust-marks img:hover{opacity:1}
-@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-25%)}}
+.trust-marks img{display:block;height:54px;width:auto;max-width:none;object-fit:contain}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-33.3333%)}}
 /* The platform marks, under the price. */
 .badges{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1.4rem 3.2rem;list-style:none;margin:2.4rem auto 0;padding:0}
 .badges img{display:block;height:96px;width:auto;object-fit:contain}
@@ -576,10 +575,10 @@ section{padding:3.75rem 0}
  .bx:hover .pane--wa,.bx:hover .pane--ask,.bx:hover .pane--aud{transform:none}
  /* No marquee below 900px, so the per-item margin that keeps the track's
     loop seamless goes back to being a gap, or each mark takes its own row. */
- .trust-marks{width:100%;flex-wrap:wrap;justify-content:center;gap:1.4rem 2.6rem;animation:none}
- .trust-marks li{margin-right:0}
- .trust-marks li[aria-hidden]{display:none}
- .mq{-webkit-mask-image:none;mask-image:none}
+ .trust-marks{animation-duration:34s}
+ .trust-marks li{margin-right:2.4rem}
+ .trust-marks img{height:42px}
+ .mq{width:100%}
 }
 /* What gives on a short phone is the film, which is the one thing still
    legible at any size. */
@@ -670,7 +669,7 @@ section{padding:3.75rem 0}
  /* 70%, faded at both ends: full bleed read as two bars running off the page
     rather than as a band the page contains. Desktop only, since 70% of a
     390px phone is too narrow for a mark to read. */
- .mq{width:70%}
+ .mq{width:min(88%,76rem)}
  .pil{grid-template-columns:repeat(3,1fr);gap:2.75rem;margin-top:3.25rem}
  section{padding:5.25rem 0}
  .mkt-plan--emphasis{transform:translateY(-.5rem)}
