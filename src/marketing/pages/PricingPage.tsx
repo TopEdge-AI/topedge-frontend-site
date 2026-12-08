@@ -166,7 +166,7 @@ export default function PricingPage() {
             </div>
           </section>
 
-          <IncludedFeatures items={catalog.universalFeatures} />
+          <IncludedFeatures />
 
           <div className="mkt-pricing__reviews fx-sec">
             <ProofWall

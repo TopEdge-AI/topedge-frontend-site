@@ -51,15 +51,29 @@ all('.cycle button').forEach(function(b){b.addEventListener('click',function(){
   }
   new IntersectionObserver(function(es){vis=es[es.length-1].isIntersecting;if(vis)run()},{threshold:.35}).observe(ph);
 })();
-// Hero film: muted until the visitor asks for sound, then from the start with controls.
-var film=$('#lv'),snd=$('#snd'),load=function(){if(!film.getAttribute('src'))film.src=C(small?film.dataset.sm:film.dataset.lg)};
+// Hero film: starts with sound where the browser allows it. Most block that until the
+// visitor does something, so it then plays muted and the first tap or key turns sound on.
+var film=$('#lv'),snd=$('#snd'),loud=false,want=true,inView=false,load=function(){if(!film.getAttribute('src'))film.src=C(small?film.dataset.sm:film.dataset.lg)};
+var label=function(){$('#snd-t').textContent=loud?'Mute':'Turn sound on';snd.classList.toggle('q',loud)};
+function hush(){loud=false;film.muted=true;label()}
+function start(first){
+  load();film.muted=!want;
+  var p=film.play();
+  if(want)(p||Promise.resolve()).then(function(){if(film.muted||!want)return;if(!loud&&first)film.currentTime=0;loud=true;label();drop()}).catch(function(e){if(e&&e.name==='NotAllowedError'){hush();play(film)}});
+  else if(p&&p.catch)p.catch(function(){});
+}
+function touch(e){if(!inView||loud||!want||still||snd.contains(e.target)||(e.target.closest&&e.target.closest('a')))return;start(true)}
+var evs=['click','keydown'];
+function drop(){evs.forEach(function(n){d.removeEventListener(n,touch,true)})}
+evs.forEach(function(n){d.addEventListener(n,touch,true)});
 film.addEventListener('playing',function(){film.classList.add('on')});
-snd.addEventListener('click',function(){load();film.muted=false;film.loop=false;film.controls=true;film.currentTime=0;film.classList.add('on');snd.hidden=true;play(film)});
+snd.addEventListener('click',function(){if(loud){want=false;hush();drop()}else{want=true;start(true)}});
 var io='IntersectionObserver' in w;
 if(io){
   new IntersectionObserver(function(es){
     var on=es[0].isIntersecting;
-    if(on&&!still&&!film.controls){load();play(film)}
+    inView=on;
+    if(on&&!still)loud||!want?(load(),play(film)):start();
     if(!on&&!film.paused)film.pause();
   },{threshold:.2}).observe($('#film'));
   // Feature clips. On phones the cards stack over each other, so only the top one plays.

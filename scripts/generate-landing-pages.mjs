@@ -1613,7 +1613,8 @@ const INTEG = {
  * already owns this intent in search. WhatsApp links carry data-cta-id and never data-cta:
  * attribution.js counts every data-cta as a trial click and would send an Ads conversion.
  */
-const suiteWa = (text) => `https://wa.me/${COMPANY_PHONE_E164}?text=${encodeURIComponent(`Hi TopEdge AI, I saw your ad. ${text}`)}`;
+const waLink = (text) => `https://wa.me/${COMPANY_PHONE_E164}?text=${encodeURIComponent(text)}`;
+const suiteWa = (text) => waLink(`Hi TopEdge AI, I saw your ad. ${text}`);
 // Each card names the moment the sale is lost, then what the suite does about it.
 const SUITE_CARDS = [
   ['pixel', 'They looked. You never knew.', 'Now you see what they viewed and where they left.'],
@@ -1627,7 +1628,9 @@ function suiteMap() {
   const tp = '<span class="tp"><svg aria-hidden="true"><use href="#gs"/></svg>Trustpilot</span>';
   const brands = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
   const quotes = SOCIAL_PROOF.trustpilot.quotes;
-  const krunal = SOCIAL_PROOF.reviews.find((r) => r.author === 'Krunal Patel');
+  const apex = SOCIAL_PROOF.customers.find((c) => c.slug === 'apex-light');
+  const devansh = SOCIAL_PROOF.reviews.find((r) => r.author === 'Devansh Patel');
+  const phunt = `<span class="tp">${PH_MARK}Product Hunt</span>`;
   return {
     WA: esc(suiteWa('Set it up for my Shopify store.')),
     TICKS: '<svg width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="#34b7f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m1 5.5 3 3 6-7M7.5 8l.5.5L14 1.5"/></svg>',
@@ -1648,24 +1651,38 @@ function suiteMap() {
     TP: tp,
     Q0_TEXT: esc(quotes[0].text),
     Q0_AUTHOR: esc(quotes[0].author),
-    REVIEWS: [quotes[2], quotes[1], krunal]
-      .map((q) => `<blockquote class="rv"><p>${esc(q.text)}</p><footer>${esc(q.author)}${tp}</footer></blockquote>`)
+    // Only words on record in socialProof.json: a brand's quote goes there first,
+    // once the brand has given it to us.
+    REVIEWS: [
+      { art: 'apex-light', logo: '<img src="/marketing/reviews/apex-light-logo.webp" alt="" width="389" height="161" loading="lazy">', h: 'Recovery sequences finally feel like Apex', text: apex.quote, by: apex.person, from: '<img src="/trust/brands/apex-light.webp" alt="Apex Light" width="173" height="112" loading="lazy">' },
+      { art: 'order', logo: tp, h: 'In 2 days their team built me everything', text: quotes[2].text, by: quotes[2].author, from: tp },
+      // Two of the review's sentences, word for word; the headline is its last one.
+      { art: 'cart', logo: phunt, h: 'This tool is honestly a no-brainer', text: devansh.text.split(' The whole setup')[0], by: devansh.author, from: phunt },
+    ]
+      .map((q) => {
+        if (![apex.quote, quotes[2].text, devansh.text].some((t) => t.toLowerCase().includes(q.h.toLowerCase()))) throw new Error(`review headline is not in the review: ${q.h}`);
+        return `<blockquote class="rv"><div class="rv-t"><img class="rv-a" src="/marketing/reviews/${q.art}.webp" alt="" width="800" height="480" loading="lazy">${q.logo}</div><h3>&ldquo;${esc(q.h)}&rdquo;</h3><p>${esc(q.text)}</p><footer><i aria-hidden="true">${esc(q.by[0])}</i><span><b>${esc(q.by)}</b>${q.from}</span></footer></blockquote>`;
+      })
       .join(''),
     CARDS: SUITE_CARDS.map(([film, h, p]) => {
       const f = homeFilm(film);
       return `<article class="card"><video class="clip" muted loop playsinline preload="none" poster="${f.posterSm}" data-src="${f.sm}" width="720" height="900" aria-label="${esc(h)}"></video><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`;
     }).join('\n'),
+    // Same list as /pricing (IncludedFeatures.tsx).
+    INCLUDED: JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/includedFeatures.json'), 'utf8'))
+      .map((g) => `<div><h4>${esc(g.title)}</h4><ul>${g.items
+        .map((i) => `<li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="m6.500 10.200 2.400 2.400 4.600-5"/></svg>${esc(i.name ? `${i.name} (${i.note})` : i)}</li>`)
+        .join('')}</ul></div>`)
+      .join(''),
     // Same board as /pricing (PlanGrid.tsx): one colour per plan, limits as label and value.
     PLANS: plans
       .map((p) => {
         const y = planPricing(p, 'yearly');
         const row = (label, value, off) => `<li${off ? ' class="off"' : ''}><span>${label}</span><b>${value}</b></li>`;
         const gate = (label, on) => row(label, on ? 'Included' : `Not on ${esc(p.displayName)}`, !on);
-        return `<article class="pl pl-${esc(p.slug)}"><div class="pl-h"><h3>${esc(p.displayName)} Plan${p.emphasis ? '<i>Most popular</i>' : ''}</h3><p class="pl-p"><span class="y">${esc(y.effectiveMonthlyLabel)}</span><span class="mo">${esc(p.monthlyPriceLabel)}</span></p><p class="pl-d"><span class="y">a month, billed yearly, GST included</span><span class="mo">a month, GST included</span></p><a class="pl-c" data-cta-id="suite_plan_${esc(p.slug)}_whatsapp" href="${esc(suiteWa(`Set up the ${p.displayName} plan for my Shopify store.`))}"><svg class="ic" aria-hidden="true"><use href="#wa"/></svg>Set up ${esc(p.displayName)} for me</a></div><ul class="pl-l">${row('Orders a month', INR(p.ordersPerCycle))}${row('Campaign and email sends', INR(p.campaignEmailSendsPerCycle))}${row('COD confirmation', 'Included')}${gate('COD to prepaid', p.features.journeyCodPrepaid)}${gate('Journey Branch', p.features.journeyBranch)}${row('Send priority', esc(dispatchLabel(p.features.dispatchPriority)))}</ul></article>`;
+        return `<article class="pl pl-${esc(p.slug)}"><div class="pl-h"><h3>${esc(p.displayName)} Plan${p.emphasis ? '<i>Most popular</i>' : ''}</h3><p class="pl-p"><span class="y">${esc(y.effectiveMonthlyLabel)}</span><span class="mo">${esc(p.monthlyPriceLabel)}</span></p><p class="pl-d"><span class="y">a month, billed yearly, GST included</span><span class="mo">a month, GST included</span></p><a class="pl-c" data-cta-id="suite_plan_${esc(p.slug)}_whatsapp" href="${esc(waLink(`Hey, i want to start 14-days free trial of your ${p.displayName} plan for D2C Brand.`))}"><svg class="ic" aria-hidden="true"><use href="#wa"/></svg>Start 14-days free trial</a></div><ul class="pl-l">${row('Orders a month', INR(p.ordersPerCycle))}${row('Campaign and email sends', INR(p.campaignEmailSendsPerCycle))}${row('COD confirmation', 'Included')}${gate('COD to prepaid', p.features.journeyCodPrepaid)}${gate('Journey Branch', p.features.journeyBranch)}${row('Send priority', esc(dispatchLabel(p.features.dispatchPriority)))}<li class="all"><b>20+ features included with <svg viewBox="0 0 24 12" width="26" height="13" role="img" aria-label="unlimited" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 6C10 3 8.5 1.5 6 1.5a4.5 4.5 0 0 0 0 9C8.5 10.5 10 9 12 6s3.500-4.500 6-4.500a4.500 4.500 0 0 1 0 9C15.500 10.500 14 9 12 6Z"/></svg> usage</b></li></ul></article>`;
       })
       .join(''),
-    ADDRESS: ADDRESS_LINES.map(esc).join('<br>'),
-    GSTIN: identity('COMPANY_GSTIN'),
   };
 }
 
@@ -1771,7 +1788,7 @@ const PAGES = [
     index: false,
     own: suiteMap,
     title: 'TopEdge AI: the all-in-one suite for Shopify stores',
-    ogTitle: 'They almost bought. We bring them back. | TopEdge AI',
+    ogTitle: 'Built to boost conversion for Indian D2C brands | TopEdge AI',
     og: {
       src: '/og/suite.jpg',
       w: 1200,
