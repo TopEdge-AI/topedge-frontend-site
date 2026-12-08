@@ -127,6 +127,7 @@ export const BLOG_SLUGS = [
   'aisensy-pricing-india',
   'gokwik-pricing-india',
   'gallabox-pricing-india',
+  'bitespeed-pricing-india',
   'facebook-ads-cost-india-by-category',
   'bitespeed-alternative-shopify-india',
   'whatsapp-template-rejected-meta-shopify-fix',

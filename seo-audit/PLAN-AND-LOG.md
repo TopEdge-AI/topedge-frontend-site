@@ -509,7 +509,7 @@ Owner, 7 Dec 2026: check Search Console questions every day; turn real ones into
    - **We have a page for it:** add the answer there when that page is next due in 9.4.
    - **No page, and it passes the gate below (rare):** it becomes the post on the next "New" day, replacing that day's row. The replaced row moves to the Day 44 slot.
 2. **The day's row in 9.4.** One page, done fully.
-3. **One link or proof action** (9.5).
+3. **One link or proof action** (9.5), and **one Medium article** from `seo-audit/medium/QUEUE.md` (owner, 7 Dec).
 4. **One deploy, checks, log.**
 
 **Gate for a new page, all four:** (a) the searcher runs a Shopify store and could buy what we sell; (b) real demand: Search Console impressions, measured volume, or the query in Google's "People also ask" or "People also search for"; (c) small sites hold some of positions 3 to 10; (d) no page of ours owns it: run query + page in Search Console and read the live page before building. If a "New" row fails on its day, take the next "New" row.

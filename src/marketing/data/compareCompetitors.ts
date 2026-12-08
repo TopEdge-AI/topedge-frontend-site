@@ -239,6 +239,7 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
     matrixNote:
       'Read 25 Nov 2026: bitespeed.co/pricing redirects to a demo request, and Bitespeed’s Shopify listing (B: WhatsApp, Voice, SMS & Chat, 4.6 from 408 reviews) shows “Free to install. Additional charges may apply.” with no plan prices or message rates. Rows we could not re-read that day are as checked in September 2026. Confirm live before purchase.',
     related: [
+      { label: 'Bitespeed pricing in India', href: '/blog/bitespeed-pricing-india' },
       { label: 'Bitespeed alternative guide', href: '/blog/bitespeed-alternative-shopify-india' },
       { label: 'All comparisons', href: '/compare' },
       { label: 'Alternatives index', href: '/compare/alternatives' },

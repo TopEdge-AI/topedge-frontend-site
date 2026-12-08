@@ -710,6 +710,16 @@ Sourcing: Shopify Messaging read 7 December 2026 in the Shopify Help Center (Wha
 
 ## Playbooks
 
+### Bitespeed Pricing India 2027: Cost and Lock-in
+
+https://topedgeai.com/blog/bitespeed-pricing-india · published 2026-12-08 · by Moksh Patel
+
+Bitespeed does not publish its prices. Competing vendors report $250 to $500 a month , about ₹23,182 to ₹46,365 , with WhatsApp messages on top. Its public terms also set a 1-year lock-in . Checked 8 December 2026.
+
+- **Is Bitespeed free on the Shopify App Store?** No, only the install is free. Bitespeed’s listing says “Free to install. Additional charges may apply.” and shows one plan block with no price. Subscription and message charges are agreed with its sales team.
+- **Does Bitespeed have a free trial?** Bitespeed’s website and App Store listing show no trial length, as of 8 December 2026. QuickReply, a competitor, describes a 14-day trial, so ask Bitespeed whether it still applies before you approve any charge in Shopify.
+- **Who are Bitespeed’s main competitors in India?** For Shopify brands in India, the closest options are Updatrr, Interakt, Zoko, GoKwik’s Kwik Engage and TopEdge AI. Updatrr and GoKwik’s Enterprise plan also list AI calling. TopEdge AI, our own app, does not make calls.
+
 ### Gallabox Pricing in India (2027): Plans, Rates
 
 https://topedgeai.com/blog/gallabox-pricing-india · published 2026-12-03 · by Moksh Patel

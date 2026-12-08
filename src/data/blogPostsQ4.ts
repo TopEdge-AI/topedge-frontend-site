@@ -577,6 +577,24 @@ const SHIPPING_TOOLS_FAQS: Faq[] = [
   },
 ];
 
+const BITESPEED_PRICING_FAQS: Faq[] = [
+  {
+    question: 'Is Bitespeed free on the Shopify App Store?',
+    answer:
+      'No, only the install is free. Bitespeed’s listing says “Free to install. Additional charges may apply.” and shows one plan block with no price. Subscription and message charges are agreed with its sales team.',
+  },
+  {
+    question: 'Does Bitespeed have a free trial?',
+    answer:
+      'Bitespeed’s website and App Store listing show no trial length, as of 8 December 2026. QuickReply, a competitor, describes a 14-day trial, so ask Bitespeed whether it still applies before you approve any charge in Shopify.',
+  },
+  {
+    question: 'Who are Bitespeed’s main competitors in India?',
+    answer:
+      'For Shopify brands in India, the closest options are Updatrr, Interakt, Zoko, GoKwik’s Kwik Engage and TopEdge AI. Updatrr and GoKwik’s Enterprise plan also list AI calling. TopEdge AI, our own app, does not make calls.',
+  },
+];
+
 const GOKWIK_PRICING_FAQS: Faq[] = [
   {
     question: 'Is GoKwik free?',
@@ -1284,7 +1302,6 @@ ${faqHtml(INTERAKT_FAQS)}
     keywords: [
       'Bitespeed alternative',
       'Bitespeed alternatives India',
-      'Bitespeed pricing',
       'Bitespeed Shopify',
       'Bitespeed vs TopEdge AI',
     ],
@@ -1350,19 +1367,7 @@ ${verdict(`<p><strong>Bitespeed publishes no price.</strong> On 28 November 2026
 <p>If none of these apply and Bitespeed is working for you, stay. A switch costs a fortnight of attention, and that is real money too.</p>
 
 <h2>How much does Bitespeed cost in 2027?</h2>
-<p>Bitespeed does not publish a price. This is everything we could read on 28 November 2026, and who said it.</p>
-<div class="mkt-blog-table-wrap">
-<table>
-<thead><tr><th>Where we read it</th><th>What it says</th><th>From Bitespeed?</th></tr></thead>
-<tbody>
-<tr><td><a href="https://www.bitespeed.co/pricing" target="_blank" rel="noopener noreferrer">bitespeed.co/pricing</a></td><td>Redirects to a demo request form</td><td>Yes</td></tr>
-<tr><td><a href="https://apps.shopify.com/bitespeed-fb-messenger-chatbot" target="_blank" rel="noopener noreferrer">Bitespeed on the Shopify App Store</a></td><td>“Free to install. Additional charges may apply.” No plan prices, no trial length. Rated 4.6 from 408 reviews</td><td>Yes</td></tr>
-<tr><td><a href="https://www.quickreply.ai/others/bitespeed-pricing" target="_blank" rel="noopener noreferrer">QuickReply’s Bitespeed pricing page</a></td><td>Free plan, Business $249.99 a month, Enterprise $499.99 a month</td><td>No. QuickReply sells a competing WhatsApp tool, and the page is undated</td></tr>
-<tr><td><a href="https://chatmitra.com/chatmitra-vs-bitespeed/" target="_blank" rel="noopener noreferrer">ChatMitra’s comparison page</a></td><td>WhatsApp Stack about $250 a month, Full Stack up to about $500, AI chatbot and AI marketing about $100 a month each</td><td>No. ChatMitra also sells a competing tool; its page says it was last verified in August 2026</td></tr>
-</tbody>
-</table>
-</div>
-<p>Treat the dollar figures as the most quoted estimate, not a price. Ask Bitespeed for a written quote at your order volume, with its India marketing and utility message rates written as numbers.</p>
+<p>Bitespeed does not publish a price. Competing vendors report $250 to $500 a month, which Bitespeed does not confirm. Our <a href="/blog/bitespeed-pricing-india">Bitespeed pricing guide</a> lists every public figure, the 1-year lock-in in its terms and what to ask for in writing.</p>
 
 <h2>Bitespeed alternatives side by side, read 28 November 2026</h2>
 <div class="mkt-blog-table-wrap">
@@ -2441,7 +2446,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid con
 <p><strong>Skip if:</strong> you want a published price before a sales call.</p>
 <p><strong>Price:</strong> not published. Its Shopify listing reads “Free to install. Additional charges may apply.” and is rated 4.6 from 409 reviews (re-read 2 December 2026).</p>
 <p>BiteSpeed is India-focused, widely installed and sold primarily as a marketing platform rather than a recovery tool. That framing matters more than it sounds: campaign products are built to send to a list on a schedule, and recovery is an event-driven job that fires per shopper. The two use different plumbing, and a product optimised for the first often treats the second as a template you can trigger rather than a journey that can branch.</p>
-<p><strong>The pricing problem is the first thing you will hit.</strong> BiteSpeed publishes no prices at all. <a href="https://www.bitespeed.co/pricing" target="_blank" rel="noopener noreferrer">Requesting their pricing page</a> returned a redirect straight to a demo request form on 25 November 2026, so there is no plan, tier or per-message rate you can read before you talk to sales. You cannot put BiteSpeed in a spreadsheet next to Interakt from $21 and WATI from ₹2,699 until someone quotes you, and a quote is negotiated per account, which means the number you get is not the number your neighbour got.</p>
+<p><strong>The pricing problem is the first thing you will hit.</strong> BiteSpeed publishes no prices at all. <a href="https://www.bitespeed.co/pricing" target="_blank" rel="noopener noreferrer">Requesting their pricing page</a> returned a redirect straight to a demo request form on 25 November 2026, so there is no plan, tier or per-message rate you can read before you talk to sales. You cannot put BiteSpeed in a spreadsheet next to Interakt from $21 and WATI from ₹2,699 until someone quotes you, and a quote is negotiated per account, which means the number you get is not the number your neighbour got. The public figures are in our <a href="/blog/bitespeed-pricing-india">Bitespeed pricing guide</a>.</p>
 <p><strong>On the four tests:</strong> ask all of them live. Specifically, ask whether recovery fires on abandoned cart as well as abandoned checkout, because the cart event is the one that needs a pre-checkout identity and the one campaign-led tools most often skip. Ask them to create a test order mid-sequence and show you the remaining two messages cancelling. And ask which tier carries recovery, because on a campaign-priced platform the automation you actually want is frequently a step above the plan you were quoted.</p>
 <p>What the listing does name is worth knowing: COD verification, converting COD to prepaid, order updates and an AI voice agent that calls shoppers about carts and COD orders. If calls are part of how you want to recover carts, that is a real difference from WhatsApp-only tools.</p>
 <p><strong>Watch-out:</strong> if recovery is the reason you are buying, you are buying the secondary feature of a broadcast product and paying an unpublished price for it. Full comparison: <a href="/blog/bitespeed-alternative-shopify-india">BiteSpeed alternatives for Shopify India</a>.</p>
@@ -3176,7 +3181,7 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
 <li><strong>Annual billing helps Wati.</strong> At ₹2,199 a month, the 500-order bill falls to about ₹13,525.</li>
 </ul>
 
-<p><strong>Want to test the cheaper message rate?</strong> <a href="https://dash.topedgeai.com/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends, or install it <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">from the Shopify App Store</a>.</p>
+<p><strong>Want to test the cheaper message rate?</strong> <a href="/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends, or install it <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">from the Shopify App Store</a>.</p>
 
 <h2>Do Shopify order updates use up Wati’s automation triggers?</h2>
 <p>Wati’s pricing page does not say. On our 1,500-order example, the answer is worth ₹3,000 a month. Its FAQ counts a trigger each time a chatbot, keyword or “any other rule” runs for a customer. Past your allowance “you will have to respond to your customers manually”, unless you buy a pack.</p>
@@ -4374,6 +4379,148 @@ ${faqHtml(GOKWIK_PRICING_FAQS, 'Frequently asked questions about GoKwik pricing'
 ${faqHtml(GALLABOX_PRICING_FAQS, 'Frequently asked questions about Gallabox pricing')}
 
 <p class="mkt-blog-footnote">Sources, read 3 December 2026: <a href="https://gallabox.com/pricing" target="_blank" rel="noopener noreferrer">Gallabox pricing page</a> (quarterly and yearly views and FAQ), <a href="https://docs.gallabox.com/pricing-and-billing/whatsapp-pricing/rate-card" target="_blank" rel="noopener noreferrer">Gallabox WhatsApp rate card</a> (INR tab), <a href="https://gallabox.com/whatsapp-integrations/shopify" target="_blank" rel="noopener noreferrer">Gallabox Shopify integration page</a>, <a href="https://apps.shopify.com/gallabox" target="_blank" rel="noopener noreferrer">Gallabox on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. TopEdge AI prices from our <a href="/pricing">pricing page</a>.</p>
+`,
+  },
+  {
+    id: 72,
+    title: 'Bitespeed Pricing India 2027: Cost and Lock-in',
+    description:
+      'Bitespeed pricing in India: the $250 to $500 a month others report, the 1-year lock-in in its terms, and six questions to ask before you pay.',
+    summary: [
+      'Bitespeed publishes three plans but no prices. You get a number after a sales demo.',
+      'Other vendors report $250 to $500 a month, about ₹23,182 to ₹46,365 before message charges.',
+      'Its public terms set a 1-year lock-in, then 90 days’ notice to leave.',
+      'Ask for the plan fee, the message rates and the exit terms in one email before you approve a charge.',
+    ],
+    slug: 'bitespeed-pricing-india',
+    date: '2026-12-08',
+    readTime: '6 min',
+    category: 'Comparisons',
+    author: 'Moksh Patel',
+    image: '/blog/bitespeed-pricing-india.jpg',
+    imageWebp: '/blog/bitespeed-pricing-india.webp',
+    imageAlt:
+      'Cover reading Bitespeed Pricing in India, beside three plan cards, WhatsApp Stack, Omnichannel Starter and Omnichannel Full Stack, each marked no public price',
+    keywords: [
+      'bitespeed pricing',
+      'bitespeed pricing india',
+      'bitespeed pricing per month',
+      'bitespeed cost',
+      'bitespeed plans',
+      'bitespeed lock-in',
+    ],
+    faqHeading: 'Frequently asked questions about Bitespeed pricing',
+    faqs: BITESPEED_PRICING_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>Bitespeed does not publish its prices. Competing vendors report <strong>$250 to $500 a month</strong>, about <strong>₹23,182 to ₹46,365</strong>, with WhatsApp messages on top. Its public terms also set a <strong>1-year lock-in</strong>. Checked 8 December 2026.</p>
+</details>
+
+<p>TopEdge AI, our own app, competes with Bitespeed for Shopify stores, so every figure below links to its source. If you are still building a shortlist, start with the <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>.</p>
+
+<h2>How much does Bitespeed cost per month in India?</h2>
+<p>Plan for roughly ₹23,000 to ₹46,000 a month before message charges, and treat that range as an estimate. Every public figure comes from another company. Bitespeed’s own pages show none.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Source</th><th>What it says</th><th>Is it Bitespeed?</th></tr></thead>
+<tbody>
+<tr><td><strong><a href="https://www.bitespeed.co/pricing" target="_blank" rel="noopener noreferrer">Bitespeed pricing link</a></strong></td><td>Opens a demo request form</td><td>Yes</td></tr>
+<tr><td><strong><a href="https://apps.shopify.com/bitespeed-fb-messenger-chatbot" target="_blank" rel="noopener noreferrer">Shopify App Store</a></strong></td><td>Free to install, extra charges not listed</td><td>Yes</td></tr>
+<tr><td><strong><a href="https://www.heltar.com/blogs/bitespeed-pricing-explained-is-it-worth-it-2025-update" target="_blank" rel="noopener noreferrer">Heltar</a></strong>, September 2025</td><td>$250, $350 and $500 a month</td><td>No, a competitor</td></tr>
+<tr><td><strong><a href="https://chatmitra.com/chatmitra-vs-bitespeed/" target="_blank" rel="noopener noreferrer">ChatMitra</a></strong>, August 2026</td><td>$250 to $500 a month, AI add-ons $100 each</td><td>No, a competitor</td></tr>
+<tr><td><strong><a href="https://www.quickreply.ai/others/bitespeed-pricing" target="_blank" rel="noopener noreferrer">QuickReply</a></strong>, January 2026</td><td>$249.99 and $499.99 a month</td><td>No, a competitor</td></tr>
+<tr><td><strong><a href="https://www.trustradius.com/products/bitespeed/pricing" target="_blank" rel="noopener noreferrer">TrustRadius</a></strong>, undated</td><td>$249.99 and $499.99 a month</td><td>No, a directory</td></tr>
+</tbody>
+</table>
+</div>
+<p>On 8 December 2026, Google’s AI answer gave this range as ₹21,000 to ₹42,000. That conversion is out of date: at the current rate, $500 is ₹46,365.</p>
+<p class="mkt-blog-footnote">All pages checked 8 December 2026. Rupee figures use the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 7 December, ₹92.73 a dollar.</p>
+
+<h2>What is included in each Bitespeed plan?</h2>
+<p>Bitespeed names three plans on an older <a href="https://www.bitespeed.co/whatsapp/pricing-international" target="_blank" rel="noopener noreferrer">international pricing page</a> that is still live. Each card has a “Contact us” button where the price would be.</p>
+<picture><source type="image/webp" srcset="/blog/bitespeed-pricing-page-contact-us.webp"><img src="/blog/bitespeed-pricing-page-contact-us.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="Screenshot of Bitespeed’s international pricing page showing WhatsApp Stack, Omnichannel Starter and Omnichannel Full Stack cards, each with a Contact Us button and no price"></picture>
+<p class="mkt-blog-footnote">Bitespeed’s international pricing page, captured 8 December 2026.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Bitespeed plan</th><th>What the page lists</th><th>Price others report</th></tr></thead>
+<tbody>
+<tr><td><strong>WhatsApp Stack</strong></td><td>WhatsApp marketing, chatbots, support dashboard, onboarding, 1,000 free conversations a month</td><td>$250 (about ₹23,182)</td></tr>
+<tr><td><strong>Omnichannel Starter</strong></td><td>Adds email, SMS, web push and Instagram bots, with 25,000 free emails a month</td><td>$350 (about ₹32,455)</td></tr>
+<tr><td><strong>Omnichannel Full Stack</strong></td><td>Adds an account manager and 100,000 free emails a month</td><td>$500 (about ₹46,365)</td></tr>
+</tbody>
+</table>
+</div>
+<p>The page’s footer says 2025 and it does not mention AI voice calls, which Bitespeed now leads with. Confirm the current plan names on your call.</p>
+
+<h2>Does Bitespeed have a lock-in period?</h2>
+<p>Yes. Bitespeed’s <a href="https://www.bitespeed.co/terms-and-conditions" target="_blank" rel="noopener noreferrer">public terms</a> set a lock-in of 1 year from sign-up. After that the service renews automatically until one side gives 90 days’ written notice.</p>
+<p>At the reported $250 a month, a full year comes to $3,000, or about ₹2.78 lakh before messages. These are the clauses that affect your bill:</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Topic</th><th>What the public terms say</th></tr></thead>
+<tbody>
+<tr><td><strong>Plan fee</strong></td><td>Paid in advance, in monthly, quarterly, half-yearly or annual instalments</td></tr>
+<tr><td><strong>Message charges</strong></td><td>A separate usage fee, taken from a prepaid wallet or billed monthly</td></tr>
+<tr><td><strong>Wallet</strong></td><td>Minimum balance is agreed with you. Service can be suspended if it is not topped up within 1 day</td></tr>
+<tr><td><strong>Late payment</strong></td><td>2% interest a month</td></tr>
+<tr><td><strong>Invoice errors</strong></td><td>Final unless you report a problem within 1 day</td></tr>
+<tr><td><strong>Refunds</strong></td><td>Not liable to refund advance payments after termination</td></tr>
+<tr><td><strong>Price changes</strong></td><td>Using the service after the notice date counts as accepting the new price</td></tr>
+</tbody>
+</table>
+</div>
+<p>Two points work in your favour. The same terms let you ask for your account to be closed at any time, although they do not say that ends the lock-in. Your signed contract may also differ from the public version.</p>
+<div class="mkt-blog-callout">
+<p><strong>TopEdge AI insight:</strong> A price agreed on a call or a WhatsApp chat may not protect you. Bitespeed’s terms say they replace earlier proposals, “oral, written or electronic”. They also say a discount confirmed by email or in the dashboard is binding. So get yours by email.</p>
+</div>
+<p class="mkt-blog-footnote">Source: Bitespeed’s Terms and Conditions, checked 8 December 2026. This is a summary, not legal advice.</p>
+
+<h2>What would Bitespeed cost at 100, 500 and 1,500 orders?</h2>
+<p>A store with 500 orders a month could pay about ₹32,216 on Bitespeed’s lowest reported plan, including Meta’s message fees. This estimate assumes Bitespeed adds nothing to Meta’s rates, which it does not confirm.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Monthly cost, before GST</th><th>100 orders</th><th>500 orders</th><th>1,500 orders</th></tr></thead>
+<tbody>
+<tr><td>Meta’s message fees on either tool</td><td>₹1,761</td><td>₹9,034</td><td>₹27,331</td></tr>
+<tr><td>Bitespeed plan, at the reported $250</td><td>₹23,182</td><td>₹23,182</td><td>₹23,182</td></tr>
+<tr><td><strong>Bitespeed total (estimate)</strong></td><td><strong>₹24,943</strong></td><td><strong>₹32,216</strong></td><td><strong>₹50,513</strong></td></tr>
+<tr><td>TopEdge AI plan</td><td>₹1,694 (Launch)</td><td>₹3,389 (Growth)</td><td>₹5,508 (Scale)</td></tr>
+<tr class="mkt-blog-row-key"><td><strong>TopEdge AI total</strong></td><td><strong>₹3,455</strong></td><td><strong>₹12,423</strong></td><td><strong>₹32,839</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>The model uses 20 marketing messages, 3 order updates and 6 support replies per order, at <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India rates</a>, with the first 1,000 replies free. Change the mix in our <a href="/pricing/meta-rates">Meta rates calculator</a>.</p>
+<p>The two plans are not the same product. Bitespeed’s fee pays for hands-on onboarding, and its dearer plans add more channels. TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. On <a href="/pricing">the TopEdge AI pricing page</a>, plans are ₹1,999, ₹3,999 and ₹6,499 a month including GST. Through Shopify they are $19, $39 and $65.</p>
+
+<h3>How a message markup changes a Bitespeed quote</h3>
+<p>Every 10 paise added to a marketing message costs ₹1,000 a month at 500 orders, because the model sends 10,000 of them. Meta charges ₹0.8631, so compare the quoted rate with that number first.</p>
+
+<h2>Six questions to ask before you pay Bitespeed</h2>
+<p>Copy these into one email after the demo. The answers turn a sales quote into a number you can compare.</p>
+<ol>
+<li>What is the plan fee in rupees, and does it include GST?</li>
+<li>What do you charge per marketing message and per order update to an Indian number?</li>
+<li>Is each AI voice call billed separately, and at what rate?</li>
+<li>Does the 1-year lock-in apply to me, and can I leave after a 1-month trial?</li>
+<li>What is the minimum wallet balance, and is unused money refunded if I leave?</li>
+<li>What exactly will the charge I approve in Shopify cover?</li>
+</ol>
+
+<h2>When Bitespeed is worth the price, and when it is not</h2>
+<p>Bitespeed is the better choice when:</p>
+<ul>
+<li><strong>You want AI voice calls.</strong> Its listing leads with calls for abandoned carts and COD orders. TopEdge AI does not make calls.</li>
+<li><strong>You need SMS and web push.</strong> TopEdge AI sends neither.</li>
+<li><strong>You pass 1,500 orders a month.</strong> That is the limit of TopEdge AI’s largest plan.</li>
+<li><strong>Reviews matter to you.</strong> Bitespeed is rated 4.6 from 405 reviews on the Shopify App Store. TopEdge AI has none there yet.</li>
+</ul>
+<p>A fixed-price app fits better when you run WhatsApp first, ship mostly COD and want to see the bill before a call. With TopEdge AI, <a href="/features/cod-confirmation">COD confirmation</a> is on every plan and Meta’s rates carry 0% markup. See the <a href="/compare/bitespeed">TopEdge AI vs Bitespeed board</a>, or other <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternatives for Shopify</a>.</p>
+<p><strong>Want a price without a demo?</strong> <a href="/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends. You can also install it <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">from the Shopify App Store</a>.</p>
+
+${faqHtml(BITESPEED_PRICING_FAQS, 'Frequently asked questions about Bitespeed pricing')}
+
+<p>More price breakdowns: <a href="/blog/wati-pricing-india">Wati pricing</a>, <a href="/blog/interakt-pricing-india">Interakt pricing</a> and <a href="/blog/gokwik-pricing-india">GoKwik pricing</a>.</p>
 `,
   },
 ];

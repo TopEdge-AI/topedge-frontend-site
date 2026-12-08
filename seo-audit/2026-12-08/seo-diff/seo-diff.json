@@ -1,0 +1,47 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-08",
+ "results": [
+  {
+   "route": "/compare/bitespeed",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/bitespeed-pricing-india"
+   ],
+   "words": [
+    1917,
+    1920
+   ]
+  },
+  {
+   "route": "/blog/wati-pricing-india",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/bitespeed-pricing-india"
+   ],
+   "words": [
+    2608,
+    2608
+   ]
+  },
+  {
+   "route": "/blog/bitespeed-pricing-india",
+   "hard": [],
+   "soft": [
+    "live returned HTTP 404 (new page, or not deployed yet)"
+   ]
+  },
+  {
+   "route": "/blog/bitespeed-alternative-shopify-india",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/bitespeed-pricing-india",
+    "words: 2388 → 2265 (-123)"
+   ],
+   "words": [
+    2388,
+    2265
+   ]
+  }
+ ]
+}

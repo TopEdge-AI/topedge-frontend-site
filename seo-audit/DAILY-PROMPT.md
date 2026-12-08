@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 11, 7 December 2026)
+# Daily prompt and rule book (version 12, 7 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -43,7 +43,7 @@ Think before you decide. Check the evidence first so you never have to take a de
 2. `seo-audit/PAGE-ANALYSIS-PROMPT.md` on Fix days.
 3. `seo-audit/2026-12-07/01-google-and-saas-evidence.md` (why these rules exist) and `seo-audit/2026-11-20/01-google-ai-content-guidance.md`.
 4. The newest `seo-audit/<date>/` folder: yesterday's reviews and drafts.
-5. `git fetch`, `git status`, `git log -5`. Other sessions push to this branch. Uncommitted edits to DAILY-PROMPT.md, PLAN-AND-LOG.md, `seo-audit/2026-12-07/` and `.claude/skills/` are ours: commit them with today's work. Any other change you did not make: tell me and leave it alone.
+5. `git fetch`, `git status`, `git log -5`. Other sessions push to this branch. Uncommitted edits to DAILY-PROMPT.md, PLAN-AND-LOG.md, `seo-audit/2026-12-07/`, `seo-audit/medium/` and `.claude/skills/` are ours: commit them with today's work. Any other change you did not make: tell me and leave it alone.
 6. Memory is point-in-time: check it against the code and the plan.
 7. Before building anything new, search the repo and open the live URL. On 7 Dec four planned pages turned out to duplicate pages we already had.
 
@@ -149,6 +149,7 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 - Order of value: App Store reviews, real merchant outreach and partner apps, inclusion in lists that already rank, YouTube demos, citable tools, a few good listings.
 - **Directories:** only T1 rows in `outreach/directory-submissions.csv`. Google lists low-quality directory links as link spam, so never bulk-submit the 300-site sheet.
 - **Reddit, Shopify Community, Quora:** the owner posts from their own account, says they founded TopEdge AI, answers the question fully, and links only if it helps. No seeded threads, second accounts or bought mentions. Reddit is blocked to Claude's tools: the owner pastes a thread, Claude drafts the reply.
+- **Medium, every day (owner, 7 Dec 2026):** write one article from a section of an existing buyer post, with one link back to that post. Today's row is in `seo-audit/medium/QUEUE.md`; how to write it is Phase 3 of the blog SOP skill. Save it in `seo-audit/medium/`, and paste the full article in the end-of-day report. The owner posts it. It is outside the one-post-a-day cap, and Review days still get one unless the queue says Review.
 - **YouTube:** one short, real screen recording when 9.5 says so, with TopEdge AI in the title, spoken words and description, embedded on the matching page.
 - No bought links, PBNs or new link exchanges; no incentives for reviews; no disavow without a manual action.
 - At most 20 sends a week including follow-ups; one follow-up after 7 to 10 days. Re-read the target page that day; the first line must prove it. Respect the do-not-approach list (`2026-11-05/24-outreach-templates.md`). Never guess an email address.
@@ -197,7 +198,7 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 7. **Brief, before writing:** main query, buyer, what all rivals miss, the one thing only we can show, sections to add, sections to cut, next step for the reader. Nothing only we can show: do not publish, tell me, take the next row.
 8. **Write or fix** with the blog SOP and claude-seo skills (section 2) to the section 7 standard.
 9. **Ten gates** (section 4): Pass or Fail with proof in `seo-audit/<date>/review/<page>.md`, with title, description, H1, alt, FAQ questions, each competitor fact with source and date, and each untraced number with its sum. One Fail stops the publish.
-10. **Off-page:** if 9.5 has an action today, draft it ready to copy. Never send it.
+10. **Medium article:** write today's row from `seo-audit/medium/QUEUE.md` (section 8). Then **off-page:** if 9.5 has an action today, draft it ready to copy. Never send it.
 11. **Build and check** (section 10), desktop and phone. Commit only our files. Push once.
 12. **Prove it live:** every changed URL, schema, IndexNow, drift compare, on-page tool again. Fix any failure before reporting.
 13. **Log it:** PLAN-AND-LOG section 5 row, section 6 owner items, and correct the plan if today's data proves it wrong. Update memory only with new facts.
@@ -211,3 +212,4 @@ Simple English, one screen at most, in this order:
 4. My 3 jobs today, most valuable first, with exact links and text ready to paste. Never the whole backlog.
 5. Decisions needed from me.
 6. Tomorrow's day and page.
+7. Today's Medium article, in full and ready to paste (this part is not counted in the one-screen limit).

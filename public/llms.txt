@@ -136,6 +136,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Playbooks
 
+- [Bitespeed Pricing India 2027: Cost and Lock-in](https://topedgeai.com/blog/bitespeed-pricing-india): Bitespeed pricing in India: the $250 to $500 a month others report, the 1-year lock-in in its terms, and six questions to ask before you pay.
 - [Gallabox Pricing in India (2027): Plans, Rates](https://topedgeai.com/blog/gallabox-pricing-india): Gallabox pricing read 3 Dec 2026: quarterly and yearly plans, a 15% message markup, and the real bill at 100 to 1,500 Shopify orders.
 - [Facebook Ads Cost in India by Category (2027): CPM and ROAS](https://topedgeai.com/blog/facebook-ads-cost-india-by-category): Facebook ads cost in India by category, read 2 Dec 2026: published CPM, CPC, ROAS and CAC ranges for fashion, beauty, food and more, plus COD-adjusted CAC.
 - [GoKwik Pricing (2027): Checkout, Engage, Plans](https://topedgeai.com/blog/gokwik-pricing-india): GoKwik pricing, read 2 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.
@@ -184,7 +185,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Canonical URL directory
 
-All 175 indexable URLs on this domain, no trailing slash except the root.
+All 176 indexable URLs on this domain, no trailing slash except the root.
 
 - https://topedgeai.com/
 - https://topedgeai.com/pricing
@@ -303,6 +304,7 @@ All 175 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/blog/aisensy-pricing-india
 - https://topedgeai.com/blog/gokwik-pricing-india
 - https://topedgeai.com/blog/gallabox-pricing-india
+- https://topedgeai.com/blog/bitespeed-pricing-india
 - https://topedgeai.com/blog/facebook-ads-cost-india-by-category
 - https://topedgeai.com/blog/bitespeed-alternative-shopify-india
 - https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix

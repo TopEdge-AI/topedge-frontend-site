@@ -526,8 +526,8 @@ export const SOURCES = {
     label: 'BiteSpeed’s pricing page',
     publisher: 'BiteSpeed',
     claim:
-      'BiteSpeed publishes no prices. Requesting https://www.bitespeed.co/pricing returns a single redirect to https://www.bitespeed.co/request-demo, so there is no plan, tier or per-message rate a buyer can read before speaking to sales. Re-read 17 November 2026: still redirects (“Talk to us. Our sales team will get in touch with you.”). Home page: “Trusted by 5000+ brands”, WhatsApp, Voice, Email and SMS, AI voice agents. Shopify app (apps.shopify.com/bitespeed-fb-messenger-chatbot): “Free to install. Additional charges may apply”, rated 4.6 from 406 reviews, charges billed in USD/INR every 30 days. Re-read 25 November 2026 with curl and a browser user agent: HTTP 301 to https://www.bitespeed.co/request-demo (page title “Request Demo”). Shopify listing “B: WhatsApp, Voice, SMS & Chat”, launched 7 October 2019, based in India: 4.6 from 408 reviews (374 five-star, 23 one-star), no Built for Shopify badge, “Free to install. Additional charges may apply.” with no plan prices and no trial length; names COD verification, converting COD to prepaid, order updates, shipping alerts and an AI voice agent. Re-read 28 November 2026: still a 301 redirect to /request-demo, titled “Request Demo”, saying “Talk to us. Our sales team will get in touch with you.” No plan, price or per-message rate.',
-    verified: '2026-11-28',
+      'BiteSpeed publishes no prices. Requesting https://www.bitespeed.co/pricing returns a single redirect to https://www.bitespeed.co/request-demo, so there is no plan, tier or per-message rate a buyer can read before speaking to sales. Re-read 17 November 2026: still redirects (“Talk to us. Our sales team will get in touch with you.”). Home page: “Trusted by 5000+ brands”, WhatsApp, Voice, Email and SMS, AI voice agents. Shopify app (apps.shopify.com/bitespeed-fb-messenger-chatbot): “Free to install. Additional charges may apply”, rated 4.6 from 406 reviews, charges billed in USD/INR every 30 days. Re-read 25 November 2026 with curl and a browser user agent: HTTP 301 to https://www.bitespeed.co/request-demo (page title “Request Demo”). Shopify listing “B: WhatsApp, Voice, SMS & Chat”, launched 7 October 2019, based in India: 4.6 from 408 reviews (374 five-star, 23 one-star), no Built for Shopify badge, “Free to install. Additional charges may apply.” with no plan prices and no trial length; names COD verification, converting COD to prepaid, order updates, shipping alerts and an AI voice agent. Re-read 28 November 2026: still a 301 redirect to /request-demo, titled “Request Demo”, saying “Talk to us. Our sales team will get in touch with you.” No plan, price or per-message rate. Re-read 8 December 2026 in a browser: bitespeed.co/pricing and /whatsapp/pricing both still redirect to /request-demo; no price.',
+    verified: '2026-12-08',
   },
   dondyListing: {
     id: 'dondyListing',
@@ -553,8 +553,8 @@ export const SOURCES = {
     label: 'QuickReply’s page on Bitespeed pricing',
     publisher: 'QuickReply (a competing WhatsApp vendor)',
     claim:
-      'Third-party, not a Bitespeed source: cited only to show what competing vendors claim about Bitespeed, never as Bitespeed’s price. Read 28 November 2026: says Bitespeed’s pricing is in USD with a Free plan at $0, a Business plan at $249.99 a month and an Enterprise plan at $499.99 a month, each paid plan with a 14-day free trial. The page carries no date.',
-    verified: '2026-11-28',
+      'Third-party, not a Bitespeed source: cited only to show what competing vendors claim about Bitespeed, never as Bitespeed’s price. Read 28 November 2026: says Bitespeed’s pricing is in USD with a Free plan at $0, a Business plan at $249.99 a month and an Enterprise plan at $499.99 a month, each paid plan with a 14-day free trial. The page carries no date. Re-read 8 December 2026: same figures ($0, $249.99, $499.99, 14-day trial); the page now shows 7 January 2026.',
+    verified: '2026-12-08',
   },
   chatmitraBitespeed: {
     id: 'chatmitraBitespeed',
@@ -562,8 +562,8 @@ export const SOURCES = {
     label: 'ChatMitra’s ChatMitra vs Bitespeed page',
     publisher: 'ChatMitra (a competing WhatsApp vendor)',
     claim:
-      'Third-party, not a Bitespeed source: cited only to show what competing vendors claim about Bitespeed. Read 28 November 2026, page marked “Last verified: August 2026”: Bitespeed’s WhatsApp Stack starts around $250 a month (roughly ₹21,480), $250 to $500 a month (Full Stack) plus add-ons and per-message charges, AI chatbot and AI marketing about $100 a month extra each.',
-    verified: '2026-11-28',
+      'Third-party, not a Bitespeed source: cited only to show what competing vendors claim about Bitespeed. Read 28 November 2026, page marked “Last verified: August 2026”: Bitespeed’s WhatsApp Stack starts around $250 a month (roughly ₹21,480), $250 to $500 a month (Full Stack) plus add-ons and per-message charges, AI chatbot and AI marketing about $100 a month extra each. Re-read 8 December 2026: unchanged.',
+    verified: '2026-12-08',
   },
   bitespeedListing: {
     id: 'bitespeedListing',
@@ -571,8 +571,8 @@ export const SOURCES = {
     label: 'BiteSpeed on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 25 November 2026: “B: WhatsApp, Voice, SMS & Chat” by BiteSpeed, based in India, launched 7 October 2019, rated 4.6 from 408 reviews, no Built for Shopify badge. Pricing reads “Free to install. Additional charges may apply.” with one plan block and no prices or trial length. Features named: abandoned cart recovery, COD verification, converting COD to prepaid, order updates and shipping alerts, WhatsApp broadcasts, AI chatbots, an AI voice agent, SMS and email reminders. Re-read 28 November 2026: unchanged, 4.6 from 408 reviews, “Free to install. Additional charges may apply.”, no Built for Shopify badge; the description says AI voice agents call shoppers to recover abandoned carts and confirm COD orders, and names converting cash on delivery to prepaid. Re-read 2 December 2026: “B: WhatsApp, Voice, SMS & Chat”, rated 4.6 from 409 reviews. Re-read 5 December 2026: “B: WhatsApp, Voice, SMS & Chat” rated 4.6 from 406 reviews (372 five-star).',
-    verified: '2026-12-05',
+      'Read 25 November 2026: “B: WhatsApp, Voice, SMS & Chat” by BiteSpeed, based in India, launched 7 October 2019, rated 4.6 from 408 reviews, no Built for Shopify badge. Pricing reads “Free to install. Additional charges may apply.” with one plan block and no prices or trial length. Features named: abandoned cart recovery, COD verification, converting COD to prepaid, order updates and shipping alerts, WhatsApp broadcasts, AI chatbots, an AI voice agent, SMS and email reminders. Re-read 28 November 2026: unchanged, 4.6 from 408 reviews, “Free to install. Additional charges may apply.”, no Built for Shopify badge; the description says AI voice agents call shoppers to recover abandoned carts and confirm COD orders, and names converting cash on delivery to prepaid. Re-read 2 December 2026: “B: WhatsApp, Voice, SMS & Chat”, rated 4.6 from 409 reviews. Re-read 5 December 2026: “B: WhatsApp, Voice, SMS & Chat” rated 4.6 from 406 reviews (372 five-star). Re-read 8 December 2026: 4.6 from 405 reviews (371 five-star, 24 one-star), “Free to install. Additional charges may apply.”, one plan block, no trial length; “billed in USD/INR” and “billed in USD” both appear.',
+    verified: '2026-12-08',
   },
   shopifyCustomerNotifications: {
     id: 'shopifyCustomerNotifications',
@@ -607,8 +607,8 @@ export const SOURCES = {
     label: 'the European Central Bank’s euro reference exchange rates',
     publisher: 'European Central Bank',
     claim:
-      'Reference rates for 6 November 2026, quoted against the euro: US dollar 1.1165, Indian rupee 104.8645, which implies ₹93.92 per US dollar. The ECB states the rates are published for information purposes only and not for transactions. Read again 16 November 2026: the 13 November 2026 reference rates were USD 1.1052 and INR 104.1575, about ₹94.24 per US dollar; the site keeps the 6 November rate for consistency until the next sitewide pricing pass. Read 30 November 2026: the 27 November 2026 reference rates were USD 1.0957 and INR 101.9040, about ₹93.00 per US dollar; the site still converts at the 6 November rate for consistency.',
-    verified: '2026-11-30',
+      'Reference rates for 6 November 2026, quoted against the euro: US dollar 1.1165, Indian rupee 104.8645, which implies ₹93.92 per US dollar. The ECB states the rates are published for information purposes only and not for transactions. Read again 16 November 2026: the 13 November 2026 reference rates were USD 1.1052 and INR 104.1575, about ₹94.24 per US dollar; the site keeps the 6 November rate for consistency until the next sitewide pricing pass. Read 30 November 2026: the 27 November 2026 reference rates were USD 1.0957 and INR 101.9040, about ₹93.00 per US dollar; the site still converts at the 6 November rate for consistency. Read 8 December 2026: the 7 December 2026 reference rates were USD 1.0865 and INR 100.7510, ₹92.73 per US dollar; used only on /blog/bitespeed-pricing-india, where $250 is ₹23,182, $350 is ₹32,455, $500 is ₹46,365 and $3,000 is ₹2,78,189.',
+    verified: '2026-12-08',
   },
   getgabsPricing: {
     id: 'getgabsPricing',
@@ -1686,6 +1686,41 @@ export const SOURCES = {
     claim:
       'Read 22 November 2026 (link supplied by the owner). Click400 Technologies: Select tier, Jodhpur, India; English, Spanish, Hindi; estimated team 1–10; estimated active projects 25+; partner since 2021; top markets India, Spain, United States; top industries Furniture, Apparel & Accessories, Health & Beauty; top services storefront and theme customization, new store setup, platform migration, retail and POS, products and metafield management, blog and content management; featured clients verified by Shopify: Lila Dry Fruits, z1kneebrace, Homes of Rajasthan, The Manukonda, Ai+ Store, Wooden Bazar.',
     verified: '2026-11-22',
+  },
+  bitespeedTerms: {
+    id: 'bitespeedTerms',
+    url: 'https://www.bitespeed.co/terms-and-conditions',
+    label: 'Bitespeed’s Terms and Conditions',
+    publisher: 'BiteSpeed (Actartly Technology Private Limited)',
+    claim:
+      'Read 8 December 2026 in a browser; no effective date shown. Fee by monthly, quarterly, half-yearly or annual instalments, payable in advance. Usage Fee separate, by number of conversations, prepaid from a Wallet or postpaid. Wallet: minimum balance “as discussed and agreed”; suspension and a 2% per month penalty if not recharged within 1 day; no refund of amounts deducted for the Fee. Invoice final unless disputed within 1 day; delayed payment 2% per month. “The lock-in for the Services shall be for a period of 1 year from the date of signing-up”, then automatic renewal until written notice 90 days in advance. The next clause says the User Account can be terminated at any time by the customer requesting it. On termination “Company shall not be liable to refund any advance amount”. Continued use after a pricing notice is acceptance. A discount confirmed by email or through the dashboard is binding. The terms supersede “all prior or contemporaneous communications and proposals (whether oral, written or electronic)”.',
+    verified: '2026-12-08',
+  },
+  bitespeedInternationalPricing: {
+    id: 'bitespeedInternationalPricing',
+    url: 'https://www.bitespeed.co/whatsapp/pricing-international',
+    label: 'Bitespeed’s international pricing page',
+    publisher: 'BiteSpeed',
+    claim:
+      'Read 8 December 2026: three cards, WhatsApp Stack, Omnichannel Starter and Omnichannel Full Stack, each with “Contact us” and no price. WhatsApp Stack: WhatsApp marketing use cases, chatbots, omnichannel support dashboard, white glove onboarding, Instagram comment automation, 1K free conversations a month. Starter adds email, SMS, WhatsApp and web push marketing, Instagram bots, 25k free emails a month. Full Stack adds a dedicated account manager and onboarding manager and 100k free emails a month. Footer © 2025. No mention of voice.',
+    verified: '2026-12-08',
+  },
+  heltarBitespeed: {
+    id: 'heltarBitespeed',
+    url: 'https://www.heltar.com/blogs/bitespeed-pricing-explained-is-it-worth-it-2025-update',
+    label: 'Heltar’s Bitespeed pricing article',
+    publisher: 'Heltar (a competing WhatsApp vendor)',
+    claim:
+      'Third-party, not a Bitespeed source. Read 8 December 2026, dated 8 September 2025, updated 12 September 2025: says Bitespeed lists WhatsApp Stack $250, Omnichannel Starter $350 and Omnichannel Full Stack $500 a month, AI Chatbot and AI Marketing add-ons $100 a month each.',
+    verified: '2026-12-08',
+  },
+  trustradiusBitespeed: {
+    id: 'trustradiusBitespeed',
+    url: 'https://www.trustradius.com/products/bitespeed/pricing',
+    label: 'TrustRadius on Bitespeed pricing',
+    publisher: 'TrustRadius',
+    claim: 'Third-party directory. Read 8 December 2026: two plans, Business $249.99 and Enterprise $499.99 a month, no date.',
+    verified: '2026-12-08',
   },
 } as const satisfies Record<string, Source>;
 
