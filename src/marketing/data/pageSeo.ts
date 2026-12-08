@@ -108,6 +108,13 @@ export const PAGE_SEO = {
       'TopEdge AI integrations, Meta Cloud API Shopify, ecommerce automation integrations, WhatsApp Business API Shopify',
     path: '/integrations',
   },
+  watch: {
+    title: 'TopEdge AI Demo Video: Shopify Cart to Repeat Order',
+    description:
+      'Watch the 99-second TopEdge AI demo: a Shopify shopper leaves her cart, comes back on WhatsApp, pays before dispatch and orders again.',
+    keywords: 'TopEdge AI demo, TopEdge AI video, Shopify WhatsApp automation demo',
+    path: '/watch/topedge-ai-demo',
+  },
   customers: {
     title: 'TopEdge AI Reviews & Shopify WhatsApp Case Studies',
     description:

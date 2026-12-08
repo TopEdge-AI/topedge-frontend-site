@@ -4397,10 +4397,10 @@ ${faqHtml(GALLABOX_PRICING_FAQS, 'Frequently asked questions about Gallabox pric
     readTime: '6 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
-    image: '/blog/bitespeed-pricing-india.jpg',
-    imageWebp: '/blog/bitespeed-pricing-india.webp',
+    image: '/blog/bitespeed-pricing-india-v2.jpg',
+    imageWebp: '/blog/bitespeed-pricing-india-v2.webp',
     imageAlt:
-      'Cover reading Bitespeed Pricing in India, beside three plan cards, WhatsApp Stack, Omnichannel Starter and Omnichannel Full Stack, each marked no public price',
+      'Bitespeed pricing in India: reported $250 to $500 a month and a 1-year lock-in, beside a woman in a navy blazer',
     keywords: [
       'bitespeed pricing',
       'bitespeed pricing india',

@@ -194,12 +194,12 @@ export default function CompareMultiWayPage<K extends string>({
                     Feature
                   </th>
                   <th scope="col" className="mkt-cmp__triple-col is-te">
-                    <img src={TE_LOGO} alt="" width={18} height={18} aria-hidden />
+                    <img src={TE_LOGO} alt="TopEdge AI logo" width={18} height={18} />
                     TopEdge AI
                   </th>
                   {peers.map((peer) => (
                     <th scope="col" className="mkt-cmp__triple-col" key={peer.key}>
-                      <img src={peer.logo} alt="" width={18} height={18} aria-hidden />
+                      <img src={peer.logo} alt={`${peer.name} logo`} width={18} height={18} />
                       {peer.name}
                     </th>
                   ))}

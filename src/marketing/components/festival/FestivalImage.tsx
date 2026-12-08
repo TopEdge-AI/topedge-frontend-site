@@ -29,11 +29,10 @@ export default function FestivalImage({
   }
 
   return (
-    <span className={`mkt-fest-photo ${className}`.trim()} aria-hidden>
+    <span className={`mkt-fest-photo ${className}`.trim()}>
       <img
         src={src}
-        alt=""
-        aria-hidden
+        alt={`${catalogName} artwork for a WhatsApp festival template`}
         width={320}
         height={180}
         loading="lazy"
@@ -67,11 +66,10 @@ export function FestivalThumb({
   }
 
   return (
-    <span className={`mkt-fest-thumb ${className}`.trim()} aria-hidden>
+    <span className={`mkt-fest-thumb ${className}`.trim()}>
       <img
         src={src}
-        alt=""
-        aria-hidden
+        alt={`${catalogName} artwork for a WhatsApp festival template`}
         width={320}
         height={180}
         loading="lazy"

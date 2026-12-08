@@ -85,12 +85,11 @@ export default function SummarizeWithAI({ url, title }: { url: string; title: st
             >
               <img
                 src={a.src}
-                alt=""
+                alt={`${a.name} logo`}
                 width={22}
                 height={22}
                 loading="lazy"
                 decoding="async"
-                aria-hidden
               />
             </a>
           </li>

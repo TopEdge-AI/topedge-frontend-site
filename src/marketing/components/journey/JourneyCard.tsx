@@ -15,7 +15,7 @@ export default function JourneyCard({
   return (
     <Link to={href} className={`mkt-jx-card${large ? ' is-lg' : ''}`}>
       <span className="mkt-jx-card__media">
-        <img src={j.art} alt="" aria-hidden width={640} height={400} loading="lazy" decoding="async" />
+        <img src={j.art} alt={`${j.cardTitle}: WhatsApp journey example for a Shopify store`} width={640} height={400} loading="lazy" decoding="async" />
       </span>
       <span className={`mkt-jf__cat mkt-jf__cat--${j.cardCategory.toLowerCase()} mkt-jx-card__badge`}>
         {j.cardCategory} · {TEMPLATE_RATE[j.cardCategory]} per message

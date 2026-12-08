@@ -323,11 +323,11 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
                     Capability
                   </th>
                   <th scope="col" className="mkt-cmp__board-col is-te">
-                    <img src="/logo.png" alt="" width={18} height={18} aria-hidden />
+                    <img src="/logo.png" alt="TopEdge AI logo" width={18} height={18} />
                     TopEdge AI
                   </th>
                   <th scope="col" className="mkt-cmp__board-col">
-                    <img src={data.logo} alt="" width={18} height={18} aria-hidden />
+                    <img src={data.logo} alt={`${data.name} logo`} width={18} height={18} />
                     {data.name}
                   </th>
                 </tr>

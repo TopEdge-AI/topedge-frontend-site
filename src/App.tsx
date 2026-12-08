@@ -32,6 +32,7 @@ const FeaturesPage = React.lazy(() => import('./marketing/pages/FeaturesPage'));
 const FeatureDetailPage = React.lazy(() => import('./marketing/pages/FeatureDetailPage'));
 const CodConfirmationPage = React.lazy(() => import('./marketing/pages/CodConfirmationPage'));
 const IntegrationsPage = React.lazy(() => import('./marketing/pages/IntegrationsPage'));
+const WatchPage = React.lazy(() => import('./marketing/pages/WatchPage'));
 const CustomersPage = React.lazy(() => import('./marketing/pages/CustomersPage'));
 const SignupRedirect = React.lazy(() => import('./marketing/pages/SignupRedirect'));
 const LoginRedirect = React.lazy(() => import('./marketing/pages/LoginRedirect'));
@@ -256,6 +257,7 @@ const AnimatedRoutes = () => {
           <Route path="/features/cod-confirmation" element={<CodConfirmationPage />} />
           <Route path="/features/:slug" element={<FeatureDetailPage />} />
           <Route path="/integrations" element={<IntegrationsPage />} />
+          <Route path="/watch/topedge-ai-demo" element={<WatchPage />} />
           <Route path="/customers" element={<CustomersPage />} />
           <Route path="/compare" element={<CompareIndexPage />} />
           <Route path="/compare/topedge-vs-wati-vs-aisensy" element={<CompareThreeWayPage />} />

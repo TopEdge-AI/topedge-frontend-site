@@ -229,6 +229,7 @@ const CORE = [
   ['RTO reduction for Shopify', '/rto-reduction-shopify'],
   ['Integrations', '/integrations'],
   ['Customers', '/customers'],
+  ['Demo video', '/watch/topedge-ai-demo'],
   ['About', '/about'],
   ['Contact', '/contact'],
   ['Partner program', '/partners'],

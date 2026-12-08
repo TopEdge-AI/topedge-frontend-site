@@ -107,6 +107,15 @@
       "uploadDate": "2026-12-07",
       "name": "WhatsApp intent detection before the AI spends tokens",
       "description": "A silent film of TopEdge AI intent detection: six ways of asking for an order read as one intent, and answered on WhatsApp in Hindi and English."
+    },
+    "launch": {
+      "page": "/watch/topedge-ai-demo",
+      "src": "/marketing/demos/topedge-launch-v6.mp4",
+      "poster": "/marketing/demos/topedge-launch-poster-v6.webp",
+      "duration": "PT1M39S",
+      "uploadDate": "2026-12-07",
+      "name": "TopEdge AI demo: from a lost Shopify cart to a repeat order",
+      "description": "A 99-second film of TopEdge AI: one Shopify shopper leaves her cart, comes back on WhatsApp, pays before dispatch and buys again, and the store sees the profit it keeps."
     }
   }
 }

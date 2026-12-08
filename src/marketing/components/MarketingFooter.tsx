@@ -37,6 +37,7 @@ const columns: { title: string; links: FootLink[] }[] = [
       // gets it crawled.
       { label: 'Services', href: '/services' },
       { label: 'Customers', href: '/customers' },
+      { label: 'Demo video', href: '/watch/topedge-ai-demo' },
       { label: 'Compare', href: '/compare' },
       // Docs moved back onto this domain on 31 Oct 2026 (topedgeai.com/docs, a
       // subfolder, so they inherit the site's authority). Slashless like every
@@ -187,8 +188,7 @@ export default function MarketingFooter() {
             <Link to="/" className="mkt-foot__logo" aria-label={`${COMPANY_BRAND_NAME} home`}>
               <img
                 src="/logo.png"
-                alt=""
-                aria-hidden
+                alt={`${COMPANY_BRAND_NAME} logo`}
                 width={28}
                 height={28}
                 className="mkt-foot__logo-mark"

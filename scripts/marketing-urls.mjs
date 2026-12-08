@@ -241,6 +241,7 @@ export function getMarketingPrerenderPaths() {
     '/services',
     '/integrations',
     '/customers',
+    '/watch/topedge-ai-demo',
     '/compare',
     ...COMPARE_MULTIWAY_SLUGS.map((s) => `/compare/${s}`),
     '/about',

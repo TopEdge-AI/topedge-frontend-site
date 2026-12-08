@@ -66,6 +66,7 @@ function lastmodFor(p) {
   if (p === '/') return dates.home || dates.featurePages;
   if (p === '/pricing') return dates.pricing;
   if (p === '/privacy' || p === '/terms') return dates.legal || dates.featurePages;
+  if (p.startsWith('/watch/')) return '2026-12-08';
   if (p === '/customers') return dates.customers || dates.featurePages;
   if (p === '/contact') return dates.contact || dates.featurePages;
   if (p === '/about') return dates.about || dates.featurePages;

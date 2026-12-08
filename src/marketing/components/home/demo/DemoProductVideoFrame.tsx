@@ -247,13 +247,12 @@ export default function DemoProductVideoFrame({
             <img
               className="demo-video-glow__poster"
               src={poster}
-              alt=""
+              alt={`${title}: first frame of the demo`}
               width={1280}
               height={720}
               decoding="async"
               loading={priority ? 'eager' : 'lazy'}
               fetchPriority={priority ? 'high' : 'low'}
-              aria-hidden
             />
           </picture>
         ) : null}

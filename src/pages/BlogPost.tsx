@@ -82,7 +82,7 @@ export default function BlogPost() {
   const related = relatedBlogPosts(post, allBlogPosts);
   const imageAbs = post.image.startsWith('http') ? post.image : `${SITE_URL}${post.image}`;
   const datePublished = articleDatePublishedIso(post.date);
-  const dateModified = articleDateModifiedIso({ updated: post.updated });
+  const dateModified = articleDateModifiedIso({ updated: post.updated ?? post.date });
   // Posts tagged with the generic brand name are bylined to the founder; a
   // post can carry another team member's name via `author`.
   const authorName = post.author in TEAM ? post.author : DEFAULT_AUTHOR;

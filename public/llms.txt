@@ -185,7 +185,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Canonical URL directory
 
-All 176 indexable URLs on this domain, no trailing slash except the root.
+All 177 indexable URLs on this domain, no trailing slash except the root.
 
 - https://topedgeai.com/
 - https://topedgeai.com/pricing
@@ -194,6 +194,7 @@ All 176 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/services
 - https://topedgeai.com/integrations
 - https://topedgeai.com/customers
+- https://topedgeai.com/watch/topedge-ai-demo
 - https://topedgeai.com/compare
 - https://topedgeai.com/compare/topedge-vs-wati-vs-aisensy
 - https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy

@@ -117,13 +117,12 @@ export default function PhoneMock({
                     {message.headerArt}
                   </figure>
                 ) : (
-                  <figure className="mkt-ph__media" aria-hidden>
+                  <figure className="mkt-ph__media">
                     <img
                       className="mkt-ph__media-art"
                       src="/marketing/journeys/product-linen-shirt.webp"
-                      alt=""
-                      aria-hidden
-                      width={320}
+                      alt="Linen shirt product photo in a WhatsApp message from a Shopify store"
+                                            width={320}
                       height={240}
                       loading="lazy"
                       decoding="async"

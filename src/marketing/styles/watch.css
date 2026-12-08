@@ -1,0 +1,58 @@
+/* /watch/*: one film, as large as the column allows, then what it shows. */
+.mkt-watch__hero {
+  padding: clamp(5.25rem, 9vw, 6.75rem) clamp(1rem, 3vw, 2rem) 2rem;
+  text-align: center;
+}
+.mkt-watch__title {
+  max-width: 46rem;
+  margin: 0.9rem auto 1.5rem;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.mkt-watch__player {
+  display: block;
+  width: 100%;
+  max-width: 62rem;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  border-radius: 14px;
+  background: #0d0a16;
+}
+.mkt-watch__meta {
+  margin: 0.85rem 0 0;
+  font-size: 0.9rem;
+  color: #55506a;
+}
+.mkt-watch__scenes {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 3vw, 2rem);
+  list-style: none;
+}
+.mkt-watch__scenes > li + li {
+  margin-top: 2rem;
+}
+.mkt-watch__scenes h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.15rem;
+}
+.mkt-watch__scenes p {
+  margin: 0;
+  line-height: 1.65;
+}
+.mkt-watch__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  padding-top: 0.5rem;
+}
+.mkt-watch__links a,
+.mkt-watch .fx-head__sub a {
+  display: inline-block;
+  color: #6d28d9;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

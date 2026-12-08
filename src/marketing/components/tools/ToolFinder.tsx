@@ -39,7 +39,7 @@ function VendorLogo({ id, size = 40 }: { id: keyof typeof VENDORS; size?: number
   const v = VENDORS[id];
   return (
     <span className="mkt-finder__logo" style={{ width: size, height: size }}>
-      <img src={v.logo} alt="" aria-hidden width={size} height={size} loading="lazy" />
+      <img src={v.logo} alt={`${v.name} logo`} width={size} height={size} loading="lazy" />
     </span>
   );
 }

@@ -47,13 +47,12 @@ export default function WhatsAppPreview({ data }: { data: WhatsAppPreviewData })
       <div className="mkt-wa__screen">
         <div className="mkt-wa__bubble">
           {data.header && (
-            <figure className="mkt-wa__media" aria-hidden>
+            <figure className="mkt-wa__media">
               <img
                 className="mkt-wa__media-art"
                 src="/marketing/journeys/product-linen-shirt.webp"
-                alt=""
-                aria-hidden
-                width={320}
+                alt="Linen shirt product photo in a WhatsApp message from a Shopify store"
+                                      width={320}
                 height={240}
                 loading="lazy"
                 decoding="async"
