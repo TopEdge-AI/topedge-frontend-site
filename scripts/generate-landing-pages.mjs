@@ -1788,7 +1788,7 @@ const PAGES = [
     index: false,
     own: suiteMap,
     title: 'TopEdge AI: the all-in-one suite for Shopify stores',
-    ogTitle: 'Built to boost conversion for Indian D2C brands | TopEdge AI',
+    ogTitle: 'We boost conversion for Indian D2C brands | TopEdge AI',
     og: {
       src: '/og/suite.jpg',
       w: 1200,
