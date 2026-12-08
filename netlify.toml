@@ -61,6 +61,14 @@
     Content-Security-Policy = "frame-ancestors 'self' https://*.topedgeai.com"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 
+# Ad landing pages. Every ad click carries its own fbclid/gclid, and the edge kept a separate
+# copy per query string, so each paid click was a cache miss. The HTML never depends on the query
+# (the page reads it in the browser), so only "v" may split the cache.
+[[headers]]
+  for = "/lp/*"
+  [headers.values]
+    Netlify-Vary = "query=v"
+
 # Long-cache hashed assets + static media (PSI: efficient cache lifetimes)
 [[headers]]
   for = "/assets/*"

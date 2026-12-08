@@ -70,25 +70,46 @@ film.addEventListener('playing',function(){film.classList.add('on')});
 snd.addEventListener('click',function(){if(loud){want=false;hush();drop()}else{want=true;start(true)}});
 var io='IntersectionObserver' in w;
 if(io){
-  new IntersectionObserver(function(es){
-    var on=es[0].isIntersecting;
+  // The film is the heaviest file here, so it starts only once the page itself has loaded.
+  var go=function(){new IntersectionObserver(function(es){
+    var on=es[es.length-1].isIntersecting;
     inView=on;
     if(on&&!still)loud||!want?(load(),play(film)):start();
     if(!on&&!film.paused)film.pause();
-  },{threshold:.2}).observe($('#film'));
-  // Feature clips. On phones the cards stack over each other, so only the top one plays.
-  var clips=all('video.clip');
+  },{threshold:.2}).observe($('#film'))};
+  d.readyState=='complete'?go():w.addEventListener('load',go);
+  // Feature clips. Posters load as the section comes near, not with the page.
+  var clips=all('video.clip'),get=function(v){if(v&&!v.getAttribute('src')){v.preload='auto';v.src=C(v.dataset.src)}};
+  var near=new IntersectionObserver(function(es){if(!es.some(function(e){return e.isIntersecting}))return;near.disconnect();clips.forEach(function(v){v.poster=v.dataset.poster});if(!still)get(clips[0])},{rootMargin:'1000px'});
+  near.observe($('.feat'));
   if(!still){
-    var cio=new IntersectionObserver(function(es){
-      es.forEach(function(e){
-        var v=e.target;
-        if(!e.isIntersecting){v.pause();return}
-        if(!v.getAttribute('src'))v.src=C(v.dataset.src);
-        if(small)clips.forEach(function(o){if(o!==v)o.pause()});
-        play(v);
-      });
-    },{threshold:.45});
-    clips.forEach(function(v){cio.observe(v)});
+    if(small){
+      // Phones: the cards stick and stack, so a covered card still counts as on screen. The one
+      // playing is the last card whose film has come up past the middle; the next one preloads.
+      var cur=null,tick=0,pick=function(){
+        tick=0;
+        var h=w.innerHeight,top=null;
+        clips.forEach(function(v){var r=v.getBoundingClientRect();if(r.top<h*.5&&r.bottom>h*.12)top=v});
+        if(top!==cur){
+          if(cur)cur.pause();
+          cur=top;
+          if(cur){get(cur);get(clips[clips.indexOf(cur)+1]);try{cur.currentTime=0}catch(e){}}
+        }
+        if(cur&&cur.paused&&!d.hidden)play(cur);
+      },soon=function(){if(!tick)tick=requestAnimationFrame(pick)};
+      w.addEventListener('scroll',soon,{passive:true});
+      w.addEventListener('resize',soon);
+      // Low-power mode and slow networks refuse the first play: ask again on a tap or when data lands.
+      d.addEventListener('touchend',soon,{passive:true});
+      d.addEventListener('visibilitychange',soon);
+      clips.forEach(function(v){v.addEventListener('canplay',soon)});
+      soon();
+    }else{
+      var cio=new IntersectionObserver(function(es){
+        es.forEach(function(e){if(e.isIntersecting){get(e.target);play(e.target)}else e.target.pause()});
+      },{threshold:.35});
+      clips.forEach(function(v){cio.observe(v)});
+    }
   }
   // The phone bar appears once the hero button is gone and hides at the last one.
   var seen={},bar=$('#bar'),bio=new IntersectionObserver(function(es){

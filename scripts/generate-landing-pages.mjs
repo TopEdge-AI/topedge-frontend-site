@@ -1624,6 +1624,13 @@ const SUITE_CARDS = [
   ['campaigns', 'They loved it. Then forgot you.', 'One message to the right people, with the cost shown first.'],
   ['profit', 'Sales went up. Did your profit?', 'See what you really kept, after costs.'],
 ];
+// This page takes paid clicks: the font and the poster for this screen start first, and
+// the video host is already connected when the film asks for it.
+const SUITE_PRELOADS = `
+<link rel="preload" href="/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/marketing/demos/topedge-launch-poster-v6-portrait.webp" as="image" media="(max-width:48rem)" fetchpriority="high">
+<link rel="preload" href="/marketing/demos/topedge-launch-poster-v6.webp" as="image" media="(min-width:48.01rem)" fetchpriority="high">
+<link rel="preconnect" href="${MEDIA_ORIGIN}">`;
 function suiteMap() {
   const tp = '<span class="tp"><svg aria-hidden="true"><use href="#gs"/></svg>Trustpilot</span>';
   const brands = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
@@ -1643,8 +1650,8 @@ function suiteMap() {
       .flatMap((copy) =>
         brands.map(
           (b) => copy
-          ? `<li aria-hidden="true"><img src="${b.src}" alt="" width="${b.w}" height="112"></li>`
-          : `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112" decoding="async"></li>`,
+          ? `<li aria-hidden="true"><img src="${b.src}" alt="" width="${b.w}" height="112" loading="lazy"></li>`
+          : `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112" loading="lazy" decoding="async"></li>`,
         ),
       )
       .join(''),
@@ -1666,7 +1673,7 @@ function suiteMap() {
       .join(''),
     CARDS: SUITE_CARDS.map(([film, h, p]) => {
       const f = homeFilm(film);
-      return `<article class="card"><video class="clip" muted loop playsinline preload="none" poster="${f.posterSm}" data-src="${f.sm}" width="720" height="900" aria-label="${esc(h)}"></video><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`;
+      return `<article class="card"><video class="clip" muted loop playsinline preload="none" data-poster="${f.posterSm.replace('.jpg', '.webp')}" data-src="${f.sm}" width="720" height="900" aria-label="${esc(h)}"></video><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`;
     }).join('\n'),
     // Same list as /pricing (IncludedFeatures.tsx).
     INCLUDED: JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/includedFeatures.json'), 'utf8'))
@@ -2125,7 +2132,7 @@ for (const page of PAGES) {
 <meta name="description" content="${esc(page.description)}">
 ${headSeo(page)}
 <meta name="theme-color" content="#7C3AED">
-<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">${page.slug === 'suite' ? SUITE_PRELOADS : ''}
 <style>${purgeCss(pageCss, usedClasses([body, analytics], [pageJs, attribution]))}</style>
 </head>
 <body${MEDIA_ORIGIN ? ` data-cdn="${MEDIA_ORIGIN}"` : ''}>
