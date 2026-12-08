@@ -1606,20 +1606,15 @@ const INTEG = {
  * already owns this intent in search. WhatsApp links carry data-cta-id and never data-cta:
  * attribution.js counts every data-cta as a trial click and would send an Ads conversion.
  */
-const SUITE_WA = `https://wa.me/${COMPANY_PHONE_E164}?text=${encodeURIComponent('Hi TopEdge AI, I saw your ad. I want to see it on my Shopify store.')}`;
+const suiteWa = (text) => `https://wa.me/${COMPANY_PHONE_E164}?text=${encodeURIComponent(`Hi TopEdge AI, I saw your ad. ${text}`)}`;
+// Each card names the moment the sale is lost, then what the suite does about it.
 const SUITE_CARDS = [
-  ['pixel', 'See who is in your store', 'What they viewed, where they came from and where they left.'],
-  ['optin', 'Get their WhatsApp number', 'An offer popup turns a visitor into a contact you can message.'],
-  ['cart', 'Bring back the cart', 'Reminders go out on WhatsApp and stop when they buy.'],
-  ['cod', 'Confirm COD before you ship', 'The buyer says yes on WhatsApp, or pays online instead.'],
-  ['campaigns', 'Sell to them again', 'Pick a segment, see the cost, then send.'],
-  ['profit', 'Know what you really kept', 'Your profit after costs, not just your sales.'],
-];
-const SUITE_FAQS = [
-  { q: 'Do I need a developer?', a: 'No. You connect your Shopify store and your WhatsApp number, and our team helps you set it up.' },
-  { q: 'Do I keep my own WhatsApp number?', a: 'Yes. The number and the message templates stay yours, in your own Meta account.' },
-  { q: 'What do WhatsApp messages cost?', a: 'Meta charges per message. In India that is ₹0.8631 for a marketing message and ₹0.1150 for an order update. We add nothing on top.' },
-  { q: 'What happens after the free trial?', a: 'You choose a plan or you stop. The trial runs 14 days with 20 orders and 200 sends, and we do not ask for a card.' },
+  ['pixel', 'They looked. You never knew.', 'Now you see what they viewed and where they left.'],
+  ['optin', 'They left. No number, no second chance.', 'An offer popup gets their WhatsApp before they go.'],
+  ['cart', 'They were one tap from paying.', 'A WhatsApp reminder brings them back, and stops when they buy.'],
+  ['cod', 'They ordered COD. Then changed their mind.', 'Find out on WhatsApp before you pay for shipping.'],
+  ['campaigns', 'They loved it. Then forgot you.', 'One message to the right people, with the cost shown first.'],
+  ['profit', 'Sales went up. Did your profit?', 'See what you really kept, after costs.'],
 ];
 function suiteMap() {
   const tp = '<span class="tp"><svg aria-hidden="true"><use href="#gs"/></svg>Trustpilot</span>';
@@ -1627,7 +1622,9 @@ function suiteMap() {
   const quotes = SOCIAL_PROOF.trustpilot.quotes;
   const krunal = SOCIAL_PROOF.reviews.find((r) => r.author === 'Krunal Patel');
   return {
-    WA: esc(SUITE_WA),
+    WA: esc(suiteWa('Set it up for my Shopify store.')),
+    TICKS: '<svg width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="#34b7f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m1 5.5 3 3 6-7M7.5 8l.5.5L14 1.5"/></svg>',
+    PER_DAY: esc(String(planPricing(plans[0], 'yearly').perDayLabel).match(/₹[\d,]+/)[0]),
     FILM_LG: cdnShort('/marketing/demos/topedge-launch-v6.mp4'),
     FILM_SM: cdnShort('/marketing/demos/topedge-launch-v6-portrait.mp4'),
     FILM_POSTER: '/marketing/demos/topedge-launch-poster-v6.webp',
@@ -1649,14 +1646,17 @@ function suiteMap() {
       const f = homeFilm(film);
       return `<article class="card"><video class="clip" muted loop playsinline preload="none" poster="${f.posterSm}" data-src="${f.sm}" width="720" height="900" aria-label="${esc(h)}"></video><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`;
     }).join('\n'),
+    // Same board as /pricing (PlanGrid.tsx): one colour per plan, limits as label and value.
     PLANS: plans
-      .map(
-        (p) => `<li class="pl${p.emphasis ? ' pop' : ''}"><p class="pl-n">${esc(p.displayName)}${p.emphasis ? '<i>Most popular</i>' : ''}</p><p class="pl-p">${esc(p.monthlyPriceLabel)}<small> a month</small></p><p class="pl-d">${INR(p.ordersPerCycle)} orders a month<br>${p.features.journeyCodPrepaid ? 'COD confirmation and COD to prepaid' : 'COD confirmation'}</p></li>`,
-      )
+      .map((p) => {
+        const y = planPricing(p, 'yearly');
+        const row = (label, value, off) => `<li${off ? ' class="off"' : ''}><span>${label}</span><b>${value}</b></li>`;
+        const gate = (label, on) => row(label, on ? 'Included' : `Not on ${esc(p.displayName)}`, !on);
+        return `<article class="pl pl-${esc(p.slug)}"><div class="pl-h"><h3>${esc(p.displayName)} Plan${p.emphasis ? '<i>Most popular</i>' : ''}</h3><p class="pl-p"><span class="y">${esc(y.effectiveMonthlyLabel)}</span><span class="mo">${esc(p.monthlyPriceLabel)}</span></p><p class="pl-d"><span class="y">a month, billed yearly, GST included</span><span class="mo">a month, GST included</span></p><a class="pl-c" data-cta-id="suite_plan_${esc(p.slug)}_whatsapp" href="${esc(suiteWa(`Set up the ${p.displayName} plan for my Shopify store.`))}"><svg class="ic" aria-hidden="true"><use href="#wa"/></svg>Set up ${esc(p.displayName)} for me</a></div><ul class="pl-l">${row('Orders a month', INR(p.ordersPerCycle))}${row('Campaign and email sends', INR(p.campaignEmailSendsPerCycle))}${row('COD confirmation', 'Included')}${gate('COD to prepaid', p.features.journeyCodPrepaid)}${gate('Journey Branch', p.features.journeyBranch)}${row('Send priority', esc(dispatchLabel(p.features.dispatchPriority)))}</ul></article>`;
+      })
       .join(''),
     ADDRESS: ADDRESS_LINES.map(esc).join('<br>'),
     GSTIN: identity('COMPANY_GSTIN'),
-    FAQS: SUITE_FAQS.map((f) => `<details class="fq"><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('\n'),
   };
 }
 
@@ -1762,7 +1762,7 @@ const PAGES = [
     index: false,
     own: suiteMap,
     title: 'TopEdge AI: the all-in-one suite for Shopify stores',
-    description: 'Recover carts, confirm COD and sell again on WhatsApp. Chat with the TopEdge AI team. 14 days free, no card.',
+    description: 'Recover carts, confirm COD and sell again on WhatsApp. Message the TopEdge AI team to set it up. 14 days free, no card.',
     name: 'TopEdge AI suite',
     hero: { lead: '', mark: '', sub: '' },
     variants: {},
