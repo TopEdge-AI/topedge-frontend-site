@@ -37,6 +37,22 @@ export const HOME_FILMS = {
   profit: film('profit'),
 } as const;
 
+/** The two half-width home cards: a 4:3 cut on desktop, the portrait cut on phones. */
+export const CARD_FILMS: Record<'flow' | 'intent', DemoVideo> = {
+  flow: {
+    src: '/marketing/feature-clips/home/flow5-card.mp4',
+    poster: '/marketing/feature-clips/home/flow5-card-poster.jpg',
+    mobileSrc: '/marketing/feature-clips/home/flow5-mobile.mp4',
+    mobilePoster: '/marketing/feature-clips/home/flow5-mobile-poster.jpg',
+  },
+  intent: {
+    src: '/marketing/feature-clips/home/intent5-card.mp4',
+    poster: '/marketing/feature-clips/home/intent5-card-poster.jpg',
+    mobileSrc: '/marketing/feature-clips/home/intent4-mobile.mp4',
+    mobilePoster: '/marketing/feature-clips/home/intent4-mobile-poster.jpg',
+  },
+};
+
 export const CRM_BENTO = {
   orders: {
     id: 'orders',

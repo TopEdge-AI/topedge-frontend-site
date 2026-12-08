@@ -71,10 +71,9 @@ function tryPlay(video: HTMLVideoElement) {
  * called, so naming both files costs nothing. The observer below still owns
  * playback, which is what actually makes this lazy.
  *
- * Trade-off accepted: a viewport that crosses 900px mid-session keeps the encode
- * it already chose, because the browser re-evaluates <source media> only on
- * load. Rotating a phone is rare and the consequence is a non-optimal file, not
- * a broken one — cheaper than driving video.load() by hand.
+ * The browser re-evaluates <source media> only on load, so crossing 900px
+ * mid-session calls video.load(); otherwise the landscape cut is cropped inside
+ * the portrait frame.
  */
 export default function DemoProductVideoFrame({
   src,
@@ -227,6 +226,19 @@ export default function DemoProductVideoFrame({
       wasVisible.current = false;
     };
   }, [canPlay]);
+
+  // Crossing 900px swaps the frame's shape, so fetch the cut that fits it.
+  useEffect(() => {
+    const mq = window.matchMedia(NARROW);
+    const onChange = () => {
+      const video = videoRef.current;
+      if (!video || !mobileSrc) return;
+      video.load();
+      if (wasVisible.current && !prefersReducedMotion()) tryPlay(video);
+    };
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, [mobileSrc]);
 
   const startFromTap = () => {
     playAfterLoad.current = true;

@@ -69,6 +69,18 @@ export default function HomeFeatureTabs({ tabs }: { tabs: FeatureTab[] }) {
     };
   }, [open, inView]);
 
+  // Crossing 900px swaps the frame's shape, so fetch the cut that fits it.
+  useEffect(() => {
+    const mq = window.matchMedia(NARROW);
+    const onChange = () => {
+      videos.current.forEach((v) => v?.load());
+      const v = videos.current[open];
+      if (v && inView && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(() => {});
+    };
+    mq.addEventListener('change', onChange);
+    return () => mq.removeEventListener('change', onChange);
+  }, [open, inView]);
+
   const onKey = useCallback(
     (e: KeyboardEvent) => {
       const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
@@ -111,6 +123,7 @@ export default function HomeFeatureTabs({ tabs }: { tabs: FeatureTab[] }) {
           </button>
         ))}
       </div>
+      <div className="home-ft__panels">
       {tabs.map((t, i) => (
         <div
           key={t.id}
@@ -152,6 +165,7 @@ export default function HomeFeatureTabs({ tabs }: { tabs: FeatureTab[] }) {
           </div>
         </div>
       ))}
+      </div>
     </div>
   );
 }

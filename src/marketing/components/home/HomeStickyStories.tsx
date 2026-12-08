@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
 import HomeFeatureTabs, { type FeatureTab } from './HomeFeatureTabs';
-import { FlowScene, IntentScene } from './HomeBentoScenes';
 import DemoProductVideoFrame from './demo/DemoProductVideoFrame';
 import {
+  CARD_FILMS,
   HOME_FILMS,
   type DemoVideo,
 } from '../../data/homeFeatureMedia';
@@ -53,7 +53,7 @@ function splitBody(body: string) {
 
 /**
  * The five features a store decides on get a full row and a large film. The rest
- * sit below in two cards and one set of tabs (owner, 7 Dec 2026: ten rows in one
+ * sit below in one set of tabs and two cards (owner, 7 Dec 2026: ten rows in one
  * format read as a list).
  */
 const STORIES: Story[] = [
@@ -119,7 +119,7 @@ const STORIES: Story[] = [
   },
 ];
 
-type Tile = { id: string; title: string; body: string; href: string; cta: string; tone: 'mint' | 'sand'; Scene: () => JSX.Element };
+type Tile = { id: string; title: string; body: string; href: string; cta: string; video: DemoVideo };
 
 const BENTO: Tile[] = [
   {
@@ -128,8 +128,7 @@ const BENTO: Tile[] = [
     body: 'Fetch an order, fix an address or cancel a shipment without leaving the chat.',
     href: '/features/flow-builder',
     cta: 'See Flow Builder',
-    tone: 'mint',
-    Scene: FlowScene,
+    video: CARD_FILMS.flow,
   },
   {
     id: 'intent-detection',
@@ -137,8 +136,7 @@ const BENTO: Tile[] = [
     body: 'Spot shipping, returns and COD questions in the chat and route each to the right flow.',
     href: '/features/intent-detection',
     cta: 'See intent routing',
-    tone: 'sand',
-    Scene: IntentScene,
+    video: CARD_FILMS.intent,
   },
 ];
 
@@ -146,7 +144,7 @@ const BENTO: Tile[] = [
 const TABS: FeatureTab[] = [
   {
     id: 'unified-identity',
-    tab: 'Customer profiles',
+    tab: 'Profiles',
     icon: (
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M16 20v-1.500a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4V20M9.500 11a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7M21 20v-1.500a4 4 0 0 0-3-3.850M16 4.150a3.500 3.500 0 0 1 0 6.700" /></svg>
     ),
@@ -163,7 +161,7 @@ const TABS: FeatureTab[] = [
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M3 5h18l-7 8.500V20l-4-2v-4.500z" /></svg>
     ),
     title: 'Smart Audience Segmentation',
-    body: 'Group customers by carts, COD risk and order history, then see what each segment earned.',
+    body: 'Group customers by carts, COD risk and orders, then see what each group earned.',
     href: '/features/audience-crm',
     cta: 'See audiences',
     video: HOME_FILMS.segments,
@@ -227,19 +225,27 @@ function FeatureMoment({ story }: { story: Story }) {
 
 function BentoTile({ tile }: { tile: Tile }) {
   return (
-    <Link className={`home-fb__tile home-fb__tile--${tile.tone}`} to={tile.href} data-section={`home-feature-${tile.id}`}>
+    <article className="home-fb__tile" data-section={`home-feature-${tile.id}`}>
+      <DemoProductVideoFrame
+        className="home-fb__film"
+        src={tile.video.src}
+        mobileSrc={tile.video.mobileSrc}
+        poster={tile.video.poster}
+        mobilePoster={tile.video.mobilePoster}
+        portraitMobile
+        title={`${tile.title} preview`}
+      />
       <div className="home-fb__copy">
         <h3 className="home-fb__title">{tile.title}</h3>
         <p className="home-fb__body">{tile.body}</p>
-        <span className="home-fb__cta">
+        <Link className="home-fb__cta" to={tile.href}>
           {tile.cta}
           <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
             <path d="M3 8h10M9 4l4 4-4 4" />
           </svg>
-        </span>
+        </Link>
       </div>
-      <tile.Scene />
-    </Link>
+    </article>
   );
 }
 
@@ -260,12 +266,12 @@ export default function HomeStickyStories() {
         <h2 className="home-fb__head">
           And the rest of the sale, <span className="home-sticky__title-accent">handled</span>
         </h2>
+        <HomeFeatureTabs tabs={TABS} />
         <div className="home-fb__grid">
           {BENTO.map((tile) => (
             <BentoTile key={tile.id} tile={tile} />
           ))}
         </div>
-        <HomeFeatureTabs tabs={TABS} />
       </div>
     </section>
   );
