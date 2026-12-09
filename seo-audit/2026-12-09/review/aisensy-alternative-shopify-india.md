@@ -71,3 +71,10 @@ Message mix per order (unchanged working estimate, same as /blog/aisensy-pricing
 - People-first audit: AiSensy, Getgabs, Dondy no new flags. Christmas carries the same three flags as all 25 festival pages (shared passages, one em dash in the shared customer quote, nav arrows); its overlap is 46%, the lowest of the 25.
 - seo-diff against live: 1 hard change (AiSensy title, description and H1, intended); 3 pages identical on every field checked.
 - Preview at 1440 and 375: no sideways scroll, cover and figure load, no console errors; Christmas dates read 8 to 10, 14 to 16 and 19 or 20 December.
+
+## After deploy (commit 0b2b4ed)
+- Live: all 4 URLs, the -v2 cover and /aiii/27.webp return 200; new text present; sitemap lastmod 2026-12-09 for both changed pages.
+- Rich Results Test (live URL): AiSensy 4 valid items (Article, Breadcrumbs, Carousel, Organisation), no errors. Christmas 4 valid items (Breadcrumbs, Carousel, Organisation, Software app with non-critical warnings that were there before today's change).
+- Drift compare against this morning's baseline: 0 critical on all 4 pages. AiSensy 3 warnings (title, description, schema: all intended); Christmas 1 (schema text); Getgabs and Dondy none.
+- On-page tool after-run: score 95 (was 95), 5,386 words; competitors 94, 91, 77.
+- IndexNow: npm run indexnow HTTP 200, OpenSEO submitted 4 URLs.
