@@ -1,6 +1,7 @@
 import {
   FESTIVAL_MARKETING_RATE,
   stageSendWindow,
+  stageTiming,
   type FestivalTemplateItem,
 } from '../data/festivalTemplates';
 import { track } from './tracking/track';
@@ -27,7 +28,7 @@ export function templateToText(item: FestivalTemplateItem): string {
     `${festival.name} — ${stage.label}`,
     `Template name: ${row.metaName}`,
     `Category: Marketing (${FESTIVAL_MARKETING_RATE} per delivered message, India)`,
-    `Send: ${stage.timing} (${stageSendWindow(festival, stage)})`,
+    `Send: ${stageTiming(festival, stage)} (${stageSendWindow(festival, stage)})`,
     '',
     row.body,
     '',

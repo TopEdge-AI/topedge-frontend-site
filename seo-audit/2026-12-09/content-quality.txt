@@ -1,0 +1,6 @@
+== blog/aisensy-alternative-shopify-india
+{'filler_score': 0, 'ai_pattern_score': 0, 'information_density': 1.0, 'repetition_score': 36, 'overall_quality': 95, 'tokens': 23738, 'unique_tokens': 2091}
+['repetitive']
+== whatsapp-festival-templates/christmas
+{'filler_score': 0, 'ai_pattern_score': 0, 'information_density': 1.0, 'repetition_score': 41, 'overall_quality': 94, 'tokens': 21969, 'unique_tokens': 1716}
+['repetitive']

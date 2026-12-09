@@ -2234,7 +2234,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     content: `
-<p><strong>A Getgabs alternative</strong> is for teams that outgrew free-to-install WhatsApp entry, not for winning a sticker-price fight. Getgabs stays cheaper to start; TopEdge AI fits when COD to prepaid, warranty, and unified identity need to ship natively. Details: <a href="/compare/getgabs">TopEdge AI vs Getgabs</a>.</p>
+<p><strong>A Getgabs alternative</strong> is for teams that outgrew free-to-install WhatsApp entry, not for winning a sticker-price fight. Getgabs stays cheaper to start. TopEdge AI, our own app, fits when COD to prepaid, warranty, and unified identity need to ship natively. Details: <a href="/compare/getgabs">TopEdge AI vs Getgabs</a>.</p>
 
 <h2>Is Getgabs cheaper than TopEdge AI?</h2>
 <p>Getgabs is dramatically cheaper to start than TopEdge AI Launch. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com</a> publishes Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each labelled 0% markup, read 24 November 2026. Its Shopify App Store listing showed Plus ₹1,033.72 and Pro ₹5,544.49 on 8 November, read "This app is not currently available on the Shopify App Store" on 24 November, and was live again on 29 November with Plus at about ₹1,022 and Pro at about ₹5,482 a month, shown as rupee estimates and billed in your store’s currency. <strong>Verify live</strong> the day you buy. This post will not pretend TopEdge AI wins on sticker price. It will not.</p>
@@ -2939,7 +2939,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     content: `
-<p><strong>The case for a Dondy alternative is the message rate: Dondy’s published rate table charges 60% more than Meta’s own.</strong> On dondy.net (checked 8 Nov 2026) India is $0.01888 per message, 1.6× the $0.0118 on Meta’s USD rate card. In rupees that is about ₹1.77 a message at ₹93.92 to the dollar, roughly twice Meta’s ₹0.8631 INR rate. Pick TopEdge AI if you want 0% markup, flat plans, and COD → prepaid. Full board: <a href="/compare/dondy">TopEdge AI vs Dondy</a>.</p>
+<p><strong>The case for a Dondy alternative is the message rate: Dondy’s published rate table charges 60% more than Meta’s own.</strong> On dondy.net (checked 8 Nov 2026) India is $0.01888 per message, 1.6× the $0.0118 on Meta’s USD rate card. In rupees that is about ₹1.77 a message at ₹93.92 to the dollar, roughly twice Meta’s ₹0.8631 INR rate. TopEdge AI is our own app: pick it if you want 0% markup, flat plans, and COD → prepaid. Full board: <a href="/compare/dondy">TopEdge AI vs Dondy</a>.</p>
 
 <h2>Why does the markup show up before the subscription?</h2>
 <p>Automations are not on the free widget. Shopify’s listing puts cart recovery and campaigns on Power Automation at $79.99/mo, and the AI sales/support agent on Elite at $159.99/mo. The country rate card is a second bill. At the India table rate, 1,000 messages are $18.88, versus $11.80 on Meta’s USD card, $7.08 extra on the message line, before that subscription. Power and Elite also include 1,000 one-click messages every 30 days; confirm whether that bucket is exempt from the rate card.</p>

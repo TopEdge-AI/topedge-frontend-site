@@ -66,17 +66,12 @@ const AISENSY_FAQS: Faq[] = [
   {
     question: 'AiSensy vs Gallabox: which is cheaper?',
     answer:
-      'On the plan, AiSensy: Basic is ₹1,500 a month billed monthly against Gallabox Basic at ₹2,999 a month billed quarterly, both read 19 November 2026. Per message, Gallabox: ₹0.9926 for marketing against ₹1.09. On our worked bill at 500 orders the totals are about ₹12,908 and ₹13,388, and once you add AiSensy’s ₹2,500 Chatbot Flows add-on, Gallabox is the cheaper of the two.',
+      'On the plan, AiSensy: Basic is ₹1,500 a month billed monthly against Gallabox Basic at ₹2,999 a month billed quarterly, both checked 9 December 2026. Per message, Gallabox: ₹0.9926 for marketing against ₹1.09. On our worked bill at 500 orders the totals are about ₹12,908 on AiSensy and ₹13,852 on Gallabox with its Shopify add-on. Add AiSensy’s ₹2,500 Chatbot Flows add-on and Gallabox is the cheaper of the two.',
   },
   {
     question: 'Is there a free AiSensy alternative?',
     answer:
       'Not a fully free one, because Meta bills your own WhatsApp Business Account ₹0.8631 per marketing message and ₹0.1150 per utility or service message in India, whichever platform sends it. A free plan only removes the software fee, usually in exchange for a contact cap, a single agent seat and no automation. The honest version of free is a trial: AiSensy, Interakt and TopEdge AI all run one, and 14 days is enough to send real messages before you pay anything.',
-  },
-  {
-    question: 'What do Indian store owners ask before leaving AiSensy?',
-    answer:
-      'Four questions recur: does the platform add its own charge on top of Meta rates, is the chatbot builder usable without a developer, can I move my WhatsApp number without losing approved templates, and does anyone do COD to prepaid properly. All four are checkable before you buy. The service message rate is published, templates belong to your WhatsApp Business Account rather than the vendor, and COD to prepaid can be run end to end on a trial.',
   },
   {
     question: 'Does AiSensy mark up Meta’s WhatsApp rates in India?',
@@ -91,7 +86,7 @@ const AISENSY_FAQS: Faq[] = [
   {
     question: 'AiSensy vs WATI vs Gallabox: what is the actual difference?',
     answer:
-      'AiSensy is campaign-led, WATI is support-led and Gallabox is a WhatsApp CRM for sales teams. AiSensy is built around broadcasts, WATI around a shared team inbox with agents and assignment, and Gallabox around lead qualification with a chatbot builder included. On Shopify, AiSensy’s app covers abandoned cart, COD confirmation and order updates, and Gallabox’s Shopify page also names COD to prepaid (both read 19 November 2026).',
+      'AiSensy is campaign-led, WATI is support-led and Gallabox is a WhatsApp CRM for sales teams. AiSensy is built around broadcasts, WATI around a shared team inbox with agents and assignment, and Gallabox around lead qualification with a chatbot builder included. On Shopify, AiSensy’s app covers abandoned cart, COD confirmation and order updates, and Gallabox’s Shopify page also names COD to prepaid (both checked 9 December 2026).',
   },
   {
     question: 'Is Twilio a realistic AiSensy alternative?',
@@ -106,18 +101,9 @@ const AISENSY_FAQS: Faq[] = [
   {
     question: 'Is AiSensy good for Shopify COD confirmation?',
     answer:
-      'For confirmation, yes. AiSensy’s Shopify App Store listing, read 19 November 2026, names automated COD confirmation messages alongside abandoned cart and order notifications. It does not name COD to prepaid conversion, so if that is your main goal, test the exact flow on a live store during a trial before you commit.',
+      'For confirmation, yes. AiSensy’s Shopify App Store listing, checked 9 December 2026, names automated COD confirmation messages alongside abandoned cart and order notifications. It does not name COD to prepaid conversion, so if that is your main goal, test the exact flow on a live store during a trial before you commit.',
   },
-  {
-    question: 'What should I test before switching from AiSensy?',
-    answer:
-      'Run one real abandoned checkout, one real COD order and one inbound customer chat on the new platform, using the templates you actually send today. If all three behave on a real phone, the migration risk is low. If you run broadcasts, also send one campaign to a 50 contact segment and check the delivery report.',
-  },
-  {
-    question: 'How long does it take to move from AiSensy to another platform?',
-    answer:
-      'The technical move usually takes an afternoon, because the number and templates stay on your WhatsApp Business Account. Rebuilding automation takes longer: budget a week for a store with a handful of journeys and two to three weeks for a large chatbot tree. Keep the old flows paused rather than deleted until the new ones have run on real orders.',
-  },
+
 ];
 
 const GALLABOX_PRICING_FAQS: Faq[] = [
@@ -842,25 +828,26 @@ ${faqHtml(WATI_FAQS)}
   },
   {
     id: 28,
-    title: 'AiSensy Alternative (2027): AiSensy vs Gallabox',
+    title: 'AiSensy Alternative (2027): AI Replies, Cost, Gallabox',
     description:
-      'AiSensy alternative for Shopify India: AiSensy vs Gallabox priced at 100, 500 and 1,500 orders, plus Interakt, WATI and TopEdge AI. Read 19 Nov 2026.',
+      'AiSensy alternative for Shopify India: which tools include AI replies, what 1,000 AI replies cost on each, and AiSensy vs Gallabox at 100 to 1,500 orders.',
     summary: [
-      'AiSensy vs Gallabox, read 19 November 2026: AiSensy Basic is ₹1,500 a month billed monthly; Gallabox Basic is ₹2,999 a month billed quarterly, or ₹2,399 billed yearly.',
-      'Per message Gallabox is cheaper: ₹0.9926 marketing and ₹0.1323 utility, about 15% above Meta, against AiSensy’s ₹1.09 and ₹0.145, about 26% above.',
-      'On our worked bill at 500 orders, AiSensy Basic comes to about ₹12,908 and Gallabox Basic to about ₹13,388. Add AiSensy’s ₹2,500 Chatbot Flows and Gallabox is cheaper.',
-      'TopEdge AI, our own app, passes Meta’s rates through at 0% markup for Shopify stores up to 1,500 orders a month: about ₹12,699 on the same bill.',
+      'AI replies are an add-on on AiSensy: ₹1,350 a month for 1,000 AI messages. Interakt sells AI agents at ₹3,000 a month with 100 included.',
+      'Gallabox puts AI agents on WhatsApp from Essential, ₹6,999 a month billed quarterly. Basic’s 500 AI credits cover web AI agents only.',
+      'TopEdge AI, our own app, runs AI replies on your own OpenAI, Claude or Gemini key, with no AI charge from us on any plan.',
+      'On plain cost at 500 orders, AiSensy Basic comes to about ₹12,908 a month and Gallabox Basic with its Shopify add-on to about ₹13,852.',
+      'Stay on AiSensy if broadcasting to a big list is most of what you do. Prices checked 9 December 2026.',
     ],
     slug: 'aisensy-alternative-shopify-india',
     date: '2026-10-08',
-    updated: '2026-11-19',
-    readTime: '16 min',
+    updated: '2026-12-09',
+    readTime: '17 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
-    image: '/blog/aisensy-alternative-shopify-india.jpg',
-    imageWebp: '/blog/aisensy-alternative-shopify-india.webp',
+    image: '/blog/aisensy-alternative-shopify-india-v2.jpg',
+    imageWebp: '/blog/aisensy-alternative-shopify-india-v2.webp',
     imageAlt:
-      'AiSensy alternative for Shopify India, with 0% Meta markup and native COD-to-prepaid conversion on WhatsApp',
+      'Best AiSensy alternative for Shopify cover: a cost card showing Meta template ₹0.8631 with ₹0.00 platform fee, a 0% Meta markup badge, a Meta Business Partner badge and a woman in a white blazer',
     keywords: [
       'AiSensy alternative',
       'AiSensy alternative for WhatsApp',
@@ -892,7 +879,7 @@ ${faqHtml(WATI_FAQS)}
         software: { category: 'BusinessApplication', operatingSystem: 'Web' },
       },
     ],
-    content: `${verdict(`<p><strong>The best AiSensy alternative depends on the job you are replacing, and for most Indian stores the real shortlist is Gallabox or a Shopify-native app.</strong> Read on 19 November 2026, Gallabox charges about 15% above Meta per message against AiSensy’s 26%, but its plans start at ₹2,999 a month billed quarterly against AiSensy’s ₹1,500 monthly. For <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> and COD on Shopify, TopEdge AI, our own app, passes Meta’s rates through at 0% markup. If you mostly broadcast to a big list, stay on AiSensy.</p>`)}
+    content: `${verdict(`<p><strong>The best AiSensy alternative depends on the job you are replacing.</strong> If you want proper AI replies, check how each tool charges for them: AiSensy sells its AI Chat Agent as a <strong>₹1,350 a month</strong> add-on for 1,000 AI messages, and Interakt sells AI agents at <strong>₹3,000 a month</strong> with 100 included.</p><p>For <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a>, COD and AI replies on a Shopify store, TopEdge AI, our own app, passes Meta’s rates through at 0% markup and runs AI on your own model key. For a cheaper message rate with a chatbot builder included, look at Gallabox. If you mostly broadcast to a big list, stay on AiSensy. Prices checked 9 December 2026.</p>`)}
 
 <p>Most people searching for an <strong>AiSensy alternative</strong> are not unhappy with AiSensy. They have outgrown the shape of it. AiSensy is one of the most visible WhatsApp Business API platforms in India, it is an official Meta Business Solution Provider, and it is genuinely good at broadcasting to a list. The friction starts when a Shopify store needs the message to know what the customer bought, and when the bill stops tracking the order count.</p>
 <p>This page compares AiSensy with the five platforms Indian D2C brands actually shortlist against it: TopEdge AI, Interakt, WATI, Gallabox and Twilio, with a full <a href="#aisensy-vs-gallabox-price-message-rates-and-shopify-features">AiSensy vs Gallabox</a> section because that is the comparison most readers arrive for. TopEdge AI is our own app, listed first and judged on the same columns as the rest. For the wider field, see our <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a> guide.</p>
@@ -912,6 +899,32 @@ ${faqHtml(WATI_FAQS)}
 <li>Nothing is failing except flexibility, so you want the <strong>official WhatsApp Business API</strong> direct, which is Twilio.</li>
 </ul>
 
+<h2>Which AiSensy alternative has proper AI replies for a D2C brand?</h2>
+<p><strong>For a Shopify D2C brand, a proper AI reply answers from your own catalog and policies, hands the chat to a person when it should, and does not make each reply a second bill.</strong> AiSensy, Interakt and Gallabox all sell AI replies, but as an add-on, a separate subscription or a plan upgrade. TopEdge AI runs them on your own model key.</p>
+<p>The table prices 1,000 AI replies a month on each, from each vendor’s own pricing page. It leaves out the base plan, and it assumes your 1,000 free service messages a month are already used.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Platform</th><th>How AI replies are sold</th><th>1,000 AI replies a month (our sum)</th><th>What else to know</th></tr></thead>
+<tbody>
+<tr><td><strong>TopEdge AI</strong> (ours)</td><td>AI Brain on every plan, on your own OpenAI, Claude or Gemini key</td><td>About <strong>₹100 to ₹300</strong> on your model provider’s bill (our estimate of ₹0.10 to ₹0.30 a reply), plus <strong>₹115</strong> to Meta at ₹0.1150 each</td><td>No AI charge from us. You run the model account and watch its bill</td></tr>
+<tr><td><strong>AiSensy</strong></td><td>AI Chat Agent add-on, ₹1,350 a month for 1,000 AI messages</td><td><strong>₹1,495</strong>: ₹1,350 plus 1,000 service replies at ₹0.145</td><td>AiSensy lists knowledge base answers, long-term memory and tool calling. More AI messages carry separate charges</td></tr>
+<tr><td><strong>Interakt</strong></td><td>WhatsApp AI Agents, ₹3,000 a month with 100 AI messages, then ₹0.50 each</td><td><strong>₹3,578</strong>: ₹3,000, plus 900 at ₹0.50, plus 1,000 service replies at ₹0.128</td><td>Sales, lead qualification and support agents run together. Priced on top of the Growth or Advanced plan</td></tr>
+<tr><td><strong>Gallabox</strong></td><td>AI agents on WhatsApp from Essential, ₹6,999 a month billed quarterly, with 2,000 AI credits</td><td>Inside the plan’s credits if each reply uses one credit, plus <strong>₹132</strong> in service replies at ₹0.1323</td><td>Basic’s 500 credits cover web AI agents only. One reply can use several credits, because knowledge base lookups count too. Top-ups are ₹1,000 for 5,000 credits</td></tr>
+</tbody>
+</table>
+</div>
+<p>Three things separate a proper AI reply from a demo:</p>
+<ul>
+<li><strong>It answers from your store.</strong> Load your catalog, shipping, return and COD policies first, then test a question your customers really ask.</li>
+<li><strong>It knows when to stop.</strong> When an agent takes over a chat in TopEdge AI, the AI and the flows pause on that thread until the agent releases it.</li>
+<li><strong>It does not spend on easy questions.</strong> TopEdge AI’s <a href="/features/intent-detection">intent detection</a> matches trained phrases, Hinglish included, to intents such as shipping, returns and COD. The model is called only when nothing matches.</li>
+</ul>
+<figure class="mkt-blog-figure">
+<img src="/aiii/27.webp" alt="TopEdge AI AI keys screen: choose Gemini or OpenAI, paste your own API key and pick a model, each shown with its estimated cost per message" width="1600" height="1600" loading="lazy" decoding="async" />
+<figcaption>The AI keys screen in TopEdge AI. You pick the provider and model, and the screen shows each model’s estimated cost per message before you save.</figcaption>
+</figure>
+<p><strong>Where the others are better:</strong> AiSensy and Interakt work without a model account of your own, and AiSensy’s fixed ₹1,350 is easy to budget. With TopEdge AI the AI bill sits with OpenAI, Anthropic or Google, so someone on your team has to own that account. Setup is in the <a href="/features/ai-brain">AI Brain</a> guide.</p>
+
 <h2>AiSensy alternative comparison: six WhatsApp platforms side by side</h2>
 <p>Meta charges the same India rate whichever software sends the message, so the Meta side of the bill is identical on all six. What differs is the software fee, whether the vendor adds its own charge on top, and how much of a Shopify store it can actually reach.</p>
 <div class="mkt-blog-table-wrap">
@@ -919,10 +932,10 @@ ${faqHtml(WATI_FAQS)}
 <thead><tr><th>Platform</th><th>Built around</th><th>Markup on Meta rates</th><th>Shopify depth</th><th>Best for</th></tr></thead>
 <tbody>
 <tr><td><strong>TopEdge AI</strong></td><td>Shopify order lifecycle on WhatsApp</td><td>None. Meta rates passed through at <strong>₹0.1150</strong> and <strong>₹0.8631</strong></td><td>Native cart recovery, COD confirmation, COD to prepaid, warranty</td><td>Indian D2C stores on Shopify</td></tr>
-<tr><td><strong>AiSensy</strong></td><td>WhatsApp broadcasts and chatbot flows</td><td>Yes: <strong>₹1.09</strong> marketing and <strong>₹0.145</strong> utility vs Meta’s <strong>₹0.8631</strong> and <strong>₹0.1150</strong>, about 26% (published, read 19 Nov 2026)</td><td>Shopify app with abandoned cart, COD confirmation and order updates; COD to prepaid not named</td><td>Campaign-led businesses with a big list</td></tr>
-<tr><td><strong>Interakt</strong></td><td>WhatsApp plus a sales CRM</td><td>Yes on Growth: <strong>₹0.958</strong> marketing and <strong>₹0.150</strong> utility (published, read 7 Nov 2026). AI billed separately at <strong>₹0.50</strong> per AI message after 100 free</td><td>Shopify templates, COD to prepaid on higher tiers</td><td>Stores that want CRM and WhatsApp in one place</td></tr>
-<tr><td><strong>WATI</strong></td><td>Shared team inbox and agents</td><td>Yes: <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">its Growth rate card</a> lists <strong>₹1.0357</strong> marketing and <strong>₹0.1495</strong> utility on Growth (read 7 Nov 2026)</td><td>Shopify app, support-first rather than journey-first</td><td>Support desks with several agents</td></tr>
-<tr><td><strong>Gallabox</strong></td><td>WhatsApp CRM, drag and drop chatbot builder</td><td>Yes: <a href="https://docs.gallabox.com/pricing-and-billing/whatsapp-pricing/rate-card" target="_blank" rel="noopener noreferrer">its INR rate card</a> lists <strong>₹0.9926</strong> marketing and <strong>₹0.1323</strong> utility, about 15% (read 19 Nov 2026)</td><td>Shopify integration on Basic: cart reminders, order updates including COD, COD to prepaid</td><td>Sales teams that qualify leads over WhatsApp</td></tr>
+<tr><td><strong>AiSensy</strong></td><td>WhatsApp broadcasts and chatbot flows</td><td>Yes: <strong>₹1.09</strong> marketing and <strong>₹0.145</strong> utility vs Meta’s <strong>₹0.8631</strong> and <strong>₹0.1150</strong>, about 26% (published, checked 9 Dec 2026)</td><td>Shopify app with abandoned cart, COD confirmation and order updates; COD to prepaid not named</td><td>Campaign-led businesses with a big list</td></tr>
+<tr><td><strong>Interakt</strong></td><td>WhatsApp plus a sales CRM</td><td>Yes on Growth: <strong>₹0.958</strong> marketing and <strong>₹0.150</strong> utility (published, checked 9 Dec 2026). AI billed separately at <strong>₹0.50</strong> per AI message after 100 free</td><td>Shopify templates, COD to prepaid on higher tiers</td><td>Stores that want CRM and WhatsApp in one place</td></tr>
+<tr><td><strong>WATI</strong></td><td>Shared team inbox and agents</td><td>Yes: <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">its Growth rate card</a> lists <strong>₹1.0357</strong> marketing and <strong>₹0.1495</strong> utility on Growth (checked 9 Dec 2026)</td><td>Shopify app, support-first rather than journey-first</td><td>Support desks with several agents</td></tr>
+<tr><td><strong>Gallabox</strong></td><td>WhatsApp CRM, drag and drop chatbot builder</td><td>Yes: <a href="https://docs.gallabox.com/pricing-and-billing/whatsapp-pricing/rate-card" target="_blank" rel="noopener noreferrer">its INR rate card</a> lists <strong>₹0.9926</strong> marketing and <strong>₹0.1323</strong> utility, about 15% (checked 9 Dec 2026)</td><td>Shopify add-on at $5 a month on any plan: cart reminders, order updates including COD, COD to prepaid</td><td>Sales teams that qualify leads over WhatsApp</td></tr>
 <tr><td><strong>Twilio</strong></td><td>The raw API, billed per message in USD</td><td>Platform fee per message on top of Meta charges</td><td>None out of the box; you build it</td><td>Teams with developers who want full control</td></tr>
 </tbody>
 </table>
@@ -936,7 +949,7 @@ ${faqHtml(WATI_FAQS)}
 <li><strong>AI is a second add-on.</strong> The AI Chat Agent is ₹1,350 a month for 1,000 AI messages, and each AI reply also counts as a service message.</li>
 <li><strong>COD to prepaid is not named.</strong> AiSensy’s Shopify App Store listing names abandoned cart, COD confirmation and order notifications. It does not name COD to prepaid conversion, so test that flow on a trial before you rely on it.</li>
 </ul>
-<p>None of these is a flaw on its own. They matter when volume grows and the bill stops tracking your order count. All four were read on aisensy.com/pricing and AiSensy’s Shopify listing on 19 November 2026.</p>
+<p>None of these is a flaw on its own. They matter when volume grows and the bill stops tracking your order count. All four were checked on aisensy.com/pricing and AiSensy’s Shopify listing on 9 December 2026.</p>
 
 <h2>The service message markup: ₹0.145 against Meta’s ₹0.115</h2>
 <p>Most "platform charges apply" claims are impossible to check. This one is not, because both numbers are published.</p>
@@ -967,7 +980,7 @@ ${faqHtml(WATI_FAQS)}
 <li>No automation triggered by Shopify events, which is the part that earns money.</li>
 <li>Vendor branding on messages, on some tools.</li>
 </ul>
-<p>AiSensy’s Free Forever plan, read on 19 November 2026, has no broadcasting, and every number gets 1,000 free service messages a month. The practical free option across this whole category is the <strong>free trial</strong>. AiSensy, Interakt and TopEdge AI all run one, and 14 days is long enough to connect your WhatsApp number, send real templates and watch a real COD order go through before any money changes hands. If a tool will not let you test the one flow you came for, that is the answer.</p>
+<p>AiSensy’s Free Forever plan has no broadcasting, and every number gets 1,000 free service messages a month. The practical free option across this whole category is the <strong>free trial</strong>. AiSensy, Interakt and TopEdge AI all run one, and 14 days is long enough to connect your WhatsApp number, send real templates and watch a real COD order go through before any money changes hands. If a tool will not let you test the one flow you came for, that is the answer.</p>
 <p>One genuinely free thing worth knowing: Shopify’s own abandoned checkout email is already included in your Shopify plan. If budget is the whole constraint, turn that on first and add WhatsApp when the order volume justifies it.</p>
 
 <h2>What people actually ask before choosing an AiSensy alternative</h2>
@@ -984,7 +997,7 @@ ${faqHtml(WATI_FAQS)}
 <p>TopEdge AI is our own app, so it comes first, stated as a comparison you can check rather than a claim.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Question</th><th>TopEdge AI</th><th>AiSensy (read 19 Nov 2026)</th></tr></thead>
+<thead><tr><th>Question</th><th>TopEdge AI</th><th>AiSensy (checked 9 Dec 2026)</th></tr></thead>
 <tbody>
 <tr><td>Service reply rate after 1,000 free</td><td><strong>₹0.1150</strong>, Meta’s rate, 0% markup</td><td><strong>₹0.145</strong> (published)</td></tr>
 <tr><td>Meta message markup</td><td>No markup on Meta rates</td><td>About 26% on marketing, utility and service</td></tr>
@@ -1009,47 +1022,47 @@ ${faqHtml(WATI_FAQS)}
 <p>Move to WATI if your bottleneck is <strong>people answering customers</strong> and you need several agents working one WhatsApp number without stepping on each other. Do not move to WATI expecting better broadcasting or deeper Shopify automation; that is not the job it is built for. Our full read is on the <a href="/blog/wati-alternative-shopify-india">WATI alternative</a> page and the <a href="/compare/topedge-vs-wati-vs-aisensy">TopEdge AI vs WATI vs AiSensy</a> three-way board.</p>
 
 <h2>AiSensy vs Gallabox: price, message rates and Shopify features</h2>
-<p>This is the comparison most readers reach this page for. Both are Indian, both are official Meta partners, and both publish their numbers, so it can be settled on figures. Every figure below was read on <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">aisensy.com/pricing</a>, <a href="https://gallabox.com/pricing" target="_blank" rel="noopener noreferrer">gallabox.com/pricing</a> and Gallabox’s INR rate card on 19 November 2026, on every billing view each page offers.</p>
-<p>For Gallabox’s full price list, re-read on 3 December 2026, see <a href="/blog/gallabox-pricing-india">Gallabox pricing in India</a>.</p>
+<p>This is the comparison most readers reach this page for. Both are Indian, both are official Meta partners, and both publish their numbers, so it can be settled on figures. Every figure below comes from <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">aisensy.com/pricing</a>, <a href="https://gallabox.com/pricing" target="_blank" rel="noopener noreferrer">gallabox.com/pricing</a> and Gallabox’s INR rate card, on every billing view each page offers. Prices checked 9 December 2026.</p>
+<p>For Gallabox’s full price list, see <a href="/blog/gallabox-pricing-india">Gallabox pricing in India</a>.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th></th><th>AiSensy</th><th>Gallabox</th></tr></thead>
 <tbody>
 <tr><td>Cheapest paid plan</td><td>Basic, <strong>₹1,500</strong> a month billed monthly (₹1,350 billed yearly)</td><td>Basic, <strong>₹2,999</strong> a month billed quarterly (₹2,399 billed yearly). No monthly billing</td></tr>
-<tr><td>Next plan up</td><td>Pro, ₹3,200 a month</td><td>Essential, ₹6,999 a month billed quarterly</td></tr>
+<tr><td>Next plan up</td><td>Pro, ₹3,200 a month</td><td>Essential, ₹6,999 a month billed quarterly (₹5,599 billed yearly)</td></tr>
 <tr><td>Marketing message, India</td><td>₹1.09, about 26% above Meta’s ₹0.8631</td><td>₹0.9926, about 15% above</td></tr>
 <tr><td>Utility and service message, India</td><td>₹0.145, about 26% above Meta’s ₹0.1150</td><td>₹0.1323, about 15% above</td></tr>
 <tr><td>Free service messages</td><td>1,000 a month per number</td><td>1,000 a month per number</td></tr>
 <tr><td>People on the entry plan</td><td>1 owner and 5 agents; ₹750 per extra agent</td><td>3 users, a hard cap; Essential has 6, then ₹1,200 per user</td></tr>
 <tr><td>Chatbot flow builder</td><td>Add-on, ₹2,500 a month</td><td>Included, with basic branching on Basic</td></tr>
-<tr><td>AI</td><td>Add-on, ₹1,350 a month for 1,000 AI messages</td><td>500 AI credits a month on Basic, 2,000 on Essential</td></tr>
-<tr><td>Shopify</td><td>Shopify app, ₹93.47 one-time, rated 4.1 from 57 reviews: abandoned cart, COD confirmation, order and shipping updates</td><td>Shopify is in the Basic integration list; its Shopify page names cart reminders, order updates including COD, and COD to prepaid</td></tr>
+<tr><td>AI</td><td>Add-on, ₹1,350 a month for 1,000 AI messages</td><td>500 AI credits a month on Basic for web AI agents; AI agents on WhatsApp start on Essential, with 2,000 credits</td></tr>
+<tr><td>Shopify</td><td>Shopify app, $1 one-time (₹92.74 on its listing), rated 4.1 from 55 reviews: abandoned cart, COD confirmation, order and shipping updates</td><td>Shopify add-on, $5 a month on its pricing page (₹463.70 a month on its Shopify listing); its Shopify page names cart reminders, order updates including COD, and COD to prepaid</td></tr>
 <tr><td>Channels</td><td>WhatsApp</td><td>WhatsApp, Instagram and a website chat widget</td></tr>
 </tbody>
 </table>
 </div>
 
 <h3>The same Shopify store on each, at 100, 500 and 1,500 orders</h3>
-<p>Per order we assume 20 marketing messages, 3 utility messages and 6 service replies, with the first 1,000 replies a month free. That is an estimate, not a benchmark, and it is the same mix as our <a href="/blog/aisensy-pricing-india">AiSensy pricing</a> page so the two can be read together. Totals are a month before GST: subscription plus messages.</p>
+<p>Per order we assume 20 marketing messages, 3 utility messages and 6 service replies, with the first 1,000 replies a month free. That mix is our working estimate, the same one our <a href="/blog/aisensy-pricing-india">AiSensy pricing</a> page uses. Totals are a month before GST: subscription plus messages, plus Gallabox’s ₹463.70 Shopify add-on on its rows.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Plan</th><th>100 orders</th><th>500 orders</th><th>1,500 orders</th></tr></thead>
 <tbody>
 <tr><td>AiSensy Basic, billed monthly</td><td>₹3,724</td><td>₹12,908</td><td>₹36,013</td></tr>
 <tr><td>AiSensy Basic plus Chatbot Flows</td><td>₹6,224</td><td>₹15,408</td><td>₹38,513</td></tr>
-<tr><td>Gallabox Basic, billed quarterly</td><td>₹5,024</td><td>₹13,388</td><td>₹34,431, or ₹38,431 on Essential</td></tr>
-<tr><td>TopEdge AI on the Shopify App Store (ours)</td><td>₹3,546, Launch</td><td>₹12,699, Growth</td><td>₹33,439, Scale</td></tr>
+<tr><td>Gallabox Basic, billed quarterly, with its Shopify add-on</td><td>₹5,488</td><td>₹13,852</td><td>₹34,894, or ₹38,894 on Essential</td></tr>
+<tr><td>TopEdge AI on topedgeai.com, before GST (ours)</td><td>₹3,455, Launch</td><td>₹12,423, Growth</td><td>₹32,839, Scale</td></tr>
 </tbody>
 </table>
 </div>
 <ul>
-<li><strong>At 100 orders AiSensy wins by about ₹1,300 a month,</strong> because Gallabox’s ₹2,999 floor is twice AiSensy’s ₹1,500.</li>
-<li><strong>At 500 orders the gap is about ₹480.</strong> Gallabox’s lower rates save about ₹1,018 on the messages, which almost cancels the plan difference.</li>
-<li><strong>Add Chatbot Flows, which Gallabox includes, and Gallabox is cheaper at every volume:</strong> by about ₹1,200 at 100 orders, ₹2,020 at 500 and ₹4,082 at 1,500.</li>
+<li><strong>At 100 orders AiSensy wins by about ₹1,764 a month,</strong> because Gallabox’s ₹2,999 floor is twice AiSensy’s ₹1,500, and the Shopify add-on comes on top.</li>
+<li><strong>At 500 orders the gap is about ₹944.</strong> Gallabox’s lower rates save about ₹1,018 on the messages, against ₹1,963 more for the plan and the Shopify add-on.</li>
+<li><strong>Add Chatbot Flows, which Gallabox includes, and Gallabox is cheaper at every volume:</strong> by about ₹736 at 100 orders, ₹1,556 at 500 and ₹3,618 at 1,500.</li>
 <li><strong>Gallabox wants a quarter up front:</strong> ₹8,997 for Basic, against ₹1,500 a month on AiSensy that you can stop any month.</li>
-<li><strong>At 1,500 orders</strong> that mix is 30,000 marketing messages a month. Gallabox caps broadcast contacts per plan, so check your plan’s limit before you budget. If your campaigns need Essential, the bill rises to about ₹38,431.</li>
+<li><strong>At 1,500 orders</strong> that mix is 30,000 marketing messages a month. Gallabox caps broadcast contacts per plan, so check your plan’s limit before you budget. If your campaigns need Essential, the bill rises to about ₹38,894.</li>
 </ul>
-<p>TopEdge AI’s App Store rupee figures are Shopify’s estimates from 9 November 2026 for $19, $39 and $65 a month. On topedgeai.com the plans are ₹1,999, ₹3,999 and ₹6,499 including 18% GST, or ₹1,694, ₹3,389 and ₹5,508 before it, which comes to about ₹3,455, ₹12,422 and ₹32,838 before GST on the same mix.</p>
+<p>The TopEdge AI row uses our topedgeai.com prices before GST: ₹1,694, ₹3,389 and ₹5,508, which are ₹1,999, ₹3,999 and ₹6,499 including 18% GST. Messages are at Meta’s own rates. On the Shopify App Store the same plans are $19, $39 and $65 a month, billed by Shopify in USD.</p>
 
 <h3>Where Gallabox is the better pick</h3>
 <ul>
@@ -1065,7 +1078,7 @@ ${faqHtml(WATI_FAQS)}
 <li>You want to pay monthly and stop any month. Gallabox bills quarterly at the shortest.</li>
 <li>More than three people answer your WhatsApp. AiSensy Basic includes an owner and five agents; Gallabox Basic stops at three users.</li>
 <li>You mostly broadcast and do not need flows. At low volume ₹1,500 beats Gallabox’s ₹2,999 floor.</li>
-<li>You want a Shopify app with reviews behind it: 4.1 from 57 on the Shopify App Store.</li>
+<li>You want a Shopify app with reviews behind it: 4.1 from 55 on the Shopify App Store.</li>
 </ul>
 <p>Neither is built only for Shopify. If your WhatsApp is mostly cart recovery, <a href="/features/cod-confirmation">COD confirmation</a> and <a href="/shopify-whatsapp-order-notifications">order updates</a> on a Shopify store, TopEdge AI is the third option: Meta’s rates with no markup, COD confirmation on every plan and COD to prepaid from Growth. It works only on Shopify, caps at 1,500 orders a month and has no App Store reviews yet. Plans are on our <a href="/pricing">pricing page</a>.</p>
 
@@ -1131,7 +1144,7 @@ ${faqHtml(AISENSY_FAQS)}
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
 
 <p>Related: <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>, <a href="/pricing">TopEdge AI pricing</a>, <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation on WhatsApp</a>, <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">COD to prepaid on WhatsApp</a>.</p>
-<p class="mkt-blog-footnote">AiSensy’s plans, add-ons and per-message rates were read off <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy’s own pricing page</a> on its monthly, quarterly and yearly views, and its features off its <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">Shopify App Store listing</a>, on 19 November 2026. Gallabox’s plans were read off <a href="https://gallabox.com/pricing" target="_blank" rel="noopener noreferrer">its pricing page</a> on both billing views, its rates off its INR rate card and its Shopify features off <a href="https://gallabox.com/whatsapp-integrations/shopify" target="_blank" rel="noopener noreferrer">its Shopify integration page</a>, all on 19 November 2026. Interakt’s ₹2,799 Growth plan, ₹3,000 AI add-on, 100 free AI messages and ₹0.50 per AI message were read off <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a> on 19 November 2026, and WATI’s rates off its Growth rate card on 7 November 2026. Twilio is described from its public product pages and carries no price on purpose. Remaining statements reflect public listings and our own research. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
+<p class="mkt-blog-footnote">Sources: <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing</a> (monthly, quarterly and yearly views) and its <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">Shopify App Store listing</a>; <a href="https://gallabox.com/pricing" target="_blank" rel="noopener noreferrer">Gallabox pricing</a> (quarterly and yearly views), its <a href="https://docs.gallabox.com/pricing-and-billing/whatsapp-pricing/rate-card" target="_blank" rel="noopener noreferrer">INR rate card</a>, <a href="https://gallabox.com/whatsapp-integrations/shopify" target="_blank" rel="noopener noreferrer">Shopify page</a> and <a href="https://apps.shopify.com/gallabox" target="_blank" rel="noopener noreferrer">Shopify listing</a>; <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt pricing</a>; WATI’s Growth rate card. All checked 9 December 2026. Twilio carries no price because we have not priced it. Meta rates: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">WhatsApp Business Platform pricing</a>. Template rules: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
 `,
   },
   {

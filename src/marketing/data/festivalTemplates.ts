@@ -222,6 +222,18 @@ export type Festival = {
   watchOut: string;
 
   faqs: { question: string; answer: string }[];
+  /**
+   * The page's own content date, set only when this festival's copy changed on
+   * its own. The sitemap uses it as lastmod; without it the page falls back to
+   * the shared marketing date.
+   */
+  updated?: string;
+  /**
+   * A send plan for this festival, where the generic T-10 to T-1 windows would
+   * contradict the page's own advice. Christmas is the case: its last offer has
+   * to go out on the shipping cut-off, days before the 25th.
+   */
+  sendPlan?: Partial<Record<FestivalStageId, { offsetFrom: number; offsetTo: number; timing: string }>>;
 };
 
 /* ────────────────────────────────────────────────────────────────────────────
@@ -1692,6 +1704,7 @@ export const FESTIVALS: Festival[] = [
   },
   {
     slug: 'christmas',
+    updated: '2026-12-09',
     catalogName: 'Christmas',
     name: 'Christmas',
     shortName: 'Christmas',
@@ -1713,7 +1726,7 @@ export const FESTIVALS: Festival[] = [
     subtitle:
       'Four free Christmas WhatsApp templates built around your shipping cut-off, ready to copy, edit and submit to Meta.',
     answerFirst:
-      'The longest lead time of any festival here, and the hardest deadline. Nationwide delivery stops being reliable around the 20th, so that is your last offer: not the 23rd.',
+      'The hardest deadline of any festival here: your last offer goes out on your shipping cut-off, not on the 23rd. That is the last day an order still reaches your furthest customer by the 24th.',
     peak:
       '10 December to 20 December, ending at your shipping cut-off rather than at the date.',
     buyerIntent:
@@ -1729,12 +1742,17 @@ export const FESTIVALS: Festival[] = [
     targeting:
       'The whole opted-in list for gifting, with a tighter segment in Kerala, Goa, the North East and metro Christian communities for the observance-led products. Corporate buyers should be contacted by the first week of December.',
     watchOut:
-      'Letting the final offer sit until the 22nd or 23rd because the date is the 25th. Nationwide courier delivery stops being reliable around the 20th, and a Christmas gift that arrives on the 27th is a refund. Make your cut-off date the headline of the flash-sale message, not a footnote.',
+      'Letting the final offer sit until the 22nd or 23rd because the date is the 25th. Count your courier’s slowest delivery time back from the 24th to find your cut-off, because a Christmas gift that arrives on the 27th is a refund. Make that cut-off date the headline of the flash-sale message, not a footnote.',
+    sendPlan: {
+      'early-access': { offsetFrom: -17, offsetTo: -15, timing: '15 to 17 days before' },
+      'gift-guide': { offsetFrom: -11, offsetTo: -9, timing: '9 to 11 days before' },
+      'flash-sale': { offsetFrom: -6, offsetTo: -5, timing: 'On your shipping cut-off' },
+    },
     faqs: [
       {
         question: 'When should a Christmas WhatsApp campaign start in India?',
         answer:
-          'Around 8 to 10 December for early access, with gift picks about the 15th and the final offer on your shipping cut-off: usually the 19th or 20th for nationwide delivery. Corporate gifting should be approached in the first week of the month.',
+          'Around 8 to 10 December for early access, with gift picks from the 14th to the 16th and the final offer on your shipping cut-off. Find the cut-off by counting your courier’s slowest delivery time back from the 24th; this plan uses the 19th or 20th. Corporate gifting should be approached in the first week of the month.',
       },
       {
         question: 'What should the last Christmas message say?',
@@ -1885,11 +1903,23 @@ export const FESTIVAL_SLUGS = FESTIVALS.map((f) => f.slug);
  * with the year rather than freezing at whatever was next when the page was
  * prerendered.
  */
+/** The stage as this festival runs it: its own send plan when it has one. */
+export function festivalStage(festival: Festival, stage: FestivalStage): FestivalStage {
+  const plan = festival.sendPlan?.[stage.id];
+  return plan ? { ...stage, ...plan } : stage;
+}
+
+/** "7 to 10 days before", or the festival's own wording for that stage. */
+export function stageTiming(festival: Festival, stage: FestivalStage): string {
+  return festivalStage(festival, stage).timing;
+}
+
 export function stageSendWindow(
   festival: Festival,
-  stage: FestivalStage,
+  baseStage: FestivalStage,
   now: Date = new Date(),
 ): string {
+  const stage = festivalStage(festival, baseStage);
   const { date } = festivalTiming(festival, now);
   if (!date) return stage.timing;
 

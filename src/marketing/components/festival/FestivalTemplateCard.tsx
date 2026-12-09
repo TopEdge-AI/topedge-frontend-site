@@ -6,6 +6,7 @@ import {
   FESTIVAL_MARKETING_RATE,
   festivalPath,
   stageSendWindow,
+  stageTiming,
   type FestivalTemplateItem,
 } from '../../data/festivalTemplates';
 import { templateBodyText } from '../../lib/templateExport';
@@ -92,7 +93,7 @@ export default function FestivalTemplateCard({
           lines inside a 300px card.
         */}
         <p className="mkt-ftc__meta">
-          <span>{stage.timing}</span>
+          <span>{stageTiming(festival, stage)}</span>
           <span aria-hidden>·</span>
           <span>
             Marketing <span className="mkt-ftc__rate">{FESTIVAL_MARKETING_RATE}</span>

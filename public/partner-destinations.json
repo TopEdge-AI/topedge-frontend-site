@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T05:27:59.657Z",
+  "generatedAt": "2026-12-09T04:34:42.850Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -255,7 +255,7 @@
     },
     {
       "path": "/blog/aisensy-alternative-shopify-india",
-      "label": "AiSensy Alternative (2027): AiSensy vs Gallabox",
+      "label": "AiSensy Alternative (2027): AI Replies, Cost, Gallabox",
       "group": "blog"
     },
     {
@@ -286,6 +286,11 @@
     {
       "path": "/blog/gallabox-pricing-india",
       "label": "Gallabox Pricing in India (2027): Plans, Rates",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/bitespeed-pricing-india",
+      "label": "Bitespeed Pricing India 2027: Cost and Lock-in",
       "group": "blog"
     },
     {

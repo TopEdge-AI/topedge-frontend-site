@@ -60,8 +60,22 @@ const compareBoardDates = new Map(
   ].map(([, slug, updated]) => [`/compare/${slug}`, updated]),
 );
 
+/**
+ * A festival page's own content date (festivalTemplates.ts `updated`), set only
+ * when that one page's copy changed. The other festival pages keep the shared
+ * date, so editing Christmas does not move the lastmod of all 26.
+ */
+const festivalDates = new Map(
+  [
+    ...fs
+      .readFileSync(path.join(root, 'src/marketing/data/festivalTemplates.ts'), 'utf8')
+      .matchAll(/^    slug: '([a-z0-9-]+)',\n    updated: '(\d{4}-\d{2}-\d{2})'/gm),
+  ].map(([, slug, updated]) => [`/whatsapp-festival-templates/${slug}`, updated]),
+);
+
 function lastmodFor(p) {
   if (compareBoardDates.has(p)) return compareBoardDates.get(p);
+  if (festivalDates.has(p)) return festivalDates.get(p);
   if (docDates.has(p)) return docDates.get(p);
   if (p === '/') return dates.home || dates.featurePages;
   if (p === '/pricing') return dates.pricing;

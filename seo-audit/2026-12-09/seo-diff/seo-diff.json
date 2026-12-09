@@ -1,0 +1,52 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-09",
+ "results": [
+  {
+   "route": "/whatsapp-festival-templates/christmas",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1285,
+    1311
+   ]
+  },
+  {
+   "route": "/blog/getgabs-alternative-shopify-whatsapp",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1800,
+    1803
+   ]
+  },
+  {
+   "route": "/blog/dondy-alternative-shopify-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2016,
+    2021
+   ]
+  },
+  {
+   "route": "/blog/aisensy-alternative-shopify-india",
+   "hard": [
+    "title: \"AiSensy Alternative (2027): AiSensy vs Gallabox | TopEdge AI\" → \"AiSensy Alternative (2027): AI Replies, Cost, Gallabox\"",
+    "description: \"AiSensy alternative for Shopify India: AiSensy vs Gallabox priced at 100, 500 and 1,500 orders, plus Interakt, WATI and TopEdge AI. Read 19 Nov 2026.\" → \"AiSensy alternative for Shopify India: which tools include AI replies, what 1,000 AI replies cost on each, and AiSensy vs Gallabox at 100 to 1,500 orders.\"",
+    "h1: \"AiSensy Alternative (2027): AiSensy vs Gallabox\" → \"AiSensy Alternative (2027): AI Replies, Cost, Gallabox\""
+   ],
+   "soft": [
+    "ogTitle: \"AiSensy Alternative (2027): AiSensy vs Gallabox | TopEdge AI\" → \"AiSensy Alternative (2027): AI Replies, Cost, Gallabox\"",
+    "ogImage: \"https://topedgeai.com/blog/aisensy-alternative-shopify-india.jpg\" → \"https://topedgeai.com/blog/aisensy-alternative-shopify-india-v2.jpg\"",
+    "h2 added (1): Which AiSensy alternative has proper AI replies for a D2C brand?",
+    "h3 removed (3): What do Indian store owners ask before leaving AiSensy? · What should I test before switching from AiSensy? · How long does it take to move from AiSensy to another platform?",
+    "words: 5330 → 5604 (+274)"
+   ],
+   "words": [
+    5330,
+    5604
+   ]
+  }
+ ]
+}
