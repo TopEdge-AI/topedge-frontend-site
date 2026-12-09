@@ -7,9 +7,10 @@ import brands from '../../data/trustBrands.json';
  * with the landing pages (src/marketing/data/trustBrands.json).
  */
 export default function HomeTrust({ onStage = false }: { onStage?: boolean }) {
-  // The extra copies only give the CSS loop something to scroll into. They are
-  // hidden from readers and crawlers so no name is read twice.
-  const track = [...brands, ...brands, ...brands, ...brands];
+  // The extra copy only gives the CSS loop something to scroll into (one copy of the
+  // fourteen logos is wider than the strip). It is hidden from readers and crawlers so
+  // no name is read twice.
+  const track = [...brands, ...brands];
 
   return (
     <div

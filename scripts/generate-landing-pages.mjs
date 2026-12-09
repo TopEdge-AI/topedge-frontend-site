@@ -61,7 +61,10 @@ const lpDir = path.join(__dirname, 'lp');
 // what paid for the content was finding waste (five star svgs collapsed into
 // one, markup indentation stripped from the output), and that is still the
 // first thing to try.
-const MAX_BYTES = 100 * 1024;
+// 9 Dec 2026: raised 1 KB because the owner asked the ribbon to carry six more brands
+// (fourteen logos). The waste went first: the ribbon dropped from three copies to two and
+// the named copy lost decoding="async" (about 1.1 KB), which still left it ~130 bytes over.
+const MAX_BYTES = 101 * 1024;
 
 // 6 December 2026. A Netlify build failed this check at 102,429 bytes on a page
 // that measured 102,210 on a laptop. Nothing was wrong with either number: the
@@ -1221,15 +1224,17 @@ const pillarsHtml = (items) =>
 // Owner, 8 Dec 2026: the ribbon now carries the same colour logos as the home hero and
 // /lp/suite (src/marketing/data/trustBrands.json), bigger, wider and always moving.
 const TRUST_BRANDS = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
-// Three copies (eight logos run wider than the old five) keep the page inside its byte
-// budget; base.css moves the track one copy (-33.333%) per lap.
-const stripHtml = [0, 1, 2]
+// Owner, 9 Dec 2026: fourteen logos now (the six big brands from the printed letter first).
+// One copy is about 2,400px wide, wider than the 76rem window, so two copies loop
+// seamlessly and keep the page inside its byte budget; base.css moves the track one
+// copy (-50%) per lap.
+const stripHtml = [0, 1]
   .flatMap((copy) =>
     TRUST_BRANDS.map(
       (b) =>
         copy
           ? `<li aria-hidden="true"><img src="${b.src}" alt="" width="${b.w}" height="112"></li>`
-          : `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112" decoding="async"></li>`,
+          : `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112"></li>`,
     ),
   )
   .join('');
@@ -1617,11 +1622,12 @@ const waLink = (text) => `https://wa.me/${COMPANY_PHONE_E164}?text=${encodeURICo
 const suiteWa = (text) => waLink(`Hi TopEdge AI, I saw your ad. ${text}`);
 // Each card names the moment the sale is lost, then what the suite does about it.
 const SUITE_CARDS = [
-  ['pixel', 'They looked. You never knew.', 'Now you see what they viewed and where they left.'],
-  ['optin', 'They left. No number, no second chance.', 'An offer popup gets their WhatsApp before they go.'],
-  ['cart', 'They were one tap from paying.', 'A WhatsApp reminder brings them back, and stops when they buy.'],
-  ['cod', 'They ordered COD. Then changed their mind.', 'Find out on WhatsApp before you pay for shipping.'],
-  ['campaigns', 'They loved it. Then forgot you.', 'One message to the right people, with the cost shown first.'],
+  // Owner, 9 Dec 2026: the first five cards are titled by the feature, not the moment.
+  ['pixel', 'Advance Website Tracking', 'Now you see what they viewed and where they left.'],
+  ['optin', 'Website Widget Tools', 'An offer popup gets visitor information before they go.'],
+  ['cart', 'Abandoned-Cart Recovery', 'A WhatsApp reminder brings them back, and stops when they buy.'],
+  ['cod', 'Confirm Cash-On-Delivery Orders', 'Find out on WhatsApp before you pay for shipping.'],
+  ['campaigns', 'Customer-Groups builder', 'One message to the right people, with the cost shown first.'],
   ['profit', 'Sales went up. Did your profit?', 'See what you really kept, after costs.'],
 ];
 // This page takes paid clicks: the font and the poster for this screen start first, and
@@ -1646,7 +1652,7 @@ function suiteMap() {
     FILM_SM: cdnShort('/marketing/demos/topedge-launch-v6-portrait.mp4'),
     FILM_POSTER: '/marketing/demos/topedge-launch-poster-v6.webp',
     FILM_POSTER_SM: '/marketing/demos/topedge-launch-poster-v6-portrait.webp',
-    BRANDS: [0, 1, 2, 3]
+    BRANDS: [0, 1]
       .flatMap((copy) =>
         brands.map(
           (b) => copy

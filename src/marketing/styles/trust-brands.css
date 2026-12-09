@@ -11,7 +11,7 @@
   justify-content: flex-start !important;
   width: max-content !important;
   gap: 0 !important;
-  animation: trust-brands-loop 60s linear infinite !important;
+  animation: trust-brands-loop 52s linear infinite !important;
 }
 .home-trust-logos--brands .home-trust-logos__item {
   display: inline-flex !important;
@@ -27,7 +27,7 @@
 @media (max-width: 767px) {
   .home-trust-logos--brands .home-trust-logos__item { padding: 0 1rem !important; }
   .home-trust-logos--brands .home-trust-logos__item img { height: 40px !important; }
-  .home-trust-logos--brands .home-trust-logos__track { animation-duration: 44s !important; }
+  .home-trust-logos--brands .home-trust-logos__track { animation-duration: 39s !important; }
 }
 @media (prefers-reduced-motion: reduce) {
   .home-trust-logos--brands .home-trust-logos__track {

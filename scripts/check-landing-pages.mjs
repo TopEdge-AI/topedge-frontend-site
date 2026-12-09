@@ -464,7 +464,7 @@ for (const b of trustBrands) must(strip.includes(b.src), `the band is not showin
 // page has a byte budget). Exactly one copy is announced: a screen reader hearing the
 // same companies three times is worse than hearing them none.
 const marks = strip.match(/<li[^>]*>\s*<img [^>]*>/g) || [];
-must(marks.length === trustBrands.length * 3, `expected three copies of ${trustBrands.length} logos in the ribbon, found ${marks.length}`);
+must(marks.length === trustBrands.length * 2, `expected two copies of ${trustBrands.length} logos in the ribbon, found ${marks.length}`);
 const named = marks.filter((m) => !/aria-hidden/.test(m));
 must(named.length === trustBrands.length, `${named.length} logo copies are announced; exactly one copy should be`);
 for (const m of named) must(/\balt="[^"]{3,}"/.test(m), 'an announced logo in the ribbon has no alt text');
@@ -479,7 +479,7 @@ must(/prefers-reduced-motion[\s\S]*?\.trust-marks\{[^}]*flex-wrap:wrap/.test(htm
 // both ends, and the track travels exactly one of its three copies per lap.
 must(/@media\(min-width:900px\)[\s\S]*?\.mq\{width:min\(88%,76rem\)\}/.test(html), 'the logo ribbon is no longer the wide desktop band');
 must(/\.mq\{[^}]*mask-image:linear-gradient\(90deg,transparent,#000 9%,#000 91%,transparent\)/.test(html), '.mq is not faded at both ends');
-must(/@keyframes mq\{from\{transform:translateX\(0\)\}to\{transform:translateX\(-33\.3333%\)\}\}/.test(html), 'the ribbon travel no longer matches its three copies; the loop will jump');
+must(/@keyframes mq\{from\{transform:translateX\(0\)\}to\{transform:translateX\(-50%\)\}\}/.test(html), 'the ribbon travel no longer matches its two copies; the loop will jump');
 // The band is flat white and the hero's gradient stops on its own edge, so the
 // two meet on a line. The owner asked for the line after seeing the version
 // where the violet bled down into the band and neither surface had an edge.

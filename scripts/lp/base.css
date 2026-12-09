@@ -416,13 +416,13 @@ section{padding:3.75rem 0}
    blank opens at the right edge mid-lap. Capping the window fixes it at any
    viewport, where adding copies only pushes the failure wider. */
 .mq{position:relative;width:calc(100% - 2.5rem);margin:.9rem auto 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
-.trust-marks{display:flex;width:max-content;align-items:center;list-style:none;margin:0;padding:0;animation:mq 42s linear infinite}
+.trust-marks{display:flex;width:max-content;align-items:center;list-style:none;margin:0;padding:0;animation:mq 73s linear infinite}
 .trust-marks li{flex:none;margin-right:4.5rem}
 .mq:hover .trust-marks{animation-play-state:paused}
 /* The files are white-on-transparent, made for a dark band. brightness(0) gives
    the flat dark mark a logo wall on white wants, with the alpha intact. */
 .trust-marks img{display:block;height:54px;width:auto;max-width:none;object-fit:contain}
-@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-33.3333%)}}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 /* The platform marks, under the price. */
 .badges{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1.4rem 3.2rem;list-style:none;margin:2.4rem auto 0;padding:0}
 .badges img{display:block;height:96px;width:auto;object-fit:contain}
@@ -575,7 +575,7 @@ section{padding:3.75rem 0}
  .bx:hover .pane--wa,.bx:hover .pane--ask,.bx:hover .pane--aud{transform:none}
  /* No marquee below 900px, so the per-item margin that keeps the track's
     loop seamless goes back to being a gap, or each mark takes its own row. */
- .trust-marks{animation-duration:34s}
+ .trust-marks{animation-duration:60s}
  .trust-marks li{margin-right:2.4rem}
  .trust-marks img{height:42px}
  .mq{width:100%}
