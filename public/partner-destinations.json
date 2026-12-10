@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T04:55:36.484Z",
+  "generatedAt": "2026-12-10T05:14:47.573Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -294,8 +294,8 @@
       "group": "blog"
     },
     {
-      "path": "/blog/fake-cod-orders-shopify-india",
-      "label": "Fake COD Orders on Shopify (2027): How to Stop Them",
+      "path": "/blog/how-to-stop-fake-cod-orders-shopify",
+      "label": "How to Stop Fake COD Orders on Shopify (2027)",
       "group": "blog"
     },
     {

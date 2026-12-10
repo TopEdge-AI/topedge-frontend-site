@@ -22,7 +22,7 @@ Reply:
 >
 > One small addition to step 6: send one reminder to people who don't answer, then stop and apply your rule (call high-value orders, hold or ship the rest). More than two messages starts to feel like chasing.
 
-Link: none. The reply answers fully without one. If someone asks for a walkthrough, link https://topedgeai.com/blog/fake-cod-orders-shopify-india in a follow-up.
+Link: none. The reply answers fully without one. If someone asks for a walkthrough, link https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify in a follow-up.
 
 ## 2. Five merchant or partner contacts: not drafted today
 

@@ -1889,7 +1889,7 @@ ${verdict(`<p><strong>To convert a COD order to prepaid, confirm it on WhatsApp 
 <h2>What is COD to prepaid conversion, and how is it different from COD confirmation?</h2>
 <p><strong>COD to prepaid conversion turns an order placed with cash on delivery into one paid online before dispatch. COD confirmation only checks that the buyer still wants it.</strong></p>
 <p>They are two different jobs, and most stores need both. Running the second without the first is the expensive mistake in this whole topic.</p>
-<p>Confirmation is also how you catch orders nobody meant to receive: see <a href="/blog/fake-cod-orders-shopify-india">how to stop fake COD orders on Shopify</a>.</p>
+<p>Confirmation is also how you catch orders nobody meant to receive: see <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a>.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>What changes</th><th>COD confirmation</th><th>COD to prepaid conversion</th></tr></thead>
@@ -4562,16 +4562,16 @@ ${faqHtml(BITESPEED_PRICING_FAQS, 'Frequently asked questions about Bitespeed pr
   },
   {
     id: 73,
-    title: 'Fake COD Orders on Shopify (2027): How to Stop Them',
+    title: 'How to Stop Fake COD Orders on Shopify (2027)',
     description:
-      'Stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, why Shopify’s fraud check skips COD, and the cost sums.',
+      'How to stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, see why Shopify’s fraud check skips COD, and the costs.',
     summary: [
       'Ship only the COD orders the buyer confirms. Ask on WhatsApp with Confirm and Cancel buttons before you book the courier.',
       'Shopify’s fraud analysis will not flag them. It checks online card payments, and a COD order has no card.',
       'One confirmation costs ₹0.115. One parcel that comes back costs ₹180 to ₹240 in shipping alone.',
       'An OTP proves the phone number is real. Only a confirmation proves the buyer still wants the parcel.',
     ],
-    slug: 'fake-cod-orders-shopify-india',
+    slug: 'how-to-stop-fake-cod-orders-shopify',
     date: '2026-12-10',
     readTime: '7 min',
     category: 'COD',
@@ -4593,7 +4593,7 @@ ${faqHtml(BITESPEED_PRICING_FAQS, 'Frequently asked questions about Bitespeed pr
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>Confirm every COD order on WhatsApp before you book the courier, and ship only the ones the buyer confirms. One confirmation costs <strong>₹0.115</strong> at Meta’s India rate. One parcel that comes back costs <strong>₹180 to ₹240</strong> in shipping alone. Shopify’s own fraud check will not catch these orders, because it is built for card payments.</p>
+<p>To stop fake COD orders on Shopify, confirm every COD order on WhatsApp before you book the courier, and ship only the ones the buyer confirms. One confirmation costs <strong>₹0.115</strong> at Meta’s India rate. One parcel that comes back costs <strong>₹180 to ₹240</strong> in shipping alone. Shopify’s own fraud check will not catch these orders, because it is built for card payments.</p>
 </details>
 
 <p>TopEdge AI, our own app, sends these confirmations, so this guide also says where it is the wrong fix. For the wider return problem, start with <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a>.</p>

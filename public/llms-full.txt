@@ -710,11 +710,11 @@ Sourcing: Shopify Messaging read 7 December 2026 in the Shopify Help Center (Wha
 
 ## Playbooks
 
-### Fake COD Orders on Shopify (2027): How to Stop Them
+### How to Stop Fake COD Orders on Shopify (2027)
 
-https://topedgeai.com/blog/fake-cod-orders-shopify-india · published 2026-12-10 · by Moksh Patel
+https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify · published 2026-12-10 · by Moksh Patel
 
-Confirm every COD order on WhatsApp before you book the courier, and ship only the ones the buyer confirms. One confirmation costs ₹0.115 at Meta’s India rate. One parcel that comes back costs ₹180 to ₹240 in shipping alone. Shopify’s own fraud check will not catch these orders, because it is built for card payments.
+To stop fake COD orders on Shopify, confirm every COD order on WhatsApp before you book the courier, and ship only the ones the buyer confirms. One confirmation costs ₹0.115 at Meta’s India rate. One parcel that comes back costs ₹180 to ₹240 in shipping alone. Shopify’s own fraud check will not catch these orders, because it is built for card payments.
 
 - **How do I turn off COD on Shopify?** Go to Settings, then Payments, and deactivate cash on delivery under manual payment methods. Shopify treats COD as a manual payment, so the switch turns it off for every order. To keep COD for most buyers and hide it only for risky pincodes, order values or tagged customers, use a payment customization app instead.
 - **Can you cancel a COD order on Shopify?** Yes. A COD order stays unpaid in Shopify until you mark it paid, so cancelling it before dispatch moves no money and costs you nothing. Cancel it before you book the courier. Once the parcel ships, a refusal at the door costs you shipping both ways.

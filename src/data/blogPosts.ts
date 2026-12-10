@@ -1406,7 +1406,7 @@ export const blogPosts: BlogPost[] = [
 <p>Two honest readings. At 100 COD orders the plan has to stop almost half your returns to pay for itself on COD alone, so a founder confirming by hand is a fair start there. From 500 orders the bar falls below a fifth of returns. Plans are sized by all Shopify orders, not COD orders alone, and the same plan also runs cart recovery and order updates; the App Store door bills $19, $39 or $65 instead. Every plan is on <a href="/pricing">TopEdge AI pricing</a>.</p>
 
 <h2>Why RTO spikes on COD</h2>
-<p>COD lifts conversion at checkout and shifts risk to fulfillment. Fake orders, changed minds, unreachable numbers, and “I did not order” claims show up as <a href="/blog/rto-meaning-ecommerce">return to origin (RTO)</a>. Ads can look profitable on ROAS while contribution margin dies in reverse logistics. Shopify’s own fraud check does not help here, as our guide to <a href="/blog/fake-cod-orders-shopify-india">stopping fake COD orders on Shopify</a> explains.</p>
+<p>COD lifts conversion at checkout and shifts risk to fulfillment. Fake orders, changed minds, unreachable numbers, and “I did not order” claims show up as <a href="/blog/rto-meaning-ecommerce">return to origin (RTO)</a>. Ads can look profitable on ROAS while contribution margin dies in reverse logistics. Shopify’s own fraud check does not help here, as our guide to <a href="/blog/how-to-stop-fake-cod-orders-shopify">stopping fake COD orders on Shopify</a> explains.</p>
 <ul>
 <li>Unverified phone numbers</li>
 <li>Impulse COD with no post-purchase lock-in</li>
@@ -4210,7 +4210,7 @@ export const blogPosts: BlogPost[] = [
 <p>How to use the table: a fashion brand at 30% is inside its band, so the levers are verification and prepaid conversion. An FMCG brand at 30% has a specific fault, usually a few bad pincodes or one weak courier, and should find it before changing anything else.</p>
 
 <h2 id="cod-vs-prepaid">How much higher is RTO on COD than on prepaid?</h2>
-<p>Several times higher in every dataset, and the gap widens at the festive peak. Part of that gap is orders the buyer never meant to accept, which a confirmation before dispatch can stop: see <a href="/blog/fake-cod-orders-shopify-india">how to stop fake COD orders on Shopify</a>.</p>
+<p>Several times higher in every dataset, and the gap widens at the festive peak. Part of that gap is orders the buyer never meant to accept, which a confirmation before dispatch can stop: see <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a>.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Period and dataset</th><th>COD</th><th>Prepaid</th></tr></thead>

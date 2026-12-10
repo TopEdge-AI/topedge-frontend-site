@@ -128,7 +128,7 @@ export const BLOG_SLUGS = [
   'gokwik-pricing-india',
   'gallabox-pricing-india',
   'bitespeed-pricing-india',
-  'fake-cod-orders-shopify-india',
+  'how-to-stop-fake-cod-orders-shopify',
   'facebook-ads-cost-india-by-category',
   'bitespeed-alternative-shopify-india',
   'whatsapp-template-rejected-meta-shopify-fix',

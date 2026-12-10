@@ -137,6 +137,9 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 # 3 Dec 2026: merged into the pillar (Search Console: it only drew "shopify whatsapp automation", which the pillar owns).
 /blog/shopify-whatsapp-automation-what-to-automate-first  /blog/whatsapp-automation-for-shopify  301!
 /blog/shopify-whatsapp-automation-what-to-automate-first/  /blog/whatsapp-automation-for-shopify  301!
+# 10 Dec 2026: renamed to the searched question on its first day, before Google indexed it.
+/blog/fake-cod-orders-shopify-india  /blog/how-to-stop-fake-cod-orders-shopify  301!
+/blog/fake-cod-orders-shopify-india/  /blog/how-to-stop-fake-cod-orders-shopify  301!
 
 # Retired thin / off-topic posts (GSC: Crawled – currently not indexed → 404)
 # 301 to closest live hub so Google stops treating soft-404 stubs as candidates.

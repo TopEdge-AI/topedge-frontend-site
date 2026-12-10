@@ -1,10 +1,10 @@
-# Review: /blog/fake-cod-orders-shopify-india (new, Day 23, 10 Dec 2026)
+# Review: /blog/how-to-stop-fake-cod-orders-shopify (new, Day 23, 10 Dec 2026; first live as /blog/fake-cod-orders-shopify-india, renamed the same day with a 301)
 
 Owner sign-off: [ ] Reviewed <name> <date>
 
 ## Metadata
-- Title: Fake COD Orders on Shopify (2027): How to Stop Them (51 characters)
-- Description: Stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, why Shopify’s fraud check skips COD, and the cost sums. (148 characters)
+- Title: How to Stop Fake COD Orders on Shopify (2027) (45 characters). Renamed at the owner's request to the searched question.
+- Description: How to stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, see why Shopify’s fraud check skips COD, and the costs. (152 characters)
 - H1: same as title (BlogPost renders the title as H1)
 - Cover alt: "How to stop fake COD orders on Shopify: a TopEdge AI journey that asks each COD buyer to confirm or cancel on WhatsApp before dispatch". True: the cover is a crop of the real COD confirmation journey (demo store), with the real logo. No face, no badge, no invented number (₹0.115 and ₹180 to ₹240 are both sourced).
 - Inline images: /blog/fake-cod-orders-journey (docs screenshot journey-cod), /blog/fake-cod-orders-order-tags (docs screenshot orders-list). Both are real dashboard screenshots with demo store data, and the captions say so.

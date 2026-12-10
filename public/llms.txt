@@ -136,7 +136,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Playbooks
 
-- [Fake COD Orders on Shopify (2027): How to Stop Them](https://topedgeai.com/blog/fake-cod-orders-shopify-india): Stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, why Shopify’s fraud check skips COD, and the cost sums.
+- [How to Stop Fake COD Orders on Shopify (2027)](https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify): How to stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, see why Shopify’s fraud check skips COD, and the costs.
 - [Bitespeed Pricing India 2027: Cost and Lock-in](https://topedgeai.com/blog/bitespeed-pricing-india): Bitespeed pricing in India: the $250 to $500 a month others report, the 1-year lock-in in its terms, and six questions to ask before you pay.
 - [Gallabox Pricing in India (2027): Plans, Rates](https://topedgeai.com/blog/gallabox-pricing-india): Gallabox pricing read 3 Dec 2026: quarterly and yearly plans, a 15% message markup, and the real bill at 100 to 1,500 Shopify orders.
 - [Facebook Ads Cost in India by Category (2027): CPM and ROAS](https://topedgeai.com/blog/facebook-ads-cost-india-by-category): Facebook ads cost in India by category, read 2 Dec 2026: published CPM, CPC, ROAS and CAC ranges for fashion, beauty, food and more, plus COD-adjusted CAC.
@@ -307,7 +307,7 @@ All 178 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/blog/gokwik-pricing-india
 - https://topedgeai.com/blog/gallabox-pricing-india
 - https://topedgeai.com/blog/bitespeed-pricing-india
-- https://topedgeai.com/blog/fake-cod-orders-shopify-india
+- https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify
 - https://topedgeai.com/blog/facebook-ads-cost-india-by-category
 - https://topedgeai.com/blog/bitespeed-alternative-shopify-india
 - https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix
