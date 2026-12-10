@@ -4576,10 +4576,10 @@ ${faqHtml(BITESPEED_PRICING_FAQS, 'Frequently asked questions about Bitespeed pr
     readTime: '7 min',
     category: 'COD',
     author: 'Moksh Patel',
-    image: '/blog/fake-cod-orders-shopify-india.jpg',
-    imageWebp: '/blog/fake-cod-orders-shopify-india.webp',
+    image: '/blog/fake-cod-orders-shopify-india-v2.jpg',
+    imageWebp: '/blog/fake-cod-orders-shopify-india-v2.webp',
     imageAlt:
-      'How to stop fake COD orders on Shopify: a TopEdge AI journey that asks each COD buyer to confirm or cancel on WhatsApp before dispatch',
+      'How to stop fake COD orders on Shopify: a ₹0.115 WhatsApp COD confirmation and a fake order blocked before dispatch, beside a woman in a black blazer',
     keywords: [
       'fake cod orders shopify',
       'how to stop fake cod orders on shopify',
