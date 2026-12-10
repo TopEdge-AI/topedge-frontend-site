@@ -334,6 +334,7 @@ export function resolveFestivalTiming(raw: string, now: Date = new Date()): Fest
 export const FESTIVALS: Festival[] = [
   {
     slug: 'new-year',
+    updated: '2026-12-10',
     catalogName: "New Year's Day",
     name: "New Year's Day",
     shortName: 'New Year',
@@ -361,15 +362,20 @@ export const FESTIVALS: Festival[] = [
     buyerIntent:
       'Nobody is buying a New Year gift. They are finishing December: spending what is left of a bonus, replacing something they have been putting off, or buying the thing they mean to start the year with. That makes it the one festival in the calendar where a self-purchase message outperforms a gifting one, and where "new year, new X" is doing real work rather than decorating a discount.',
     sells: [
-      'Fitness, wellness and self-improvement categories, which peak harder here than at any other point in the year',
+      'Fitness, wellness and self-improvement categories, which match the resolutions people make for the new year',
       'Planners, journals and anything dated: a hard expiry built into the product',
       'Apparel and footwear, on party and travel demand across the last week of December',
       'Gift cards, for the shopper who left it to the 31st',
     ],
     targeting:
-      'Everyone who opted in during the festive quarter and has not bought since Diwali. They are warm, they have not heard from you in six weeks, and December is the easiest month to come back in.',
+      'Everyone who opted in during the festive quarter and has not bought since Diwali. They already know your brand, and the last week of December is an easy moment to come back in.',
     watchOut:
-      'Do not send the discount on 1 January. Indian D2C checkout volume drops through the first week of the month, and a code that lands on the 1st burns your best offer of the quarter against the worst buying day of it.',
+      'Do not save the discount for 1 January. The spending happens in the last week of December, so the offer goes out on the 30th or 31st and the 1st carries only the greeting. Also keep early access off Christmas Day: start on the 26th.',
+    sendPlan: {
+      'early-access': { offsetFrom: -6, offsetTo: -6, timing: 'The day after Christmas' },
+      'gift-guide': { offsetFrom: -4, offsetTo: -3, timing: '3 to 4 days before' },
+      'flash-sale': { offsetFrom: -2, offsetTo: -1, timing: '1 to 2 days before' },
+    },
     faqs: [
       {
         question: 'When should a New Year WhatsApp campaign start?',

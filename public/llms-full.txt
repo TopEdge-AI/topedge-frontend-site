@@ -710,6 +710,17 @@ Sourcing: Shopify Messaging read 7 December 2026 in the Shopify Help Center (Wha
 
 ## Playbooks
 
+### Fake COD Orders on Shopify (2027): How to Stop Them
+
+https://topedgeai.com/blog/fake-cod-orders-shopify-india · published 2026-12-10 · by Moksh Patel
+
+Confirm every COD order on WhatsApp before you book the courier, and ship only the ones the buyer confirms. One confirmation costs ₹0.115 at Meta’s India rate. One parcel that comes back costs ₹180 to ₹240 in shipping alone. Shopify’s own fraud check will not catch these orders, because it is built for card payments.
+
+- **How do I turn off COD on Shopify?** Go to Settings, then Payments, and deactivate cash on delivery under manual payment methods. Shopify treats COD as a manual payment, so the switch turns it off for every order. To keep COD for most buyers and hide it only for risky pincodes, order values or tagged customers, use a payment customization app instead.
+- **Can you cancel a COD order on Shopify?** Yes. A COD order stays unpaid in Shopify until you mark it paid, so cancelling it before dispatch moves no money and costs you nothing. Cancel it before you book the courier. Once the parcel ships, a refusal at the door costs you shipping both ways.
+- **Will Shopify refund me if I get a fake COD order?** No. Shopify’s fraud help page says it “doesn’t cover charge reversals from banks”, and a fake COD order has no payment to reverse at all. Your loss is the courier bill for the trip out and back, which Amazon Shipping India puts at ₹180 to ₹240 a parcel. Stopping the order before dispatch is the only protection.
+- **How do I know if a COD order on Shopify is fake?** Ask the buyer before you ship. A WhatsApp message with Confirm and Cancel buttons settles it: a buyer who taps Confirm wants the parcel. Warning signs while you wait are a number that is not on WhatsApp, the same phone on several orders in one day, and an address with no house number or landmark.
+
 ### Bitespeed Pricing India 2027: Cost and Lock-in
 
 https://topedgeai.com/blog/bitespeed-pricing-india · published 2026-12-08 · by Moksh Patel

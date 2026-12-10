@@ -727,6 +727,33 @@ export const SOURCES = {
       'Read 27 November 2026: cash on delivery is a manual payment method, activated or deactivated in Settings > Payments; orders paid by a manual method are marked unpaid (Pending) until the merchant marks them as paid; no third-party transaction fees are charged on manual payments. The page describes no fee or surcharge setting for a manual payment method.',
     verified: '2026-11-27',
   },
+  shopifyFraudAnalysis: {
+    id: 'shopifyFraudAnalysis',
+    url: 'https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis',
+    label: 'Shopify’s fraud analysis help page',
+    publisher: 'Shopify',
+    claim:
+      'Read 10 December 2026 ("Reviewing orders with fraud analysis"). Fraud indicators need the Basic plan or higher; fraud recommendations need the Grow plan or higher, or Shopify Payments. "Fraud analysis works with online credit card orders that Shopify can verify." The recommendation rates an order low, medium or high risk "of a chargeback due to fraud". Indicators listed: AVS and CVV checks, customer location against the payment method, unusual device or network activity, more than one card tried. Orders without a recommendation include test, free, gift-card, POS, B2B, subscription-renewal and some draft orders. "Shopify doesn’t cover charge reversals from banks." The page does not mention cash on delivery or manual payment methods.',
+    verified: '2026-12-10',
+  },
+  shopifyPaymentCustomizations: {
+    id: 'shopifyPaymentCustomizations',
+    url: 'https://help.shopify.com/en/manual/checkout-settings/checkout-customization',
+    label: 'Shopify’s help page on customizing payment methods at checkout',
+    publisher: 'Shopify',
+    claim:
+      'Read 10 December 2026. Payment method customization needs at least the Basic plan and a payment customization app from the Shopify App Store; such apps can "sort, reorder, hide, rename payment methods". Outside Shopify Plus, stores on Basic or higher can still use these apps (in the United States and Canada only for non-card methods).',
+    verified: '2026-12-10',
+  },
+  shopifyBotProtection: {
+    id: 'shopifyBotProtection',
+    url: 'https://help.shopify.com/en/manual/checkout-settings/bot-protection',
+    label: 'Shopify’s bot protection help page',
+    publisher: 'Shopify',
+    claim:
+      'Read 10 December 2026. "The bot protection feature is available only for merchants on a Shopify Plus plan." It is meant only to limit auto-checkout bots during scarce-product sales "and isn’t meant to combat forms of fraud that are related to bot activity"; an event lasts at most 60 minutes and covers the Online Store channel only.',
+    verified: '2026-12-10',
+  },
   delightchatPricing: {
     id: 'delightchatPricing',
     url: 'https://www.delightchat.io/pricing',

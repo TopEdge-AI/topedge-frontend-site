@@ -581,6 +581,29 @@ const BITESPEED_PRICING_FAQS: Faq[] = [
   },
 ];
 
+const FAKE_COD_FAQS: Faq[] = [
+  {
+    question: 'How do I turn off COD on Shopify?',
+    answer:
+      'Go to Settings, then Payments, and deactivate cash on delivery under manual payment methods. Shopify treats COD as a manual payment, so the switch turns it off for every order. To keep COD for most buyers and hide it only for risky pincodes, order values or tagged customers, use a payment customization app instead.',
+  },
+  {
+    question: 'Can you cancel a COD order on Shopify?',
+    answer:
+      'Yes. A COD order stays unpaid in Shopify until you mark it paid, so cancelling it before dispatch moves no money and costs you nothing. Cancel it before you book the courier. Once the parcel ships, a refusal at the door costs you shipping both ways.',
+  },
+  {
+    question: 'Will Shopify refund me if I get a fake COD order?',
+    answer:
+      'No. Shopify’s fraud help page says it “doesn’t cover charge reversals from banks”, and a fake COD order has no payment to reverse at all. Your loss is the courier bill for the trip out and back, which Amazon Shipping India puts at ₹180 to ₹240 a parcel. Stopping the order before dispatch is the only protection.',
+  },
+  {
+    question: 'How do I know if a COD order on Shopify is fake?',
+    answer:
+      'Ask the buyer before you ship. A WhatsApp message with Confirm and Cancel buttons settles it: a buyer who taps Confirm wants the parcel. Warning signs while you wait are a number that is not on WhatsApp, the same phone on several orders in one day, and an address with no house number or landmark.',
+  },
+];
+
 const GOKWIK_PRICING_FAQS: Faq[] = [
   {
     question: 'Is GoKwik free?',
@@ -1866,6 +1889,7 @@ ${verdict(`<p><strong>To convert a COD order to prepaid, confirm it on WhatsApp 
 <h2>What is COD to prepaid conversion, and how is it different from COD confirmation?</h2>
 <p><strong>COD to prepaid conversion turns an order placed with cash on delivery into one paid online before dispatch. COD confirmation only checks that the buyer still wants it.</strong></p>
 <p>They are two different jobs, and most stores need both. Running the second without the first is the expensive mistake in this whole topic.</p>
+<p>Confirmation is also how you catch orders nobody meant to receive: see <a href="/blog/fake-cod-orders-shopify-india">how to stop fake COD orders on Shopify</a>.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>What changes</th><th>COD confirmation</th><th>COD to prepaid conversion</th></tr></thead>
@@ -4534,6 +4558,145 @@ ${faqHtml(GALLABOX_PRICING_FAQS, 'Frequently asked questions about Gallabox pric
 ${faqHtml(BITESPEED_PRICING_FAQS, 'Frequently asked questions about Bitespeed pricing')}
 
 <p>More price breakdowns: <a href="/blog/wati-pricing-india">Wati pricing</a>, <a href="/blog/interakt-pricing-india">Interakt pricing</a> and <a href="/blog/gokwik-pricing-india">GoKwik pricing</a>.</p>
+`,
+  },
+  {
+    id: 73,
+    title: 'Fake COD Orders on Shopify (2027): How to Stop Them',
+    description:
+      'Stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, why Shopify’s fraud check skips COD, and the cost sums.',
+    summary: [
+      'Ship only the COD orders the buyer confirms. Ask on WhatsApp with Confirm and Cancel buttons before you book the courier.',
+      'Shopify’s fraud analysis will not flag them. It checks online card payments, and a COD order has no card.',
+      'One confirmation costs ₹0.115. One parcel that comes back costs ₹180 to ₹240 in shipping alone.',
+      'An OTP proves the phone number is real. Only a confirmation proves the buyer still wants the parcel.',
+    ],
+    slug: 'fake-cod-orders-shopify-india',
+    date: '2026-12-10',
+    readTime: '7 min',
+    category: 'COD',
+    author: 'Moksh Patel',
+    image: '/blog/fake-cod-orders-shopify-india.jpg',
+    imageWebp: '/blog/fake-cod-orders-shopify-india.webp',
+    imageAlt:
+      'How to stop fake COD orders on Shopify: a TopEdge AI journey that asks each COD buyer to confirm or cancel on WhatsApp before dispatch',
+    keywords: [
+      'fake cod orders shopify',
+      'how to stop fake cod orders on shopify',
+      'how to stop fake orders on shopify',
+      'how to avoid fake cod orders',
+      'shopify cod verification',
+      'cod order confirmation whatsapp',
+    ],
+    faqHeading: 'Frequently asked questions about fake COD orders on Shopify',
+    faqs: FAKE_COD_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>Confirm every COD order on WhatsApp before you book the courier, and ship only the ones the buyer confirms. One confirmation costs <strong>₹0.115</strong> at Meta’s India rate. One parcel that comes back costs <strong>₹180 to ₹240</strong> in shipping alone. Shopify’s own fraud check will not catch these orders, because it is built for card payments.</p>
+</details>
+
+<p>TopEdge AI, our own app, sends these confirmations, so this guide also says where it is the wrong fix. For the wider return problem, start with <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a>.</p>
+
+<h2>How do you stop fake COD orders on Shopify?</h2>
+<p>Stop them in layers, cheapest first. A confirmation message catches most of them after the order is placed. The other layers stop them earlier or make COD less tempting.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Layer</th><th>What it stops</th><th>What it costs</th><th>Who it can annoy</th></tr></thead>
+<tbody>
+<tr><td><strong>1. WhatsApp confirmation before dispatch</strong></td><td>Impulse, duplicate, mistaken and prank orders</td><td>₹0.115 per utility message</td><td>Buyers who rarely open WhatsApp</td></tr>
+<tr><td><strong>2. OTP at checkout</strong></td><td>Fake or mistyped phone numbers</td><td>₹0.115 per WhatsApp authentication message, plus the app</td><td>Every buyer, before the order exists</td></tr>
+<tr><td><strong>3. Hide COD by pincode, order value or customer tag</strong></td><td>Repeat refusers and places where COD keeps failing</td><td>A payment customization app</td><td>Genuine buyers in those places</td></tr>
+<tr><td><strong>4. Offer prepaid instead</strong></td><td>Removes the COD risk from the order</td><td>The discount or free shipping you offer</td><td>Nobody, if the offer is optional</td></tr>
+<tr><td><strong>5. Partial COD or a COD fee</strong></td><td>Buyers with no intent to pay anything</td><td>A checkout app that supports it</td><td>Buyers who chose COD to avoid paying upfront</td></tr>
+</tbody>
+</table>
+</div>
+<p>The prepaid layer has the best published result. Unicommerce reports that a prepaid incentive at checkout “converts 20 to 30% of COD intenders”.</p>
+<p class="mkt-blog-footnote">Sources: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing</a>, India rates effective 1 January 2027; <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce India D2C Report 2026</a>.</p>
+
+<h2>Why Shopify’s fraud analysis does not flag fake COD orders</h2>
+<p>Shopify’s fraud analysis is built to predict card chargebacks, so a fake COD order passes through it. Its <a href="https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis" target="_blank" rel="noopener noreferrer">help page</a> says it “works with online credit card orders that Shopify can verify”.</p>
+<p>Its signals are card signals: address and CVV checks, a card that does not match the buyer’s location, several cards tried. A COD buyer gives none of them. The page never mentions cash on delivery.</p>
+<p>Shopify’s <a href="https://help.shopify.com/en/manual/checkout-settings/bot-protection" target="_blank" rel="noopener noreferrer">bot protection</a> does not cover it either. It is for Shopify Plus stores only, and it is meant to stop bots buying scarce stock in a sale, not fake orders.</p>
+<p>What Shopify does give you is control over COD itself. You can switch it off in Settings, then Payments, because Shopify treats it as a <a href="https://help.shopify.com/en/manual/payments/manual-payments" target="_blank" rel="noopener noreferrer">manual payment method</a>. On the Basic plan and above, a <a href="https://help.shopify.com/en/manual/checkout-settings/checkout-customization" target="_blank" rel="noopener noreferrer">payment customization app</a> can hide it by rule.</p>
+<div class="mkt-blog-callout">
+<p><strong>TopEdge AI insight:</strong> A low fraud risk on a COD order in your Shopify admin means nothing. The check was built for card payments. For COD, the only reliable test is asking the buyer before the parcel leaves.</p>
+</div>
+
+<h2>What does a fake COD order cost compared with confirming it?</h2>
+<p>One parcel that comes back costs as much as about 1,565 confirmation messages. That is ₹180 divided by ₹0.115, and the gap only grows at the ₹240 end of the range.</p>
+<p>The table assumes every order is COD and every buyer gets two messages: the ask and one reminder. That is the most a confirmation flow should ever send.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Monthly figures, before GST</th><th>100 orders</th><th>500 orders</th><th>1,500 orders</th></tr></thead>
+<tbody>
+<tr><td>Confirmation messages (2 per order)</td><td>200</td><td>1,000</td><td>3,000</td></tr>
+<tr><td>Meta’s charge at ₹0.115 each</td><td>₹23</td><td>₹115</td><td>₹345</td></tr>
+<tr><td>TopEdge AI plan</td><td>₹1,694 (Launch)</td><td>₹3,389 (Growth)</td><td>₹5,508 (Scale)</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>₹1,717</strong></td><td><strong>₹3,504</strong></td><td><strong>₹5,853</strong></td></tr>
+<tr class="mkt-blog-row-key"><td><strong>Returns it must stop to pay for itself, at ₹240 to ₹180 each</strong></td><td><strong>8 to 10</strong></td><td><strong>15 to 20</strong></td><td><strong>25 to 33</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>The last row is the total divided by the cost of one return, rounded up. At 500 orders, ₹3,504 divided by ₹240 is 14.6, so 15 returns. Divided by ₹180, it is 19.5, so 20.</p>
+<p>The share falls as the store grows. At 500 orders, stopping 3% to 4% of them pays for the plan. At 100 orders, the plan has to stop 8% to 10%, which is a lot to ask. A small store can confirm orders by hand on the WhatsApp Business app until volume makes that tiring.</p>
+<p class="mkt-blog-footnote">Source: <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s RTO cost breakdown</a>, June 2026. The ₹180 to ₹240 is direct logistics only, before the ad money spent winning the order.</p>
+<p>TopEdge AI plans on <a href="/pricing">the TopEdge AI pricing page</a> are ₹1,999, ₹3,999 and ₹6,499 a month including GST. Through the Shopify App Store they are $19, $39 and $65, billed by Shopify. Meta’s rates carry 0% markup.</p>
+
+<h2>WhatsApp confirmation or OTP: which one stops fake COD orders?</h2>
+<p>Use confirmation as the default, and add an OTP only if fake numbers are your main problem. They test different things, so one does not replace the other.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Question</th><th>OTP at checkout</th><th>WhatsApp confirmation</th></tr></thead>
+<tbody>
+<tr><td>When it runs</td><td>Before the order is placed</td><td>Minutes after the order is placed</td></tr>
+<tr><td>What it proves</td><td>The phone number is real and in the buyer’s hand</td><td>The buyer still wants the parcel</td></tr>
+<tr><td>Cost on WhatsApp in India</td><td>₹0.115 (authentication)</td><td>₹0.115 (utility)</td></tr>
+<tr><td>Main risk</td><td>Genuine buyers drop at an extra checkout step</td><td>Silent buyers need a rule: hold, call or ship</td></tr>
+<tr><td>Catches a change of mind</td><td>No</td><td>Yes, with a Cancel button</td></tr>
+</tbody>
+</table>
+</div>
+<p>Most returns are about intent, not fake numbers. GoKwik, which sells COD and RTO tools, puts 60% to 70% of returns down to low buying intent. An OTP cannot catch a buyer who typed a real number and then lost interest.</p>
+<p class="mkt-blog-footnote">Source: <a href="https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce" target="_blank" rel="noopener noreferrer">GoKwik’s guide to RTO</a>, June 2026.</p>
+
+<h2>How to set up COD confirmation on Shopify with TopEdge AI</h2>
+<p>The flow takes one journey: a COD order arrives, the buyer gets a message with buttons, and the reply decides what your team does.</p>
+<picture><source type="image/webp" srcset="/blog/fake-cod-orders-journey.webp"><img src="/blog/fake-cod-orders-journey.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="TopEdge AI journey canvas for COD confirmation: an order placed trigger for COD orders only, a 10 minute wait, a confirm or cancel step with Confirmed, Cancelled and No response paths, and the two WhatsApp replies"></picture>
+<p class="mkt-blog-footnote">The COD confirmation journey in the TopEdge AI dashboard, shown with a demo store.</p>
+<ol>
+<li><strong>Trigger on COD orders only.</strong> Start from the COD confirmation playbook and keep the payment rule set to COD, or prepaid buyers get asked too.</li>
+<li><strong>Wait 5 to 15 minutes.</strong> The buyer still remembers the order, and you are well ahead of dispatch.</li>
+<li><strong>Send a template with Confirm and Cancel buttons.</strong> It is a utility message about their own order, so it costs ₹0.115.</li>
+<li><strong>Send one reminder to silent buyers, then stop.</strong> After that, apply your own rule: call high-value orders, hold or ship the rest.</li>
+<li><strong>Ship the confirmed orders and cancel the rest in Shopify.</strong> Do it before you book the courier.</li>
+</ol>
+<picture><source type="image/webp" srcset="/blog/fake-cod-orders-order-tags.webp"><img src="/blog/fake-cod-orders-order-tags.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="TopEdge AI Orders screen listing COD orders tagged Confirmed, Cancelled and Awaiting reply beside paid orders, with payment and fulfilment status"></picture>
+<p class="mkt-blog-footnote">The Orders screen shows each COD buyer’s reply as a tag, shown with a demo store.</p>
+<p>Confirm and Cancel buttons work on every plan. Sending confirmed and cancelled buyers down different paths needs Journey Branch, from the Growth plan. The full steps are in the <a href="/docs/guides/cod-confirmation">COD confirmation guide</a>, and the feature is on the <a href="/features/cod-confirmation">COD confirmation page</a>.</p>
+
+<h2>Should you turn off COD on Shopify to stop fake orders?</h2>
+<p>No, not for most Indian stores. Hide COD where it fails instead, because switching it off also loses the many buyers who only pay on delivery.</p>
+<p>COD is risky. Unicommerce found that in the festive quarter, COD orders came back at 58% against under 15% for prepaid. But ClickPost estimates that 58% to 65% of Indian online orders are still paid in cash.</p>
+<p>The middle path is three rules. Hide COD for pincodes that keep refusing. Hide it above an order value you cannot afford to lose. Hide it for customers you have tagged after a refusal. A payment customization app applies all three at checkout.</p>
+<p class="mkt-blog-footnote">Source: <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort’s 2026 India returns research</a>, August 2026, citing ClickPost.</p>
+
+<h2>When TopEdge AI is not the right fix for fake COD orders</h2>
+<p>TopEdge AI confirms orders after they are placed. Choose a different tool when your problem starts earlier:</p>
+<ul>
+<li><strong>Bots place orders with fake numbers in bulk.</strong> An OTP or a COD form app stops them before the order exists. TopEdge AI does not add an OTP step to checkout.</li>
+<li><strong>You want an advance payment on COD.</strong> Partial COD needs a checkout app. TopEdge AI connects to GoKwik and Shiprocket but does not collect part payments.</li>
+<li><strong>You want phone calls.</strong> TopEdge AI works on WhatsApp and does not call buyers.</li>
+<li><strong>Parcels fail after dispatch.</strong> Failed deliveries are handled by your courier’s NDR process, which TopEdge AI does not run.</li>
+<li><strong>You ship more than 1,500 orders a month.</strong> That is the limit of the largest plan.</li>
+</ul>
+<p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite, and COD confirmation is one module in it. The same journey can offer the buyer a prepaid link instead, from Growth: see <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">how to convert COD orders to prepaid on WhatsApp</a>.</p>
+<p><strong>Want to try it on your own COD orders?</strong> <a href="/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends. You can also install it <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">from the Shopify App Store</a>.</p>
+
+${faqHtml(FAKE_COD_FAQS, 'Frequently asked questions about fake COD orders on Shopify')}
+
+<p>Related: <a href="/blog/cod-rto-benchmark-india-2026">COD and RTO benchmarks for India</a>, the <a href="/tools/rto-cost-calculator">RTO cost calculator</a> and <a href="/whatsapp-templates">WhatsApp templates for COD confirmation</a>.</p>
 `,
   },
 ];

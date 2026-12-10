@@ -1,0 +1,22 @@
+# Fact-check, 2026-12-10
+
+## /blog/fake-cod-orders-shopify-india
+
+Numbers found: 73 traced to sources.ts, 0 to our catalog, **13 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **₹1,249**: [alt] How to reduce RTO on a COD order: a WhatsApp confirmation for a ₹1,249 Shopify order and a warehouse hold until a reply.
+- **1,565**: One parcel that comes back costs as much as about 1,565 confirmation messages.
+- **₹115**: ₹115.
+- **₹345**: ₹345. .
+- **₹1,694**: ₹1,694 (Launch).
+- **₹3,389**: ₹3,389 (Growth).
+- **₹5,508**: ₹5,508 (Scale). .
+- **₹1,717**: ₹1,717 .
+- **₹3,504**: ₹3,504 .
+- **₹5,853**: ₹5,853 . .
+- **₹3,504**: At 500 orders, ₹3,504 divided by ₹240 is 14.6, so 15 returns..
+- **14.6**: At 500 orders, ₹3,504 divided by ₹240 is 14.6, so 15 returns..
+- **19.5**: Divided by ₹180, it is 19.5, so 20..
+

@@ -7,7 +7,7 @@ One article a day. How to write it: blog SOP skill, "Phase 3". Change a row when
 | 20 | 7 Dec | cod-to-prepaid-whatsapp-shopify-india | Why the offer must be a second message | The ₹50 discount line that can stop your COD confirmation from arriving | Drafted: `2026-12-07-cod-second-message.md` |
 | 21 | 8 Dec | how-to-reduce-rto-with-whatsapp-cod-confirmation | How warehouse and CX should handle each reply | The customer tapped Cancel. Your warehouse shipped it anyway | Drafted: `2026-12-08-cancel-shipped-anyway.md` |
 | 22 | 9 Dec | whatsapp-abandoned-cart-recovery-shopify | When WhatsApp cart recovery is not worth it | When I would tell a Shopify founder not to buy cart recovery | Drafted: `2026-12-09-when-not-to-buy-cart-recovery.md` |
-| 23 | 10 Dec | whatsapp-template-rejected-meta-shopify-fix | Utility or marketing: the category that costs money | One friendly sentence can turn a cheap WhatsApp message into an expensive one | |
+| 23 | 10 Dec | whatsapp-template-rejected-meta-shopify-fix | Utility or marketing: the category that costs money | One friendly sentence can turn a cheap WhatsApp message into an expensive one | Drafted: `2026-12-10-one-friendly-sentence.md` |
 | 24 | 11 Dec | cod-rto-benchmark-india-2026 | Does order value or delivery speed change RTO? | Slow delivery and cancelled COD orders: what Indian data shows | |
 | 25 | 12 Dec | whatsapp-opt-in-shopify-india | What good consent wording looks like | Rewrite your WhatsApp opt-in line before you spend on messages | |
 | 26 | 13 Dec | whatsapp-business-api-pricing-india | How to check you are paying Meta's rate | Find your WhatsApp provider's markup in ten minutes | |
