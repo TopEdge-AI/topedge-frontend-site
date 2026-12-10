@@ -1478,9 +1478,9 @@ ${faqHtml(BITESPEED_FAQS, 'Frequently asked questions about Bitespeed alternativ
   },
   {
     id: 31,
-    title: 'WhatsApp Template Rejected? Fix It for Shopify',
+    title: 'WhatsApp Message Template Rejected? Fix It on Shopify',
     description:
-      'WhatsApp template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart and COD templates.',
+      'WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart and COD templates.',
     summary: [
       'Five things get templates rejected, and missing sample values is the most common. The copy is rarely the problem.',
       'Category is the expensive mistake: a template approved as marketing costs roughly seven times the same message as utility.',
@@ -1505,7 +1505,7 @@ ${faqHtml(BITESPEED_FAQS, 'Frequently asked questions about Bitespeed alternativ
     ],
     faqs: TEMPLATE_FAQS,
     content: `
-${verdict(`<p><strong>A WhatsApp template rejected by Meta almost always fails on one of five fixable things:</strong> wrong category, badly placed variables, missing sample values, promotional wording in a utility template, or vague or misleading text. Fix the cause shown in Meta Business Manager, then resubmit; never resubmit unchanged. Start from our <a href="/whatsapp-templates">copyable WhatsApp order and COD templates</a>.</p>`)}
+${verdict(`<p><strong>A WhatsApp message template rejected by Meta almost always fails on one of five fixable things:</strong> wrong category, badly placed variables, missing sample values, promotional wording in a utility template, or vague or misleading text. Fix the cause shown in Meta Business Manager, then resubmit; never resubmit unchanged. Start from our <a href="/whatsapp-templates">copyable WhatsApp order and COD templates</a>.</p>`)}
 
 <p>A rejected template blocks a cart or COD journey completely, because a good platform will not send until the template is APPROVED. Knowing the common causes saves days. Always read the reason Meta shows first, and re-check Meta’s current template guidelines because rules change.</p>
 
@@ -1871,7 +1871,7 @@ ${faqHtml(UPDATRR_FAQS)}
     faqHeading: 'Frequently asked questions about COD to prepaid conversion',
     faqs: COD_PREPAID_FAQS,
     content: `
-${verdict(`<p><strong>To convert a COD order to prepaid, confirm it on WhatsApp first, then send the payment link as a separate second message to the orders worth converting.</strong> The confirmation is a utility template at ₹0.1150. The offer is a marketing template at ₹0.8631. Each converted order saves you about ₹68 in COD fee and amortised RTO before a single avoided return is counted. Hold dispatch until the payment clears or the buyer confirms COD. Rates read on Meta’s card on 4 December 2026, including the card that takes effect on 1 January 2027.</p>
+${verdict(`<p><strong>To convert COD to prepaid on Shopify, confirm the order on WhatsApp first, then send the payment link as a separate second message to the orders worth converting.</strong> The confirmation is a utility template at ₹0.1150. The offer is a marketing template at ₹0.8631. Each converted order saves you about ₹68 in COD fee and amortised RTO before a single avoided return is counted. Hold dispatch until the payment clears or the buyer confirms COD. Rates read on Meta’s card on 4 December 2026, including the card that takes effect on 1 January 2027.</p>
 <p>To see what a returned parcel costs your store first, use the <a href="/tools/rto-cost-calculator">RTO cost calculator</a>. The wider playbook is in <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO in ecommerce</a>.</p>`)}
 
 <p>Every Indian D2C brand knows prepaid orders behave better. Few can say what one is worth in rupees, which is why the prepaid discount is usually picked by feel and quietly dropped when nobody can prove it paid.</p>
@@ -2937,7 +2937,7 @@ ${faqHtml(FUNNEL_FAQS)}
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>Interakt’s web plans cost <strong>₹999 to ₹3,799 a month</strong> plus taxes.</p>
+<p>Interakt pricing in India: its web plans cost <strong>₹999 to ₹3,799 a month</strong> plus taxes.</p>
 <p>A Shopify store needs Interakt’s separate Shopify plans instead: <strong>₹1,944.12 to ₹9,165.14 a month</strong> on its App Store listing.</p>
 <p>Every WhatsApp message is billed at Interakt’s own rate, 10% to 39% above Meta’s.</p>
 <p>At 500 orders a month with timed <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a>, the bill is about <strong>₹13,857</strong> before GST. Read on <strong>3 December 2026</strong>.</p>
@@ -3116,7 +3116,7 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>Wati costs <strong>₹2,999 (Growth), ₹6,499 (Pro) or ₹18,499 (Business) a month</strong> in India on monthly billing, read on 7 December 2026. Messages are extra: on Growth, <strong>₹1.0357 per marketing message</strong> and ₹0.1495 per order update. A Shopify store with 500 orders a month pays about <strong>₹14,325 before GST</strong>.</p>
+<p>Wati pricing in India is <strong>₹2,999 (Growth), ₹6,499 (Pro) or ₹18,499 (Business) a month</strong> on monthly billing, read on 7 December 2026. Messages are extra: on Growth, <strong>₹1.0357 per marketing message</strong> and ₹0.1495 per order update. A Shopify store with 500 orders a month pays about <strong>₹14,325 before GST</strong>.</p>
 </details>
 
 <p>We read <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">Wati’s pricing page</a> on all three billing tabs on 7 December 2026, plus its three rupee rate cards. <a href="/about">TopEdge AI</a>, our own app, competes with Wati for Shopify stores. Where Wati is cheaper or better, we say so. Already decided to move? See the <a href="/blog/wati-alternative-shopify-india">Wati alternatives for Shopify</a> or the full <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
@@ -4114,9 +4114,9 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
   },
   {
     id: 69,
-    title: 'GoKwik Pricing (2027): Checkout, Engage, Plans',
+    title: 'GoKwik Pricing and Charges (2027): Checkout, Engage',
     description:
-      'GoKwik pricing, read 2 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.',
+      'GoKwik pricing and charges, read 2 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.',
     summary: [
       'GoKwik prices each product separately; Kwik Checkout starts at ₹3,000 a month for up to 2,000 orders.',
       'Kwik Checkout adds a 3.5% COD line and payment-aggregator charges on top of that fee.',
@@ -4148,7 +4148,7 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>GoKwik pricing is set product by product.</p>
+<p>GoKwik pricing and charges are set product by product.</p>
 <p><strong>Kwik Checkout</strong> costs a <strong>₹3,000 monthly platform fee</strong> for up to 2,000 orders, plus “COD 3.5%” and payment-aggregator charges.</p>
 <p><strong>Kwik Engage</strong>, its WhatsApp tool, starts at <strong>₹3.8K a month plus usage charges</strong>.</p>
 <p>All fees are before GST. Read on <strong>2 December 2026</strong>.</p>

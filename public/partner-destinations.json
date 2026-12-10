@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T05:14:47.573Z",
+  "generatedAt": "2026-12-10T05:51:48.343Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -180,7 +180,7 @@
     },
     {
       "path": "/blog/what-is-ecommerce-automation-shopify-whatsapp",
-      "label": "What Is Ecommerce Automation on Shopify and WhatsApp?",
+      "label": "What Is WhatsApp Ecommerce Automation on Shopify?",
       "group": "blog"
     },
     {
@@ -280,7 +280,7 @@
     },
     {
       "path": "/blog/gokwik-pricing-india",
-      "label": "GoKwik Pricing (2027): Checkout, Engage, Plans",
+      "label": "GoKwik Pricing and Charges (2027): Checkout, Engage",
       "group": "blog"
     },
     {
@@ -310,7 +310,7 @@
     },
     {
       "path": "/blog/whatsapp-template-rejected-meta-shopify-fix",
-      "label": "WhatsApp Template Rejected? Fix It for Shopify",
+      "label": "WhatsApp Message Template Rejected? Fix It on Shopify",
       "group": "blog"
     },
     {

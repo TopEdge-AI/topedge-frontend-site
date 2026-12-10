@@ -1623,11 +1623,12 @@ const suiteWa = (text) => waLink(`Hi TopEdge AI, I saw your ad. ${text}`);
 // Each card names the moment the sale is lost, then what the suite does about it.
 const SUITE_CARDS = [
   // Owner, 9 Dec 2026: the first five cards are titled by the feature, not the moment.
-  ['pixel', 'Advance Website Tracking', 'Now you see what they viewed and where they left.'],
-  ['optin', 'Website Widget Tools', 'An offer popup gets visitor information before they go.'],
-  ['cart', 'Abandoned-Cart Recovery', 'A WhatsApp reminder brings them back, and stops when they buy.'],
-  ['cod', 'Confirm Cash-On-Delivery Orders', 'Find out on WhatsApp before you pay for shipping.'],
-  ['campaigns', 'Customer-Groups builder', 'One message to the right people, with the cost shown first.'],
+  // Owner, 10 Dec 2026: titles and lines rewritten to the owner's exact copy.
+  ['pixel', 'Live Shopper Tracking', 'See what people view & the exact step they drop off.'],
+  ['optin', 'High-Converting Popups', 'Capture them before visitors leave.'],
+  ['cart', 'Smart Cart Recovery', 'Recover high-intent cart abandoners.'],
+  ['cod', 'Reduce RTO Risk', 'Verify COD orders or convert to prepaid on WhatsApp.'],
+  ['campaigns', 'Smart Marketing', 'Customer-groups for accurate campaigns.'],
   ['profit', 'Sales went up. Did your profit?', 'See what you really kept, after costs.'],
 ];
 // This page takes paid clicks: the font and the poster for this screen start first, and
@@ -1637,6 +1638,10 @@ const SUITE_PRELOADS = `
 <link rel="preload" href="/marketing/demos/topedge-launch-poster-v6-portrait.webp" as="image" media="(max-width:48rem)" fetchpriority="high">
 <link rel="preload" href="/marketing/demos/topedge-launch-poster-v6.webp" as="image" media="(min-width:48.01rem)" fetchpriority="high">
 <link rel="preconnect" href="${MEDIA_ORIGIN}">`;
+// Owner, 10 Dec 2026: the /lp/suite hero shows a few colour logos with no title. Only logos
+// that stay readable in colour on the dark hero are picked; the full strip stays below.
+// Owner, 10 Dec 2026: four only (fits one row on phones); Neeman's is black ink, so it is whitened.
+const SUITE_HERO_LOGOS = ['Plix', 'SleepyCat', 'Kapiva', "Neeman's"];
 function suiteMap() {
   const tp = '<span class="tp"><svg aria-hidden="true"><use href="#gs"/></svg>Trustpilot</span>';
   const brands = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
@@ -1646,6 +1651,9 @@ function suiteMap() {
   const phunt = `<span class="tp">${PH_MARK}Product Hunt</span>`;
   return {
     WA: esc(suiteWa('Set it up for my Shopify store.')),
+    HERO_BRANDS: SUITE_HERO_LOGOS.map((n) => brands.find((b) => b.name === n))
+      .map((b) => `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112" decoding="async"${b.name === "Neeman's" ? ' class="wh"' : ''}></li>`)
+      .join(''),
     TICKS: '<svg width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="#34b7f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m1 5.5 3 3 6-7M7.5 8l.5.5L14 1.5"/></svg>',
     PER_DAY: esc(String(planPricing(plans[0], 'yearly').perDayLabel).match(/₹[\d,]+/)[0]),
     FILM_LG: cdnShort('/marketing/demos/topedge-launch-v6.mp4'),
@@ -1801,14 +1809,14 @@ const PAGES = [
     index: false,
     own: suiteMap,
     title: 'TopEdge AI: the all-in-one suite for Shopify stores',
-    ogTitle: 'We boost conversion for Indian D2C brands | TopEdge AI',
+    ogTitle: 'One software to replace 10+ Shopify apps | TopEdge AI',
     og: {
       src: '/og/suite.jpg',
       w: 1200,
       h: 630,
       alt: 'TopEdge AI: they almost bought, we bring them back. Cart recovery and COD confirmation on WhatsApp for Shopify brands.',
     },
-    description: 'Recover carts, confirm COD and sell again on WhatsApp. Message the TopEdge AI team to set it up. 14 days free, no card.',
+    description: 'Recover carts, confirm COD and sell again on WhatsApp. Claim a free setup from the TopEdge AI team. 14 days free access.',
     name: 'TopEdge AI suite',
     hero: { lead: '', mark: '', sub: '' },
     variants: {},

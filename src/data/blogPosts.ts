@@ -1564,9 +1564,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: 10,
-    title: 'What Is Ecommerce Automation on Shopify and WhatsApp?',
+    title: 'What Is WhatsApp Ecommerce Automation on Shopify?',
     description:
-      'Plain definition of ecommerce automation on Shopify WhatsApp: carts, COD, order updates, campaigns, inbox, and what to automate first in India.',
+      'WhatsApp ecommerce automation on Shopify, defined: carts, COD, order updates, campaigns and the inbox, and what an Indian store should automate first.',
     summary: [
       'Ecommerce automation on Shopify WhatsApp is a set of workflows that react to store events without anyone pressing a button: Shopify supplies the event, WhatsApp delivers the message. It covers five jobs: cart recovery, COD confirmation, order updates, campaigns and a shared inbox. TopEdge AI runs all five from one Shopify-connected workspace.',
       'It is not a chatbot. The difference is whether the tool can read the order it is talking about.',
@@ -1617,7 +1617,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     content: `
-<p><strong>Ecommerce automation on Shopify WhatsApp</strong> means connecting store events (abandoned carts, orders, COD status, shipments) to Meta-approved WhatsApp messages and a team inbox, so growth and support run without copy-pasting from Shopify admin. The complete operator guide is <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>.</p>
+<p><strong>WhatsApp ecommerce automation on Shopify</strong> means connecting store events (abandoned carts, orders, COD status, shipments) to Meta-approved WhatsApp messages and a team inbox, so growth and support run without copy-pasting from Shopify admin. The complete operator guide is <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>.</p>
 
 <h2>Core automations</h2>
 <ul>

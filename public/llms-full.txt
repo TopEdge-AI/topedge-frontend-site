@@ -760,11 +760,11 @@ Facebook ads in India cost roughly ₹80 to ₹200 per 1,000 impressions for mos
 - **Why are Facebook ads more expensive in October and November?** More brands bid for the same shoppers during the festive season, so impressions cost more. AdsSarthi puts fashion CPM at ₹130 to ₹200 from September to November against ₹80 to ₹110 off-peak. Its fashion acquisition cost falls in the same months, ₹220 to ₹420 against ₹280 to ₹520, because more shoppers buy.
 - **Does cash on delivery increase customer acquisition cost?** Yes. A COD order that is refused at the door still cost you the ad that won it. Divide your CAC by the share of orders that get delivered: at a 30% return-to-origin rate, a ₹400 CAC becomes about ₹571 per delivered order. Confirming COD orders before dispatch is the cheapest way to close that gap.
 
-### GoKwik Pricing (2027): Checkout, Engage, Plans
+### GoKwik Pricing and Charges (2027): Checkout, Engage
 
 https://topedgeai.com/blog/gokwik-pricing-india · published 2026-12-02 · by Moksh Patel
 
-GoKwik pricing is set product by product.
+GoKwik pricing and charges are set product by product.
 
 - **Is GoKwik free?** No. GoKwik’s checkout and WhatsApp products are paid: Kwik Checkout starts at ₹3,000 a month and Kwik Engage at ₹3.8K a month plus usage charges, read on 2 December 2026. Only two smaller products have free plans, Kwik Pass Basic with 5,000 login credits a month and Kwik AI Popups Starter.
 - **How much does GoKwik charge per order?** GoKwik does not print a per-order fee for Kwik Checkout. Its pricing page shows a ₹3,000 monthly platform fee for 0 to 2,000 orders and a line reading “COD 3.5%, Applicable on all transactions”, plus payment-aggregator charges, read on 2 December 2026. The Shopify App Store listing words the same 3.5% as “applicable on transactions by payment aggregator”, so ask GoKwik in writing which orders it applies to.
@@ -840,7 +840,7 @@ AiSensy pricing in India is a plan of ₹1,500 (Basic), ₹3,200 (Pro), ₹9,100
 
 https://topedgeai.com/blog/wati-pricing-india · published 2026-11-10 · updated 2026-12-07 · by Moksh Patel
 
-Wati costs ₹2,999 (Growth), ₹6,499 (Pro) or ₹18,499 (Business) a month in India on monthly billing, read on 7 December 2026. Messages are extra: on Growth, ₹1.0357 per marketing message and ₹0.1495 per order update. A Shopify store with 500 orders a month pays about ₹14,325 before GST .
+Wati pricing in India is ₹2,999 (Growth), ₹6,499 (Pro) or ₹18,499 (Business) a month on monthly billing, read on 7 December 2026. Messages are extra: on Growth, ₹1.0357 per marketing message and ₹0.1495 per order update. A Shopify store with 500 orders a month pays about ₹14,325 before GST .
 
 - **Is Wati free to use?** No. Wati has a 7-day free trial and no setup fee, read on 7 December 2026. After that the cheapest plan in India is Growth, at ₹2,999 a month billed monthly or ₹2,199 a month billed annually. Template messages are charged on top of every plan.
 - **How much does Wati cost for a Shopify store in India?** About ₹14,325 a month before GST on Growth for a store with 500 orders a month, on our worked example. That is ₹2,999 for the plan, about ₹469 for the USD 4.99 Shopify add-on and ₹10,857 in messages. If order updates use up Wati’s automation triggers, add about ₹1,000.
@@ -852,7 +852,7 @@ Wati costs ₹2,999 (Growth), ₹6,499 (Pro) or ₹18,499 (Business) a month in 
 
 https://topedgeai.com/blog/interakt-pricing-india · published 2026-11-09 · updated 2026-12-03 · by Moksh Patel
 
-Interakt’s web plans cost ₹999 to ₹3,799 a month plus taxes.
+Interakt pricing in India: its web plans cost ₹999 to ₹3,799 a month plus taxes.
 
 - **Is Interakt free?** No. Interakt offers a 14-day free trial on its web plans and on every Shopify App Store plan, read 3 December 2026. The cheapest paid plan is Starter at ₹999 a month plus taxes, which is Instagram only on monthly billing. WhatsApp messages are billed on every plan at Interakt’s own per-message rates.
 - **How much does Interakt cost per month?** Interakt’s web plans cost ₹999, ₹2,799 and ₹3,799 a month plus taxes on monthly billing, read 3 December 2026, with Enterprise on request. A Shopify store pays Interakt’s separate Shopify plans instead: ₹1,944.12, ₹3,795.66, ₹4,721.44 or ₹9,165.14 a month as Shopify’s rupee estimates. Messages are billed on top.
@@ -933,7 +933,7 @@ The best Shopify abandoned cart app for India is the one that passes four tests:
 
 https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india · published 2026-10-22 · updated 2026-12-04 · by Moksh Patel
 
-To convert a COD order to prepaid, confirm it on WhatsApp first, then send the payment link as a separate second message to the orders worth converting. The confirmation is a utility template at ₹0.1150. The offer is a marketing template at ₹0.8631. Each converted order saves you about ₹68 in COD fee and amortised RTO before a single avoided return is counted. Hold dispatch until the payment clears or the buyer confirms COD. Rates read on Meta’s card on 4 December 2026, including the card that takes effect on 1 January 2027.
+To convert COD to prepaid on Shopify, confirm the order on WhatsApp first, then send the payment link as a separate second message to the orders worth converting. The confirmation is a utility template at ₹0.1150. The offer is a marketing template at ₹0.8631. Each converted order saves you about ₹68 in COD fee and amortised RTO before a single avoided return is counted. Hold dispatch until the payment clears or the buyer confirms COD. Rates read on Meta’s card on 4 December 2026, including the card that takes effect on 1 January 2027.
 
 - **How do you convert COD orders to prepaid?** Confirm the COD order on WhatsApp first, then send a separate message with a payment link and a small incentive to the orders worth converting. Hold dispatch until the payment clears or the buyer confirms COD, then mark the Shopify order as paid. On Meta’s India card the confirmation costs ₹0.1150 and the offer ₹0.8631.
 - **What is a good COD to prepaid conversion rate?** No one publishes a verified benchmark with a named sample, so use your own break-even instead. On Growth at 500 COD orders a month, 63 converted orders a month cover the plan and the messages on the ₹68 fee saving alone, which is 12.6% of COD orders. Measure the rate as converted orders divided by orders offered the link.
@@ -1009,11 +1009,11 @@ Bitespeed publishes no price. On 28 November 2026 bitespeed.co/pricing redirecte
 - **Is there a Bitespeed alternative with rupee pricing?** Yes. TopEdge AI bills ₹1,999, ₹3,999 or ₹6,499 a month including GST on topedgeai.com, and Interakt’s web plans are priced in rupees plus taxes. Updatrr and Zoko bill in US dollars.
 - **Will my Shopify data move if I switch from Bitespeed?** Yes, because orders, customers and carts live in Shopify, and a new tool syncs them again when you connect the store. Journeys, segments and chatbot flows built inside Bitespeed do not move, so rebuild the one that earns most first.
 
-### WhatsApp Template Rejected? Fix It for Shopify
+### WhatsApp Message Template Rejected? Fix It on Shopify
 
 https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix · published 2026-10-08 · updated 2026-10-21 · by Moksh Patel
 
-A WhatsApp template rejected by Meta almost always fails on one of five fixable things: wrong category, badly placed variables, missing sample values, promotional wording in a utility template, or vague or misleading text. Fix the cause shown in Meta Business Manager, then resubmit; never resubmit unchanged. Start from our copyable WhatsApp order and COD templates .
+A WhatsApp message template rejected by Meta almost always fails on one of five fixable things: wrong category, badly placed variables, missing sample values, promotional wording in a utility template, or vague or misleading text. Fix the cause shown in Meta Business Manager, then resubmit; never resubmit unchanged. Start from our copyable WhatsApp order and COD templates .
 
 - **Why was my WhatsApp template rejected?** The most common causes are a category that does not match the content (promotional text in a utility template), variables that are not in order or sit at the very start or end, missing sample values, and wording that Meta’s review flags as misleading or as asking for sensitive data. The rejection reason shown in Meta Business Manager tells you which one applies.
 - **Can I appeal a rejected WhatsApp template?** Yes. Fix the issue and resubmit, or use the review request option in Meta Business Manager when you believe the rejection was wrong. Appealing without changing anything rarely works, so change the wording, sample values or category first.
@@ -1229,11 +1229,11 @@ An AI WhatsApp chatbot for Shopify India should answer from live catalog data (S
 - **Does an AI chatbot need to be COD-aware in India?** Yes. COD changes the conversation: customers ask whether cash on delivery is available for their pin code, how much to keep ready, and whether they can switch to prepaid. A bot that cannot answer those is missing the most common question category in Indian ecommerce.
 - **What is the best chatbot for a Shopify store in India that works on both WhatsApp and the website?** The one grounded in your Shopify catalog, policies and orders, so it gives the same correct answer on every channel. Check that it handles COD questions and hands off to a human cleanly, and confirm on a live demo which channels each vendor’s bot actually runs on.
 
-### What Is Ecommerce Automation on Shopify and WhatsApp?
+### What Is WhatsApp Ecommerce Automation on Shopify?
 
 https://topedgeai.com/blog/what-is-ecommerce-automation-shopify-whatsapp · published 2026-09-10 · updated 2026-10-21 · by Moksh Patel
 
-Ecommerce automation on Shopify WhatsApp means connecting store events (abandoned carts, orders, COD status, shipments) to Meta-approved WhatsApp messages and a team inbox, so growth and support run without copy-pasting from Shopify admin. The complete operator guide is WhatsApp automation for Shopify .
+WhatsApp ecommerce automation on Shopify means connecting store events (abandoned carts, orders, COD status, shipments) to Meta-approved WhatsApp messages and a team inbox, so growth and support run without copy-pasting from Shopify admin. The complete operator guide is WhatsApp automation for Shopify .
 
 - **What is ecommerce automation on Shopify WhatsApp?** It is a set of systems that react to Shopify events without anyone pressing a button: an order is placed and the customer gets a confirmation, a cart is abandoned and a reminder goes out, a COD order is confirmed before dispatch, a shipment moves and the customer is told. Shopify supplies the events, WhatsApp delivers the message.
 - **What is ecommerce automation not?** It is not bulk messaging, and it is not a replacement for your support team. Blasting a purchased list is the fastest way to damage your WhatsApp quality rating. And automation should handle everything that does not need judgment, so humans can handle complaints, exceptions and anything involving money.

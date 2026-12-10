@@ -1,0 +1,854 @@
+On-page audit: https://topedgeai.com/blog/whatsapp-business-api-pricing-india?v=20261210
+Keyword: whatsapp business api pricing
+Competitors: https://whatsappbusiness.com/products/platform-pricing/ https://aisensy.com/pricing https://www.greenadsglobal.com/whatsapp-api-pricing-2025
+Run: 2026-12-10T05:36:13.018Z
+
+
+===== Overview =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+On-page score
+
+Weighted share of checks passed. Warnings count half, info items do not count. It measures on-page setup, not backlinks or authority.
+
+98
+YOU
+topedgeai.com
+56 pass · 2 warn · 0 fail
+55
+COMP 1
+whatsappbusiness.com
+19 pass · 19 warn · 7 fail
+Page at a glance
+3,634
+Content words
+4
+Exact keyword uses
+69
+Internal pages linked
+15
+Images
+0
+Broken links
+595 ms
+HTML download time
+180 KB
+HTML size
+17
+Schema types
+Fix these first
+
+Your biggest issues, ordered by the weight each check carries in this audit.
+
+Page in XML sitemap: Not listed in 1 sitemap file(s), 178 URLs
+Important pages belong in the sitemap you submit to Search Console.
+Medium impact
+Canonical tag: https://topedgeai.com/blog/whatsapp-business-api-pricing-india (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+Medium impact
+Your Google result
+
+An estimate of how your title and description may look. Widths are measured in Arial on your device; Google’s real cut-off varies by device and query.
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-business-api-pricing-india
+WhatsApp Business API Pricing in India (2027) | TopEdge AI
+WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message. Providers compared.
+Title: 537 px of about 600 px
+Description: 906 px of about 920 px
+
+Google may rewrite titles and descriptions. A clear, matching title and H1 lowers that chance.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Keyword =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Keyword placement map
+
+Exact matches of “whatsapp business api pricing” in every spot Google reads. Red cells are spots where the keyword is missing.
+
+PAGE	TITLE	META DESC	URL	H1	H2-H6	FIRST 100 WORDS	BODY	IMAGE ALT	LINK ANCHORS
+You: topedgeai.com	1	1	yes	1	2	1	4	1	0
+Comp 1: whatsappbusiness.com	0	0	no	0	0	0	0	0	0
+missing
+low
+medium
+highest
+Keyword numbers
+Exact
+4 uses in 3,634 words (0.44%)
+Word
+“whatsapp” appears 39 times
+Word
+“business” appears 33 times
+Word
+“api” appears 16 times
+Word
+“pricing” appears 19 times
+Anchors
+0 links use the keyword
+What your page talks about
+
+Most used phrases and words. If your topic is not near the top, Google may see the page as being about something else.
+
+whatsapp business
+11×
+service replies
+11×
+rate card
+9×
+meta rate
+8×
+meta charges
+7×
+india rate
+7×
+cod confirmation
+7×
+business api
+6×
+business manager
+6×
+marketing messages
+6×
+marketing message
+5×
+meta business
+5×
+meta
+87×
+rate
+46×
+whatsapp
+36×
+marketing
+36×
+messages
+35×
+business
+31×
+india
+31×
+utility
+30×
+month
+30×
+service
+29×
+message
+27×
+free
+26×
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Competitors =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+You vs competitors
+
+Your real numbers against the average of the competitor pages that loaded.
+
+Content depth
+You have 3,634 words. Competitors average 93.
+Sections
+You use 17 H2 sections. Competitors average 4.
+Internal linking
+You link to 69 internal pages. Competitors average 33.
+Schema types
+You cover the schema types competitors use.
+Keyword placement
+You use the keyword in every spot competitors do.
+Question headings
+You have 19. Competitors average 0.
+METRIC	YOU
+topedgeai.com	COMP 1
+whatsappbusiness.com
+On-page score	98	55
+Content words	3,634	93
+Exact keyword uses	4	0
+Keyword density %	0.44	0
+Title width px	537	360
+Keyword in title	✓ yes	✕ no
+Meta description chars	140	0
+Keyword in meta	✓ yes	✕ no
+Keyword in URL	✓ yes	✕ no
+H1 count	1	1
+Keyword in H1	✓ yes	✕ no
+H2 sections	17	4
+H3 sections	10	1
+Question headings	19	0
+Images	15	1
+Images missing alt	0	0
+Videos	0	0
+Unique internal links	69	33
+Unique external links	26	12
+Lists / tables	23 / 5	13 / 0
+Schema types	FAQPage, Question, Answer, BreadcrumbList, ListItem	WebSite, SearchAction, EntryPoint, PropertyValueSpecification, Organization
+Readability (Flesch)	72	53
+HTML size KB	180	226
+HTML download ms	595	1,170
+Last updated	2026-11-30	n/a
+Tech	n/a	WordPress, Yoast SEO, Google Tag Manager
+Sections competitors have, you do not
+
+Competitor H2 and H3 headings whose main words barely appear on your page. Each one is a sub-topic to consider adding.
+
+Comp 1 · H2
+Products
+Comp 1 · H2
+Resources
+Comp 1 · H2
+Developers
+Comp 1 · H2
+Partners
+Comp 1 · H3
+Select your language
+Missing terms
+
+Words and phrases repeated on competitor pages that never appear on yours. Use the ones that fit your topic.
+
+Phrases
+No repeated phrase gap.
+Words
+No repeated word gap.
+
+Format: used by X of Y competitors · average uses per page.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Full audit =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Full audit of your page
+
+64 checks on topedgeai.com
+
+All
+Fails (0)
+Warnings (2)
+Passed (56)
+Info (6)
+Meta & URL
+6/6 passed
+✓
+Title tag
+"WhatsApp Business API Pricing in India (2027) | TopEdge AI" (58 chars, 537 px)
+Likely fits in Google results.
+✓
+Keyword in title
+Exact match at the start
+Good placement.
+✓
+Meta description
+"WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message. Providers compared." (140 chars, 906 px)
+Good length.
+✓
+Keyword in meta description
+Found
+Google bolds matching words in the snippet. Use the keyword once.
+✓
+Keyword in URL
+Exact slug match
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+✓
+URL length
+73 chars
+Keep URLs short and readable.
+Headings
+5/5 passed
+✓
+H1 tag
+1 H1: "WhatsApp Business API Pricing in India (2027)"
+One clear H1.
+✓
+Keyword in H1
+Found
+Put the keyword, or a close variant, in the H1.
+✓
+Subheadings (H2)
+17 H2, 10 H3, 0 H4-H6
+Split content into sections with H2s that match sub-topics people search.
+✓
+Keyword in an H2
+2 H2 contain it
+Use the keyword or a variant in at least one H2.
+✓
+Heading order
+No skipped levels
+Go H1 > H2 > H3 in order. Style with CSS, not heading tags.
+Content & keyword
+6/7 passed
+✓
+Content length
+3,634 words in main content (4,380 incl. header/footer), about 17 min read
+No magic number. Compare with pages that rank and cover every sub-topic they cover.
+✓
+Keyword in first 100 words
+Found
+Say what the page is about early.
+✓
+Keyword usage
+4 exact uses, 0.44% density
+Natural usage. Write for readers, not a density target.
+i
+Keyword words used separately
+"whatsapp" 39x, "business" 33x, "api" 16x, "pricing" 19x
+Shows partial matches and variations Google also understands.
+✓
+Readability (Flesch, English)
+72 / 100, average 20 words per sentence
+Short sentences and simple words help. Estimate for English text.
+✓
+Text to HTML ratio
+13.8% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+✓
+Content freshness
+Last date found: 2026-11-30 (10 days ago)
+Review key pages at least once a year and update the modified date honestly.
+Links
+6/6 passed
+✓
+Internal links
+97 links, 69 unique pages
+Link to related service, case study and blog pages with descriptive anchors.
+✓
+External links
+26 links, 26 unique, 5 nofollow/sponsored/ugc
+Cite trusted sources where it helps the reader.
+✓
+Links without anchor text
+0 found
+Give every link visible text or an aria-label.
+✓
+Generic anchors
+0 like "click here" or "read more"
+Describe the destination: "see SEO case studies", not "click here".
+✓
+Broken links
+None in 40 checked links (of 95)
+Fix or remove broken links. They waste crawl budget and hurt users.
+✓
+Internal links that redirect
+None
+Point internal links straight to the final URL.
+Images
+5/6 passed
+✓
+Images missing alt
+0 of 15 have no alt (1 empty alt="")
+Describe meaningful images. Empty alt is fine only for decoration.
+✓
+Keyword in an image alt
+1 image(s)
+Describe one relevant image using the keyword naturally.
+✓
+Modern formats (WebP/AVIF)
+9 of 15
+WebP or AVIF files are smaller and load faster.
+✓
+Width and height set
+0 image(s) without both
+Set width and height to stop layout shift (CLS).
+i
+First image in HTML lazy loaded
+No
+If this is your main above-the-fold image, remove lazy loading. It delays LCP. If it is a logo or icon, ignore this.
+✓
+Heavy images (over 200 KB)
+None in 15 measured
+Compress and resize. Aim for under 200 KB for most content images.
+Technical & indexing
+13/15 passed
+✓
+HTTP status
+200
+Page loads.
+✓
+Indexable
+robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+Search engines can index this page.
+✓
+robots.txt (Googlebot)
+Allowed, sitemap declared
+Good.
+!
+Page in XML sitemap
+Not listed in 1 sitemap file(s), 178 URLs
+Important pages belong in the sitemap you submit to Search Console.
+!
+Canonical tag
+https://topedgeai.com/blog/whatsapp-business-api-pricing-india (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+✓
+HTTPS
+Secure
+Serve every page on HTTPS.
+✓
+Mixed content
+None
+Load every file over https:// or browsers block it.
+✓
+Mobile viewport
+width=device-width, initial-scale=1.0
+Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+✓
+Language attribute
+en-IN
+Set <html lang="en-IN"> or your language.
+✓
+Doctype and charset
+Doctype ok, charset ok
+Start with <!DOCTYPE html> and <meta charset="utf-8">.
+✓
+HTML size and DOM
+180 KB HTML, 1,201 elements
+Heavy HTML and big DOMs slow rendering. Page builders add extra wrappers.
+✓
+Page download time
+595 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+✓
+Render-blocking scripts in head
+0 blocking, 1 external scripts, 9 stylesheets
+Add defer or async to scripts that do not need to run first.
+✓
+Compression
+br
+Enable gzip or brotli on the server.
+✓
+HSTS security header
+Enabled
+Strict-Transport-Security forces HTTPS for returning visitors.
+AI search readiness
+5/6 passed
+✓
+AI search crawlers allowed
+ChatGPT search, Perplexity, Bing/Copilot and Claude search can crawl
+Blocking AI search bots removes you from their answers and citations.
+i
+AI training crawlers
+Not blocked (GPTBot, ClaudeBot, Google-Extended, CCBot)
+Your choice. Blocking training bots does not affect Google rankings.
+✓
+llms.txt file
+Found at /llms.txt (42 KB)
+An optional summary file for AI tools. Low effort, low impact today.
+✓
+Question-style headings
+19 found
+Headings phrased as real questions, answered right below, are easy for AI Overviews and ChatGPT to quote.
+✓
+Lists and tables
+23 lists, 5 tables
+Lists and tables are easy to scan and easy for AI answers to quote.
+✓
+FAQ structured data
+FAQPage found
+FAQ rich results are limited now, but the markup still helps machines read Q&A.
+Schema & trust
+4/4 passed
+✓
+Structured data
+FAQPage, Question, Answer, BreadcrumbList, ListItem, Organization, ImageObject, Person, PostalAddress, Country, Offer, PriceSpecification
+Add JSON-LD that matches the page: LocalBusiness, Service, Article, FAQPage, BreadcrumbList.
+✓
+Breadcrumbs markup
+BreadcrumbList found
+Breadcrumbs show your site path in Google results.
+✓
+Author and dates
+Author: Moksh Patel | Published: 2026-09-20 | Updated: 2026-11-30
+Show who wrote it and when it was updated. Supports E-E-A-T.
+✓
+Trust page links
+About yes, Contact yes, Privacy yes
+Link to About, Contact and Privacy pages from every page.
+Local SEO
+3/6 passed
+✓
+Click-to-call phone
++919429784875
+Local visitors call from mobile. Add a tel: link.
+i
+LocalBusiness schema
+Not found
+For local services add LocalBusiness with name, address, phone, hours and geo.
+✓
+Address on page
+Found (schema or <address>)
+Show the same name, address and phone as your Google Business Profile.
+i
+Map link or embed
+Not found
+Link or embed your Google Maps location.
+i
+Reviews markup
+Not found
+Only mark up genuine reviews shown on the page.
+✓
+WhatsApp contact
+Found
+Useful if customers contact you on WhatsApp.
+Social sharing
+3/3 passed
+✓
+Open Graph tags
+og:title yes, og:description yes, og:image yes
+Controls the preview on WhatsApp, LinkedIn and Facebook.
+✓
+Twitter/X card
+summary_large_image
+Add twitter:card = summary_large_image.
+✓
+Favicon
+Found
+Google shows your favicon next to your results.
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Links & images =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Link health
+
+Live status of 40 unique links (first 40 of 95, internal first). 0 broken, 0 redirecting.
+
+STATUS	TYPE	ANCHOR	URL	NOTE
+200	internal	Signup 14-days trial	https://topedgeai.com/pricing	
+200	internal	TopEdge AI	https://topedgeai.com/	
+200	internal	JourneyAutomate WhatsApp from any Shopify event	https://topedgeai.com/features/journeys	
+200	internal	COD → PrepaidConfirm COD and nudge to prepaid	https://topedgeai.com/features/cod-confirmation	
+200	internal	Flow + Shopify ToolsBots that read live orders	https://topedgeai.com/features/flow-builder	
+200	internal	Opt-in toolsSpin, scratch and popups that grow a list	https://topedgeai.com/features/opt-in-tools	
+200	internal	Audience CampaignsBroadcasts with net-of-Meta revenue	https://topedgeai.com/features/campaigns	
+200	internal	Audience CRMOne profile for every shopper	https://topedgeai.com/features/audience-crm	
+200	internal	WarrantyQR registration and claims on WhatsApp	https://topedgeai.com/features/warranty	
+200	internal	Tracking PixelLive shopper intent from your store	https://topedgeai.com/features/analytics	
+200	internal	Intent detectionRoute Hinglish without AI spend	https://topedgeai.com/features/intent-detection	
+200	internal	AI BrainAnswers grounded in your policies	https://topedgeai.com/features/ai-brain	
+200	internal	Profit & costsTrue profit on every order	https://topedgeai.com/features/profit-loss	
+200	internal	Best Shopify App for Abandoned CartThe 2026 India shortlist, comparedRead the co	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india	
+200	internal	Docs	https://topedgeai.com/docs	
+200	internal	Customers	https://topedgeai.com/customers	
+200	internal	Partners	https://topedgeai.com/partners	
+200	internal	Log in	https://topedgeai.com/login	
+200	internal	Start free	https://topedgeai.com/signup	
+200	internal	Blog	https://topedgeai.com/blog	
+200	internal	Meta & templates	https://topedgeai.com/blog/category/meta-templates	
+200	internal	Moksh Patel	https://topedgeai.com/about	
+200	internal	Meta India rate card and cost calculator	https://topedgeai.com/pricing/meta-rates	
+200	internal	WhatsApp automation for Shopify	https://topedgeai.com/blog/whatsapp-automation-for-shopify	
+200	internal	reducing RTO with WhatsApp COD confirmation	https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation	
+200	internal	converting COD to prepaid on WhatsApp	https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india	
+200	internal	AI WhatsApp chatbots for Shopify India	https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india	
+200	internal	Gallabox pricing	https://topedgeai.com/blog/gallabox-pricing-india	
+200	internal	the Dondy alternative post	https://topedgeai.com/blog/dondy-alternative-shopify-india	
+200	internal	AiSensy pricing in India	https://topedgeai.com/blog/aisensy-pricing-india	
+200	internal	our own WhatsApp app for Shopify	https://topedgeai.com/whatsapp-app-for-shopify	
+200	internal	Meta template rules for Shopify	https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates	
+200	internal	template rejection fixes	https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix	
+200	internal	WhatsApp automation tools for Shopify India	https://topedgeai.com/blog/best-whatsapp-automation-tools-shopify-india	
+200	internal	ComparisonsInterakt Pricing in India (2027): Monthly Cost9 Nov 2026 · 9 min	https://topedgeai.com/blog/interakt-pricing-india	
+200	internal	ComparisonsWati Pricing India 2027: Plans and Message Costs10 Nov 2026 · 8 min	https://topedgeai.com/blog/wati-pricing-india	
+200	internal	Services	https://topedgeai.com/services	
+200	internal	Demo video	https://topedgeai.com/watch/topedge-ai-demo	
+200	internal	Compare	https://topedgeai.com/compare	
+200	internal	Contact	https://topedgeai.com/contact	
+
+Some sites block automated checks (403/999). Open those links by hand before removing them.
+
+Image weight
+
+File size of the first 15 images. Over 200 KB is heavy for most web images.
+
+SIZE	STATUS	ALT	IMAGE
+93 KB	200	Wati pricing in India: plan cards, an extra user at ₹1,299 a month, a message markup badge and TopEdge AI founder Moksh Patel	https://topedgeai.com/blog/wati-pricing-india-v2.jpg
+88 KB	200	Interakt pricing in India: plan cards, a real monthly cost badge and an audited markup badge, on a TopEdge AI cover	https://topedgeai.com/blog/interakt-pricing-india-v2.jpg
+72 KB	200	Meta WhatsApp Cloud API templates for Shopify, with an order update template approved in the utility category	https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates.jpg
+71 KB	200	WhatsApp Business API pricing in India: marketing at ₹0.8631, and utility, authentication and service at 0% vendor markup	https://topedgeai.com/blog/whatsapp-business-api-pricing-india.jpg
+39 KB	200	Best Shopify app for abandoned cart recovery in India, the TopEdge AI 2026 shortlist	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india.webp
+15 KB	200	TopEdge AI logo	https://topedgeai.com/logo.png
+12 KB	200	(empty)	https://topedgeai.com/brand-mark-56.png
+9 KB	200	Meta Business Partner	https://topedgeai.com/badges/meta-business-partner.webp?v=5
+9 KB	200	Shopify Available on App Store	https://topedgeai.com/badges/shopify-app-store.webp?v=5
+9 KB	200	ChatGPT logo	https://topedgeai.com/ai/chatgpt.webp
+9 KB	200	WhatsApp Business Partner	https://topedgeai.com/badges/whatsapp-cloud-api.webp?v=6
+7 KB	200	Gemini logo	https://topedgeai.com/ai/gemini.webp
+5 KB	200	Claude logo	https://topedgeai.com/ai/claude.webp
+4 KB	200	Grok logo	https://topedgeai.com/ai/grok.webp
+4 KB	200	Perplexity logo	https://topedgeai.com/ai/perplexity.webp
+All links and images on the page
+Links125 total, 69 internal pages, 26 external
+Images15 total, 0 missing alt
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Structure =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Heading outline
+
+The structure Google sees. Switch pages to compare how competitors split the topic.
+
+You: topedgeai.com (28)
+Comp 1: whatsappbusiness.com (8)
+H1
+WhatsApp Business API Pricing in India (2027)
+H2
+Read this first
+H2
+How much does the WhatsApp Business API cost in India?
+H2
+Is the WhatsApp Business API free?
+H2
+What changed on 1 October 2026
+H3
+The ₹0.115 to ₹0.8631 trap: never bundle a discount into a COD confirmation
+H3
+Meta Business Agent is billed by tokens
+H2
+Will WhatsApp API pricing change in 2027?
+H2
+WhatsApp Business API pricing by provider, per 1,000 messages (read 30 November 2026)
+H2
+Why is the WhatsApp API expensive for some brands?
+H2
+What a markup costs you: one 10,000-message month
+H2
+What a Shopify store pays at 100, 500 and 1,500 orders a month
+H2
+Work it out on your own volume
+H2
+How many WhatsApp API messages can you send in a day?
+H2
+How to check you are paying Meta’s rate
+H2
+What TopEdge AI charges, and where it is not the right fit
+H2
+What to check before you commit
+H2
+Frequently asked questions about WhatsApp Business API pricing in India
+H3
+How much does a WhatsApp message cost in India?
+H3
+How much do 1,000 WhatsApp messages cost in India?
+H3
+Is the WhatsApp Business API free in India?
+H3
+Does the WhatsApp Business app have an API?
+H3
+How can I send 5,000 WhatsApp messages at once?
+H3
+Are WhatsApp service replies still free in India?
+H3
+Why does a prepaid discount make a COD confirmation cost 7.5x more?
+H3
+Do I pay Meta directly or through my WhatsApp app?
+H2
+Run cart recovery on your Shopify store
+H2
+Related playbooks
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Previews =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Google preview
+
+Desktop and mobile estimates, truncated by measured pixel width. Google may also rewrite titles and descriptions.
+
+Desktop
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-business-api-pricing-india
+WhatsApp Business API Pricing in India (2027) | TopEdge AI
+WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message. Providers compared.
+
+Mobile
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-business-api-pricing-india
+WhatsApp Business API Pricing in India (2027) | ...
+WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ...
+Social share preview
+
+How a shared link looks on WhatsApp, Facebook and LinkedIn, built from your Open Graph tags.
+
+TOPEDGEAI.COM
+WhatsApp Business API Pricing in India (2027) | TopEdge AI
+WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message. Providers compared.
+og:title
+WhatsApp Business API Pricing in India (2027) | TopEdge AI
+og:description
+WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message. Providers compared.
+og:image
+https://topedgeai.com/blog/whatsapp-business-api-pricing-india.jpg
+og:type
+article
+twitter:card
+summary_large_image
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== AI & tech =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+AI crawler access
+
+What your robots.txt allows for this URL. Search bots decide if AI assistants can cite you. Training bots only collect data.
+
+BOT	USED FOR	TYPE	THIS PAGE	RULE
+OAI-SearchBot	ChatGPT search results	Search / answers	Allowed	Allow: /
+PerplexityBot	Perplexity answers	Search / answers	Allowed	Allow: /
+Bingbot	Bing and Copilot	Search / answers	Allowed	Allow: /
+Claude-SearchBot	Claude search	Search / answers	Allowed	Allow: /
+GPTBot	OpenAI model training	Training	Allowed	Allow: /
+ClaudeBot	Anthropic model training	Training	Allowed	Allow: /
+Google-Extended	Gemini training	Training	Allowed	Allow: /
+CCBot	Common Crawl dataset	Training	Allowed	Allow: /
+Applebot-Extended	Apple AI training	Training	Allowed	Allow: /
+Detected technology
+Nothing detected from the HTML.
+Head and server data
+Canonical
+https://topedgeai.com/blog/whatsapp-business-api-pricing-india
+Meta robots
+index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+X-Robots-Tag
+not found
+Lang
+en-IN
+hreflang
+en-IN, x-default
+AMP
+not found
+Cache-Control
+public,max-age=0,must-revalidate
+Compression
+br
+Preconnect / preload
+3 / 1
+Sitemaps
+https://topedgeai.com/sitemap.xml
+Social profiles linked
+developers.facebook.com, twitter.com, linkedin.com, facebook.com, instagram.com, youtube.com
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.

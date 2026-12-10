@@ -131,7 +131,11 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 
 ## 7. ON-PAGE STANDARD FOR EVERY PAGE TOUCHED
 
-1. The words buyers use appear naturally in the title, H1, opening and description. No repetition. Titles of 60 characters or fewer and descriptions of 110 to 160 are our display habit; Google sets no limit. Use 2027 in a title only on a page really rewritten that day.
+1. **Name the page after the query, in the searcher's own words (owner, 10 Dec 2026).** Take the main query's exact phrasing from People also ask or Search Console and use it as written: the title opens with it, the H1 is it, the description and the first sentence of the body open with it. A new page's URL slug is that phrase too ("how to stop fake COD orders on Shopify" → `/blog/how-to-stop-fake-cod-orders-shopify`); add `-india` or a year only when the query carries them. Canonical, og:url and schema follow the slug. Never a reworded headline like "Fake COD Orders on Shopify: How to Stop Them": it carries the words but not the phrase people type.
+   - Pricing, alternative and best-of pages use the same rule with their own query ("Wati Pricing in India (2027): ...", "Best Zoko Alternative for Shopify (2027): ..."). The part after the colon adds the page's unique value, never repeats the keyword.
+   - **Indexed pages keep their URL.** Fix the title, H1, description and opening; change a slug only before Google has indexed the page (with a 301). A new URL resets what the old one earned.
+   - Locked titles stay as they are: /blog/best-whatsapp-apps-for-shopify, and compare boards outside their formula (section 5.6).
+   - Words appear once each; no stuffing. Titles of 60 characters or fewer and descriptions of 110 to 160 are our display habit; Google sets no limit. Use 2027 in a title only on a page really rewritten that day.
 2. Link to the hub near the top, to related posts where they help, and to /pricing once. Link text names the page it opens. A new page needs at least 3 links in from relevant pages.
 3. Short paragraphs, one idea per sentence, point first. **No em dashes anywhere** (titles, body, FAQ, alt text, schema). No "how we wrote this" paragraphs: show how we tested beside the evidence instead.
 4. Length is whatever answers the question. Cut before adding. Never write to a word count.
@@ -194,13 +198,18 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 3. **Search Console:** yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions). Check OpenSEO credits.
 4. **Sort the questions:** not a buyer = ignore; we have a page = add it there when that page is due; no page = only if it passes the new-page gate. Save to `seo-audit/<date>/questions.md`.
 5. **Drift baseline** for every live page you will change.
-6. **Competitors:** read the top 5 India results and the AI Overview. For each: what it answers, its proof, its date, what it gets wrong. On a Fix day run `onpage-audit.mjs` against the top 3. Re-read every rival price today.
-7. **Brief, before writing:** main query, buyer, what all rivals miss, the one thing only we can show, sections to add, sections to cut, next step for the reader. Nothing only we can show: do not publish, tell me, take the next row.
+6. **Deep competitor audit, before any writing (owner, 10 Dec 2026), on every Fix and New day.** Save it as `seo-audit/<date>/page-audits/<page>/before/`.
+   - Read the top 5 India results and the AI Overview. For each: URL and slug, title, H1, H2 list, date, word count, what it answers, its proof, what it gets wrong, which pages it links to and which pages link to it where a tool can show it.
+   - Run the on-page tool (exploremayank.in's free on-page SEO audit, our `onpage-audit.mjs`, section 9) with our page and the top 3 ranked URLs, all with the same keyword. On a New day there is no page of ours yet: run it with our closest existing page, or with the #1 result as the subject, so the rivals' setup is on record.
+   - From the tool and the reads, write a **gap table**: keyword placements they have and we lack (title, H1, H2, first 100 words, URL, alt, anchors); questions and H2 topics they cover and we do not; their schema types; their internal and external links; their images and video; their word counts. Then a **cluster**: the main query, the supporting queries and People also ask questions for this page, and which of our pages each one belongs to (section 5.1).
+   - Off-page: note who links to the top 3 when a tool can show it (seo-backlinks, Ahrefs when signed in, otherwise say "not available"). Never guess.
+   - Re-read every rival price today.
+7. **Brief, before writing:** the exact query phrasing (it becomes the title, H1 and slug, section 7.1), buyer, the gap table and cluster from step 6, what all rivals miss, the one thing only we can show, sections to add, sections to cut, next step for the reader. Nothing only we can show: do not publish, tell me, take the next row.
 8. **Write or fix** with the blog SOP and claude-seo skills (section 2) to the section 7 standard.
 9. **Ten gates** (section 4): Pass or Fail with proof in `seo-audit/<date>/review/<page>.md`, with title, description, H1, alt, FAQ questions, each competitor fact with source and date, and each untraced number with its sum. One Fail stops the publish.
 10. **Medium article:** write today's row from `seo-audit/medium/QUEUE.md` (section 8). Then **off-page:** if 9.5 has an action today, draft it ready to copy. Never send it.
 11. **Build and check** (section 10), desktop and phone. Commit only our files. Push once.
-12. **Prove it live:** every changed URL, schema, IndexNow, drift compare, on-page tool again. Fix any failure before reporting.
+12. **Prove it live:** every changed URL, schema, IndexNow, drift compare, and the on-page tool again into `after/` with the same keyword and rivals. Our score should beat the rivals' and every keyword-placement fail should be fixed or explained (an exact phrase that is not English stays out). Fix any failure before reporting.
 13. **Log it:** PLAN-AND-LOG section 5 row, section 6 owner items, and correct the plan if today's data proves it wrong. Update memory only with new facts.
 
 ## 13. END-OF-DAY REPORT
