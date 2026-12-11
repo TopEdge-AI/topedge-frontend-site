@@ -1,33 +1,8 @@
 [
   {
-    "name": "Plix",
-    "src": "/trust/brands/plix.webp",
-    "w": 216
-  },
-  {
-    "name": "Man Matters",
-    "src": "/trust/brands/man-matters.webp",
-    "w": 274
-  },
-  {
-    "name": "WOW Skin Science",
-    "src": "/trust/brands/wow-skin-science.webp",
-    "w": 157
-  },
-  {
-    "name": "SleepyCat",
-    "src": "/trust/brands/sleepycat.webp",
-    "w": 205
-  },
-  {
-    "name": "Perfora",
-    "src": "/trust/brands/perfora.webp",
-    "w": 241
-  },
-  {
-    "name": "Re'equil",
-    "src": "/trust/brands/reequil.webp",
-    "w": 207
+    "name": "Clothra",
+    "src": "/trust/brands/clothra.webp",
+    "w": 333
   },
   {
     "name": "Delitech Smart Home",
@@ -35,19 +10,15 @@
     "w": 268
   },
   {
-    "name": "Zoff",
-    "src": "/trust/brands/zoff.webp",
-    "w": 210
+    "name": "Aurora",
+    "src": "/trust/brands/aurora.webp",
+    "w": 409
   },
   {
-    "name": "Neeman's",
-    "src": "/trust/brands/neemans.webp",
-    "w": 199
-  },
-  {
-    "name": "Kapiva",
-    "src": "/trust/brands/kapiva.webp",
-    "w": 207
+    "name": "Shopora",
+    "src": "/trust/brands/shopora.webp",
+    "w": 406,
+    "dark": true
   },
   {
     "name": "Apex Light",
@@ -55,18 +26,25 @@
     "w": 173
   },
   {
-    "name": "TechnoSport",
-    "src": "/trust/brands/technosport.webp",
-    "w": 289
+    "name": "LovenBook",
+    "src": "/trust/brands/lovenbook.webp",
+    "w": 187
   },
   {
-    "name": "Wellbeing Nutrition",
-    "src": "/trust/brands/wellbeing-nutrition.webp",
-    "w": 117
+    "name": "Buylu Express",
+    "src": "/trust/brands/buylu-express.webp",
+    "w": 334,
+    "dark": true
   },
   {
-    "name": "Bacca Bucci",
-    "src": "/trust/brands/bacca-bucci.webp",
-    "w": 135
+    "name": "Shupp",
+    "src": "/trust/brands/shupp.webp",
+    "w": 403,
+    "dark": true
+  },
+  {
+    "name": "House with fork and spoon logo",
+    "src": "/trust/brands/house-fork-spoon.webp",
+    "w": 163
   }
 ]

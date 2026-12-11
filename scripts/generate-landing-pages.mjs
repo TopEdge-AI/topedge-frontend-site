@@ -1224,7 +1224,7 @@ const pillarsHtml = (items) =>
 // Owner, 8 Dec 2026: the ribbon now carries the same colour logos as the home hero and
 // /lp/suite (src/marketing/data/trustBrands.json), bigger, wider and always moving.
 const TRUST_BRANDS = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
-// Owner, 9 Dec 2026: fourteen logos now (the six big brands from the printed letter first).
+// Owner, 11 Dec 2026: nine client logos (Delitech Smart Home, Apex Light and seven new clients).
 // One copy is about 2,400px wide, wider than the 76rem window, so two copies loop
 // seamlessly and keep the page inside its byte budget; base.css moves the track one
 // copy (-50%) per lap.
@@ -1640,8 +1640,9 @@ const SUITE_PRELOADS = `
 <link rel="preconnect" href="${MEDIA_ORIGIN}">`;
 // Owner, 10 Dec 2026: the /lp/suite hero shows a few colour logos with no title. Only logos
 // that stay readable in colour on the dark hero are picked; the full strip stays below.
-// Owner, 10 Dec 2026: four only (fits one row on phones); Neeman's is black ink, so it is whitened.
-const SUITE_HERO_LOGOS = ['Plix', 'SleepyCat', 'Kapiva', "Neeman's"];
+// Owner, 10 Dec 2026: four only (fits one row on phones). Owner, 11 Dec 2026: new client set;
+// logos marked "dark" in trustBrands.json are dark ink, so they are whitened on the dark hero.
+const SUITE_HERO_LOGOS = ['Clothra', 'LovenBook', 'Aurora', 'Shopora'];
 function suiteMap() {
   const tp = '<span class="tp"><svg aria-hidden="true"><use href="#gs"/></svg>Trustpilot</span>';
   const brands = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
@@ -1652,7 +1653,7 @@ function suiteMap() {
   return {
     WA: esc(suiteWa('Set it up for my Shopify store.')),
     HERO_BRANDS: SUITE_HERO_LOGOS.map((n) => brands.find((b) => b.name === n))
-      .map((b) => `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112" decoding="async"${b.name === "Neeman's" ? ' class="wh"' : ''}></li>`)
+      .map((b) => `<li><img src="${b.src}" alt="${esc(b.name)}" width="${b.w}" height="112" decoding="async"${b.dark ? ' class="wh"' : ''}></li>`)
       .join(''),
     TICKS: '<svg width="16" height="10" viewBox="0 0 16 10" fill="none" stroke="#34b7f1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m1 5.5 3 3 6-7M7.5 8l.5.5L14 1.5"/></svg>',
     PER_DAY: esc(String(planPricing(plans[0], 'yearly').perDayLabel).match(/₹[\d,]+/)[0]),
