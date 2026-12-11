@@ -257,3 +257,74 @@ html{scroll-behavior:auto}
 .mq-t{animation:none;width:auto;flex-wrap:wrap;justify-content:center;gap:14px 0}
 .mq-t li[aria-hidden]{display:none}
 }
+/* Quick setup form (owner, 11 Dec 2026): every Claim Free Setup button opens a bottom sheet.
+   Step 1 asks Shopify orders a month (one tap moves on), step 2 name and WhatsApp number only. */
+.lf{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center}
+.lf[hidden]{display:none}
+.lf-bg{position:absolute;inset:0;background:rgba(19,15,37,.52);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .32s ease}
+.lf-s{position:relative;width:100%;max-width:520px;max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;background:#fff;border-radius:28px 28px 0 0;padding:10px 22px calc(26px + env(safe-area-inset-bottom));box-shadow:0 -12px 48px rgba(19,15,37,.22);transform:translateY(104%);transition:transform .46s cubic-bezier(.32,.72,0,1)}
+.lf.on .lf-bg{opacity:1}
+.lf.on .lf-s{transform:none}
+.lf-grip{width:40px;height:5px;border-radius:9px;background:#dcd8e6;margin:0 auto 6px}
+.lf-top{display:flex;align-items:center;justify-content:center;position:relative;height:44px}
+.lf-back,.lf-x{position:absolute;top:0;width:44px;height:44px;border:0;border-radius:50%;background:none;display:grid;place-items:center;cursor:pointer;color:var(--mut)}
+.lf-back{left:-8px}.lf-x{right:-8px}
+.lf-back[hidden]{display:none}
+.lf-back:hover,.lf-x:hover{background:var(--lav);color:var(--ink)}
+.lf-back svg,.lf-x svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lf-dots{display:flex;gap:6px}
+.lf-dots li{width:22px;height:5px;border-radius:9px;background:#e8e4f0;transition:background .3s,width .3s}
+.lf-dots li.on{background:var(--vio);width:34px}
+.lf form{margin:0}
+.lf fieldset{border:0;margin:0;padding:0;min-width:0}
+.lf-p{display:none;animation:lf-in .34s ease both}
+.lf-p.on{display:block}
+.lf-h{display:block;font-size:24px;line-height:1.2;font-weight:600;letter-spacing:-.025em;text-align:center;margin:6px 8px 0;padding:0;text-wrap:balance}
+.lf-sub{color:var(--mut);font-size:16px;text-align:center;margin:8px 0 22px}
+.lf-o{display:grid;gap:8px}
+.lf-o label{position:relative;cursor:pointer}
+.lf-o input{position:absolute;opacity:0;width:1px;height:1px}
+.lf-o span{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:0 18px;border:1.5px solid var(--line);border-radius:16px;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums;text-align:left;background:#fff;transition:border-color .18s,background .18s,transform .18s}
+.lf-o span:after{content:'';flex:none;width:20px;height:20px;border-radius:50%;border:1.5px solid #cfc9dc;transition:border .18s,box-shadow .18s}
+.lf-o input:checked+span:after{border:6px solid var(--vio)}
+.lf-o label:first-child span{color:var(--mut);font-weight:500}
+.lf-o label:hover span{border-color:#cbbdf5}
+.lf-o input:focus-visible+span{outline:3px solid var(--vio);outline-offset:2px}
+.lf-o input:checked+span{border-color:var(--vio);background:var(--lav);transform:scale(.98)}
+.lf-f{display:block;margin-bottom:14px}
+.lf-f>span:first-child{display:block;font-size:14px;font-weight:600;color:var(--mut);margin:0 0 6px 4px}
+.lf-f input,.lf-ph{width:100%;height:58px;border:1.5px solid var(--line);border-radius:16px;font:500 17px/1 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);background:#fff;transition:border-color .18s,box-shadow .18s}
+.lf-f input{padding:0 16px;outline:0}
+.lf-ph{display:flex;align-items:center;overflow:hidden}
+.lf-ph b{padding:0 2px 0 16px;font-weight:600;color:var(--ink)}
+.lf-ph input{border:0;height:100%;padding-left:8px;border-radius:0;letter-spacing:.02em}
+.lf-f input:focus,.lf-ph:focus-within{border-color:var(--vio);box-shadow:0 0 0 4px rgba(124,58,237,.13)}
+.lf-ph input:focus{box-shadow:none}
+.lf-f.bad input,.lf-f.bad .lf-ph{border-color:#e5484d}
+.lf-err{min-height:20px;margin:-4px 4px 8px;color:#c7353a;font-size:14px}
+.lf-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.lf-go{width:100%;margin-top:2px}
+.lf-go[disabled]{opacity:.7;cursor:progress}
+.lf-go.busy span:after{content:'';display:inline-block;width:16px;height:16px;margin-left:10px;vertical-align:-2px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:lf-spin .7s linear infinite}
+.lf-go.busy .arr{display:none}
+.lf-fine{margin-top:12px;text-align:center;font-size:13.5px;color:var(--mut)}
+.lf-fine a{color:inherit}
+.lf-done{text-align:center;padding:8px 0 4px;outline:0}
+.lf-tick{width:68px;height:68px;margin:6px auto 14px}
+.lf-tick svg{width:100%;height:100%;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.lf-tick circle{stroke:var(--wa);stroke-dasharray:151;stroke-dashoffset:151;animation:lf-draw .6s ease forwards}
+.lf-tick path{stroke:var(--wa);stroke-dasharray:36;stroke-dashoffset:36;animation:lf-draw .35s .45s ease forwards}
+.lf-wa{width:100%}
+.lf-done .lf-sub{margin-bottom:22px}
+html.lf-lock,html.lf-lock body{overflow:hidden}
+@keyframes lf-in{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+@keyframes lf-draw{to{stroke-dashoffset:0}}
+@keyframes lf-spin{to{transform:rotate(360deg)}}
+@media (min-width:48.01rem){
+.lf{align-items:center;padding:24px}
+.lf-s{border-radius:28px;padding:14px 32px 32px;transform:translateY(40px) scale(.97);opacity:0;transition:transform .42s cubic-bezier(.32,.72,0,1),opacity .3s ease}
+.lf.on .lf-s{opacity:1}
+.lf-grip{display:none}
+.lf-h{font-size:27px}
+}
+@media (prefers-reduced-motion:reduce){.lf-s,.lf-bg,.lf-p,.lf-tick circle,.lf-tick path{transition:none!important;animation:none!important;stroke-dashoffset:0}}

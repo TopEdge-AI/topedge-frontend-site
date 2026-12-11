@@ -372,6 +372,22 @@ declare global {
     { capture: true },
   );
 
+  // The /lp/suite quick setup form announces its steps; only a lead that reached Ops is a Meta Lead.
+  d.addEventListener('te:lead', (e) => {
+    try {
+      const x = ((e as CustomEvent).detail || {}) as Record<string, string>;
+      if (x.step === 'open') track('lead_form_open', { cta_id: x.cta_id });
+      else if (x.step === 'answer') track('lead_form_answer', { orders_band: x.orders_band });
+      else if (x.step === 'submit') {
+        track('lead_form_submit', { orders_band: x.orders_band, status: x.status, cta_id: x.cta_id }, true);
+        // Meta counts a Lead only for a finished form that reached Ops from a Shopify store owner.
+        if (x.status === 'sent' && x.orders_band !== 'No Shopify store') fb('track', 'Lead', { content_name: 'suite_quick_form', content_category: x.orders_band, cta_id: x.cta_id });
+      }
+    } catch {
+      /* ignore */
+    }
+  });
+
   d.addEventListener(
     'toggle',
     (e) => {

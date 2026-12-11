@@ -4,6 +4,9 @@
 
 # Keep Playwright browsers inside the project so Netlify can cache them across builds
 # (avoids re-downloading ~260MB Chromium every deploy).
+[functions]
+  directory = "netlify/functions"
+
 [build.environment]
   PLAYWRIGHT_BROWSERS_PATH = "0"
   # Meta pixel "TopEdge AI Website Pixel" (TopEdge Ai business, ad account

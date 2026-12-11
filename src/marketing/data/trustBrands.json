@@ -2,7 +2,7 @@
   {
     "name": "Clothra",
     "src": "/trust/brands/clothra.webp",
-    "w": 333
+    "w": 208
   },
   {
     "name": "Delitech Smart Home",
@@ -12,39 +12,40 @@
   {
     "name": "Aurora",
     "src": "/trust/brands/aurora.webp",
-    "w": 409
+    "w": 255
   },
   {
     "name": "Shopora",
     "src": "/trust/brands/shopora.webp",
-    "w": 406,
+    "w": 253,
     "dark": true
   },
   {
     "name": "Apex Light",
     "src": "/trust/brands/apex-light.webp",
-    "w": 173
+    "w": 173,
+    "dark": true
   },
   {
     "name": "LovenBook",
     "src": "/trust/brands/lovenbook.webp",
-    "w": 187
+    "w": 142
   },
   {
     "name": "Buylu Express",
     "src": "/trust/brands/buylu-express.webp",
-    "w": 334,
+    "w": 209,
     "dark": true
   },
   {
     "name": "Shupp",
     "src": "/trust/brands/shupp.webp",
-    "w": 403,
+    "w": 251,
     "dark": true
   },
   {
     "name": "House with fork and spoon logo",
     "src": "/trust/brands/house-fork-spoon.webp",
-    "w": 163
+    "w": 124
   }
 ]

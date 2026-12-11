@@ -1642,7 +1642,7 @@ const SUITE_PRELOADS = `
 // that stay readable in colour on the dark hero are picked; the full strip stays below.
 // Owner, 10 Dec 2026: four only (fits one row on phones). Owner, 11 Dec 2026: new client set;
 // logos marked "dark" in trustBrands.json are dark ink, so they are whitened on the dark hero.
-const SUITE_HERO_LOGOS = ['Clothra', 'LovenBook', 'Aurora', 'Shopora'];
+const SUITE_HERO_LOGOS = ['Clothra', 'LovenBook', 'Aurora', 'Apex Light'];
 function suiteMap() {
   const tp = '<span class="tp"><svg aria-hidden="true"><use href="#gs"/></svg>Trustpilot</span>';
   const brands = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/trustBrands.json'), 'utf8'));
