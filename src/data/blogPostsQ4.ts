@@ -252,22 +252,17 @@ const INTERAKT_FAQS: Faq[] = [
   {
     question: 'How much does Interakt cost in India?',
     answer:
-      'Interakt’s Shopify App Store plans start at ₹1,972.79 a month as Shopify’s rupee estimate, and its web Growth plan is ₹2,799 a month, both read 18 November 2026. The ₹999 web Starter carries WhatsApp only on quarterly (₹3,499) or yearly billing. Every plan adds Interakt’s own per-message rates, and AI agents are an add-on or the Premier tier, so confirm on interakt.shop before you decide.',
+      'Interakt’s Shopify App Store plans start at ₹1,942.09 a month as Shopify’s rupee estimate, and its web Growth plan is ₹2,799 a month plus taxes, both read 11 December 2026. The ₹999 web Starter carries WhatsApp only on quarterly (₹3,499) or yearly billing. Every plan adds Interakt’s own per-message rates, and AI agents are an add-on or the Premier tier, so confirm on interakt.shop before you decide.',
   },
   {
     question: 'Does Interakt do COD to prepaid?',
     answer:
-      'Interakt’s Shopify listing, read 18 November 2026, names COD confirmation but does not name COD to prepaid on any plan. Ask Interakt which plan carries it before you buy. On TopEdge AI it is on Growth and Scale.',
-  },
-  {
-    question: 'Which Interakt alternative has proper AI replies for a Shopify store?',
-    answer:
-      'Most tools now offer AI replies; the difference is how you pay. Interakt sells AI as a ₹3,000 add-on on its web plans or with its ₹9,300.32 Shopify Premier plan. TopEdge AI uses your own OpenAI, Claude or Gemini key, so you pay the model provider per reply instead.',
+      'Interakt’s Shopify listing, read 11 December 2026, names COD confirmation (“double confirming these orders on WhatsApp”) but does not name COD to prepaid on any plan. Ask Interakt which plan carries it before you buy. On TopEdge AI it is on Growth and Scale.',
   },
   {
     question: 'How long does it take to move from Interakt to another WhatsApp platform?',
     answer:
-      'About a day for most Shopify stores: connect the new platform, resubmit or reuse templates, and test one cart and one COD flow. Allow extra time if you have many custom chatbot branches to rebuild.',
+      'It depends on your templates and chatbot branches more than on the app. Connect the new platform, reuse your templates if the WhatsApp Business Account stays the same or resubmit them if it changes, rebuild any branched chatbots, and test one cart and one COD order before you switch Interakt off.',
   },
 ];
 
@@ -1174,22 +1169,22 @@ ${faqHtml(AISENSY_FAQS)}
     id: 29,
     title: 'Interakt Alternative for Shopify India (2027)',
     description:
-      'Best Interakt alternative for Shopify India: TopEdge AI, Updatrr, WATI and AiSensy with prices read 18 Nov 2026, AI reply costs and when to stay.',
+      'Best Interakt alternative for Shopify India: TopEdge AI, Updatrr, WATI and AiSensy with prices read 11 Dec 2026, AI reply costs and when to stay.',
     summary: [
-      'Interakt’s Shopify integration is on its Shopify App Store plans, from ₹1,972.79 a month as Shopify’s rupee estimate (read 18 November 2026), plus its own per-message rates.',
-      'AI is a ₹3,000 add-on on the web plans with 100 free messages a month, then ₹0.50 each. On the Shopify plans, AI agents come with Premier at ₹9,300.32 a month.',
+      'Interakt’s Shopify integration is on its Shopify App Store plans, from ₹1,942.09 a month as Shopify’s rupee estimate (read 11 December 2026), plus its own per-message rates.',
+      'AI is a ₹3,000 a month add-on on the web Growth and Advanced plans, with 100 free AI messages, then ₹0.50 each. On the Shopify plans, AI agents come with Premier at ₹9,155.56 a month.',
       'Interakt’s Shopify listing names COD confirmation but not COD to prepaid, so ask which plan carries the flow you came for.',
     ],
     slug: 'interakt-alternative-shopify-india',
     date: '2026-10-08',
-    updated: '2026-11-18',
+    updated: '2026-12-11',
     readTime: '8 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
-    image: '/blog/interakt-alternative-shopify-india.jpg',
-    imageWebp: '/blog/interakt-alternative-shopify-india.webp',
+    image: '/blog/interakt-alternative-shopify-india-v2.jpg',
+    imageWebp: '/blog/interakt-alternative-shopify-india-v2.webp',
     imageAlt:
-      'Interakt alternative for Shopify India, comparing Starter and Growth plans from ₹1,999 a month with BYOK AI active',
+      'Cover reading Best Interakt Alternative for Shopify, with TopEdge AI plans from ₹1,999 a month, BYOK AI active and the Meta Business Partner badge',
     keywords: [
       'Interakt alternative',
       'Interakt alternative Shopify',
@@ -1216,63 +1211,61 @@ ${faqHtml(AISENSY_FAQS)}
       },
     ],
     content: `
-${verdict(`<p><strong>The best Interakt alternative for Shopify India depends on what you send.</strong> For timed <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> at 500 orders a month, TopEdge AI (our own app) comes to about ₹12,699 against about ₹13,914 on Interakt’s Shopify Growth plan, with no ₹3,000 AI add-on. If instant order and COD messages are enough, Interakt’s Starter plan is cheaper, so stay.</p>`)}
+${verdict(`<p><strong>The best Interakt alternative for Shopify India depends on what you send.</strong> For timed <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> at 500 orders a month, TopEdge AI (our own app) comes to about ₹12,645 against about ₹13,853 on Interakt’s Shopify Growth plan, before GST, with no ₹3,000 AI add-on. If instant order and COD messages are enough, Interakt’s Starter plan is cheaper, so stay.</p>`)}
 
 <p>Interakt has a long history with Indian merchants and a solid Shopify app. This page is for the moment it stops fitting, not a case against it.</p>
 
 <h2>Interakt alternative shortlist for Shopify India</h2>
-<p>Four options, each read on its own pricing page on 18 November 2026 unless a row says otherwise. TopEdge AI is our own app, so it is listed first and you should check it hardest.</p>
+<p>Four options, each read on its own pricing page on 11 December 2026 unless a row says otherwise. TopEdge AI is our own app, so it is listed first and you should check it hardest.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Tool</th><th>Best for</th><th>Entry price</th><th>Message rates against Meta</th></tr></thead>
 <tbody>
 <tr><td><strong>TopEdge AI</strong> (ours)</td><td>COD-heavy Shopify stores doing 100 to 1,500 orders a month</td><td>₹1,999/mo incl. GST on our website, or $19/mo on the Shopify App Store</td><td>Meta’s card, 0% markup</td></tr>
-<tr><td><strong>Updatrr</strong></td><td>Small Shopify-only teams on a tight budget</td><td>Growth $29.99/mo, with COD confirmation reminders</td><td>No markup figure on its pricing page</td></tr>
+<tr><td><strong>Updatrr</strong></td><td>Small Shopify-only teams on a tight budget</td><td>Growth $29.99/mo, with COD confirmation reminders</td><td>No markup on Meta’s fees, per its pricing FAQ</td></tr>
 <tr><td><strong>WATI</strong></td><td>Support desks working across many channels</td><td>Growth ₹2,999/mo billed monthly, 3 users</td><td>12% to 30% above Meta (rate cards dated 1 October 2026)</td></tr>
-<tr><td><strong>AiSensy</strong></td><td>Broadcast-led marketing</td><td>Basic ₹1,500/mo billed monthly</td><td>About 26% above Meta (read 12 November 2026)</td></tr>
-<tr><td>Interakt, for reference</td><td>Instagram and WhatsApp in one inbox</td><td>Shopify Starter ₹1,972.79/mo (Shopify’s estimate)</td><td>Growth about 11% above Meta on marketing (read 9 November 2026)</td></tr>
+<tr><td><strong>AiSensy</strong></td><td>Broadcast-led marketing</td><td>Basic ₹1,500/mo billed monthly</td><td>About 26% above Meta (₹1.09 a marketing message)</td></tr>
+<tr><td>Interakt, for reference</td><td>Instagram and WhatsApp in one inbox</td><td>Shopify Starter ₹1,942.09/mo (Shopify’s estimate)</td><td>Growth about 11% above Meta on marketing (₹0.958)</td></tr>
 </tbody>
 </table>
 </div>
 
 <h2>What usually triggers an Interakt comparison?</h2>
 <ul>
-<li><strong>Entry price.</strong> <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a> says its Shopify integration is only on its Shopify plan, which the Shopify App Store lists from <strong>₹1,973.48/mo</strong> (Shopify’s rupee estimate, read 9 November 2026). On the web plans, ₹999 Starter is Instagram only when billed monthly, and Growth is ₹2,799/mo. Our <a href="/blog/interakt-pricing-india">Interakt pricing breakdown</a> prices every tier at 100, 500 and 1,500 orders.</li>
-<li><strong>AI agents are an add-on.</strong> WhatsApp AI Agents are sold at <strong>₹3,000</strong> on Growth and Advanced, and include 100 free AI messages a month. Beyond 100, the published rate is <strong>₹0.50 per AI message</strong>.</li>
-<li><strong>COD to prepaid</strong> is supported natively but sits behind the Advanced Shopify integration on higher tiers.</li>
+<li><strong>Entry price.</strong> <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a> says its Shopify integration is only on its Shopify plan, which the Shopify App Store lists from <strong>₹1,942.09/mo</strong> (Shopify’s rupee estimate, read 11 December 2026). On the web plans, ₹999 Starter is Instagram only when billed monthly, and Growth is ₹2,799/mo. Our <a href="/blog/interakt-pricing-india">Interakt pricing breakdown</a> prices every tier at 100, 500 and 1,500 orders.</li>
+<li><strong>AI agents are an add-on.</strong> WhatsApp AI Agents are sold at <strong>₹3,000 a month</strong> plus GST on Growth and Advanced, and include 100 free AI messages. Beyond 100, the published rate is <strong>₹0.50 per AI message</strong>.</li>
+<li><strong>COD to prepaid</strong> is not named on Interakt’s Shopify listing, which names COD confirmation (read 11 December 2026). Ask which plan carries it.</li>
 <li><strong>Chatbot depth.</strong> Branched chatbots need the higher plan, and limits on custom fields, events and tags follow the tier.</li>
 </ul>
 
-<h2>AI cost at 5,000 monthly replies: ₹0.50 a message against bring-your-own-key</h2>
-<p>The subscription gap between Interakt and a flat order-based plan is a few hundred rupees. The AI gap is not, and it is the line that grows with your order count.</p>
-<p>Take a store doing about <strong>500 orders a month</strong> that answers <strong>5,000 replies a month with AI</strong>. That needs TopEdge AI Growth (up to 800 orders). On Interakt, the ₹3,000 AI add-on is sold with the web plans; on its Shopify plans, AI agents come with Premier.</p>
+<h2>Interakt alternative for a Shopify store that has proper AI replies</h2>
+<p><strong>Short answer:</strong> on Interakt, a Shopify store gets AI agents only on the Premier plan, ₹9,155.56 a month (Shopify’s estimate, read 11 December 2026). The ₹3,000 AI add-on is sold with the web plans, which do not include the Shopify integration. TopEdge AI includes AI replies on every plan and runs them on your own OpenAI, Claude or Gemini key.</p>
+<p>Take a store doing about <strong>500 orders a month</strong> that answers <strong>5,000 replies a month with AI</strong>. That needs TopEdge AI Growth (up to 800 orders). All three columns are before GST and before message charges.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Cost line</th><th>TopEdge AI Growth (bring your own key)</th><th>Interakt web Growth + AI add-on</th></tr></thead>
+<thead><tr><th>Cost line</th><th>TopEdge AI Growth, own key</th><th>Interakt Shopify Premier</th><th>Interakt web Growth + AI add-on</th></tr></thead>
 <tbody>
-<tr><td>Platform subscription</td><td>₹3,999 (Growth)</td><td>₹2,799 (Growth, billed monthly)</td></tr>
-<tr><td>AI module</td><td>Included, no add-on</td><td>₹3,000 add-on</td></tr>
-<tr><td>Free AI messages</td><td>No cap, you pay the model provider</td><td>100 a month</td></tr>
-<tr><td>4,900 billable AI messages</td><td><strong>₹500 to ₹1,500</strong> at roughly ₹0.10 to ₹0.30 a reply, paid to OpenAI or Gemini</td><td>₹2,450 at ₹0.50 each</td></tr>
-<tr><td><strong>Monthly total before Meta fees</strong></td><td><strong>₹4,499 to ₹5,499</strong></td><td><strong>₹8,249</strong></td></tr>
-<tr><td><strong>Over twelve months</strong></td><td><strong>₹53,988 to ₹65,988</strong></td><td><strong>₹98,988</strong></td></tr>
+<tr><td>Works with your Shopify store</td><td>Yes</td><td>Yes</td><td>No: Shopify integration is only on the Shopify plans</td></tr>
+<tr><td>Plan</td><td>₹3,389 (topedgeai.com, before GST)</td><td>₹9,155.56, AI agents included</td><td>₹2,799</td></tr>
+<tr><td>AI</td><td>Included; you pay the model provider about ₹500 to ₹1,500 (about ₹0.10 to ₹0.30 a reply)</td><td>No per-message AI charge shown on the listing</td><td>₹3,000 add-on, 100 free AI messages, then ₹2,450 for 4,900 at ₹0.50</td></tr>
+<tr><td><strong>Monthly total</strong></td><td><strong>₹3,889 to ₹4,889</strong></td><td><strong>₹9,155.56</strong></td><td><strong>₹8,249</strong></td></tr>
 </tbody>
 </table>
 </div>
-<p>Two limits on this table. Interakt’s web plans do not include its Shopify integration, which is only on its Shopify plans; there, AI agents come with Premier at ₹9,300.32 a month (Shopify’s estimate, read 18 November 2026), and the listing does not show a separate per-message AI charge. And the TopEdge AI column needs your own OpenAI, Claude or Gemini account.</p>
-<p>The message line is not identical either. Meta’s India card is ₹0.8631 per marketing and ₹0.1150 per utility message, and TopEdge AI bills you at that card. <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a>, read on 7 November 2026, lists its own India rates: ₹0.958 and ₹0.150 on Growth, ₹0.949 and ₹0.140 on Advanced, with only Enterprise listed as having no markup. Service replies past the first 1,000 a month cost ₹0.1150 on Meta’s card and ₹0.128 on Interakt Growth. The <a href="/blog/whatsapp-business-api-pricing-india">India pricing guide</a> breaks the Meta side down.</p>
-<p>Two honest caveats on the TopEdge AI column, which is our own app and listed first. Bring-your-own-key means you hold an OpenAI or Gemini account and watch that bill yourself, which is one more thing to set up and one more thing that can surprise you. And the ₹0.10 to ₹0.30 range is an estimate of model token cost per reply, not a published price: short catalogue answers land near the bottom, long multi-turn conversations near the top. What is not an estimate is the ₹0.50 and the ₹3,000, both of which Interakt publishes.</p>
+<p>How we got the totals: ₹3,389 plus ₹500 to ₹1,500 of model cost; ₹2,799 plus ₹3,000 plus ₹2,450. Interakt’s page says the add-on “includes 100 free AI messages” and does not say they reset every month; we assumed they do, which is the cheaper reading for Interakt. If they do not, the add-on column is ₹50 higher.</p>
+<p>The message line is not identical either. Meta’s India card is ₹0.8631 per marketing and ₹0.1150 per utility message, and TopEdge AI bills you at that card. <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a>, read on 11 December 2026, lists its own India rates: ₹0.958 and ₹0.150 on Growth, ₹0.949 and ₹0.140 on Advanced, with only Enterprise listed as having no markup. Service replies past the first 1,000 a month cost ₹0.1150 on Meta’s card and ₹0.128 on Interakt Growth. The <a href="/blog/whatsapp-business-api-pricing-india">India pricing guide</a> breaks the Meta side down.</p>
+<p>Two honest caveats on the TopEdge AI column, which is our own app and listed first. Bring-your-own-key means you hold an OpenAI, Claude or Gemini account and watch that bill yourself, which is one more thing to set up and one more thing that can surprise you. And the ₹0.10 to ₹0.30 range is our estimate of model token cost per reply, not a published price: short catalogue answers land near the bottom, long multi-turn conversations near the top. What is not an estimate is Interakt’s ₹0.50, ₹3,000 and ₹9,155.56, all published.</p>
 
 <h2>Side by side</h2>
 <table>
 <thead><tr><th>Area</th><th>TopEdge AI</th><th>Interakt (public patterns)</th></tr></thead>
 <tbody>
-<tr><td>Starting price after trial</td><td>₹1,999/mo incl. GST (Launch), or $19/mo on the App Store</td><td>₹1,972.79/mo on its Shopify App Store plan (Shopify’s estimate, 18 Nov 2026); web Growth ₹2,799/mo</td></tr>
+<tr><td>Starting price after trial</td><td>₹1,999/mo incl. GST (Launch), or $19/mo on the App Store</td><td>₹1,942.09/mo on its Shopify App Store plan (Shopify’s estimate, 11 Dec 2026); web Growth ₹2,799/mo</td></tr>
 <tr><td>COD confirmation</td><td>Every plan</td><td>Named on its Shopify listing</td></tr>
-<tr><td>AI</td><td>Included, bring your own key (~₹0.10 to ₹0.30/reply)</td><td>₹3,000 add-on, then ₹0.50/message after 100 free</td></tr>
-<tr><td>COD to prepaid</td><td>Growth and Scale plans</td><td>Not named on its Shopify listing (18 Nov 2026); ask Interakt which plan carries it</td></tr>
-<tr><td>Shopify App Store reviews</td><td>None yet (18 Nov 2026)</td><td>4.3 from 235 (18 Nov 2026)</td></tr>
-<tr><td>Contact model</td><td>Unified identity across numbers and orders</td><td>One contact per phone number</td></tr>
+<tr><td>AI</td><td>Included, bring your own key (about ₹0.10 to ₹0.30 a reply)</td><td>Premier on the Shopify plans; ₹3,000 add-on, then ₹0.50 a message after 100 free, on the web plans</td></tr>
+<tr><td>COD to prepaid</td><td>Growth and Scale plans</td><td>Not named on its Shopify listing (11 Dec 2026); ask Interakt which plan carries it</td></tr>
+<tr><td>Shopify App Store reviews</td><td>None yet (11 Dec 2026)</td><td>4.3 from 245 (11 Dec 2026)</td></tr>
+<tr><td>Contact model</td><td>Merges one buyer’s numbers, emails and orders into one profile</td><td>Merging not named on its pricing page or listing (11 Dec 2026)</td></tr>
 <tr><td>Warranty workflows</td><td>Built in</td><td>External CRM or webhooks</td></tr>
 </tbody>
 </table>
@@ -1289,19 +1282,19 @@ ${verdict(`<p><strong>The best Interakt alternative for Shopify India depends on
 </ol>
 
 <h2>Is TopEdge AI a better Interakt alternative? An honest answer</h2>
-<p>It depends on what you send. We priced both at the same message mix on our <a href="/blog/interakt-pricing-india">Interakt pricing page</a>, read on 9 November 2026.</p>
+<p>It depends on what you send. We priced both at the message mix on our <a href="/blog/interakt-pricing-india">Interakt pricing page</a> (10,000 marketing, 1,500 utility and 2,000 billable service messages at 500 orders), with plan prices read on 11 December 2026 and dollars converted at Shopify’s 1 INR = 0.0108 USD. All figures are before GST.</p>
 <ul>
-<li><strong>If you need timed cart recovery,</strong> you need Interakt’s Shopify Growth plan. At 500 orders a month that bill is about ₹13,914, against about ₹12,699 for TopEdge AI Growth from the App Store. TopEdge AI is cheaper by roughly ₹1,215 a month.</li>
-<li><strong>If instant order and COD messages are enough,</strong> Interakt’s Shopify Starter plan comes to about ₹12,171. That is cheaper than TopEdge AI.</li>
-<li><strong>If you want AI replies,</strong> Interakt charges ₹3,000 a month as an add-on, or puts AI agents on its Shopify Premier plan at ₹9,300.32 a month (read 18 November 2026). TopEdge AI charges nothing per AI message: you connect your own OpenAI, Claude or Gemini key and pay that provider.</li>
+<li><strong>If you need timed cart recovery,</strong> you need Interakt’s Shopify Growth plan. At 500 orders a month that bill is about ₹13,853 (₹3,791.70 plan plus ₹10,061 of messages), against about ₹12,645 for TopEdge AI Growth from the App Store ($39, about ₹3,611, plus ₹9,033.50 at Meta’s rates). TopEdge AI is cheaper by about ₹1,208 a month.</li>
+<li><strong>If instant order and COD messages are enough,</strong> Interakt’s Shopify Starter plan comes to about ₹12,140 (₹1,942.09 plus ₹10,198 of messages). That is about ₹505 cheaper than TopEdge AI Growth.</li>
+<li><strong>If you want AI replies,</strong> Interakt charges ₹3,000 a month as an add-on, or puts AI agents on its Shopify Premier plan at ₹9,155.56 a month (read 11 December 2026). TopEdge AI charges nothing per AI message: you connect your own OpenAI, Claude or Gemini key and pay that provider.</li>
 </ul>
-<p>Beyond price, TopEdge AI includes <a href="/features/cod-confirmation">COD confirmation</a> on every plan, COD to prepaid from the Growth plan, a P&amp;L view and warranty registration. Interakt includes Instagram, unlimited agents and a 4.3 rating from 235 Shopify reviews (read 18 November 2026). TopEdge AI has no App Store reviews yet and works only with Shopify stores in India.</p>
+<p>Beyond price, TopEdge AI includes <a href="/features/cod-confirmation">COD confirmation</a> on every plan, COD to prepaid from the Growth plan, a P&amp;L view and warranty registration. Interakt includes Instagram, unlimited agents and a 4.3 rating from 245 Shopify reviews (read 11 December 2026). TopEdge AI has no App Store reviews yet and works only with Shopify stores.</p>
 
 <h2>Three other Interakt alternatives, and who each suits</h2>
 <ol>
-<li><strong>Updatrr.</strong> Growth is $29.99 a month and includes COD confirmation reminders, with no markup figure stated (read 18 Nov 2026). It was the cheapest row in our 500 and 1,500 order bills. It suits a small team that wants a Shopify-only app. See <a href="/blog/updatrr-alternative-shopify-india">our Updatrr comparison</a>.</li>
-<li><strong>WATI.</strong> Growth is ₹2,999 a month billed monthly with 3 users (read 18 Nov 2026), and its rate cards run 12% to 30% above Meta. It suits a support desk that needs many channels. See <a href="/blog/wati-alternative-shopify-india">WATI alternatives</a>.</li>
-<li><strong>AiSensy.</strong> Basic is ₹1,500 a month billed monthly (read 18 Nov 2026), and its rates run about 26% above Meta. It suits broadcast-led marketing. See <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternatives</a>.</li>
+<li><strong>Updatrr.</strong> Growth is $29.99 a month and includes COD confirmation reminders, and its pricing FAQ says it adds no markup on Meta’s fees (read 11 Dec 2026). It was the cheapest row in our 500 and 1,500 order bills. It suits a small team that wants a Shopify-only app. See <a href="/blog/updatrr-alternative-shopify-india">our Updatrr comparison</a>.</li>
+<li><strong>WATI.</strong> Growth is ₹2,999 a month billed monthly with 3 users (read 11 Dec 2026), and its rate cards run 12% to 30% above Meta. It suits a support desk that needs many channels. See <a href="/blog/wati-alternative-shopify-india">WATI alternatives</a>.</li>
+<li><strong>AiSensy.</strong> Basic is ₹1,500 a month billed monthly (read 11 Dec 2026), and its rates run about 26% above Meta. It suits broadcast-led marketing. See <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternatives</a>.</li>
 </ol>
 
 <h2>When to stay on Interakt</h2>
@@ -1313,7 +1306,7 @@ ${faqHtml(INTERAKT_FAQS)}
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
 
 <p>Related: <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/features/journeys">WhatsApp journeys</a>, <a href="/compare/alternatives">all alternatives</a>.</p>
-<p class="mkt-blog-footnote">Interakt web plan prices were re-read on <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s own pricing page</a> on 18 November 2026; its Shopify plan prices, features and rating on <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">its Shopify App Store listing</a> the same day. The ₹3,000 AI add-on, 100 free AI messages and ₹0.50 per AI message were read on 9 November 2026. Updatrr, WATI and AiSensy plan prices were read on their own pricing pages on 18 November 2026. Remaining statements reflect public listings and our own research. Confirm on interakt.shop and the Shopify App Store before purchase. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
+<p class="mkt-blog-footnote">Interakt web plan prices, on the monthly, quarterly and yearly views, and its AI Agents tab (₹3,000 a month, 100 free AI messages, ₹0.50 per AI message) were re-read on <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s own pricing page</a> on 11 December 2026; its Shopify plan prices, features and rating on <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">its Shopify App Store listing</a> the same day. Updatrr, WATI and AiSensy plan prices were read on their own pricing pages on 11 December 2026. Remaining statements reflect public listings and our own research. Confirm on interakt.shop and the Shopify App Store before purchase. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
 `,
   },
   {

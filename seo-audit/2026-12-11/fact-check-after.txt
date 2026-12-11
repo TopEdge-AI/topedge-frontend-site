@@ -1,0 +1,31 @@
+# Fact-check, 2026-12-11
+
+## /blog/interakt-alternative-shopify-india
+
+Numbers found: 110 traced to sources.ts, 0 to our catalog, **22 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **₹12,645**: For timed cart recovery at 500 orders a month, TopEdge AI (our own app) comes to about ₹12,645 against about ₹13,853 on Interakt’s Shopify Growth plan, before GST, with no ₹3,000 AI add-on.
+- **₹13,853**: For timed cart recovery at 500 orders a month, TopEdge AI (our own app) comes to about ₹12,645 against about ₹13,853 on Interakt’s Shopify Growth plan, before GST, with no ₹3,000 AI add-on.
+- **₹3,389**: ₹3,389 (topedgeai.com, before GST).
+- **₹0.10**: Included; you pay the model provider about ₹500 to ₹1,500 (about ₹0.10 to ₹0.30 a reply).
+- **₹2,450**: ₹3,000 add-on, 100 free AI messages, then ₹2,450 for 4,900 at ₹0.50. .
+- **4,900**: ₹3,000 add-on, 100 free AI messages, then ₹2,450 for 4,900 at ₹0.50. .
+- **₹3,889**: ₹3,889 to ₹4,889 .
+- **₹4,889**: ₹3,889 to ₹4,889 .
+- **₹8,249**: ₹8,249 . . . .
+- **₹3,389**: How we got the totals: ₹3,389 plus ₹500 to ₹1,500 of model cost; ₹2,799 plus ₹3,000 plus ₹2,450..
+- **₹2,450**: How we got the totals: ₹3,389 plus ₹500 to ₹1,500 of model cost; ₹2,799 plus ₹3,000 plus ₹2,450..
+- **₹0.10**: And the ₹0.10 to ₹0.30 range is our estimate of model token cost per reply, not a published price: short catalogue answers land near the bottom, long multi-turn conversations near the top..
+- **₹0.10**: Included, bring your own key (about ₹0.10 to ₹0.30 a reply).
+- **₹13,853**: At 500 orders a month that bill is about ₹13,853 (₹3,791.70 plan plus ₹10,061 of messages), against about ₹12,645 for TopEdge AI Growth from the App Store ($39, about ₹3,611, plus ₹9,033.50 at Meta’s rates).
+- **₹10,061**: At 500 orders a month that bill is about ₹13,853 (₹3,791.70 plan plus ₹10,061 of messages), against about ₹12,645 for TopEdge AI Growth from the App Store ($39, about ₹3,611, plus ₹9,033.50 at Meta’s rates).
+- **₹12,645**: At 500 orders a month that bill is about ₹13,853 (₹3,791.70 plan plus ₹10,061 of messages), against about ₹12,645 for TopEdge AI Growth from the App Store ($39, about ₹3,611, plus ₹9,033.50 at Meta’s rates).
+- **₹3,611,**: At 500 orders a month that bill is about ₹13,853 (₹3,791.70 plan plus ₹10,061 of messages), against about ₹12,645 for TopEdge AI Growth from the App Store ($39, about ₹3,611, plus ₹9,033.50 at Meta’s rates).
+- **₹9,033.50**: At 500 orders a month that bill is about ₹13,853 (₹3,791.70 plan plus ₹10,061 of messages), against about ₹12,645 for TopEdge AI Growth from the App Store ($39, about ₹3,611, plus ₹9,033.50 at Meta’s rates).
+- **₹1,208**: TopEdge AI is cheaper by about ₹1,208 a month..
+- **₹12,140**: If instant order and COD messages are enough, Interakt’s Shopify Starter plan comes to about ₹12,140 (₹1,942.09 plus ₹10,198 of messages).
+- **₹10,198**: If instant order and COD messages are enough, Interakt’s Shopify Starter plan comes to about ₹12,140 (₹1,942.09 plus ₹10,198 of messages).
+- **₹505**: That is about ₹505 cheaper than TopEdge AI Growth..
+

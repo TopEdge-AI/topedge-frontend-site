@@ -985,15 +985,14 @@ The best AiSensy alternative depends on the job you are replacing. If you want p
 
 ### Interakt Alternative for Shopify India (2027)
 
-https://topedgeai.com/blog/interakt-alternative-shopify-india · published 2026-10-08 · updated 2026-11-18 · by Moksh Patel
+https://topedgeai.com/blog/interakt-alternative-shopify-india · published 2026-10-08 · updated 2026-12-11 · by Moksh Patel
 
-The best Interakt alternative for Shopify India depends on what you send. For timed cart recovery at 500 orders a month, TopEdge AI (our own app) comes to about ₹12,699 against about ₹13,914 on Interakt’s Shopify Growth plan, with no ₹3,000 AI add-on. If instant order and COD messages are enough, Interakt’s Starter plan is cheaper, so stay.
+The best Interakt alternative for Shopify India depends on what you send. For timed cart recovery at 500 orders a month, TopEdge AI (our own app) comes to about ₹12,645 against about ₹13,853 on Interakt’s Shopify Growth plan, before GST, with no ₹3,000 AI add-on. If instant order and COD messages are enough, Interakt’s Starter plan is cheaper, so stay.
 
 - **What is the best Interakt alternative for Shopify India?** TopEdge AI, our own app, is a close fit for a COD-heavy Shopify store that wants flat order-based plans, 0% Meta markup and native cart recovery on every plan. Automated COD-to-prepaid conversion sits on Growth and Scale, not on Launch, so check that against your order volume first. If you already rely on Interakt’s broader catalog and campaign tooling and only want cheaper AI, compare the add-on cost before moving anything.
-- **How much does Interakt cost in India?** Interakt’s Shopify App Store plans start at ₹1,972.79 a month as Shopify’s rupee estimate, and its web Growth plan is ₹2,799 a month, both read 18 November 2026. The ₹999 web Starter carries WhatsApp only on quarterly (₹3,499) or yearly billing. Every plan adds Interakt’s own per-message rates, and AI agents are an add-on or the Premier tier, so confirm on interakt.shop before you decide.
-- **Does Interakt do COD to prepaid?** Interakt’s Shopify listing, read 18 November 2026, names COD confirmation but does not name COD to prepaid on any plan. Ask Interakt which plan carries it before you buy. On TopEdge AI it is on Growth and Scale.
-- **Which Interakt alternative has proper AI replies for a Shopify store?** Most tools now offer AI replies; the difference is how you pay. Interakt sells AI as a ₹3,000 add-on on its web plans or with its ₹9,300.32 Shopify Premier plan. TopEdge AI uses your own OpenAI, Claude or Gemini key, so you pay the model provider per reply instead.
-- **How long does it take to move from Interakt to another WhatsApp platform?** About a day for most Shopify stores: connect the new platform, resubmit or reuse templates, and test one cart and one COD flow. Allow extra time if you have many custom chatbot branches to rebuild.
+- **How much does Interakt cost in India?** Interakt’s Shopify App Store plans start at ₹1,942.09 a month as Shopify’s rupee estimate, and its web Growth plan is ₹2,799 a month plus taxes, both read 11 December 2026. The ₹999 web Starter carries WhatsApp only on quarterly (₹3,499) or yearly billing. Every plan adds Interakt’s own per-message rates, and AI agents are an add-on or the Premier tier, so confirm on interakt.shop before you decide.
+- **Does Interakt do COD to prepaid?** Interakt’s Shopify listing, read 11 December 2026, names COD confirmation (“double confirming these orders on WhatsApp”) but does not name COD to prepaid on any plan. Ask Interakt which plan carries it before you buy. On TopEdge AI it is on Growth and Scale.
+- **How long does it take to move from Interakt to another WhatsApp platform?** It depends on your templates and chatbot branches more than on the app. Connect the new platform, reuse your templates if the WhatsApp Business Account stays the same or resubmit them if it changes, rebuild any branched chatbots, and test one cart and one COD order before you switch Interakt off.
 
 ### Bitespeed Alternative for Shopify India (2027)
 
