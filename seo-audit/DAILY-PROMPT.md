@@ -181,7 +181,7 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
   - Never put anything but used site media in the bucket. Never make the bucket public.
 - Never turn on slash 301s. /privacy, /terms and /lp are static HTML. Never paste gtag into index.html.
 - After the build: dist audit (one H1, one canonical, JSON-LD parses, no Product type, alt on every image, no bare brand, no em dashes), `node seo-audit/tools/seo-diff.mjs dist <out> --only <routes>` (only intended title, description or H1 changes), preview check of each changed page at 1440 and 375.
-- After deploy: live check of every changed URL, `npm run indexnow -- <urls>` and OpenSEO `submit_indexnow_urls`, drift compare against the morning baseline, Rich Results Test if schema changed, and give me the URLs for Search Console Request indexing.
+- After deploy: live check of every changed URL, `npm run indexnow:changed -- --submit` (every page whose built content changed, not only the day's page; commit `seo-audit/indexnow-state.json` with `[skip netlify]`) and OpenSEO `submit_indexnow_urls` for the same list, drift compare against the morning baseline, Rich Results Test if schema changed, and give me the URLs for Search Console Request indexing.
 
 ## 11. GOOGLE UPDATES, MONDAYS AND JUDGING RESULTS
 
