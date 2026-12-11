@@ -49,9 +49,7 @@ Events marked GA4 are also sent to Google Analytics.
 | `cta_click` | Any marked button or link, and any link the fallback classifier recognises. | `cta_id` (string), `cta_label` (string), `section_id` (string), `destination` (string), `plan` (string), `cycle` (string), `href` (string) | yes |
 | `signup_click` | Kept for the existing funnel and the Google Ads conversion. Fired alongside cta_click when destination is signup. | `link_text` (string), `plan` (string), `cycle` (string), `cta_id` (string), `section_id` (string) | yes |
 | `app_store_click` | Kept for the existing funnel. Fired alongside cta_click when destination is app_store. | `link_text` (string), `cta_id` (string), `section_id` (string) | yes |
-| `lead_form_open` | The /lp/suite quick setup form opened from a button (data-lf). | `cta_id` (string) |  |
-| `lead_form_answer` | Shopify orders a month picked on the quick setup form. | `orders_band` (string) |  |
-| `lead_form_submit` | Quick setup form sent. status: sent (reached TopEdge Ops) or fallback (the visitor is shown WhatsApp instead). Meta Lead fires only on sent, and never for 'No Shopify store'. | `orders_band` (string), `status` (string), `cta_id` (string) | yes |
+| `lead_form` | The /lp/suite quick setup form. step: open (a button opened it), answer (Shopify orders picked) or submit (status sent = reached TopEdge Ops, fallback = WhatsApp shown instead). Meta Lead fires only on submit with status sent, and never for 'No Shopify store'. | `step` (string), `orders_band` (string), `status` (string), `cta_id` (string) | yes |
 | `whatsapp_sales_click` | Kept for the existing funnel. Fired alongside cta_click when the link opens a chat with OUR WhatsApp number only. | `link_text` (string), `cta_id` (string), `section_id` (string) | yes |
 | `nav_menu_open` | Products menu or mobile menu opened. | `menu` (string) |  |
 | `pricing_cycle_change` | Monthly / yearly toggle on pricing. | `cycle` (string), `section_id` (string) | yes |

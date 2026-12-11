@@ -43,17 +43,9 @@
       "props": { "link_text": "string", "cta_id": "string", "section_id": "string" },
       "ga": true
     },
-    "lead_form_open": {
-      "when": "The /lp/suite quick setup form opened from a button (data-lf).",
-      "props": { "cta_id": "string" }
-    },
-    "lead_form_answer": {
-      "when": "Shopify orders a month picked on the quick setup form.",
-      "props": { "orders_band": "string" }
-    },
-    "lead_form_submit": {
-      "when": "Quick setup form sent. status: sent (reached TopEdge Ops) or fallback (the visitor is shown WhatsApp instead). Meta Lead fires only on sent, and never for 'No Shopify store'.",
-      "props": { "orders_band": "string", "status": "string", "cta_id": "string" },
+    "lead_form": {
+      "when": "The /lp/suite quick setup form. step: open (a button opened it), answer (Shopify orders picked) or submit (status sent = reached TopEdge Ops, fallback = WhatsApp shown instead). Meta Lead fires only on submit with status sent, and never for 'No Shopify store'.",
+      "props": { "step": "string", "orders_band": "string", "status": "string", "cta_id": "string" },
       "ga": true
     },
     "whatsapp_sales_click": {
