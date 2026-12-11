@@ -1,0 +1,360 @@
+{
+  "width": 1200,
+  "height": 630,
+  "exact": {
+    "/": {
+      "src": "/share/home.jpg",
+      "alt": "TopEdge AI, all-in-one D2C software for Shopify stores: WhatsApp cart, COD and order messages on three phones"
+    },
+    "/about": {
+      "src": "/share/about.jpg",
+      "alt": "About TopEdge AI: built in Ahmedabad by co-founders Moksh Patel and Smit Tilva, for Shopify brands"
+    },
+    "/partners": {
+      "src": "/share/partners.jpg",
+      "alt": "TopEdge AI partner programme: the partner dashboard showing monthly earnings and payouts"
+    },
+    "/contact": {
+      "src": "/share/contact.jpg",
+      "alt": "Contact TopEdge AI on WhatsApp: a QR code to start the chat, with the founders"
+    },
+    "/pricing": {
+      "src": "/share/pricing.jpg",
+      "alt": "TopEdge AI pricing: Launch, Growth and Scale plans by monthly orders, GST included, 14-day free trial"
+    },
+    "/pricing/meta-rates": {
+      "src": "/share/meta-rates.jpg",
+      "alt": "Meta WhatsApp message rates in India, passed on by TopEdge AI at 0% markup"
+    },
+    "/features": {
+      "src": "/share/features.jpg",
+      "alt": "TopEdge AI features in four stages: capture, recover, protect and serve"
+    },
+    "/features/journeys": {
+      "src": "/share/feature-journeys.jpg",
+      "alt": "TopEdge AI journeys: three WhatsApp cart reminders on three phones"
+    },
+    "/features/flow-builder": {
+      "src": "/share/feature-flow-builder.jpg",
+      "alt": "TopEdge AI flow builder canvas with a COD to prepaid journey"
+    },
+    "/features/ai-brain": {
+      "src": "/share/feature-ai-brain.jpg",
+      "alt": "TopEdge AI Brain answering WhatsApp customers at night on your own API keys"
+    },
+    "/features/campaigns": {
+      "src": "/share/feature-campaigns.jpg",
+      "alt": "TopEdge AI campaign review: audience, timing and the exact Meta cost before sending"
+    },
+    "/features/analytics": {
+      "src": "/share/feature-analytics.jpg",
+      "alt": "TopEdge AI tracking pixel: live visitors, what they look at and whether you can message them"
+    },
+    "/features/meta-manager": {
+      "src": "/share/feature-meta-manager.jpg",
+      "alt": "TopEdge AI Meta Manager: connect, approve your templates, then recover carts and COD"
+    },
+    "/features/audience-crm": {
+      "src": "/share/feature-audience-crm.jpg",
+      "alt": "TopEdge AI audience CRM: customers with groups, orders, spend and lead scores"
+    },
+    "/features/chat-rules": {
+      "src": "/share/feature-chat-rules.jpg",
+      "alt": "TopEdge AI shared inbox with chat routing and the Shopify order beside the chat"
+    },
+    "/features/warranty": {
+      "src": "/share/feature-warranty.jpg",
+      "alt": "TopEdge AI warranty records linked to Shopify orders, with expiry status"
+    },
+    "/features/opt-in-tools": {
+      "src": "/share/feature-opt-in-tools.jpg",
+      "alt": "TopEdge AI opt-in tools: the real spin-to-win popup, the WhatsApp number step and the won coupon"
+    },
+    "/features/profit-loss": {
+      "src": "/share/feature-profit-loss.jpg",
+      "alt": "TopEdge AI profit view: sales minus product, ads, shipping, returns, COD and WhatsApp costs"
+    },
+    "/features/intent-detection": {
+      "src": "/share/feature-intent-detection.jpg",
+      "alt": "TopEdge AI intent detection reading a WhatsApp message and updating the Shopify address"
+    },
+    "/features/cod-confirmation": {
+      "src": "/share/feature-cod-confirmation.jpg",
+      "alt": "TopEdge AI COD confirmation on WhatsApp and the confirmed order in Shopify"
+    },
+    "/services": {
+      "src": "/share/services.jpg",
+      "alt": "TopEdge AI setup services: connect, approve and recover, done with you"
+    },
+    "/integrations": {
+      "src": "/share/integrations.jpg",
+      "alt": "TopEdge AI integrations: a WhatsApp chat with the live Shopify order beside it"
+    },
+    "/customers": {
+      "src": "/share/customers.jpg",
+      "alt": "Shopify brands on TopEdge AI, with customer reviews from Trustpilot"
+    },
+    "/compare": {
+      "src": "/share/compare.jpg",
+      "alt": "WhatsApp tools for Shopify compared: many separate tools against one TopEdge AI suite"
+    },
+    "/compare/topedge-vs-wati-vs-aisensy": {
+      "src": "/share/compare.jpg",
+      "alt": "WhatsApp tools for Shopify compared: many separate tools against one TopEdge AI suite"
+    },
+    "/compare/topedge-vs-wati-vs-interakt-vs-aisensy": {
+      "src": "/share/compare.jpg",
+      "alt": "WhatsApp tools for Shopify compared: many separate tools against one TopEdge AI suite"
+    },
+    "/compare/alternatives": {
+      "src": "/share/compare.jpg",
+      "alt": "WhatsApp tools for Shopify compared: many separate tools against one TopEdge AI suite"
+    },
+    "/compare/wati": {
+      "src": "/share/compare-wati.jpg",
+      "alt": "TopEdge AI vs WATI for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/aisensy": {
+      "src": "/share/compare-aisensy.jpg",
+      "alt": "TopEdge AI vs AiSensy for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/interakt": {
+      "src": "/share/compare-interakt.jpg",
+      "alt": "TopEdge AI vs Interakt for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/bitespeed": {
+      "src": "/share/compare-bitespeed.jpg",
+      "alt": "TopEdge AI vs Bitespeed for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/zoko": {
+      "src": "/share/compare-zoko.jpg",
+      "alt": "TopEdge AI vs Zoko for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/getgabs": {
+      "src": "/share/compare-getgabs.jpg",
+      "alt": "TopEdge AI vs Getgabs for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/kanal": {
+      "src": "/share/compare-kanal.jpg",
+      "alt": "TopEdge AI vs Kanal for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/dondy": {
+      "src": "/share/compare-dondy.jpg",
+      "alt": "TopEdge AI vs Dondy for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/updatrr": {
+      "src": "/share/compare-updatrr.jpg",
+      "alt": "TopEdge AI vs Updatrr for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/gupshup": {
+      "src": "/share/compare-gupshup.jpg",
+      "alt": "TopEdge AI vs Gupshup for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/compare/shopify-messaging": {
+      "src": "/share/compare-shopify-messaging.jpg",
+      "alt": "TopEdge AI vs Shopify Messaging for Shopify stores, compared on tools, data, pricing and setup"
+    },
+    "/tools": {
+      "src": "/share/tools.jpg",
+      "alt": "Free TopEdge AI tools for Shopify stores: tool finder, RTO and cart recovery calculators, link generator"
+    },
+    "/tools/best-whatsapp-tool-for-shopify": {
+      "src": "/share/tool-finder.jpg",
+      "alt": "Find the best WhatsApp tool for your Shopify store, a free TopEdge AI quiz"
+    },
+    "/tools/rto-cost-calculator": {
+      "src": "/share/tool-rto.jpg",
+      "alt": "Free RTO cost calculator for Shopify stores by TopEdge AI"
+    },
+    "/tools/cart-recovery-calculator": {
+      "src": "/share/tool-cart.jpg",
+      "alt": "Free cart recovery revenue calculator for Shopify stores by TopEdge AI"
+    },
+    "/tools/whatsapp-link-generator": {
+      "src": "/share/tool-link.jpg",
+      "alt": "Free WhatsApp link generator with a QR code by TopEdge AI"
+    },
+    "/whatsapp-templates": {
+      "src": "/share/templates.jpg",
+      "alt": "WhatsApp message templates for Shopify stores: order confirmed, shipped and delivered"
+    },
+    "/whatsapp-festival-templates": {
+      "src": "/share/festivals.jpg",
+      "alt": "Festival WhatsApp templates for Indian D2C brands, from Diwali to Holi and Raksha Bandhan"
+    },
+    "/whatsapp-festival-templates/new-year": {
+      "src": "/share/festival-new-year.jpg",
+      "alt": "New Year's Day WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/makar-sankranti-pongal": {
+      "src": "/share/festival-makar-sankranti-pongal.jpg",
+      "alt": "Makar Sankranti and Pongal WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/vasant-panchami": {
+      "src": "/share/festival-vasant-panchami.jpg",
+      "alt": "Vasant Panchami WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/maha-shivaratri": {
+      "src": "/share/festival-maha-shivaratri.jpg",
+      "alt": "Maha Shivaratri WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/holi": {
+      "src": "/share/festival-holi.jpg",
+      "alt": "Holi WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/ugadi-gudi-padwa": {
+      "src": "/share/festival-ugadi-gudi-padwa.jpg",
+      "alt": "Ugadi and Gudi Padwa WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/eid-ul-fitr": {
+      "src": "/share/festival-eid-ul-fitr.jpg",
+      "alt": "Eid-ul-Fitr WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/rama-navami": {
+      "src": "/share/festival-rama-navami.jpg",
+      "alt": "Rama Navami WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/good-friday": {
+      "src": "/share/festival-good-friday.jpg",
+      "alt": "Good Friday WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/easter": {
+      "src": "/share/festival-easter.jpg",
+      "alt": "Easter WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/akshaya-tritiya": {
+      "src": "/share/festival-akshaya-tritiya.jpg",
+      "alt": "Akshaya Tritiya WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/eid-ul-adha": {
+      "src": "/share/festival-eid-ul-adha.jpg",
+      "alt": "Eid-ul-Adha WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/onam": {
+      "src": "/share/festival-onam.jpg",
+      "alt": "Onam WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/milad-un-nabi": {
+      "src": "/share/festival-milad-un-nabi.jpg",
+      "alt": "Milad-un-Nabi WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/raksha-bandhan": {
+      "src": "/share/festival-raksha-bandhan.jpg",
+      "alt": "Raksha Bandhan WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/krishna-janmashtami": {
+      "src": "/share/festival-krishna-janmashtami.jpg",
+      "alt": "Krishna Janmashtami WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/ganesh-chaturthi": {
+      "src": "/share/festival-ganesh-chaturthi.jpg",
+      "alt": "Ganesh Chaturthi WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/navratri-durga-puja": {
+      "src": "/share/festival-navratri-durga-puja.jpg",
+      "alt": "Navratri and Durga Puja WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/dussehra": {
+      "src": "/share/festival-dussehra.jpg",
+      "alt": "Dussehra WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/karwa-chauth": {
+      "src": "/share/festival-karwa-chauth.jpg",
+      "alt": "Karwa Chauth WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/dhanteras": {
+      "src": "/share/festival-dhanteras.jpg",
+      "alt": "Dhanteras WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/diwali": {
+      "src": "/share/festival-diwali.jpg",
+      "alt": "Diwali WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/bhai-dooj": {
+      "src": "/share/festival-bhai-dooj.jpg",
+      "alt": "Bhai Dooj WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/chhath-puja": {
+      "src": "/share/festival-chhath-puja.jpg",
+      "alt": "Chhath Puja WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-festival-templates/christmas": {
+      "src": "/share/festival-christmas.jpg",
+      "alt": "Christmas WhatsApp templates for Shopify brands by TopEdge AI"
+    },
+    "/whatsapp-journey-examples": {
+      "src": "/share/journeys-hub.jpg",
+      "alt": "WhatsApp journey examples for Shopify: cart recovery, COD and order updates"
+    },
+    "/whatsapp-journey-examples/abandoned-cart-recovery": {
+      "src": "/share/journey-abandoned-cart-recovery.jpg",
+      "alt": "Abandoned cart WhatsApp message journey: reminder, help and last call"
+    },
+    "/whatsapp-journey-examples/cod-confirmation": {
+      "src": "/share/journey-cod-confirmation.jpg",
+      "alt": "COD confirmation WhatsApp journey example for Shopify"
+    },
+    "/whatsapp-journey-examples/cod-to-prepaid": {
+      "src": "/share/journey-cod-to-prepaid.jpg",
+      "alt": "COD to prepaid WhatsApp journey: confirm, small saving, pay by UPI"
+    },
+    "/whatsapp-journey-examples/order-status-updates": {
+      "src": "/share/journey-order-status-updates.jpg",
+      "alt": "Order status updates on WhatsApp: confirmed, shipped and delivered messages"
+    },
+    "/blog": {
+      "src": "/share/blog.jpg",
+      "alt": "TopEdge AI blog: Shopify WhatsApp, COD and RTO playbooks"
+    },
+    "/docs": {
+      "src": "/share/docs.jpg",
+      "alt": "TopEdge AI help docs: set up WhatsApp for your Shopify store step by step"
+    },
+    "/privacy": {
+      "src": "/share/legal.jpg",
+      "alt": "TopEdge AI privacy policy and terms of service"
+    },
+    "/terms": {
+      "src": "/share/legal.jpg",
+      "alt": "TopEdge AI privacy policy and terms of service"
+    },
+    "/whatsapp-app-for-shopify": {
+      "src": "/share/lp-whatsapp-app.jpg",
+      "alt": "TopEdge AI, the WhatsApp app for Shopify: cart, COD and order messages on three phones"
+    },
+    "/whatsapp-abandoned-cart-recovery-app": {
+      "src": "/share/lp-cart-recovery.jpg",
+      "alt": "TopEdge AI WhatsApp abandoned cart recovery: three reminders to the same checkout"
+    },
+    "/shopify-whatsapp-order-notifications": {
+      "src": "/share/lp-order-notifications.jpg",
+      "alt": "Shopify WhatsApp order notifications: confirmed, shipped and delivered"
+    },
+    "/rto-reduction-shopify": {
+      "src": "/share/lp-rto.jpg",
+      "alt": "RTO reduction for Shopify: confirm COD orders on WhatsApp with TopEdge AI"
+    },
+    "/shopify-whatsapp-integration": {
+      "src": "/share/lp-integration.jpg",
+      "alt": "Shopify WhatsApp integration: a WhatsApp chat with the live Shopify order beside it"
+    },
+    "/lp/suite": {
+      "src": "/share/lp-suite.jpg",
+      "alt": "TopEdge AI: they almost bought, we bring them back. Cart recovery, COD and repeat sales on WhatsApp"
+    }
+  },
+  "prefix": {
+    "/partners/": {
+      "src": "/share/partners.jpg",
+      "alt": "TopEdge AI partner programme: the partner dashboard showing monthly earnings and payouts"
+    },
+    "/watch/": {
+      "src": "/share/watch.jpg",
+      "alt": "TopEdge AI demo film: from a Shopify cart to a repeat order on WhatsApp"
+    },
+    "/docs/": {
+      "src": "/share/docs.jpg",
+      "alt": "TopEdge AI help docs: set up WhatsApp for your Shopify store step by step"
+    }
+  }
+}

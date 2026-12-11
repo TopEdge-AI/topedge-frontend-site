@@ -25,10 +25,6 @@ export default function ToolsIndexPage() {
         description={DESCRIPTION}
         keywords="free Shopify tools, RTO calculator, cart recovery calculator, WhatsApp link generator, best WhatsApp tool for Shopify, ecommerce tools India"
         path={TOOLS_PATH}
-        image="https://topedgeai.com/og/tools.jpg"
-        imageAlt="Free TopEdge AI tools for Shopify stores: tool finder quiz, RTO, cart recovery and message cost calculators, link generator"
-        imageWidth={1200}
-        imageHeight={630}
         noSuffix
         jsonLd={[
           organizationJsonLd(),

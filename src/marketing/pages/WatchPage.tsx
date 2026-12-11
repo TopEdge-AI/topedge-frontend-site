@@ -87,10 +87,6 @@ export default function WatchPage() {
         description={seo.description}
         keywords={seo.keywords}
         path={seo.path}
-        image="https://topedgeai.com/og/watch-demo.jpg"
-        imageAlt="Opening frame of the TopEdge AI demo film: a map of India with the words Right now, somebody is on your store"
-        imageWidth={1200}
-        imageHeight={630}
         noSuffix
         jsonLd={[
           organizationJsonLd(),

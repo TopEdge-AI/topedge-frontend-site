@@ -13,9 +13,9 @@ export const TITLE_SUFFIX_MAX = 60;
 export const DESC_MIN = 110;
 export const DESC_MAX = 160;
 
-/** Default OG image dimensions for public/og-share.jpg (measured 2026-09-27). */
-export const OG_IMAGE_WIDTH = 1280;
-export const OG_IMAGE_HEIGHT = 720;
+/** Share card size: every card in public/share/ (scripts/og/render-og-cards.mjs, 11 Dec 2026). */
+export const OG_IMAGE_WIDTH = 1200;
+export const OG_IMAGE_HEIGHT = 630;
 export const OG_IMAGE_ALT_DEFAULT =
   'TopEdge AI, all-in-one D2C software for Shopify stores: order and cart recovery updates on WhatsApp';
 

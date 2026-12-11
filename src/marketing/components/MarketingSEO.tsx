@@ -1,12 +1,8 @@
 import { Helmet } from 'react-helmet-async';
 import { SITE_URL } from '../data/marketingSeo';
 import { ORG_ID, organizationJsonLd } from '../data/pageSeo';
-import {
-  OG_IMAGE_ALT_DEFAULT,
-  OG_IMAGE_HEIGHT,
-  OG_IMAGE_WIDTH,
-  TITLE_SUFFIX_MAX,
-} from '../data/seoContracts';
+import { shareCardFor } from '../data/shareCards';
+import { OG_IMAGE_ALT_DEFAULT, TITLE_SUFFIX_MAX } from '../data/seoContracts';
 
 const BRAND_SUFFIX = ' | TopEdge AI';
 
@@ -34,9 +30,13 @@ type MarketingSEOProps = {
   title: string;
   description: string;
   path: string;
+  /**
+   * Leave unset: the route's share card (public/share/, see data/shareCards.ts) is used.
+   * Blog posts pass their own cover.
+   */
   image?: string;
   imageAlt?: string;
-  /** Pixel size of a non-default og:image; emitted as og:image:width/height when given. */
+  /** Pixel size of a passed-in og:image; emitted as og:image:width/height when given. */
   imageWidth?: number;
   imageHeight?: number;
   keywords?: string;
@@ -73,16 +73,14 @@ export function canonicalUrlForPath(path: string): string {
   return `${SITE_URL}${clean.replace(/\/$/, '')}`;
 }
 
-const DEFAULT_OG_IMAGE = `${SITE_URL}/og-share.jpg`;
-
 export default function MarketingSEO({
   title,
   description,
   path,
-  image = DEFAULT_OG_IMAGE,
-  imageAlt = OG_IMAGE_ALT_DEFAULT,
-  imageWidth,
-  imageHeight,
+  image: imageProp,
+  imageAlt: imageAltProp,
+  imageWidth: imageWidthProp,
+  imageHeight: imageHeightProp,
   keywords,
   noSuffix = false,
   noIndex = false,
@@ -97,6 +95,11 @@ export default function MarketingSEO({
 }: MarketingSEOProps) {
   const fullTitle = noSuffix ? title : withBrandSuffix(title);
   const url = canonicalUrlForPath(path);
+  const card = imageProp ? null : shareCardFor(path);
+  const image = card ? card.url : (imageProp as string);
+  const imageAlt = card ? card.alt : imageAltProp || OG_IMAGE_ALT_DEFAULT;
+  const imageWidth = card ? card.width : imageWidthProp;
+  const imageHeight = card ? card.height : imageHeightProp;
   const robots = noIndex
     ? 'noindex, follow'
     : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
@@ -162,18 +165,13 @@ export default function MarketingSEO({
       <meta property="og:description" content={description} />
       <meta property="og:image" content={image} />
       <meta property="og:image:alt" content={imageAlt} />
-      {image === DEFAULT_OG_IMAGE || (imageWidth && imageHeight) ? (
-        <meta
-          property="og:image:width"
-          content={String(image === DEFAULT_OG_IMAGE ? OG_IMAGE_WIDTH : imageWidth)}
-        />
+      {imageWidth && imageHeight ? (
+        <meta property="og:image:width" content={String(imageWidth)} />
       ) : null}
-      {image === DEFAULT_OG_IMAGE || (imageWidth && imageHeight) ? (
-        <meta
-          property="og:image:height"
-          content={String(image === DEFAULT_OG_IMAGE ? OG_IMAGE_HEIGHT : imageHeight)}
-        />
+      {imageWidth && imageHeight ? (
+        <meta property="og:image:height" content={String(imageHeight)} />
       ) : null}
+      {card ? <meta property="og:image:type" content="image/jpeg" /> : null}
       {type === 'article' && articlePublished ? (
         <meta property="article:published_time" content={articlePublished} />
       ) : null}

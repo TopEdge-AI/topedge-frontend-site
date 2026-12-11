@@ -51,7 +51,7 @@ function techArticle(article: DocArticle): Record<string, unknown> {
     datePublished: article.updated,
     dateModified: article.updated,
     keywords: article.keywords.join(', '),
-    image: [`${SITE_URL}/og-share.jpg`, ...screenshotUrls(article)],
+    image: [`${SITE_URL}/share/docs.jpg`, ...screenshotUrls(article)],
     author: ORG_REF,
     publisher: ORG_REF,
     isPartOf: { '@type': 'WebSite', '@id': WEBSITE_ID, name: 'TopEdge AI', url: `${SITE_URL}/` },

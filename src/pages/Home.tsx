@@ -1,7 +1,6 @@
 import { Suspense, lazy, useEffect, useState } from 'react';
 import '../marketing/styles/home.css';
 import MarketingSEO from '../marketing/components/MarketingSEO';
-import { OG_IMAGES } from '../marketing/data/marketingSeo';
 import {
   organizationJsonLd,
   PAGE_SEO,
@@ -60,7 +59,6 @@ export default function Home() {
         title={seo.title}
         description={seo.description}
         keywords={seo.keywords}
-        image={OG_IMAGES.home}
         path={seo.path}
         noSuffix
         // No faqSchema here. The Q&A block came off the homepage (the owner's

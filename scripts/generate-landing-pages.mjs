@@ -1811,12 +1811,6 @@ const PAGES = [
     own: suiteMap,
     title: 'TopEdge AI: the all-in-one suite for Shopify stores',
     ogTitle: 'One software to replace 10+ Shopify apps | TopEdge AI',
-    og: {
-      src: '/og/suite.jpg',
-      w: 1200,
-      h: 630,
-      alt: 'TopEdge AI: they almost bought, we bring them back. Cart recovery and COD confirmation on WhatsApp for Shopify brands.',
-    },
     description: 'Recover carts, confirm COD and sell again on WhatsApp. Claim a free setup from the TopEdge AI team. 14 days free access.',
     name: 'TopEdge AI suite',
     hero: { lead: '', mark: '', sub: '' },
@@ -1873,16 +1867,22 @@ function jsonLdHtml(page) {
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>`;
 }
 
-// Same alt as OG_IMAGE_ALT_DEFAULT in src/marketing/data/seoContracts.ts.
-const OG_ALT = 'TopEdge AI, all-in-one D2C software for Shopify stores: order and cart recovery updates on WhatsApp';
+// Share cards (11 Dec 2026): one per route, drawn by scripts/og/render-og-cards.mjs into
+// public/share/. The same manifest feeds MarketingSEO for the React pages.
+const SHARE = JSON.parse(fs.readFileSync(new URL('../src/marketing/data/generated/shareCards.json', import.meta.url), 'utf8'));
+function shareCard(route) {
+  const hit = SHARE.exact[route];
+  if (!hit) throw new Error(`No share card for ${route}: add it to scripts/og/cards.mjs and run scripts/og/render-og-cards.mjs`);
+  return { src: hit.src, w: SHARE.width, h: SHARE.height, alt: hit.alt };
+}
 
 /**
  * Link-preview tags. Every page gets them, noindex ones included: /lp/suite is pasted into
  * WhatsApp and ads, and until 8 Dec 2026 it carried no og:image at all, so chat apps showed
- * a bare link. A page can bring its own picture with `og: { src, w, h, alt }`.
+ * a bare link. The picture is the route's share card; a page can override it with `og: { src, w, h, alt }`.
  */
 function ogTags(page, url) {
-  const og = page.og || { src: '/og-share.jpg', w: 1280, h: 720, alt: OG_ALT };
+  const og = page.og || shareCard(`/${page.out}`);
   const img = `${SITE}${og.src}`;
   return `<meta property="og:type" content="website">
 <meta property="og:site_name" content="TopEdge AI">
