@@ -3589,7 +3589,7 @@ ${faqHtml(RTO_MEANING_FAQS)}
 </ol>
 <p>Use the same link in your Instagram bio and order emails. Our <a href="/blog/whatsapp-opt-in-shopify-india">WhatsApp opt-in guide</a> covers what you may send to people who message you this way.</p>
 
-<h2>Method 2: a floating chat button in theme code</h2>
+<h2>Method 2: add a custom code snippet, like a WhatsApp chat widget, to your Shopify theme</h2>
 <p>This gives you the green round button in the corner of every page, still free.</p>
 <ol>
 <li>Enter your number and message in the <a href="/tools/whatsapp-link-generator">link generator</a> and click <strong>Copy code</strong> under “Add a WhatsApp chat button to your Shopify store”.</li>

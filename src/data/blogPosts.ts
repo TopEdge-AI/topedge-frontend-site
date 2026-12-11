@@ -1344,8 +1344,8 @@ export const blogPosts: BlogPost[] = [
 
 <p><strong>Sources re-read 26 November 2026:</strong> Unicommerce’s India D2C Report 2026, Amazon Shipping India’s RTO and NDR guides, and the GoKwik and ClickPost figures compiled by First Resort. The full India numbers sit in our <a href="/blog/cod-rto-benchmark-india-2026">2026 COD and RTO benchmark</a>, and the tool view is on <a href="/rto-reduction-shopify">RTO reduction for Shopify</a>.</p>
 
-<h2>How do you reduce RTO in ecommerce?</h2>
-<p>You reduce RTO by catching the order that was never going to be accepted before it leaves your warehouse, because most RTO on Indian COD orders is decided at checkout, not on the road.</p>
+<h2>How do you reduce RTO in ecommerce in India without removing COD?</h2>
+<p>You reduce RTO without removing COD by catching the order that was never going to be accepted before it leaves your warehouse, because most RTO on Indian COD orders is decided at checkout, not on the road.</p>
 <p>GoKwik attributes <strong>60% to 70% of RTOs to low buying intent</strong> and only 20% to 25% to genuine logistics problems (<a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">via First Resort</a>). Work through the levers in this order:</p>
 <ol>
 <li><strong>Confirm every COD order on WhatsApp</strong> 5 to 15 minutes after checkout, with Confirm and Cancel buttons.</li>
