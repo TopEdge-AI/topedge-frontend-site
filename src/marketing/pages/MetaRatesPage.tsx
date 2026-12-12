@@ -171,7 +171,7 @@ export default function MetaRatesPage() {
               <PricingSectionHead
                 as="h1"
                 eyebrow="META FEES"
-                title="Meta bills you directly."
+                title="Meta WhatsApp rates for India."
                 highlight="We add ₹0."
                 sub="The India rate card you are charged on, what a platform markup costs when one is added to it, and a calculator that runs both on your own volume."
               />
