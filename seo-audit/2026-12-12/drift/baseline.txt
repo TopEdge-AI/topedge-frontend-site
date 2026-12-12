@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "baseline_id": 145,
+  "url": "https://topedgeai.com/pricing/meta-rates",
+  "timestamp": "2026-12-12T06:33:02.637028+00:00",
+  "summary": {
+    "title": "Meta WhatsApp Rates India 2026: \u20b90.8631 & \u20b90.115",
+    "meta_description": "Meta India WhatsApp rates for 2026: \u20b90.8631 per marketing and \u20b90.115 per utility...",
+    "canonical": "https://topedgeai.com/pricing/meta-rates",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1": "Meta bills you directly. We add \u20b90.",
+    "h2_count": 5,
+    "h3_count": 0,
+    "schema_count": 4,
+    "og_tag_count": 11,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "cae28eb1a39f..."
+  }
+}

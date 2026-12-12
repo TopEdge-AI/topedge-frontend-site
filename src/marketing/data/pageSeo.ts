@@ -71,11 +71,11 @@ export const PAGE_SEO = {
     path: '/pricing',
   },
   metaRates: {
-    title: 'Meta WhatsApp Rates India 2026: ₹0.8631 & ₹0.115',
+    title: 'Meta WhatsApp Rates India & API Cost Calculator',
     description:
-      'Meta India WhatsApp rates for 2026: ₹0.8631 per marketing and ₹0.115 per utility message. See what a platform markup adds, with a free cost calculator.',
+      'WhatsApp API cost calculator on Meta’s India rate card: ₹0.8631 a marketing and ₹0.115 a utility message, unchanged on 1 Jan 2027. See what a markup adds.',
     keywords:
-      'meta whatsapp rate card india, whatsapp api rates india 2026, whatsapp business api 0% markup india, whatsapp message cost calculator india, meta india inr rate card, whatsapp marketing template rate india',
+      'whatsapp api cost calculator india, meta whatsapp rate card india, whatsapp api cost per message india, whatsapp business api 0% markup india, meta india inr rate card, whatsapp marketing template rate india',
     path: '/pricing/meta-rates',
   },
   features: {

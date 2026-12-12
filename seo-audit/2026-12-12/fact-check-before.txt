@@ -1,0 +1,25 @@
+# Fact-check, 2026-12-12
+
+## /pricing/meta-rates
+
+Numbers found: 54 traced to sources.ts, 0 to our catalog, **16 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **7.5**: Marketing costs 7.5 times what utility costs, which is the single biggest lever on your bill..
+- **26.1%**: ₹0.1450 against Meta’s ₹0.1150. +26.1%. .
+- **₹10,241**: ₹10,241.
+- **₹12,084**: ₹12,084 with 18% GST, billed by Meta to your own account. .
+- **₹8,631**: ₹8,631. .
+- **₹1,150**: ₹1,150. .
+- **₹460**: ₹460. .
+- **₹10,241**: ₹10,241. .
+- **₹12,084**: ₹12,084. .
+- **26.1%**: Add a published service markup AiSensy charges ₹0.1450 a service reply against Meta's ₹0.1150, a 26.1% markup on that line . +₹120. .
+- **₹1.7733**: Add a published marketing markup Dondy's India rate of $0.01888, billed in dollars, is about ₹1.7733 a message at ₹93.92 to the dollar, against Meta's ₹0.8631 INR rate.
+- **₹9,102**: In dollars it is 60% above Meta's own $0.0118 . +₹9,102. . .
+- **₹10,241**: At this volume Meta's own bill is ₹10,241 before GST.
+- **₹9,102,**: A platform that marks up the service line adds ₹120 a month and one that marks up the marketing line adds ₹9,102, on top of whatever it charges for the software.. . .
+- **7.5x**: Guide WhatsApp Business API pricing in India The October 2026 changes, the 7.5x template trap and the INR billing deadline. .
+- **₹1.77**: Dondy bills in dollars, so in rupees, at the ECB’s ₹93.92 to the dollar on 6 November 2026, that is about ₹1.77 a message against ₹0.8631 on Meta’s INR card.
+

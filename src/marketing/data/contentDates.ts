@@ -37,6 +37,10 @@ export function pricingModifiedIso(): string {
   return CONTENT_DATES.pricing;
 }
 
+export function metaRatesModifiedIso(): string {
+  return CONTENT_DATES.metaRates;
+}
+
 /**
  * Article dateModified: optional per-post `updated`, else blogPosts.ts file mtime
  * (build-generated). Never a hardcoded evergreen string.

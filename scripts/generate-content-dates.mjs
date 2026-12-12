@@ -144,6 +144,15 @@ const partners = maxIso(
 );
 const partnersTerms = isoDateFromMtime('src/marketing/pages/PartnersTermsPage.tsx');
 const about = isoDateFromMtime('src/pages/About.tsx');
+/**
+ * /pricing/meta-rates followed `featurePages` in the sitemap and `pricing` in its
+ * schema, so neither moved when the page itself changed, and both moved when an
+ * unrelated product or plan file did. It tracks its own page now (12 Dec 2026).
+ */
+const metaRates = maxIso(
+  isoDateFromMtime('src/marketing/pages/MetaRatesPage.tsx'),
+  isoDateFromMtime('src/marketing/styles/meta-rates.css'),
+);
 const integrations = isoDateFromMtime('src/marketing/pages/IntegrationsPage.tsx');
 
 const payload = {
@@ -153,6 +162,7 @@ const payload = {
   blogPosts,
   featurePages,
   pricing: pricingPage,
+  metaRates,
   home,
   legal,
   customers,
@@ -179,6 +189,8 @@ export const CONTENT_DATES = {
   featurePages: '${featurePages}',
   /** Last edit of published plan catalog (pricing Offers). */
   pricing: '${pricingPage}',
+  /** Last edit of the /pricing/meta-rates page. */
+  metaRates: '${metaRates}',
 } as const;
 
 export const BLOG_DATES_BY_SLUG = ${JSON.stringify(blogBySlug, null, 2)} as const;

@@ -79,6 +79,7 @@ function lastmodFor(p) {
   if (docDates.has(p)) return docDates.get(p);
   if (p === '/') return dates.home || dates.featurePages;
   if (p === '/pricing') return dates.pricing;
+  if (p === '/pricing/meta-rates') return dates.metaRates || dates.pricing;
   if (p === '/privacy' || p === '/terms') return dates.legal || dates.featurePages;
   if (p.startsWith('/watch/')) return '2026-12-08';
   if (p === '/customers') return dates.customers || dates.featurePages;
