@@ -1,0 +1,910 @@
+On-page audit: https://topedgeai.com/blog/wati-alternative-shopify-india?v=after1213
+Keyword: wati alternative india
+Competitors: https://botreply.in/alternatives/wati, https://www.smsgatewayhub.com/wati-alternative, https://bhashsms.com/wati-alternative/
+Run: 2026-12-13T05:22:35.275Z
+
+
+===== Overview =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+On-page score
+
+Weighted share of checks passed. Warnings count half, info items do not count. It measures on-page setup, not backlinks or authority.
+
+92
+YOU
+topedgeai.com
+52 pass · 5 warn · 1 fail
+82
+COMP 1
+botreply.in
+38 pass · 9 warn · 2 fail
+83
+COMP 2
+smsgatewayhub.com
+38 pass · 12 warn · 1 fail
+69
+COMP 3
+bhashsms.com
+23 pass · 18 warn · 4 fail
+Page at a glance
+2,506
+Content words
+0
+Exact keyword uses
+71
+Internal pages linked
+15
+Images
+0
+Broken links
+525 ms
+HTML download time
+163 KB
+HTML size
+18
+Schema types
+Fix these first
+
+Your biggest issues, ordered by the weight each check carries in this audit.
+
+Keyword usage: 0 exact uses, 0.00% density
+The exact keyword never appears in the content.
+Medium impact
+Meta description: "WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, a...
+Too wide. Google will cut it on desktop.
+Medium impact
+Keyword in first 100 words: Not found
+Say what the page is about early.
+Medium impact
+Page in XML sitemap: Not listed in 1 sitemap file(s), 178 URLs
+Important pages belong in the sitemap you submit to Search Console.
+Medium impact
+Canonical tag: https://topedgeai.com/blog/wati-alternative-shopify-india (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+Medium impact
+Keyword in an H2: None
+Use the keyword or a variant in at least one H2.
+Low impact
+Your Google result
+
+An estimate of how your title and description may look. Widths are measured in Arial on your device; Google’s real cut-off varies by device and query.
+
+TopEdge AI
+https://topedgeai.com › blog › wati-alternative-shopify-india
+WATI Alternative India (2027): Shopify Cost and Switching
+WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, and how to switch without losing ...
+Title: 515 px of about 600 px
+Description: 966 px of about 920 px (cut off)
+
+Google may rewrite titles and descriptions. A clear, matching title and H1 lowers that chance.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Keyword =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Keyword placement map
+
+Exact matches of “wati alternative india” in every spot Google reads. Red cells are spots where the keyword is missing.
+
+PAGE	TITLE	META DESC	URL	H1	H2-H6	FIRST 100 WORDS	BODY	IMAGE ALT	LINK ANCHORS
+You: topedgeai.com	1	1	yes	1	0	0	0	1	0
+Comp 1: botreply.in	0	0	no	0	0	0	0	0	0
+Comp 2: smsgatewayhub.com	0	0	no	0	0	0	1	0	0
+Comp 3: bhashsms.com	0	0	no	0	0	0	0	0	0
+missing
+low
+medium
+highest
+Keyword numbers
+Exact
+0 uses in 2,506 words (0.00%)
+Word
+“wati” appears 55 times
+Word
+“alternative” appears 17 times
+Word
+“india” appears 21 times
+Anchors
+0 links use the keyword
+What your page talks about
+
+Most used phrases and words. If your topic is not near the top, Google may see the page as being about something else.
+
+wati growth
+11×
+rate card
+7×
+cart recovery
+6×
+shopify india
+6×
+wati alternative
+5×
+whatsapp account
+5×
+shopify store
+4×
+meta rates
+4×
+cod confirmation
+4×
+passes meta
+3×
+growth rate
+3×
+per-message rates
+3×
+wati
+54×
+meta
+33×
+shopify
+25×
+month
+21×
+india
+20×
+growth
+20×
+whatsapp
+18×
+alternative
+16×
+topedge
+16×
+message
+16×
+rate
+15×
+cod
+15×
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Competitors =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+You vs competitors
+
+Your real numbers against the average of the competitor pages that loaded.
+
+Content depth
+You have 2,506 words. Competitors average 1,168.
+Sections
+You use 13 H2 sections. Competitors average 9.
+Internal linking
+You link to 71 internal pages. Competitors average 71.
+Schema types
+Competitors use SpeakableSpecification, ProfessionalService. You do not.
+Keyword placement
+Competitors place the keyword in: Body. You do not.
+Question headings
+You have 11. Competitors average 7.
+METRIC	YOU
+topedgeai.com	COMP 1
+botreply.in	COMP 2
+smsgatewayhub.com	COMP 3
+bhashsms.com
+On-page score	92	82	83	69
+Content words	2,506	1,593	1,287	625
+Exact keyword uses	0	0	1	0
+Keyword density %	0	0	0.23	0
+Title width px	515	545	592	381
+Keyword in title	✓ yes	✕ no	✕ no	✕ no
+Meta description chars	153	158	152	102
+Keyword in meta	✓ yes	✕ no	✕ no	✕ no
+Keyword in URL	✓ yes	✕ no	✕ no	✕ no
+H1 count	1	1	1	1
+Keyword in H1	✓ yes	✕ no	✕ no	✕ no
+H2 sections	13	9	7	11
+H3 sections	5	18	14	0
+Question headings	11	8	7	7
+Images	15	4	71	5
+Images missing alt	0	0	0	1
+Videos	0	0	0	0
+Unique internal links	71	40	87	86
+Unique external links	24	9	16	10
+Lists / tables	22 / 4	18 / 1	22 / 1	14 / 1
+Schema types	FAQPage, Question, Answer, BreadcrumbList, ListItem	BreadcrumbList, ListItem, WebPage, SpeakableSpecification, FAQPage	BreadcrumbList, ListItem, FAQPage, Question, Answer	none
+Readability (Flesch)	74	59	45	38
+HTML size KB	163	182	122	70
+HTML download ms	525	73	140	1,193
+Last updated	2026-12-13	2026-11-15	2026-10-15	n/a
+Tech	n/a	n/a	Google Tag Manager, Google Analytics	Google Tag Manager, Meta Pixel
+Sections competitors have, you do not
+
+Competitor H2 and H3 headings whose main words barely appear on your page. Each one is a sub-topic to consider adding.
+
+Comp 1 · H2
+Why BotReply is the better choice
+Comp 1 · H2
+Monday morning at a busy clinic
+Comp 1 · H3
+On BotReply
+Comp 1 · H3
+Bring your contacts
+Comp 2 · H3
+Simply Restart Your SMS Marketing Journey!
+Comp 2 · H2
+What you get with SMSGatewayHub
+Comp 2 · H3
+Fallback beyond WhatsApp
+Comp 2 · H3
+Click tracking per recipient
+Comp 2 · H3
+India lead sources
+Comp 2 · H3
+AI on your own key
+Comp 2 · H3
+Appointments and dynamic media
+Comp 2 · H3
+Does SMSGatewayHub have SMS fallback like WATI?
+Comp 3 · H2
+Powerful Messaging Features with BhashSMS
+Comp 3 · H2
+Trusted by Growing Businesses Across India
+Comp 3 · H2
+Our Services
+Comp 3 · H2
+Get in touch
+Missing terms
+
+Words and phrases repeated on competitor pages that never appear on yours. Use the ones that fit your topic.
+
+Phrases
+api integration
+2/3 · ~3×
+whatsapp message
+2/3 · ~2×
+dlt registration
+2/3 · ~2×
+Words
+sms
+2/3 · ~16×
+email
+2/3 · ~8×
+businesses
+2/3 · ~6×
+trial
+2/3 · ~6×
+messaging
+2/3 · ~6×
+dlt
+2/3 · ~6×
+indiamart
+2/3 · ~4×
+offers
+2/3 · ~3×
+
+Format: used by X of Y competitors · average uses per page.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Full audit =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Full audit of your page
+
+64 checks on topedgeai.com
+
+All
+Fails (1)
+Warnings (5)
+Passed (52)
+Info (6)
+Meta & URL
+5/6 passed
+✓
+Title tag
+"WATI Alternative India (2027): Shopify Cost and Switching" (57 chars, 515 px)
+Likely fits in Google results.
+✓
+Keyword in title
+Exact match at the start
+Good placement.
+!
+Meta description
+"WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, and how to switch without losing your number." (153 chars, 966 px)
+Too wide. Google will cut it on desktop.
+✓
+Keyword in meta description
+Found
+Google bolds matching words in the snippet. Use the keyword once.
+✓
+Keyword in URL
+All keyword words present
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+✓
+URL length
+69 chars
+Keep URLs short and readable.
+Headings
+4/5 passed
+✓
+H1 tag
+1 H1: "WATI Alternative India (2027): Shopify Cost and Switching"
+One clear H1.
+✓
+Keyword in H1
+Found
+Put the keyword, or a close variant, in the H1.
+✓
+Subheadings (H2)
+13 H2, 5 H3, 0 H4-H6
+Split content into sections with H2s that match sub-topics people search.
+!
+Keyword in an H2
+None
+Use the keyword or a variant in at least one H2.
+✓
+Heading order
+No skipped levels
+Go H1 > H2 > H3 in order. Style with CSS, not heading tags.
+Content & keyword
+4/7 passed
+✓
+Content length
+2,506 words in main content (3,166 incl. header/footer), about 11 min read
+No magic number. Compare with pages that rank and cover every sub-topic they cover.
+!
+Keyword in first 100 words
+Not found
+Say what the page is about early.
+✕
+Keyword usage
+0 exact uses, 0.00% density
+The exact keyword never appears in the content.
+i
+Keyword words used separately
+"wati" 55x, "alternative" 17x, "india" 21x
+Shows partial matches and variations Google also understands.
+✓
+Readability (Flesch, English)
+74 / 100, average 19 words per sentence
+Short sentences and simple words help. Estimate for English text.
+✓
+Text to HTML ratio
+11.1% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+✓
+Content freshness
+Last date found: 2026-12-13 (-0 days ago)
+Review key pages at least once a year and update the modified date honestly.
+Links
+6/6 passed
+✓
+Internal links
+107 links, 71 unique pages
+Link to related service, case study and blog pages with descriptive anchors.
+✓
+External links
+25 links, 24 unique, 5 nofollow/sponsored/ugc
+Cite trusted sources where it helps the reader.
+✓
+Links without anchor text
+0 found
+Give every link visible text or an aria-label.
+✓
+Generic anchors
+0 like "click here" or "read more"
+Describe the destination: "see SEO case studies", not "click here".
+✓
+Broken links
+None in 40 checked links (of 95)
+Fix or remove broken links. They waste crawl budget and hurt users.
+✓
+Internal links that redirect
+None
+Point internal links straight to the final URL.
+Images
+5/6 passed
+✓
+Images missing alt
+0 of 15 have no alt (1 empty alt="")
+Describe meaningful images. Empty alt is fine only for decoration.
+✓
+Keyword in an image alt
+1 image(s)
+Describe one relevant image using the keyword naturally.
+✓
+Modern formats (WebP/AVIF)
+9 of 15
+WebP or AVIF files are smaller and load faster.
+✓
+Width and height set
+0 image(s) without both
+Set width and height to stop layout shift (CLS).
+i
+First image in HTML lazy loaded
+No
+If this is your main above-the-fold image, remove lazy loading. It delays LCP. If it is a logo or icon, ignore this.
+✓
+Heavy images (over 200 KB)
+None in 15 measured
+Compress and resize. Aim for under 200 KB for most content images.
+Technical & indexing
+13/15 passed
+✓
+HTTP status
+200
+Page loads.
+✓
+Indexable
+robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+Search engines can index this page.
+✓
+robots.txt (Googlebot)
+Allowed, sitemap declared
+Good.
+!
+Page in XML sitemap
+Not listed in 1 sitemap file(s), 178 URLs
+Important pages belong in the sitemap you submit to Search Console.
+!
+Canonical tag
+https://topedgeai.com/blog/wati-alternative-shopify-india (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+✓
+HTTPS
+Secure
+Serve every page on HTTPS.
+✓
+Mixed content
+None
+Load every file over https:// or browsers block it.
+✓
+Mobile viewport
+width=device-width, initial-scale=1.0
+Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+✓
+Language attribute
+en-IN
+Set <html lang="en-IN"> or your language.
+✓
+Doctype and charset
+Doctype ok, charset ok
+Start with <!DOCTYPE html> and <meta charset="utf-8">.
+✓
+HTML size and DOM
+163 KB HTML, 1,022 elements
+Heavy HTML and big DOMs slow rendering. Page builders add extra wrappers.
+✓
+Page download time
+525 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+✓
+Render-blocking scripts in head
+0 blocking, 1 external scripts, 9 stylesheets
+Add defer or async to scripts that do not need to run first.
+✓
+Compression
+br
+Enable gzip or brotli on the server.
+✓
+HSTS security header
+Enabled
+Strict-Transport-Security forces HTTPS for returning visitors.
+AI search readiness
+5/6 passed
+✓
+AI search crawlers allowed
+ChatGPT search, Perplexity, Bing/Copilot and Claude search can crawl
+Blocking AI search bots removes you from their answers and citations.
+i
+AI training crawlers
+Not blocked (GPTBot, ClaudeBot, Google-Extended, CCBot)
+Your choice. Blocking training bots does not affect Google rankings.
+✓
+llms.txt file
+Found at /llms.txt (42 KB)
+An optional summary file for AI tools. Low effort, low impact today.
+✓
+Question-style headings
+11 found
+Headings phrased as real questions, answered right below, are easy for AI Overviews and ChatGPT to quote.
+✓
+Lists and tables
+22 lists, 4 tables
+Lists and tables are easy to scan and easy for AI answers to quote.
+✓
+FAQ structured data
+FAQPage found
+FAQ rich results are limited now, but the markup still helps machines read Q&A.
+Schema & trust
+4/4 passed
+✓
+Structured data
+FAQPage, Question, Answer, BreadcrumbList, ListItem, Organization, ImageObject, Person, PostalAddress, Country, Offer, PriceSpecification
+Add JSON-LD that matches the page: LocalBusiness, Service, Article, FAQPage, BreadcrumbList.
+✓
+Breadcrumbs markup
+BreadcrumbList found
+Breadcrumbs show your site path in Google results.
+✓
+Author and dates
+Author: Moksh Patel | Published: 2026-10-08 | Updated: 2026-12-13
+Show who wrote it and when it was updated. Supports E-E-A-T.
+✓
+Trust page links
+About yes, Contact yes, Privacy yes
+Link to About, Contact and Privacy pages from every page.
+Local SEO
+3/6 passed
+✓
+Click-to-call phone
++919429784875
+Local visitors call from mobile. Add a tel: link.
+i
+LocalBusiness schema
+Not found
+For local services add LocalBusiness with name, address, phone, hours and geo.
+✓
+Address on page
+Found (schema or <address>)
+Show the same name, address and phone as your Google Business Profile.
+i
+Map link or embed
+Not found
+Link or embed your Google Maps location.
+i
+Reviews markup
+Not found
+Only mark up genuine reviews shown on the page.
+✓
+WhatsApp contact
+Found
+Useful if customers contact you on WhatsApp.
+Social sharing
+3/3 passed
+✓
+Open Graph tags
+og:title yes, og:description yes, og:image yes
+Controls the preview on WhatsApp, LinkedIn and Facebook.
+✓
+Twitter/X card
+summary_large_image
+Add twitter:card = summary_large_image.
+✓
+Favicon
+Found
+Google shows your favicon next to your results.
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Links & images =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Link health
+
+Live status of 40 unique links (first 40 of 95, internal first). 0 broken, 0 redirecting.
+
+STATUS	TYPE	ANCHOR	URL	NOTE
+200	internal	Signup 14-days trial	https://topedgeai.com/pricing	
+200	internal	TopEdge AI	https://topedgeai.com/	
+200	internal	JourneyAutomate WhatsApp from any Shopify event	https://topedgeai.com/features/journeys	
+200	internal	COD → PrepaidConfirm COD and nudge to prepaid	https://topedgeai.com/features/cod-confirmation	
+200	internal	Flow + Shopify ToolsBots that read live orders	https://topedgeai.com/features/flow-builder	
+200	internal	Opt-in toolsSpin, scratch and popups that grow a list	https://topedgeai.com/features/opt-in-tools	
+200	internal	Audience CampaignsBroadcasts with net-of-Meta revenue	https://topedgeai.com/features/campaigns	
+200	internal	Audience CRMOne profile for every shopper	https://topedgeai.com/features/audience-crm	
+200	internal	WarrantyQR registration and claims on WhatsApp	https://topedgeai.com/features/warranty	
+200	internal	Tracking PixelLive shopper intent from your store	https://topedgeai.com/features/analytics	
+200	internal	Intent detectionRoute Hinglish without AI spend	https://topedgeai.com/features/intent-detection	
+200	internal	AI BrainAnswers grounded in your policies	https://topedgeai.com/features/ai-brain	
+200	internal	Profit & costsTrue profit on every order	https://topedgeai.com/features/profit-loss	
+200	internal	Best Shopify App for Abandoned CartThe 2026 India shortlist, comparedRead the co	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india	
+200	internal	Docs	https://topedgeai.com/docs	
+200	internal	Customers	https://topedgeai.com/customers	
+200	internal	Partners	https://topedgeai.com/partners	
+200	internal	Log in	https://topedgeai.com/login	
+200	internal	Start free	https://topedgeai.com/signup	
+200	internal	Blog	https://topedgeai.com/blog	
+200	internal	Comparisons	https://topedgeai.com/blog/category/comparisons	
+200	internal	Moksh Patel	https://topedgeai.com/about	
+200	internal	cart recovery	https://topedgeai.com/whatsapp-abandoned-cart-recovery-app	
+200	internal	entry price and Meta markup for 10 tools	https://topedgeai.com/compare/alternatives	
+200	internal	WATI pricing breakdown	https://topedgeai.com/blog/wati-pricing-india	
+200	internal	India WhatsApp API pricing guide	https://topedgeai.com/blog/whatsapp-business-api-pricing-india	
+200	internal	Live Chat with order context	https://topedgeai.com/features	
+200	internal	TopEdge AI vs WATI	https://topedgeai.com/compare/wati	
+200	internal	Our Updatrr comparison	https://topedgeai.com/blog/updatrr-alternative-shopify-india	
+200	internal	Interakt pricing	https://topedgeai.com/blog/interakt-pricing-india	
+200	internal	AiSensy alternatives	https://topedgeai.com/blog/aisensy-alternative-shopify-india	
+200	internal	Zoko alternatives	https://topedgeai.com/blog/zoko-alternative-shopify-india	
+200	internal	Interakt alternative	https://topedgeai.com/blog/interakt-alternative-shopify-india	
+200	internal	Bitespeed alternative	https://topedgeai.com/blog/bitespeed-alternative-shopify-india	
+200	internal	Getgabs alternative	https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp	
+200	internal	Kanal alternative	https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify	
+200	internal	Dondy alternative	https://topedgeai.com/blog/dondy-alternative-shopify-india	
+200	internal	best WhatsApp automation tools for Shopify India	https://topedgeai.com/blog/best-whatsapp-automation-tools-shopify-india	
+200	internal	how to choose a WhatsApp app	https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store	
+200	internal	Services	https://topedgeai.com/services	
+
+Some sites block automated checks (403/999). Open those links by hand before removing them.
+
+Image weight
+
+File size of the first 15 images. Over 200 KB is heavy for most web images.
+
+SIZE	STATUS	ALT	IMAGE
+74 KB	200	Zoko alternative for Shopify India: predictable INR billing and zero hidden WhatsApp fees beside revenue and growth figures	https://topedgeai.com/blog/zoko-alternative-shopify-india.jpg
+66 KB	200	Cover reading Best BiteSpeed Alternative for Shopify, with linked WhatsApp and Shopify icons and a Flat INR Pricing label	https://topedgeai.com/blog/bitespeed-alternative-shopify-india.jpg
+65 KB	200	WATI alternative India cover: a support ticket beside a ₹1,299 Shopify order with COD confirmation active	https://topedgeai.com/blog/wati-alternative-shopify-india.jpg
+57 KB	200	Cover reading Best Interakt Alternative for Shopify, with TopEdge AI plans from ₹1,999 a month, BYOK AI active and the Meta Business Partner badge	https://topedgeai.com/blog/interakt-alternative-shopify-india-v2.jpg
+39 KB	200	Best Shopify app for abandoned cart recovery in India, the TopEdge AI 2026 shortlist	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india.webp
+15 KB	200	TopEdge AI logo	https://topedgeai.com/logo.png
+12 KB	200	(empty)	https://topedgeai.com/brand-mark-56.png
+9 KB	200	Meta Business Partner	https://topedgeai.com/badges/meta-business-partner.webp?v=5
+9 KB	200	Shopify Available on App Store	https://topedgeai.com/badges/shopify-app-store.webp?v=5
+9 KB	200	ChatGPT logo	https://topedgeai.com/ai/chatgpt.webp
+9 KB	200	WhatsApp Business Partner	https://topedgeai.com/badges/whatsapp-cloud-api.webp?v=6
+7 KB	200	Gemini logo	https://topedgeai.com/ai/gemini.webp
+5 KB	200	Claude logo	https://topedgeai.com/ai/claude.webp
+4 KB	200	Grok logo	https://topedgeai.com/ai/grok.webp
+4 KB	200	Perplexity logo	https://topedgeai.com/ai/perplexity.webp
+All links and images on the page
+Links134 total, 71 internal pages, 24 external
+Images15 total, 0 missing alt
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Structure =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Heading outline
+
+The structure Google sees. Switch pages to compare how competitors split the topic.
+
+You: topedgeai.com (19)
+Comp 1: botreply.in (28)
+Comp 2: smsgatewayhub.com (22)
+Comp 3: bhashsms.com (46)
+H1
+WATI Alternative India (2027): Shopify Cost and Switching
+H2
+Read this first
+H2
+Why do Shopify India teams look for a WATI alternative?
+H2
+What should a WATI alternative include?
+H2
+A worked month: 500 Shopify orders and 10,000 messages
+H3
+The same month on WATI Growth
+H2
+Where does TopEdge AI fit?
+H2
+Can you keep your WhatsApp number when you leave WATI?
+H2
+How do you test a switch in one afternoon?
+H2
+When is TopEdge AI the better WATI alternative, and when is it not?
+H2
+Other WATI alternatives worth a look
+H2
+When should you stay on WATI?
+H2
+Frequently asked questions
+H3
+What is the best WATI alternative for a Shopify store in India?
+H3
+Will my approved WhatsApp templates move if I leave WATI?
+H3
+Can I run WATI and a new tool at the same time while I test?
+H3
+Does switching from WATI change my Meta message costs?
+H2
+Run cart recovery on your Shopify store
+H2
+Related playbooks
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Previews =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Google preview
+
+Desktop and mobile estimates, truncated by measured pixel width. Google may also rewrite titles and descriptions.
+
+Desktop
+
+TopEdge AI
+https://topedgeai.com › blog › wati-alternative-shopify-india
+WATI Alternative India (2027): Shopify Cost and Switching
+WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, and how to switch without losing ...
+
+Mobile
+
+TopEdge AI
+https://topedgeai.com › blog › wati-alternative-shopify-india
+WATI Alternative India (2027): Shopify Cost and Switching
+WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at ...
+Social share preview
+
+How a shared link looks on WhatsApp, Facebook and LinkedIn, built from your Open Graph tags.
+
+TOPEDGEAI.COM
+WATI Alternative India (2027): Shopify Cost and Switching
+WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, and how to switch without losing your number.
+og:title
+WATI Alternative India (2027): Shopify Cost and Switching
+og:description
+WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, and how to switch without losing your number.
+og:image
+https://topedgeai.com/blog/wati-alternative-shopify-india.jpg
+og:type
+article
+twitter:card
+summary_large_image
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== AI & tech =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+AI crawler access
+
+What your robots.txt allows for this URL. Search bots decide if AI assistants can cite you. Training bots only collect data.
+
+BOT	USED FOR	TYPE	THIS PAGE	RULE
+OAI-SearchBot	ChatGPT search results	Search / answers	Allowed	Allow: /
+PerplexityBot	Perplexity answers	Search / answers	Allowed	Allow: /
+Bingbot	Bing and Copilot	Search / answers	Allowed	Allow: /
+Claude-SearchBot	Claude search	Search / answers	Allowed	Allow: /
+GPTBot	OpenAI model training	Training	Allowed	Allow: /
+ClaudeBot	Anthropic model training	Training	Allowed	Allow: /
+Google-Extended	Gemini training	Training	Allowed	Allow: /
+CCBot	Common Crawl dataset	Training	Allowed	Allow: /
+Applebot-Extended	Apple AI training	Training	Allowed	Allow: /
+Detected technology
+Nothing detected from the HTML.
+Head and server data
+Canonical
+https://topedgeai.com/blog/wati-alternative-shopify-india
+Meta robots
+index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+X-Robots-Tag
+not found
+Lang
+en-IN
+hreflang
+en-IN, x-default
+AMP
+not found
+Cache-Control
+public,max-age=0,must-revalidate
+Compression
+br
+Preconnect / preload
+3 / 1
+Sitemaps
+https://topedgeai.com/sitemap.xml
+Social profiles linked
+developers.facebook.com, twitter.com, linkedin.com, facebook.com, instagram.com, youtube.com
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.

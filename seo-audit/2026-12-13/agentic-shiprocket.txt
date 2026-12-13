@@ -1,0 +1,15 @@
+    report = audit(args.url, ua_matrix=args.ua_matrix)
+  File "/Users/patelmoksh/.claude/plugins/cache/agricidaniel-claude-seo/claude-seo/2.6.2/scripts/agentic_check.py", line 1290, in audit
+    page_checks, page = audit_page(url)
+                        ~~~~~~~~~~^^^^^
+  File "/Users/patelmoksh/.claude/plugins/cache/agricidaniel-claude-seo/claude-seo/2.6.2/scripts/agentic_check.py", line 892, in audit_page
+    words = visible_words(html)
+  File "/Users/patelmoksh/.claude/plugins/cache/agricidaniel-claude-seo/claude-seo/2.6.2/scripts/agentic_check.py", line 840, in visible_words
+    soup = _soup(html)
+  File "/Users/patelmoksh/.claude/plugins/cache/agricidaniel-claude-seo/claude-seo/2.6.2/scripts/agentic_check.py", line 836, in _soup
+    return BeautifulSoup(html, "lxml")
+  File "/Users/patelmoksh/Library/Python/3.14/lib/python/site-packages/bs4/__init__.py", line 366, in __init__
+    raise FeatureNotFound(
+    ...<3 lines>...
+    )
+bs4.exceptions.FeatureNotFound: Couldn't find a tree builder with the features you requested: lxml. Do you need to install a parser library?
