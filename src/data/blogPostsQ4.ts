@@ -4742,7 +4742,7 @@ ${faqHtml(FAKE_COD_FAQS, 'Frequently asked questions about fake COD orders on Sh
     image: '/blog/shiprocket-engage-alternative.jpg',
     imageWebp: '/blog/shiprocket-engage-alternative.webp',
     imageAlt:
-      'Shiprocket Engage alternative for Shopify stores, with a screenshot of the Shopify App Store saying the Shiprocket Engage app is not currently available, read 13 December 2026',
+      'Shiprocket Engage alternative cover: a TopEdge AI COD confirmation at ₹7.01 an order on WhatsApp, with order placed, out for delivery and delivered steps',
     keywords: [
       'shiprocket engage alternative',
       'shiprocket engage alternative india',
