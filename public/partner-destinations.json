@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T03:43:06.850Z",
+  "generatedAt": "2026-12-13T05:09:28.940Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -250,7 +250,7 @@
     },
     {
       "path": "/blog/wati-alternative-shopify-india",
-      "label": "Best WATI Alternative for Shopify India (2026)",
+      "label": "WATI Alternative India (2027): Shopify Cost and Switching",
       "group": "blog"
     },
     {
@@ -296,6 +296,11 @@
     {
       "path": "/blog/how-to-stop-fake-cod-orders-shopify",
       "label": "How to Stop Fake COD Orders on Shopify (2027)",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/shiprocket-engage-alternative",
+      "label": "Shiprocket Engage Alternative for Shopify Stores (2027)",
       "group": "blog"
     },
     {

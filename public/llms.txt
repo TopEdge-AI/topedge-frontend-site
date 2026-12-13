@@ -136,6 +136,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Playbooks
 
+- [Shiprocket Engage Alternative for Shopify Stores (2027)](https://topedgeai.com/blog/shiprocket-engage-alternative): Shiprocket Engage alternative for Shopify: the Engage app has left the App Store and Shiprocket publishes no price. What to use for COD confirmation now.
 - [How to Stop Fake COD Orders on Shopify (2027)](https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify): How to stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, see why Shopify’s fraud check skips COD, and the costs.
 - [Bitespeed Pricing India 2027: Cost and Lock-in](https://topedgeai.com/blog/bitespeed-pricing-india): Bitespeed pricing in India: the $250 to $500 a month others report, the 1-year lock-in in its terms, and six questions to ask before you pay.
 - [Gallabox Pricing in India (2027): Plans, Rates](https://topedgeai.com/blog/gallabox-pricing-india): Gallabox pricing read 3 Dec 2026: quarterly and yearly plans, a 15% message markup, and the real bill at 100 to 1,500 Shopify orders.
@@ -154,7 +155,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 - [Best Shopify App for Abandoned Cart Recovery India (2027)](https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india): The best Shopify abandoned cart app for India: 10 WhatsApp and email apps ranked on Meta markup, COD and price, with ratings re-read 2 Dec 2026.
 - [How to Convert COD to Prepaid on Shopify (2027)](https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india): How to convert COD orders to prepaid on Shopify with WhatsApp: the two-message flow, the ₹68 each converted order saves, and the Meta limit that blocks offers.
 - [Best Updatrr Alternative for Shopify India 2026](https://topedgeai.com/blog/updatrr-alternative-shopify-india): Updatrr alternative for Shopify India: plans from ₹1,999/mo, a 14-day trial and BYOK AI on every plan, against USD tiers with AI handover at $99.99.
-- [Best WATI Alternative for Shopify India (2026)](https://topedgeai.com/blog/wati-alternative-shopify-india): WATI alternative for Shopify India: what to keep, what to fix (markup, AI access, COD), and how to test a switch in one afternoon.
+- [WATI Alternative India (2027): Shopify Cost and Switching](https://topedgeai.com/blog/wati-alternative-shopify-india): WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, and how to switch without losing your number.
 - [AiSensy Alternative (2027): AI Replies, Cost, Gallabox](https://topedgeai.com/blog/aisensy-alternative-shopify-india): AiSensy alternative for Shopify India: which tools include AI replies, what 1,000 AI replies cost on each, and AiSensy vs Gallabox at 100 to 1,500 orders.
 - [Interakt Alternative for Shopify India (2027)](https://topedgeai.com/blog/interakt-alternative-shopify-india): Best Interakt alternative for Shopify India: TopEdge AI, Updatrr, WATI and AiSensy with prices read 11 Dec 2026, AI reply costs and when to stay.
 - [Bitespeed Alternative for Shopify India (2027)](https://topedgeai.com/blog/bitespeed-alternative-shopify-india): Bitespeed alternative for Shopify India, read 28 Nov 2026: Bitespeed publishes no price, so here are four apps that do, from ₹1,999 or $19 a month.
@@ -186,7 +187,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Canonical URL directory
 
-All 178 indexable URLs on this domain, no trailing slash except the root.
+All 179 indexable URLs on this domain, no trailing slash except the root.
 
 - https://topedgeai.com/
 - https://topedgeai.com/pricing
@@ -308,6 +309,7 @@ All 178 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/blog/gallabox-pricing-india
 - https://topedgeai.com/blog/bitespeed-pricing-india
 - https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify
+- https://topedgeai.com/blog/shiprocket-engage-alternative
 - https://topedgeai.com/blog/facebook-ads-cost-india-by-category
 - https://topedgeai.com/blog/bitespeed-alternative-shopify-india
 - https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix

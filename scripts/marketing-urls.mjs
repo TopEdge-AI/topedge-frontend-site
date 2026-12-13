@@ -129,6 +129,7 @@ export const BLOG_SLUGS = [
   'gallabox-pricing-india',
   'bitespeed-pricing-india',
   'how-to-stop-fake-cod-orders-shopify',
+  'shiprocket-engage-alternative',
   'facebook-ads-cost-india-by-category',
   'bitespeed-alternative-shopify-india',
   'whatsapp-template-rejected-meta-shopify-fix',

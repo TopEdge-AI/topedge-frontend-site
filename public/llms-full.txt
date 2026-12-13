@@ -710,6 +710,17 @@ Sourcing: Shopify Messaging read 7 December 2026 in the Shopify Help Center (Wha
 
 ## Playbooks
 
+### Shiprocket Engage Alternative for Shopify Stores (2027)
+
+https://topedgeai.com/blog/shiprocket-engage-alternative · published 2026-12-13 · by Moksh Patel
+
+The Shiprocket Engage alternative to look at first depends on why you are leaving. The Engage app is not currently available on the Shopify App Store (read 13 December 2026), and Shiprocket publishes no price for it. For WhatsApp COD confirmation and cart recovery at a flat monthly price, TopEdge AI costs ₹7.01 an order at 500 orders before GST. For voice calls, look at Updatrr. To stay inside Shiprocket, ask fastrr for a written quote.
+
+- **What is Shiprocket Engage?** Shiprocket Engage is Shiprocket’s WhatsApp tool for online stores: messages before dispatch to confirm COD orders and fix incomplete addresses, nudges to pay online instead of cash, and cart reminders. On 13 December 2026 its Shopify app showed “This app is not currently available on the Shopify App Store”, and shiprocket.in/engage/ redirected to a product called fastrr Engage.
+- **What is the pricing for Shiprocket Engage 360?** Shiprocket does not publish it. On 13 December 2026 the Shiprocket pricing page listed shipping plans only, fastrr.ai/pricing/ returned a 404 page, and the Engage 360 app opened on a login screen. Ask for a written quote that states the charge per order or per message, what the plan includes and how long it lasts.
+- **What does Engage 360 do?** Going by the fastrr Engage page, read 13 December 2026: campaigns and broadcasts on WhatsApp, email and SMS, identification of anonymous visitors, WhatsApp and Instagram chatbots, Click-to-WhatsApp ads, and an RTO suite for order tracking messages, COD to prepaid and checks before and after shipping. That page’s legal links point to shiprocket.in/engage360, and the app’s login screen is titled Engage 360.
+- **Can I keep shipping with Shiprocket if I switch to TopEdge AI?** Yes. TopEdge AI integrates with Shiprocket and does not ship parcels, so Shiprocket stays your courier platform. TopEdge AI takes over the WhatsApp side: COD confirmation, cart recovery and order messages.
+
 ### How to Stop Fake COD Orders on Shopify (2027)
 
 https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify · published 2026-12-10 · by Moksh Patel
@@ -956,16 +967,16 @@ The best Updatrr alternative for Shopify India depends on currency and AI, not m
 - **What does Updatrr not do that matters for Indian D2C?** Three things, on our reading of its public product surface: no pre-checkout visitor identity pixel, no unified profile across a buyer’s multiple phone numbers, and no native warranty hub. So recovery starts at the abandoned checkout, the same customer can appear twice, and electronics and appliance brands need another tool. Verify each against updatrr.com before you decide, because products change.
 - **How long are the Updatrr and TopEdge AI free trials?** Updatrr publishes a 7-day free trial on all plans with no credit card required, and TopEdge AI runs a 14-day trial. Seven days is enough to test a cart recovery flow. It is tight for a COD confirmation programme, because you need to see confirmed orders ship and then watch whether they come back.
 
-### Best WATI Alternative for Shopify India (2026)
+### WATI Alternative India (2027): Shopify Cost and Switching
 
-https://topedgeai.com/blog/wati-alternative-shopify-india · published 2026-10-08 · updated 2026-11-07 · by Moksh Patel
+https://topedgeai.com/blog/wati-alternative-shopify-india · published 2026-10-08 · updated 2026-12-13 · by Moksh Patel
 
-The best WATI alternative for Shopify India is a Shopify-native tool that passes Meta’s rates through. WATI’s Growth rate card lists India messages 20% to 30% above Meta, ₹1,726 a month extra at 10,000 marketing messages. TopEdge AI, our own app, adds 0% and builds in cart recovery and COD confirmation . For a large multi-agent support desk, stay on WATI.
+The best WATI alternative in India for a Shopify store is a Shopify-native tool that passes Meta’s rates through. WATI’s Growth rate card, re-read 13 December 2026, lists India messages 20% to 30% above Meta, ₹1,726 a month extra at 10,000 marketing messages. TopEdge AI, our own app, adds 0% and builds in cart recovery and COD confirmation . For a large multi-agent support desk, stay on WATI.
 
 - **What is the best WATI alternative for a Shopify store in India?** For a Shopify store in India, the closest fit is a Shopify-native tool with flat order-based pricing and built-in COD journeys, such as TopEdge AI. That holds when WATI works for support but the message markup, AI credits or COD setup is the problem. If you need a large multi-agent support desk across many channels, stay with a support-first tool and add cart recovery separately.
 - **Will my approved WhatsApp templates move if I leave WATI?** Yes, if the new platform connects to the same WhatsApp Business Account. Templates belong to your WABA, not to the provider, so approved templates come with it. Check which WABA the new tool has bound before assuming anything was lost.
 - **Can I run WATI and a new tool at the same time while I test?** Not on the same number: one WhatsApp number can only be connected to one platform at a time. Test on a development store or a separate phone number instead. Plan a short cutover window and keep your cart and COD journeys paused on the old tool until the new ones are confirmed on a real phone.
-- **Does switching from WATI change my Meta message costs?** Yes, it can. Read on 7 November 2026, WATI’s Growth rate card lists ₹1.0357 per India marketing message and ₹0.1495 per utility message, against Meta’s ₹0.8631 and ₹0.1150, with Pro and Business slightly lower. A tool that passes Meta through, as TopEdge AI does, bills you Meta’s card directly, so compare message cost plus platform fee at your real monthly volume.
+- **Does switching from WATI change my Meta message costs?** Yes, it can. Re-read on 13 December 2026, WATI’s Growth rate card lists ₹1.0357 per India marketing message and ₹0.1495 per utility message, against Meta’s ₹0.8631 and ₹0.1150, with Pro and Business slightly lower. A tool that passes Meta through, as TopEdge AI does, bills you Meta’s card directly, so compare message cost plus platform fee at your real monthly volume.
 
 ### AiSensy Alternative (2027): AI Replies, Cost, Gallabox
 

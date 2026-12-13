@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 12, 7 December 2026)
+# Daily prompt and rule book (version 13, 13 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -47,7 +47,7 @@ Think before you decide. Check the evidence first so you never have to take a de
 6. Memory is point-in-time: check it against the code and the plan.
 7. Before building anything new, search the repo and open the live URL. On 7 Dec four planned pages turned out to duplicate pages we already had.
 
-Then tell me in 5 short lines: the day, the page, why, what you need from me, any blocker. Then start. Do not wait unless something truly blocks you.
+Then, before any other work, **give me today's agenda (owner, 13 Dec 2026)**: the day and its type; the page and why; the losing-pages check (section 11a) and what it found or will check; every workflow step you will run today, in order, with the skills for each; the off-page and Medium items; what you need from me; any blocker. Keep it to one screen. Then start. Do not wait unless something truly blocks you.
 
 ## 2. SKILLS (use them, not memory)
 
@@ -191,11 +191,22 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 - **Success is measured in this order:** signups, signup clicks, buyer clicks, buyer impressions. Report buyer and off-target separately, and buyer impressions with and without "zoko alternative" and "getkanal alternatives".
 - **Google searches:** Google bans automated querying. At most 5 searches a day, one at a time in the browser, never scripted. Use OpenSEO for the rest when it has credits.
 
+## 11a. LOSING PAGES AND WORKING PAGES (owner, 13 Dec 2026)
+
+Every day, before the day's row, find the pages that are losing and protect the ones that work.
+
+- **Find them.** Search Console > Performance > Search results > Date > Compare: last 28 days against the previous 28 days, and last 7 days against the 7 before. Pages tab, with Clicks, Impressions and Position on. Read every row (table textContent, not the 10 on screen). Save to `seo-audit/<date>/losing-pages.md`: page, buyer or off-target, clicks, impressions and position for both periods, and the change.
+- **Losing** means a buyer page with at least 50 impressions in the earlier period and one of: clicks down 3 or more and at least 30%; impressions down 30% or more; average position worse by 3 or more. Smaller moves are noise: write them down and do nothing.
+- **Find the cause before touching anything:** not indexed or wrong canonical (URL Inspection); a query that moved to another page of ours (query + page); a rival that overtook us (live India SERP, one of the 5 searches); a stale price or fact; a title, H1 or URL change of ours (section 5 log, git log); an AI Overview now answering the query; a core update (section 11); a seasonal drop (festival pages after the festival). No cause found: change nothing and check again in 7 days.
+- **What to do:** a technical or factual cause is fixed the same day (it counts as a small factual fix). A real ranking loss on a buyer page with a clear cause takes the Fix slot ahead of today's 9.4 row, which moves down one; say so in the agenda. While a core update runs, or less than a week after it ends, list the losers but make no ranking edits (section 11).
+- **Do not over-change working pages.** A working page is one with clicks and a steady or better position over 28 days. Touch it only for a factual or technical fix, or a single change the data proves (for example a title for CTR). Never rewrite it, restructure it, cut sections or change its URL. On a Fix day, change only what the evidence names: the smallest edit that answers it, and log every change so it can be undone.
+- **Judge each fix** 14 days later against the same compare view, and log keep or undo.
+
 ## 12. DAILY WORKFLOW (tick each step; never skip one silently)
 
-1. **Read** (section 1) and give the 5-line status.
+1. **Read** (section 1) and give today's agenda (section 1, last paragraph).
 2. **Google status:** open status.search.google.com. Core or spam update running? Section 11 applies.
-3. **Search Console:** yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions). Check OpenSEO credits.
+3. **Search Console:** the losing-pages check (section 11a) first; yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions). Check OpenSEO credits.
 4. **Sort the questions:** not a buyer = ignore; we have a page = add it there when that page is due; no page = only if it passes the new-page gate. Save to `seo-audit/<date>/questions.md`.
 5. **Drift baseline** for every live page you will change.
 6. **Deep competitor audit, before any writing (owner, 10 Dec 2026), on every Fix and New day.** Save it as `seo-audit/<date>/page-audits/<page>/before/`.

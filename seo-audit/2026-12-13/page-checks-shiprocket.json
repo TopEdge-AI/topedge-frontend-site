@@ -1,0 +1,113 @@
+{
+  "url": "https://topedgeai.com/blog/shiprocket-engage-alternative",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Shiprocket Engage Alternative for Shopify Stores (2027)",
+    "title_length": 55,
+    "title_count": 1,
+    "meta_description": "Shiprocket Engage alternative for Shopify: the Engage app has left the App Store and Shiprocket publishes no price. What to use for COD confirmation now.",
+    "meta_description_length": 153,
+    "h1": [
+      "Shiprocket Engage Alternative for Shopify Stores (2027)"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://topedgeai.com/blog/shiprocket-engage-alternative",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 2,
+    "lang": "en-IN",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 16,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 123,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 56,
+      "query_params": []
+    },
+    "html_bytes": 158293,
+    "dom": {
+      "nodes": 900,
+      "max_depth": 21,
+      "max_children": 65,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:type": "article",
+      "og:site_name": "TopEdge AI",
+      "og:locale": "en_IN",
+      "og:url": "https://topedgeai.com/blog/shiprocket-engage-alternative",
+      "og:title": "Shiprocket Engage Alternative for Shopify Stores (2027)",
+      "og:description": "Shiprocket Engage alternative for Shopify: the Engage app has left the App Store and Shiprocket publishes no price. What to use for COD confirmation now.",
+      "og:image": "https://topedgeai.com/blog/shiprocket-engage-alternative.jpg",
+      "og:image:alt": "Shiprocket Engage alternative for Shopify stores, with a screenshot of the Shopify App Store saying the Shiprocket Engage app is not currently available, read 13 December 2026"
+    },
+    "jsonld_blocks": 4,
+    "jsonld_invalid": 0,
+    "word_count": 1644,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 1.0
+  },
+  "findings": [
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 65 direct children"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 1,
+    "total": 1,
+    "checks_run": 45
+  }
+}

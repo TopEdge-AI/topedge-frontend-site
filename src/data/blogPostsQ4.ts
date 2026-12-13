@@ -25,7 +25,7 @@ const WATI_FAQS: Faq[] = [
   {
     question: 'Does switching from WATI change my Meta message costs?',
     answer:
-      'Yes, it can. Read on 7 November 2026, WATI’s Growth rate card lists ₹1.0357 per India marketing message and ₹0.1495 per utility message, against Meta’s ₹0.8631 and ₹0.1150, with Pro and Business slightly lower. A tool that passes Meta through, as TopEdge AI does, bills you Meta’s card directly, so compare message cost plus platform fee at your real monthly volume.',
+      'Yes, it can. Re-read on 13 December 2026, WATI’s Growth rate card lists ₹1.0357 per India marketing message and ₹0.1495 per utility message, against Meta’s ₹0.8631 and ₹0.1150, with Pro and Business slightly lower. A tool that passes Meta through, as TopEdge AI does, bills you Meta’s card directly, so compare message cost plus platform fee at your real monthly volume.',
   },
 ];
 
@@ -599,6 +599,29 @@ const FAKE_COD_FAQS: Faq[] = [
   },
 ];
 
+const SHIPROCKET_ENGAGE_FAQS: Faq[] = [
+  {
+    question: 'What is Shiprocket Engage?',
+    answer:
+      'Shiprocket Engage is Shiprocket’s WhatsApp tool for online stores: messages before dispatch to confirm COD orders and fix incomplete addresses, nudges to pay online instead of cash, and cart reminders. On 13 December 2026 its Shopify app showed “This app is not currently available on the Shopify App Store”, and shiprocket.in/engage/ redirected to a product called fastrr Engage.',
+  },
+  {
+    question: 'What is the pricing for Shiprocket Engage 360?',
+    answer:
+      'Shiprocket does not publish it. On 13 December 2026 the Shiprocket pricing page listed shipping plans only, fastrr.ai/pricing/ returned a 404 page, and the Engage 360 app opened on a login screen. Ask for a written quote that states the charge per order or per message, what the plan includes and how long it lasts.',
+  },
+  {
+    question: 'What does Engage 360 do?',
+    answer:
+      'Going by the fastrr Engage page, read 13 December 2026: campaigns and broadcasts on WhatsApp, email and SMS, identification of anonymous visitors, WhatsApp and Instagram chatbots, Click-to-WhatsApp ads, and an RTO suite for order tracking messages, COD to prepaid and checks before and after shipping. That page’s legal links point to shiprocket.in/engage360, and the app’s login screen is titled Engage 360.',
+  },
+  {
+    question: 'Can I keep shipping with Shiprocket if I switch to TopEdge AI?',
+    answer:
+      'Yes. TopEdge AI integrates with Shiprocket and does not ship parcels, so Shiprocket stays your courier platform. TopEdge AI takes over the WhatsApp side: COD confirmation, cart recovery and order messages.',
+  },
+];
+
 const GOKWIK_PRICING_FAQS: Faq[] = [
   {
     question: 'Is GoKwik free?',
@@ -678,27 +701,28 @@ const META_ADS_COST_FAQS: Faq[] = [
 export const blogPostsQ4: BlogPost[] = [
   {
     id: 27,
-    title: 'Best WATI Alternative for Shopify India (2026)',
+    title: 'WATI Alternative India (2027): Shopify Cost and Switching',
     description:
-      'WATI alternative for Shopify India: what to keep, what to fix (markup, AI access, COD), and how to test a switch in one afternoon.',
+      'WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, and how to switch without losing your number.',
     summary: [
       'Compare a worked month, 500 Shopify orders and 10,000 marketing messages, rather than the plan price.',
-      'WATI’s own Growth rate card, dated 1 October 2026, lists India messages 20% (marketing) to 30% (utility) above Meta’s rates. At 10,000 marketing messages that is ₹1,726 a month on top of Meta.',
-      'Keep what works, the broadcasts and templates, and fix the three things that usually bite: markup, AI access and COD branching.',
+      'WATI’s own Growth rate card, dated 1 October 2026 and re-read 13 December 2026, lists India messages 20% (marketing) to 30% (utility) above Meta’s rates. At 10,000 marketing messages that is ₹1,726 a month on top of Meta.',
+      'On one worked month (500 orders, 10,000 marketing messages) WATI Growth comes to ₹13,856.25 and TopEdge AI Growth to ₹12,422.50 before GST.',
+      'You cannot port the number from WATI under Meta’s current account model. You share the WhatsApp account that owns it with the new provider, so check who owns that account first.',
     ],
     slug: 'wati-alternative-shopify-india',
     date: '2026-10-08',
-    updated: '2026-11-07',
-    readTime: '9 min',
+    updated: '2026-12-13',
+    readTime: '10 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
     image: '/blog/wati-alternative-shopify-india.jpg',
     imageWebp: '/blog/wati-alternative-shopify-india.webp',
     imageAlt:
-      'WATI alternative for Shopify India, with a support ticket beside a ₹1,299 Shopify order and native COD confirmation active',
+      'WATI alternative India cover: a support ticket beside a ₹1,299 Shopify order with COD confirmation active',
     keywords: [
-      'WATI alternative',
       'WATI alternative India',
+      'WATI alternative',
       'WATI alternative Shopify',
       'WATI vs TopEdge AI',
       'WATI competitors India',
@@ -722,17 +746,16 @@ export const blogPostsQ4: BlogPost[] = [
       },
     ],
     content: `
-${verdict(`<p><strong>The best WATI alternative for Shopify India is a Shopify-native tool that passes Meta’s rates through.</strong> WATI’s Growth rate card lists India messages 20% to 30% above Meta, ₹1,726 a month extra at 10,000 marketing messages. TopEdge AI, our own app, adds 0% and builds in <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> and <a href="/features/cod-confirmation">COD confirmation</a>. For a large multi-agent support desk, stay on WATI.</p>`)}
+${verdict(`<p><strong>The best WATI alternative in India for a Shopify store is a Shopify-native tool that passes Meta’s rates through.</strong> WATI’s Growth rate card, re-read 13 December 2026, lists India messages 20% to 30% above Meta, ₹1,726 a month extra at 10,000 marketing messages. TopEdge AI, our own app, adds 0% and builds in <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> and <a href="/features/cod-confirmation">COD confirmation</a>. For a large multi-agent support desk, stay on WATI.</p>`)}
 
 <p>WATI is a well-known WhatsApp platform with a strong shared inbox. Many Shopify brands start there. This guide is for the point where support is fine but commerce automation feels bolted on. For WATI beside nine other platforms on one table, see <a href="/compare/alternatives">entry price and Meta markup for 10 tools</a>.</p>
 
 <h2>Why do Shopify India teams look for a WATI alternative?</h2>
 <p>The reasons we hear are practical, not ideological.</p>
 <ul>
-<li><strong>Per-message rates above Meta.</strong> <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth-plan rate card</a> lists ₹1.0357 per India marketing message against Meta’s ₹0.8631, and ₹0.1495 per utility message against ₹0.1150. Read on 7 November 2026, that is 20% and 30% on top.</li>
-<li><strong>AI is metered in credits.</strong> Read on 7 November 2026, WATI Growth includes 1 Astra AI agent and 2,000 Wati AI credits a month, and Pro 2 agents and 5,000 credits. More credits are a paid add-on, so a busy catalogue bot can outgrow the plan.</li>
-<li><strong>COD to prepaid needs developer work.</strong> Mapping payment links to templates through webhooks is a project, not a setting.</li>
-<li><strong>One phone number, one profile.</strong> The same buyer with two numbers appears as two contacts.</li>
+<li><strong>Per-message rates above Meta.</strong> <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth-plan rate card</a> lists ₹1.0357 per India marketing message against Meta’s ₹0.8631, and ₹0.1495 per utility message against ₹0.1150. Re-read on 13 December 2026, that is 20% and 30% on top.</li>
+<li><strong>AI is metered in credits.</strong> Read on 13 December 2026, WATI Growth includes 1 Astra AI agent and 2,000 Wati AI credits a month, and Pro 2 agents and 5,000 credits. More credits are a paid add-on, so a busy catalogue bot can outgrow the plan.</li>
+<li><strong>No webhooks on Growth.</strong> WATI lists Growth with “10k API calls/month: No webhooks” and puts “third-party webhooks” on Pro (read 13 December 2026). A COD to prepaid flow that sends each order its own payment link therefore means Pro, or your own developer.</li>
 </ul>
 <p>Tradeoff: a support-first tool is often better for pure helpdesk volume. If most of your WhatsApp traffic is inbound questions rather than outbound commerce flows, switching may not pay off.</p>
 
@@ -748,7 +771,7 @@ ${verdict(`<p><strong>The best WATI alternative for Shopify India is a Shopify-n
 </tbody>
 </table>
 <p>Add one more requirement that the table cannot express, because it is about cost shape rather than capability: <strong>a pricing model that does not charge you per person.</strong></p>
-<p>This is one reason WATI stops fitting an Indian D2C store as it grows. <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI’s India pricing</a>, read on 7 November 2026, runs Growth at ₹2,699, Pro at ₹5,799 and Business at ₹16,799 a month billed quarterly (₹2,999, ₹6,499 and ₹18,499 billed monthly). Growth includes 3 users and cannot add more, so a fourth person forces Pro. Pro and Business include 5 users, then charge ₹1,299 and ₹2,199 per extra user, so a seven-person desk on Pro is ₹8,397 a month before a single message is sent. That is a normal helpdesk price and a poor match for a store whose shape is one or two people answering alongside a lot of automated sending. Our <a href="/blog/wati-pricing-india">WATI pricing breakdown</a> has all three billing cycles and a worked bill at 100, 500 and 1,500 orders.</p>
+<p>This is one reason WATI stops fitting an Indian D2C store as it grows. <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI’s India pricing</a>, re-read on 13 December 2026 on the monthly and quarterly views, runs Growth at ₹2,699, Pro at ₹5,799 and Business at ₹16,799 a month billed quarterly (₹2,999, ₹6,499 and ₹18,499 billed monthly). Growth includes 3 users and cannot add more, so a fourth person forces Pro. Pro and Business include 5 users, then charge ₹1,299 and ₹2,199 per extra user, so a seven-person desk on Pro is ₹8,397 a month billed quarterly before a single message is sent. That is a normal helpdesk price and a poor match for a store whose shape is one or two people answering alongside a lot of automated sending. Our <a href="/blog/wati-pricing-india">WATI pricing breakdown</a> has all three billing cycles and a worked bill at 100, 500 and 1,500 orders.</p>
 <p><strong>Be fair about what WATI gets right, though.</strong> It publishes its per-message rate card for every plan, which plenty of vendors do not, and the bigger plans are cheaper per message: Business lists ₹0.9667 per marketing message, 12% over Meta rather than 20%. Its inbox also covers more channels than ours, including calling, Instagram, Facebook, TikTok and webchat. An earlier version of this guide said WATI passes Meta’s rates through at no markup. WATI’s pricing page says “Standard rates”, but its own rate cards show the rates above, so that line was wrong and we have corrected it.</p>
 
 <h2>A worked month: 500 Shopify orders and 10,000 messages</h2>
@@ -761,18 +784,18 @@ ${verdict(`<p><strong>The best WATI alternative for Shopify India is a Shopify-n
 <tr><td>Order and COD confirmation templates (utility)</td><td>1,500 for 500 orders</td><td>₹0.1150</td><td>₹172.50</td></tr>
 <tr><td>Agent and bot replies past the free 1,000</td><td>2,000 billable</td><td>₹0.1150</td><td>₹230</td></tr>
 <tr><td><strong>Meta side total</strong></td><td></td><td></td><td><strong>₹9,033.50</strong></td></tr>
-<tr><td>TopEdge AI Growth subscription</td><td></td><td></td><td>₹3,999</td></tr>
-<tr><td><strong>All in, before GST</strong></td><td></td><td></td><td><strong>₹13,032.50</strong></td></tr>
+<tr><td>TopEdge AI Growth subscription, before GST (₹3,999 with GST)</td><td></td><td></td><td>₹3,389</td></tr>
+<tr><td><strong>All in, before GST</strong></td><td></td><td></td><td><strong>₹12,422.50</strong></td></tr>
 </tbody>
 </table>
 </div>
 <p>Two conclusions fall out of that table, and both should change how you shop.</p>
 <ul>
-<li><strong>Meta is 69% of the bill.</strong> A subscription difference of a thousand rupees is noise next to it. A percentage markup on the Meta line is not, because it scales with your best month rather than your worst.</li>
+<li><strong>Meta is 73% of the bill.</strong> A subscription difference of a thousand rupees is noise next to it. A percentage markup on the Meta line is not, because it scales with your best month rather than your worst.</li>
 <li><strong>Your marketing sends are 96% of the Meta side.</strong> Order and COD confirmations cost ₹172.50, and service replies add ₹230. The discipline that saves real money is list hygiene and frequency capping, not switching vendors over the utility rate.</li>
 </ul>
 <h3>The same month on WATI Growth</h3>
-<p>Now price the identical volume on <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth-plan rate card</a>, read on 7 November 2026. WATI Growth mostly fits this store: 15,000 broadcasts a month and 3 users. It includes 1,000 free automation triggers a month, which cart and COD flows on 500 orders may outgrow, and extra triggers are a paid add-on.</p>
+<p>Now price the identical volume on <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth-plan rate card</a>, re-read on 13 December 2026 and still dated 1 October 2026. WATI Growth mostly fits this store: 15,000 broadcasts a month and 3 users. It includes 1,000 free automation triggers a month, which cart and COD flows on 500 orders may outgrow, and extra triggers are a paid add-on.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Line</th><th>Volume</th><th>WATI Growth rate</th><th>Cost</th></tr></thead>
@@ -786,12 +809,21 @@ ${verdict(`<p><strong>The best WATI alternative for Shopify India is a Shopify-n
 </tbody>
 </table>
 </div>
-<p>That is ₹1,823.75 more on messages than Meta’s own card, and ₹823.75 more all in than TopEdge AI Growth in the table above, before WATI’s Shopify Integration add-on, listed at USD 4.99 a month. Billed quarterly, WATI Growth drops to ₹2,699 and the all-in gap narrows to ₹523.75. So the gap is real but modest at this volume, and it grows with every marketing send. WATI’s page does not say whether its prices include GST, so check that before you compare like for like.</p>
+<p>That is ₹1,823.75 more on messages than Meta’s own card, and ₹1,433.75 more all in than TopEdge AI Growth before GST in the table above, before WATI’s Shopify Integration add-on, listed at USD 4.99 a month. Billed quarterly, WATI Growth drops to ₹2,699 and the all-in gap narrows to ₹1,133.75. So the gap is real but modest at this volume, and it grows with every marketing send. WATI’s page does not say whether its prices include GST, so check that before you compare like for like: if they exclude it, the gap above holds; if they include it, WATI is cheaper than it looks here.</p>
 <p>The question to put to WATI, or to us, stays narrow: what do you charge per message by category, and what per service reply past Meta's free thousand. Everything else is a subscription you can compare on a page. Full rate card in the <a href="/blog/whatsapp-business-api-pricing-india">India WhatsApp API pricing guide</a>.</p>
 
 <h2>Where does TopEdge AI fit?</h2>
 <p>TopEdge AI is our own app, so weigh this section as the vendor talking. It is built around Shopify D2C in India: plans from ₹1,999 a month including GST (₹1,599 billed yearly) on topedgeai.com, or $19 a month on the Shopify App Store, Meta messages billed at Meta rates with no TopEdge AI markup, <a href="/features/journeys">cart recovery and COD journeys</a>, <a href="/features">Live Chat with order context</a> and unified customer identity across numbers. We are not trying to out-support a dedicated helpdesk product.</p>
 <p>See the line-by-line board on <a href="/compare/wati">TopEdge AI vs WATI</a> and plan details on <a href="/pricing">a flat plan with 0 percent Meta markup</a>.</p>
+
+<h2>Can you keep your WhatsApp number when you leave WATI?</h2>
+<p>Yes, but not by porting it. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/support/migrating-phone-numbers-among-solution-partners-via-embedded-signup" target="_blank" rel="noopener noreferrer">Meta’s documentation</a> (updated 21 May 2026, read 13 December 2026) says phone number migration “isn’t supported for accounts on the new WhatsApp account model”. What still works is sharing: the WhatsApp account that owns your number is shared with the new provider, which gives it access.</p>
+<p>Several guides that rank for this search still describe porting a number in 24 to 72 hours. That was the old model. Before you switch, do three checks:</p>
+<ol>
+<li><strong>Who owns the WhatsApp account?</strong> Open Meta Business Suite and see whether the WhatsApp account sits in your own business portfolio or in WATI’s. If it is WATI’s, ask WATI how they release it before you cancel.</li>
+<li><strong>Which templates do you rely on?</strong> Templates live on that WhatsApp account, so they come along when the account is shared. Note any that are still pending.</li>
+<li><strong>What happens to old chats?</strong> Ask WATI whether you can export conversation history, and keep the WATI login until you have what you need.</li>
+</ol>
 
 <h2>How do you test a switch in one afternoon?</h2>
 <ol>
@@ -811,17 +843,17 @@ ${verdict(`<p><strong>The best WATI alternative for Shopify India is a Shopify-n
 <li><strong>You want to see profit, not only messages.</strong> The P&amp;L view shows net profit after COGS, COD fees, RTO and ad spend.</li>
 </ul>
 <p>It is not the better fit when you are not on Shopify, when you sell outside India, or when you need Instagram, Facebook and webchat in one inbox. WATI does all three and TopEdge AI does none of them. TopEdge AI also has no reviews on the Shopify App Store yet, and its plans cap at 1,500 orders a month.</p>
-<p>On price, the plans are close. WATI Growth is ₹2,999 a month and TopEdge AI Growth is ₹3,999 including GST. The gap opens on message rates: on our worked bill at 500 orders, WATI comes to about ₹14,325 a month and TopEdge AI to about ₹12,699 from the App Store. The full sum is on our <a href="/blog/wati-pricing-india">WATI pricing page</a>.</p>
+<p>On price, the plans are close. WATI Growth is ₹2,999 a month and TopEdge AI Growth is ₹3,999 including GST (₹3,389 before it). The gap opens on message rates: on the worked month above, WATI Growth comes to ₹13,856.25 and TopEdge AI Growth to ₹12,422.50 before GST. Bills at 100 and 1,500 orders are on our <a href="/blog/wati-pricing-india">WATI pricing page</a>.</p>
 
 <h2>Other WATI alternatives worth a look</h2>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Tool</th><th>What it costs, as read</th><th>Pick it if</th></tr></thead>
 <tbody>
-<tr><td><strong>Updatrr</strong></td><td>Growth $29.99 a month, no markup stated, no order limit (read 9 Nov 2026)</td><td>You want the lowest bill on Shopify and can live with one team member on the entry plan. <a href="/blog/updatrr-alternative-shopify-india">Our Updatrr comparison</a></td></tr>
-<tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,973.48 a month, message rates 10% to 39% above Meta (read 9 Nov 2026)</td><td>You want WhatsApp and Instagram together and unlimited agents. <a href="/blog/interakt-pricing-india">Interakt pricing</a></td></tr>
-<tr><td><strong>AiSensy</strong></td><td>Basic ₹1,500 and Pro ₹3,200 a month, rates about 26% above Meta (read 7 Nov 2026)</td><td>You run broadcast campaigns first and store automation second. <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternatives</a></td></tr>
-<tr><td><strong>Zoko</strong></td><td>Starter $49.99 and Plus $79.99 a month, in US dollars only (read 2 Nov 2026)</td><td>You want to sell inside the chat. <a href="/blog/zoko-alternative-shopify-india">Zoko alternatives</a></td></tr>
+<tr><td><strong>Updatrr</strong></td><td>Growth ₹2,770.90, Pro ₹4,618.78 and ProAI ₹9,238.49 a month as Shopify’s INR estimates, rated 4.9 from 49 reviews (read 13 Dec 2026)</td><td>You want the lowest bill on Shopify and can live with one team member on the entry plan. <a href="/blog/updatrr-alternative-shopify-india">Our Updatrr comparison</a></td></tr>
+<tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,940.28 a month, India message rates 10% to 39% above Meta (read 13 Dec 2026)</td><td>You want WhatsApp and Instagram together and unlimited agents. <a href="/blog/interakt-pricing-india">Interakt pricing</a></td></tr>
+<tr><td><strong>AiSensy</strong></td><td>Basic ₹1,500 and Pro ₹3,200 a month, marketing ₹1.09 per message, about 26% above Meta (read 13 Dec 2026)</td><td>You run broadcast campaigns first and store automation second. <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternatives</a></td></tr>
+<tr><td><strong>Zoko</strong></td><td>Starter $49.99, Plus $79.99 and Elite $139.99 a month, in US dollars (read 13 Dec 2026)</td><td>You want to sell inside the chat. <a href="/blog/zoko-alternative-shopify-india">Zoko alternatives</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -841,7 +873,7 @@ ${faqHtml(WATI_FAQS)}
 <p>Also compare: <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
 
 <p>Related: <a href="/blog/best-whatsapp-automation-tools-shopify-india">best WhatsApp automation tools for Shopify India</a>, <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">how to choose a WhatsApp app</a>, <a href="/compare/alternatives">all alternatives</a>.</p>
-<p class="mkt-blog-footnote">WATI prices, user limits and per-message rates were read off wati.io/pricing and WATI’s INR rate cards (dated 1 October 2026) on 7 November 2026. Other WATI feature statements reflect public listings and our September 2026 research. Confirm on wati.io before you buy. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
+<p class="mkt-blog-footnote">WATI prices, user limits and per-message rates were read off wati.io/pricing and WATI’s INR rate cards (dated 1 October 2026) on 7 November 2026 and again on 13 December 2026, unchanged. Other WATI feature statements reflect public listings and our September 2026 research. Confirm on wati.io before you buy. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
 `,
   },
   {
@@ -2126,7 +2158,7 @@ COD hi theek hai? Koi baat nahin, hum waise hi bhej denge.</p>
 
 ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid conversion')}
 
-<p>Related: <a href="/rto-reduction-shopify">RTO reduction for Shopify</a>, <a href="/blog/rto-meaning-ecommerce">what RTO means in ecommerce</a>, <a href="/blog/cod-rto-benchmark-india-2026">the 2026 India COD and RTO benchmark</a>, <a href="/blog/whatsapp-business-api-pricing-india">India WhatsApp API pricing</a> and <a href="/blog/profitable-ecommerce-business-india">net profit after COD and RTO</a>.</p>
+<p>Related: <a href="/rto-reduction-shopify">RTO reduction for Shopify</a>, the <a href="/blog/shiprocket-engage-alternative">Shiprocket Engage alternative</a>, <a href="/blog/rto-meaning-ecommerce">what RTO means in ecommerce</a>, <a href="/blog/cod-rto-benchmark-india-2026">the 2026 India COD and RTO benchmark</a>, <a href="/blog/whatsapp-business-api-pricing-india">India WhatsApp API pricing</a> and <a href="/blog/profitable-ecommerce-business-india">net profit after COD and RTO</a>.</p>
 <p class="mkt-blog-footnote">Sources. COD remittance fee (₹30 or 1.5% of product value), amortised RTO cost (₹38 per shipped order at 30% RTO): <a href="https://shipping.amazon.in/blog/true-cost-of-shipping-per-order-india" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s true cost per order breakdown</a>, read 26 November 2026. RTO by order value (25%, 28%, 24%), the 22% against 35% first-attempt figures and ₹180 to ₹240 per returned parcel: its <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">RTO guide</a>, carrying Shipway ShipNotes FY25, read 29 November 2026; the ₹180 to ₹240 band is labelled an illustrative estimate. Festive COD and prepaid return rates and the 20% to 30% incentive figure: <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a>, read 26 November 2026. GoKwik’s RTO figures, the intent split and ClickPost’s ₹450 to ₹900 fully loaded cost: <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a>, read 26 November 2026. Per-message rates, categories, the 31 December 2026 INR deadline and the INR card effective 1 January 2027: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing</a> and its INR rate files, read 4 December 2026. Per-user marketing limits and error 131049: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/" target="_blank" rel="noopener noreferrer">Meta’s per-user marketing template message limits</a>, read 4 December 2026. Razorpay Magic Checkout prepay-COD settings and the 5 to 6 message description: <a href="https://razorpay.com/docs/payments/magic-checkout/order-settings/prepay-cod" target="_blank" rel="noopener noreferrer">Razorpay’s docs</a>, read 4 December 2026. FlowHippo’s 5% to 10% conversion range: its COD conversion page, read 4 December 2026. Shopify manual payments: read 27 November 2026. The plan bill and the break-even table are our own arithmetic; gateway fees vary by provider.</p>
 `,
   },
@@ -4689,7 +4721,122 @@ ${faqHtml(BITESPEED_PRICING_FAQS, 'Frequently asked questions about Bitespeed pr
 
 ${faqHtml(FAKE_COD_FAQS, 'Frequently asked questions about fake COD orders on Shopify')}
 
-<p>Related: <a href="/blog/cod-rto-benchmark-india-2026">COD and RTO benchmarks for India</a>, the <a href="/tools/rto-cost-calculator">RTO cost calculator</a> and <a href="/whatsapp-templates">WhatsApp templates for COD confirmation</a>.</p>
+<p>Related: <a href="/blog/cod-rto-benchmark-india-2026">COD and RTO benchmarks for India</a>, the <a href="/tools/rto-cost-calculator">RTO cost calculator</a>, <a href="/whatsapp-templates">WhatsApp templates for COD confirmation</a> and the <a href="/blog/shiprocket-engage-alternative">Shiprocket Engage alternative</a> for stores whose Engage app has gone.</p>
+`,
+  },  {
+    id: 74,
+    title: 'Shiprocket Engage Alternative for Shopify Stores (2027)',
+    description:
+      'Shiprocket Engage alternative for Shopify: the Engage app has left the App Store and Shiprocket publishes no price. What to use for COD confirmation now.',
+    summary: [
+      'On 13 December 2026 the Shiprocket Engage app showed “not currently available” on the Shopify App Store, and shiprocket.in/engage/ redirected to fastrr Engage.',
+      'Shiprocket publishes no Engage price: its pricing page lists shipping only and fastrr.ai/pricing/ is a 404 page.',
+      'For WhatsApp COD confirmation at a flat monthly price, TopEdge AI (our own app) works out to ₹7.01 an order at 500 orders, before GST.',
+      'Pick a voice tool such as Updatrr’s ProAI plan if you want calls, and stay with fastrr if you run Shiprocket’s checkout and want one vendor.',
+    ],
+    slug: 'shiprocket-engage-alternative',
+    date: '2026-12-13',
+    readTime: '7 min',
+    category: 'Comparisons',
+    author: 'Moksh Patel',
+    image: '/blog/shiprocket-engage-alternative.jpg',
+    imageWebp: '/blog/shiprocket-engage-alternative.webp',
+    imageAlt:
+      'Shiprocket Engage alternative for Shopify stores, with a screenshot of the Shopify App Store saying the Shiprocket Engage app is not currently available, read 13 December 2026',
+    keywords: [
+      'shiprocket engage alternative',
+      'shiprocket engage alternative india',
+      'what is shiprocket engage',
+      'shiprocket engage 360 pricing',
+      'shiprocket engage shopify',
+      'cod confirmation app shopify',
+    ],
+    faqHeading: 'Frequently asked questions about Shiprocket Engage',
+    faqs: SHIPROCKET_ENGAGE_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>The Shiprocket Engage alternative to look at first depends on why you are leaving. The Engage app is <strong>not currently available</strong> on the Shopify App Store (read 13 December 2026), and Shiprocket publishes no price for it. For WhatsApp COD confirmation and cart recovery at a flat monthly price, TopEdge AI costs <strong>₹7.01 an order at 500 orders</strong> before GST. For voice calls, look at Updatrr. To stay inside Shiprocket, ask fastrr for a written quote.</p>
+</details>
+
+<p>TopEdge AI is our own app, so read its rows as the vendor talking. Every rival fact below was read on its own page on 13 December 2026. For the wider COD problem, start with <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how WhatsApp COD confirmation reduces RTO</a>.</p>
+
+<h2>Which Shiprocket Engage alternative fits your Shopify store?</h2>
+<p>Match the tool to the job Engage was doing for you. Engage covered three jobs: confirming COD orders before dispatch, fixing addresses, and nudging buyers to pay online.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>If you need</th><th>Look at</th><th>What its page said on 13 Dec 2026</th></tr></thead>
+<tbody>
+<tr><td>WhatsApp COD confirmation, cart recovery and COD to prepaid at a fixed monthly price</td><td><strong>TopEdge AI</strong> (our app)</td><td>₹1,999, ₹3,999 or ₹6,499 a month including GST on topedgeai.com, or $19, $39 or $65 billed by Shopify. 0% markup on Meta’s message rates</td></tr>
+<tr><td>The same jobs, plus AI voice calls to confirm COD</td><td><strong>Updatrr</strong></td><td>Growth ₹2,770.90, Pro ₹4,618.78 and ProAI ₹9,238.49 a month as Shopify’s INR estimates; AI voice calling is listed on ProAI; 4.9 from 49 reviews</td></tr>
+<tr><td>Broadcasts with Instagram and a shared team inbox</td><td><strong>Interakt</strong></td><td>From ₹1,940.28 a month on Shopify; India message rates 10% to 39% above Meta’s</td></tr>
+<tr><td>Staying with Shiprocket for shipping, checkout and messaging</td><td><strong>fastrr Engage</strong></td><td>No public price; WhatsApp, email and SMS; an RTO suite for confirmations, tracking and COD to prepaid</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Sources: <a href="https://apps.shopify.com/prizma-updatrr" target="_blank" rel="noopener noreferrer">Updatrr on the Shopify App Store</a>, <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt on the Shopify App Store</a>, <a href="https://www.interakt.shop/whatsapp-conversation-pricing/" target="_blank" rel="noopener noreferrer">Interakt’s conversation pricing</a> and <a href="https://www.fastrr.ai/engage/" target="_blank" rel="noopener noreferrer">fastrr Engage</a>, all read 13 December 2026.</p>
+
+<h2>What happened to Shiprocket Engage?</h2>
+<p>It has moved under fastrr, Shiprocket’s checkout and growth brand, and its Shopify app is no longer listed. We checked four places on 13 December 2026:</p>
+<ul>
+<li><strong>The Shopify App Store.</strong> The “Shiprocket Engage - Reduce RTO” page says “This app is not currently available on the Shopify App Store”. A search for “shiprocket engage” on the store returns no Engage app.</li>
+<li><strong>Shiprocket’s own site.</strong> shiprocket.in/engage/ redirects to fastrr.ai/engage/, a page titled “fastrr Engage”. Shiprocket’s product menu lists fastrr, not Engage.</li>
+<li><strong>The price.</strong> <a href="https://www.shiprocket.in/pricing/" target="_blank" rel="noopener noreferrer">Shiprocket’s pricing page</a> lists shipping plans only. fastrr.ai/pricing/ returns a 404 page.</li>
+<li><strong>The app.</strong> Shiprocket’s own Google ad for Engage points to the Engage 360 app, which opens on a login screen with no price.</li>
+</ul>
+<picture><source type="image/webp" srcset="/blog/shiprocket-engage-listing-unavailable.webp"><img src="/blog/shiprocket-engage-listing-unavailable.jpg" width="1200" height="490" loading="lazy" decoding="async" alt="Shopify App Store page for Shiprocket Engage - Reduce RTO saying this app is not currently available on the Shopify App Store, with support provided by Shiprocket - Shipping in India"></picture>
+<p class="mkt-blog-footnote">The Shiprocket Engage listing on the <a href="https://apps.shopify.com/shiprocket-engage" target="_blank" rel="noopener noreferrer">Shopify App Store</a>, captured 13 December 2026.</p>
+<p>One of the guides that ranks for this search still quotes a per-order price for Engage. We could not check that figure, because the listing no longer shows it, so it is not in this guide.</p>
+<div class="mkt-blog-callout">
+<p><strong>TopEdge AI insight:</strong> If Engage still runs on your store, nothing has to break today. But an app that is off the App Store gets no new installs from it, so ask Shiprocket in writing how long your current setup stays supported.</p>
+</div>
+
+<h2>What COD confirmation costs per order on TopEdge AI</h2>
+<p>A cost per order is the easiest number to hold against any quote you get, so here is TopEdge AI worked out that way. The sum is the plan price before GST divided by your orders, plus two WhatsApp messages per order: the ask and one reminder, at Meta’s India utility rate of ₹0.115 each.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Orders a month</th><th>Plan, before GST</th><th>Plan per order</th><th>Two messages</th><th>Cost per order</th></tr></thead>
+<tbody>
+<tr><td>100</td><td>Launch ₹1,694</td><td>₹16.94</td><td>₹0.23</td><td>₹17.17</td></tr>
+<tr><td>500</td><td>Growth ₹3,389</td><td>₹6.78</td><td>₹0.23</td><td>₹7.01</td></tr>
+<tr><td>800</td><td>Growth ₹3,389</td><td>₹4.24</td><td>₹0.23</td><td>₹4.47</td></tr>
+<tr class="mkt-blog-row-key"><td>1,500</td><td>Scale ₹5,508</td><td>₹3.67</td><td>₹0.23</td><td><strong>₹3.90</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>Two things the table hides. First, the plan also runs cart recovery and order updates, so ₹7.01 is the cost if confirmation is the only thing you use. Second, at 100 orders a month ₹17.17 an order is high. A small store may do better with a per-order tool, or by confirming orders by hand on the WhatsApp Business app.</p>
+<p class="mkt-blog-footnote">Sources: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing</a>, India utility rate ₹0.115; plan prices on <a href="/pricing">the TopEdge AI pricing page</a>. COD to prepaid offers need Journey Branch, from the Growth plan.</p>
+
+<h2>When to stay with Shiprocket’s fastrr Engage</h2>
+<p>Staying is the right call in three cases:</p>
+<ul>
+<li><strong>You use Shiprocket’s checkout as well as its shipping.</strong> One vendor holds the order from checkout to delivery, and fastrr’s page lists checkout and engagement under one brand.</li>
+<li><strong>You want email and SMS from the same tool.</strong> fastrr Engage lists WhatsApp, email and SMS. TopEdge AI sends on WhatsApp.</li>
+<li><strong>You get a written quote you are happy with.</strong> Without a public price, the quote is the only way to compare. Ask for the charge per order or per message, the plan length and what happens when the plan ends.</li>
+</ul>
+
+<h2>How to move off Engage without a gap in confirmations</h2>
+<ol>
+<li><strong>Keep Shiprocket as your courier.</strong> TopEdge AI integrates with Shiprocket and does not ship parcels, so your shipping setup stays as it is.</li>
+<li><strong>Check who owns the WhatsApp number.</strong> Under Meta’s current account model a number is not ported between providers. The WhatsApp account that owns it is shared with the new one (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/support/migrating-phone-numbers-among-solution-partners-via-embedded-signup" target="_blank" rel="noopener noreferrer">Meta’s note on number migration</a>). Ask Shiprocket whether the account sits in your own business portfolio.</li>
+<li><strong>Switch in the same hour.</strong> Turn on the new COD journey, turn off Engage’s confirmations, then place a real COD test order and check the message arrives on a phone. Leaving both on sends a buyer two confirmations for one order.</li>
+</ol>
+<picture><source type="image/webp" srcset="/blog/fake-cod-orders-journey.webp"><img src="/blog/fake-cod-orders-journey.jpg" width="1200" height="750" loading="lazy" decoding="async" alt="TopEdge AI journey canvas for COD confirmation: an order placed trigger for COD orders only, a 10 minute wait, a confirm or cancel step with Confirmed, Cancelled and No response paths"></picture>
+<p class="mkt-blog-footnote">The COD confirmation journey in the TopEdge AI dashboard, shown with a demo store. Setup steps are in the <a href="/docs/guides/cod-confirmation">COD confirmation guide</a>.</p>
+
+<h2>Where TopEdge AI falls short as an Engage replacement</h2>
+<ul>
+<li><strong>No phone calls.</strong> TopEdge AI works on WhatsApp only. If your buyers do not answer WhatsApp, a voice tool fits better.</li>
+<li><strong>No email or SMS sending.</strong> fastrr Engage lists both.</li>
+<li><strong>No failed-delivery handling.</strong> Once a parcel is out, NDR stays with your courier platform.</li>
+<li><strong>A cap of 1,500 orders a month</strong> on the largest plan.</li>
+</ul>
+<p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. <a href="/features/cod-confirmation">COD confirmation</a> is one module, next to cart recovery and <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">COD to prepaid on WhatsApp</a>.</p>
+<p><strong>Want to test it on your own COD orders?</strong> <a href="/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends. You can also install it <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">from the Shopify App Store</a>.</p>
+
+${faqHtml(SHIPROCKET_ENGAGE_FAQS, 'Frequently asked questions about Shiprocket Engage')}
+
+<p>Related: <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a>, <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternatives</a> and <a href="/compare/alternatives">entry price and Meta markup for 10 tools</a>.</p>
 `,
   },
 ];

@@ -10,7 +10,7 @@ One article a day. How to write it: blog SOP skill, "Phase 3". Change a row when
 | 23 | 10 Dec | whatsapp-template-rejected-meta-shopify-fix | Utility or marketing: the category that costs money | One friendly sentence can turn a cheap WhatsApp message into an expensive one | Drafted: `2026-12-10-one-friendly-sentence.md` |
 | 24 | 11 Dec | cod-rto-benchmark-india-2026 | Does order value or delivery speed change RTO? | Slow delivery and cancelled COD orders: what Indian data shows | Drafted: `2026-12-11-slow-delivery-cod.md` |
 | 25 | 12 Dec | whatsapp-opt-in-shopify-india | What good consent wording looks like | Rewrite your WhatsApp opt-in line before you spend on messages | Drafted: `2026-12-12-opt-in-line.md` |
-| 26 | 13 Dec | whatsapp-business-api-pricing-india | How to check you are paying Meta's rate | Find your WhatsApp provider's markup in ten minutes | |
+| 26 | 13 Dec | whatsapp-business-api-pricing-india | How to check you are paying Meta's rate | Find your WhatsApp provider's markup in ten minutes | Drafted: `2026-12-13-provider-markup.md` |
 | 27 | 14 Dec | best-shopify-app-for-abandoned-cart-recovery-india | The Shopify abandoned cart report, and what it will not tell you | The shoppers Shopify's abandoned checkout report never shows you | |
 | 28 | 15 Dec | cod-to-prepaid-whatsapp-shopify-india | Which COD orders to target first | Your biggest COD orders may not be your riskiest | |
 | 29 | 16 Dec | whatsapp-automation-for-shopify | What to automate, in the order that pays | If you automate one WhatsApp message this month, pick this one | |
