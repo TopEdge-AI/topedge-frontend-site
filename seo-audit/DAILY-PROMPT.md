@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 13, 13 December 2026)
+# Daily prompt and rule book (version 14, 14 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -190,6 +190,9 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 - **14-day rule:** no second rewrite of a page within 14 days, or nobody knows what worked.
 - **Success is measured in this order:** signups, signup clicks, buyer clicks, buyer impressions. Report buyer and off-target separately, and buyer impressions with and without "zoko alternative" and "getkanal alternatives".
 - **Google searches:** Google bans automated querying. At most 5 searches a day, one at a time in the browser, never scripted. Use OpenSEO for the rest when it has credits.
+
+- **Reading impressions (added 14 Dec 2026 after the owner's question):** never judge the last 3 days in Search Console; they are still filling (13 Dec showed 421 on 14 Dec). Compare complete weeks only, Sunday to Saturday against the week before, because weekends run 20 to 30% lower. Every Monday export page x date for the last 6 weeks (OpenSEO, dimensions page and date, rowLimit 1000, page through `startRow`) and run `node seo-audit/tools/impressions-watch.mjs --today <date> seo-audit/<date>/impressions/watch.md <exports>`. Act only on its alerts (site down 20% or more, or a page down 40% or more from at least 100). Impressions before 28 Sep 2026 were about 90% other businesses' Maps listings (Chili's, spas, salons) on our domain: never use them as a baseline. Root cause and the 10,000-a-day plan: `seo-audit/2026-12-14/impressions/ROOT-CAUSE-AND-SCALE-PLAN.md`.
+- **New-page brake (Claude proposal, 14 Dec 2026; owner to confirm):** every Monday, inspect the last 14 new URLs. If fewer than 10 are indexed 14 days after publishing, publish no New page for 7 days and spend New slots deepening existing pages. Pages Google discovers and skips are the first sign it reads our output as scaled content (21 of 25 festival pages, 11 Dec).
 
 ## 11a. LOSING PAGES AND WORKING PAGES (owner, 13 Dec 2026)
 
