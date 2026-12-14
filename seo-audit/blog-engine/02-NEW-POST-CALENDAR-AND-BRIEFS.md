@@ -6,40 +6,15 @@
 
 **How the topics were chosen.** `01-RIVAL-BLOG-PATTERNS.md` has the full analysis. Each topic does a job a TopEdge AI module does, or catches a store owner who will soon need one. Pricing and alternatives posts are left to the Fix line. Topics run in clusters, so that each week builds one hub. That is the Kaching and Kanal pattern.
 
-**Search volume is not measured yet.** OpenSEO had 1 credit left on 14 Dec, and the batch needed about 36. Demand for each topic is shown two ways instead:
+**Search volume is not measured yet.** OpenSEO had 1 credit left on 14 Dec, the batch needed about 36, and the owner will not top up. Demand for each topic is shown two ways instead:
 - the rivals who publish on it, as proof they invest there;
 - our own Search Console queries, where we have them.
 
-Before writing, run `get_keyword_metrics` for the row's query family (India 2356, en). Record the volume and difficulty in the day's `questions.md`.
+Before writing, prove demand with the free tools in `00-BLOG-ENGINE-RULES.md` section 3 (OpenSEO paid calls are off: the owner will not top up, 14 Dec 2026). Record the proof in the day's `questions.md`.
 
-## The rules for every row (these do not change per post)
+## The rules for every row
 
-1. **Gate first (DAILY-PROMPT section 4, new-page gate).** Do all three checks:
-   - Search Console query + page for the row's query: if one of our pages already gets impressions for it, the row becomes a Fix of that page.
-   - Live India results: page 1 must have small sites in positions 3 to 10.
-   - Product fit.
-
-   If any check fails, mark the row "Skipped: reason" and take the next row the same day. Rows marked **Gate** below name the exact check.
-2. **Exact query words** (section 7.1) go in the title, H1, slug, the start of the description and the first sentence. Check the planned title against People also ask on the day, and change it if the people's wording differs.
-3. **Length:** the range in the row. It comes from what the ranking rivals write. Never pad to reach it; never cut a real answer to stay under it.
-4. **Images:** real TopEdge AI dashboard screenshots from `public/docs/img/` (named in each row), cropped to 1200x675 WebP, with alt text that says what the screen shows. Rules:
-   - No stock photos and no AI-made people.
-   - The cover is made in the house share-card style (`scripts/og/`).
-   - App Store screenshots in list posts carry the reading date.
-5. **Head tags (built by the site; check in `dist/`):**
-   - `<title>` is the row's title plus " | TopEdge AI": 60 characters or fewer, as planned.
-   - Meta description: the row's draft, 110 to 160 characters. Re-check it against the final page.
-   - Canonical: `https://topedgeai.com/blog/<slug>`, self-referencing, no trailing slash.
-   - `og:title`, `og:description`, `og:image` (the cover), `twitter:card` summary_large_image.
-   - `robots`: index, follow.
-   - No meta keywords tag: Google ignores it.
-   - The blog "tag" is the post's `category` field. Use one of the existing categories named in the row; never invent a new one for a single post.
-6. **Schema:** BlogPosting with author and dateModified, BreadcrumbList and FAQPage. The FAQPage text must equal the visible FAQ. Add ItemList only on list posts. Never Product.
-7. **Questions:** the six in the row are the starting bank. Replace or add from People also ask and Search Console on the day, to 6 to 9 FAQs (blog SOP rule 4). The first H2 is the main question with a one-line answer.
-8. **Facts:** every number must be in `src/data/sources.ts` or our catalog, read on the day. Anything else is `[NEEDS REAL DATA]` and blocks publishing.
-9. **Links:** the row's links, plus at least 3 links in from related posts the same day.
-10. **Ten gates, review file, build, deploy, IndexNow, Request indexing:** as in DAILY-PROMPT. One New page a day, never more.
-11. **New-page brake:** every Monday, check the last 14 new URLs. If fewer than 10 are indexed after 14 days, stop New rows for 7 days.
+They live in `00-BLOG-ENGINE-RULES.md` (which post today, the four-test gate, free research, the build standard, after-publish checks, refilling). Read it first. This file holds only the dated list and the briefs.
 
 ## Calendar
 | Day | Date | Cluster | Slug | Title (before " \| TopEdge AI") | Main query | Status |

@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 15, 14 December 2026)
+# Daily prompt and rule book (version 16, 14 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -31,7 +31,7 @@ Think before you decide. Check the evidence first so you never have to take a de
 
 ## 0. WHICH DAY, AND WHAT KIND
 
-- Take today's date from the system. PLAN-AND-LOG section 9 is the plan. Today's row is the first row in 9.4 with no finished row in the section 5 log (Day 20 = 7 Dec 2026). Run two pages a day (owner, 14 Dec 2026): today's row, plus the next unfinished row of the other kind (if today is a Fix row, also the next New row; if a New row, also the next Fix row). Log each as its own row. The New page is the first open row of `seo-audit/blog-engine/02-NEW-POST-CALENDAR-AND-BRIEFS.md` (topics and briefs made 14 Dec from the rival blog study in `01-RIVAL-BLOG-PATTERNS.md`); mark it Done or "Skipped: reason" in its Status column. Do not brainstorm topics on the day. The Fix page stays in PLAN-AND-LOG 9.4. If an earlier row is half done, finish it first. On a Review day, run no page. While the new-page brake (section 11) is on, both pages are Fix pages. Rows tied to a date (Christmas, New Year, Monday scorecards) keep their date.
+- Take today's date from the system. PLAN-AND-LOG section 9 is the plan. Today's row is the first row in 9.4 with no finished row in the section 5 log (Day 20 = 7 Dec 2026). Run two pages a day (owner, 14 Dec 2026): today's row, plus the next unfinished row of the other kind (if today is a Fix row, also the next New row; if a New row, also the next Fix row). Log each as its own row. The New page is the first open row of `seo-audit/blog-engine/02-NEW-POST-CALENDAR-AND-BRIEFS.md`, picked, researched and built as `seo-audit/blog-engine/00-BLOG-ENGINE-RULES.md` says (topics and briefs made 14 Dec from the rival blog study in `01-RIVAL-BLOG-PATTERNS.md`); mark it Done or "Skipped: reason" in its Status column. Do not brainstorm topics on the day. The Fix page stays in PLAN-AND-LOG 9.4. If an earlier row is half done, finish it first. On a Review day, run no page. While the new-page brake (section 11) is on, both pages are Fix pages. Rows tied to a date (Christmas, New Year, Monday scorecards) keep their date.
 - **Fix day:** improve one live page at position 5 to 30, or on page 1 without clicks. Change only what Search Console and the on-page tool prove is needed.
 - **New day:** build one page, only if it passes the ten gates and the new-page gate in section 4. If it fails, tell me and take the next New row.
 - **Review day:** change no pages. Measure, then recommend keep, change or stop.
@@ -40,7 +40,7 @@ Think before you decide. Check the evidence first so you never have to take a de
 ## 1. READ FIRST, IN THIS ORDER
 
 1. `seo-audit/PLAN-AND-LOG.md`: all of section 9, the newest 3 rows of section 5, and section 6.
-2. `seo-audit/PAGE-ANALYSIS-PROMPT.md` on Fix days.
+2. `seo-audit/PAGE-ANALYSIS-PROMPT.md` on Fix days, and `seo-audit/blog-engine/00-BLOG-ENGINE-RULES.md` plus today's row of `02-NEW-POST-CALENDAR-AND-BRIEFS.md` on every day with a New page.
 3. `seo-audit/2026-12-07/01-google-and-saas-evidence.md` (why these rules exist) and `seo-audit/2026-11-20/01-google-ai-content-guidance.md`.
 4. The newest `seo-audit/<date>/` folder: yesterday's reviews and drafts.
 5. `git fetch`, `git status`, `git log -5`. Other sessions push to this branch. Uncommitted edits to DAILY-PROMPT.md, PLAN-AND-LOG.md, `seo-audit/2026-12-07/`, `seo-audit/medium/` and `.claude/skills/` are ours: commit them with today's work. Any other change you did not make: tell me and leave it alone.
@@ -108,7 +108,7 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 
 1. One query, one owner page (`primary_keyword` in `2026-11-10/01-page-by-page-audit.csv`). Improve the owner; never write a second page.
 2. Search Console first (OpenSEO connector, or the built-in browser). Exclude restaurant, spa, food and cinema queries (other businesses' listings on our domain).
-3. OpenSEO: always locationCode 2356, languageCode "en"; one get_keyword_metrics call for many keywords; check credits with whoami (23 left on 7 Dec, too few for a keyword call; use Search Console and live results until topped up): spend carefully, ask before batches over 2,000.
+3. **No paid keyword data (owner, 14 Dec 2026: OpenSEO will not be topped up).** Never call OpenSEO tools that use credits (`get_keyword_metrics`, `get_serp_results`, `research_keywords` and the like). Its free calls stay: Search Console performance, `inspect_urls`, `submit_indexnow_urls`, `whoami`. Demand comes from free sources, in this order: Search Console; People also ask, "People also search for" and autocomplete in a Google search by hand (the 5-a-day limit, section 11); Google Keyword Planner ranges in the owner's Google Ads account, read only, when signed in; Bing Webmaster keyword research when signed in; Google Trends for seasonal topics. Never guess a volume: write which free proof was used.
 4. Read the live India SERP before trusting volume; look at who holds 3 to 10.
 5. Traps, do not target: rto meaning, rto charges, cod meaning, rto calculator, bitespeed review, gokwik review, best whatsapp api provider in india, whatsapp flow template. Never chatbot, bulk sender, BSP or Meta Flows keywords; rival-versus-rival queries get accuracy fixes only.
 6. Landing pages own product keywords (exact keyword in URL, title, H1 and sub-line). Blog posts own "best X", "X alternative", "X pricing" and "how to" queries. Compare boards own "TopEdge AI vs X" (title formula "TopEdge AI vs X (2027): ..."; the year rule in section 7 applies).
@@ -125,7 +125,7 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 
    Drop restaurant, spa, salon, shipping, SEO-expert and RTO-meaning rows. Read every row, not the 10 on screen: the table cells' `textContent` includes hidden rows. For each new buyer query, check which page Google shows (OpenSEO, query + page) before planning anything. Save to `seo-audit/<date>/questions.md`.
 2. **Generative AI features report** (Performance > Generative AI features): note the page's AI impressions and clicks.
-3. People Also Ask in the live India SERP, plus one get_keyword_metrics call if credits allow. Keep only questions with impressions or volume; record each source.
+3. People Also Ask in the live India SERP (a Google search by hand), plus a Keyword Planner or Bing range when signed in (section 5.3). Keep only questions with impressions, a volume range or a People also ask listing; record each source.
 4. Structure: the direct answer with its number and reading date; a short "Read this first"; the main searched question as an early H2; a table where it helps; where the other option is better; how to choose. This is for readers. Skip any part the page does not need.
 5. **AI answer check:** search the day's main question on Google in the built-in browser and read the AI Overview or AI Mode answer. Record whether topedgeai.com is cited and which pages are. Never judge from one prompt.
 
@@ -162,7 +162,9 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 ## 9. TOOLS
 
 - Search Console and PostHog (project 657165): built-in browser, signed in, read only. Never click Validate fix, resubmit sitemaps or change settings. PostHog SQL editor works for read-only queries.
-- OpenSEO project 852f0ce0-39cf-43e3-9b80-84ff3449a4a8: Search Console data, keyword metrics, SERPs (`finalUrls: true` takes 2 to 3 minutes), `submit_indexnow_urls`.
+- OpenSEO project 852f0ce0-39cf-43e3-9b80-84ff3449a4a8, free calls only (section 5.3): Search Console data, `inspect_urls` (10 a call), `submit_indexnow_urls`. No keyword metrics or SERP calls.
+- Free keyword tools, all read only and only when the owner is signed in: Google Keyword Planner (Google Ads), Bing Webmaster Tools keyword research, Google Trends (no sign-in). Use Claude in Chrome.
+- Rival blog sitemaps: `python3 seo-audit/tools/rival-sitemaps.py <out.json>` (blog-engine refill, `00-BLOG-ENGINE-RULES.md` section 6).
 - On-page tool: `node seo-audit/tools/onpage-audit.mjs <our-url>?v=<date> "<keyword>" <out-dir> <comp1> <comp2> <comp3>` with `PW_CHROMIUM="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`. Use real competitor URLs from the SERP, never guessed ones.
 - Reports to PDF: `node seo-audit/tools/html-to-pdf.mjs <in.html> <out.pdf>`.
 - Ahrefs (app.ahrefs.com, project 10574646) is often signed out: say so and move on.
@@ -189,7 +191,7 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 - **Every Monday:** Search Console Insights (what is trending up, AI query groups and impression share if shown), pages with the best CTR and what they do well, AI report by page, rank tracker, backlinks, index state of the last 7 pages, owner actions still open.
 - **14-day rule:** no second rewrite of a page within 14 days, or nobody knows what worked.
 - **Success is measured in this order:** signups, signup clicks, buyer clicks, buyer impressions. Report buyer and off-target separately, and buyer impressions with and without "zoko alternative" and "getkanal alternatives".
-- **Google searches:** Google bans automated querying. At most 5 searches a day, one at a time in the browser, never scripted. Use OpenSEO for the rest when it has credits.
+- **Google searches:** Google bans automated querying. At most 5 searches a day, one at a time in the browser, never scripted. Plan them: one per New post, the rest for Fix pages.
 
 - **Reading impressions (added 14 Dec 2026 after the owner's question):** never judge the last 3 days in Search Console; they are still filling (13 Dec showed 421 on 14 Dec). Compare complete weeks only, Sunday to Saturday against the week before, because weekends run 20 to 30% lower. Every Monday export page x date for the last 6 weeks (OpenSEO, dimensions page and date, rowLimit 1000, page through `startRow`) and run `node seo-audit/tools/impressions-watch.mjs --today <date> seo-audit/<date>/impressions/watch.md <exports>`. Act only on its alerts (site down 20% or more, or a page down 40% or more from at least 100). Impressions before 28 Sep 2026 were about 90% other businesses' Maps listings (Chili's, spas, salons) on our domain: never use them as a baseline. Root cause and the 10,000-a-day plan: `seo-audit/2026-12-14/impressions/ROOT-CAUSE-AND-SCALE-PLAN.md`.
 - **New-page brake (owner, 14 Dec 2026):** every Monday, inspect the last 14 new URLs. If fewer than 10 are indexed 14 days after publishing, publish no New page for 7 days and spend New slots deepening existing pages. Pages Google discovers and skips are the first sign it reads our output as scaled content (21 of 25 festival pages, 11 Dec).
@@ -212,7 +214,7 @@ Every day, before the day's row, find the pages that are losing and protect the 
 
 1. **Read** (section 1) and give today's agenda (section 1, last paragraph).
 2. **Google status:** open status.search.google.com. Core or spam update running? Section 11 applies.
-3. **Search Console:** the losing-pages check (section 11a) first; yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions). Check OpenSEO credits.
+3. **Search Console:** the losing-pages check (section 11a) first; yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions).
 4. **Sort the questions:** not a buyer = ignore; we have a page = add it there when that page is due; no page = only if it passes the new-page gate. Save to `seo-audit/<date>/questions.md`.
 Two pages a day (section 0): run steps 5 to 9 for the Fix page, then again for the New page. Steps 10 to 13 run once for both.
 5. **Drift baseline** for every live page you will change.

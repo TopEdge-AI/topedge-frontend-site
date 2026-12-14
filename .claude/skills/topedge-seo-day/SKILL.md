@@ -24,12 +24,12 @@ The plan and log live in `seo-audit/PLAN-AND-LOG.md`. The prompt the owner paste
 - Direct answer box: solid light yellow, thin border, no gradient, no left bar.
 - Prose fills the article column up to the contents rail; no capped measure leaving an empty band (overrides the SOP's 65 to 75ch rule).
 - No monospace or `<code>` styling in articles; paths and file names use the body font.
-- Question-first structure (owner, 24 Nov 2026): research real questions (GSC queries, People Also Ask, `get_keyword_metrics`); the first H2 above the list or body is the main searched question with a one-line direct answer; list entries are numbered "1. Name: best for Y" with a spec box; a "Which X is best for your Y?" section answers long-tail queries in one line each; FAQ heading is "Frequently asked questions about <topic>" (`faqHeading`), numbered questions, answers start with Yes/No or the answer. Full rule: DAILY-PROMPT 5.16.
+- Question-first structure (owner, 24 Nov 2026): research real questions (GSC queries, People Also Ask, free keyword tools in DAILY-PROMPT 5.3); the first H2 above the list or body is the main searched question with a one-line direct answer; list entries are numbered "1. Name: best for Y" with a spec box; a "Which X is best for your Y?" section answers long-tail queries in one line each; FAQ heading is "Frequently asked questions about <topic>" (`faqHeading`), numbered questions, answers start with Yes/No or the answer. Full rule: DAILY-PROMPT 5.16.
 
-## 1. Data (free first, then credits)
+## 1. Data (free tools only; OpenSEO paid calls are off since 14 Dec 2026, DAILY-PROMPT 5.3)
 - Google Search Status Dashboard (Ranking history): note any core or spam update in progress before reading Search Console numbers; never judge a page inside a rollout window.
 - Search Console through OpenSEO (project `852f0ce0-39cf-43e3-9b80-84ff3449a4a8`): `inspect_urls` for yesterday's pages; striking-distance list (query + page, country `ind`, last 28 days, minPosition 8, minImpressions 3, query notContains `spa`). Ignore local junk (restaurants, salons, massage).
-- `whoami` for credits. One `get_keyword_metrics` call per day for the day's families (locationCode 2356, languageCode "en"). `get_serp_results` mobile, India, `finalUrls: true`, collect again after 2 to 3 minutes. Large outputs: parse the saved file with python, do not read it whole.
+- Demand and live results: the free sources in DAILY-PROMPT 5.3 (Google search by hand, Keyword Planner, Bing, Trends). Large OpenSEO outputs: parse the saved file with python, do not read it whole.
 - Ahrefs site audit in the built-in browser: `https://app.ahrefs.com/site-audit/10574646/overview`. If it shows the public site with "Sign in", tell the owner and move on.
 
 ## 2. Track A: blog pages, full audit for each (how many a day: DAILY-PROMPT section 0)
@@ -41,7 +41,7 @@ Folder: `seo-audit/<YYYY-MM-DD>/page-audits/<short-name>/`.
    - The brief is built from `gap.md`. After deploy, re-run the tool into `after/` with the same keyword and rivals.
 1. Save `gsc-export-india-28-days.csv` and `gsc-export-all-countries-3-months.csv`.
 2. `node seo-audit/tools/onpage-audit.mjs <url> "<keyword>" <folder>/before <comp1> <comp2> <comp3>` with the top 3 India results above us. This is the exploremayank.in free on-page SEO audit tool run locally (https://exploremayank.in/tools/free-on-page-seo-audit-tool/); background it. Read its keyword-placement map, competitor table, headings, links and images sections into `gap.md`.
-3. List the real questions for the topic (GSC queries, People Also Ask from the SERP read, question forms in the day's `get_keyword_metrics` call) with their source; they decide the opening question H2, the "which is best for" H3s and the FAQ (DAILY-PROMPT 5.16).
+3. List the real questions for the topic (GSC queries, People Also Ask from the SERP read, question forms from Keyword Planner or autocomplete) with their source; they decide the opening question H2, the "which is best for" H3s and the FAQ (DAILY-PROMPT 5.16).
 4. Run `seo-audit/PAGE-ANALYSIS-PROMPT.md`; write `analysis-report.html`, render with `node seo-audit/tools/html-to-pdf.mjs`.
 5. Re-read every competitor price or feature the page states, on the live page, every billing toggle; date the reading; register new hosts in `src/data/sources.ts`.
 6. Implement. On-page standard is DAILY-PROMPT section 7. People-first gate: `node seo-audit/tools/people-first-audit.mjs dist <folder>/people-first --only <route>` before and after; no new flags.
