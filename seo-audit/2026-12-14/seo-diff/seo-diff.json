@@ -1,0 +1,21 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-14",
+ "results": [
+  {
+   "route": "/blog/whatsapp-business-api-pricing-india",
+   "hard": [
+    "description: \"WhatsApp Business API pricing in India, read 30 Nov 2026: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message. Providers compared.\" → \"WhatsApp Business API pricing in India: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message, unchanged on 1 Jan 2027. 5 resellers compared.\""
+   ],
+   "soft": [
+    "h2 removed (1): WhatsApp Business API pricing by provider, per 1,000 messages (read 30 November 2026)",
+    "h2 added (1): WhatsApp Business API pricing by provider, per 1,000 messages (checked 14 December 2026)",
+    "words: 3872 → 4127 (+255)"
+   ],
+   "words": [
+    3872,
+    4127
+   ]
+  }
+ ]
+}

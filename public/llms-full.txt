@@ -1214,11 +1214,11 @@ How do you choose a WhatsApp app from the Shopify App Store? Check Meta markup, 
 
 ### WhatsApp Business API Pricing in India (2027)
 
-https://topedgeai.com/blog/whatsapp-business-api-pricing-india · published 2026-09-20 · updated 2026-11-30 · by Moksh Patel
+https://topedgeai.com/blog/whatsapp-business-api-pricing-india · published 2026-09-20 · updated 2026-12-14 · by Moksh Patel
 
-WhatsApp Business API pricing in India, read on 30 November 2026: Meta charges ₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, before 18% GST. That is ₹863 and ₹115 per 1,000. Each business number gets 1,000 service replies a month free. Any platform markup sits on top. Run your own volume in the Meta India rate card and cost calculator .
+WhatsApp Business API pricing in India, checked 12 December 2026: Meta charges ₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, before 18% GST. That is ₹863 and ₹115 per 1,000. The rupee card stays the same on 1 January 2027. Each business number gets 1,000 service replies a month free. Any platform markup sits on top. Run your own volume in the Meta India rate card and cost calculator .
 
-- **How much does a WhatsApp message cost in India?** ₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, on Meta’s India rate card read on 30 November 2026. Add 18% GST to both. Since 1 October 2026 each business phone number gets its first 1,000 service replies a month free.
+- **How much does a WhatsApp message cost in India?** ₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, on Meta’s India rate card, checked 12 December 2026. Add 18% GST to both. Since 1 October 2026 each business phone number gets its first 1,000 service replies a month free.
 - **How much do 1,000 WhatsApp messages cost in India?** ₹863 for 1,000 marketing messages and ₹115 for 1,000 utility messages at Meta’s own rates, before 18% GST. Through a platform that adds a markup, the same 1,000 marketing messages cost ₹949 to about ₹1,773, depending on the provider and plan.
 - **Is the WhatsApp Business API free in India?** No. Meta charges no access or setup fee, but every delivered template message is billed by category. Only three things are free: messages customers send you, the first 1,000 service replies a month per number, and messages inside a free entry point window opened by a click-to-WhatsApp ad.
 - **Does the WhatsApp Business app have an API?** No. The free WhatsApp Business app on your phone has no API. The API is Meta’s WhatsApp Business Platform (Cloud API), which you reach through your own Meta account or a provider, and which bills per delivered message.
