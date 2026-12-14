@@ -26,3 +26,11 @@ whatsapp api pricing 17 @ 37.4; whatsapp business api pricing india 12 @ 32.4; w
 
 ## AI answer check
 Google AI Overview for "whatsapp business api pricing india" (14 Dec): cites Voxvalley, GreenAds, MSG91, digitaltoolbox, WhatsApp for Business. topedgeai.com not cited. One prompt only; not a judgement.
+
+## Second page today? New-page gate re-run (owner asked, 14 Dec, after DAILY-PROMPT v15)
+Source: Search Console via OpenSEO, India, 11 Sep to 11 Dec 2026: queries at position 15 or worse with 8+ impressions (101 rows), and query + page for every multi-word query with 3+ impressions (first 1,000 rows, saved as `gsc-query-page-3m-long.json`). Local junk (restaurants, salons, Maps listings) dropped.
+- Every buyer query of 5+ words already has an owner page at positions 1 to 25 (zoko, cart recovery, COD to prepaid, chatbot, Interakt/AiSensy alternatives, RTO benchmark, templates). Gate (d) fails for all of them.
+- Only unowned candidate: "whatsapp flows shopify" (11 @ 21.5). Fails gate (a): TopEdge AI does not offer Meta's WhatsApp Flows (our own Skip-if line says so), so the searcher cannot buy it from us.
+- Shipping, courier and RTO-meaning queries: not buyers of our product (gate a).
+- Next New rows in 9.4: Day 37 (customer story, needs numbers a brand approves: not available) and Day 44 (open).
+Decision: no New page today. Publishing one that passes no gate is the scaled-content pattern. Fix edits stay paused except factual ones while the core update runs.
