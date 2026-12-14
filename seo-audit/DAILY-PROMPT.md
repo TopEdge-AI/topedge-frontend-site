@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 14, 14 December 2026)
+# Daily prompt and rule book (version 15, 14 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -31,11 +31,11 @@ Think before you decide. Check the evidence first so you never have to take a de
 
 ## 0. WHICH DAY, AND WHAT KIND
 
-- Take today's date from the system. PLAN-AND-LOG section 9 is the plan. Today's row is the first row in 9.4 with no finished row in the section 5 log (Day 20 = 7 Dec 2026). Run one row only. If an earlier row is half done, finish it first. Rows tied to a date (Christmas, New Year, Monday scorecards) keep their date.
+- Take today's date from the system. PLAN-AND-LOG section 9 is the plan. Today's row is the first row in 9.4 with no finished row in the section 5 log (Day 20 = 7 Dec 2026). Run two pages a day (owner, 14 Dec 2026): today's row, plus the next unfinished row of the other kind (if today is a Fix row, also the next New row; if a New row, also the next Fix row). Log each as its own row. If an earlier row is half done, finish it first. On a Review day, run no page. While the new-page brake (section 11) is on, both pages are Fix pages. Rows tied to a date (Christmas, New Year, Monday scorecards) keep their date.
 - **Fix day:** improve one live page at position 5 to 30, or on page 1 without clicks. Change only what Search Console and the on-page tool prove is needed.
 - **New day:** build one page, only if it passes the ten gates and the new-page gate in section 4. If it fails, tell me and take the next New row.
 - **Review day:** change no pages. Measure, then recommend keep, change or stop.
-- Cap: one new or rewritten blog post and one landing page a day, plus any small extra the row names. If I ask for more in chat, do it and log it.
+- Cap: two pages a day, one New and one Fix, plus any small extra the row names. Each page passes the ten gates on its own, with its own `review/<page>.md`; one Fail stops that page only. Both pages ship in the one daily deploy. Never more than one New page a day: more new URLs a day is the scaled-content pattern Google penalises. If I ask for more in chat, do it and log it.
 
 ## 1. READ FIRST, IN THIS ORDER
 
@@ -192,7 +192,10 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 - **Google searches:** Google bans automated querying. At most 5 searches a day, one at a time in the browser, never scripted. Use OpenSEO for the rest when it has credits.
 
 - **Reading impressions (added 14 Dec 2026 after the owner's question):** never judge the last 3 days in Search Console; they are still filling (13 Dec showed 421 on 14 Dec). Compare complete weeks only, Sunday to Saturday against the week before, because weekends run 20 to 30% lower. Every Monday export page x date for the last 6 weeks (OpenSEO, dimensions page and date, rowLimit 1000, page through `startRow`) and run `node seo-audit/tools/impressions-watch.mjs --today <date> seo-audit/<date>/impressions/watch.md <exports>`. Act only on its alerts (site down 20% or more, or a page down 40% or more from at least 100). Impressions before 28 Sep 2026 were about 90% other businesses' Maps listings (Chili's, spas, salons) on our domain: never use them as a baseline. Root cause and the 10,000-a-day plan: `seo-audit/2026-12-14/impressions/ROOT-CAUSE-AND-SCALE-PLAN.md`.
-- **New-page brake (Claude proposal, 14 Dec 2026; owner to confirm):** every Monday, inspect the last 14 new URLs. If fewer than 10 are indexed 14 days after publishing, publish no New page for 7 days and spend New slots deepening existing pages. Pages Google discovers and skips are the first sign it reads our output as scaled content (21 of 25 festival pages, 11 Dec).
+- **New-page brake (owner, 14 Dec 2026):** every Monday, inspect the last 14 new URLs. If fewer than 10 are indexed 14 days after publishing, publish no New page for 7 days and spend New slots deepening existing pages. Pages Google discovers and skips are the first sign it reads our output as scaled content (21 of 25 festival pages, 11 Dec).
+
+- **Reading "not indexed" (owner question, 14 Dec 2026):** the Search Console Pages report counts every URL Google has seen, not only sitemap URLs: slash variants (`/compare/wati/`, served 200 with a canonical to the slash-less URL; never add slash 301s), `?ref=` and UTM variants, `www` and `http` (301), old 301s, `/login` and `/signup` (noindex on purpose), api.topedgeai.com (403). Those rise as Google finds more links and are expected. The number that matters is sitemap URLs not indexed: on Mondays inspect every sitemap URL with OpenSEO `inspect_urls` (10 a call) and compare with the last count in the log. 14 Dec: 31 of 179 (21 festival, 10 docs), down from 32 on 11 Dec and 38 on 19 Nov. Noindex does not lower the report's count; it only moves a URL to another "not indexed" reason.
+- **Docs stay at topedgeai.com/docs (decided 14 Dec 2026):** not a `docs.` subdomain, not dash.topedgeai.com (which already 301s `/docs` to the main site). A subfolder shares the domain's authority, and 28 of 38 docs pages are indexed. Never move, merge or noindex docs pages to chase the count; strengthen them with contextual links from blog posts when a post really uses the step.
 
 ## 11a. LOSING PAGES AND WORKING PAGES (owner, 13 Dec 2026)
 
@@ -211,6 +214,7 @@ Every day, before the day's row, find the pages that are losing and protect the 
 2. **Google status:** open status.search.google.com. Core or spam update running? Section 11 applies.
 3. **Search Console:** the losing-pages check (section 11a) first; yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions). Check OpenSEO credits.
 4. **Sort the questions:** not a buyer = ignore; we have a page = add it there when that page is due; no page = only if it passes the new-page gate. Save to `seo-audit/<date>/questions.md`.
+Two pages a day (section 0): run steps 5 to 9 for the Fix page, then again for the New page. Steps 10 to 13 run once for both.
 5. **Drift baseline** for every live page you will change.
 6. **Deep competitor audit, before any writing (owner, 10 Dec 2026), on every Fix and New day.** Save it as `seo-audit/<date>/page-audits/<page>/before/`.
    - Read the top 5 India results and the AI Overview. For each: URL and slug, title, H1, H2 list, date, word count, what it answers, its proof, what it gets wrong, which pages it links to and which pages link to it where a tool can show it.
@@ -234,5 +238,5 @@ Simple English, one screen at most, in this order:
 3. Not done, failed or not checked, and why. Where the plan or I was wrong.
 4. My 3 jobs today, most valuable first, with exact links and text ready to paste. Never the whole backlog.
 5. Decisions needed from me.
-6. Tomorrow's day and page.
+6. Tomorrow's two pages (New and Fix), or the brake if it is on.
 7. Today's Medium article, in full and ready to paste (this part is not counted in the one-screen limit).

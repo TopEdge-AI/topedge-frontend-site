@@ -32,7 +32,7 @@ The plan and log live in `seo-audit/PLAN-AND-LOG.md`. The prompt the owner paste
 - `whoami` for credits. One `get_keyword_metrics` call per day for the day's families (locationCode 2356, languageCode "en"). `get_serp_results` mobile, India, `finalUrls: true`, collect again after 2 to 3 minutes. Large outputs: parse the saved file with python, do not read it whole.
 - Ahrefs site audit in the built-in browser: `https://app.ahrefs.com/site-audit/10574646/overview`. If it shows the public site with "Sign in", tell the owner and move on.
 
-## 2. Track A: one blog page, full audit
+## 2. Track A: blog pages, full audit for each (how many a day: DAILY-PROMPT section 0)
 Folder: `seo-audit/<YYYY-MM-DD>/page-audits/<short-name>/`.
 0. **Before a word is written (DAILY-PROMPT 12.6 and 7.1):** the deep competitor audit and the exact query phrasing come first, on New days as well as Fix days.
    - Query phrasing: copy it from People also ask or Search Console. It is the title's opening, the H1, the start of the description and first sentence, and on a new page the slug (`how-to-stop-fake-cod-orders-shopify`, not `fake-cod-orders-shopify-india`). Indexed pages keep their slug.
