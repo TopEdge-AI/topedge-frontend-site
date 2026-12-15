@@ -19,7 +19,7 @@ They live in `00-BLOG-ENGINE-RULES.md` (which post today, the four-test gate, fr
 ## Calendar
 | Day | Date | Cluster | Slug | Title (before " \| TopEdge AI") | Main query | Status |
 |---|---|---|---|---|---|---|
-| 28 | Tue 15 Dec | B. Set up and switching | /blog/whatsapp-business-app-vs-api-shopify | WhatsApp Business App vs API for Shopify | whatsapp business app vs api | Done 15 Dec, see log 28 |
+| 28 | Tue 15 Dec | B. Set up and switching | /blog/whatsapp-business-app-vs-api-shopify | WhatsApp Business App vs API for Shopify | whatsapp business app vs api | Done 15 Dec, 7171ffd |
 | 29 | Wed 16 Dec | D. Our unique modules | /blog/shopify-warranty-registration | Shopify Warranty Registration on WhatsApp | shopify warranty registration | |
 | 30 | Thu 17 Dec | A. Sending health | /blog/whatsapp-quality-rating-shopify | WhatsApp Quality Rating: Keep It Green (2027) | whatsapp quality rating | |
 | 31 | Fri 18 Dec | C. Repeat revenue | /blog/ecommerce-sale-calendar-india-2027 | Ecommerce Sale Calendar India 2027 | ecommerce sale calendar 2027 india | |
