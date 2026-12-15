@@ -20,6 +20,8 @@ let snapshotHtml = '';
 let snapshotPath = '';
 /** Just the page body inside Layout's role="main" wrapper (no navbar). */
 let mainSnapshotHtml = '';
+/** Canonical, robots, hreflang, Open Graph and JSON-LD as they were served. */
+let headSnapshot: Element[] = [];
 
 const normalise = (p: string): string => (p.length > 1 ? p.replace(/\/+$/, '') : p);
 
@@ -32,6 +34,7 @@ export function capturePrerenderSnapshot(root: HTMLElement | null): void {
   if (!/<h1[\s>]/i.test(html)) return;
   snapshotHtml = html;
   snapshotPath = normalise(window.location.pathname);
+  headSnapshot = [...document.head.querySelectorAll('[data-rh]')].map((el) => el.cloneNode(true) as Element);
   const main = root.querySelector('[role="main"]');
   if (main) {
     const copy = main.cloneNode(true) as HTMLElement;
@@ -68,6 +71,24 @@ export function getPrerenderMainSnapshot(): string {
 export function getPrerenderSnapshot(): string {
   if (!snapshotHtml) return '';
   return normalise(window.location.pathname) === snapshotPath ? snapshotHtml : '';
+}
+
+/**
+ * Keep the served SEO tags when the error boundary unmounts the page.
+ *
+ * Unmounting makes react-helmet-async remove every [data-rh] tag in the next
+ * animation frame, so the restored body used to sit under a head with no
+ * canonical, robots or JSON-LD. This runs in the same commit, before that frame:
+ * dropping the attribute takes the tags out of Helmet's hands, so they never
+ * leave. The app is static HTML from here on (plain links, full page loads), so
+ * nothing needs to manage them again. Guarded by scripts/check-head-survives.mjs.
+ */
+export function keepPrerenderHead(): void {
+  if (!headSnapshot.length) return;
+  if (!document.head.querySelector('link[rel="canonical"]')) {
+    document.head.append(...headSnapshot.map((el) => el.cloneNode(true)));
+  }
+  document.head.querySelectorAll('[data-rh]').forEach((el) => el.removeAttribute('data-rh'));
 }
 
 /** True for the errors browsers and Vite raise when a code-split chunk is missing. */

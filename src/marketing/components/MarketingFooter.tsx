@@ -27,7 +27,32 @@ const WHATSAPP_PLATFORM_URL = 'https://whatsappbusiness.com/products/business-pl
 
 type FootLink = { label: string; href: string; badge?: string };
 
-const columns: { title: string; links: FootLink[] }[] = [
+type FootGroup = { title: string; links: FootLink[] };
+
+/**
+ * Buyer-intent guides, linked from every page.
+ *
+ * Before 15 Dec 2026 the homepage linked to one buyer post, so the pages that
+ * answer "best WhatsApp app" and "<rival> pricing" got their links only from
+ * other posts. Keep this list short and to pages a buyer searches for; it is
+ * not a blogroll.
+ */
+const BUYER_GUIDES: FootGroup = {
+  title: 'Buyer guides',
+  links: [
+    { label: 'Best WhatsApp apps for Shopify', href: '/blog/best-whatsapp-apps-for-shopify' },
+    { label: 'WhatsApp API pricing in India', href: '/blog/whatsapp-business-api-pricing-india' },
+    { label: 'WATI pricing', href: '/blog/wati-pricing-india' },
+    { label: 'AiSensy pricing', href: '/blog/aisensy-pricing-india' },
+    { label: 'Interakt pricing', href: '/blog/interakt-pricing-india' },
+    { label: 'GoKwik pricing', href: '/blog/gokwik-pricing-india' },
+    { label: 'Bitespeed pricing', href: '/blog/bitespeed-pricing-india' },
+    { label: 'Gallabox pricing', href: '/blog/gallabox-pricing-india' },
+  ],
+};
+
+/** `also` is a second short group stacked under the first, in the same column. */
+const columns: (FootGroup & { also?: FootGroup })[] = [
   {
     title: 'Company',
     links: [
@@ -94,6 +119,7 @@ const columns: { title: string; links: FootLink[] }[] = [
       })),
       { label: 'All free tools', href: TOOLS_PATH },
     ],
+    also: BUYER_GUIDES,
   },
   {
     title: 'Compare',
@@ -253,33 +279,37 @@ export default function MarketingFooter() {
           <nav className="mkt-foot__sitemap" aria-label="Sitemap">
             {columns.map((col) => (
               <div key={col.title} className="mkt-foot__col">
-                <p className="mkt-foot__capsule">{col.title}</p>
-                <ul className="mkt-foot__list">
-                  {col.links.map((l) => (
-                    <li key={l.href + l.label}>
-                      {l.href.startsWith('http') ? (
-                        <a
-                          href={l.href}
-                          className="mkt-foot__link"
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          {l.label}
-                        </a>
-                      ) : isStaticLandingPath(l.href) ? (
-                        // Static landing page: no React route, so load it from the server.
-                        <a href={l.href} className="mkt-foot__link">
-                          {l.label}
-                        </a>
-                      ) : (
-                        <Link to={l.href} className="mkt-foot__link">
-                          {l.label}
-                          {l.badge ? <span className="mkt-foot__badge">{l.badge}</span> : null}
-                        </Link>
-                      )}
-                    </li>
-                  ))}
-                </ul>
+                {(col.also ? [col, col.also] : [col]).map((group) => (
+                  <div key={group.title} className="mkt-foot__group">
+                    <p className="mkt-foot__capsule">{group.title}</p>
+                    <ul className="mkt-foot__list">
+                      {group.links.map((l) => (
+                        <li key={l.href + l.label}>
+                          {l.href.startsWith('http') ? (
+                            <a
+                              href={l.href}
+                              className="mkt-foot__link"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {l.label}
+                            </a>
+                          ) : isStaticLandingPath(l.href) ? (
+                            // Static landing page: no React route, so load it from the server.
+                            <a href={l.href} className="mkt-foot__link">
+                              {l.label}
+                            </a>
+                          ) : (
+                            <Link to={l.href} className="mkt-foot__link">
+                              {l.label}
+                              {l.badge ? <span className="mkt-foot__badge">{l.badge}</span> : null}
+                            </Link>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
               </div>
             ))}
           </nav>

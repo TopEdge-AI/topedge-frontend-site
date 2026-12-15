@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 16, 14 December 2026)
+# Daily prompt and rule book (version 17, 15 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -210,6 +210,36 @@ Every day, before the day's row, find the pages that are losing and protect the 
 - **Do not over-change working pages.** A working page is one with clicks and a steady or better position over 28 days. Touch it only for a factual or technical fix, or a single change the data proves (for example a title for CTR). Never rewrite it, restructure it, cut sections or change its URL. On a Fix day, change only what the evidence names: the smallest edit that answers it, and log every change so it can be undone.
 - **Judge each fix** 14 days later against the same compare view, and log keep or undo.
 
+## 11b. INDEXING SAFETY AND BUYER-FIRST WORK (owner, 15 Dec 2026). STRICT, NO EXCEPTIONS
+
+Why this exists: on 15 Dec our own JavaScript was found deleting the canonical, robots tag and all schema while pages loaded. The HTML file was perfect, so every check that read only the HTML passed, while Google's inspection showed no canonical on the homepage, AiSensy pricing, and the WATI and Zoko pages. Evidence: `seo-audit/2026-12-15/indexing/ROOT-CAUSE.md`.
+
+**A. Never ship a page whose SEO tags JavaScript can remove**
+1. No `<Helmet>` outside a page component. Never in `App.tsx`, a layout, navbar, footer or any shared wrapper. Site-wide constant tags go in `index.html`.
+2. `scripts/check-head-survives.mjs` runs inside every build. Never remove it, skip it, shorten its delay or drop a route to make a build pass. A new page type gets a route added to it.
+3. Check the page after JavaScript, not only the HTML file. After every deploy run `BASE_URL=https://topedgeai.com node scripts/check-head-survives.mjs`. A failure means: fix or roll back the same day, before any other work.
+4. Never add noindex, change a canonical, robots.txt, a slug or a redirect without naming it in the agenda and in the log, with the reason.
+
+**B. Index check, every Monday and 7 days after each new page**
+1. Inspect every sitemap URL (`inspect_urls`, 10 a call). Record: indexed or not, last crawl date, and the **user canonical Google saw**. An empty user canonical on a page that has one is an alarm, even when the page is indexed.
+2. A buyer page that is not indexed, or has no user canonical, becomes that day's first job.
+3. Read Manual actions and Security issues the same day. Read only.
+
+**C. Getting a page indexed: what works, in this order**
+1. A normal link from pages Google crawls often: homepage or footer, the matching hub, and at least 3 related posts in the body text. No new page ships without them.
+2. The page is in the sitemap, and its lastmod moves only for a real change.
+3. The owner clicks Request indexing in Search Console: buyer pages first, about 10 a day, once per page per change. Repeating it does not help.
+4. IndexNow after each deploy (Bing and others; Google does not use it).
+5. Still not indexed after 14 days: make the page clearly more useful or merge it. Never publish more of the same kind.
+6. Never: paid indexing services, link farms, the Google Indexing API for normal pages (Google allows it only for job and livestream pages), or fake date changes.
+
+**D. Buyer intent first**
+1. The New and Fix slots go only to pages a buyer searches: best app, rival pricing, rival alternative, rival vs, WhatsApp API cost, cart recovery app, COD confirmation app.
+2. No new off-target post (shipping, SEO experts, ecommerce profit, trending products, RTO meaning). Keep the ones we have; do not expand them.
+3. One query, one page. Before touching a buyer page, check query + page in Search Console. If two of our pages show for the same query, point links at the owner page. Do not write a third.
+4. Positions 8 to 20 come first: closest to page one, so the cheapest wins.
+5. Every Monday report buyer impressions, clicks and position apart from off-target ones. A rise made only of off-target pages is not growth.
+
 ## 12. DAILY WORKFLOW (tick each step; never skip one silently)
 
 1. **Read** (section 1) and give today's agenda (section 1, last paragraph).
@@ -229,7 +259,7 @@ Two pages a day (section 0): run steps 5 to 9 for the Fix page, then again for t
 9. **Ten gates** (section 4): Pass or Fail with proof in `seo-audit/<date>/review/<page>.md`, with title, description, H1, alt, FAQ questions, each competitor fact with source and date, and each untraced number with its sum. One Fail stops the publish.
 10. **Medium article:** write today's row from `seo-audit/medium/QUEUE.md` (section 8). Then **off-page:** if 9.5 has an action today, draft it ready to copy. Never send it.
 11. **Build and check** (section 10), desktop and phone. Commit only our files. Push once.
-12. **Prove it live:** every changed URL, schema, IndexNow, drift compare, and the on-page tool again into `after/` with the same keyword and rivals. Our score should beat the rivals' and every keyword-placement fail should be fixed or explained (an exact phrase that is not English stays out). Fix any failure before reporting.
+12. **Prove it live:** `BASE_URL=https://topedgeai.com node scripts/check-head-survives.mjs` first (section 11b), then every changed URL, schema, IndexNow, drift compare, and the on-page tool again into `after/` with the same keyword and rivals. Our score should beat the rivals' and every keyword-placement fail should be fixed or explained (an exact phrase that is not English stays out). Fix any failure before reporting.
 13. **Log it:** PLAN-AND-LOG section 5 row, section 6 owner items, and correct the plan if today's data proves it wrong. Update memory only with new facts.
 
 ## 13. END-OF-DAY REPORT

@@ -1786,6 +1786,10 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
   }
 }
 
+.mkt-foot__group + .mkt-foot__group {
+  margin-top: 1.35rem;
+}
+
 .mkt-foot__capsule {
   display: block;
   margin: 0 0 0.75rem;

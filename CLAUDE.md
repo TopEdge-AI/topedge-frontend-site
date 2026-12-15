@@ -32,3 +32,12 @@ The SOP and project skills govern look and copy; claude-seo governs ranking and 
 
 Finish with a prioritized list: issue → severity → fix → where it was measured. Never
 report a Core Web Vitals, E-E-A-T or schema result that was not actually run.
+
+## Never let JavaScript strip SEO tags (owner, 15 Dec 2026)
+
+- No `<Helmet>` outside a page component: not in `App.tsx`, a layout, navbar or footer. It deletes
+  the prerendered canonical, robots and JSON-LD until the page chunk loads. Site-wide constant tags
+  go in `index.html`.
+- `scripts/check-head-survives.mjs` guards this in every build. Never remove or weaken it. After a
+  deploy run it against the live site: `BASE_URL=https://topedgeai.com node scripts/check-head-survives.mjs`.
+- Full indexing and buyer-first rules: `seo-audit/DAILY-PROMPT.md` section 11b.

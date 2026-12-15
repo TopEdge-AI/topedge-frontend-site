@@ -20,20 +20,20 @@ They live in `00-BLOG-ENGINE-RULES.md` (which post today, the four-test gate, fr
 | Day | Date | Cluster | Slug | Title (before " \| TopEdge AI") | Main query | Status |
 |---|---|---|---|---|---|---|
 | 28 | Tue 15 Dec | B. Set up and switching | /blog/whatsapp-business-app-vs-api-shopify | WhatsApp Business App vs API for Shopify | whatsapp business app vs api | Done 15 Dec, 7171ffd |
-| 29 | Wed 16 Dec | D. Our unique modules | /blog/shopify-warranty-registration | Shopify Warranty Registration on WhatsApp | shopify warranty registration | |
-| 30 | Thu 17 Dec | A. Sending health | /blog/whatsapp-quality-rating-shopify | WhatsApp Quality Rating: Keep It Green (2027) | whatsapp quality rating | |
+| 29 | Wed 16 Dec | E. App lists | /blog/best-shopify-cod-apps-india | Best Shopify COD Apps for India (2027) | best cod app for shopify india | |
+| 30 | Thu 17 Dec | E. App lists | /blog/best-shopify-order-tracking-apps-india | Best Shopify Order Tracking Apps India (2027) | best shopify order tracking app | |
 | 31 | Fri 18 Dec | C. Repeat revenue | /blog/ecommerce-sale-calendar-india-2027 | Ecommerce Sale Calendar India 2027 | ecommerce sale calendar 2027 india | |
 | 32 | Sat 19 Dec | C. Repeat revenue | /blog/increase-repeat-purchase-shopify-whatsapp | How to Get Repeat Customers on Shopify | how to increase repeat customers shopify | |
-| 33 | Sun 20 Dec | E. App lists | /blog/best-shopify-cod-apps-india | Best Shopify COD Apps for India (2027) | best cod app for shopify india | |
+| 33 | Sun 20 Dec | D. Our unique modules | /blog/shopify-warranty-registration | Shopify Warranty Registration on WhatsApp | shopify warranty registration | |
 | 34 | Mon 21 Dec | B. Set up and switching | /blog/how-to-get-whatsapp-business-api-shopify | How to Get WhatsApp Business API (2027) | how to get whatsapp business api | |
-| 35 | Tue 22 Dec | A. Sending health | /blog/whatsapp-messaging-limits-tiers | WhatsApp Messaging Limits and Tiers (2027) | whatsapp messaging limit | |
-| 36 | Wed 23 Dec | D. Our unique modules | /blog/shopify-profit-and-loss-india | Shopify Profit and Loss for India Stores | shopify profit calculation | |
+| 35 | Tue 22 Dec | E. App lists | /blog/best-shopify-marketing-apps-india | Best Shopify Marketing Apps for India (2027) | best shopify marketing apps | |
+| 36 | Wed 23 Dec | E. App lists | /blog/best-shopify-customer-support-apps-india | Best Shopify Support Apps for India (2027) | best customer support app for shopify | |
 | 37 | Thu 24 Dec | F. Templates | /blog/utility-vs-marketing-template-whatsapp | Utility vs Marketing Template on WhatsApp | utility vs marketing template whatsapp | |
 | 38 | Fri 25 Dec | A. Sending health | /blog/whatsapp-api-error-codes-shopify | WhatsApp API Error Codes and Fixes (2027) | whatsapp api error codes | |
 | 39 | Sat 26 Dec | C. Repeat revenue | /blog/shopify-customer-segmentation-whatsapp | Shopify Customer Segmentation for WhatsApp | shopify customer segmentation | |
 | 41 | Mon 28 Dec | C. Repeat revenue | /blog/measure-whatsapp-marketing-roi-shopify | How to Measure WhatsApp Marketing ROI | whatsapp marketing roi | |
 | 42 | Tue 29 Dec | A. Sending health | /blog/whatsapp-broadcast-shopify-without-ban | WhatsApp Broadcast From Shopify Without a Ban | whatsapp broadcast shopify | |
-| 43 | Wed 30 Dec | E. App lists | /blog/best-shopify-order-tracking-apps-india | Best Shopify Order Tracking Apps India (2027) | best shopify order tracking app | |
+| 43 | Wed 30 Dec | A. Sending health | /blog/whatsapp-quality-rating-shopify | WhatsApp Quality Rating: Keep It Green (2027) | whatsapp quality rating | |
 | 44 | Thu 31 Dec | B. Set up and switching | /blog/switch-whatsapp-api-provider | How to Switch WhatsApp API Provider | switch whatsapp api provider | |
 | 46 | Sat 02 Jan | B. Set up and switching | /blog/whatsapp-coexistence-shopify | WhatsApp Coexistence: App and API, One Number | whatsapp coexistence | |
 | 47 | Sun 03 Jan | G. COD and RTO | /blog/cod-vs-prepaid-india | COD vs Prepaid in India: Costs and RTO | cod vs prepaid | |
@@ -41,12 +41,14 @@ They live in `00-BLOG-ENGINE-RULES.md` (which post today, the four-test gate, fr
 | 49 | Tue 05 Jan | H. AI and inbox | /blog/ai-reply-whatsapp-order-status | AI for Where Is My Order on WhatsApp | where is my order automation | |
 | 50 | Wed 06 Jan | D. Our unique modules | /blog/shopify-abandoned-checkout-vs-abandoned-cart | Shopify Abandoned Checkout vs Abandoned Cart | shopify abandoned checkout | |
 | 51 | Thu 07 Jan | F. Templates | /blog/whatsapp-welcome-message-for-store | WhatsApp Welcome Message for Customers | whatsapp welcome message for customers | |
-| 52 | Fri 08 Jan | E. App lists | /blog/best-shopify-customer-support-apps-india | Best Shopify Support Apps for India (2027) | best customer support app for shopify | |
-| 53 | Sat 09 Jan | E. App lists | /blog/best-shopify-marketing-apps-india | Best Shopify Marketing Apps for India (2027) | best shopify marketing apps | |
+| 52 | Fri 08 Jan | D. Our unique modules | /blog/shopify-profit-and-loss-india | Shopify Profit and Loss for India Stores | shopify profit calculation | |
+| 53 | Sat 09 Jan | A. Sending health | /blog/whatsapp-messaging-limits-tiers | WhatsApp Messaging Limits and Tiers (2027) | whatsapp messaging limit | |
 | 54 | Sun 10 Jan | F. Templates | /blog/whatsapp-shipping-update-message-templates | WhatsApp Shipping Update Message Templates | shipping update message template | |
 | 55 | Mon 11 Jan | H. AI and inbox | /blog/whatsapp-shared-inbox-team-shopify | WhatsApp Business Multiple Users for Shopify | whatsapp business multiple users | |
 | 56 | Tue 12 Jan | I. Glossary | /blog/whatsapp-business-api-terms-explained | WhatsApp Business API Terms Explained | whatsapp business api terms | |
 | 57 | Wed 13 Jan | G. COD and RTO | /blog/ndr-meaning-ecommerce | NDR Meaning in Ecommerce (and NDR vs RTO) | ndr meaning in ecommerce | |
+
+**Order changed 15 Dec 2026 (owner: work on buyer queries first).** The four "best app" posts a buyer searches while choosing moved to Days 29, 30, 35 and 36; the four how-to and explainer posts they replaced took their later dates. Briefs are unchanged and stay in their old place in this file, with the new day in the heading.
 
 Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves every later row down one day.
 
@@ -66,7 +68,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Product fit and Skip if:** TopEdge AI uses the Cloud API. Skip if: under about 10 orders a day and you reply by hand (say it honestly)
 - **Rivals covering it (14 Dec):** Kanal, Getgabs, Wati
 
-### Day 29, Wed 16 Dec 2026: /blog/shopify-warranty-registration
+### Day 33, Sun 20 Dec 2026: /blog/shopify-warranty-registration
 - **Title:** Shopify Warranty Registration on WhatsApp | TopEdge AI (54 characters)
 - **H1:** Shopify Warranty Registration on WhatsApp
 - **Meta description (draft):** Shopify warranty registration on WhatsApp: put a QR on the box, verify the order, log the warranty and handle claims with your support team. Setup steps. (153 characters)
@@ -80,7 +82,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Product fit and Skip if:** Our docs say WATI, AiSensy, Interakt, Bitespeed, Zoko and Updatrr send warranty work to an outside CRM or sheet; check Kanal and Getgabs on the day before claiming we are the only one. Skip if: you sell consumables with no warranty
 - **Rivals covering it (14 Dec):** None of the seven: clean gap
 
-### Day 30, Thu 17 Dec 2026: /blog/whatsapp-quality-rating-shopify
+### Day 43, Wed 30 Dec 2026: /blog/whatsapp-quality-rating-shopify
 - **Title:** WhatsApp Quality Rating: Keep It Green (2027) | TopEdge AI (58 characters)
 - **H1:** WhatsApp Quality Rating: Keep It Green (2027)
 - **Meta description (draft):** WhatsApp quality rating explained for Shopify senders: what turns it yellow or red, how it cuts your messaging limit, how to check it and how to recover. (153 characters)
@@ -122,7 +124,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Product fit and Skip if:** Segments on purchase behaviour plus campaigns. Skip if: you sell a one-time product (furniture, mattresses)
 - **Rivals covering it (14 Dec):** Kanal (AOV, examples), Kaching (AOV cluster)
 
-### Day 33, Sun 20 Dec 2026: /blog/best-shopify-cod-apps-india **Gate:**
+### Day 29, Wed 16 Dec 2026: /blog/best-shopify-cod-apps-india **Gate:**
 - **Title:** Best Shopify COD Apps for India (2027) | TopEdge AI (51 characters)
 - **H1:** Best Shopify COD Apps for India (2027)
 - **Meta description (draft):** Best Shopify COD apps for India in 2027: COD confirmation, fake order checks and COD to prepaid, with prices read on each App Store page and who each fits. (155 characters)
@@ -150,7 +152,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Product fit and Skip if:** Embedded signup inside TopEdge AI. Skip if: you need a green tick (separate Meta process)
 - **Rivals covering it (14 Dec):** Getgabs (apply, requirements), Updatrr guide, Wati (prerequisites)
 
-### Day 35, Tue 22 Dec 2026: /blog/whatsapp-messaging-limits-tiers
+### Day 53, Sat 9 Jan 2027: /blog/whatsapp-messaging-limits-tiers
 - **Title:** WhatsApp Messaging Limits and Tiers (2027) | TopEdge AI (55 characters)
 - **H1:** WhatsApp Messaging Limits and Tiers (2027)
 - **Meta description (draft):** WhatsApp messaging limits explained: the tiers, how Meta moves you up, what verification changes, and how to plan a sale that sends to your whole list. (151 characters)
@@ -164,7 +166,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Product fit and Skip if:** Plan campaign volume per tier; TopEdge AI plans cap campaign sends separately (state the plan numbers from src/data). Skip if: you need more than 1,500 orders a month
 - **Rivals covering it (14 Dec):** Kanal glossary, Wati, Getgabs (limitations)
 
-### Day 36, Wed 23 Dec 2026: /blog/shopify-profit-and-loss-india
+### Day 52, Fri 8 Jan 2027: /blog/shopify-profit-and-loss-india
 - **Title:** Shopify Profit and Loss for India Stores | TopEdge AI (53 characters)
 - **H1:** Shopify Profit and Loss for India Stores
 - **Meta description (draft):** Shopify profit and loss for India: take off product cost, shipping, COD fees, RTO and ads to see real profit per order. What Shopify reports leave out. (151 characters)
@@ -248,7 +250,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Product fit and Skip if:** Campaigns module. Note: /docs/guides/whatsapp-broadcast already ranks for product-how-to; this post targets the merchant question and links to the doc. Gate: check Search Console query+page first so the post does not compete with the doc
 - **Rivals covering it (14 Dec):** Kanal (broadcast guide), Getgabs (bulk senders), Wati
 
-### Day 43, Wed 30 Dec 2026: /blog/best-shopify-order-tracking-apps-india
+### Day 30, Thu 17 Dec 2026: /blog/best-shopify-order-tracking-apps-india
 - **Title:** Best Shopify Order Tracking Apps India (2027) | TopEdge AI (58 characters)
 - **H1:** Best Shopify Order Tracking Apps India (2027)
 - **Meta description (draft):** Best Shopify order tracking apps for India in 2027: tracking pages, WhatsApp updates and courier links, with prices read on each App Store page. (144 characters)
@@ -360,7 +362,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Product fit and Skip if:** Chat rules and opt-in tools
 - **Rivals covering it (14 Dec):** Kanal (greeting, away message), Getgabs (welcome messages)
 
-### Day 52, Fri 08 Jan 2027: /blog/best-shopify-customer-support-apps-india
+### Day 36, Wed 23 Dec 2026: /blog/best-shopify-customer-support-apps-india
 - **Title:** Best Shopify Support Apps for India (2027) | TopEdge AI (55 characters)
 - **H1:** Best Shopify Support Apps for India (2027)
 - **Meta description (draft):** Best Shopify customer support apps for India in 2027: helpdesks, WhatsApp inboxes and AI replies, with prices read on each App Store page and who each fits. (156 characters)
@@ -374,7 +376,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Product fit and Skip if:** Plan row 32 also owns 'top shopify support apps with whatsapp' inside best-whatsapp-apps: gate check to avoid two pages for one query
 - **Rivals covering it (14 Dec):** Kanal (customer service, live chat apps lists)
 
-### Day 53, Sat 09 Jan 2027: /blog/best-shopify-marketing-apps-india
+### Day 35, Tue 22 Dec 2026: /blog/best-shopify-marketing-apps-india
 - **Title:** Best Shopify Marketing Apps for India (2027) | TopEdge AI (57 characters)
 - **H1:** Best Shopify Marketing Apps for India (2027)
 - **Meta description (draft):** Best Shopify marketing apps for Indian D2C brands in 2027: email, WhatsApp, reviews, loyalty and popups, what each costs and which to install first. (148 characters)

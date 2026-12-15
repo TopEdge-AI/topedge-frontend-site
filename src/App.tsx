@@ -9,7 +9,7 @@ import {
 } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Toaster } from 'react-hot-toast';
-import { Helmet, HelmetProvider } from 'react-helmet-async';
+import { HelmetProvider } from 'react-helmet-async';
 import MarketingNavbar from './marketing/components/MarketingNavbar';
 import MarketingFooter from './marketing/components/MarketingFooter';
 import MarketingConvertPrompt from './marketing/components/MarketingConvertPrompt';
@@ -22,6 +22,7 @@ import {
   getPrerenderSnapshot,
   isChunkLoadError,
   reloadOnceForChunkError,
+  keepPrerenderHead,
 } from './marketing/lib/prerenderSnapshot';
 
 const About = React.lazy(() => import('./pages/About'));
@@ -124,9 +125,10 @@ const Layout = ({ children }: { children: React.ReactNode }) => {
 
   return (
     <div className="min-h-screen transition-colors duration-200 relative bg-white text-[#0c1222]">
-      <Helmet>
-        <meta name="theme-color" content="#7C3AED" />
-      </Helmet>
+      {/* No <Helmet> here. It would mount before the lazy page chunk and make
+          react-helmet-async delete the prerendered canonical, robots and JSON-LD
+          until that chunk arrives (found 15 Dec 2026). Site-wide constant tags go
+          in index.html. Guarded by scripts/check-head-survives.mjs. */}
 
       {!isLegalRoute && !isAuthHandoff && (
         <motion.div key="marketing-nav">
@@ -179,7 +181,8 @@ class AppErrorBoundary extends React.Component<
     console.error('App error boundary caught an error', error, info);
     // After a client-side navigation there is no prerendered copy of the new URL,
     // so fetch it fresh: a missing chunk there almost always means a newer deploy.
-    if (!getPrerenderSnapshot() && isChunkLoadError(error)) reloadOnceForChunkError();
+    if (getPrerenderSnapshot()) keepPrerenderHead();
+    else if (isChunkLoadError(error)) reloadOnceForChunkError();
   }
 
   render() {
