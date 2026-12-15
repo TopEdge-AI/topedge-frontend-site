@@ -710,6 +710,20 @@ Sourcing: Shopify Messaging read 7 December 2026 in the Shopify Help Center (Wha
 
 ## Playbooks
 
+### WhatsApp Business App vs API for Shopify
+
+https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify · published 2026-12-15 · by Moksh Patel
+
+WhatsApp Business app vs API comes down to who presses send. The app is free and a person types every order message. The API sends them automatically from Shopify events, but you pay Meta per message ( ₹0.115 for an order update in India , checked 14 December 2026) plus a tool to connect it. Under about 10 orders a day, stay on the app. Past that, price the API.
+
+- **Can I use the WhatsApp Business app and API on the same number?** Yes, if your account supports coexistence. Meta’s guide, read 15 December 2026, lets a business connect its existing Business app number to the API through a provider and keep chatting in the app. Broadcast lists switch off, group chats do not sync, and you need app version 2.24.17 or higher. Without coexistence, use a separate number.
+- **When should a Shopify store move from the WhatsApp Business app to the API?** Move when order messages take more time than you can spare, usually somewhere past 10 orders a day. At 300 orders a month, three updates an order is 900 messages, or about 15 hours at one minute each. Below 100 orders a month, the free app is usually enough.
+- **Can the WhatsApp Business app send Shopify order updates automatically?** No. WhatsApp’s features page for the Business app lists greeting messages, away messages and quick replies, and none of them react to a Shopify order. Automatic order, shipping and COD messages need the WhatsApp Business API, connected through a Shopify app or your own developer.
+- **Do I lose my WhatsApp chats when I move to the API?** Not with coexistence. Meta says up to six months of one-to-one chats can sync to the new platform if you agree to share them, and the app keeps working. Group chats do not sync. If you start on a new number instead, your old chats simply stay in the app on your phone.
+- **What are the disadvantages of the WhatsApp Business app?** For a Shopify store there are three. It cannot see your orders, so every update is typed by hand. A broadcast list holds 256 contacts and reaches only people who saved your number. And it links four extra devices, or up to 10 with a paid Meta subscription, so a larger support team outgrows it.
+- **Can a WhatsApp API number get banned?** Yes. WhatsApp’s business policy, last updated 23 September 2026, says it may limit or remove access after significant negative feedback or a policy violation. The API does not protect you from that. Message only people who opted in, keep promotions rare, and make it easy to reach a person.
+- **Do I need a developer to use the WhatsApp Business API with Shopify?** No, not if you use an app. The API has no screen of its own, so something has to connect it to Shopify. A Shopify WhatsApp app does that through Meta’s sign-up window. You need a developer only if you want to build and maintain your own connection.
+
 ### Shiprocket Engage Alternative for Shopify Stores (2027)
 
 https://topedgeai.com/blog/shiprocket-engage-alternative · published 2026-12-13 · by Moksh Patel
@@ -836,16 +850,16 @@ To add a WhatsApp chat button to Shopify for free, make a wa.me link in our What
 
 ### AiSensy Pricing India (2027): Plans and Rates
 
-https://topedgeai.com/blog/aisensy-pricing-india · published 2026-11-12 · updated 2026-12-01 · by Moksh Patel
+https://topedgeai.com/blog/aisensy-pricing-india · published 2026-11-12 · updated 2026-12-15 · by Moksh Patel
 
-AiSensy pricing in India is a plan of ₹1,500 (Basic), ₹3,200 (Pro), ₹9,100 (Premium) or ₹45,000 (Unlimited) a month before GST, plus ₹1.09 per marketing message and ₹0.145 per utility, authentication or service message , re-read on 1 December 2026. Before GST, a 500-order Shopify store pays about ₹12,908 a month on Basic, against ₹12,422 on TopEdge AI Growth.
+AiSensy pricing in India is a plan of ₹1,500 (Basic), ₹3,200 (Pro), ₹9,100 (Premium) or ₹45,000 (Unlimited) a month before GST, plus ₹1.09 per marketing message and ₹0.145 per utility, authentication or service message , re-read on 15 December 2026. Before GST, a 500-order Shopify store pays about ₹12,908 a month on Basic, against ₹12,422 on TopEdge AI Growth.
 
-- **Is AiSensy free?** Partly. AiSensy’s Free Forever plan costs ₹0, read on 1 December 2026, and gives you the WhatsApp Business API, a live chat inbox, template creation, ₹50 of sign-up credits and 1,000 free service replies a month. It cannot send broadcasts, so any campaign needs a paid plan from ₹1,500 a month, with every template message charged on top.
-- **What does AiSensy charge per WhatsApp message in India?** AiSensy charges ₹1.09 per marketing message and ₹0.145 per utility, authentication and service message to Indian numbers, effective 1 October 2026 and re-read on 1 December 2026. The first 1,000 service messages a month are free. The rates are the same on Basic, Pro, Premium and Unlimited; only Enterprise has custom rates.
-- **Can I use AiSensy for under ₹1,000 a month?** Only on the Free Forever plan, which cannot broadcast. The cheapest paid option is AiSensy Basic billed yearly at ₹1,350 a month (₹16,200 a year), before GST and before any messages, read 1 December 2026. One thousand marketing messages add ₹1,090 on top of that.
-- **Does AiSensy charge a setup fee?** No, not for the WhatsApp Business API itself. AiSensy’s pricing page says the API comes with no setup or procurement fee, read 1 December 2026. If you want an Indian virtual number instead of your own SIM, that add-on is ₹2,000 plus GST a year.
-- **Do AiSensy prices include GST?** No, AiSensy quotes its plans before GST. The plan cards on aisensy.com/pricing print no tax line, and AiSensy’s own India offer page lists the same Basic plan as “₹1,425 + GST” a month, read 1 December 2026. The pricing page does not say whether GST is also added to message credits, so ask AiSensy before your first recharge.
-- **Is AiSensy cheaper on yearly billing?** Yes, by 10%. Read on 1 December 2026, AiSensy Basic is ₹1,500 a month billed monthly, ₹1,425 billed quarterly and ₹1,350 billed yearly; Pro is ₹3,200, ₹3,040 and ₹2,880; Premium is ₹9,100, ₹8,645 and ₹8,190. Message rates and add-on prices stay the same whichever cycle you pick.
+- **Is AiSensy free?** Partly. AiSensy’s Free Forever plan costs ₹0, read on 15 December 2026, and gives you the WhatsApp Business API, a live chat inbox, template creation, ₹50 of sign-up credits and 1,000 free service replies a month. It cannot send broadcasts, so any campaign needs a paid plan from ₹1,500 a month, with every template message charged on top.
+- **What does AiSensy charge per WhatsApp message in India?** AiSensy charges ₹1.09 per marketing message and ₹0.145 per utility, authentication and service message to Indian numbers, effective 1 October 2026 and re-read on 15 December 2026. The first 1,000 service messages a month are free. The rates are the same on Basic, Pro, Premium and Unlimited; only Enterprise has custom rates.
+- **Can I use AiSensy for under ₹1,000 a month?** Only on the Free Forever plan, which cannot broadcast. The cheapest paid option on the pricing page is AiSensy Basic billed yearly at ₹1,350 a month (₹16,200 a year), before GST and messages, read 15 December 2026. Its year-end sale lowers that to ₹1,200 until 31 December 2026. One thousand marketing messages add ₹1,090 on top of that.
+- **Does AiSensy charge a setup fee?** No, not for the WhatsApp Business API itself. AiSensy’s pricing page says the API comes with no setup or procurement fee, read 15 December 2026. If you want an Indian virtual number instead of your own SIM, that add-on is ₹2,000 plus GST a year.
+- **Do AiSensy prices include GST?** No, AiSensy quotes its plans before GST. The plan cards on aisensy.com/pricing print no tax line, and AiSensy’s own India offer page prints its sale price as “₹1,333/mo + GST”, read 15 December 2026. The pricing page does not say whether GST is also added to message credits, so ask AiSensy before your first recharge.
+- **Is AiSensy cheaper on yearly billing?** Yes, by 10%. Read on 15 December 2026, AiSensy Basic is ₹1,500 a month billed monthly, ₹1,425 billed quarterly and ₹1,350 billed yearly; Pro is ₹3,200, ₹3,040 and ₹2,880; Premium is ₹9,100, ₹8,645 and ₹8,190. Message rates and add-on prices stay the same whichever cycle you pick.
 
 ### Wati Pricing India 2027: Plans and Message Costs
 

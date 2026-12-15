@@ -813,7 +813,7 @@ export const blogPosts: BlogPost[] = [
 <li>Macros for common COD, size, and shipping answers</li>
 <li>WhatsApp + Instagram in one queue when both channels drive D2C traffic</li>
 </ul>
-<p>That is the job of <a href="/features">Live Chat</a>, not a personal phone with Business App.</p>
+<p>That is the job of <a href="/features">Live Chat</a>, not a personal phone with Business App. If you still run on the app, see <a href="/blog/whatsapp-business-app-vs-api-shopify">when to move from the WhatsApp Business app to the API</a>.</p>
 <p>The order panel is the item on that list that actually decides whether the inbox saves anyone time. Everything else is table stakes; any chat tool can assign and tag. But if the agent cannot see the order, its status, its line items and its payment method beside the thread, then every reply means opening Shopify admin in a second tab, searching for the customer, and reading back. That is the manual work you were paying to remove, now with a subscription attached.</p>
 <p><strong>Payment method specifically.</strong> An agent who can see that this is a COD order answers “when will it arrive” differently from how they answer a prepaid customer, because the COD buyer may also be deciding whether to accept the parcel. That one field changes the reply.</p>
 <p><strong>The bot-pause requirement is not a nicety either.</strong> An assistant that keeps answering while a human is typing in the same thread produces contradictory messages to a customer who is already unhappy enough to have escalated. Test it during the demo: have someone take over mid-conversation and confirm the automation goes quiet, and stays quiet until released.</p>
@@ -3297,7 +3297,7 @@ export const blogPosts: BlogPost[] = [
 <tr>
 <td><strong>WhatsApp Business app (free)</strong></td>
 <td>Manual chats for very small stores</td>
-<td>No Shopify event triggers, one phone, no approved templates at scale</td>
+<td>No Shopify event triggers, one phone plus linked devices, no approved templates</td>
 </tr>
 <tr>
 <td><strong>WhatsApp Business Platform (Cloud API)</strong></td>
@@ -3317,7 +3317,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Connection on TopEdge AI: <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a>. Template hygiene: <a href="/blog/meta-whatsapp-cloud-api-shopify-templates">Meta WhatsApp Cloud API templates</a>.</p>
+<p>Which one your store needs, with the monthly cost: <a href="/blog/whatsapp-business-app-vs-api-shopify">WhatsApp Business app vs API for Shopify</a>. Connection on TopEdge AI: <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a>. Template hygiene: <a href="/blog/meta-whatsapp-cloud-api-shopify-templates">Meta WhatsApp Cloud API templates</a>.</p>
 
 <h2>Shopify WhatsApp Automation vs Manual WhatsApp Messaging</h2>
 <div class="mkt-blog-table-wrap">

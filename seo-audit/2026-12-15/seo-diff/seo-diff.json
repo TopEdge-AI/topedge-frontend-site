@@ -1,0 +1,61 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-15",
+ "results": [
+  {
+   "route": "/blog/whatsapp-automation-for-shopify",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/whatsapp-business-app-vs-api-shopify"
+   ],
+   "words": [
+    4959,
+    4976
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-shared-inbox-shopify-order-context",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/whatsapp-business-app-vs-api-shopify"
+   ],
+   "words": [
+    2031,
+    2050
+   ]
+  },
+  {
+   "route": "/blog/aisensy-pricing-india",
+   "hard": [
+    "description: \"AiSensy pricing, read 1 Dec 2026: plans from ₹1,500 a month plus GST, ₹1.09 per marketing message, and a worked bill for a Shopify store.\" → \"AiSensy pricing in India, read 15 Dec 2026: plans from ₹1,500 a month plus GST, ₹1.09 per marketing message, and a worked bill for a Shopify store.\""
+   ],
+   "soft": [
+    "h3 added (1): The year-end sale, until 31 December 2026",
+    "words: 2498 → 2638 (+140)"
+   ],
+   "words": [
+    2498,
+    2638
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-business-app-vs-api-shopify",
+   "hard": [],
+   "soft": [
+    "live returned HTTP 404 (new page, or not deployed yet)"
+   ]
+  },
+  {
+   "route": "/blog/add-whatsapp-chat-button-shopify",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /blog/how-to-choose-whatsapp-app-shopify-app-store",
+    "internal links added (1): /blog/whatsapp-business-app-vs-api-shopify"
+   ],
+   "words": [
+    1512,
+    1529
+   ]
+  }
+ ]
+}

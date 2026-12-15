@@ -130,6 +130,7 @@ export const BLOG_SLUGS = [
   'bitespeed-pricing-india',
   'how-to-stop-fake-cod-orders-shopify',
   'shiprocket-engage-alternative',
+  'whatsapp-business-app-vs-api-shopify',
   'facebook-ads-cost-india-by-category',
   'bitespeed-alternative-shopify-india',
   'whatsapp-template-rejected-meta-shopify-fix',

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T04:26:09.695Z",
+  "generatedAt": "2026-12-15T05:17:12.378Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -301,6 +301,11 @@
     {
       "path": "/blog/shiprocket-engage-alternative",
       "label": "Shiprocket Engage Alternative for Shopify Stores (2027)",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/whatsapp-business-app-vs-api-shopify",
+      "label": "WhatsApp Business App vs API for Shopify",
       "group": "blog"
     },
     {

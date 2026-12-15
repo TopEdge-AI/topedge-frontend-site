@@ -12,7 +12,7 @@ One article a day. How to write it: blog SOP skill, "Phase 3". Change a row when
 | 25 | 12 Dec | whatsapp-opt-in-shopify-india | What good consent wording looks like | Rewrite your WhatsApp opt-in line before you spend on messages | Drafted: `2026-12-12-opt-in-line.md` |
 | 26 | 13 Dec | whatsapp-business-api-pricing-india | How to check you are paying Meta's rate | Find your WhatsApp provider's markup in ten minutes | Drafted: `2026-12-13-provider-markup.md` |
 | 27 | 14 Dec | best-shopify-app-for-abandoned-cart-recovery-india | The Shopify abandoned cart report, and what it will not tell you | The shoppers Shopify's abandoned checkout report never shows you | Drafted: `2026-12-14-checkout-report-blind-spots.md` |
-| 28 | 15 Dec | cod-to-prepaid-whatsapp-shopify-india | Which COD orders to target first | Your biggest COD orders may not be your riskiest | |
+| 28 | 15 Dec | cod-to-prepaid-whatsapp-shopify-india | Which COD orders to target first | Your biggest COD orders may not be your riskiest | Drafted: `2026-12-15-riskiest-cod-orders.md` |
 | 29 | 16 Dec | whatsapp-automation-for-shopify | What to automate, in the order that pays | If you automate one WhatsApp message this month, pick this one | |
 | 30 | 17 Dec | how-to-reduce-rto-with-whatsapp-cod-confirmation | Measure what finance cares about | The RTO number your finance person wants, and how to get it | |
 | 31 | 18 Dec | whatsapp-abandoned-cart-recovery-shopify | What should an abandoned cart message say? | Three cart messages, and the job each one does | |

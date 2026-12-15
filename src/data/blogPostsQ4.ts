@@ -210,36 +210,74 @@ const WATI_PRICING_FAQS: Faq[] = [
   },
 ];
 
+const APP_VS_API_FAQS: Faq[] = [
+  {
+    question: 'Can I use the WhatsApp Business app and API on the same number?',
+    answer:
+      'Yes, if your account supports coexistence. Meta’s guide, read 15 December 2026, lets a business connect its existing Business app number to the API through a provider and keep chatting in the app. Broadcast lists switch off, group chats do not sync, and you need app version 2.24.17 or higher. Without coexistence, use a separate number.',
+  },
+  {
+    question: 'When should a Shopify store move from the WhatsApp Business app to the API?',
+    answer:
+      'Move when order messages take more time than you can spare, usually somewhere past 10 orders a day. At 300 orders a month, three updates an order is 900 messages, or about 15 hours at one minute each. Below 100 orders a month, the free app is usually enough.',
+  },
+  {
+    question: 'Can the WhatsApp Business app send Shopify order updates automatically?',
+    answer:
+      'No. WhatsApp’s features page for the Business app lists greeting messages, away messages and quick replies, and none of them react to a Shopify order. Automatic order, shipping and COD messages need the WhatsApp Business API, connected through a Shopify app or your own developer.',
+  },
+  {
+    question: 'Do I lose my WhatsApp chats when I move to the API?',
+    answer:
+      'Not with coexistence. Meta says up to six months of one-to-one chats can sync to the new platform if you agree to share them, and the app keeps working. Group chats do not sync. If you start on a new number instead, your old chats simply stay in the app on your phone.',
+  },
+  {
+    question: 'What are the disadvantages of the WhatsApp Business app?',
+    answer:
+      'For a Shopify store there are three. It cannot see your orders, so every update is typed by hand. A broadcast list holds 256 contacts and reaches only people who saved your number. And it links four extra devices, or up to 10 with a paid Meta subscription, so a larger support team outgrows it.',
+  },
+  {
+    question: 'Can a WhatsApp API number get banned?',
+    answer:
+      'Yes. WhatsApp’s business policy, last updated 23 September 2026, says it may limit or remove access after significant negative feedback or a policy violation. The API does not protect you from that. Message only people who opted in, keep promotions rare, and make it easy to reach a person.',
+  },
+  {
+    question: 'Do I need a developer to use the WhatsApp Business API with Shopify?',
+    answer:
+      'No, not if you use an app. The API has no screen of its own, so something has to connect it to Shopify. A Shopify WhatsApp app does that through Meta’s sign-up window. You need a developer only if you want to build and maintain your own connection.',
+  },
+];
+
 const AISENSY_PRICING_FAQS: Faq[] = [
   {
     question: 'Is AiSensy free?',
     answer:
-      'Partly. AiSensy’s Free Forever plan costs ₹0, read on 1 December 2026, and gives you the WhatsApp Business API, a live chat inbox, template creation, ₹50 of sign-up credits and 1,000 free service replies a month. It cannot send broadcasts, so any campaign needs a paid plan from ₹1,500 a month, with every template message charged on top.',
+      'Partly. AiSensy’s Free Forever plan costs ₹0, read on 15 December 2026, and gives you the WhatsApp Business API, a live chat inbox, template creation, ₹50 of sign-up credits and 1,000 free service replies a month. It cannot send broadcasts, so any campaign needs a paid plan from ₹1,500 a month, with every template message charged on top.',
   },
   {
     question: 'What does AiSensy charge per WhatsApp message in India?',
     answer:
-      'AiSensy charges ₹1.09 per marketing message and ₹0.145 per utility, authentication and service message to Indian numbers, effective 1 October 2026 and re-read on 1 December 2026. The first 1,000 service messages a month are free. The rates are the same on Basic, Pro, Premium and Unlimited; only Enterprise has custom rates.',
+      'AiSensy charges ₹1.09 per marketing message and ₹0.145 per utility, authentication and service message to Indian numbers, effective 1 October 2026 and re-read on 15 December 2026. The first 1,000 service messages a month are free. The rates are the same on Basic, Pro, Premium and Unlimited; only Enterprise has custom rates.',
   },
   {
     question: 'Can I use AiSensy for under ₹1,000 a month?',
     answer:
-      'Only on the Free Forever plan, which cannot broadcast. The cheapest paid option is AiSensy Basic billed yearly at ₹1,350 a month (₹16,200 a year), before GST and before any messages, read 1 December 2026. One thousand marketing messages add ₹1,090 on top of that.',
+      'Only on the Free Forever plan, which cannot broadcast. The cheapest paid option on the pricing page is AiSensy Basic billed yearly at ₹1,350 a month (₹16,200 a year), before GST and messages, read 15 December 2026. Its year-end sale lowers that to ₹1,200 until 31 December 2026. One thousand marketing messages add ₹1,090 on top of that.',
   },
   {
     question: 'Does AiSensy charge a setup fee?',
     answer:
-      'No, not for the WhatsApp Business API itself. AiSensy’s pricing page says the API comes with no setup or procurement fee, read 1 December 2026. If you want an Indian virtual number instead of your own SIM, that add-on is ₹2,000 plus GST a year.',
+      'No, not for the WhatsApp Business API itself. AiSensy’s pricing page says the API comes with no setup or procurement fee, read 15 December 2026. If you want an Indian virtual number instead of your own SIM, that add-on is ₹2,000 plus GST a year.',
   },
   {
     question: 'Do AiSensy prices include GST?',
     answer:
-      'No, AiSensy quotes its plans before GST. The plan cards on aisensy.com/pricing print no tax line, and AiSensy’s own India offer page lists the same Basic plan as “₹1,425 + GST” a month, read 1 December 2026. The pricing page does not say whether GST is also added to message credits, so ask AiSensy before your first recharge.',
+      'No, AiSensy quotes its plans before GST. The plan cards on aisensy.com/pricing print no tax line, and AiSensy’s own India offer page prints its sale price as “₹1,333/mo + GST”, read 15 December 2026. The pricing page does not say whether GST is also added to message credits, so ask AiSensy before your first recharge.',
   },
   {
     question: 'Is AiSensy cheaper on yearly billing?',
     answer:
-      'Yes, by 10%. Read on 1 December 2026, AiSensy Basic is ₹1,500 a month billed monthly, ₹1,425 billed quarterly and ₹1,350 billed yearly; Pro is ₹3,200, ₹3,040 and ₹2,880; Premium is ₹9,100, ₹8,645 and ₹8,190. Message rates and add-on prices stay the same whichever cycle you pick.',
+      'Yes, by 10%. Read on 15 December 2026, AiSensy Basic is ₹1,500 a month billed monthly, ₹1,425 billed quarterly and ₹1,350 billed yearly; Pro is ₹3,200, ₹3,040 and ₹2,880; Premium is ₹9,100, ₹8,645 and ₹8,190. Message rates and add-on prices stay the same whichever cycle you pick.',
   },
 ];
 
@@ -3308,16 +3346,16 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
     id: 64,
     title: 'AiSensy Pricing India (2027): Plans and Rates',
     description:
-      'AiSensy pricing, read 1 Dec 2026: plans from ₹1,500 a month plus GST, ₹1.09 per marketing message, and a worked bill for a Shopify store.',
+      'AiSensy pricing in India, read 15 Dec 2026: plans from ₹1,500 a month plus GST, ₹1.09 per marketing message, and a worked bill for a Shopify store.',
     summary: [
-      'AiSensy charges a plan fee plus every message: Basic ₹1,500, Pro ₹3,200, Premium ₹9,100 or Unlimited ₹45,000 a month, then ₹1.09 per marketing message and ₹0.145 per utility or service message to Indian numbers, re-read 1 December 2026.',
+      'AiSensy charges a plan fee plus every message: Basic ₹1,500, Pro ₹3,200, Premium ₹9,100 or Unlimited ₹45,000 a month, then ₹1.09 per marketing message and ₹0.145 per utility or service message to Indian numbers, re-read 15 December 2026.',
       'The message rates are about 26% above Meta’s own India card and do not fall on bigger plans. Only the new Enterprise plan, for 5 lakh+ messages a month, has custom rates.',
       'AiSensy quotes plans before GST. Chatbot Flows (₹2,500 a month), the AI Chat Agent (₹1,350 a month) and extra seats (₹750 each) cost extra on any plan.',
       'Before GST, a Shopify store with 500 orders a month pays about ₹12,908 on AiSensy Basic and ₹12,422 on TopEdge AI Growth. At 1,500 orders the gap is about ₹3,175, because AiSensy’s rates add ₹7,182 a month over Meta’s.',
     ],
     slug: 'aisensy-pricing-india',
     date: '2026-11-12',
-    updated: '2026-12-01',
+    updated: '2026-12-15',
     readTime: '8 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -3340,10 +3378,10 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>AiSensy pricing in India is a plan of <strong>₹1,500 (Basic), ₹3,200 (Pro), ₹9,100 (Premium) or ₹45,000 (Unlimited) a month</strong> before GST, plus <strong>₹1.09 per marketing message and ₹0.145 per utility, authentication or service message</strong>, re-read on 1 December 2026. Before GST, a 500-order Shopify store pays about <strong>₹12,908 a month</strong> on Basic, against ₹12,422 on TopEdge AI Growth.</p>
+<p>AiSensy pricing in India is a plan of <strong>₹1,500 (Basic), ₹3,200 (Pro), ₹9,100 (Premium) or ₹45,000 (Unlimited) a month</strong> before GST, plus <strong>₹1.09 per marketing message and ₹0.145 per utility, authentication or service message</strong>, re-read on 15 December 2026. Before GST, a 500-order Shopify store pays about <strong>₹12,908 a month</strong> on Basic, against ₹12,422 on TopEdge AI Growth.</p>
 </details>
 
-<p><strong>Read on 1 December 2026; first checked 12 November.</strong> We went through <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy’s pricing page</a> on all three billing tabs, its India offer page and <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">its Shopify App Store listing</a>. This page belongs to our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>, and the <a href="/blog/aisensy-alternative-shopify-india#aisensy-vs-gallabox-price-message-rates-and-shopify-features">AiSensy vs Gallabox comparison</a> prices Gallabox on the same bill. <a href="/about">TopEdge AI</a> sells a competing Shopify app, so where AiSensy comes out cheaper or better below, we say so.</p>
+<p><strong>Prices read on 15 December 2026</strong> from <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy’s pricing page</a> on all three billing tabs, its India offer page and <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">its Shopify App Store listing</a>. This page belongs to our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>, and the <a href="/blog/aisensy-alternative-shopify-india#aisensy-vs-gallabox-price-message-rates-and-shopify-features">AiSensy vs Gallabox comparison</a> prices Gallabox on the same bill. <a href="/about">TopEdge AI</a> sells a competing Shopify app, so where AiSensy comes out cheaper or better below, we say so.</p>
 
 <h2>How much does AiSensy cost in India?</h2>
 <p>AiSensy costs ₹1,500 to ₹45,000 a month for the plan, and every message you send is billed on top. A bill has four parts:</p>
@@ -3351,12 +3389,12 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 <li><strong>The plan fee.</strong> Billed monthly, or 5% less quarterly and 10% less yearly.</li>
 <li><strong>Message credits.</strong> Prepaid. ₹1.09 for each marketing message and ₹0.145 for each utility, authentication or service message to an Indian number.</li>
 <li><strong>Add-ons.</strong> Chatbot Flows, the AI Chat Agent and extra agent seats are never inside a plan.</li>
-<li><strong>GST.</strong> Plan prices are quoted before tax. AiSensy’s own <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">India offer page</a> prints Basic as “₹1,425 + GST” a month.</li>
+<li><strong>GST.</strong> Plan prices are quoted before tax. AiSensy’s own <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">India offer page</a> prints its sale price as “₹1,333/mo + GST”.</li>
 </ol>
 <p>Brands sending more than 5 lakh messages a month are pointed to a new Enterprise plan with custom rates. Everything below is the self-serve pricing a Shopify store actually sees.</p>
 
 <h2>AiSensy per message cost against Meta’s rates</h2>
-<p>Once you send at any volume, messages cost more than the plan, so this table matters most. AiSensy prints the same four rates on every paid plan card. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India card</a>, effective 1 October 2026 and unchanged when we read it on 30 November, is the second column.</p>
+<p>Once you send at any volume, messages cost more than the plan, so this table matters most. AiSensy prints the same four rates on every paid plan card. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s India card</a>, effective 1 October 2026 and is the second column. Meta has announced no change to its India rupee rates for 1 January 2027.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Message to an Indian number</th><th>Meta</th><th>AiSensy</th><th>Difference</th><th>Extra per 1,000 messages</th></tr></thead>
@@ -3374,10 +3412,10 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 <li><strong>Order updates are charged even inside the 24-hour window.</strong> Order confirmed, shipped and delivered are utility messages, so a reply from the customer does not make them free.</li>
 <li><strong>You pay in advance.</strong> Messages draw down WhatsApp Conversation Credits that you recharge separately from the plan.</li>
 </ul>
-<p>Meta’s full card by category is on our <a href="/pricing/meta-rates">India rate card page</a>.</p>
+<p>To price your own message counts, use our <a href="/pricing/meta-rates">WhatsApp message cost calculator</a>, which runs on Meta’s full India card.</p>
 
 <h2>AiSensy pricing plans on monthly, quarterly and yearly billing</h2>
-<p>We clicked each billing tab on 1 December 2026. Quarterly saves 5% and yearly saves 10% on every paid plan; message rates do not change.</p>
+<p>We clicked each billing tab on 15 December 2026. Quarterly saves 5% and yearly saves 10% on every paid plan; message rates do not change.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Plan</th><th>Billed monthly</th><th>Billed quarterly</th><th>Billed yearly</th><th>Agents</th></tr></thead>
@@ -3392,6 +3430,10 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 </table>
 </div>
 <p>All figures are per month, before GST. Quarterly is charged as ₹4,275, ₹9,120, ₹25,935 and ₹1,28,250 a quarter. Yearly is charged up front as ₹16,200, ₹34,560, ₹98,280 and ₹4,86,000.</p>
+
+<h3>The year-end sale, until 31 December 2026</h3>
+<p>AiSensy’s <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">offer page</a> sells a three-month plan for ₹3,999 + GST, about ₹1,333 a month, or twelve months for ₹14,400 + GST, which is ₹1,200 a month. The page gives the list price as ₹4,500 for three months, the same as Basic, with one owner and five team members. It says the sale ends on 31 December 2026.</p>
+<p>New users also get one-time credits: ₹550 for WhatsApp and ₹1,000 for Meta ads on the quarterly plan. Message rates do not fall, so the sale saves you ₹167 to ₹300 a month against Basic’s monthly price.</p>
 
 <h3>Add-ons you pay for on any plan</h3>
 <div class="mkt-blog-table-wrap">
@@ -3417,8 +3459,8 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 
 <h2>AiSensy review in five lines</h2>
 <ol>
-<li><strong>Rating:</strong> 4.1 out of 5 from 56 reviews on the Shopify App Store, read 1 December 2026: 31 five-star, 9 four-star, 3 three-star and 13 one-star.</li>
-<li><strong>How it bills Shopify stores:</strong> the App Store listing shows only a one-time ₹92.95 charge. Plans and message credits are paid to AiSensy directly.</li>
+<li><strong>Rating:</strong> 4.1 out of 5 from 54 reviews on the Shopify App Store, read 15 December 2026: 30 five-star, 8 four-star, 3 three-star and 13 one-star.</li>
+<li><strong>How it bills Shopify stores:</strong> the App Store listing shows only a one-time ₹92.38 charge. Plans and message credits are paid to AiSensy directly.</li>
 <li><strong>Best at:</strong> broadcasts. Scheduling, retargeting, click tracking and segments are what separate the plans.</li>
 <li><strong>Cheapest part:</strong> the subscription. ₹1,500 a month with five agents is below most Indian rivals.</li>
 <li><strong>Costliest part:</strong> the message rate, 26% above Meta on every category and every self-serve plan.</li>
@@ -3438,11 +3480,11 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 </table>
 </div>
 <p>Every column is a monthly bill before GST: plan plus messages, on the same counts. TopEdge AI is our own app, so its columns come first. AiSensy’s message line is ₹2,224, ₹11,408 and ₹34,513. TopEdge AI and Updatrr pass Meta’s rate through, so theirs is ₹1,761, ₹9,034 and ₹27,331.</p>
-<p>Where the plan prices come from: TopEdge AI charges ₹1,999, ₹3,999 and ₹6,499 a month on topedgeai.com including 18% GST, which is ₹1,694, ₹3,389 and ₹5,508 before it. On the App Store the same plans are $19, $39 and $65, billed by Shopify in US dollars; the rupee figures are the estimates Shopify showed on 1 December 2026. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s Growth plan</a>, $29.99 when we re-read it on 1 December, is converted at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026. AiSensy is priced on Basic with no add-ons, its cheapest workable case; on Pro add ₹1,700, with Chatbot Flows add ₹2,500.</p>
+<p>Where the plan prices come from: TopEdge AI charges ₹1,999, ₹3,999 and ₹6,499 a month on topedgeai.com including 18% GST, which is ₹1,694, ₹3,389 and ₹5,508 before it. On the App Store the same plans are $19, $39 and $65, billed by Shopify in US dollars; the rupee figures are the estimates Shopify showed on 1 December 2026. <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr’s Growth plan</a>, $29.99 when we re-read it on 15 December, is converted at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> of ₹93.92 a dollar for 6 November 2026. AiSensy is priced on Basic with no add-ons, its cheapest workable case; on Pro add ₹1,700, with Chatbot Flows add ₹2,500.</p>
 
 <h3>What the bill shows</h3>
 <ul>
-<li><strong>At 100 orders the plans are close.</strong> AiSensy Basic is ₹269 a month above TopEdge AI Launch on topedgeai.com and ₹197 above it on the App Store. The cheap subscription almost cancels the higher message rate.</li>
+<li><strong>At 100 orders the plans are close.</strong> AiSensy Basic is ₹269 a month above TopEdge AI Launch on topedgeai.com and ₹197 above it on the App Store. The cheap subscription almost cancels the higher message rate. Paid yearly at the sale price of ₹1,200 a month, AiSensy drops to ₹3,424 and is ₹31 cheaper than Launch.</li>
 <li><strong>The markup grows with your volume and the plan fee does not.</strong> At 500 orders AiSensy is ₹486 above TopEdge AI Growth. At 1,500 orders its rates add ₹7,182 over Meta’s, and the bill is ₹3,175 above TopEdge AI Scale.</li>
 <li><strong>Updatrr Growth is the cheapest column at 500 and 1,500 orders.</strong> It states no markup on Meta’s fees and publishes no order limit.</li>
 <li><strong>TopEdge AI Launch stops at 100 orders</strong> and does not include COD-to-prepaid conversion or Journey Branch. Those start on Growth.</li>
@@ -3462,7 +3504,7 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 
 ${faqHtml(AISENSY_PRICING_FAQS, 'Frequently asked questions about AiSensy pricing')}
 
-<p class="mkt-blog-footnote">What we read, and when. On 1 December 2026: the <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing page</a> on its monthly, quarterly and yearly tabs, including rates, add-ons and the Enterprise tier; AiSensy’s <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">India offer page</a> for the GST wording; <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">AiSensy on the Shopify App Store</a>; <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>; and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. On 30 November 2026: Meta’s India rates in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>, effective 1 October 2026. Dollar conversions use the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> rate for 6 November 2026. TopEdge AI’s website prices are on our <a href="/pricing">pricing page</a>.</p>
+<p class="mkt-blog-footnote">Sources, read 15 December 2026: the <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing page</a> on its monthly, quarterly and yearly tabs, including rates, add-ons and the Enterprise tier; AiSensy’s <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">offer page</a> for the year-end sale; <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">AiSensy on the Shopify App Store</a>; and <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>. <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a> was read on 1 December 2026. Meta’s India rates are in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>, effective 1 October 2026. Dollar conversions use the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> rate for 6 November 2026. TopEdge AI’s website prices are on our <a href="/pricing">pricing page</a>.</p>
 `,
   },
   {
@@ -3659,7 +3701,7 @@ ${faqHtml(RTO_MEANING_FAQS)}
 </div>
 
 <h2>Where the chats land</h2>
-<p>On the WhatsApp Business app, chats arrive on one phone. On a WhatsApp Business Platform number, as with TopEdge AI, they land in a <a href="/blog/whatsapp-shared-inbox-shopify-order-context">shared inbox with the Shopify order beside each chat</a>. Replies are service messages, and from 1 October 2026 the first 1,000 a month per number are free under <a href="/blog/whatsapp-business-api-pricing-india">Meta’s India pricing</a>. Comparing apps that bundle a widget? See <a href="/blog/best-whatsapp-apps-for-shopify">the best WhatsApp apps for Shopify</a>.</p>
+<p>On the WhatsApp Business app, chats arrive on your phone and its linked devices. On a WhatsApp Business Platform number, as with TopEdge AI, they land in a <a href="/blog/whatsapp-shared-inbox-shopify-order-context">shared inbox with the Shopify order beside each chat</a>. Replies are service messages, and from 1 October 2026 the first 1,000 a month per number are free under <a href="/blog/whatsapp-business-api-pricing-india">Meta’s India pricing</a>. Not sure which one you need? Read <a href="/blog/whatsapp-business-app-vs-api-shopify">WhatsApp Business app vs API for Shopify</a>. Comparing apps that bundle a widget? See <a href="/blog/best-whatsapp-apps-for-shopify">the best WhatsApp apps for Shopify</a>.</p>
 
 ${faqHtml(WHATSAPP_BUTTON_FAQS)}
 
@@ -4723,7 +4765,8 @@ ${faqHtml(FAKE_COD_FAQS, 'Frequently asked questions about fake COD orders on Sh
 
 <p>Related: <a href="/blog/cod-rto-benchmark-india-2026">COD and RTO benchmarks for India</a>, the <a href="/tools/rto-cost-calculator">RTO cost calculator</a>, <a href="/whatsapp-templates">WhatsApp templates for COD confirmation</a> and the <a href="/blog/shiprocket-engage-alternative">Shiprocket Engage alternative</a> for stores whose Engage app has gone.</p>
 `,
-  },  {
+  },
+  {
     id: 74,
     title: 'Shiprocket Engage Alternative for Shopify Stores (2027)',
     description:
@@ -4837,6 +4880,154 @@ ${faqHtml(FAKE_COD_FAQS, 'Frequently asked questions about fake COD orders on Sh
 ${faqHtml(SHIPROCKET_ENGAGE_FAQS, 'Frequently asked questions about Shiprocket Engage')}
 
 <p>Related: <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a>, <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternatives</a> and <a href="/compare/alternatives">entry price and Meta markup for 10 tools</a>.</p>
+`,
+  },
+  {
+    id: 75,
+    title: 'WhatsApp Business App vs API for Shopify',
+    description:
+      'WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees.',
+    summary: [
+      'Stay on the free app if you get under about 10 orders a day and can reply by hand.',
+      'Move to the API when you want order updates, COD checks or cart reminders to go out without anyone typing them.',
+      'You may not have to choose: Meta lets some businesses run the app and the API on one number, but broadcast lists stop working in the app.',
+      'The API has two costs, Meta’s fee for each message and the software that connects it to Shopify. For most small stores the software is the bigger one.',
+    ],
+    slug: 'whatsapp-business-app-vs-api-shopify',
+    date: '2026-12-15',
+    readTime: '9 min',
+    category: 'Guides',
+    author: 'Moksh Patel',
+    image: '/blog/whatsapp-business-app-vs-api-shopify.jpg',
+    imageWebp: '/blog/whatsapp-business-app-vs-api-shopify.webp',
+    imageAlt:
+      'WhatsApp Business app vs API cover by TopEdge AI: an inbox chat where a customer asks if an order has shipped and changes the delivery pincode',
+    keywords: [
+      'whatsapp business app vs api',
+      'whatsapp business app vs whatsapp business api',
+      'difference between whatsapp business app and api',
+      'whatsapp business api for shopify',
+      'whatsapp business app limits',
+    ],
+    faqHeading: 'Frequently asked questions about the WhatsApp Business app and API',
+    faqs: APP_VS_API_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>WhatsApp Business app vs API comes down to who presses send. The <strong>app is free</strong> and a person types every order message. The <strong>API sends them automatically</strong> from Shopify events, but you pay Meta per message (<strong>₹0.115 for an order update in India</strong>, checked 14 December 2026) plus a tool to connect it. Under about 10 orders a day, stay on the app. Past that, price the API.</p>
+</details>
+
+<p>We make <a href="/about">TopEdge AI</a>, a Shopify app that runs on the API, so we earn money when you move. The sections below also say when you should not. For the wider picture, start with our guide to <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>.</p>
+
+<h2>What is the difference between the WhatsApp Business app and the API?</h2>
+<p>The WhatsApp Business app is a phone app that people use. The WhatsApp Business API is a connection that software uses, and it has no screen of its own. Meta calls it the WhatsApp Business Platform, or Cloud API.</p>
+<p>For a Shopify store, that changes these things:</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>What you need</th><th>WhatsApp Business app</th><th>WhatsApp Business API</th></tr></thead>
+<tbody>
+<tr><td><strong>Order and shipping updates</strong></td><td>Typed by hand, one chat at a time</td><td>Sent when Shopify records the event</td></tr>
+<tr><td><strong>Automatic replies</strong></td><td>Greeting, away message and quick replies</td><td>Journeys, chatbots and AI, through your software</td></tr>
+<tr><td><strong>Messages to many people</strong></td><td>Lists of up to 256, only to people who saved your number</td><td>Approved templates to people who opted in, saved or not</td></tr>
+<tr><td><strong>Daily limit</strong></td><td>Not published as a daily number</td><td>250 new customers in 24 hours at first, then 2,000 and up</td></tr>
+<tr><td><strong>Team access</strong></td><td>One phone and four linked devices, up to 10 on a paid Meta plan</td><td>Set by the software you choose</td></tr>
+<tr><td><strong>Sees the Shopify order</strong></td><td>No</td><td>Yes, through a Shopify app</td></tr>
+<tr><td><strong>Cost</strong></td><td>Free to use</td><td>Meta’s fee per message, plus the software</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Sources: WhatsApp’s pages on <a href="https://whatsappbusiness.com/products/business-app-features/" target="_blank" rel="noopener noreferrer">Business app features</a>, <a href="https://faq.whatsapp.com/861663048350950" target="_blank" rel="noopener noreferrer">broadcast lists</a> and <a href="https://faq.whatsapp.com/395911122612120" target="_blank" rel="noopener noreferrer">multi-agent</a>, and Meta’s <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits" target="_blank" rel="noopener noreferrer">messaging limits</a>, all read 15 December 2026.</p>
+
+<h2>What the free WhatsApp Business app does well</h2>
+<p>Plenty of good stores run on it. It gives you a business profile, a catalog, labels to sort chats, saved quick replies, and automatic greeting and away messages.</p>
+<p>It is also the more personal option. A founder who answers “will this fit me?” in two minutes sells better than a template does.</p>
+<h3>The limits that catch Shopify stores</h3>
+<ul>
+<li><strong>It does not know an order happened.</strong> Nothing in the app reacts to a Shopify order, a COD order or an abandoned cart.</li>
+<li><strong>Broadcasts reach fewer people than the list shows.</strong> Only people who saved your number receive them. A new COD buyer has rarely saved a store’s number.</li>
+<li><strong>Free broadcasts may be capped.</strong> WhatsApp’s <a href="https://faq.whatsapp.com/1176325363861991" target="_blank" rel="noopener noreferrer">help page on broadcast limits</a> describes a limit of 35 free broadcast messages a month. It is rolling out in some countries. The page does not name them, or say whether the Business app is included.</li>
+<li><strong>Chats live on one account.</strong> Assigning chats to staff needs WhatsApp’s paid multi-agent feature.</li>
+</ul>
+<div class="mkt-blog-callout">
+<p><strong>TopEdge AI insight:</strong> Check your own cap before a sale. In WhatsApp, open Settings, then Broadcasts. If you see a monthly limit there, a campaign planned on broadcast lists may stop partway.</p>
+</div>
+<p>WhatsApp also offers paid Business Broadcasts inside the app, which can reach people who have not saved your number. Its features page says they are “available to eligible users in select countries”, so check whether your app shows them.</p>
+
+<h2>What the WhatsApp Business API adds for a Shopify store</h2>
+<p>The API lets an event in Shopify send a message. Someone places a COD order, and a confirm or cancel question goes out. A parcel ships, and the tracking link follows.</p>
+<picture><source type="image/webp" srcset="/blog/app-vs-api-journeys.webp"><img src="/blog/app-vs-api-journeys.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="TopEdge AI Journeys screen listing COD confirmation, order shipped, order delivered and cart recovery journeys, each with its channel, status and an on or off switch"></picture>
+<p class="mkt-blog-footnote">Journeys in the TopEdge AI dashboard, shown with a demo store. Each journey starts from a store event, such as an order or a left cart.</p>
+<p>The other gain is the inbox. Several people can answer the same number, with the order beside the chat. We cover that in <a href="/blog/whatsapp-shared-inbox-shopify-order-context">the shared inbox guide</a>.</p>
+<picture><source type="image/webp" srcset="/blog/app-vs-api-inbox.webp"><img src="/blog/app-vs-api-inbox.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="TopEdge AI inbox with a customer asking to switch COD order UT1901 to prepaid, and the reply giving the new total of ₹1,449 and a payment link"></picture>
+<p class="mkt-blog-footnote">The TopEdge AI inbox with demo data.</p>
+<h3>What the API asks of you in return</h3>
+<ul>
+<li><strong>Approved templates.</strong> Any message you send first, or more than 24 hours after the customer’s last one, must use a template Meta has approved.</li>
+<li><strong>Permission.</strong> You need the customer’s opt-in. Our <a href="/blog/whatsapp-opt-in-shopify-india">opt-in guide</a> has wording you can use.</li>
+<li><strong>A slow start.</strong> A new business portfolio can message 250 different customers in 24 hours. Verifying your business is one way to reach 2,000.</li>
+<li><strong>A bill.</strong> The app has none, so this is the real decision.</li>
+</ul>
+
+<h2>What the API costs a Shopify store in India each month</h2>
+<p>Meta’s part is small for order updates. An update is a utility message at ₹0.115, so three per order cost about 35 paise. A marketing message costs ₹0.8631. <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a> explains both rates.</p>
+<p>The software is the larger part. This table uses our own plans and assumes three updates per order: confirmed, shipped and delivered. It also assumes one minute to find the order, type and send each message by hand. Time yourself on five orders and change that number.</p>
+<div class="mkt-blog-table-wrap">
+<table class="mkt-blog-table--matrix">
+<thead><tr><th>Orders a month</th><th>Messages</th><th>Time by hand</th><th>API cost, before GST</th><th>Cost per hour saved</th></tr></thead>
+<tbody>
+<tr><td>30</td><td>90</td><td>1.5 hours</td><td>₹1,704</td><td>₹1,136</td></tr>
+<tr><td>100</td><td>300</td><td>5 hours</td><td>₹1,729</td><td>₹346</td></tr>
+<tr class="mkt-blog-row-key"><td>300</td><td>900</td><td>15 hours</td><td>₹3,493</td><td><strong>₹233</strong></td></tr>
+<tr><td>500</td><td>1,500</td><td>25 hours</td><td>₹3,562</td><td>₹142</td></tr>
+<tr><td>1,500</td><td>4,500</td><td>75 hours</td><td>₹6,026</td><td>₹80</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">API cost is the TopEdge AI plan before GST (Launch ₹1,694, Growth ₹3,389, Scale ₹5,508) plus ₹0.115 a message. Including 18% GST the plans are ₹1,999, ₹3,999 and ₹6,499 on <a href="/pricing">topedgeai.com</a>. On the Shopify App Store they are $19, $39 and $65, billed by Shopify in US dollars. Meta’s rate is from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>.</p>
+<p>Read the last column as a wage. If an hour of your time is worth less than that figure, keep typing. At 30 orders a month, paying ₹1,136 to save an hour makes no sense. At 500 orders, ₹142 an hour is hard to argue with.</p>
+<p>The table counts order updates only. Cart reminders and campaigns are marketing messages, so they cost more and should be judged on the sales they bring.</p>
+
+<h2>When should you move from the app to the API?</h2>
+<p>Move when two or more of these are true:</p>
+<ol>
+<li>You ship more than about 10 orders a day, and updates go out late or not at all.</li>
+<li>COD orders leave the warehouse before anyone has confirmed them.</li>
+<li>More than one person answers WhatsApp, and customers get two replies or none.</li>
+<li>You want cart reminders, which nobody can send by hand at 11 pm.</li>
+<li>You need to reach buyers who have not saved your number.</li>
+</ol>
+<h3>When to stay on the WhatsApp Business app</h3>
+<p>Stay if you get under about 10 orders a day and enjoy the chats. Stay if most buyers are repeat customers who already have your number. And stay if nobody on the team will have time to answer, because automation brings more replies, not fewer.</p>
+
+<h2>Can you keep the app and the API on one number?</h2>
+<p>Sometimes. Meta lets a business connect its existing app number to the API and carry on chatting from the phone. This is usually called coexistence. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/embedded-signup/onboarding-business-app-users" target="_blank" rel="noopener noreferrer">Meta’s guide</a> lists what changes:</p>
+<ul>
+<li><strong>Keeps working:</strong> one-to-one chats, calls, labels, quick replies and your catalog in the app. Messages sent from the app stay free.</li>
+<li><strong>Syncs:</strong> up to six months of one-to-one chats, if you agree to share them. Group chats do not sync.</li>
+<li><strong>Stops:</strong> broadcast lists. Old lists become read-only and you cannot make new ones.</li>
+<li><strong>Needs redoing:</strong> linked devices are disconnected, and you link them again. WhatsApp for Windows is not supported.</li>
+</ul>
+<p>The broadcast change surprises people most. If lists are how you sell today, have your first campaign template approved before you connect.</p>
+
+<h2>How to move a Shopify store to the WhatsApp Business API</h2>
+<ol>
+<li><strong>Pick the number.</strong> Use a new number if you want no risk to your current chats. Use coexistence if customers know the old one. With TopEdge AI, coexistence works only if your WhatsApp Business Account supports it.</li>
+<li><strong>Connect it.</strong> In TopEdge AI this is Settings, then WhatsApp, and Meta’s sign-up window. <a href="/docs/connect-whatsapp">The setup steps are in our docs</a>.</li>
+<li><strong>Verify your business with Meta.</strong> It is the simplest way past the 250-customer limit.</li>
+<li><strong>Submit three templates first:</strong> order confirmed, order shipped and COD confirmation.</li>
+<li><strong>Turn on one journey.</strong> Place a real test order and check the message on your own phone before adding the next.</li>
+</ol>
+<picture><source type="image/webp" srcset="/blog/app-vs-api-connection.webp"><img src="/blog/app-vs-api-connection.jpg" width="1200" height="675" loading="lazy" decoding="async" alt="TopEdge AI workspace settings showing a WhatsApp number connected on the WhatsApp Cloud API, with the business profile and a phone preview"></picture>
+<p class="mkt-blog-footnote">A connected WhatsApp number in TopEdge AI, shown with a demo store.</p>
+
+<h2>Where TopEdge AI fits, and where it does not</h2>
+<p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. The <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a> runs on the API and adds nothing to Meta’s message rates.</p>
+<p>Look elsewhere if you are not on Shopify, if you need phone calls to customers, or if you ship more than 1,500 orders a month, which is our largest published plan. <a href="/blog/best-whatsapp-apps-for-shopify">Our list of WhatsApp apps for Shopify</a> covers the other options.</p>
+<p><strong>Want to see it with your own orders?</strong> <a href="/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends.</p>
+
+${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Business app and API')}
+
+<p>Related: <a href="/blog/add-whatsapp-chat-button-shopify">how to add a WhatsApp chat button to Shopify</a> and <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation on WhatsApp</a>.</p>
 `,
   },
 ];
