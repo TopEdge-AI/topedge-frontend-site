@@ -229,8 +229,8 @@ export const SOURCES = {
     label: 'Kwik COD & Checkout on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 2 December 2026. Kwik COD & Checkout by GoKwik Commerce Solutions Pvt. Ltd. c/o Fineshift Software Inc., launched 17 May 2024, rated 4.7 from 397 reviews (363 five-star, 11 four-star, 2 three-star, 0 two-star, 21 one-star). One plan, Emerging, $35 a month (Shopify estimate ₹3,230.12 at 1 INR = 0.0108 USD), “3.5% applicable on transactions by payment aggregator”; features COD management, RTO intelligence data, RTO interventions, block COD for unlimited pincodes, discount and gift card application, UI customisation, order notifications, address prefill.',
-    verified: '2026-12-02',
+      'Read 2 December 2026. Kwik COD & Checkout by GoKwik Commerce Solutions Pvt. Ltd. c/o Fineshift Software Inc., launched 17 May 2024, rated 4.7 from 397 reviews (363 five-star, 11 four-star, 2 three-star, 0 two-star, 21 one-star). One plan, Emerging, $35 a month (Shopify estimate ₹3,230.12 at 1 INR = 0.0108 USD), “3.5% applicable on transactions by payment aggregator”; features COD management, RTO intelligence data, RTO interventions, block COD for unlimited pincodes, discount and gift card application, UI customisation, order notifications, address prefill. Re-read 16 December 2026 from India: rated 4.7 from 391 reviews; one plan, Emerging, ₹3,226.43 a month as Shopify’s estimate ($35 in the page HTML) plus “3.5% applicable on transactions by payment aggregator”; features list COD management, RTO intelligence, partial COD, COD fees and address prefill.',
+    verified: '2026-12-16',
   },
   aisensyPricing: {
     id: 'aisensyPricing',
@@ -310,8 +310,8 @@ export const SOURCES = {
     label: 'TopEdge AI on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 9 November 2026 from India: Launch ₹1,785.53 a month or ₹17,103.49 a year, Growth ₹3,665.03 or ₹35,146.74, Scale ₹6,108.39 or ₹58,640.55, as Shopify’s INR estimates at 1 INR = 0.0106 USD, billed in the store’s billing currency. The Partner Dashboard prices behind them are $19, $39 and $65 a month and $182, $374 and $624 a year. Limits match the website plans: 100, 800 and 1,500 orders and 3,000, 15,000 and 30,000 campaign plus email sends per cycle; Journey Branch and COD to prepaid on Growth and Scale; 14-day free trial. 0 reviews. Re-read 1 December 2026 from India: Launch ₹1,766.13 a month (₹16,917.64 a year), Growth ₹3,625.21 (₹34,764.83), Scale ₹6,042.02 (₹58,003.35), Shopify’s estimates at 1 INR = 0.0108 USD; overall rating still 0. Re-read 3 December 2026: “TopEdge AI: WA COD & Cart”, from ₹1,758.97 a month as Shopify’s estimate at 1 INR = 0.0108 USD, free trial, rating 0.0 from 0 reviews; works with Checkout, Gmail, Google Gemini and OpenAI. Re-read 5 December 2026: the listing still shows 0 reviews (rating displayed as 0.0 out of 5 stars, no aggregateRating in its structured data).',
-    verified: '2026-12-05',
+      'Read 9 November 2026 from India: Launch ₹1,785.53 a month or ₹17,103.49 a year, Growth ₹3,665.03 or ₹35,146.74, Scale ₹6,108.39 or ₹58,640.55, as Shopify’s INR estimates at 1 INR = 0.0106 USD, billed in the store’s billing currency. The Partner Dashboard prices behind them are $19, $39 and $65 a month and $182, $374 and $624 a year. Limits match the website plans: 100, 800 and 1,500 orders and 3,000, 15,000 and 30,000 campaign plus email sends per cycle; Journey Branch and COD to prepaid on Growth and Scale; 14-day free trial. 0 reviews. Re-read 1 December 2026 from India: Launch ₹1,766.13 a month (₹16,917.64 a year), Growth ₹3,625.21 (₹34,764.83), Scale ₹6,042.02 (₹58,003.35), Shopify’s estimates at 1 INR = 0.0108 USD; overall rating still 0. Re-read 3 December 2026: “TopEdge AI: WA COD & Cart”, from ₹1,758.97 a month as Shopify’s estimate at 1 INR = 0.0108 USD, free trial, rating 0.0 from 0 reviews; works with Checkout, Gmail, Google Gemini and OpenAI. Re-read 5 December 2026: the listing still shows 0 reviews (rating displayed as 0.0 out of 5 stars, no aggregateRating in its structured data). Re-read 16 December 2026 from India: TopEdge AI: WhatsApp Cart, COD, launched 30 September 2026, 0 reviews; Launch ₹1,751.49 ($19), Growth ₹3,595.17 ($39), Scale ₹5,991.94 ($65) a month as Shopify’s estimates; 14-day free trial; COD to prepaid from Growth.',
+    verified: '2026-12-16',
   },
   shopifyAppPricingDocs: {
     id: 'shopifyAppPricingDocs',
@@ -876,8 +876,8 @@ export const SOURCES = {
     label: 'Releasit COD Form & Upsells on the Shopify App Store',
     publisher: 'Shopify',
     claim:
-      'Releasit COD Form & Upsells, developer Releasit, rated 4.9 from 2,419 reviews, launched 31 August 2021, carries the Built for Shopify badge and is free to install. Subtitle reads "Cash on Delivery Form for Dropshipping: Upsells, OTP, SMS". Paid tiers shown at ₹1,090.63, ₹2,846.65 and ₹6,643.44 per month. Shopify’s own Upsell and bundles category page lists it first among recommended apps in that category.',
-    verified: '2026-11-03',
+      'Releasit COD Form & Upsells, developer Releasit, rated 4.9 from 2,419 reviews, launched 31 August 2021, carries the Built for Shopify badge and is free to install. Subtitle reads "Cash on Delivery Form for Dropshipping: Upsells, OTP, SMS". Paid tiers shown at ₹1,090.63, ₹2,846.65 and ₹6,643.44 per month. Shopify’s own Upsell and bundles category page lists it first among recommended apps in that category. Re-read 16 December 2026 from India: rated 4.9 from 2,385 reviews. Forever Free for 60 orders a month; Premium ₹1,059.19 a month for 420 orders; Enterprise ₹2,764.59 ($29.99 in the page HTML) for 10,000 orders; Unlimited ₹6,451.94. INR figures are Shopify’s estimates; billed in USD. The form is a 1-click COD form that skips Shopify Checkout, with upsells and OTP by SMS or WhatsApp; partial deposits run through a separate Releasit COD Fee & Partial Pay app.',
+    verified: '2026-12-16',
   },
   kachingBundlesListing: {
     id: 'kachingBundlesListing',
@@ -1838,6 +1838,69 @@ export const SOURCES = {
     claim:
       'Read 15 December 2026. Business app features: business profile, greeting message, away messages, quick replies, labels, catalog and cart. Business Broadcasts reach people who have not saved your number and can be scheduled, “available to eligible users in select countries”.',
     verified: '2026-12-15',
+  },
+  chatyAppStore: {
+    id: 'chatyAppStore',
+    url: 'https://apps.shopify.com/chaty',
+    label: 'Chaty Chat Buttons & WhatsApp on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 16 December 2026 from India. Chaty Chat Buttons & WhatsApp, rated 4.9 from 340 reviews. Free plan for up to 500 visitors a month; one widget carries WhatsApp and other chat channels. It is one of the two apps Google’s AI Overview cited for “how to add whatsapp chat button to shopify” that day.',
+    verified: '2026-12-16',
+  },
+  skWhatsappButtonAppStore: {
+    id: 'skWhatsappButtonAppStore',
+    url: 'https://apps.shopify.com/whatsapp-chat-button-squadkin',
+    label: 'SK: WhatsApp Chat Button on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 16 December 2026 from India. SK: WhatsApp Chat Button, rated 4.8 from 86 reviews. Free plan with a chat pop-up, a welcome message and auto-open triggers.',
+    verified: '2026-12-16',
+  },
+  shopifyLiquidUrlEncode: {
+    id: 'shopifyLiquidUrlEncode',
+    url: 'https://shopify.dev/docs/api/liquid/filters/url_encode',
+    label: 'Shopify’s Liquid reference for the url_encode filter',
+    publisher: 'Shopify',
+    claim:
+      'Read 16 December 2026. url_encode converts URL-unsafe characters in a string to percent-encoded characters. The Liquid shop object’s url is the full store URL with https; product.url is the relative URL of the product. Dawn’s main-product section offers a custom_liquid block labelled “Liquid code” / Custom Liquid in the theme editor.',
+    verified: '2026-12-16',
+  },
+  razorpayCodAppStore: {
+    id: 'razorpayCodAppStore',
+    url: 'https://apps.shopify.com/razorpay-checkout',
+    label: 'Razorpay COD & Magic Checkout on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 16 December 2026 from India. Razorpay COD & Magic Checkout, launched 8 August 2024, rated 1.7 from 38 reviews. Free to install; pricing points to Razorpay’s own pricing page; billed in USD. Listing names an embedded checkout, 200M+ saved addresses, OTP login and a COD on/off toggle by shipping method.',
+    verified: '2026-12-16',
+  },
+  codfirmAppStore: {
+    id: 'codfirmAppStore',
+    url: 'https://apps.shopify.com/cod-order-confirmation-1',
+    label: 'Cashfree CODFIRM on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 16 December 2026 from India. Cashfree CODFIRM (developer CODFIRM), launched 9 October 2020, rated 4.6 from 50 reviews. Free plan under 100 COD orders a month plus $0.02 per COD order in India; Pro ₹460.92 a month; Premium ₹920.92 a month (+$0.01 per OTP for customer login); Enterprise ₹4,609.19 a month with $0.01 per COD order in India. INR figures are Shopify’s estimates; billed in USD. Features: OTP on checkout, hide COD by pincode and other rules, COD to prepaid, WhatsApp alerts.',
+    verified: '2026-12-16',
+  },
+  hillteckAppStore: {
+    id: 'hillteckAppStore',
+    url: 'https://apps.shopify.com/cod-order-verification',
+    label: 'Hillteck: Verify COD Orders on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 16 December 2026 from India. Hillteck: Verify COD Orders, launched 18 June 2020, rated 4.8 from 152 reviews. Free to install, additional charges may apply, billed in USD. Features: automated IVR calls and WhatsApp verification, Shopify order labels, COD to prepaid.',
+    verified: '2026-12-16',
+  },
+  codKingAppStore: {
+    id: 'codKingAppStore',
+    url: 'https://apps.shopify.com/cash-on-delivery-cod-order-confirmation',
+    label: 'COD King, Part COD & OTP Verify on the Shopify App Store',
+    publisher: 'Shopify App Store',
+    claim:
+      'Read 16 December 2026 from India. COD King, Part COD & OTP Verify by Notifik Technologies LLP, launched 20 May 2021, rated 5.0 from 1,035 reviews. Free to install: WhatsApp and SMS charged per message, 1.5% on partially paid orders, COD form up to 60 orders. Pro ₹920.92 a month: 0.8% on partially paid orders, 500 COD form orders, messages ₹0.3 in India. Enterprise ₹3,595.17 a month: 0.5%, own WhatsApp number at $0.001 a message plus Meta’s fee. INR figures are Shopify’s estimates; billed in USD. Features: COD form, OTP by SMS or WhatsApp, partial COD, WhatsApp/SMS/IVR confirmation, COD fees, prepaid discounts.',
+    verified: '2026-12-16',
   },
 } as const satisfies Record<string, Source>;
 

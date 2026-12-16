@@ -1,0 +1,14 @@
+== /blog/best-cod-app-for-shopify-india
+Overall quality:       93/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 0.87
+  Repetition:          24/100 (higher = worse)
+  Tokens:              3240 (567 unique)
+== /blog/add-whatsapp-chat-button-shopify
+Overall quality:       84/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 0.51
+  Repetition:          22/100 (higher = worse)
+  Tokens:              1803 (459 unique)

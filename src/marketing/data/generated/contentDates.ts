@@ -8,7 +8,7 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-03',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-15',
+  blogPosts: '2026-12-16',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-07',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -64,6 +64,7 @@ export const BLOG_DATES_BY_SLUG = {
   "how-to-stop-fake-cod-orders-shopify": "2026-12-10",
   "shiprocket-engage-alternative": "2026-12-13",
   "whatsapp-business-app-vs-api-shopify": "2026-12-15",
+  "best-cod-app-for-shopify-india": "2026-12-16",
   "best-shopify-upsell-apps": "2026-11-03",
   "shopify-seo-experts": "2026-11-03",
   "best-shopify-development-companies-india": "2026-11-22"

@@ -20,7 +20,7 @@ They live in `00-BLOG-ENGINE-RULES.md` (which post today, the four-test gate, fr
 | Day | Date | Cluster | Slug | Title (before " \| TopEdge AI") | Main query | Status |
 |---|---|---|---|---|---|---|
 | 28 | Tue 15 Dec | B. Set up and switching | /blog/whatsapp-business-app-vs-api-shopify | WhatsApp Business App vs API for Shopify | whatsapp business app vs api | Done 15 Dec, 7171ffd |
-| 29 | Wed 16 Dec | E. App lists | /blog/best-shopify-cod-apps-india | Best Shopify COD Apps for India (2027) | best cod app for shopify india | |
+| 29 | Wed 16 Dec | E. App lists | /blog/best-cod-app-for-shopify-india (slug changed to the query words, 16 Dec) | Best COD App for Shopify India (2027): 7 Picks | best cod app for shopify india | Done 16 Dec, commit in PLAN-AND-LOG Day 29 row |
 | 30 | Thu 17 Dec | E. App lists | /blog/best-shopify-order-tracking-apps-india | Best Shopify Order Tracking Apps India (2027) | best shopify order tracking app | |
 | 31 | Fri 18 Dec | C. Repeat revenue | /blog/ecommerce-sale-calendar-india-2027 | Ecommerce Sale Calendar India 2027 | ecommerce sale calendar 2027 india | |
 | 32 | Sat 19 Dec | C. Repeat revenue | /blog/increase-repeat-purchase-shopify-whatsapp | How to Get Repeat Customers on Shopify | how to increase repeat customers shopify | |
@@ -125,6 +125,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Rivals covering it (14 Dec):** Kanal (AOV, examples), Kaching (AOV cluster)
 
 ### Day 29, Wed 16 Dec 2026: /blog/best-shopify-cod-apps-india **Gate:**
+- **Built 16 Dec as /blog/best-cod-app-for-shopify-india.** Title "Best COD App for Shopify India (2027): 7 Picks", per DAILY-PROMPT 7.1 (query words in slug, title and H1). Gate (b), (c), (d) pass: see seo-audit/2026-12-16/questions.md. Gap table: seo-audit/2026-12-16/page-audits/best-cod-app-for-shopify-india/gap.md.
 - **Title:** Best Shopify COD Apps for India (2027) | TopEdge AI (51 characters)
 - **H1:** Best Shopify COD Apps for India (2027)
 - **Meta description (draft):** Best Shopify COD apps for India in 2027: COD confirmation, fake order checks and COD to prepaid, with prices read on each App Store page and who each fits. (155 characters)

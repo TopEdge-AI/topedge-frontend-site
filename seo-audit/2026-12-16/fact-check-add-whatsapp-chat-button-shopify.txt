@@ -1,0 +1,12 @@
+# Fact-check, 2026-12-16
+
+## /blog/add-whatsapp-chat-button-shopify
+
+Numbers found: 24 traced to sources.ts, 0 to our catalog, **4 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **919876543210**: An Indian number looks like this:. https://wa.me/919876543210?text=Hi%21%20I%20have%20a%20question%20about%20my%20order. .
+- **919876543210**: Stripped down, it is this:. <a href="https://wa.me/919876543210?text=Hi" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" style="position:fixed;right:20px;bottom:20px;z-index:9999">Chat on WhatsApp...
+- **9999**: Stripped down, it is this:. <a href="https://wa.me/919876543210?text=Hi" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" style="position:fixed;right:20px;bottom:20px;z-index:9999">Chat on WhatsApp...
+- **919876543210**: Paste the code below, change the number to yours, and save.. <a href="https://wa.me/919876543210?text={{ 'Hi, I want to order ' | append: product.title | append: ' ' | append: shop.url | append: product.url | url_enco...

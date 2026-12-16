@@ -58,7 +58,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'How do I automate WhatsApp abandoned cart reminders on Shopify without getting banned?',
         answer:
-          'Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Read 5 December 2026.',
+          'Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Checked 5 December 2026.',
       },
       {
         question: 'Is WhatsApp better than email for abandoned cart recovery?',
@@ -96,7 +96,7 @@ export const blogPosts: BlogPost[] = [
 <summary>Direct answer</summary>
 <p><strong>WhatsApp abandoned cart recovery</strong> on Shopify sends timed reminders, each carrying a resume-checkout link, to shoppers who did not pay.</p>
 <p>Four things have to line up. You detect the right abandonment event. You hold a logged opt-in. You send an approved marketing template. A completed order suppresses everything still queued.</p>
-<p>Cost in India: <strong>₹0.8631</strong> per delivered reminder on Meta’s marketing card, so a capped three-step sequence is <strong>₹2.59</strong> at most. Rates re-read <strong>5 December 2026</strong>.</p>
+<p>Cost in India: <strong>₹0.8631</strong> per delivered reminder on Meta’s marketing card, so a capped three-step sequence is <strong>₹2.59</strong> at most. Rates checked <strong>5 December 2026</strong>.</p>
 <p>Nobody is banned for doing this correctly. The real risk is <a href="#automate-without-getting-banned">template pausing and a capped messaging limit</a>. Still choosing software? Start with the <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery India</a> shortlist.</p>
 </details>
 
@@ -171,7 +171,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Source for the price row: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing</a> (read 20 November 2026) and <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s rate card</a> (re-read 16 November 2026). At the 1 INR = 0.0106 USD rate Shopify used on our own listing on 9 November, $0.024 is about ₹2.26, so Shopify’s per-message price is roughly 2.6 times Meta’s (Estimate: the exchange rate moves).</p>
+<p>Source for the price row: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing</a> (checked 20 November 2026) and <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s rate card</a> (checked 16 November 2026). At the 1 INR = 0.0106 USD rate Shopify used on our own listing on 9 November, $0.024 is about ₹2.26, so Shopify’s per-message price is roughly 2.6 times Meta’s (Estimate: the exchange rate moves).</p>
 <p><strong>When Shopify is enough:</strong> most of your buyers subscribe to marketing, you sell mostly prepaid, and you only need reminders. <strong>When it is not:</strong> COD is a large share of orders, you want <a href="/shopify-whatsapp-order-notifications">order updates on WhatsApp</a> from the same number, or many checkouts come from shoppers who never ticked the marketing box. The full costs are in <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a>.</p>
 
 <h2>How WhatsApp abandoned cart recovery works on Shopify</h2>
@@ -333,7 +333,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>How many WhatsApp messages can a Shopify store send per day?</h3>
 <p>A new business portfolio can message <strong>250</strong> unique people in a moving 24 hours, outside a customer service window.</p>
-<p>From there Meta’s published ladder is <strong>2,000</strong>, then <strong>10,000</strong>, then <strong>100,000</strong>, then unlimited. Read 5 December 2026.</p>
+<p>From there Meta’s published ladder is <strong>2,000</strong>, then <strong>10,000</strong>, then <strong>100,000</strong>, then unlimited. Checked 5 December 2026.</p>
 <p>You reach 2,000 by one of three scaling paths: verify your business, have the partner who onboarded you verify it, or deliver 2,000 messages to unique numbers in a 30-day moving window “using templates with a high quality rating”.</p>
 <p>After 2,000 it is automatic, on two conditions Meta states: you send high-quality messages across every number and template, and in the last 7 days you used at least half your current limit. Meet both and the limit moves up one level within six hours.</p>
 <p>What this means for a store at our ICP size: at 100 to 1,500 orders a month, a capped cart sequence sits well inside 250 a day, so the limit is almost never your constraint. The constraint is the quality rating, because it gates the limit.</p>
@@ -484,7 +484,7 @@ export const blogPosts: BlogPost[] = [
 </details>
 <details>
 <summary>How do I automate WhatsApp abandoned cart reminders on Shopify without getting banned?</summary>
-<p>Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Read 5 December 2026.</p>
+<p>Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Checked 5 December 2026.</p>
 </details>
 <details>
 <summary>Is WhatsApp better than email for abandoned cart recovery?</summary>
@@ -516,7 +516,7 @@ export const blogPosts: BlogPost[] = [
 <p>Shopify abandoned cart recovery is not a single email template. Detect the right abandonment event, message on channels customers actually use, respect WhatsApp consent and template rules, suppress completed purchases, and answer replies like a store, not a broadcast tool.</p>
 <p>Put a WhatsApp recovery journey live from <a href="/features/journeys">Journeys</a>, size it with the <a href="/tools/cart-recovery-calculator">cart recovery calculator</a>, compare tools in <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery India</a>, review <a href="/pricing">pricing</a>, or <a href="/signup">start free</a>. Related: <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a> (pillar), <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation</a>, <a href="/blog/whatsapp-shared-inbox-shopify-order-context">shared inbox with Shopify orders</a>.</p>
 <p>Before you send a single reminder, set up consent properly: <a href="/blog/whatsapp-opt-in-shopify-india">WhatsApp opt-in for Shopify India</a>.</p>
-<p class="mkt-blog-footnote">Baymard average cart abandonment rate (70.22%) from <a href="https://baymard.com/blog/cart-abandonment-rate" target="_blank" rel="noopener noreferrer">baymard.com/lists/cart-abandonment-rate</a> (updated Sep 22, 2025). Shopify abandoned-checkout timing and suppression rules from <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify Help Center</a>. WhatsApp opt-in, templates, and marketing category examples from Meta WhatsApp Business Platform docs; template quality ratings and messaging limits re-read 22 November 2026. Shopify Messaging WhatsApp scope and price from Shopify’s Changelog and Help Center, read 20 November 2026. Re-check Meta and Shopify docs before production launches. Policies and defaults change.</p>
+<p class="mkt-blog-footnote">Baymard average cart abandonment rate (70.22%) from <a href="https://baymard.com/blog/cart-abandonment-rate" target="_blank" rel="noopener noreferrer">baymard.com/lists/cart-abandonment-rate</a> (updated Sep 22, 2025). Shopify abandoned-checkout timing and suppression rules from <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts" target="_blank" rel="noopener noreferrer">Shopify Help Center</a>. WhatsApp opt-in, templates, and marketing category examples from Meta WhatsApp Business Platform docs; template quality ratings and messaging limits checked 22 November 2026. Shopify Messaging WhatsApp scope and price from Shopify’s Changelog and Help Center, checked 20 November 2026. Re-check Meta and Shopify docs before production launches. Policies and defaults change.</p>
 `,
   },
   {
@@ -1161,7 +1161,7 @@ export const blogPosts: BlogPost[] = [
 <thead><tr><th>Tool</th><th>Platform fee a month</th><th>Published markup on Meta's lines</th><th>Indicative all-in before GST</th></tr></thead>
 <tbody>
 <tr><td><strong>TopEdge AI Growth</strong></td><td>₹3,999 incl. GST (₹3,389 before GST; ₹3,199 incl. GST yearly)</td><td>0%</td><td><strong>About ₹12,422</strong></td></tr>
-<tr><td>Interakt Shopify Growth</td><td>₹3,852.99 on the Shopify App Store (Shopify’s rupee estimate, read 9 Nov 2026). AI agents need Premier at ₹9,303.55</td><td>Own rates on Growth: ₹0.958 marketing, ₹0.150 utility, ₹0.128 service, about 11% to 30% above Meta. ₹10,061 of message cost on this volume</td><td><strong>About ₹13,914</strong> without AI, about ₹19,258 on Premier with AI agents</td></tr>
+<tr><td>Interakt Shopify Growth</td><td>₹3,852.99 on the Shopify App Store (Shopify’s rupee estimate, checked 9 Nov 2026). AI agents need Premier at ₹9,303.55</td><td>Own rates on Growth: ₹0.958 marketing, ₹0.150 utility, ₹0.128 service, about 11% to 30% above Meta. ₹10,061 of message cost on this volume</td><td><strong>About ₹13,914</strong> without AI, about ₹19,258 on Premier with AI agents</td></tr>
 <tr><td>AiSensy</td><td>Basic ₹1,500 to Pro ₹3,200, plan dependent</td><td>₹1.09 marketing and ₹0.145 utility and service, about 26% above Meta on both lines. ₹11,408 of message cost, +₹2,374 on this volume</td><td><strong>From about ₹12,908 on Basic</strong></td></tr>
 <tr><td>Zoko Plus</td><td>$79.99 (about ₹7,500) + $15 per agent above 5</td><td>5,000 conversations included, then metered</td><td><strong>From about ₹16,550</strong></td></tr>
 <tr><td>Bitespeed</td><td>Not published</td><td>Not published</td><td><strong>Ask for a written quote</strong></td></tr>
@@ -1171,7 +1171,7 @@ export const blogPosts: BlogPost[] = [
 </div>
 <p>Read it for shape rather than for a winner. At this volume the Meta line is roughly <strong>69%</strong> of a 0% markup bill, which means two things follow: a subscription gap of a thousand rupees barely registers, and a percentage markup on the Meta line is the only fee that grows with your best month. If a vendor does not publish what it adds per message, that is the question to ask before the demo.</p>
 <p>For the four options an Indian store actually chooses between, including the two free ones, see <a href="/whatsapp-app-for-shopify">the full WhatsApp suite for Shopify</a>.</p>
-<p class="mkt-blog-footnote">Meta rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's pricing documentation</a>. Competitor figures from each vendor's own published page: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt</a> and <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy</a> read 7 November 2026, <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">Dondy</a> 8 November 2026 and <a href="https://apps.shopify.com/whatsapp-button-chat" target="_blank" rel="noopener noreferrer">Zoko's Shopify listing</a> 21 October 2026. Bitespeed publishes no prices. Dollar prices are converted at ₹93.92, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026, and move with it. These are modelled totals on one volume assumption, not quotes: run the same arithmetic on your real order count and send volume before choosing.</p>
+<p class="mkt-blog-footnote">Meta rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's pricing documentation</a>. Competitor figures from each vendor's own published page: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt</a> and <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy</a> checked 7 November 2026, <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">Dondy</a> 8 November 2026 and <a href="https://apps.shopify.com/whatsapp-button-chat" target="_blank" rel="noopener noreferrer">Zoko's Shopify listing</a> 21 October 2026. Bitespeed publishes no prices. Dollar prices are converted at ₹93.92, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026, and move with it. These are modelled totals on one volume assumption, not quotes: run the same arithmetic on your real order count and send volume before choosing.</p>
 
 <h2>What does “best” mean for Indian D2C?</h2>
 <p>Indian Shopify brands optimize for RTO, COD, ₹ unit economics, and Meta template approvals, not generic chatbot demos. Rank tools by whether carts and orders drive journeys automatically, and whether CX can see the same truth.</p>
@@ -1183,7 +1183,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 <p>Those four questions are deliberately answerable in a demo, which is their point. “Is it good for Indian D2C” is not a question a vendor can fail. “Show me a cart reminder with the real line items from the cart I just abandoned, then place the order and show me the next two messages cancelling” is.</p>
 <p><strong>Add a fifth that costs more than the other four combined:</strong> what does this add to Meta’s own rates? The India reference points are ₹0.8631 per delivered marketing template and ₹0.1150 per utility or service message, with the first 1,000 service messages a month per number free since 1 October 2026. Ask for the figure in rupees on the plan you are being quoted, not a yes or no on whether there is a markup.</p>
-<p>The published answers already differ sharply. Read on 7 November 2026, AiSensy lists Indian marketing messages at ₹1.09 and utility at ₹0.145, about 26% over Meta’s ₹0.8631 and ₹0.1150. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth rate card</a> lists ₹1.0357 and ₹0.1495, 20% and 30% over. Interakt Growth lists ₹0.958 and ₹0.150. Updatrr states in writing that it adds nothing. BiteSpeed publishes no prices at all, because its pricing page redirects to a demo form (<a href="/blog/bitespeed-pricing-india">what Bitespeed is reported to cost</a>). A vendor’s willingness to put this in writing tells you most of what you need before the call.</p>
+<p>The published answers already differ sharply. On 7 November 2026, AiSensy lists Indian marketing messages at ₹1.09 and utility at ₹0.145, about 26% over Meta’s ₹0.8631 and ₹0.1150. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth rate card</a> lists ₹1.0357 and ₹0.1495, 20% and 30% over. Interakt Growth lists ₹0.958 and ₹0.150. Updatrr states in writing that it adds nothing. BiteSpeed publishes no prices at all, because its pricing page redirects to a demo form (<a href="/blog/bitespeed-pricing-india">what Bitespeed is reported to cost</a>). A vendor’s willingness to put this in writing tells you most of what you need before the call.</p>
 
 <h2>How should you score each WhatsApp vendor?</h2>
 <ol>
@@ -1303,12 +1303,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'What does one RTO cost an Indian D2C brand?',
         answer:
-          '₹180 to ₹240 in direct logistics per returned parcel, on Amazon Shipping India’s illustrative estimate (read 26 November 2026). Counting the ad spend written off on that order, ClickPost puts the fully loaded cost at ₹450 to ₹900, as quoted by First Resort. Put your own lanes into the TopEdge AI RTO cost calculator for your number.',
+          '₹180 to ₹240 in direct logistics per returned parcel, on Amazon Shipping India’s illustrative estimate (checked 26 November 2026). Counting the ad spend written off on that order, ClickPost puts the fully loaded cost at ₹450 to ₹900, as quoted by First Resort. Put your own lanes into the TopEdge AI RTO cost calculator for your number.',
       },
       {
         question: 'How much higher is COD RTO than prepaid RTO in India?',
         answer:
-          'Many times higher. GoKwik puts COD RTO near 26% against under 2% for prepaid (via First Resort), and in Unicommerce’s 2025 festive quarter COD orders returned at 58% against under 15% for prepaid, both read 26 November 2026. That gap is why the prepaid offer belongs inside the confirmation flow.',
+          'Many times higher. GoKwik puts COD RTO near 26% against under 2% for prepaid (via First Resort), and in Unicommerce’s 2025 festive quarter COD orders returned at 58% against under 15% for prepaid, both checked 26 November 2026. That gap is why the prepaid offer belongs inside the confirmation flow.',
       },
       {
         question: 'What does WhatsApp COD confirmation cost per order in India?',
@@ -1342,7 +1342,7 @@ export const blogPosts: BlogPost[] = [
 <p>To reduce RTO in ecommerce, stop the order before it ships: confirm every cash on delivery order on WhatsApp within minutes, hold the ones nobody confirms, and move buyers to prepaid. A confirmation costs Meta’s <strong>₹0.1150</strong>; a returned parcel costs <strong>₹180 to ₹240</strong> in logistics alone.</p>
 </details>
 
-<p><strong>Sources re-read 26 November 2026:</strong> Unicommerce’s India D2C Report 2026, Amazon Shipping India’s RTO and NDR guides, and the GoKwik and ClickPost figures compiled by First Resort. The full India numbers sit in our <a href="/blog/cod-rto-benchmark-india-2026">2026 COD and RTO benchmark</a>, and the tool view is on <a href="/rto-reduction-shopify">RTO reduction for Shopify</a>.</p>
+<p><strong>Sources checked 26 November 2026:</strong> Unicommerce’s India D2C Report 2026, Amazon Shipping India’s RTO and NDR guides, and the GoKwik and ClickPost figures compiled by First Resort. The full India numbers sit in our <a href="/blog/cod-rto-benchmark-india-2026">2026 COD and RTO benchmark</a>, and the tool view is on <a href="/rto-reduction-shopify">RTO reduction for Shopify</a>.</p>
 
 <h2>How do you reduce RTO in ecommerce in India without removing COD?</h2>
 <p>You reduce RTO without removing COD by catching the order that was never going to be accepted before it leaves your warehouse, because most RTO on Indian COD orders is decided at checkout, not on the road.</p>
@@ -1559,7 +1559,7 @@ export const blogPosts: BlogPost[] = [
 <p>Start with the <a href="/features/cod-confirmation">WhatsApp COD confirmation feature</a>, build the rest on <a href="/features/journeys">Journeys</a>, and wire Shopify via <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a>. See outcomes on <a href="/customers">customers</a> or <a href="/contact">contact</a> the team.</p>
 
 <p>Related: <a href="/blog/cod-rto-benchmark-india-2026">the 2026 India RTO benchmark</a>, <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">cart recovery on the same canvas</a> and <a href="/blog/profitable-ecommerce-business-india">what RTO does to net margin</a>. Moving off Shiprocket’s WhatsApp tool? See the <a href="/blog/shiprocket-engage-alternative">Shiprocket Engage alternative</a> guide.</p>
-<p class="mkt-blog-footnote">Sources and further reading, re-read 26 November 2026 unless marked. India RTO benchmarks (410M+ shipments, 6,000+ brands): <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a>. RTO cost lines and delivery-speed data: <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s RTO guide</a>; NDR timing: its <a href="https://shipping.amazon.in/blog/what-is-ndr-in-shipping-india" target="_blank" rel="noopener noreferrer">NDR guide</a>. Intent-versus-logistics split, COD and prepaid RTO, cash share and fully loaded cost: GoKwik and ClickPost data compiled by <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a>. Per-message rates, category rules and the free tier of 1,000 service messages: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing documentation</a> (India card re-read 16 November 2026). Template categories and rejection reasons: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a> (read 21 October 2026). The Hinglish template copy above is illustrative: every template still needs your own Meta approval before it can send.</p>
+<p class="mkt-blog-footnote">Sources and further reading, checked 26 November 2026 unless marked. India RTO benchmarks (410M+ shipments, 6,000+ brands): <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a>. RTO cost lines and delivery-speed data: <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s RTO guide</a>; NDR timing: its <a href="https://shipping.amazon.in/blog/what-is-ndr-in-shipping-india" target="_blank" rel="noopener noreferrer">NDR guide</a>. Intent-versus-logistics split, COD and prepaid RTO, cash share and fully loaded cost: GoKwik and ClickPost data compiled by <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a>. Per-message rates, category rules and the free tier of 1,000 service messages: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing documentation</a> (India card checked 16 November 2026). Template categories and rejection reasons: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a> (checked 21 October 2026). The Hinglish template copy above is illustrative: every template still needs your own Meta approval before it can send.</p>
 `,
   },
   {
@@ -1893,7 +1893,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'Is there a free Zoko alternative?',
         answer:
-          'No fully free one for Shopify automation. AiSensy has a Free Forever plan that cannot send broadcasts, and Gupshup charges a ₹0 platform fee but bills every message from a prepaid wallet (both read 3 December 2026). TopEdge AI has a 14-day trial capped at 20 orders and 200 sends. Meta charges for template messages on every tool.',
+          'No fully free one for Shopify automation. AiSensy has a Free Forever plan that cannot send broadcasts, and Gupshup charges a ₹0 platform fee but bills every message from a prepaid wallet (both checked 3 December 2026). TopEdge AI has a 14-day trial capped at 20 orders and 200 sends. Meta charges for template messages on every tool.',
       },
       {
         question: 'What is the best Zoko alternative for Shopify?',
@@ -1903,7 +1903,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'Does Zoko charge for COD confirmation?',
         answer:
-          'No. Zoko’s 11 pre-built flows, including double-confirm COD orders and convert COD to prepaid, are free on every plan, read 3 December 2026. Editing a pre-built flow turns it into a premium flow at $5.99 a month. TopEdge AI includes COD confirmation on every plan and COD to prepaid from Growth.',
+          'No. Zoko’s 11 pre-built flows, including double-confirm COD orders and convert COD to prepaid, are free on every plan, checked 3 December 2026. Editing a pre-built flow turns it into a premium flow at $5.99 a month. TopEdge AI includes COD confirmation on every plan and COD to prepaid from Growth.',
       },
       {
         question: 'Is Zoko cheaper than TopEdge AI?',
@@ -1943,10 +1943,10 @@ export const blogPosts: BlogPost[] = [
 <p>The best Zoko alternative depends on why you are leaving Zoko.</p>
 <p>For an Indian Shopify store that ships COD and wants a rupee bill sized by orders, it is <strong>TopEdge AI</strong>: ₹1,999 to ₹6,499 a month including GST, or $19 to $65 on the Shopify App Store.</p>
 <p>Zoko itself bills <strong>$49.99 to $139.99 a month</strong> in US dollars, about <strong>₹4,628 to ₹12,960</strong> on its Shopify listing.</p>
-<p>Stay on Zoko if you sell from a catalog inside the chat. Read on <strong>3 December 2026</strong>.</p>
+<p>Stay on Zoko if you sell from a catalog inside the chat. Checked <strong>3 December 2026</strong>.</p>
 </details>
 
-<p>Prices come from each vendor’s own pricing page and Shopify App Store listing, read on 3 December 2026. TopEdge AI sells one of the tools below, so we say plainly where another tool is the better pick. More boards are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
+<p>Prices come from each vendor’s own pricing page and Shopify App Store listing, checked 3 December 2026. TopEdge AI sells one of the tools below, so we say plainly where another tool is the better pick. More boards are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
 
 <h2>What Is the Best Zoko Alternative for Shopify India?</h2>
 <p>The best Zoko alternative for Shopify India is TopEdge AI for COD-heavy stores, Interakt for a rupee plan ladder, and AiSensy or Getgabs for cheap broadcasts.</p>
@@ -1963,7 +1963,7 @@ export const blogPosts: BlogPost[] = [
 <h2>Why Do Shopify Brands Look for a Zoko Alternative?</h2>
 <p>The reason is usually the bill, not a missing feature.</p>
 <p>Zoko charges in US dollars, while an Indian store earns in rupees. The same plan costs a different rupee amount every month.</p>
-<p>Zoko also meters. These are the lines on its pricing page, read 3 December 2026:</p>
+<p>Zoko also meters. These are the lines on its pricing page, checked 3 December 2026:</p>
 <ul>
 <li><strong>Starter</strong> adds <strong>$0.015 on every conversation</strong>, with no monthly cap.</li>
 <li><strong>Plus</strong> includes 5,000 conversations, then $0.00199 each.</li>
@@ -2007,7 +2007,7 @@ export const blogPosts: BlogPost[] = [
 <h2>7 Best Zoko Alternatives for Shopify India (2027 Quick Comparison)</h2>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Zoko alternative</th><th>Best for</th><th>Entry price, read 3 Dec 2026</th><th>Billed in</th></tr></thead>
+<thead><tr><th>Zoko alternative</th><th>Best for</th><th>Entry price, checked 3 Dec 2026</th><th>Billed in</th></tr></thead>
 <tbody>
 <tr><td><strong>1. TopEdge AI</strong></td><td>COD-heavy Shopify stores, 100 to 1,500 orders</td><td>₹1,999/mo incl. GST, or $19 on the App Store</td><td>INR or USD</td></tr>
 <tr><td><strong>2. Interakt</strong></td><td>A rupee plan ladder on the Shopify App Store</td><td>₹1,944.12/mo on its Shopify listing</td><td>USD via Shopify</td></tr>
@@ -2120,7 +2120,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Both sides read on 3 December 2026 from zoko.io/pricing, the two Shopify listings and our own pricing page.</p>
+<p class="mkt-blog-footnote">Both sides checked 3 December 2026 from zoko.io/pricing, the two Shopify listings and our own pricing page.</p>
 
 <h2>How to Choose a Zoko Alternative for Your Shopify Store</h2>
 <p>Score every option on five axes before you book a demo.</p>
@@ -2176,7 +2176,7 @@ export const blogPosts: BlogPost[] = [
     description:
       'A Getgabs alternative for Shopify India: Getgabs wins on entry price, so this is about when teams outgrow free-to-install WhatsApp apps, not a price fight.',
     summary: [
-      'The best Getgabs alternative for Shopify India is the one that runs the workflows you have outgrown, not a cheaper plan: Getgabs wins on entry price at ₹699 to ₹2,999 a month on getgabs.com, read 24 November 2026. TopEdge AI costs more but adds native COD to prepaid, a warranty hub and India P&L in one workspace.',
+      'The best Getgabs alternative for Shopify India is the one that runs the workflows you have outgrown, not a cheaper plan: Getgabs wins on entry price at ₹699 to ₹2,999 a month on getgabs.com, checked 24 November 2026. TopEdge AI costs more but adds native COD to prepaid, a warranty hub and India P&L in one workspace.',
       'Getgabs labels every plan 0% markup and lists Meta’s own ₹0.8631 and ₹0.115 India rates, so the message bill is the same as on TopEdge AI.',
       'COD to prepaid needs TopEdge AI Growth at ₹3,999 a month, so price Growth, not Launch, if RTO is why you are switching.',
     ],
@@ -2237,7 +2237,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>A Getgabs alternative</strong> is for teams that outgrew free-to-install WhatsApp entry, not for winning a sticker-price fight. Getgabs stays cheaper to start. TopEdge AI, our own app, fits when COD to prepaid, warranty, and unified identity need to ship natively. Details: <a href="/compare/getgabs">TopEdge AI vs Getgabs</a>.</p>
 
 <h2>Is Getgabs cheaper than TopEdge AI?</h2>
-<p>Getgabs is dramatically cheaper to start than TopEdge AI Launch. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com</a> publishes Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each labelled 0% markup, read 24 November 2026. Its Shopify App Store listing showed Plus ₹1,033.72 and Pro ₹5,544.49 on 8 November, read "This app is not currently available on the Shopify App Store" on 24 November, and was live again on 29 November with Plus at about ₹1,022 and Pro at about ₹5,482 a month, shown as rupee estimates and billed in your store’s currency. <strong>Verify live</strong> the day you buy. This post will not pretend TopEdge AI wins on sticker price. It will not.</p>
+<p>Getgabs is dramatically cheaper to start than TopEdge AI Launch. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com</a> publishes Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each labelled 0% markup, checked 24 November 2026. Its Shopify App Store listing showed Plus ₹1,033.72 and Pro ₹5,544.49 on 8 November, read "This app is not currently available on the Shopify App Store" on 24 November, and was live again on 29 November with Plus at about ₹1,022 and Pro at about ₹5,482 a month, shown as rupee estimates and billed in your store’s currency. <strong>Verify live</strong> the day you buy. This post will not pretend TopEdge AI wins on sticker price. It will not.</p>
 <p><strong>Check which price you are paying.</strong> The Shopify listing and getgabs.com show different plans, so ask Getgabs which one your store is on and who bills you for it. Screenshot the plan page on the day you buy; that is good practice with any app whose price could change.</p>
 <p><strong>Price the gap honestly, in rupees, at your volume.</strong> Getgabs publishes no order limit, so its price does not climb with orders. TopEdge AI plans do: Launch covers 100 orders a month, Growth 800, Scale 1,500. And COD to prepaid is on Growth and Scale only, so if RTO is why you are looking, Launch is the wrong plan to price.</p>
 <div class="mkt-blog-table-wrap">
@@ -2250,7 +2250,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Monthly prices read 24 November 2026, before GST on both sides. Getgabs is cheaper at every volume we priced. The question is not which number is smaller, it is whether the gap buys anything you will use this quarter.</p>
+<p>Monthly prices checked 24 November 2026, before GST on both sides. Getgabs is cheaper at every volume we priced. The question is not which number is smaller, it is whether the gap buys anything you will use this quarter.</p>
 <p><strong>On the Meta line the two are level.</strong> getgabs.com labels every plan “0% Markup” and lists Meta’s own India rates: ₹0.8631 per delivered marketing message and ₹0.115 per utility, authentication or service message. That is the same card TopEdge AI customers pay Meta directly. So the per-message bill does not separate these two products; the subscription, and what it unlocks, does.</p>
 
 <h2>What does cheap WhatsApp entry usually still gate?</h2>
@@ -2297,9 +2297,9 @@ export const blogPosts: BlogPost[] = [
 <thead><tr><th>Tool</th><th>Price, as read</th><th>Suits</th></tr></thead>
 <tbody>
 <tr><td><strong>TopEdge AI</strong></td><td>₹1,999, ₹3,999 and ₹6,499 a month including GST, 0% on Meta’s rates</td><td>COD-heavy Indian Shopify stores up to 1,500 orders a month</td></tr>
-<tr><td><strong>Updatrr</strong></td><td>Growth $29.99 a month, no markup stated (read 9 Nov 2026)</td><td>Shopify stores that want one simple app. <a href="/blog/updatrr-alternative-shopify-india">Updatrr comparison</a></td></tr>
-<tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,973.48 a month, rates 10% to 39% above Meta (read 9 Nov 2026)</td><td>Teams that want Instagram in the same inbox. <a href="/blog/interakt-alternative-shopify-india">Interakt alternatives</a></td></tr>
-<tr><td><strong>Dondy</strong></td><td>Free widget, Pro $6.99 a month, about ₹1.77 a marketing message to India (read 8 Nov 2026)</td><td>Stores that mostly need a chat button. <a href="/blog/dondy-alternative-shopify-india">Dondy alternatives</a></td></tr>
+<tr><td><strong>Updatrr</strong></td><td>Growth $29.99 a month, no markup stated (checked 9 Nov 2026)</td><td>Shopify stores that want one simple app. <a href="/blog/updatrr-alternative-shopify-india">Updatrr comparison</a></td></tr>
+<tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,973.48 a month, rates 10% to 39% above Meta (checked 9 Nov 2026)</td><td>Teams that want Instagram in the same inbox. <a href="/blog/interakt-alternative-shopify-india">Interakt alternatives</a></td></tr>
+<tr><td><strong>Dondy</strong></td><td>Free widget, Pro $6.99 a month, about ₹1.77 a marketing message to India (checked 8 Nov 2026)</td><td>Stores that mostly need a chat button. <a href="/blog/dondy-alternative-shopify-india">Dondy alternatives</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -2323,7 +2323,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Also read <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">how to choose a WhatsApp app from the Shopify App Store</a> and <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation for RTO</a>.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
-<p class="mkt-blog-footnote">Getgabs pricing read 24 November 2026 on getgabs.com/pricing; its App Store listing was unavailable that day and live again on 29 November. TopEdge AI plan limits and prices from our own pricing page. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
+<p class="mkt-blog-footnote">Getgabs pricing checked 24 November 2026 on getgabs.com/pricing; its App Store listing was unavailable that day and live again on 29 November. TopEdge AI plan limits and prices from our own pricing page. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
 `,
   },
   {
@@ -2834,7 +2834,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 <p>The limit counts people, not messages, and it does not change the price: 5,000 marketing messages cost ₹4,316 before GST whichever tier you are on. Replies to customers who wrote to you in the last 24 hours do not count against it.</p>
 <p>So to send 1,000 WhatsApp messages at once, a business needs the 2,000 tier, which business verification in Meta Business Manager unlocks. Those 1,000 marketing messages cost ₹863 before GST.</p>
-<p class="mkt-blog-footnote">Read 30 November 2026 on <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits" target="_blank" rel="noopener noreferrer">Meta’s messaging limits documentation</a>.</p>
+<p class="mkt-blog-footnote">Checked 30 November 2026 on <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/messaging-limits" target="_blank" rel="noopener noreferrer">Meta’s messaging limits documentation</a>.</p>
 
 <h2 id="check-markup">How to check you are paying Meta’s rate</h2>
 <p>Open Meta Business Manager, go to your WhatsApp account and find the rate card for India. That page is specific to your account and it is the only number that will match your invoice.</p>
@@ -3131,7 +3131,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer: what it is and what it costs</summary>
-<p><strong>WhatsApp automation for Shopify</strong> sends approved WhatsApp messages when a store event happens, to customers who opted in, and routes their replies to someone who can see the order. In India each order update costs ₹0.1150 and each cart reminder ₹0.8631 on Meta’s card (re-read 16 November 2026). Shopify Messaging has sent WhatsApp cart and checkout reminders since 28 October 2026, but its help pages list no order updates or COD confirmation (read 20 November 2026).</p>
+<p><strong>WhatsApp automation for Shopify</strong> sends approved WhatsApp messages when a store event happens, to customers who opted in, and routes their replies to someone who can see the order. In India each order update costs ₹0.1150 and each cart reminder ₹0.8631 on Meta’s card (checked 16 November 2026). Shopify Messaging has sent WhatsApp cart and checkout reminders since 28 October 2026, but its help pages list no order updates or COD confirmation (checked 20 November 2026).</p>
 </details>
 
 <p>This page covers the whole job for an Indian Shopify store: what to switch on first, what each message costs, where Shopify’s own WhatsApp is enough and where it is not. If you are choosing software, the shortlist is <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>. Cart timing and copy are in <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">Shopify abandoned cart recovery with WhatsApp</a>, and the ranked recovery tools in <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery India</a>.</p>
@@ -3147,7 +3147,7 @@ export const blogPosts: BlogPost[] = [
 <p>Miss the first and you send broadcasts with no context. Miss the third and customers reply into a void. A shorter definition of the category is in <a href="/blog/what-is-ecommerce-automation-shopify-whatsapp">what ecommerce automation means on Shopify WhatsApp</a>.</p>
 
 <h2>Shopify Messaging now sends WhatsApp: what it covers and what it doesn’t</h2>
-<p>On 28 October 2026 Shopify added WhatsApp to its own marketing automations (<a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog</a>). Three templates can now send WhatsApp: abandoned browse, abandoned cart and abandoned checkout. Welcome, post-purchase and customer appreciation automations are still email only, according to <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s help page on automations</a>, read 20 November 2026.</p>
+<p>On 28 October 2026 Shopify added WhatsApp to its own marketing automations (<a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog</a>). Three templates can now send WhatsApp: abandoned browse, abandoned cart and abandoned checkout. Welcome, post-purchase and customer appreciation automations are still email only, according to <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s help page on automations</a>, checked 20 November 2026.</p>
 <p>So a founder can fairly ask: if Shopify sends cart reminders itself, why pay for an app? Here is the split, as each side publishes it.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -3202,7 +3202,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Shopify’s India price comes from its <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">WhatsApp pricing page</a>, read 20 November 2026. It is about twice Meta’s own USD list rate for India, $0.0118 a marketing message from 1 October 2026.</p>
+<p>Shopify’s India price comes from its <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">WhatsApp pricing page</a>, checked 20 November 2026. It is about twice Meta’s own USD list rate for India, $0.0118 a marketing message from 1 October 2026.</p>
 <p><strong>Where Shopify Messaging is enough.</strong> A mostly prepaid store that only wants cart and checkout reminders to its marketing subscribers, and likes having one Shopify bill. At 100 reminders a month Shopify charges $2.40, far less than any app plan. <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a> shows the volume where that flips.</p>
 <p><strong>Where it is not.</strong> COD. Shopify’s WhatsApp help pages describe nothing for confirming a COD order before it ships, or for order and delivery updates, and in India those are the messages that save money. They are also about seven times cheaper per message than a reminder, because Meta prices them as utility. Opt-in is the other limit: automations reach marketing subscribers only, so <a href="/blog/whatsapp-opt-in-shopify-india">how you collect WhatsApp opt-in</a> decides your reach on either route.</p>
 
@@ -3254,7 +3254,7 @@ export const blogPosts: BlogPost[] = [
 <h3>6. Product Questions &amp; Recommendations</h3>
 <p>Menus or catalogue-grounded AI for size, shade, shipping windows and COD policy, then a hand-off when confidence is low.</p>
 <p><strong>Grounding is the difference between useful and dangerous.</strong> An assistant reading your live catalogue and order data can say whether the medium is in stock and when it will reach Nagpur. An ungrounded model will invent both, confidently, and you will either honour it or lose the customer. Ask any vendor to show the data source, not the chat window.</p>
-<p>Watch how AI is billed, because it varies more than any other line. Interakt lists WhatsApp AI Agents as an add-on at ₹3,000 for its Growth and Advanced plans, with 100 free AI messages and ₹0.50 per AI message after that. Updatrr puts its AI chatbot with human handover on its $99.99 Pro AI plan, around ₹9,400 a month at ₹93.92 to the dollar. Both read 20 November 2026. Bring-your-own-key setups, where you pay the model provider directly, bill per token, so the cost depends on the model and the length of the answers. Related: <a href="/blog/ai-whatsapp-chatbot-for-shopify-india">AI WhatsApp chatbot for Shopify India</a>.</p>
+<p>Watch how AI is billed, because it varies more than any other line. Interakt lists WhatsApp AI Agents as an add-on at ₹3,000 for its Growth and Advanced plans, with 100 free AI messages and ₹0.50 per AI message after that. Updatrr puts its AI chatbot with human handover on its $99.99 Pro AI plan, around ₹9,400 a month at ₹93.92 to the dollar. Both checked 20 November 2026. Bring-your-own-key setups, where you pay the model provider directly, bill per token, so the cost depends on the model and the length of the answers. Related: <a href="/blog/ai-whatsapp-chatbot-for-shopify-india">AI WhatsApp chatbot for Shopify India</a>.</p>
 
 <h3>7. Reviews</h3>
 <p>After delivery, and once support has gone quiet, ask for a review or a photo on a short, compliant path.</p>
@@ -3403,7 +3403,7 @@ export const blogPosts: BlogPost[] = [
 <p>India tool shortlist: <a href="/blog/best-whatsapp-automation-tools-shopify-india">best WhatsApp automation tools for Shopify India</a>.</p>
 
 <h2>What automation costs per month at 100, 500 and 1,500 orders</h2>
-<p>Three lines make up the bill: the app plan, Meta’s fee per message, and any markup the app adds to Meta’s fee. Meta has charged per delivered message, by category, since 1 July 2025 (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>). The table is the bill for order messages on TopEdge AI, using Meta’s India card as re-read on 16 November 2026.</p>
+<p>Three lines make up the bill: the app plan, Meta’s fee per message, and any markup the app adds to Meta’s fee. Meta has charged per delivered message, by category, since 1 July 2025 (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>). The table is the bill for order messages on TopEdge AI, using Meta’s India card as checked 16 November 2026.</p>
 <p>The assumption, so you can change it: every order is COD and gets five utility messages (order confirmation, COD confirmation and three shipping updates). Few stores send that many, so treat the Meta column as a ceiling.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -3522,7 +3522,7 @@ export const blogPosts: BlogPost[] = [
 </div>
 
 <p>Start with one journey that pays for itself, usually COD confirmation or abandoned checkout, and add the rest once delivery and replies look clean. Next: <a href="/shopify-whatsapp-integration">Shopify WhatsApp integration</a>, <a href="/features/journeys">Journeys</a>, <a href="/pricing">what the whole suite costs a month</a>, or <a href="/signup">start free</a>. Two prerequisites most teams skip: <a href="/blog/whatsapp-opt-in-shopify-india">opt-in</a> and <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">template approval</a>.</p>
-<p class="mkt-blog-footnote">Sources: Shopify Messaging’s WhatsApp automations from the <a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog</a> (28 October 2026), and its templates and India prices from the Shopify Help Center, both read 20 November 2026. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, re-read 16 November 2026. Prices change, so re-check before you budget.</p>
+<p class="mkt-blog-footnote">Sources: Shopify Messaging’s WhatsApp automations from the <a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog</a> (28 October 2026), and its templates and India prices from the Shopify Help Center, both checked 20 November 2026. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, checked 16 November 2026. Prices change, so re-check before you budget.</p>
 `,
   },
   {
@@ -4156,7 +4156,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'Which state has the highest RTO in India?',
         answer:
-          'Bihar, at about 34.06% a year in GoKwik’s data across 180 million-plus shoppers, read on 29 November 2026. GoKwik also says Tier III cities contribute the most RTOs, and Shipway’s FY25 city list puts Patna, Ranchi and Varanasi among the highest. Both are vendor datasets; we found no independent state-level figure.',
+          'Bihar, at about 34.06% a year in GoKwik’s data across 180 million-plus shoppers, checked 29 November 2026. GoKwik also says Tier III cities contribute the most RTOs, and Shipway’s FY25 city list puts Patna, Ranchi and Varanasi among the highest. Both are vendor datasets; we found no independent state-level figure.',
       },
       {
         question: 'Why are COD orders returned more often than prepaid orders?',
@@ -4319,7 +4319,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <p>RTO is one line in a bigger P&amp;L. To see where it sits against product cost, shipping, ad spend and platform fees, read <a href="/blog/profitable-ecommerce-business-india">how to run a profitable ecommerce business in India</a>.</p>
-<p class="mkt-blog-footnote">Sources, all re-read on 29 November 2026: <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a> (FY26, 410M+ shipments, 6,000+ brands); <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s RTO guide</a>, which quotes Shipway’s ShipNotes FY25 for the COD, city, order-value and speed figures; <a href="https://shipping.amazon.in/blog/what-is-ndr-in-shipping-india" target="_blank" rel="noopener noreferrer">its NDR guide</a>, which quotes ClickPost for the 36-hour figure; <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort’s research</a> (15 August 2026), which compiles the ClickPost and GoKwik figures; and <a href="https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce" target="_blank" rel="noopener noreferrer">GoKwik’s RTO guide</a> (7 June 2026) for the state and average figures. Meta’s India rates are from its <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">pricing documentation</a>, effective 1 October 2026. None of this is TopEdge AI merchant data, and none of it is a forecast for your store.</p>
+<p class="mkt-blog-footnote">Sources, all checked 29 November 2026: <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a> (FY26, 410M+ shipments, 6,000+ brands); <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s RTO guide</a>, which quotes Shipway’s ShipNotes FY25 for the COD, city, order-value and speed figures; <a href="https://shipping.amazon.in/blog/what-is-ndr-in-shipping-india" target="_blank" rel="noopener noreferrer">its NDR guide</a>, which quotes ClickPost for the 36-hour figure; <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort’s research</a> (15 August 2026), which compiles the ClickPost and GoKwik figures; and <a href="https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce" target="_blank" rel="noopener noreferrer">GoKwik’s RTO guide</a> (7 June 2026) for the state and average figures. Meta’s India rates are from its <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">pricing documentation</a>, effective 1 October 2026. None of this is TopEdge AI merchant data, and none of it is a forecast for your store.</p>
 `,
   },
   {

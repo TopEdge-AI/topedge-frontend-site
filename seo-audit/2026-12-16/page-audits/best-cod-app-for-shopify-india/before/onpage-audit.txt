@@ -1,0 +1,899 @@
+On-page audit: https://theneoapps.com/blogs/top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov/
+Keyword: best cod app for shopify india
+Competitors: https://www.thegrowthagency.in/blogs/best-shopify-cod-apps, https://www.customfit.ai/blog/shopify-cro/shopify-cod-verification-apps-india, https://theneoapps.com/blogs/best-shopify-cod-apps-2026/
+Run: 2026-12-16T01:32:50.361Z
+
+
+===== Overview =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+On-page score
+
+Weighted share of checks passed. Warnings count half, info items do not count. It measures on-page setup, not backlinks or authority.
+
+81
+YOU
+theneoapps.com
+41 pass · 9 warn · 3 fail
+79
+COMP 1
+thegrowthagency.in
+37 pass · 9 warn · 3 fail
+79
+COMP 2
+customfit.ai
+36 pass · 9 warn · 3 fail
+79
+COMP 3
+theneoapps.com
+36 pass · 7 warn · 3 fail
+Page at a glance
+1,972
+Content words
+0
+Exact keyword uses
+7
+Internal pages linked
+3
+Images
+0
+Broken links
+388 ms
+HTML download time
+36 KB
+HTML size
+9
+Schema types
+Fix these first
+
+Your biggest issues, ordered by the weight each check carries in this audit.
+
+Keyword in title: Not found
+Use the exact keyword phrase in the title.
+High impact
+Keyword in H1: Not found
+Put the keyword, or a close variant, in the H1.
+High impact
+Keyword usage: 0 exact uses, 0.00% density
+The exact keyword never appears in the content.
+Medium impact
+Title tag: "Top 5 COD Apps for Shopify in India (2026) | Cut RTO & Boost AOV" (64 chars, 603 px)
+Google cuts titles wider than about 600 px. Shorten it so the end is visible.
+High impact
+Meta description: "The 5 best Shopify COD apps for Indian stores in 2026, compared on RTO control, OTP, upsells, pixel tracking ...
+Too wide. Google will cut it on desktop.
+Medium impact
+Keyword in meta description: Not found
+Google bolds matching words in the snippet. Use the keyword once.
+Medium impact
+Keyword in first 100 words: Not found
+Say what the page is about early.
+Medium impact
+Keyword in URL: Not in URL
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+Low impact
+Your Google result
+
+An estimate of how your title and description may look. Widths are measured in Arial on your device; Google’s real cut-off varies by device and query.
+
+The Neo Apps
+https://theneoapps.com › blogs › top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov
+Top 5 COD Apps for Shopify in India (2026) | Cut RTO & Boost ...
+The 5 best Shopify COD apps for Indian stores in 2026, compared on RTO control, OTP, upsells, pixel tracking and real pricing. Start with a free ...
+Title: 603 px of about 600 px (cut off)
+Description: 961 px of about 920 px (cut off)
+
+Google may rewrite titles and descriptions. A clear, matching title and H1 lowers that chance.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Keyword =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Keyword placement map
+
+Exact matches of “best cod app for shopify india” in every spot Google reads. Red cells are spots where the keyword is missing.
+
+PAGE	TITLE	META DESC	URL	H1	H2-H6	FIRST 100 WORDS	BODY	IMAGE ALT	LINK ANCHORS
+You: theneoapps.com	0	0	no	0	0	0	0	0	0
+Comp 1: thegrowthagency.in	0	0	no	0	0	0	0	0	0
+Comp 2: customfit.ai	0	0	no	0	0	0	0	0	0
+Comp 3: theneoapps.com	0	0	no	0	0	0	0	0	0
+missing
+low
+medium
+highest
+Keyword numbers
+Exact
+0 uses in 1,972 words (0.00%)
+Word
+“best” appears 7 times
+Word
+“cod” appears 52 times
+Word
+“app” appears 15 times
+Word
+“for” appears 35 times
+Word
+“shopify” appears 12 times
+Word
+“india” appears 9 times
+Anchors
+0 links use the keyword
+What your page talks about
+
+Most used phrases and words. If your topic is not near the top, Google may see the page as being about something else.
+
+neo cod
+9×
+cod form
+9×
+form upsell
+7×
+free plan
+6×
+advanced cash
+6×
+kwik cod
+5×
+cod king
+5×
+nex advanced
+5×
+cod app
+4×
+cod checkout
+4×
+native checkout
+4×
+cod fees
+4×
+cod
+49×
+checkout
+23×
+order
+18×
+orders
+18×
+form
+18×
+free
+18×
+app
+15×
+shopify
+12×
+delivery
+10×
+india
+9×
+neo
+9×
+month
+9×
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Competitors =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+You vs competitors
+
+Your real numbers against the average of the competitor pages that loaded.
+
+Content depth
+You have 1,972 words. Competitors average 1,733.
+Sections
+You use 9 H2 sections. Competitors average 11.
+Internal linking
+You link to 7 internal pages. Competitors average 39.
+Schema types
+Competitors use FAQPage, Article, SpeakableSpecification. You do not.
+Keyword placement
+You use the keyword in every spot competitors do.
+Question headings
+You have 9. Competitors average 4.
+METRIC	YOU
+theneoapps.com	COMP 1
+thegrowthagency.in	COMP 2
+customfit.ai	COMP 3
+theneoapps.com
+On-page score	81	79	79	79
+Content words	1,972	1,676	1,768	1,754
+Exact keyword uses	0	0	0	0
+Keyword density %	0	0	0	0
+Title width px	603	521	478	609
+Keyword in title	✕ no	✕ no	✕ no	✕ no
+Meta description chars	156	152	147	141
+Keyword in meta	✕ no	✕ no	✕ no	✕ no
+Keyword in URL	✕ no	✕ no	✕ no	✕ no
+H1 count	1	1	1	1
+Keyword in H1	✕ no	✕ no	✕ no	✕ no
+H2 sections	9	13	11	10
+H3 sections	11	6	18	10
+Question headings	9	6	3	3
+Images	3	2	14	3
+Images missing alt	0	0	0	0
+Videos	0	0	0	0
+Unique internal links	7	11	100	7
+Unique external links	2	9	14	5
+Lists / tables	2 / 1	6 / 1	15 / 0	2 / 1
+Schema types	Organization, ImageObject, ContactPoint, WebSite, Blog	Organization, BlogPosting, WebPage, BreadcrumbList, ListItem	Organization, WebSite, SearchAction, EntryPoint, Article	Organization, ImageObject, ContactPoint, WebSite, Blog
+Readability (Flesch)	68	52	35	62
+HTML size KB	36	88	121	35
+HTML download ms	388	71	51	478
+Last updated	2026-08-20	2026-08-10	2026-06-15	2026-08-08
+Tech	Cloudflare	n/a	n/a	Cloudflare
+Sections competitors have, you do not
+
+Competitor H2 and H3 headings whose main words barely appear on your page. Each one is a sub-topic to consider adding.
+
+Comp 1 · H2
+At a Glance
+Comp 1 · H2
+CODFlip
+Comp 1 · H2
+Cashfree CODFIRM
+Comp 1 · H2
+COD Toolkit by Breeze
+Comp 1 · H2
+How to Choose
+Comp 1 · H3
+Is this roundup biased since CODFlip wrote it?
+Comp 1 · H2
+Sources
+Comp 1 · H2
+Footer
+Comp 2 · H3
+How to Tell If Your Black Friday Sale Was Profitable or Just Busy
+Comp 2 · H2
+Start lifting conversions today.
+Comp 2 · H3
+Platforms
+Comp 2 · H3
+Resources
+Comp 2 · H3
+Clickpost COD Confirmation
+Comp 2 · H3
+IVR Junction / Msg91
+Comp 2 · H2
+Tips and Best Practices
+Comp 2 · H2
+Key Takeaways
+Comp 3 · H2
+Quick comparison table
+Comp 3 · H3
+Strong order limits
+Comp 3 · H3
+Fraud protection
+Comp 3 · H3
+A reliability issue to consider
+Comp 3 · H2
+Final thoughts
+Comp 3 · H3
+Our Services
+Missing terms
+
+Words and phrases repeated on competitor pages that never appear on yours. Use the ones that fit your topic.
+
+Phrases
+shopify cod
+3/3 · ~3×
+shopify app
+2/3 · ~10×
+form upsells
+2/3 · ~5×
+partial payments
+2/3 · ~5×
+cod blocking
+2/3 · ~4×
+releasit cod
+2/3 · ~3×
+order management
+2/3 · ~3×
+smart cod
+2/3 · ~2×
+Words
+releasit
+2/3 · ~9×
+payments
+2/3 · ~7×
+verify
+2/3 · ~3×
+
+Format: used by X of Y competitors · average uses per page.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Full audit =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Full audit of your page
+
+65 checks on theneoapps.com
+
+All
+Fails (3)
+Warnings (9)
+Passed (41)
+Info (12)
+Meta & URL
+1/6 passed
+!
+Title tag
+"Top 5 COD Apps for Shopify in India (2026) | Cut RTO & Boost AOV" (64 chars, 603 px)
+Google cuts titles wider than about 600 px. Shorten it so the end is visible.
+✕
+Keyword in title
+Not found
+Use the exact keyword phrase in the title.
+!
+Meta description
+"The 5 best Shopify COD apps for Indian stores in 2026, compared on RTO control, OTP, upsells, pixel tracking and real pricing. Start with a free plan today." (156 chars, 961 px)
+Too wide. Google will cut it on desktop.
+!
+Keyword in meta description
+Not found
+Google bolds matching words in the snippet. Use the keyword once.
+!
+Keyword in URL
+Not in URL
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+✓
+URL length
+88 chars
+Keep URLs short and readable.
+Headings
+3/5 passed
+✓
+H1 tag
+1 H1: "Top 5 COD Apps for Shopify in India (2026) | Cut RTO & Boost AOV"
+One clear H1.
+✕
+Keyword in H1
+Not found
+Put the keyword, or a close variant, in the H1.
+✓
+Subheadings (H2)
+9 H2, 11 H3, 0 H4-H6
+Split content into sections with H2s that match sub-topics people search.
+!
+Keyword in an H2
+None
+Use the keyword or a variant in at least one H2.
+✓
+Heading order
+No skipped levels
+Go H1 > H2 > H3 in order. Style with CSS, not heading tags.
+Content & keyword
+4/7 passed
+✓
+Content length
+1,972 words in main content (2,111 incl. header/footer), about 9 min read
+No magic number. Compare with pages that rank and cover every sub-topic they cover.
+!
+Keyword in first 100 words
+Not found
+Say what the page is about early.
+✕
+Keyword usage
+0 exact uses, 0.00% density
+The exact keyword never appears in the content.
+i
+Keyword words used separately
+"best" 7x, "cod" 52x, "app" 15x, "for" 35x, "shopify" 12x, "india" 9x
+Shows partial matches and variations Google also understands.
+✓
+Readability (Flesch, English)
+68 / 100, average 17 words per sentence
+Short sentences and simple words help. Estimate for English text.
+✓
+Text to HTML ratio
+33.5% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+✓
+Content freshness
+Last date found: 2026-08-20 (118 days ago)
+Review key pages at least once a year and update the modified date honestly.
+Links
+5/7 passed
+✓
+Internal links
+29 links, 7 unique pages
+Link to related service, case study and blog pages with descriptive anchors.
+✓
+External links
+7 links, 2 unique, 0 nofollow/sponsored/ugc
+Cite trusted sources where it helps the reader.
+✓
+Links without anchor text
+0 found
+Give every link visible text or an aria-label.
+✓
+Generic anchors
+0 like "click here" or "read more"
+Describe the destination: "see SEO case studies", not "click here".
+✓
+Broken links
+None in 9 checked links
+Fix or remove broken links. They waste crawl budget and hurt users.
+i
+Links that refused the check
+1 returned 401/403/429/999, e.g. https://apps.shopify.com/kwikcheckout
+These sites block automated requests. Open them by hand to confirm they work.
+!
+Internal links that redirect
+5 redirect, e.g. https://theneoapps.com/apps
+Point internal links straight to the final URL.
+Images
+4/6 passed
+✓
+Images missing alt
+0 of 3 have no alt (1 empty alt="")
+Describe meaningful images. Empty alt is fine only for decoration.
+!
+Keyword in an image alt
+None
+Describe one relevant image using the keyword naturally.
+✓
+Modern formats (WebP/AVIF)
+3 of 3
+WebP or AVIF files are smaller and load faster.
+✓
+Width and height set
+0 image(s) without both
+Set width and height to stop layout shift (CLS).
+i
+First image in HTML lazy loaded
+No
+If this is your main above-the-fold image, remove lazy loading. It delays LCP. If it is a logo or icon, ignore this.
+✓
+Heavy images (over 200 KB)
+None in 0 measured
+Compress and resize. Aim for under 200 KB for most content images.
+Technical & indexing
+14/15 passed
+✓
+HTTP status
+200
+Page loads.
+✓
+Indexable
+robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+Search engines can index this page.
+✓
+robots.txt (Googlebot)
+Allowed, sitemap declared
+Good.
+✓
+Page in XML sitemap
+Listed in https://theneoapps.com/blogs/sitemap-0.xml
+Important pages belong in the sitemap you submit to Search Console.
+✓
+Canonical tag
+https://theneoapps.com/blogs/top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov/ (self)
+Good.
+✓
+HTTPS
+Secure
+Serve every page on HTTPS.
+✓
+Mixed content
+None
+Load every file over https:// or browsers block it.
+✓
+Mobile viewport
+width=device-width, initial-scale=1.0
+Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+✓
+Language attribute
+en
+Set <html lang="en-IN"> or your language.
+✓
+Doctype and charset
+Doctype ok, charset ok
+Start with <!DOCTYPE html> and <meta charset="utf-8">.
+✓
+HTML size and DOM
+36 KB HTML, 295 elements
+Heavy HTML and big DOMs slow rendering. Page builders add extra wrappers.
+✓
+Page download time
+388 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+✓
+Render-blocking scripts in head
+0 blocking, 2 external scripts, 1 stylesheets
+Add defer or async to scripts that do not need to run first.
+✓
+Compression
+br
+Enable gzip or brotli on the server.
+i
+HSTS security header
+Not set
+Strict-Transport-Security forces HTTPS for returning visitors.
+AI search readiness
+4/6 passed
+✓
+AI search crawlers allowed
+ChatGPT search, Perplexity, Bing/Copilot and Claude search can crawl
+Blocking AI search bots removes you from their answers and citations.
+i
+AI training crawlers
+Not blocked (GPTBot, ClaudeBot, Google-Extended, CCBot)
+Your choice. Blocking training bots does not affect Google rankings.
+✓
+llms.txt file
+Found at /llms.txt (2 KB)
+An optional summary file for AI tools. Low effort, low impact today.
+✓
+Question-style headings
+9 found
+Headings phrased as real questions, answered right below, are easy for AI Overviews and ChatGPT to quote.
+✓
+Lists and tables
+2 lists, 1 tables
+Lists and tables are easy to scan and easy for AI answers to quote.
+i
+FAQ structured data
+Not found
+FAQ rich results are limited now, but the markup still helps machines read Q&A.
+Schema & trust
+3/4 passed
+✓
+Structured data
+Organization, ImageObject, ContactPoint, WebSite, Blog, WebPage, BlogPosting, BreadcrumbList, ListItem
+Add JSON-LD that matches the page: LocalBusiness, Service, Article, FAQPage, BreadcrumbList.
+✓
+Breadcrumbs markup
+BreadcrumbList found
+Breadcrumbs show your site path in Google results.
+✓
+Author and dates
+Author: The Neo Apps | Published: 2026-08-20 | Updated: 2026-08-20
+Show who wrote it and when it was updated. Supports E-E-A-T.
+!
+Trust page links
+About no, Contact yes, Privacy yes
+Link to About, Contact and Privacy pages from every page.
+Local SEO
+0/6 passed
+i
+Click-to-call phone
+No tel: link
+Local visitors call from mobile. Add a tel: link.
+i
+LocalBusiness schema
+Not found
+For local services add LocalBusiness with name, address, phone, hours and geo.
+i
+Address on page
+Not found
+Show the same name, address and phone as your Google Business Profile.
+i
+Map link or embed
+Not found
+Link or embed your Google Maps location.
+i
+Reviews markup
+Not found
+Only mark up genuine reviews shown on the page.
+i
+WhatsApp contact
+Not found
+Useful if customers contact you on WhatsApp.
+Social sharing
+3/3 passed
+✓
+Open Graph tags
+og:title yes, og:description yes, og:image yes
+Controls the preview on WhatsApp, LinkedIn and Facebook.
+✓
+Twitter/X card
+summary_large_image
+Add twitter:card = summary_large_image.
+✓
+Favicon
+Found
+Google shows your favicon next to your results.
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Links & images =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Link health
+
+Live status of 9 unique links. 0 broken, 5 redirecting.
+
+STATUS	TYPE	ANCHOR	URL	NOTE
+200	internal	Our Apps	https://theneoapps.com/apps	redirects to https://theneoapps.com/apps/
+200	internal	Docs	https://theneoapps.com/docs	redirects to https://theneoapps.com/docs/
+200	internal	Privacy Policy	https://theneoapps.com/privacy	redirects to https://theneoapps.com/privacy/
+200	internal	Contact Us	https://theneoapps.com/contact	redirects to https://theneoapps.com/contact/
+200	internal	Terms of Service	https://theneoapps.com/terms	redirects to https://theneoapps.com/terms/
+200	internal	The Neo Apps Blog	https://theneoapps.com/blogs/	
+200	internal	Home	https://theneoapps.com/	
+200	external	Neo COD Form & Upsell	https://apps.shopify.com/neo-cod-form-upsell-pixel-otp	
+429	external	Kwik COD & Checkout	https://apps.shopify.com/kwikcheckout	site refused the check, verify by hand
+
+Some sites block automated checks (403/999). Open those links by hand before removing them.
+
+Image weight
+
+File size of the first 2 images. Over 200 KB is heavy for most web images.
+
+SIZE	STATUS	ALT	IMAGE
+unknown	200	The Neo Apps	https://theneoapps.com/blogs/_astro/theneoapps-favicon.DwERBo_A_25UKUz.webp
+unknown	200	(empty)	https://theneoapps.com/blogs/_astro/top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov.Dxg-SH1N_Z2dcM6z.webp
+All links and images on the page
+Links36 total, 7 internal pages, 2 external
+Images3 total, 0 missing alt
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Structure =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Heading outline
+
+The structure Google sees. Switch pages to compare how competitors split the topic.
+
+You: theneoapps.com (21)
+Comp 1: thegrowthagency.in (20)
+Comp 2: customfit.ai (32)
+Comp 3: theneoapps.com (21)
+H1
+Top 5 COD Apps for Shopify in India (2026) | Cut RTO & Boost AOV
+H2
+The Short Answer
+H2
+1. Neo COD Form & Upsell
+H3
+Why it works for Indian stores
+H3
+Pricing
+H2
+2. Kwik COD & Checkout
+H2
+3. COD King
+H2
+4. HillTeck
+H2
+5. Nex Advanced Cash on Delivery
+H2
+How to Pick in Under Two Minutes
+H2
+Frequently Asked Questions
+H3
+Which is the best COD app for Shopify in India?
+H3
+Is there a free COD app for Shopify?
+H3
+Does Shopify have a built-in COD app for India?
+H3
+How much RTO can these apps realistically prevent?
+H3
+Should I charge a COD fee?
+H3
+Will a COD order form hurt my Facebook ads?
+H2
+Bottom Line
+H3
+Quick Links
+H3
+Our Services
+H3
+Ready to Get Started?
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Previews =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Google preview
+
+Desktop and mobile estimates, truncated by measured pixel width. Google may also rewrite titles and descriptions.
+
+Desktop
+
+The Neo Apps
+https://theneoapps.com › blogs › top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov
+Top 5 COD Apps for Shopify in India (2026) | Cut RTO & Boost ...
+The 5 best Shopify COD apps for Indian stores in 2026, compared on RTO control, OTP, upsells, pixel tracking and real pricing. Start with a free ...
+
+Mobile
+
+The Neo Apps
+https://theneoapps.com › blogs › top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov
+Top 5 COD Apps for Shopify in India (2026) | Cut RTO ...
+The 5 best Shopify COD apps for Indian stores in 2026, compared on RTO control, OTP, upsells, ...
+Social share preview
+
+How a shared link looks on WhatsApp, Facebook and LinkedIn, built from your Open Graph tags.
+
+THENEOAPPS.COM
+Top 5 COD Apps for Shopify in India (2026) | Cut RTO & Boost AOV
+The 5 best Shopify COD apps for Indian stores in 2026, compared on RTO control, OTP, upsells, pixel tracking and real pricing. Start with a free plan today.
+og:title
+Top 5 COD Apps for Shopify in India (2026) | Cut RTO & Boost AOV
+og:description
+The 5 best Shopify COD apps for Indian stores in 2026, compared on RTO control, OTP, upsells, pixel tracking and real pricing. Start with a free plan today.
+og:image
+https://theneoapps.com/blogs/_astro/top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov.Dxg-SH1N_D1CXW.jpeg
+og:type
+article
+twitter:card
+summary_large_image
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== AI & tech =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+AI crawler access
+
+What your robots.txt allows for this URL. Search bots decide if AI assistants can cite you. Training bots only collect data.
+
+BOT	USED FOR	TYPE	THIS PAGE	RULE
+OAI-SearchBot	ChatGPT search results	Search / answers	Allowed	Allow: /
+PerplexityBot	Perplexity answers	Search / answers	Allowed	Allow: /
+Bingbot	Bing and Copilot	Search / answers	Allowed	Allow: /
+Claude-SearchBot	Claude search	Search / answers	Allowed	Allow: /
+GPTBot	OpenAI model training	Training	Allowed	Allow: /
+ClaudeBot	Anthropic model training	Training	Allowed	Allow: /
+Google-Extended	Gemini training	Training	Allowed	Allow: /
+CCBot	Common Crawl dataset	Training	Allowed	Allow: /
+Applebot-Extended	Apple AI training	Training	Allowed	Allow: /
+Detected technology
+Cloudflare
+Astro v5.16.9
+Head and server data
+Canonical
+https://theneoapps.com/blogs/top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov/
+Meta robots
+index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+X-Robots-Tag
+not found
+Lang
+en
+hreflang
+not found
+AMP
+not found
+Cache-Control
+public, max-age=0, must-revalidate
+Compression
+br
+Preconnect / preload
+0 / 1
+Sitemaps
+https://theneoapps.com/sitemap-index.xml, https://theneoapps.com/docs/sitemap-index.xml, https://theneoapps.com/blogs/sitemap-index.xml
+Social profiles linked
+not found
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.

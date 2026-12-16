@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T05:17:12.378Z",
+  "generatedAt": "2026-12-16T01:43:38.735Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -306,6 +306,11 @@
     {
       "path": "/blog/whatsapp-business-app-vs-api-shopify",
       "label": "WhatsApp Business App vs API for Shopify",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/best-cod-app-for-shopify-india",
+      "label": "Best COD App for Shopify India (2027): 7 Picks",
       "group": "blog"
     },
     {

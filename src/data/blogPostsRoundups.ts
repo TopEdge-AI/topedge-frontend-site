@@ -167,7 +167,7 @@ const SHOPIFY_DEV_INDIA_FAQS: Faq[] = [
   {
     question: 'How much does Shopify store development cost in India?',
     answer:
-      'The agency fee is quote-based: none of the ten agencies here publishes a build price on its Shopify Partner Directory profile. What you can check is the platform fee. Shopify’s India pricing page, read on 22 November 2026, lists Basic at ₹1,994 a month billed monthly or ₹1,499 billed yearly, and Grow at ₹7,447 or ₹5,599. Ask every agency for a fixed-scope quote on the same brief so the numbers compare.',
+      'The agency fee is quote-based: none of the ten agencies here publishes a build price on its Shopify Partner Directory profile. What you can check is the platform fee. Shopify’s India pricing page, checked 22 November 2026, lists Basic at ₹1,994 a month billed monthly or ₹1,499 billed yearly, and Grow at ₹7,447 or ₹5,599. Ask every agency for a fixed-scope quote on the same brief so the numbers compare.',
   },
   {
     question: 'How do I check if a Shopify agency is a real Shopify Partner?',
@@ -1037,7 +1037,7 @@ ${faqHtml(SEO_EXPERTS_FAQS)}
     summary: [
       'Check the agency on Shopify’s own Partner Directory before you check its portfolio. The profile shows its tier, city, team size, partner since year and clients Shopify has verified, which no agency can edit into a better story.',
       'Tier is about client size, not quality. Shopify says Select partners are typically chosen by small and medium-sized businesses and Platinum partners by global enterprises, so a 300-order D2C brand rarely needs the top tier.',
-      'The platform fee is the one cost you can verify today: Shopify Basic is ₹1,994 a month billed monthly or ₹1,499 billed yearly (Shopify India pricing, read 22 November 2026). Every agency fee here is quote-based.',
+      'The platform fee is the one cost you can verify today: Shopify Basic is ₹1,994 a month billed monthly or ₹1,499 billed yearly (Shopify India pricing, checked 22 November 2026). Every agency fee here is quote-based.',
       'The store going live is not the finish line. Around 70% of carts are abandoned (Baymard Institute) and every unconfirmed COD order is a possible RTO, and those two jobs fall to you, not the agency, after launch.',
     ],
     slug: 'best-shopify-development-companies-india',
@@ -1126,7 +1126,7 @@ ${faqHtml(SEO_EXPERTS_FAQS)}
 
 <p>A Shopify development company in India builds, migrates or customises your store on Shopify. There are hundreds of them, and most of the pages ranking for this search are written by an agency that puts itself first. This one is written by a Shopify app team, so none of the ten below is us.</p>
 
-<p>We checked them against one neutral source: Shopify’s own Partner Directory, read on 22 November 2026. Then we wrote down what each profile says, where each one is weaker, and what you still have to run once the store is live, which is the part our <a href="/blog/whatsapp-automation-for-shopify">guide to Shopify WhatsApp automation</a> covers in full.</p>
+<p>We checked them against one neutral source: Shopify’s own Partner Directory, checked 22 November 2026. Then we wrote down what each profile says, where each one is weaker, and what you still have to run once the store is live, which is the part our <a href="/blog/whatsapp-automation-for-shopify">guide to Shopify WhatsApp automation</a> covers in full.</p>
 
 <h2>How we checked these 10 agencies</h2>
 
@@ -1425,7 +1425,7 @@ ${faqHtml(SEO_EXPERTS_FAQS)}
 </table>
 </div>
 
-<p>Shopify Messaging facts are from <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing page</a>, read 20 November 2026. If you only need email and a WhatsApp nudge to subscribers, Shopify is enough and you should not pay for more. See <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a> for the costs.</p>
+<p>Shopify Messaging facts are from <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing page</a>, checked 20 November 2026. If you only need email and a WhatsApp nudge to subscribers, Shopify is enough and you should not pay for more. See <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a> for the costs.</p>
 
 <p>This is where we fit, and only here. TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Cart recovery and COD confirmation are two of its modules, next to campaigns, a shopper CRM, live chat and profit reporting. It is not an agency and does not build stores. Plans are Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including GST, billed in INR on our website, or $19, $39 and $65 a month billed by Shopify in USD on the App Store. See <a href="/pricing">TopEdge AI pricing</a>, the <a href="/whatsapp-abandoned-cart-recovery-app">WhatsApp abandoned cart recovery app</a> and <a href="/features/cod-confirmation">COD confirmation on WhatsApp</a>. For a side-by-side of every recovery tool, read <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">the best Shopify app for abandoned cart recovery in India</a>.</p>
 
