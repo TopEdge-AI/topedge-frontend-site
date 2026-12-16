@@ -1,0 +1,935 @@
+On-page audit: https://topedgeai.com/blog/best-cod-app-for-shopify-india?v=20261216
+Keyword: best cod app for shopify india
+Competitors: https://theneoapps.com/blogs/top-5-cod-apps-for-shopify-in-india-2026-cut-rto-boost-aov/, https://www.thegrowthagency.in/blogs/best-shopify-cod-apps, https://www.customfit.ai/blog/shopify-cro/shopify-cod-verification-apps-india
+Run: 2026-12-16T02:03:49.347Z
+
+
+===== Overview =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+On-page score
+
+Weighted share of checks passed. Warnings count half, info items do not count. It measures on-page setup, not backlinks or authority.
+
+95
+YOU
+topedgeai.com
+53 pass · 5 warn · 0 fail
+78
+COMP 1
+theneoapps.com
+35 pass · 8 warn · 3 fail
+79
+COMP 2
+thegrowthagency.in
+37 pass · 9 warn · 3 fail
+79
+COMP 3
+customfit.ai
+36 pass · 9 warn · 3 fail
+Page at a glance
+3,096
+Content words
+1
+Exact keyword uses
+70
+Internal pages linked
+15
+Images
+0
+Broken links
+616 ms
+HTML download time
+179 KB
+HTML size
+18
+Schema types
+Fix these first
+
+Your biggest issues, ordered by the weight each check carries in this audit.
+
+Meta description: "Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and TopEdge AI compar...
+Too wide. Google will cut it on desktop.
+Medium impact
+Keyword in first 100 words: Not found
+Say what the page is about early.
+Medium impact
+Page in XML sitemap: Not listed in 1 sitemap file(s), 181 URLs
+Important pages belong in the sitemap you submit to Search Console.
+Medium impact
+Canonical tag: https://topedgeai.com/blog/best-cod-app-for-shopify-india (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+Medium impact
+Keyword in an H2: None
+Use the keyword or a variant in at least one H2.
+Low impact
+Your Google result
+
+An estimate of how your title and description may look. Widths are measured in Arial on your device; Google’s real cut-off varies by device and query.
+
+TopEdge AI
+https://topedgeai.com › blog › best-cod-app-for-shopify-india
+Best COD App for Shopify India (2027): 7 Picks | TopEdge AI
+Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and TopEdge AI compared on price, partial COD ...
+Title: 540 px of about 600 px
+Description: 940 px of about 920 px (cut off)
+
+Google may rewrite titles and descriptions. A clear, matching title and H1 lowers that chance.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Keyword =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Keyword placement map
+
+Exact matches of “best cod app for shopify india” in every spot Google reads. Red cells are spots where the keyword is missing.
+
+PAGE	TITLE	META DESC	URL	H1	H2-H6	FIRST 100 WORDS	BODY	IMAGE ALT	LINK ANCHORS
+You: topedgeai.com	1	1	yes	1	0	0	1	1	0
+Comp 1: theneoapps.com	0	0	no	0	0	0	0	0	0
+Comp 2: thegrowthagency.in	0	0	no	0	0	0	0	0	0
+Comp 3: customfit.ai	0	0	no	0	0	0	0	0	0
+missing
+low
+medium
+highest
+Keyword numbers
+Exact
+1 uses in 3,096 words (0.19%)
+Word
+“best” appears 25 times
+Word
+“cod” appears 136 times
+Word
+“app” appears 49 times
+Word
+“for” appears 49 times
+Word
+“shopify” appears 45 times
+Word
+“india” appears 15 times
+Anchors
+0 links use the keyword
+What your page talks about
+
+Most used phrases and words. If your topic is not near the top, Google may see the page as being about something else.
+
+partial cod
+21×
+cod king
+18×
+cod form
+17×
+app store
+15×
+cod orders
+11×
+kwik cod
+10×
+cod checkout
+10×
+cod app
+9×
+cod order
+8×
+shopify app
+8×
+cod apps
+7×
+rto scoring
+6×
+cod
+135×
+app
+48×
+shopify
+44×
+order
+36×
+checkout
+36×
+orders
+32×
+month
+28×
+whatsapp
+27×
+partial
+25×
+best
+24×
+otp
+23×
+free
+22×
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Competitors =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+You vs competitors
+
+Your real numbers against the average of the competitor pages that loaded.
+
+Content depth
+You have 3,096 words. Competitors average 1,805.
+Sections
+You use 19 H2 sections. Competitors average 11.
+Internal linking
+You link to 70 internal pages. Competitors average 39.
+Schema types
+Competitors use Article, SpeakableSpecification. You do not.
+Keyword placement
+You use the keyword in every spot competitors do.
+Question headings
+You have 14. Competitors average 6.
+METRIC	YOU
+topedgeai.com	COMP 1
+theneoapps.com	COMP 2
+thegrowthagency.in	COMP 3
+customfit.ai
+On-page score	95	78	79	79
+Content words	3,096	1,972	1,676	1,768
+Exact keyword uses	1	0	0	0
+Keyword density %	0.19	0	0	0
+Title width px	540	603	521	478
+Keyword in title	✓ yes	✕ no	✕ no	✕ no
+Meta description chars	142	156	152	147
+Keyword in meta	✓ yes	✕ no	✕ no	✕ no
+Keyword in URL	✓ yes	✕ no	✕ no	✕ no
+H1 count	1	1	1	1
+Keyword in H1	✓ yes	✕ no	✕ no	✕ no
+H2 sections	19	9	13	11
+H3 sections	7	11	6	18
+Question headings	14	9	6	3
+Images	15	3	2	14
+Images missing alt	0	0	0	0
+Videos	0	0	0	0
+Unique internal links	70	7	11	100
+Unique external links	29	2	9	14
+Lists / tables	20 / 3	2 / 1	6 / 1	15 / 0
+Schema types	FAQPage, Question, Answer, BreadcrumbList, ListItem	Organization, ImageObject, ContactPoint, WebSite, Blog	Organization, BlogPosting, WebPage, BreadcrumbList, ListItem	Organization, WebSite, SearchAction, EntryPoint, Article
+Readability (Flesch)	83	68	52	35
+HTML size KB	179	36	88	121
+HTML download ms	616	388	71	51
+Last updated	2026-12-16	2026-08-20	2026-08-10	2026-06-15
+Tech	n/a	Cloudflare	n/a	n/a
+Sections competitors have, you do not
+
+Competitor H2 and H3 headings whose main words barely appear on your page. Each one is a sub-topic to consider adding.
+
+Comp 1 · H3
+Quick Links
+Comp 1 · H3
+Our Services
+Comp 2 · H2
+At a Glance
+Comp 2 · H2
+CODFlip
+Comp 2 · H2
+COD Toolkit by Breeze
+Comp 2 · H3
+Is this roundup biased since CODFlip wrote it?
+Comp 2 · H2
+Footer
+Comp 2 · H3
+Company
+Comp 3 · H3
+From the conversion glossary
+Comp 3 · H3
+How to Tell If Your Black Friday Sale Was Profitable or Just Busy
+Comp 3 · H2
+Start lifting conversions today.
+Comp 3 · H3
+Platforms
+Comp 3 · H3
+Resources
+Comp 3 · H3
+Smart Risk Scoring
+Comp 3 · H3
+IVR Junction / Msg91
+Comp 3 · H2
+COD to Prepaid Conversion: The Hidden Win
+Comp 3 · H2
+Pincode Strategy: Smart COD Availability
+Comp 3 · H2
+Tips and Best Practices
+Comp 3 · H2
+Key Takeaways
+Missing terms
+
+Words and phrases repeated on competitor pages that never appear on yours. Use the ones that fit your topic.
+
+Phrases
+otp verification
+3/3 · ~5×
+order value
+3/3 · ~4×
+cod blocking
+2/3 · ~4×
+risk scoring
+2/3 · ~3×
+order form
+2/3 · ~3×
+rto rate
+2/3 · ~2×
+smart cod
+2/3 · ~2×
+Words
+conversion
+3/3 · ~8×
+blocking
+3/3 · ~5×
+risk
+2/3 · ~8×
+aov
+2/3 · ~4×
+tier
+2/3 · ~4×
+discount
+2/3 · ~4×
+smart
+2/3 · ~4×
+across
+2/3 · ~3×
+
+Format: used by X of Y competitors · average uses per page.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Full audit =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Full audit of your page
+
+64 checks on topedgeai.com
+
+All
+Fails (0)
+Warnings (5)
+Passed (53)
+Info (6)
+Meta & URL
+5/6 passed
+✓
+Title tag
+"Best COD App for Shopify India (2027): 7 Picks | TopEdge AI" (59 chars, 540 px)
+Likely fits in Google results.
+✓
+Keyword in title
+Exact match at the start
+Good placement.
+!
+Meta description
+"Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and TopEdge AI compared on price, partial COD and OTP." (142 chars, 940 px)
+Too wide. Google will cut it on desktop.
+✓
+Keyword in meta description
+Found
+Google bolds matching words in the snippet. Use the keyword once.
+✓
+Keyword in URL
+Exact slug match
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+✓
+URL length
+68 chars
+Keep URLs short and readable.
+Headings
+4/5 passed
+✓
+H1 tag
+1 H1: "Best COD App for Shopify India (2027): 7 Picks"
+One clear H1.
+✓
+Keyword in H1
+Found
+Put the keyword, or a close variant, in the H1.
+✓
+Subheadings (H2)
+19 H2, 7 H3, 0 H4-H6
+Split content into sections with H2s that match sub-topics people search.
+!
+Keyword in an H2
+None
+Use the keyword or a variant in at least one H2.
+✓
+Heading order
+No skipped levels
+Go H1 > H2 > H3 in order. Style with CSS, not heading tags.
+Content & keyword
+5/7 passed
+✓
+Content length
+3,096 words in main content (3,872 incl. header/footer), about 14 min read
+No magic number. Compare with pages that rank and cover every sub-topic they cover.
+!
+Keyword in first 100 words
+Not found
+Say what the page is about early.
+✓
+Keyword usage
+1 exact uses, 0.19% density
+Natural usage. Write for readers, not a density target.
+i
+Keyword words used separately
+"best" 25x, "cod" 136x, "app" 49x, "for" 49x, "shopify" 45x, "india" 15x
+Shows partial matches and variations Google also understands.
+✓
+Readability (Flesch, English)
+83 / 100, average 15 words per sentence
+Short sentences and simple words help. Estimate for English text.
+✓
+Text to HTML ratio
+11.7% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+✓
+Content freshness
+Last date found: 2026-12-16 (-0 days ago)
+Review key pages at least once a year and update the modified date honestly.
+Links
+6/6 passed
+✓
+Internal links
+99 links, 70 unique pages
+Link to related service, case study and blog pages with descriptive anchors.
+✓
+External links
+40 links, 29 unique, 5 nofollow/sponsored/ugc
+Cite trusted sources where it helps the reader.
+✓
+Links without anchor text
+0 found
+Give every link visible text or an aria-label.
+✓
+Generic anchors
+0 like "click here" or "read more"
+Describe the destination: "see SEO case studies", not "click here".
+✓
+Broken links
+None in 40 checked links (of 99)
+Fix or remove broken links. They waste crawl budget and hurt users.
+✓
+Internal links that redirect
+None
+Point internal links straight to the final URL.
+Images
+5/6 passed
+✓
+Images missing alt
+0 of 15 have no alt (1 empty alt="")
+Describe meaningful images. Empty alt is fine only for decoration.
+✓
+Keyword in an image alt
+1 image(s)
+Describe one relevant image using the keyword naturally.
+✓
+Modern formats (WebP/AVIF)
+9 of 15
+WebP or AVIF files are smaller and load faster.
+✓
+Width and height set
+0 image(s) without both
+Set width and height to stop layout shift (CLS).
+i
+First image in HTML lazy loaded
+No
+If this is your main above-the-fold image, remove lazy loading. It delays LCP. If it is a logo or icon, ignore this.
+✓
+Heavy images (over 200 KB)
+None in 15 measured
+Compress and resize. Aim for under 200 KB for most content images.
+Technical & indexing
+13/15 passed
+✓
+HTTP status
+200
+Page loads.
+✓
+Indexable
+robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+Search engines can index this page.
+✓
+robots.txt (Googlebot)
+Allowed, sitemap declared
+Good.
+!
+Page in XML sitemap
+Not listed in 1 sitemap file(s), 181 URLs
+Important pages belong in the sitemap you submit to Search Console.
+!
+Canonical tag
+https://topedgeai.com/blog/best-cod-app-for-shopify-india (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+✓
+HTTPS
+Secure
+Serve every page on HTTPS.
+✓
+Mixed content
+None
+Load every file over https:// or browsers block it.
+✓
+Mobile viewport
+width=device-width, initial-scale=1.0
+Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+✓
+Language attribute
+en-IN
+Set <html lang="en-IN"> or your language.
+✓
+Doctype and charset
+Doctype ok, charset ok
+Start with <!DOCTYPE html> and <meta charset="utf-8">.
+✓
+HTML size and DOM
+179 KB HTML, 1,190 elements
+Heavy HTML and big DOMs slow rendering. Page builders add extra wrappers.
+✓
+Page download time
+616 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+✓
+Render-blocking scripts in head
+0 blocking, 1 external scripts, 9 stylesheets
+Add defer or async to scripts that do not need to run first.
+✓
+Compression
+br
+Enable gzip or brotli on the server.
+✓
+HSTS security header
+Enabled
+Strict-Transport-Security forces HTTPS for returning visitors.
+AI search readiness
+5/6 passed
+✓
+AI search crawlers allowed
+ChatGPT search, Perplexity, Bing/Copilot and Claude search can crawl
+Blocking AI search bots removes you from their answers and citations.
+i
+AI training crawlers
+Not blocked (GPTBot, ClaudeBot, Google-Extended, CCBot)
+Your choice. Blocking training bots does not affect Google rankings.
+✓
+llms.txt file
+Found at /llms.txt (43 KB)
+An optional summary file for AI tools. Low effort, low impact today.
+✓
+Question-style headings
+14 found
+Headings phrased as real questions, answered right below, are easy for AI Overviews and ChatGPT to quote.
+✓
+Lists and tables
+20 lists, 3 tables
+Lists and tables are easy to scan and easy for AI answers to quote.
+✓
+FAQ structured data
+FAQPage found
+FAQ rich results are limited now, but the markup still helps machines read Q&A.
+Schema & trust
+4/4 passed
+✓
+Structured data
+FAQPage, Question, Answer, BreadcrumbList, ListItem, Organization, ImageObject, Person, PostalAddress, Country, Offer, PriceSpecification
+Add JSON-LD that matches the page: LocalBusiness, Service, Article, FAQPage, BreadcrumbList.
+✓
+Breadcrumbs markup
+BreadcrumbList found
+Breadcrumbs show your site path in Google results.
+✓
+Author and dates
+Author: Moksh Patel | Published: 2026-12-16 | Updated: 2026-12-16
+Show who wrote it and when it was updated. Supports E-E-A-T.
+✓
+Trust page links
+About yes, Contact yes, Privacy yes
+Link to About, Contact and Privacy pages from every page.
+Local SEO
+3/6 passed
+✓
+Click-to-call phone
++919429784875
+Local visitors call from mobile. Add a tel: link.
+i
+LocalBusiness schema
+Not found
+For local services add LocalBusiness with name, address, phone, hours and geo.
+✓
+Address on page
+Found (schema or <address>)
+Show the same name, address and phone as your Google Business Profile.
+i
+Map link or embed
+Not found
+Link or embed your Google Maps location.
+i
+Reviews markup
+Not found
+Only mark up genuine reviews shown on the page.
+✓
+WhatsApp contact
+Found
+Useful if customers contact you on WhatsApp.
+Social sharing
+3/3 passed
+✓
+Open Graph tags
+og:title yes, og:description yes, og:image yes
+Controls the preview on WhatsApp, LinkedIn and Facebook.
+✓
+Twitter/X card
+summary_large_image
+Add twitter:card = summary_large_image.
+✓
+Favicon
+Found
+Google shows your favicon next to your results.
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Links & images =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Link health
+
+Live status of 40 unique links (first 40 of 99, internal first). 0 broken, 0 redirecting.
+
+STATUS	TYPE	ANCHOR	URL	NOTE
+200	internal	Signup 14-days trial	https://topedgeai.com/pricing	
+200	internal	TopEdge AI	https://topedgeai.com/	
+200	internal	JourneyAutomate WhatsApp from any Shopify event	https://topedgeai.com/features/journeys	
+200	internal	COD → PrepaidConfirm COD and nudge to prepaid	https://topedgeai.com/features/cod-confirmation	
+200	internal	Flow + Shopify ToolsBots that read live orders	https://topedgeai.com/features/flow-builder	
+200	internal	Opt-in toolsSpin, scratch and popups that grow a list	https://topedgeai.com/features/opt-in-tools	
+200	internal	Audience CampaignsBroadcasts with net-of-Meta revenue	https://topedgeai.com/features/campaigns	
+200	internal	Audience CRMOne profile for every shopper	https://topedgeai.com/features/audience-crm	
+200	internal	WarrantyQR registration and claims on WhatsApp	https://topedgeai.com/features/warranty	
+200	internal	Tracking PixelLive shopper intent from your store	https://topedgeai.com/features/analytics	
+200	internal	Intent detectionRoute Hinglish without AI spend	https://topedgeai.com/features/intent-detection	
+200	internal	AI BrainAnswers grounded in your policies	https://topedgeai.com/features/ai-brain	
+200	internal	Profit & costsTrue profit on every order	https://topedgeai.com/features/profit-loss	
+200	internal	Best Shopify App for Abandoned CartThe 2026 India shortlist, comparedRead the co	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india	
+200	internal	Docs	https://topedgeai.com/docs	
+200	internal	Customers	https://topedgeai.com/customers	
+200	internal	Partners	https://topedgeai.com/partners	
+200	internal	Log in	https://topedgeai.com/login	
+200	internal	Start free	https://topedgeai.com/signup	
+200	internal	Blog	https://topedgeai.com/blog	
+200	internal	Comparisons	https://topedgeai.com/blog/category/comparisons	
+200	internal	Moksh Patel	https://topedgeai.com/about	
+200	internal	our RTO reduction guide for Shopify	https://topedgeai.com/rto-reduction-shopify	
+200	internal	how to stop fake COD orders on Shopify	https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify	
+200	internal	GoKwik pricing guide	https://topedgeai.com/blog/gokwik-pricing-india	
+200	internal	COD to prepaid on WhatsApp	https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india	
+200	internal	how to reduce RTO with WhatsApp COD confirmation	https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation	
+200	internal	ComparisonsTop 10 Best Shopify Upsell Apps for 20273 Nov 2026 · 17 min	https://topedgeai.com/blog/best-shopify-upsell-apps	
+200	internal	ComparisonsShiprocket Engage Alternative for Shopify Stores (2027)13 Dec 2026 ·	https://topedgeai.com/blog/shiprocket-engage-alternative	
+200	internal	ComparisonsBest WhatsApp Apps for Shopify in 2027, Priced22 Sept 2026 · 16 min	https://topedgeai.com/blog/best-whatsapp-apps-for-shopify	
+200	internal	Services	https://topedgeai.com/services	
+200	internal	Demo video	https://topedgeai.com/watch/topedge-ai-demo	
+200	internal	Compare	https://topedgeai.com/compare	
+200	internal	Contact	https://topedgeai.com/contact	
+200	internal	Journey examples	https://topedgeai.com/whatsapp-journey-examples	
+200	internal	WhatsApp templates	https://topedgeai.com/whatsapp-templates	
+200	internal	Festival templatesNew	https://topedgeai.com/whatsapp-festival-templates	
+200	internal	Shopify WhatsApp integration	https://topedgeai.com/shopify-whatsapp-integration	
+200	internal	WhatsApp app for Shopify	https://topedgeai.com/whatsapp-app-for-shopify	
+200	internal	WhatsApp cart recovery app	https://topedgeai.com/whatsapp-abandoned-cart-recovery-app	
+
+Some sites block automated checks (403/999). Open those links by hand before removing them.
+
+Image weight
+
+File size of the first 15 images. Over 200 KB is heavy for most web images.
+
+SIZE	STATUS	ALT	IMAGE
+93 KB	200	Best Shopify upsell apps: an upsell funnel from product page to checkout, beside a ₹499 earbuds bundle offer	https://topedgeai.com/blog/best-shopify-upsell-apps.jpg
+85 KB	200	Shiprocket Engage alternative cover: a TopEdge AI COD confirmation at ₹7.01 an order on WhatsApp, with order placed, out for delivery and delivered steps	https://topedgeai.com/blog/shiprocket-engage-alternative.jpg
+77 KB	200	Best WhatsApp apps for Shopify compared, with a Meta Business Partner badge and a WhatsApp-to-Shopify sync panel showing orders, customers and messages at 0% Meta markup	https://topedgeai.com/blog/best-whatsapp-apps-for-shopify.jpg
+72 KB	200	Best COD app for Shopify India cover by TopEdge AI: a WhatsApp COD confirmation for a ₹2,499 table lamp and the Shopify order tagged COD confirmed	https://topedgeai.com/blog/best-cod-app-for-shopify-india.jpg
+39 KB	200	Best Shopify app for abandoned cart recovery in India, the TopEdge AI 2026 shortlist	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india.webp
+15 KB	200	TopEdge AI logo	https://topedgeai.com/logo.png
+12 KB	200	(empty)	https://topedgeai.com/brand-mark-56.png
+9 KB	200	Meta Business Partner	https://topedgeai.com/badges/meta-business-partner.webp?v=5
+9 KB	200	Shopify Available on App Store	https://topedgeai.com/badges/shopify-app-store.webp?v=5
+9 KB	200	ChatGPT logo	https://topedgeai.com/ai/chatgpt.webp
+9 KB	200	WhatsApp Business Partner	https://topedgeai.com/badges/whatsapp-cloud-api.webp?v=6
+7 KB	200	Gemini logo	https://topedgeai.com/ai/gemini.webp
+5 KB	200	Claude logo	https://topedgeai.com/ai/claude.webp
+4 KB	200	Grok logo	https://topedgeai.com/ai/grok.webp
+4 KB	200	Perplexity logo	https://topedgeai.com/ai/perplexity.webp
+All links and images on the page
+Links141 total, 70 internal pages, 29 external
+Images15 total, 0 missing alt
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Structure =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Heading outline
+
+The structure Google sees. Switch pages to compare how competitors split the topic.
+
+You: topedgeai.com (27)
+Comp 1: theneoapps.com (21)
+Comp 2: thegrowthagency.in (20)
+Comp 3: customfit.ai (32)
+H1
+Best COD App for Shopify India (2027): 7 Picks
+H2
+Read this first
+H2
+Which is the best COD app for Shopify in India?
+H2
+How we picked these
+H2
+Four ways a COD app stops a bad order
+H2
+1. COD King: Best for partial COD on a small budget
+H2
+2. Releasit: Best for a one-click COD form on ad traffic
+H2
+3. Kwik COD & Checkout: Best for a full checkout with RTO scoring
+H2
+4. Cashfree CODFIRM: Best for pay-per-order COD verification
+H2
+5. Hillteck: Best for stores whose buyers answer phone calls
+H2
+6. TopEdge AI: Best for COD confirmation inside a WhatsApp suite
+H2
+7. Razorpay COD & Magic Checkout: Best for stores already on Razorpay
+H2
+How much do Shopify COD apps cost in India?
+H2
+Can a Shopify app block fake COD orders?
+H2
+Which COD app supports partial COD?
+H2
+How to choose a COD app for your store
+H2
+Where the other apps beat TopEdge AI
+H2
+Frequently asked questions about COD apps for Shopify
+H3
+Which is the best COD app for Shopify in India?
+H3
+Is there a free COD app for Shopify?
+H3
+Is COD available on Shopify without an app?
+H3
+Can a Shopify app block fake COD orders?
+H3
+Which Shopify COD app supports partial COD?
+H3
+How much do Shopify COD apps cost in India?
+H3
+Do COD apps work with Shiprocket?
+H2
+Run cart recovery on your Shopify store
+H2
+Related playbooks
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Previews =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Google preview
+
+Desktop and mobile estimates, truncated by measured pixel width. Google may also rewrite titles and descriptions.
+
+Desktop
+
+TopEdge AI
+https://topedgeai.com › blog › best-cod-app-for-shopify-india
+Best COD App for Shopify India (2027): 7 Picks | TopEdge AI
+Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and TopEdge AI compared on price, partial COD ...
+
+Mobile
+
+TopEdge AI
+https://topedgeai.com › blog › best-cod-app-for-shopify-india
+Best COD App for Shopify India (2027): 7 Picks | ...
+Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and ...
+Social share preview
+
+How a shared link looks on WhatsApp, Facebook and LinkedIn, built from your Open Graph tags.
+
+TOPEDGEAI.COM
+Best COD App for Shopify India (2027): 7 Picks | TopEdge AI
+Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and TopEdge AI compared on price, partial COD and OTP.
+og:title
+Best COD App for Shopify India (2027): 7 Picks | TopEdge AI
+og:description
+Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and TopEdge AI compared on price, partial COD and OTP.
+og:image
+https://topedgeai.com/blog/best-cod-app-for-shopify-india.jpg
+og:type
+article
+twitter:card
+summary_large_image
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== AI & tech =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+AI crawler access
+
+What your robots.txt allows for this URL. Search bots decide if AI assistants can cite you. Training bots only collect data.
+
+BOT	USED FOR	TYPE	THIS PAGE	RULE
+OAI-SearchBot	ChatGPT search results	Search / answers	Allowed	Allow: /
+PerplexityBot	Perplexity answers	Search / answers	Allowed	Allow: /
+Bingbot	Bing and Copilot	Search / answers	Allowed	Allow: /
+Claude-SearchBot	Claude search	Search / answers	Allowed	Allow: /
+GPTBot	OpenAI model training	Training	Allowed	Allow: /
+ClaudeBot	Anthropic model training	Training	Allowed	Allow: /
+Google-Extended	Gemini training	Training	Allowed	Allow: /
+CCBot	Common Crawl dataset	Training	Allowed	Allow: /
+Applebot-Extended	Apple AI training	Training	Allowed	Allow: /
+Detected technology
+Nothing detected from the HTML.
+Head and server data
+Canonical
+https://topedgeai.com/blog/best-cod-app-for-shopify-india
+Meta robots
+index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+X-Robots-Tag
+not found
+Lang
+en-IN
+hreflang
+en-IN, x-default
+AMP
+not found
+Cache-Control
+public,max-age=0,must-revalidate
+Compression
+br
+Preconnect / preload
+3 / 1
+Sitemaps
+https://topedgeai.com/sitemap.xml
+Social profiles linked
+developers.facebook.com, twitter.com, linkedin.com, facebook.com, instagram.com, youtube.com
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
