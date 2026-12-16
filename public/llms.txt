@@ -136,7 +136,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Playbooks
 
-- [Best COD App for Shopify India (2027): 7 Picks](https://topedgeai.com/blog/best-cod-app-for-shopify-india): Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and TopEdge AI compared on price, partial COD and OTP.
+- [Best COD App for Shopify India (2027): 7 Picks](https://topedgeai.com/blog/best-cod-app-for-shopify-india): Best COD app for Shopify India: TopEdge AI, COD King, Releasit, GoKwik, CODFIRM, Hillteck and Razorpay compared on price, partial COD and OTP.
 - [WhatsApp Business App vs API for Shopify](https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify): WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees.
 - [Shiprocket Engage Alternative for Shopify Stores (2027)](https://topedgeai.com/blog/shiprocket-engage-alternative): Shiprocket Engage alternative for Shopify: the Engage app has left the App Store and Shiprocket publishes no price. What to use for COD confirmation now.
 - [How to Stop Fake COD Orders on Shopify (2027)](https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify): How to stop fake COD orders on Shopify: confirm each one on WhatsApp for ₹0.115 before you ship, see why Shopify’s fraud check skips COD, and the costs.

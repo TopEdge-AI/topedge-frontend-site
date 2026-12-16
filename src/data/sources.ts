@@ -1839,6 +1839,23 @@ export const SOURCES = {
       'Read 15 December 2026. Business app features: business profile, greeting message, away messages, quick replies, labels, catalog and cart. Business Broadcasts reach people who have not saved your number and can be scheduled, “available to eligible users in select countries”.',
     verified: '2026-12-15',
   },
+  topedgeTrustpilot: {
+    id: 'topedgeTrustpilot',
+    url: 'https://www.trustpilot.com/review/topedgeai.com',
+    label: 'TopEdge AI on Trustpilot',
+    publisher: 'Trustpilot',
+    claim:
+      'Read 16 December 2026 in the browser: TrustScore 4.3 out of 5, “Excellent”, from 8 reviews; claimed profile since September 2026. Trustpilot notes the company has not invited reviews recently.',
+    verified: '2026-12-16',
+  },
+  topedgeProductHunt: {
+    id: 'topedgeProductHunt',
+    url: 'https://www.producthunt.com/products/topedge-ai/reviews',
+    label: 'TopEdge AI reviews on Product Hunt',
+    publisher: 'Product Hunt',
+    claim: 'Read 16 December 2026 in the browser: 5.0 out of 5 from 8 reviews.',
+    verified: '2026-12-16',
+  },
   chatyAppStore: {
     id: 'chatyAppStore',
     url: 'https://apps.shopify.com/chaty',

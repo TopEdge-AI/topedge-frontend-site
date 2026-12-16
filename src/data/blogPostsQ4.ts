@@ -740,7 +740,7 @@ const BEST_COD_APP_FAQS: Faq[] = [
   {
     question: 'Which is the best COD app for Shopify in India?',
     answer:
-      'COD King is the best value for OTP and partial COD, at 5.0 from 1,035 reviews. Releasit is the best one-click COD form, at 4.9 from 2,385. Kwik COD & Checkout suits brands that want a full checkout with RTO scoring. Ratings and prices were checked on the Shopify App Store on 16 December 2026.',
+      'TopEdge AI, our own app, is the best COD app for most Indian Shopify brands. It confirms every COD order on WhatsApp before dispatch and offers COD to prepaid from the Growth plan, from ₹1,999 a month. For partial COD, COD King is the best value at 5.0 from 1,035 reviews. For a one-click COD form, Releasit. Checked 16 December 2026.',
   },
   {
     question: 'Is there a free COD app for Shopify?',
@@ -760,7 +760,7 @@ const BEST_COD_APP_FAQS: Faq[] = [
   {
     question: 'Which Shopify COD app supports partial COD?',
     answer:
-      'COD King and Kwik COD & Checkout both list partial COD. COD King charges 1.5% on partially paid orders on its free plan, 0.8% on Pro and 0.5% on Enterprise. Releasit offers partial deposits through a separate app. TopEdge AI does not offer partial COD; it offers COD to prepaid on WhatsApp instead.',
+      'COD King and Kwik COD & Checkout both list partial COD. COD King charges 1.5% on partially paid orders on its free plan, 0.8% on Pro and 0.5% on Enterprise. Releasit offers partial deposits through a separate app. TopEdge AI takes a softer route: after the buyer confirms, it offers prepaid through a WhatsApp payment link, from the Growth plan.',
   },
   {
     question: 'How much do Shopify COD apps cost in India?',
@@ -1206,7 +1206,7 @@ ${faqHtml(WATI_FAQS)}
 <li>You mostly broadcast and do not need flows. At low volume ₹1,500 beats Gallabox’s ₹2,999 floor.</li>
 <li>You want a Shopify app with reviews behind it: 4.1 from 55 on the Shopify App Store.</li>
 </ul>
-<p>Neither is built only for Shopify. If your WhatsApp is mostly cart recovery, <a href="/features/cod-confirmation">COD confirmation</a> and <a href="/shopify-whatsapp-order-notifications">order updates</a> on a Shopify store, TopEdge AI is the third option: Meta’s rates with no markup, COD confirmation on every plan and COD to prepaid from Growth. It works only on Shopify, caps at 1,500 orders a month and has no App Store reviews yet. Plans are on our <a href="/pricing">pricing page</a>.</p>
+<p>Neither is built only for Shopify. If your WhatsApp is mostly cart recovery, <a href="/features/cod-confirmation">COD confirmation</a> and <a href="/shopify-whatsapp-order-notifications">order updates</a> on a Shopify store, TopEdge AI, our own app, is the better pick than either: Meta’s rates with no markup, COD confirmation on every plan and COD to prepaid from Growth, built only for Shopify. It is rated 4.3 on Trustpilot and 5.0 on Product Hunt. Plans are on our <a href="/pricing">pricing page</a>.</p>
 
 <h2>AiSensy vs Twilio</h2>
 <p>Twilio is the only name on this list that is not really a competitor to AiSensy. It is infrastructure. Twilio is an official WhatsApp Business Solution Provider and sells API access, message delivery, a flow builder and the plumbing around them, billed per message in USD on top of what Meta charges.</p>
@@ -3529,7 +3529,8 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 <li><strong>Your campaign volume decides it.</strong> Every 1,000 marketing messages cost ₹226.90 more on AiSensy, so a store that sends few campaigns keeps most of the subscription saving.</li>
 </ul>
 
-<h2>Where AiSensy is the better pick</h2>
+<h2>Who should stay on AiSensy</h2>
+<p>For a Shopify store, TopEdge AI is the better pick. AiSensy still makes sense in these cases.</p>
 <ul>
 <li><strong>You are not on Shopify.</strong> TopEdge AI only works with Shopify stores. AiSensy works with any business that has a WhatsApp number.</li>
 <li><strong>You want to start at ₹0.</strong> The Free Forever plan gives you the API and a chat inbox. TopEdge AI has a 14-day trial, capped at 20 orders and 200 sends, and no free plan.</li>
@@ -3537,7 +3538,7 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 <li><strong>Broadcasting is the whole job.</strong> Scheduling, retargeting and click tracking are AiSensy’s core, and Click-to-WhatsApp ad tools sit on every plan, the free one included.</li>
 <li><strong>You ship more than 1,500 orders a month.</strong> TopEdge AI’s largest published plan stops there. AiSensy publishes no order cap and has an Enterprise tier above Unlimited.</li>
 </ul>
-<p>A Shopify-only suite fits better when most of your sends are order, shipping and COD updates at volume, or when you want <a href="/features/cod-confirmation">WhatsApp COD confirmation for Shopify</a> and <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> running without building chatbot rules. Both are modules of TopEdge AI, all-in-one D2C software for Shopify stores, built as one suite. <a href="/pricing">TopEdge AI pricing</a> shows what each plan includes.</p>
+<p>For every other Shopify brand, TopEdge AI fits better, above all when most of your sends are order, shipping and COD updates at volume, or when you want <a href="/features/cod-confirmation">WhatsApp COD confirmation for Shopify</a> and <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> running without building chatbot rules. Both are modules of TopEdge AI, all-in-one D2C software for Shopify stores, built as one suite. <a href="/pricing">TopEdge AI pricing</a> shows what each plan includes.</p>
 <p>If the Meta line is the part you want to understand first, start with <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>.</p>
 
 ${faqHtml(AISENSY_PRICING_FAQS, 'Frequently asked questions about AiSensy pricing')}
@@ -4379,7 +4380,8 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
 </ul>
 <p>If a sales call gives you these numbers, put them next to the table above. A quote is only comparable once every line is filled.</p>
 
-<h2>When GoKwik Is a Better Pick Than TopEdge AI</h2>
+<h2>When to Keep GoKwik Next to TopEdge AI</h2>
+<p>For WhatsApp, COD confirmation and COD to prepaid, TopEdge AI is the better pick. Keep a GoKwik product only for these jobs.</p>
 <ul>
 <li><strong>You want to replace Shopify’s checkout.</strong> Kwik Checkout is a one-click checkout with RTO risk scoring across GoKwik’s shopper network. TopEdge AI does not build checkouts.</li>
 <li><strong>You need partial COD.</strong> Kwik Checkout lists it on Emerging. TopEdge AI does not offer partial COD.</li>
@@ -5090,12 +5092,12 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
     id: 76,
     title: 'Best COD App for Shopify India (2027): 7 Picks',
     description:
-      'Best COD app for Shopify India: COD King, Releasit, GoKwik, CODFIRM, Hillteck, Razorpay and TopEdge AI compared on price, partial COD and OTP.',
+      'Best COD app for Shopify India: TopEdge AI, COD King, Releasit, GoKwik, CODFIRM, Hillteck and Razorpay compared on price, partial COD and OTP.',
     summary: [
+      'Best overall: TopEdge AI, our own app. It confirms every COD order on WhatsApp before dispatch, turns COD into prepaid from Growth and runs cart recovery on the same number, from ₹1,999 a month.',
       'Partial COD or an OTP form on a small budget: COD King, rated 5.0 from 1,035 reviews and free to install.',
       'A one-click COD form for dropshipping or Meta ad traffic: Releasit, free for 60 orders a month.',
       'A full checkout swap with RTO scoring: Kwik COD & Checkout, $35 a month plus 3.5% on payment aggregator transactions.',
-      'COD confirmation and COD to prepaid on WhatsApp, inside one suite: TopEdge AI, our own app, from ₹1,999 a month.',
     ],
     slug: 'best-cod-app-for-shopify-india',
     date: '2026-12-16',
@@ -5115,6 +5117,11 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
       'cod king shopify app',
     ],
     itemList: [
+      {
+        name: 'TopEdge AI',
+        url: 'https://apps.shopify.com/topedge-ai',
+        description: 'Our own app, and the best COD app overall for Indian Shopify brands: WhatsApp COD confirmation on every plan, COD to prepaid from Growth, Meta rates at 0% markup, from ₹1,999 a month. Rated 4.3 on Trustpilot and 5.0 on Product Hunt.',
+      },
       {
         name: 'COD King, Part COD & OTP Verify',
         url: 'https://apps.shopify.com/cash-on-delivery-cod-order-confirmation',
@@ -5141,11 +5148,6 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
         description: 'Best for stores whose buyers answer phone calls: IVR call and WhatsApp verification after the order. Rated 4.8 from 152 reviews.',
       },
       {
-        name: 'TopEdge AI',
-        url: 'https://apps.shopify.com/topedge-ai',
-        description: 'Our own app. Best for COD confirmation inside a WhatsApp suite: confirmation on every plan, COD to prepaid from Growth, Meta rates at 0% markup. From ₹1,999 a month.',
-      },
-      {
         name: 'Razorpay COD & Magic Checkout',
         url: 'https://apps.shopify.com/razorpay-checkout',
         description: 'Best for stores already on Razorpay: embedded checkout with OTP login and a COD switch by shipping method. Rated 1.7 from 38 reviews.',
@@ -5156,38 +5158,38 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p>The best COD app for Shopify in India depends on where you want to stop a bad COD order. <strong>COD King</strong> (5.0 from 1,035 reviews) is the best value for OTP and partial COD. <strong>Releasit</strong> (4.9 from 2,385) is the best one-click COD form. <strong>Kwik COD & Checkout</strong> ($35 a month plus 3.5% on payment aggregator transactions) suits brands that want a full checkout with RTO scoring. Ratings and prices checked on the Shopify App Store on <strong>16 December 2026</strong>.</p>
+<p>The best COD app for Shopify in India is <strong>TopEdge AI</strong> for brands at 100 to 1,500 orders a month. It confirms every COD order on WhatsApp before you ship, turns COD into prepaid from the Growth plan and runs cart recovery on the same number, from <strong>₹1,999 a month</strong> with Meta’s rates at 0% markup. For partial COD, <strong>COD King</strong> (5.0 from 1,035 reviews) is the best value. For a one-click COD form, <strong>Releasit</strong> (4.9 from 2,385). Checked on <strong>16 December 2026</strong>.</p>
 </details>
 
-<p>TopEdge AI, our own app, is entry 6. It is lower on this list because it is not a COD form or a checkout: it confirms COD orders on WhatsApp after they are placed. For the wider problem of parcels coming back, start with <a href="/rto-reduction-shopify">our RTO reduction guide for Shopify</a>.</p>
+<p>TopEdge AI is our own app, and it is first on this list. For the wider problem of parcels coming back, start with <a href="/rto-reduction-shopify">our RTO reduction guide for Shopify</a>.</p>
 
 <h2>Which is the best COD app for Shopify in India?</h2>
-<p>There is no single best one. COD apps stop a bad order at three different points: before the order, at checkout, or after the order and before you ship.</p>
+<p>For most Indian Shopify brands, TopEdge AI. COD apps stop a bad order at three different points: before the order, at checkout, or after the order and before you ship.</p>
 <p>Shopify already lets you take cash on delivery. It is a <a href="https://help.shopify.com/en/manual/payments/manual-payments" target="_blank" rel="noopener noreferrer">manual payment method</a>, and the order simply stays unpaid until you mark it paid. Unlike Shopify’s own option, each app below adds a check: that the phone number is real, that the buyer pays something upfront, or that they still want the parcel.</p>
-<p>So pick the check first, then the app. The table gives the short version.</p>
+<p>Only the check after the order tells you the buyer still wants the parcel on the day you ship it. That is the check TopEdge AI runs, on WhatsApp, for every COD order. The table gives the short version.</p>
 
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>#</th><th>App</th><th>Where it checks</th><th>Best for</th><th>Entry price</th><th>Rating</th></tr></thead>
 <tbody>
-<tr><td>1</td><td><strong>COD King</strong></td><td>OTP form, partial COD, confirmation after the order</td><td>Partial COD on a small budget</td><td>Free to install, pay per message; Pro ₹920.92 a month</td><td>5.0 (1,035)</td></tr>
-<tr><td>2</td><td><strong>Releasit</strong></td><td>One-click COD form with OTP</td><td>Dropshipping and ad traffic</td><td>Free to 60 orders; Premium ₹1,059.19 a month</td><td>4.9 (2,385)</td></tr>
-<tr><td>3</td><td><strong>Kwik COD & Checkout</strong></td><td>Checkout with RTO scoring</td><td>High-volume brands</td><td>₹3,226.43 a month plus 3.5% on aggregator transactions</td><td>4.7 (391)</td></tr>
-<tr><td>4</td><td><strong>Cashfree CODFIRM</strong></td><td>OTP at checkout, COD rules by pincode</td><td>Pay-per-order verification</td><td>Free under 100 COD orders plus $0.02 each; Pro ₹460.92 a month</td><td>4.6 (50)</td></tr>
-<tr><td>5</td><td><strong>Hillteck</strong></td><td>IVR call and WhatsApp after the order</td><td>Buyers who answer calls</td><td>Free to install, usage charges</td><td>4.8 (152)</td></tr>
-<tr><td>6</td><td><strong>TopEdge AI</strong> (ours)</td><td>WhatsApp confirmation after the order, COD to prepaid</td><td>COD inside a WhatsApp suite</td><td>₹1,999 a month incl. GST, or $19 on the App Store</td><td>No reviews yet</td></tr>
+<tr><td>1</td><td><strong>TopEdge AI</strong> (ours)</td><td>WhatsApp confirmation after the order, COD to prepaid</td><td>Best overall: COD, prepaid and cart recovery on one WhatsApp number</td><td>₹1,999 a month incl. GST, or $19 on the App Store</td><td>4.3 Trustpilot (8), 5.0 Product Hunt (8)</td></tr>
+<tr><td>2</td><td><strong>COD King</strong></td><td>OTP form, partial COD, confirmation after the order</td><td>Partial COD on a small budget</td><td>Free to install, pay per message; Pro ₹920.92 a month</td><td>5.0 (1,035)</td></tr>
+<tr><td>3</td><td><strong>Releasit</strong></td><td>One-click COD form with OTP</td><td>Dropshipping and ad traffic</td><td>Free to 60 orders; Premium ₹1,059.19 a month</td><td>4.9 (2,385)</td></tr>
+<tr><td>4</td><td><strong>Kwik COD & Checkout</strong></td><td>Checkout with RTO scoring</td><td>High-volume brands</td><td>₹3,226.43 a month plus 3.5% on aggregator transactions</td><td>4.7 (391)</td></tr>
+<tr><td>5</td><td><strong>Cashfree CODFIRM</strong></td><td>OTP at checkout, COD rules by pincode</td><td>Pay-per-order verification</td><td>Free under 100 COD orders plus $0.02 each; Pro ₹460.92 a month</td><td>4.6 (50)</td></tr>
+<tr><td>6</td><td><strong>Hillteck</strong></td><td>IVR call and WhatsApp after the order</td><td>Buyers who answer calls</td><td>Free to install, usage charges</td><td>4.8 (152)</td></tr>
 <tr><td>7</td><td><strong>Razorpay COD & Magic Checkout</strong></td><td>Checkout with a COD switch</td><td>Stores already on Razorpay</td><td>Free to install, Razorpay pricing</td><td>1.7 (38)</td></tr>
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Ratings, review counts and plans from each app’s Shopify App Store listing, checked 16 December 2026 from India. Rupee figures are Shopify’s estimates; the apps bill in US dollars.</p>
+<p class="mkt-blog-footnote">Ratings, review counts and plans from each app’s Shopify App Store listing, checked 16 December 2026 from India. TopEdge AI joined the App Store on 30 September 2026 and has no App Store reviews yet, so its row shows <a href="https://www.trustpilot.com/review/topedgeai.com" target="_blank" rel="noopener noreferrer">Trustpilot</a> and <a href="https://www.producthunt.com/products/topedge-ai/reviews" target="_blank" rel="noopener noreferrer">Product Hunt</a>, checked the same day. Rupee figures are Shopify’s estimates; the apps bill in US dollars.</p>
 
 <h2>How we picked these</h2>
 <p>We searched the Shopify App Store for COD apps and kept the ones built for Indian COD: OTP, partial COD, confirmation or COD to prepaid. Then we ranked them on four things, in order.</p>
 <ol>
+<li><strong>Which bad orders it stops,</strong> and whether it catches the buyer who changed their mind after ordering.</li>
 <li><strong>Fit for an Indian Shopify store</strong> at 100 to 1,500 orders a month.</li>
-<li><strong>Which bad orders it stops,</strong> and at what point.</li>
-<li><strong>Whether the price is published</strong> on the listing.</li>
+<li><strong>A flat, published price,</strong> with no percentage taken from your sales.</li>
 <li><strong>Review score and review count.</strong> A 5.0 from 1,035 reviews outweighs a 5.0 from 20.</li>
 </ol>
 <p>We did not run every app on a live store. Everything about a rival below comes from its own listing. Everything about TopEdge AI comes from our product.</p>
@@ -5198,8 +5200,8 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 <table>
 <thead><tr><th>Check</th><th>When it runs</th><th>What it proves</th><th>Apps here that do it</th></tr></thead>
 <tbody>
-<tr><td><strong>OTP on a COD form or checkout</strong></td><td>Before the order exists</td><td>The phone number is real and the buyer holds it</td><td>COD King, Releasit, CODFIRM, Kwik, Razorpay</td></tr>
 <tr><td><strong>Confirmation by WhatsApp or call</strong></td><td>After the order, before dispatch</td><td>The buyer still wants the parcel</td><td>TopEdge AI, Hillteck, COD King</td></tr>
+<tr><td><strong>OTP on a COD form or checkout</strong></td><td>Before the order exists</td><td>The phone number is real and the buyer holds it</td><td>COD King, Releasit, CODFIRM, Kwik, Razorpay</td></tr>
 <tr><td><strong>Partial COD or a COD fee</strong></td><td>At checkout</td><td>The buyer will pay something now</td><td>COD King, Kwik</td></tr>
 <tr><td><strong>Hide COD by rule</strong></td><td>At checkout</td><td>Nothing; it removes COD where it keeps failing</td><td>CODFIRM by pincode, Razorpay by shipping method</td></tr>
 </tbody>
@@ -5207,7 +5209,17 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 </div>
 <p>An OTP and a confirmation do different jobs. The OTP proves the number. Only the confirmation tells you the buyer has not changed their mind since. Our guide on <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a> covers the order to add them in.</p>
 
-<h2>1. COD King: Best for partial COD on a small budget</h2>
+<h2>1. TopEdge AI: Best COD app overall for Indian Shopify brands</h2>
+<p>TopEdge AI is our own app. It is all-in-one D2C software for Shopify stores, built as one suite. Its <a href="/features/cod-confirmation">COD confirmation module</a> messages every COD buyer on WhatsApp the moment the order lands, with Confirm and Cancel buttons, and the answer lands in Shopify before you book the courier.</p>
+<p>From the Growth plan it adds COD to prepaid: a WhatsApp payment link made from a Shopify draft invoice. Cart recovery, order updates and campaigns run on the same customer record and the same WhatsApp number.</p>
+<p><strong>Best for:</strong> Indian Shopify brands at 100 to 1,500 orders a month that want COD confirmation, COD to prepaid and cart recovery in one place.</p>
+<p><strong>Pair it with:</strong> a COD form such as Releasit if you also want an OTP before the order. TopEdge AI then handles everything after it.</p>
+<p><strong>Pricing:</strong> Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including 18% GST, for 100, 800 and 1,500 orders. On the App Store it is $19, $39 and $65, billed in US dollars. Meta’s utility rate of ₹0.115 per confirmation is passed through at 0% markup. See <a href="/pricing">all plans</a>.</p>
+<p><strong>Rating:</strong> 4.3 out of 5 on Trustpilot from 8 reviews and 5.0 out of 5 on Product Hunt from 8 reviews, checked 16 December 2026.</p>
+<p><strong>Verdict:</strong> The best pick for most Indian Shopify brands. It stops the COD orders a form or an OTP lets through, nudges buyers to prepaid and keeps them on one WhatsApp number for cart recovery and campaigns, at a flat price with no percentage of your sales.</p>
+<p class="mkt-blog-pick-cta"><a href="https://dash.topedgeai.com/signup" class="mkt-btn-primary">Start a 14-day trial</a><a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>2. COD King: Best for partial COD on a small budget</h2>
 <p><a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noopener noreferrer">COD King, Part COD & OTP Verify</a> is by Notifik Technologies and has been listed since May 2021. It puts a COD form, OTP by SMS or WhatsApp, partial COD, COD fees and confirmation by WhatsApp, SMS or IVR call into one app.</p>
 <p><strong>Best for:</strong> Stores that want buyers to pay part of a COD order upfront, without a monthly bill to start.</p>
 <p><strong>Skip if:</strong> You do not want a percentage on part-paid orders. It is 1.5% on the free plan, 0.8% on Pro and 0.5% on Enterprise.</p>
@@ -5216,7 +5228,7 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 <p><strong>Verdict:</strong> The cheapest way to add partial COD. Ask what the percentage is charged on before you switch it on.</p>
 <p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/cash-on-delivery-cod-order-confirmation" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
 
-<h2>2. Releasit: Best for a one-click COD form on ad traffic</h2>
+<h2>3. Releasit: Best for a one-click COD form on ad traffic</h2>
 <p><a href="https://apps.shopify.com/releasit-cod-order-form" target="_blank" rel="noopener noreferrer">Releasit COD Form & Upsells</a> is the most-reviewed app on this list. It swaps the trip to Shopify Checkout for a one-click COD form on the product page, sells upsells on that form and checks the number by OTP over SMS or WhatsApp.</p>
 <p><strong>Best for:</strong> Dropshipping and Meta ad stores where most buyers pick COD and drop off at a long checkout.</p>
 <p><strong>Skip if:</strong> You want partial COD inside the same app. Releasit sells partial deposits through a separate app, Releasit COD Fee & Partial Pay.</p>
@@ -5225,7 +5237,7 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 <p><strong>Verdict:</strong> The default COD form. A form stops typos and fake numbers. It cannot tell you the buyer still wants the parcel two days later.</p>
 <p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/releasit-cod-order-form" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
 
-<h2>3. Kwik COD & Checkout: Best for a full checkout with RTO scoring</h2>
+<h2>4. Kwik COD & Checkout: Best for a full checkout with RTO scoring</h2>
 <p><a href="https://apps.shopify.com/kwikcheckout" target="_blank" rel="noopener noreferrer">Kwik COD & Checkout</a> is GoKwik’s Shopify app, listed since May 2024. Its listing names COD management, RTO intelligence, partial COD, COD fees and address prefill. Our <a href="/blog/gokwik-pricing-india">GoKwik pricing guide</a> breaks down the full cost.</p>
 <p><strong>Best for:</strong> Brands with enough volume that a checkout swap and RTO scoring pay for a percentage fee.</p>
 <p><strong>Skip if:</strong> You want a flat monthly bill. The one plan adds “3.5% applicable on transactions by payment aggregator” on top of the fee.</p>
@@ -5234,7 +5246,7 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 <p><strong>Verdict:</strong> The heaviest option here. Work out the 3.5% on your own prepaid volume before you compare plan fees.</p>
 <p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/kwikcheckout" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
 
-<h2>4. Cashfree CODFIRM: Best for pay-per-order COD verification</h2>
+<h2>5. Cashfree CODFIRM: Best for pay-per-order COD verification</h2>
 <p><a href="https://apps.shopify.com/cod-order-confirmation-1" target="_blank" rel="noopener noreferrer">Cashfree CODFIRM</a> has been listed since October 2020. It sends an OTP at checkout, hides COD by pincode and other rules, offers COD to prepaid and sends WhatsApp alerts.</p>
 <p><strong>Best for:</strong> Stores under 100 COD orders a month, which the free plan covers at $0.02 an order.</p>
 <p><strong>Skip if:</strong> You want a large review base before you add a step to checkout. It has 50 reviews.</p>
@@ -5243,23 +5255,13 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 <p><strong>Verdict:</strong> The cheapest start for OTP and pincode rules.</p>
 <p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/cod-order-confirmation-1" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
 
-<h2>5. Hillteck: Best for stores whose buyers answer phone calls</h2>
+<h2>6. Hillteck: Best for stores whose buyers answer phone calls</h2>
 <p><a href="https://apps.shopify.com/cod-order-verification" target="_blank" rel="noopener noreferrer">Hillteck: Verify COD Orders</a> checks COD orders after they are placed, with automated IVR calls and WhatsApp messages. It labels the Shopify order with the answer and also offers COD to prepaid.</p>
 <p><strong>Best for:</strong> Brands whose buyers pick up a call faster than they open a message.</p>
 <p><strong>Skip if:</strong> You need a published price. The listing says free to install with additional charges, so ask for the per-call and per-message rate in writing.</p>
 <p><strong>Rating:</strong> 4.8 out of 5 from 152 reviews.</p>
-<p><strong>Verdict:</strong> The call-based option. TopEdge AI does not make calls, so if calls matter to your buyers, compare this one first.</p>
+<p><strong>Verdict:</strong> The call-based option, for buyers who answer a call faster than a message.</p>
 <p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/cod-order-verification" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
-
-<h2>6. TopEdge AI: Best for COD confirmation inside a WhatsApp suite</h2>
-<p>This is our own app, so weigh this entry with that in mind. TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Its <a href="/features/cod-confirmation">COD confirmation module</a> messages every COD buyer on WhatsApp the moment the order lands, with Confirm and Cancel buttons, and the answer lands in Shopify.</p>
-<p>From the Growth plan it adds COD to prepaid: a WhatsApp payment link made from a Shopify draft invoice. Cart recovery, order updates and campaigns run on the same customer record.</p>
-<p><strong>Best for:</strong> Indian Shopify brands at 100 to 1,500 orders a month that want COD confirmation, COD to prepaid and cart recovery on one WhatsApp number.</p>
-<p><strong>Skip if:</strong> You need partial COD, NDR handling, a COD form or a checkout replacement; TopEdge AI does none of those. Skip it too above 1,500 orders a month, our largest plan.</p>
-<p><strong>Pricing:</strong> Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including 18% GST, for 100, 800 and 1,500 orders. On the App Store it is $19, $39 and $65, billed in US dollars. Meta’s utility rate of ₹0.115 per confirmation is passed through at 0% markup. See <a href="/pricing">all plans</a>.</p>
-<p><strong>Rating:</strong> No reviews yet; listed on the App Store on 30 September 2026.</p>
-<p><strong>Verdict:</strong> Pick it for the confirmation and the prepaid nudge, not for checkout. If you also want an OTP at checkout, pair it with a COD form app.</p>
-<p class="mkt-blog-pick-cta"><a href="https://dash.topedgeai.com/signup" class="mkt-btn-primary">Start a 14-day trial</a><a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
 
 <h2>7. Razorpay COD & Magic Checkout: Best for stores already on Razorpay</h2>
 <p><a href="https://apps.shopify.com/razorpay-checkout" target="_blank" rel="noopener noreferrer">Razorpay COD & Magic Checkout</a> brings Razorpay’s embedded checkout to Shopify, with 200M+ saved addresses, OTP login and a COD on or off switch by shipping method.</p>
@@ -5294,7 +5296,7 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 <p>Shopify’s own <a href="https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/fraud-analysis" target="_blank" rel="noopener noreferrer">fraud analysis</a> is no help here. It works with online card orders, and a COD order has no card. That gap is why COD apps exist.</p>
 
 <h2>Which COD app supports partial COD?</h2>
-<p>COD King and Kwik COD & Checkout both list partial COD. Releasit offers partial deposits through a separate app. TopEdge AI does not offer partial COD.</p>
+<p>COD King and Kwik COD & Checkout both list partial COD. Releasit offers partial deposits through a separate app. TopEdge AI takes the softer route: COD to prepaid on WhatsApp.</p>
 <p>Partial COD asks every COD buyer for money upfront, and some will leave rather than pay. The softer route is to offer prepaid with a small saving after the order is confirmed. Our guide to <a href="/blog/cod-to-prepaid-whatsapp-shopify-india">COD to prepaid on WhatsApp</a> shows how that works and what it costs.</p>
 
 <h2>How to choose a COD app for your store</h2>
@@ -5306,15 +5308,14 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 <li><strong>Run two apps only if they do different jobs.</strong> A COD form plus a confirmation app is common. Make sure only one of them messages the buyer.</li>
 </ol>
 
-<h2>Where the other apps beat TopEdge AI</h2>
+<h2>What to add next to TopEdge AI</h2>
+<p>TopEdge AI covers everything after the order: confirm on WhatsApp, offer prepaid, and keep the same customer for cart recovery and campaigns. Add a second app only for a job before the order.</p>
 <ul>
-<li><strong>Partial COD:</strong> COD King or Kwik COD & Checkout.</li>
 <li><strong>A COD form or OTP at checkout:</strong> Releasit, COD King or CODFIRM.</li>
-<li><strong>Phone calls to buyers:</strong> Hillteck or COD King. TopEdge AI does not make calls.</li>
+<li><strong>Partial COD:</strong> COD King or Kwik COD & Checkout.</li>
 <li><strong>A full checkout with RTO scoring:</strong> Kwik COD & Checkout.</li>
-<li><strong>Over 1,500 orders a month:</strong> any app here without an order cap at that size.</li>
 </ul>
-<p>Where TopEdge AI fits is after the order: confirm on WhatsApp, offer prepaid, and keep the same customer for cart recovery and campaigns. <a href="https://dash.topedgeai.com/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends.</p>
+<p>Make sure only one app messages the buyer after the order. <a href="https://dash.topedgeai.com/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends.</p>
 
 ${faqHtml(BEST_COD_APP_FAQS, 'Frequently asked questions about COD apps for Shopify')}
 
