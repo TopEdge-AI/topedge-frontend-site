@@ -1,0 +1,24 @@
+
+> topedge-frontend@1.0.0 indexnow:changed
+> node scripts/indexnow-changed.mjs --submit
+
+6 of 182 sitemap pages changed since the last IndexNow submission
+  https://topedgeai.com/blog
+  https://topedgeai.com/blog/category/comparisons
+  https://topedgeai.com/blog/aisensy-alternative-shopify-india
+  https://topedgeai.com/blog/aisensy-pricing-india
+  https://topedgeai.com/blog/gokwik-pricing-india
+  https://topedgeai.com/blog/best-cod-app-for-shopify-india
+IndexNow → https://api.indexnow.org/indexnow
+Host: topedgeai.com
+URLs (6):
+  https://topedgeai.com/blog
+  https://topedgeai.com/blog/category/comparisons
+  https://topedgeai.com/blog/aisensy-alternative-shopify-india
+  https://topedgeai.com/blog/aisensy-pricing-india
+  https://topedgeai.com/blog/gokwik-pricing-india
+  https://topedgeai.com/blog/best-cod-app-for-shopify-india
+✅ Key live: https://topedgeai.com/db2d3b12e5f047e48445607a75862b1f.txt
+Response: HTTP 200
+✅ Submitted. Verify in Bing Webmaster Tools → URL Submission / IndexNow.
+Recorded 182 fingerprints in seo-audit/indexnow-state.json
