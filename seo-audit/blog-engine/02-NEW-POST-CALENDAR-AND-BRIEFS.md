@@ -21,7 +21,7 @@ They live in `00-BLOG-ENGINE-RULES.md` (which post today, the four-test gate, fr
 |---|---|---|---|---|---|---|
 | 28 | Tue 15 Dec | B. Set up and switching | /blog/whatsapp-business-app-vs-api-shopify | WhatsApp Business App vs API for Shopify | whatsapp business app vs api | Done 15 Dec, 7171ffd |
 | 29 | Wed 16 Dec | E. App lists | /blog/best-cod-app-for-shopify-india (slug changed to the query words, 16 Dec) | Best COD App for Shopify India (2027): 7 Picks | best cod app for shopify india | Done 16 Dec, commit in PLAN-AND-LOG Day 29 row |
-| 30 | Thu 17 Dec | E. App lists | /blog/best-shopify-order-tracking-apps-india | Best Shopify Order Tracking Apps India (2027) | best shopify order tracking app | |
+| 30 | Thu 17 Dec | E. App lists | /blog/best-shopify-order-tracking-app (slug changed to the query words, 17 Dec) | Best Shopify Order Tracking App (2027): 7 Picks | best shopify order tracking app | Done 17 Dec, 75f03ec |
 | 31 | Fri 18 Dec | C. Repeat revenue | /blog/ecommerce-sale-calendar-india-2027 | Ecommerce Sale Calendar India 2027 | ecommerce sale calendar 2027 india | |
 | 32 | Sat 19 Dec | C. Repeat revenue | /blog/increase-repeat-purchase-shopify-whatsapp | How to Get Repeat Customers on Shopify | how to increase repeat customers shopify | |
 | 33 | Sun 20 Dec | D. Our unique modules | /blog/shopify-warranty-registration | Shopify Warranty Registration on WhatsApp | shopify warranty registration | |
