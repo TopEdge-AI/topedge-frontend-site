@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T06:31:06.143Z",
+  "generatedAt": "2026-12-17T01:20:30.440Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -311,6 +311,11 @@
     {
       "path": "/blog/best-cod-app-for-shopify-india",
       "label": "Best COD App for Shopify India (2027): 7 Picks",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/best-shopify-order-tracking-app",
+      "label": "Best Shopify Order Tracking App (2027): 7 Picks",
       "group": "blog"
     },
     {

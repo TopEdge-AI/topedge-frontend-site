@@ -1,0 +1,45 @@
+/blog/best-shopify-order-tracking-app
+  title 60: Best Shopify Order Tracking App (2027): 7 Picks | TopEdge AI
+  desc 147
+  canonical https://topedgeai.com/blog/best-shopify-order-tracking-app robots index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1 | types ['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ItemList', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates ['Mod=2026-12-17', 'Pub=2026-12-17'] | Product False | img no-alt 1 | bare TopEdge 2 | em dash 1
+  first list items ['Home', 'Blog', 'Comparisons', 'TopEdge AI', 'CWILL Order Tracking (formerly Parcel Panel)', 'Track123 Order Tracking', '17TRACK Order Tracking', 'AfterShip Tracking & Returns']
+  visible date []
+/blog/interakt-pricing-india
+  title 59: Interakt Pricing in India (2027): Monthly Cost | TopEdge AI
+  desc 145
+  canonical https://topedgeai.com/blog/interakt-pricing-india robots index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1 | types ['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates ['Mod=2026-12-17', 'Pub=2026-11-09'] | Product False | img no-alt 1 | bare TopEdge 2 | em dash 1
+  visible date ['Updated  17 Dec 2026']
+/blog/updatrr-alternative-shopify-india
+  title 60: Best Updatrr Alternative for Shopify India 2026 | TopEdge AI
+  desc 148
+  canonical https://topedgeai.com/blog/updatrr-alternative-shopify-india robots index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1 | types ['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ItemList', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates ['Mod=2026-12-17', 'Pub=2026-10-21'] | Product False | img no-alt 1 | bare TopEdge 2 | em dash 1
+/blog/shiprocket-engage-alternative
+  title 55: Shiprocket Engage Alternative for Shopify Stores (2027)
+  desc 153
+  canonical https://topedgeai.com/blog/shiprocket-engage-alternative robots index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1 | types ['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates ['Mod=2026-12-13', 'Pub=2026-12-13'] | Product False | img no-alt 1 | bare TopEdge 2 | em dash 1
+/blog/best-cod-app-for-shopify-india
+  title 59: Best COD App for Shopify India (2027): 7 Picks | TopEdge AI
+  desc 142
+  canonical https://topedgeai.com/blog/best-cod-app-for-shopify-india robots index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1 | types ['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ItemList', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates ['Mod=2026-12-16', 'Pub=2026-12-16'] | Product False | img no-alt 1 | bare TopEdge 2 | em dash 1
+/blog/whatsapp-business-app-vs-api-shopify
+  title 53: WhatsApp Business App vs API for Shopify | TopEdge AI
+  desc 141
+  canonical https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify robots index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1 | types ['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates ['Mod=2026-12-15', 'Pub=2026-12-15'] | Product False | img no-alt 1 | bare TopEdge 2 | em dash 1
+/blog/best-shopify-app-for-abandoned-cart-recovery-india
+  title 57: Best Shopify App for Abandoned Cart Recovery India (2027)
+  desc 144
+  canonical https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india robots index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1 | types ['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ItemList', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates ['Mod=2026-12-05', 'Pub=2026-10-30'] | Product False | img no-alt 1 | bare TopEdge 2 | em dash 1

@@ -14,7 +14,7 @@ One article a day. How to write it: blog SOP skill, "Phase 3". Change a row when
 | 27 | 14 Dec | best-shopify-app-for-abandoned-cart-recovery-india | The Shopify abandoned cart report, and what it will not tell you | The shoppers Shopify's abandoned checkout report never shows you | Drafted: `2026-12-14-checkout-report-blind-spots.md` |
 | 28 | 15 Dec | cod-to-prepaid-whatsapp-shopify-india | Which COD orders to target first | Your biggest COD orders may not be your riskiest | Drafted: `2026-12-15-riskiest-cod-orders.md` |
 | 29 | 16 Dec | whatsapp-automation-for-shopify | What to automate, in the order that pays | If you automate one WhatsApp message this month, pick this one | Drafted: `2026-12-16-one-message-to-automate.md` |
-| 30 | 17 Dec | how-to-reduce-rto-with-whatsapp-cod-confirmation | Measure what finance cares about | The RTO number your finance person wants, and how to get it | |
+| 30 | 17 Dec | how-to-reduce-rto-with-whatsapp-cod-confirmation | Measure what finance cares about | The RTO number your finance person wants, and how to get it | Drafted: `2026-12-17-rto-number-for-finance.md` |
 | 31 | 18 Dec | whatsapp-abandoned-cart-recovery-shopify | What should an abandoned cart message say? | Three cart messages, and the job each one does | |
 | 32 | 19 Dec | interakt-pricing-india | Pick from its contents on the day | Read the plan page twice: costs that appear after you sign up | |
 | 33 | 20 Dec | cod-rto-benchmark-india-2026 | How to calculate your RTO percentage | Two founders, same store, two different RTO rates | |

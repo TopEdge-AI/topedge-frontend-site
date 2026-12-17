@@ -1,0 +1,18 @@
+# Fact-check, 2026-12-17
+
+## /blog/best-shopify-order-tracking-app
+
+Numbers found: 166 traced to sources.ts, 0 to our catalog, **10 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **₹172.50**: Meta charges ₹0.1150 per update at 0% markup, so 500 orders cost ₹172.50 in messages.
+- **₹0.345**: ₹0.1150 per message to Meta, so ₹0.345 for three.
+- **₹172.50**: ₹172.50 in Meta fees, on top of the plan.
+- **₹1,748**: About ₹1,748.
+- **₹920**: Growth ₹828.11 for 300 orders, plus 200 × $0.05 = $10, about ₹920. .
+- **₹2,392**: About ₹2,392.
+- **₹1,380**: Essential ₹1,012.14 for 200 orders, plus 300 × $0.05 = $15, about ₹1,380. .
+- **₹172.50**: ₹172.50 tells 500 buyers twice that their parcel moved, before they think to ask.
+- **₹0.345**: Three updates an order cost ₹0.345, so 500 orders a month cost ₹172.50.
+- **₹172.50**: Three updates an order cost ₹0.345, so 500 orders a month cost ₹172.50.

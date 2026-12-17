@@ -8,7 +8,7 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-03',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-16',
+  blogPosts: '2026-12-17',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-07',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -47,11 +47,11 @@ export const BLOG_DATES_BY_SLUG = {
   "bitespeed-alternative-shopify-india": "2026-11-28",
   "whatsapp-template-rejected-meta-shopify-fix": "2026-10-21",
   "whatsapp-opt-in-shopify-india": "2026-10-21",
-  "updatrr-alternative-shopify-india": "2026-11-08",
+  "updatrr-alternative-shopify-india": "2026-12-17",
   "cod-to-prepaid-whatsapp-shopify-india": "2026-12-04",
   "best-shopify-app-for-abandoned-cart-recovery-india": "2026-12-05",
   "ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution": "2026-11-01",
-  "interakt-pricing-india": "2026-12-03",
+  "interakt-pricing-india": "2026-12-17",
   "wati-pricing-india": "2026-12-07",
   "aisensy-pricing-india": "2026-12-15",
   "rto-meaning-ecommerce": "2026-11-17",

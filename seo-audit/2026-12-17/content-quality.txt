@@ -1,0 +1,24 @@
+== /blog/best-shopify-order-tracking-app
+Overall quality:       94/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          39/100 (higher = worse)
+  Tokens:              21265 (1801 unique)
+  Flags:               repetitive
+== /blog/interakt-pricing-india
+Overall quality:       94/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          38/100 (higher = worse)
+  Tokens:              19317 (1707 unique)
+  Flags:               repetitive
+== /blog/updatrr-alternative-shopify-india
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          36/100 (higher = worse)
+  Tokens:              19179 (1860 unique)
+  Flags:               repetitive

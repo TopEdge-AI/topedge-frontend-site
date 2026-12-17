@@ -132,6 +132,7 @@ export const BLOG_SLUGS = [
   'shiprocket-engage-alternative',
   'whatsapp-business-app-vs-api-shopify',
   'best-cod-app-for-shopify-india',
+  'best-shopify-order-tracking-app',
   'facebook-ads-cost-india-by-category',
   'bitespeed-alternative-shopify-india',
   'whatsapp-template-rejected-meta-shopify-fix',

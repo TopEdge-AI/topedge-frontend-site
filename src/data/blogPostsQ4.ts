@@ -53,7 +53,7 @@ const UPDATRR_FAQS: Faq[] = [
   {
     question: 'How long are the Updatrr and TopEdge AI free trials?',
     answer:
-      'Updatrr publishes a 7-day free trial on all plans with no credit card required, and TopEdge AI runs a 14-day trial. Seven days is enough to test a cart recovery flow. It is tight for a COD confirmation programme, because you need to see confirmed orders ship and then watch whether they come back.',
+      'Updatrr’s pricing page showed a 30-day free trial on all plans with no credit card on 17 December 2026, up from 7 days in November. TopEdge AI runs a 14-day trial with 20 orders and 200 sends. Either is long enough to test a cart recovery flow. For COD confirmation use the whole window, because you need to see confirmed orders ship and then watch whether they come back.',
   },
 ];
 
@@ -148,22 +148,22 @@ const INTERAKT_PRICING_FAQS: Faq[] = [
   {
     question: 'Is Interakt free?',
     answer:
-      'No. Interakt offers a 14-day free trial on its web plans and on every Shopify App Store plan, checked 3 December 2026. The cheapest paid plan is Starter at ₹999 a month plus taxes, which is Instagram only on monthly billing. WhatsApp messages are billed on every plan at Interakt’s own per-message rates.',
+      'No. Interakt offers a 14-day free trial on its web plans and on every Shopify App Store plan, checked 17 December 2026. The cheapest paid plan is Starter at ₹999 a month plus taxes, which is Instagram only on monthly billing. WhatsApp messages are billed on every plan at Interakt’s own per-message rates.',
   },
   {
     question: 'How much does Interakt cost per month?',
     answer:
-      'Interakt’s web plans cost ₹999, ₹2,799 and ₹3,799 a month plus taxes on monthly billing, checked 3 December 2026, with Enterprise on request. A Shopify store pays Interakt’s separate Shopify plans instead: ₹1,944.12, ₹3,795.66, ₹4,721.44 or ₹9,165.14 a month as Shopify’s rupee estimates. Messages are billed on top.',
+      'Interakt’s web plans cost ₹999, ₹2,799 and ₹3,799 a month plus taxes on monthly billing, checked 17 December 2026, with Enterprise on request. A Shopify store pays Interakt’s separate Shopify plans instead: ₹1,932.26, ₹3,772.51, ₹4,692.63 or ₹9,109.23 a month as Shopify’s rupee estimates. Messages are billed on top.',
   },
   {
     question: 'How much does Interakt cost for a Shopify store?',
     answer:
-      'About ₹13,857 a month before GST at 500 orders with timed cart recovery on Interakt’s Shopify Growth plan, on our worked bill. That is ₹3,795.66 for the plan plus ₹10,061 of messages at Interakt’s Growth rates, checked 3 December 2026. Interakt Shopify Starter at the same volume is about ₹12,142.',
+      'About ₹13,834 a month before GST at 500 orders with timed cart recovery on Interakt’s Shopify Growth plan, on our worked bill. That is ₹3,772.51 for the plan plus ₹10,061 of messages at Interakt’s Growth rates, checked 17 December 2026. Interakt Shopify Starter at the same volume is about ₹12,130.',
   },
   {
     question: 'What is Interakt’s price per WhatsApp message in India?',
     answer:
-      'Interakt charges ₹0.949 to ₹0.970 per marketing message and ₹0.140 to ₹0.160 per utility message to Indian numbers, depending on plan, checked 3 December 2026. Meta’s own India rates are ₹0.8631 and ₹0.1150. That puts Interakt about 10% to 12% above Meta on marketing and 22% to 39% above on utility.',
+      'Interakt charges ₹0.949 to ₹0.970 per marketing message and ₹0.140 to ₹0.160 per utility message to Indian numbers, depending on plan, checked 17 December 2026. Meta’s own India rates are ₹0.8631 and ₹0.1150. That puts Interakt about 10% to 12% above Meta on marketing and 22% to 39% above on utility.',
   },
   {
     question: 'Does Interakt add a markup to Meta’s WhatsApp rates?',
@@ -173,12 +173,12 @@ const INTERAKT_PRICING_FAQS: Faq[] = [
   {
     question: 'Is Interakt cheaper on quarterly or yearly billing?',
     answer:
-      'Yes. On 3 December 2026, quarterly web billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000. On the Shopify app, Growth is ₹27,402.84 a year, about ₹2,284 a month, against ₹3,795.66 billed monthly.',
+      'Yes. On 17 December 2026, quarterly web billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000. On the Shopify app, Growth is ₹27,235.67 a year, about ₹2,270 a month, against ₹3,772.51 billed monthly.',
   },
   {
     question: 'Does Interakt charge extra for AI replies?',
     answer:
-      'Yes. On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced, checked 3 December 2026. On the Shopify app, AI agents first appear on the Premier plan at ₹9,165.14 a month, together with a popup that collects WhatsApp numbers for cart reminders.',
+      'Yes. On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced, with 100 AI messages included and ₹0.50 for each one after that, checked 17 December 2026. On the Shopify app, AI agents first appear on the Premier plan at ₹9,109.23 a month, together with a popup that collects WhatsApp numbers for cart reminders.',
   },
 ];
 
@@ -733,6 +733,49 @@ const META_ADS_COST_FAQS: Faq[] = [
     question: 'Does cash on delivery increase customer acquisition cost?',
     answer:
       'Yes. A COD order that is refused at the door still cost you the ad that won it. Divide your CAC by the share of orders that get delivered: at a 30% return-to-origin rate, a ₹400 CAC becomes about ₹571 per delivered order. Confirming COD orders before dispatch is the cheapest way to close that gap.',
+  },
+];
+
+const BEST_ORDER_TRACKING_APP_FAQS: Faq[] = [
+  {
+    question: 'What is the best app to track Shopify orders?',
+    answer:
+      'TopEdge AI, our own app, is the best order tracking app for most Indian Shopify brands, because it sends the shipped and delivered updates on WhatsApp, where Indian buyers read them. For a branded tracking page on your store, CWILL Order Tracking (4.9 from 3,229 reviews) and Track123 (4.9 from 1,763) are the strongest, both checked 17 December 2026.',
+  },
+  {
+    question: 'How can I track my Shopify orders?',
+    answer:
+      'Add the courier’s tracking number when you fulfil the order in Shopify. A tracking app then reads that number, checks the courier, and shows the status on a tracking page or sends it to the customer. TopEdge AI sends it on WhatsApp when Shopify marks the order shipped and delivered.',
+  },
+  {
+    question: 'Is there a free order tracking app for Shopify?',
+    answer:
+      'Yes. CWILL Order Tracking is free for 20 orders a month, and Track123 and 17TRACK are free for 50. AfterShip’s free plan covers 50 shipments. Shop, Shopify’s own shopper app, is free for your customers. TopEdge AI has a 14-day trial with 20 orders, not a free plan.',
+  },
+  {
+    question: 'Can Shopify send tracking updates on WhatsApp?',
+    answer:
+      'Not as order updates. Shopify Messaging’s WhatsApp automations are marketing messages for abandoned browse, cart and checkout, sent to marketing subscribers; its help pages list no shipping or delivery update. TopEdge AI sends order placed, shipped and delivered messages as approved WhatsApp utility templates with a tracking button, triggered by Shopify’s order and fulfilment events.',
+  },
+  {
+    question: 'Do I need a tracking page if I send WhatsApp updates?',
+    answer:
+      'No, but many stores keep both. A WhatsApp update reaches the buyer without them visiting your site. A tracking page helps the buyer who comes looking, and can show products while they wait. If you add one, use a page app such as CWILL or Track123 next to TopEdge AI, and send updates from only one of them.',
+  },
+  {
+    question: 'Which Shopify tracking apps work with Delhivery and Blue Dart?',
+    answer:
+      'CWILL lists both on its carrier page, Track123 has a Delhivery page, and ClickPost names Delhivery, Blue Dart, Xpressbees and Shadowfax among its integrations, checked 17 December 2026. TopEdge AI does not track the courier itself: it uses the tracking link your shipping app writes into the Shopify fulfilment.',
+  },
+  {
+    question: 'How do I reduce “where is my order?” messages?',
+    answer:
+      'Tell the buyer before they ask. Send a shipped message with the tracking link the day the order is fulfilled, and a delivered message when it lands. Keep a tracking page for buyers who prefer to look. With TopEdge AI, a buyer who replies to an update reaches your team in one shared inbox, with the Shopify order shown beside the chat.',
+  },
+  {
+    question: 'Are order updates on WhatsApp charged by Meta?',
+    answer:
+      'Yes. Order, shipping and delivery updates are utility messages, which Meta charges at ₹0.1150 each in India before 18% GST. Three updates an order cost ₹0.345, so 500 orders a month cost ₹172.50. TopEdge AI passes Meta’s rate through at 0% markup.',
   },
 ];
 
@@ -1760,7 +1803,7 @@ ${faqHtml(OPTIN_FAQS)}
     ],
     slug: 'updatrr-alternative-shopify-india',
     date: '2026-10-21',
-    updated: '2026-11-08',
+    updated: '2026-12-17',
     readTime: '9 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -1805,7 +1848,7 @@ ${verdict(`<p><strong>The best Updatrr alternative for Shopify India depends on 
 <li><strong>Growth: $29.99 a month.</strong> Cart and COD confirmation reminders, order and shipment updates, broadcasts. One team member.</li>
 <li><strong>Pro: $49.99 a month.</strong> Adds a no-code chatbot, which Updatrr's own comparison table labels "No-code AI Chatbot". Three team members.</li>
 <li><strong>Pro AI: $99.99 a month.</strong> The AI chatbot with human handover, AI voice calling and a unified WhatsApp, Instagram and Facebook inbox sit here. Ten team members.</li>
-<li><strong>7-day free trial</strong> on all plans, full plan features, no credit card required.</li>
+<li><strong>30-day free trial</strong> on all plans, no credit card required, read 17 December 2026. It was 7 days in November.</li>
 <li><strong>No markup on Meta conversation fees.</strong> Meta bills you directly.</li>
 <li><strong>No order limit</strong> is published on any plan.</li>
 </ul>
@@ -1862,7 +1905,7 @@ ${verdict(`<p><strong>The best Updatrr alternative for Shopify India depends on 
 <tr><td>Meta message markup</td><td><strong>None</strong>, Meta bills your own account</td><td><strong>None</strong>, stated on its pricing page</td></tr>
 <tr><td>AI</td><td>Bring your own key, on every plan</td><td>No-code chatbot on Pro at $49.99/mo; AI with human handover on Pro AI at $99.99/mo</td></tr>
 <tr><td>Order limit</td><td>100, 800 or 1,500 a month by plan</td><td>None published</td></tr>
-<tr><td>Free trial</td><td>14 days</td><td>7 days, no card</td></tr>
+<tr><td>Free trial</td><td>14 days</td><td>30 days, no card</td></tr>
 <tr><td>Pre-checkout visitor pixel</td><td>1-click pixel</td><td>Not on the public product surface</td></tr>
 <tr><td>Multi-number customer identity</td><td>Unified across numbers and orders</td><td>Contact per phone number</td></tr>
 <tr><td>Warranty workflows</td><td>Built in on all plans</td><td>External CRM</td></tr>
@@ -1873,7 +1916,7 @@ ${verdict(`<p><strong>The best Updatrr alternative for Shopify India depends on 
 <p>What Updatrr is genuinely good at: it is focused, it prices transparently, and a Shopify-only scope means fewer moving parts to misconfigure. If you run two flows and want them to work, that is a feature. The full board is on <a href="/compare/updatrr">TopEdge AI vs Updatrr</a>.</p>
 
 <h2>A one-week switch test</h2>
-<p>Seven days is Updatrr's trial length and it is the right window to judge most of this, with one exception noted below.</p>
+<p>Updatrr’s trial is now 30 days and TopEdge AI’s is 14, so run this test inside two weeks. One week is enough to judge most of it, with one exception noted below.</p>
 <ol>
 <li>Pick the two flows that earn money: usually cart recovery and COD confirmation.</li>
 <li>Connect the alternative to the same WhatsApp Business Account, so approved templates carry over. Templates belong to your WABA, not to the vendor.</li>
@@ -1912,7 +1955,7 @@ ${faqHtml(UPDATRR_FAQS)}
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a>.</p>
 
 <p>Related: <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation on WhatsApp</a>, <a href="/features/analytics">analytics and the visitor pixel</a>, <a href="/compare/alternatives">all alternatives</a>.</p>
-<p class="mkt-blog-footnote">Updatrr plan prices ($29.99 Growth, $49.99 Pro, $99.99 Pro AI), what each plan includes, the absence of a published order limit, the 7-day no-card trial and the statement that Updatrr does not add a markup on Meta's conversation fees were read off <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr's own pricing page</a> on 8 November 2026. Rupee figures use ₹93.92 to the dollar, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026. Feature gaps reflect our reading of its public product surface on 21 October 2026 and are not a claim about its roadmap: confirm on updatrr.com before purchase. Meta's India rates, the 1,000 free service messages a month effective 1 October 2026 and the 31 December 2026 INR billing deadline: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing documentation</a>. Rupee conversions of USD prices are indicative and move with the exchange rate. The ₹0.10 to ₹0.30 per AI reply range is our own estimate of model token cost, not a published price.</p>
+<p class="mkt-blog-footnote">Updatrr plan prices ($29.99 Growth, $49.99 Pro, $99.99 Pro AI), what each plan includes, the absence of a published order limit, the no-card trial and the statement that Updatrr does not add a markup on Meta's conversation fees were read off <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr's own pricing page</a> on 8 November 2026; on 17 December 2026 the same page showed the trial at 30 days. Rupee figures use ₹93.92 to the dollar, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026. Feature gaps reflect our reading of its public product surface on 21 October 2026 and are not a claim about its roadmap: confirm on updatrr.com before purchase. Meta's India rates, the 1,000 free service messages a month effective 1 October 2026 and the 31 December 2026 INR billing deadline: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing documentation</a>. Rupee conversions of USD prices are indicative and move with the exchange rate. The ₹0.10 to ₹0.30 per AI reply range is our own estimate of model token cost, not a published price.</p>
 `,
   },
   {
@@ -2548,7 +2591,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid con
 <tr><td>6</td><td><strong>AiSensy</strong></td><td>WhatsApp</td><td>Campaign-heavy senders</td><td>Trial</td></tr>
 <tr><td>7</td><td><strong>WATI</strong></td><td>WhatsApp</td><td>Support volume first, recovery second</td><td>Trial</td></tr>
 <tr><td>8</td><td><strong>Zoko</strong></td><td>WhatsApp</td><td>Catalogue selling inside the thread</td><td>7-day trial</td></tr>
-<tr><td>9</td><td><strong>Updatrr</strong></td><td>WhatsApp + voice</td><td>USD billing, no markup on Meta fees</td><td>7-day trial</td></tr>
+<tr><td>9</td><td><strong>Updatrr</strong></td><td>WhatsApp + voice</td><td>USD billing, no markup on Meta fees</td><td>30-day trial</td></tr>
 <tr><td>10</td><td><strong>Dondy</strong></td><td>WhatsApp</td><td>Testing WhatsApp with a free chat button</td><td>Free chat button plan</td></tr>
 </tbody>
 </table>
@@ -3006,16 +3049,16 @@ ${faqHtml(FUNNEL_FAQS)}
     id: 62,
     title: 'Interakt Pricing in India (2027): Monthly Cost',
     description:
-      'Interakt pricing read 3 Dec 2026: web plans, the separate Shopify plans, message rates above Meta, and the bill at 100, 500 and 1,500 orders.',
+      'Interakt pricing checked 17 Dec 2026: web plans, the separate Shopify plans, message rates above Meta, and the bill at 100, 500 and 1,500 orders.',
     summary: [
-      'A Shopify store pays Interakt’s Shopify App Store prices, from ₹1,944.12 a month, not its ₹999 web plan.',
+      'A Shopify store pays Interakt’s Shopify App Store prices, from ₹1,932.26 a month, not its ₹999 web plan.',
       'The ₹999 web Starter plan is Instagram only on monthly billing, so WhatsApp starts at ₹2,799 a month.',
       'Interakt bills every message above Meta’s rate: 10% to 12% more on marketing and 22% to 39% more on utility.',
-      'At 500 orders a month the bill is about ₹13,857 on Interakt Shopify Growth and ₹12,645 on TopEdge AI Growth, before GST.',
+      'At 500 orders a month the bill is about ₹13,834 on Interakt Shopify Growth and ₹12,622 on TopEdge AI Growth, before GST.',
     ],
     slug: 'interakt-pricing-india',
     date: '2026-11-09',
-    updated: '2026-12-03',
+    updated: '2026-12-17',
     readTime: '9 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -3039,15 +3082,15 @@ ${faqHtml(FUNNEL_FAQS)}
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
 <p>Interakt pricing in India: its web plans cost <strong>₹999 to ₹3,799 a month</strong> plus taxes.</p>
-<p>A Shopify store needs Interakt’s separate Shopify plans instead: <strong>₹1,944.12 to ₹9,165.14 a month</strong> on its App Store listing.</p>
+<p>A Shopify store needs Interakt’s separate Shopify plans instead: <strong>₹1,932.26 to ₹9,109.23 a month</strong> on its App Store listing.</p>
 <p>Every WhatsApp message is billed at Interakt’s own rate, 10% to 39% above Meta’s.</p>
-<p>At 500 orders a month with timed <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a>, the bill is about <strong>₹13,857</strong> before GST. Checked <strong>3 December 2026</strong>.</p>
+<p>At 500 orders a month with timed <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a>, the bill is about <strong>₹13,834</strong> before GST. Checked <strong>17 December 2026</strong>.</p>
 </details>
 
-<p>Prices come from <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a> on monthly, quarterly and yearly billing and its <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Shopify App Store listing</a>, checked 3 December 2026. <a href="/about">TopEdge AI</a> sells a competing Shopify app, so where Interakt comes out cheaper below, we say so. More tools are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
+<p>Prices come from <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt’s pricing page</a> on monthly, quarterly and yearly billing and its <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Shopify App Store listing</a>, checked 17 December 2026. <a href="/about">TopEdge AI</a> sells a competing Shopify app, so where Interakt comes out cheaper below, we say so. More tools are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
 
 <h2>How Much Does Interakt Cost in India?</h2>
-<p>Interakt costs ₹999 to ₹3,799 a month plus taxes on its website, and ₹1,944.12 to ₹9,165.14 a month on the Shopify App Store, with messages billed on top.</p>
+<p>Interakt costs ₹999 to ₹3,799 a month plus taxes on its website, and ₹1,932.26 to ₹9,109.23 a month on the Shopify App Store, with messages billed on top.</p>
 <p>Unlike Meta’s own rate card, Interakt sets its own per-message price for each plan. So the plan price is never the whole bill.</p>
 <p>Three numbers decide what a Shopify store pays:</p>
 <ul>
@@ -3070,8 +3113,8 @@ ${faqHtml(FUNNEL_FAQS)}
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">All prices plus taxes, checked 3 December 2026. As a monthly figure, quarterly billing is ₹1,166, ₹2,566 and ₹3,500; yearly is ₹1,000, ₹2,200 and ₹3,000 (our division).</p>
-<p>Every plan lists unlimited agents, with Starter limited to owner roles. Growth adds FAQ automations, linear chatbot flows, catalogs and native payments. Advanced adds branching flows, chat auto-assignment and advanced webhooks.</p>
+<p class="mkt-blog-footnote">All prices plus taxes, checked 17 December 2026 on all three billing views. As a monthly figure, quarterly billing is ₹1,166, ₹2,566 and ₹3,500; yearly is ₹1,000, ₹2,200 and ₹3,000 (our division).</p>
+<p>Every plan lists unlimited agents, with Starter limited to owner roles. Growth adds FAQ automations, linear chatbot flows, catalogs and native payments. Advanced adds branching flows, chat auto-assignment, advanced webhooks, outbound calling from the inbox and inbound calls.</p>
 <div class="mkt-blog-callout"><p><strong>TopEdge AI insight:</strong> “WhatsApp on Interakt starts at ₹999” is wrong on monthly billing. The ₹999 Starter plan is Instagram only when billed monthly, so WhatsApp starts at ₹2,799 a month, or ₹3,499 a quarter on Starter.</p></div>
 
 <h2>Interakt Shopify App Plans: A Separate Price List</h2>
@@ -3080,14 +3123,14 @@ ${faqHtml(FUNNEL_FAQS)}
 <table>
 <thead><tr><th>Interakt Shopify plan</th><th>Per month</th><th>Per year</th><th>What this tier adds</th></tr></thead>
 <tbody>
-<tr><td><strong>Starter</strong></td><td>₹1,944.12</td><td>₹16,663.89</td><td>API approval and setup, automated notifications, shared inbox, WhatsApp widget, Blue tick application</td></tr>
-<tr><td><strong>Growth</strong></td><td>₹3,795.66</td><td>₹27,402.84</td><td>Notifications with delay, analytics, a basic chatbot, roles and permissions, Instagram automation</td></tr>
-<tr><td><strong>Advanced</strong></td><td>₹4,721.44</td><td>₹43,326.11</td><td>Advanced chatbot, 600 messages a minute, agent stats, chat auto-routing</td></tr>
-<tr><td><strong>Premier</strong></td><td>₹9,165.14</td><td>₹77,672.24</td><td>Three AI agents, a popup that collects WhatsApp numbers, cart reminders to those numbers, Shopify actions in workflows</td></tr>
+<tr><td><strong>Starter</strong></td><td>₹1,932.26</td><td>₹16,562.23</td><td>API approval and setup, automated notifications, shared inbox, WhatsApp widget, Blue tick application</td></tr>
+<tr><td><strong>Growth</strong></td><td>₹3,772.51</td><td>₹27,235.67</td><td>Notifications with delay, analytics, a basic chatbot, roles and permissions, Instagram automation</td></tr>
+<tr><td><strong>Advanced</strong></td><td>₹4,692.63</td><td>₹43,061.80</td><td>Advanced chatbot, 600 messages a minute, agent stats, chat auto-routing</td></tr>
+<tr><td><strong>Premier</strong></td><td>₹9,109.23</td><td>₹77,198.41</td><td>Three AI agents, a popup that collects WhatsApp numbers, cart reminders to those numbers, Shopify actions in workflows</td></tr>
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Shopify’s rupee estimates at 1 INR = 0.0108 USD, checked 3 December 2026. Shopify bills these in your store’s billing currency. Each tier has a 14-day trial and “additional WhatsApp conversation charges”. Rated 4.3 from 239 reviews.</p>
+<p class="mkt-blog-footnote">Shopify’s rupee estimates at 1 INR = 0.0109 USD, checked 17 December 2026. The dollar prices behind them are $21, $41, $51 and $99 a month, so the rupee figures move a little with the exchange rate. Shopify bills these in your store’s billing currency. Each tier has a 14-day trial and “additional WhatsApp conversation charges”. Rated 4.3 from 246 reviews.</p>
 <p><strong>Which tier a cart-recovery store needs.</strong> A cart reminder is sent some time after the shopper leaves, and “notifications with delay” first appears on Growth. So we price Growth for timed cart recovery and Starter for instant order and COD messages. That is our reading of the listing, so ask Interakt before you buy.</p>
 
 <h2>Interakt Per-Message Rates vs Meta’s India Rates</h2>
@@ -3113,39 +3156,40 @@ ${faqHtml(FUNNEL_FAQS)}
 <table>
 <thead><tr><th>Orders a month</th><th>TopEdge AI, App Store</th><th>TopEdge AI, topedgeai.com</th><th>Interakt Shopify Growth</th><th>Interakt Shopify Starter</th><th>Updatrr Growth</th></tr></thead>
 <tbody>
-<tr><td><strong>100</strong></td><td>₹3,520 (Launch)</td><td>₹3,455 (Launch)</td><td>₹5,757</td><td>₹3,932</td><td>₹4,538</td></tr>
-<tr><td><strong>500</strong></td><td>₹12,645 (Growth)</td><td>₹12,422 (Growth)</td><td>₹13,857</td><td>₹12,142</td><td>₹11,810</td></tr>
-<tr><td><strong>1,500</strong></td><td>₹33,349 (Scale)</td><td>₹32,838 (Scale)</td><td>₹34,235</td><td>₹32,796</td><td>₹30,107</td></tr>
+<tr><td><strong>100</strong></td><td>₹3,509 (Launch)</td><td>₹3,455 (Launch)</td><td>₹5,734</td><td>₹3,920</td><td>₹4,520</td></tr>
+<tr><td><strong>500</strong></td><td>₹12,622 (Growth)</td><td>₹12,422 (Growth)</td><td>₹13,834</td><td>₹12,130</td><td>₹11,793</td></tr>
+<tr><td><strong>1,500</strong></td><td>₹33,311 (Scale)</td><td>₹32,838 (Scale)</td><td>₹34,212</td><td>₹32,784</td><td>₹30,090</td></tr>
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Monthly billing, before GST, subscription plus messages. Dollar prices ($19, $39, $65 for TopEdge AI; $29.99 for Updatrr) converted at Shopify’s rate of 1 INR = 0.0108 USD, checked 3 December 2026. TopEdge AI on our site is ₹1,694, ₹3,389 and ₹5,508 before GST. TopEdge AI and Updatrr pass Meta’s rate through, so their message line is ₹1,760.70, ₹9,033.50 and ₹27,330.50. Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439.</p>
+<p class="mkt-blog-footnote">Monthly billing, before GST, subscription plus messages. TopEdge AI’s App Store prices ($19, $39, $65) are Shopify’s own rupee estimates (₹1,748.24, ₹3,588.48, ₹5,980.81), and Updatrr’s $29.99 is converted at the same rate, about ₹92.01 to the dollar, checked 17 December 2026. TopEdge AI on our site is ₹1,694, ₹3,389 and ₹5,508 before GST. TopEdge AI and Updatrr pass Meta’s rate through, so their message line is ₹1,760.70, ₹9,033.50 and ₹27,330.50. Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439; Starter’s is ₹1,988, ₹10,198 and ₹30,852.</p>
 <p>What the table says:</p>
 <ul>
 <li><strong>At 500 orders, Interakt Growth costs ₹1,212 a month more than TopEdge AI Growth</strong>, both bought on the App Store. Message rates add ₹1,028 of that.</li>
-<li><strong>If instant order and COD messages are enough, Interakt’s Shopify Starter is cheaper.</strong> It is ₹503 below TopEdge AI Growth at 500 orders.</li>
+<li><strong>If instant order and COD messages are enough, Interakt’s Shopify Starter is cheaper.</strong> It is ₹492 below TopEdge AI Growth at 500 orders.</li>
 <li><strong>Updatrr Growth is cheapest at 500 and 1,500 orders.</strong> It includes one team member and states no markup on Meta’s fees.</li>
 <li><strong>At 100 orders, TopEdge AI Launch is cheapest.</strong> Launch does not include COD to prepaid or Journey Branch; those start on Growth.</li>
 <li><strong>The markup grows with volume.</strong> On Interakt Growth it is ₹200 a month at 100 orders and ₹3,108 at 1,500.</li>
 </ul>
 
 <h3>Interakt Yearly Billing vs TopEdge AI Yearly Billing at 500 Orders</h3>
-<p>Interakt’s Shopify Growth is ₹27,402.84 a year, or ₹2,284 a month. At 500 orders that is about <strong>₹12,345 a month</strong>.</p>
-<p>TopEdge AI Growth is $374 a year on the App Store, about ₹2,886 a month, so about <strong>₹11,919</strong>. On our site it is ₹38,388 a year including GST, or ₹2,711 a month before GST, so about <strong>₹11,745</strong>.</p>
+<p>Interakt’s Shopify Growth is ₹27,235.67 a year, or ₹2,270 a month. At 500 orders that is about <strong>₹12,331 a month</strong>.</p>
+<p>TopEdge AI Growth is $374 a year on the App Store, which Shopify estimates at ₹34,412.64, about ₹2,868 a month, so about <strong>₹11,901</strong>. On our site it is ₹38,388 a year including GST, or ₹2,711 a month before GST, so about <strong>₹11,745</strong>.</p>
 
 <h2>What Interakt’s Plan Price Leaves Out</h2>
 <ul>
-<li><strong>AI replies.</strong> On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced. On the Shopify app, AI agents first appear on Premier at ₹9,165.14 a month.</li>
+<li><strong>AI replies.</strong> On the web plans, WhatsApp AI Agents are a ₹3,000 a month add-on for Growth and Advanced. On the Shopify app, AI agents first appear on Premier at ₹9,109.23 a month.</li>
 <li><strong>GST.</strong> Every figure on this page is before GST.</li>
 <li><strong>Exchange rate.</strong> Shopify bills App Store plans in your store’s billing currency and <a href="https://help.shopify.com/en/manual/your-account/manage-billing/paying-your-bills/managing-payments/local-currency" target="_blank" rel="noopener noreferrer">adds a 1.5% currency exchange fee</a> to converted app charges.</li>
 <li><strong>Sales CRM.</strong> Interakt sells its Sales CRM as a separate product, not priced here.</li>
 </ul>
 
-<h2>Where Interakt Is the Better Choice</h2>
+<h2>Who Should Stay on Interakt</h2>
 <ul>
 <li><strong>You want Instagram and WhatsApp in one inbox.</strong> Growth and above include both channels.</li>
 <li><strong>You have a large support team.</strong> Every web plan lists unlimited agents.</li>
-<li><strong>You want a track record.</strong> Interakt’s Shopify listing shows 4.3 from 239 reviews. TopEdge AI’s shows none yet.</li>
+<li><strong>You want WhatsApp calls in the same inbox.</strong> Advanced lists outbound calling from the inbox and inbound calls. TopEdge AI does not make or take calls.</li>
+<li><strong>You want a track record.</strong> Interakt’s Shopify listing shows 4.3 from 246 reviews. TopEdge AI’s shows none yet.</li>
 <li><strong>You only need instant order and COD messages.</strong> Shopify Starter is cheaper than TopEdge AI Growth from 500 orders up, on our assumptions.</li>
 <li><strong>You send at enterprise volume.</strong> Enterprise is the one plan listed without template markups.</li>
 </ul>
@@ -3156,15 +3200,15 @@ ${faqHtml(FUNNEL_FAQS)}
 <table>
 <thead><tr><th>Line</th><th>TopEdge AI</th><th>Interakt, Shopify app</th><th>Updatrr</th></tr></thead>
 <tbody>
-<tr><td>Entry plan for a Shopify store</td><td>Launch, up to 100 orders: $19 a month on the App Store, or ₹1,999 including GST on topedgeai.com</td><td>Starter, ₹1,944.12 a month</td><td>Growth, $29.99 a month</td></tr>
+<tr><td>Entry plan for a Shopify store</td><td>Launch, up to 100 orders: $19 a month on the App Store, or ₹1,999 including GST on topedgeai.com</td><td>Starter, ₹1,932.26 a month</td><td>Growth, $29.99 a month</td></tr>
 <tr><td>Message rates</td><td>Meta’s rate, 0% markup</td><td>Own rates, 10% to 39% above Meta</td><td>Meta’s rate, no markup stated</td></tr>
 <tr><td>Order limits</td><td>100, 800 and 1,500 a month by plan</td><td>None published</td><td>None published</td></tr>
-<tr><td>AI replies</td><td>Works with OpenAI and Google Gemini, as listed on our Shopify page</td><td>Premier at ₹9,165.14, or a ₹3,000 add-on on web plans</td><td>Pro AI at $99.99</td></tr>
-<tr><td>Free trial</td><td>14 days, 20 orders, 200 sends</td><td>14 days</td><td>7 days</td></tr>
+<tr><td>AI replies</td><td>Works with OpenAI and Google Gemini, as listed on our Shopify page</td><td>Premier at ₹9,109.23, or a ₹3,000 add-on on web plans</td><td>Pro AI at $99.99</td></tr>
+<tr><td>Free trial</td><td>14 days, 20 orders, 200 sends</td><td>14 days</td><td>30 days</td></tr>
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Checked 3 December 2026 on each vendor’s pricing page and Shopify listing.</p>
+<p class="mkt-blog-footnote">Checked 17 December 2026 on each vendor’s pricing page and Shopify listing.</p>
 
 <h2>How to Choose Between Interakt and Another WhatsApp App</h2>
 <ol>
@@ -3178,7 +3222,7 @@ ${faqHtml(FUNNEL_FAQS)}
 
 ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pricing')}
 
-<p class="mkt-blog-footnote">Sources, checked 3 December 2026: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt pricing page</a> (monthly, quarterly and yearly views), <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt on the Shopify App Store</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. TopEdge AI prices from our <a href="/pricing">published plan prices including 18% GST</a>.</p>
+<p class="mkt-blog-footnote">Sources, checked 17 December 2026: <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">Interakt pricing page</a> (monthly, quarterly and yearly views), <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt on the Shopify App Store</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. Meta’s India rates from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>, effective 1 October 2026. TopEdge AI prices from our <a href="/pricing">published plan prices including 18% GST</a>.</p>
 `,
   },
   {
@@ -4937,7 +4981,7 @@ ${faqHtml(FAKE_COD_FAQS, 'Frequently asked questions about fake COD orders on Sh
 
 ${faqHtml(SHIPROCKET_ENGAGE_FAQS, 'Frequently asked questions about Shiprocket Engage')}
 
-<p>Related: <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a>, <a href="/blog/best-cod-app-for-shopify-india">the best COD app for Shopify India</a>, <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternatives</a> and <a href="/compare/alternatives">entry price and Meta markup for 10 tools</a>.</p>
+<p>Related: <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a>, <a href="/blog/best-cod-app-for-shopify-india">the best COD app for Shopify India</a>, <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternatives</a>, <a href="/blog/best-shopify-order-tracking-app">the best Shopify order tracking app</a> for shipping updates and <a href="/compare/alternatives">entry price and Meta markup for 10 tools</a>.</p>
 `,
   },
   {
@@ -5085,7 +5129,7 @@ ${faqHtml(SHIPROCKET_ENGAGE_FAQS, 'Frequently asked questions about Shiprocket E
 
 ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Business app and API')}
 
-<p>Related: <a href="/blog/add-whatsapp-chat-button-shopify">how to add a WhatsApp chat button to Shopify</a> and <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation on WhatsApp</a>.</p>
+<p>Related: <a href="/blog/add-whatsapp-chat-button-shopify">how to add a WhatsApp chat button to Shopify</a>, <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation on WhatsApp</a> and <a href="/blog/best-shopify-order-tracking-app">the best Shopify order tracking app</a> for shipped and delivered updates.</p>
 `,
   },
   {
@@ -5321,7 +5365,235 @@ ${faqHtml(BEST_COD_APP_FAQS, 'Frequently asked questions about COD apps for Shop
 
 <p class="mkt-blog-footnote">Sources: each app’s Shopify App Store listing, checked 16 December 2026 from India; <a href="https://help.shopify.com/en/manual/payments/manual-payments" target="_blank" rel="noopener noreferrer">Shopify Help Center on manual payments</a>; <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing</a>; <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India on RTO cost</a>.</p>
 
-<p>Related: <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a>, <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a> and <a href="/blog/gokwik-pricing-india">GoKwik pricing in India</a>.</p>
+<p>Related: <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a>, <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a>, <a href="/blog/best-shopify-order-tracking-app">the best Shopify order tracking app</a> for the updates after dispatch and <a href="/blog/gokwik-pricing-india">GoKwik pricing in India</a>.</p>
+`,
+  },  {
+    id: 77,
+    title: 'Best Shopify Order Tracking App (2027): 7 Picks',
+    description:
+      'Best Shopify order tracking app for India: TopEdge AI, CWILL, Track123, 17TRACK, AfterShip, ClickPost and Shop, on rupee price and Indian couriers.',
+    summary: [
+      'Best overall: TopEdge AI, our own app. It sends order placed, shipped and delivered updates on WhatsApp with a tracking button, from ₹1,999 a month, and Meta’s ₹0.1150 per update passes through at 0% markup.',
+      'A branded tracking page on your store: CWILL Order Tracking, 4.9 from 3,229 reviews, free for 20 orders a month.',
+      'The biggest free plan: Track123 and 17TRACK, free for 50 orders a month.',
+      'Large brands on several Indian couriers: ClickPost, on a custom quote.',
+    ],
+    slug: 'best-shopify-order-tracking-app',
+    date: '2026-12-17',
+    readTime: '10 min',
+    category: 'Comparisons',
+    author: 'Moksh Patel',
+    image: '/blog/best-shopify-order-tracking-app.jpg',
+    imageWebp: '/blog/best-shopify-order-tracking-app.webp',
+    imageAlt:
+      'Best Shopify order tracking app cover by TopEdge AI: three WhatsApp order messages, order confirmed, shipped with a Track order button, and delivered',
+    keywords: [
+      'best shopify order tracking app',
+      'shopify order tracking app india',
+      'best shopify order tracking app free',
+      'shopify whatsapp order tracking',
+      'shopify tracking page app',
+      'order tracking app delhivery shopify',
+    ],
+    itemList: [
+      {
+        name: 'TopEdge AI',
+        url: 'https://apps.shopify.com/topedge-ai',
+        description: 'Our own app, and the best order tracking app overall for Indian Shopify brands: order placed, shipped and delivered updates on WhatsApp with a tracking button, on every plan from ₹1,999 a month. Rated 4.3 on Trustpilot and 5.0 on Product Hunt.',
+      },
+      {
+        name: 'CWILL Order Tracking (formerly Parcel Panel)',
+        url: 'https://apps.shopify.com/parcelpanel',
+        description: 'Best for a branded tracking page: free for 20 orders a month, Delhivery and Blue Dart on its carrier list. Rated 4.9 from 3,229 reviews.',
+      },
+      {
+        name: 'Track123 Order Tracking',
+        url: 'https://apps.shopify.com/track123',
+        description: 'Best free plan: 50 orders a month with a branded tracking page and an order lookup. Rated 4.9 from 1,763 reviews.',
+      },
+      {
+        name: '17TRACK Order Tracking',
+        url: 'https://apps.shopify.com/17track',
+        description: 'Best for many carriers and dropshipping: 3,600+ carriers, free for 50 shipments a month. Rated 4.9 from 4,681 reviews.',
+      },
+      {
+        name: 'AfterShip Tracking & Returns',
+        url: 'https://apps.shopify.com/aftership',
+        description: 'Best for tracking and returns from one vendor: tracking, returns and shipping sold as separate products. Rated 4.6 from 1,535 reviews.',
+      },
+      {
+        name: 'ClickPost',
+        url: 'https://www.clickpost.ai/',
+        description: 'Best for large Indian brands on several couriers: 700+ carriers, branded tracking and failed delivery management, on a custom quote.',
+      },
+      {
+        name: 'Shop',
+        url: 'https://play.google.com/store/apps/details?id=com.shopify.arrive',
+        description: 'Best free option for shoppers: Shopify’s own app tracks every order from every store in one spot.',
+      },
+    ],
+    faqHeading: 'Frequently asked questions about Shopify order tracking apps',
+    faqs: BEST_ORDER_TRACKING_APP_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>The best Shopify order tracking app for Indian stores is <strong>TopEdge AI</strong>. It sends the order placed, shipped and delivered updates on WhatsApp, with a tracking button, from <strong>₹1,999 a month</strong>. Meta charges ₹0.1150 per update at 0% markup, so 500 orders cost <strong>₹172.50</strong> in messages. For a branded tracking page on your store, add <strong>CWILL</strong> (4.9 from 3,229 reviews) or <strong>Track123</strong> (4.9 from 1,763). Checked on <strong>17 December 2026</strong>.</p>
+</details>
+
+<p>TopEdge AI is our own app, and it is first on this list. It is not a tracking page, and we say below which page app to pair it with. For the messages themselves, see <a href="/shopify-whatsapp-order-notifications">Shopify WhatsApp order notifications</a>.</p>
+
+<h2>What is the best app to track Shopify orders?</h2>
+<p>For most Indian Shopify brands, TopEdge AI, because the update reaches the buyer on WhatsApp without them opening your site. Order tracking apps do one of two jobs, and the best stores cover both.</p>
+<ul>
+<li><strong>Push the status to the buyer:</strong> a message when the order ships and when it is delivered.</li>
+<li><strong>Give the buyer a page to check:</strong> a branded tracking page on your store, with the courier’s live events.</li>
+</ul>
+<p>Most lists that rank for this search compare page apps. None of the four we read on 17 December 2026 names an Indian courier or prices an app in rupees. The table does both.</p>
+
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>#</th><th>App</th><th>What it does</th><th>Best for</th><th>Entry price</th><th>Rating</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>TopEdge AI</strong> (ours)</td><td>WhatsApp updates: placed, shipped, delivered</td><td>Best overall for Indian COD-heavy stores</td><td>₹1,999 a month incl. GST, or $19 on the App Store</td><td>4.3 Trustpilot (8), 5.0 Product Hunt (8)</td></tr>
+<tr><td>2</td><td><strong>CWILL Order Tracking</strong></td><td>Branded tracking page, shipping notifications</td><td>A tracking page on your store</td><td>Free to 20 orders; Essential ₹1,012.14 a month</td><td>4.9 (3,229)</td></tr>
+<tr><td>3</td><td><strong>Track123</strong></td><td>Branded tracking page, order lookup</td><td>The largest free plan</td><td>Free to 50 orders; Growth ₹828.11 a month</td><td>4.9 (1,763)</td></tr>
+<tr><td>4</td><td><strong>17TRACK</strong></td><td>Tracking page across 3,600+ carriers</td><td>Many carriers and dropshipping</td><td>Free to 50 shipments; Basic ₹828.11 a month</td><td>4.9 (4,681)</td></tr>
+<tr><td>5</td><td><strong>AfterShip</strong></td><td>Tracking, returns and shipping as separate products</td><td>Tracking and returns from one vendor</td><td>Free to 50 shipments; Tracking from ₹1,012.14 a month</td><td>4.6 (1,535)</td></tr>
+<tr><td>6</td><td><strong>ClickPost</strong></td><td>Multi-courier shipping, tracking, failed deliveries</td><td>Large brands on several Indian couriers</td><td>Custom quote</td><td>Not on the App Store</td></tr>
+<tr><td>7</td><td><strong>Shop</strong></td><td>Shopify’s shopper app</td><td>A free option for your buyers</td><td>Free</td><td>50M+ downloads on Google Play</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Plans, ratings and review counts from each app’s Shopify App Store listing, checked 17 December 2026 from India. Rupee figures are Shopify’s estimates at 1 INR = 0.0109 USD; the apps bill in US dollars. TopEdge AI joined the App Store on 30 September 2026 and has no App Store reviews yet, so its row shows <a href="https://www.trustpilot.com/review/topedgeai.com" target="_blank" rel="noopener noreferrer">Trustpilot</a> and <a href="https://www.producthunt.com/products/topedge-ai/reviews" target="_blank" rel="noopener noreferrer">Product Hunt</a>, checked the same day. ClickPost from <a href="https://www.clickpost.ai/" target="_blank" rel="noopener noreferrer">its own site</a>.</p>
+
+<h2>Tracking page or WhatsApp updates: which does an Indian store need?</h2>
+<p>Start with updates. A page only works when the buyer comes looking, and a buyer who has to come looking is already asking “where is my order?”.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th></th><th>WhatsApp updates</th><th>Tracking page</th></tr></thead>
+<tbody>
+<tr><td><strong>Who starts it</strong></td><td>You, when Shopify marks the order shipped or delivered</td><td>The buyer, when they visit your store</td></tr>
+<tr><td><strong>What it needs</strong></td><td>A phone number on the order and an approved utility template</td><td>A tracking number on the fulfilment and a page on your theme</td></tr>
+<tr><td><strong>What it costs per order</strong></td><td>₹0.1150 per message to Meta, so ₹0.345 for three</td><td>Plan fee by orders a month</td></tr>
+<tr><td><strong>Who sends it here</strong></td><td>TopEdge AI</td><td>CWILL, Track123, 17TRACK, AfterShip, ClickPost</td></tr>
+</tbody>
+</table>
+</div>
+<p>On a COD order there is one more reason to message. A buyer who knows the parcel is coming can plan to be home with the cash. Our <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">guide to reducing RTO with WhatsApp</a> covers the confirmation step that comes before dispatch.</p>
+
+<h2>1. TopEdge AI: Best overall order tracking app for Indian Shopify brands</h2>
+<p>TopEdge AI is our own app. It is all-in-one D2C software for Shopify stores, built as one suite. Its order updates run as one WhatsApp journey per stage, order placed, shipped and delivered, each an approved utility template with an image header and a tracking button. Shopify’s order and fulfilment events start them, as our <a href="/docs/guides/order-status-updates">order status updates guide</a> shows.</p>
+<figure class="mkt-blog-figure">
+<img src="/blog/best-shopify-order-tracking-app-orders.webp" alt="TopEdge AI Orders screen with sample orders: COD and Confirmed tags, payment status, Fulfilled or Unfulfilled, and In transit in the Delivery column" width="1200" height="743" loading="lazy" decoding="async" />
+<figcaption>The Orders screen in TopEdge AI, shown with sample orders. Each row carries its fulfilment and delivery status, and opening an order lists every WhatsApp message sent for it.</figcaption>
+</figure>
+<p>When your team marks an order out for delivery or delivered in TopEdge AI, that status is sent back to Shopify. Marking it fulfilled creates a real Shopify fulfilment. The same customer record carries <a href="/features/cod-confirmation">COD confirmation</a> before dispatch and cart recovery before the order.</p>
+<p><strong>Best for:</strong> Indian Shopify brands at 100 to 1,500 orders a month that want buyers told on WhatsApp, not left to search for a page.</p>
+<p><strong>Pair it with:</strong> a tracking page app such as CWILL or Track123, if you also want a branded page on your store. Let TopEdge AI send the messages and turn the page app’s own notifications off, so the buyer hears once.</p>
+<p><strong>Pricing:</strong> Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including 18% GST, for 100, 800 and 1,500 orders. On the App Store it is $19, $39 and $65, billed in US dollars. Order updates are on every plan. Meta’s ₹0.1150 per update is passed through at 0% markup. See <a href="/pricing">all plans</a>.</p>
+<p><strong>Rating:</strong> 4.3 out of 5 on Trustpilot from 8 reviews and 5.0 out of 5 on Product Hunt from 8 reviews, checked 17 December 2026.</p>
+<p><strong>Verdict:</strong> The best pick for Indian Shopify brands. The update goes where the buyer already is, for a few paise an order, and the same number confirms COD orders and recovers carts.</p>
+<p class="mkt-blog-pick-cta"><a href="https://dash.topedgeai.com/signup" class="mkt-btn-primary">Start a 14-day trial</a><a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>2. CWILL Order Tracking: Best for a branded tracking page</h2>
+<p><a href="https://apps.shopify.com/parcelpanel" target="_blank" rel="noopener noreferrer">CWILL Order Tracking</a> is the app many stores still know as Parcel Panel. It is Built for Shopify and adds a branded tracking page, a shipment dashboard and, from Essential, shipping notifications and delivery date estimates. Its <a href="https://www.cwill.com/carriers/" target="_blank" rel="noopener noreferrer">carrier list</a> includes Delhivery and Blue Dart.</p>
+<p><strong>Best for:</strong> Stores that want a tracking page in their own colours, with product recommendations while the buyer waits.</p>
+<p><strong>Skip if:</strong> You ship more than 200 orders a month and want a low bill. Professional, for 2,000 orders, is ₹5,428.73 a month.</p>
+<p><strong>Pricing:</strong> Free for 20 orders a month. Essential ₹1,012.14 a month for 200 orders, Professional ₹5,428.73 for 2,000, Enterprise ₹44,073.94 for 25,000. Extra orders are $0.05 each.</p>
+<p><strong>Rating:</strong> 4.9 out of 5 from 3,229 reviews.</p>
+<p><strong>Verdict:</strong> The page app to pair with WhatsApp updates if you care how the page looks.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/parcelpanel" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>3. Track123: Best free plan for a tracking page</h2>
+<p><a href="https://apps.shopify.com/track123" target="_blank" rel="noopener noreferrer">Track123 Order Tracking</a> gives the largest free plan here: 50 orders a month with a branded, multilingual tracking page, an order lookup and widgets for the order status page. It has its own <a href="https://www.track123.com/carriers/delhivery" target="_blank" rel="noopener noreferrer">Delhivery tracking page</a>.</p>
+<p><strong>Best for:</strong> New stores under 50 orders a month, and stores just over that on Growth.</p>
+<p><strong>Skip if:</strong> You need its own shipping notifications on the free plan. Custom shipping notifications start on Growth.</p>
+<p><strong>Pricing:</strong> Free for 50 orders. Growth ₹828.11 a month for 300 orders, Advanced ₹4,508.61 for 2,000. Extra orders are $0.05 each.</p>
+<p><strong>Rating:</strong> 4.9 out of 5 from 1,763 reviews.</p>
+<p><strong>Verdict:</strong> The cheapest way to put a tracking page on your store.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/track123" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>4. 17TRACK: Best for many carriers and dropshipping</h2>
+<p><a href="https://apps.shopify.com/17track" target="_blank" rel="noopener noreferrer">17TRACK Order Tracking</a> has the most reviews on this list and covers 3,600+ carriers, with a dropshipping mode on the free plan. We could not confirm Indian courier coverage: its carrier list did not load for us on 17 December 2026, so check your courier before you install.</p>
+<p><strong>Best for:</strong> Stores shipping across borders or from suppliers abroad.</p>
+<p><strong>Skip if:</strong> You want its branding off the page cheaply. Removing it starts on Pro.</p>
+<p><strong>Pricing:</strong> Free for 50 shipments a month. Basic ₹828.11 for 200, Pro ₹4,508.61 for 1,000, Premium ₹14,629.97 for 2,000.</p>
+<p><strong>Rating:</strong> 4.9 out of 5 from 4,681 reviews.</p>
+<p><strong>Verdict:</strong> The widest carrier net, best for international orders.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/17track" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>5. AfterShip: Best for tracking and returns from one vendor</h2>
+<p><a href="https://apps.shopify.com/aftership" target="_blank" rel="noopener noreferrer">AfterShip Tracking & Returns</a> sells tracking, returns and shipping as three products in one app. Tracking adds a branded page, email and SMS updates and delay alerts. Its carrier pages sat behind a security check when we tried on 17 December 2026, so we could not confirm its Indian couriers.</p>
+<p><strong>Best for:</strong> Brands that want returns and exchanges handled by the same vendor as tracking.</p>
+<p><strong>Skip if:</strong> You only need tracking. The page apps above start cheaper.</p>
+<p><strong>Pricing:</strong> Free for 50 tracked shipments and 3 returns a month. Tracking from ₹1,012.14 a month ($11, 100 shipments). Returns from ₹5,428.73 a month.</p>
+<p><strong>Rating:</strong> 4.6 out of 5 from 1,535 reviews.</p>
+<p><strong>Verdict:</strong> Worth it when returns are as big a headache as tracking.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/aftership" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>6. ClickPost: Best for large Indian brands on several couriers</h2>
+<p><a href="https://www.clickpost.ai/" target="_blank" rel="noopener noreferrer">ClickPost</a> is a shipping platform rather than a Shopify app on this list. It lists 700+ carriers, names Delhivery, Blue Dart, Xpressbees, Shadowfax and India Post among its integrations, and adds branded tracking, returns and failed delivery management.</p>
+<p><strong>Best for:</strong> Brands at thousands of orders a month that split parcels across several Indian couriers and want one dashboard.</p>
+<p><strong>Skip if:</strong> You want a published price. Its <a href="https://www.clickpost.ai/pricing" target="_blank" rel="noopener noreferrer">pricing page</a> says it quotes by volume and module, not fixed tiers.</p>
+<p><strong>Verdict:</strong> The heavy option, for when courier mix is the problem.</p>
+<p class="mkt-blog-pick-cta"><a href="https://www.clickpost.ai/" target="_blank" rel="noopener noreferrer">See ClickPost</a></p>
+
+<h2>7. Shop: Best free option for your buyers</h2>
+<p><a href="https://play.google.com/store/apps/details?id=com.shopify.arrive" target="_blank" rel="noopener noreferrer">Shop</a> is Shopify’s own app for shoppers. Its Google Play listing says it tracks every order from every store in one spot, and it has 50M+ downloads.</p>
+<p><strong>Best for:</strong> Buyers who already use Shop. It costs you nothing.</p>
+<p><strong>Skip if:</strong> You want to reach every buyer. Only buyers who install Shop see it, and that is their choice, not yours.</p>
+<p><strong>Verdict:</strong> A free extra, not a plan.</p>
+
+<h2>What does order tracking cost at 500 orders a month?</h2>
+<p>Less than most stores guess. Here is our own sum for a store shipping 500 orders a month, with prices checked 17 December 2026 and dollars at Shopify’s rate of about ₹92.01.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Setup</th><th>Monthly cost</th><th>How we got it</th></tr></thead>
+<tbody>
+<tr><td><strong>WhatsApp updates on TopEdge AI</strong></td><td>₹172.50 in Meta fees, on top of the plan</td><td>500 orders × 3 utility updates × ₹0.1150, before GST. Growth is ₹3,999 a month and also covers COD confirmation and cart recovery</td></tr>
+<tr><td><strong>Track123 page</strong></td><td>About ₹1,748</td><td>Growth ₹828.11 for 300 orders, plus 200 × $0.05 = $10, about ₹920</td></tr>
+<tr><td><strong>CWILL page</strong></td><td>About ₹2,392</td><td>Essential ₹1,012.14 for 200 orders, plus 300 × $0.05 = $15, about ₹1,380</td></tr>
+<tr><td><strong>17TRACK page</strong></td><td>₹4,508.61</td><td>Basic stops at 200 shipments, so Pro for 1,000</td></tr>
+</tbody>
+</table>
+</div>
+<div class="mkt-blog-callout">
+<p><strong>TopEdge AI insight:</strong> the messages are the cheap part. ₹172.50 tells 500 buyers twice that their parcel moved, before they think to ask. Ask any page app what its overage costs in a sale month, when orders can double.</p>
+</div>
+
+<h2>Which tracking apps work with Indian couriers?</h2>
+<p>Check your own courier before you install anything. Here is what we could confirm on 17 December 2026.</p>
+<ul>
+<li><strong>CWILL:</strong> Delhivery and Blue Dart on its carrier page.</li>
+<li><strong>Track123:</strong> a Delhivery tracking page.</li>
+<li><strong>ClickPost:</strong> Delhivery, Blue Dart, Xpressbees, Shadowfax and India Post named on its home page.</li>
+<li><strong>17TRACK and AfterShip:</strong> not confirmed; their carrier pages did not load for us.</li>
+<li><strong>TopEdge AI:</strong> courier-neutral. It sends the tracking link your shipping app writes into the Shopify fulfilment, whichever courier that is. If you ship through an aggregator, our list of <a href="/blog/best-shipping-aggregators-logistics-tools-india">shipping aggregators in India</a> covers the courier side.</li>
+</ul>
+
+<h2>How to choose an order tracking app</h2>
+<ol>
+<li><strong>Decide who starts the update.</strong> If you want the buyer told, you need messages. If you want a page for buyers who look, you need a page app.</li>
+<li><strong>Check your courier is supported,</strong> on the app’s own carrier list.</li>
+<li><strong>Price your sale month,</strong> not your average month. Overage on page apps is $0.05 an order.</li>
+<li><strong>Send each update once.</strong> Two apps that both notify the buyer will message them twice.</li>
+<li><strong>Keep updates free of offers.</strong> Utility templates must read as order updates, or Meta can class them as marketing at a higher rate.</li>
+</ol>
+
+<h2>What to add next to TopEdge AI</h2>
+<p>TopEdge AI tells the buyer where the order is on WhatsApp, and keeps the same customer for COD confirmation and cart recovery. Add a second app only for a job it does not do.</p>
+<ul>
+<li><strong>A branded tracking page:</strong> CWILL or Track123.</li>
+<li><strong>Returns and exchanges:</strong> AfterShip.</li>
+<li><strong>Several couriers and failed deliveries:</strong> ClickPost.</li>
+</ul>
+<p>The ready-made messages are in our <a href="/whatsapp-journey-examples/order-status-updates">order status update journey</a>. <a href="https://dash.topedgeai.com/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends.</p>
+
+${faqHtml(BEST_ORDER_TRACKING_APP_FAQS, 'Frequently asked questions about Shopify order tracking apps')}
+
+<p class="mkt-blog-footnote">Sources: each app’s Shopify App Store listing, checked 17 December 2026 from India; <a href="https://www.cwill.com/carriers/" target="_blank" rel="noopener noreferrer">CWILL carriers</a>; <a href="https://www.track123.com/carriers/delhivery" target="_blank" rel="noopener noreferrer">Track123 Delhivery tracking</a>; <a href="https://www.clickpost.ai/" target="_blank" rel="noopener noreferrer">ClickPost</a> and <a href="https://www.clickpost.ai/pricing" target="_blank" rel="noopener noreferrer">its pricing page</a>; <a href="https://play.google.com/store/apps/details?id=com.shopify.arrive" target="_blank" rel="noopener noreferrer">Shop on Google Play</a>; <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing</a>.</p>
+
+<p>Related: <a href="/blog/best-cod-app-for-shopify-india">the best COD app for Shopify India</a>, <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a> and <a href="/shopify-whatsapp-order-notifications">Shopify WhatsApp order notifications</a>.</p>
 `,
   },
 ];

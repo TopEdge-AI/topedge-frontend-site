@@ -136,6 +136,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Playbooks
 
+- [Best Shopify Order Tracking App (2027): 7 Picks](https://topedgeai.com/blog/best-shopify-order-tracking-app): Best Shopify order tracking app for India: TopEdge AI, CWILL, Track123, 17TRACK, AfterShip, ClickPost and Shop, on rupee price and Indian couriers.
 - [Best COD App for Shopify India (2027): 7 Picks](https://topedgeai.com/blog/best-cod-app-for-shopify-india): Best COD app for Shopify India: TopEdge AI, COD King, Releasit, GoKwik, CODFIRM, Hillteck and Razorpay compared on price, partial COD and OTP.
 - [WhatsApp Business App vs API for Shopify](https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify): WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees.
 - [Shiprocket Engage Alternative for Shopify Stores (2027)](https://topedgeai.com/blog/shiprocket-engage-alternative): Shiprocket Engage alternative for Shopify: the Engage app has left the App Store and Shiprocket publishes no price. What to use for COD confirmation now.
@@ -150,7 +151,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 - [Add a WhatsApp Chat Button to Shopify (3 Ways)](https://topedgeai.com/blog/add-whatsapp-chat-button-shopify): Add a WhatsApp chat button to your Shopify store three ways: a free wa.me link, a theme code snippet or an app widget. Steps, code and a comparison.
 - [AiSensy Pricing India (2027): Plans and Rates](https://topedgeai.com/blog/aisensy-pricing-india): AiSensy pricing in India, read 15 Dec 2026: plans from ₹1,500 a month plus GST, ₹1.09 per marketing message, and a worked bill for a Shopify store.
 - [Wati Pricing India 2027: Plans and Message Costs](https://topedgeai.com/blog/wati-pricing-india): Wati pricing in India, read 7 Dec 2026: ₹2,999 to ₹18,499 a month, the cost per message, and the wrong prices to ignore.
-- [Interakt Pricing in India (2027): Monthly Cost](https://topedgeai.com/blog/interakt-pricing-india): Interakt pricing read 3 Dec 2026: web plans, the separate Shopify plans, message rates above Meta, and the bill at 100, 500 and 1,500 orders.
+- [Interakt Pricing in India (2027): Monthly Cost](https://topedgeai.com/blog/interakt-pricing-india): Interakt pricing checked 17 Dec 2026: web plans, the separate Shopify plans, message rates above Meta, and the bill at 100, 500 and 1,500 orders.
 - [Top 10 Best Shopify Upsell Apps for 2027](https://topedgeai.com/blog/best-shopify-upsell-apps): The 10 best Shopify upsell apps for 2027, ranked by where the offer appears, with App Store ratings, launch dates and rupee prices read 3 November 2026.
 - [Top 10 Shopify SEO Experts & Resources for 2027](https://topedgeai.com/blog/shopify-seo-experts): The 10 Shopify SEO experts and resources worth your time, plus five Shopify-specific questions that tell you in a minute whether a consultant is real.
 - [Ecommerce Funnel Drop-Off Benchmarks (2026) & Identity Guide](https://topedgeai.com/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution): Ecommerce funnel benchmarks from 436 Shopify stores: add to cart, checkout and conversion by industry, and how visitor identity resolution works.
@@ -189,7 +190,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Canonical URL directory
 
-All 182 indexable URLs on this domain, no trailing slash except the root.
+All 183 indexable URLs on this domain, no trailing slash except the root.
 
 - https://topedgeai.com/
 - https://topedgeai.com/pricing
@@ -315,6 +316,7 @@ All 182 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/blog/shiprocket-engage-alternative
 - https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify
 - https://topedgeai.com/blog/best-cod-app-for-shopify-india
+- https://topedgeai.com/blog/best-shopify-order-tracking-app
 - https://topedgeai.com/blog/facebook-ads-cost-india-by-category
 - https://topedgeai.com/blog/bitespeed-alternative-shopify-india
 - https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix
