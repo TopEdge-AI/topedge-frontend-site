@@ -133,6 +133,7 @@ export const BLOG_SLUGS = [
   'whatsapp-business-app-vs-api-shopify',
   'best-cod-app-for-shopify-india',
   'best-shopify-order-tracking-app',
+  'how-to-increase-repeat-customers-shopify',
   'facebook-ads-cost-india-by-category',
   'bitespeed-alternative-shopify-india',
   'whatsapp-template-rejected-meta-shopify-fix',

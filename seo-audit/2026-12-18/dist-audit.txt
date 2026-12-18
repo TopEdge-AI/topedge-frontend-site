@@ -1,0 +1,36 @@
+/blog/how-to-increase-repeat-customers-shopify
+  title(50): How to Increase Repeat Customers on Shopify (2027)
+  desc(160): How to increase repeat customers on Shopify: find your reorder window in Shopify reports, then remind buyers on WhatsApp before it closes, at ₹0.8631 a message.
+  canonical: https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify | robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1: How to Increase Repeat Customers on Shopify (2027)
+  jsonld bad=0 types=['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates=['Mod=2026-12-18', 'Pub=2026-12-18'] | Product=False | img no-alt=1 | bare TopEdge=5 | em dash=1 | bytes=172045
+  FAQPage questions: 7
+/blog/best-whatsapp-apps-for-shopify
+  title(59): Best WhatsApp Apps for Shopify in 2027, Priced | TopEdge AI
+  desc(146): The best WhatsApp app for Shopify, by job: 11 apps with plan prices, India message rates and App Store ratings, every listing re-read 18 Dec 2026.
+  canonical: https://topedgeai.com/blog/best-whatsapp-apps-for-shopify | robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1: Best WhatsApp Apps for Shopify in 2027, Priced
+  jsonld bad=0 types=['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ItemList', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates=['Mod=2026-12-18', 'Pub=2026-09-22'] | Product=False | img no-alt=1 | bare TopEdge=5 | em dash=1 | bytes=205425
+/blog/updatrr-alternative-shopify-india
+  title(60): Best Updatrr Alternative for Shopify India 2026 | TopEdge AI
+  desc(148): Updatrr alternative for Shopify India: plans from ₹1,999/mo, a 14-day trial and BYOK AI on every plan, against USD tiers with AI handover at $99.99.
+  canonical: https://topedgeai.com/blog/updatrr-alternative-shopify-india | robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1: Best Updatrr Alternative for Shopify India 2026
+  jsonld bad=0 types=['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ItemList', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates=['Mod=2026-12-17', 'Pub=2026-10-21'] | Product=False | img no-alt=1 | bare TopEdge=5 | em dash=1 | bytes=166745
+/blog/whatsapp-automation-for-shopify
+  title(60): Shopify WhatsApp Automation: India Guide (2027) | TopEdge AI
+  desc(145): Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Messaging’s new WhatsApp does not cover.
+  canonical: https://topedgeai.com/blog/whatsapp-automation-for-shopify | robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1: Shopify WhatsApp Automation: India Guide (2027)
+  jsonld bad=0 types=['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates=['Mod=2026-12-03', 'Pub=2026-09-21'] | Product=False | img no-alt=1 | bare TopEdge=5 | em dash=1 | bytes=190193
+/blog/ecommerce-automation-whatsapp-vs-email-india
+  title(54): WhatsApp vs Email Marketing for D2C India | TopEdge AI
+  desc(150): WhatsApp vs email marketing for D2C India: which channel owns cart recovery, COD checks and order updates, what email keeps, and how to sequence both.
+  canonical: https://topedgeai.com/blog/ecommerce-automation-whatsapp-vs-email-india | robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  h1 x1: WhatsApp vs Email Marketing for D2C India
+  jsonld bad=0 types=['Answer', 'Blog', 'BlogPosting', 'BreadcrumbList', 'ContactPoint', 'Country', 'FAQPage', 'ImageObject', 'ListItem', 'Offer', 'OpeningHoursSpecification', 'Organization', 'Person', 'PostalAddress', 'PriceSpecification', 'Question', 'WebPage']
+  dates=['Mod=2026-10-21', 'Pub=2026-09-04'] | Product=False | img no-alt=1 | bare TopEdge=5 | em dash=1 | bytes=151220

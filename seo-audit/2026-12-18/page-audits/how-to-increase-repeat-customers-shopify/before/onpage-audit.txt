@@ -1,0 +1,1031 @@
+On-page audit: https://topedgeai.com/blog/whatsapp-automation-for-shopify?v=2026-12-18
+Keyword: how to increase repeat customers shopify
+Competitors: https://www.shopify.com/blog/repeat-customers, https://appmaker.xyz/blog/how-to-promote-shopify-store-get-more-repeat-customers, https://shopcircle.co/blogs/news/boost-repeat-purchases-shopify
+Run: 2026-12-18T05:14:13.132Z
+
+
+===== Overview =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+On-page score
+
+Weighted share of checks passed. Warnings count half, info items do not count. It measures on-page setup, not backlinks or authority.
+
+80
+YOU
+topedgeai.com
+46 pass · 9 warn · 3 fail
+75
+COMP 1
+shopify.com
+28 pass · 17 warn · 2 fail
+71
+COMP 2
+appmaker.xyz
+31 pass · 13 warn · 4 fail
+76
+COMP 3
+shopcircle.co
+36 pass · 9 warn · 4 fail
+Page at a glance
+4,641
+Content words
+0
+Exact keyword uses
+83
+Internal pages linked
+16
+Images
+0
+Broken links
+924 ms
+HTML download time
+186 KB
+HTML size
+17
+Schema types
+Fix these first
+
+Your biggest issues, ordered by the weight each check carries in this audit.
+
+Keyword in title: Not found
+Use the exact keyword phrase in the title.
+High impact
+Keyword in H1: Not found
+Put the keyword, or a close variant, in the H1.
+High impact
+Keyword usage: 0 exact uses, 0.00% density
+The exact keyword never appears in the content.
+Medium impact
+Meta description: "Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Mess...
+Too wide. Google will cut it on desktop.
+Medium impact
+Keyword in meta description: Not found
+Google bolds matching words in the snippet. Use the keyword once.
+Medium impact
+Keyword in first 100 words: Not found
+Say what the page is about early.
+Medium impact
+Page in XML sitemap: Not listed in 1 sitemap file(s), 183 URLs
+Important pages belong in the sitemap you submit to Search Console.
+Medium impact
+Canonical tag: https://topedgeai.com/blog/whatsapp-automation-for-shopify (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+Medium impact
+Your Google result
+
+An estimate of how your title and description may look. Widths are measured in Arial on your device; Google’s real cut-off varies by device and query.
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-automation-for-shopify
+Shopify WhatsApp Automation: India Guide (2027) | TopEdge AI
+Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Messaging’s new WhatsApp does not ...
+Title: 568 px of about 600 px
+Description: 929 px of about 920 px (cut off)
+
+Google may rewrite titles and descriptions. A clear, matching title and H1 lowers that chance.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Keyword =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Keyword placement map
+
+Exact matches of “how to increase repeat customers shopify” in every spot Google reads. Red cells are spots where the keyword is missing.
+
+PAGE	TITLE	META DESC	URL	H1	H2-H6	FIRST 100 WORDS	BODY	IMAGE ALT	LINK ANCHORS
+You: topedgeai.com	0	0	no	0	0	0	0	0	0
+Comp 1: shopify.com	0	0	no	0	0	0	0	0	0
+Comp 2: appmaker.xyz	0	0	no	0	0	0	0	0	0
+Comp 3: shopcircle.co	0	0	no	0	0	0	0	0	0
+missing
+low
+medium
+highest
+Keyword numbers
+Exact
+0 uses in 4,641 words (0.00%)
+Word
+“how” appears 10 times
+Word
+“to” appears 72 times
+Word
+“increase” appears 0 times
+Word
+“repeat” appears 1 times
+Word
+“customers” appears 12 times
+Word
+“shopify” appears 92 times
+Anchors
+0 links use the keyword
+What your page talks about
+
+Most used phrases and words. If your topic is not near the top, Google may see the page as being about something else.
+
+cod confirmation
+20×
+shopify whatsapp
+17×
+whatsapp automation
+14×
+shopify messaging
+13×
+whatsapp business
+13×
+cart recovery
+11×
+order updates
+8×
+abandoned cart
+8×
+approved templates
+8×
+cloud api
+8×
+shared inbox
+6×
+whatsapp app
+6×
+shopify
+91×
+whatsapp
+89×
+order
+64×
+meta
+42×
+cod
+39×
+message
+32×
+cart
+29×
+app
+29×
+marketing
+29×
+automation
+28×
+confirmation
+28×
+messages
+27×
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Competitors =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+You vs competitors
+
+Your real numbers against the average of the competitor pages that loaded.
+
+Content depth
+You have 4,641 words. Competitors average 3,430.
+Sections
+You use 17 H2 sections. Competitors average 12.
+Internal linking
+You link to 83 internal pages. Competitors average 63.
+Schema types
+Competitors use Article, QuantitativeValue, Place. You do not.
+Keyword placement
+You use the keyword in every spot competitors do.
+Question headings
+You have 15. Competitors average 9.
+METRIC	YOU
+topedgeai.com	COMP 1
+shopify.com	COMP 2
+appmaker.xyz	COMP 3
+shopcircle.co
+On-page score	80	75	71	76
+Content words	4,641	2,767	6,218	1,305
+Exact keyword uses	0	0	0	0
+Keyword density %	0	0	0	0
+Title width px	568	647	675	655
+Keyword in title	✕ no	✕ no	✕ no	✕ no
+Meta description chars	145	160	151	160
+Keyword in meta	✕ no	✕ no	✕ no	✕ no
+Keyword in URL	✕ no	✕ no	✕ no	✕ no
+H1 count	1	1	1	1
+Keyword in H1	✕ no	✕ no	✕ no	✕ no
+H2 sections	17	8	16	12
+H3 sections	20	23	30	9
+Question headings	15	8	17	3
+Images	16	27	37	41
+Images missing alt	0	0	0	0
+Videos	0	3	0	0
+Unique internal links	83	122	38	28
+Unique external links	23	34	13	27
+Lists / tables	26 / 4	47 / 0	26 / 9	24 / 0
+Schema types	FAQPage, Question, Answer, BreadcrumbList, ListItem	none	BreadcrumbList, ListItem, Article, Person, Organization	Organization, Person, QuantitativeValue, ImageObject, Place
+Readability (Flesch)	57	44	48	24
+HTML size KB	186	279	576	231
+HTML download ms	924	267	4,701	513
+Last updated	2026-12-03	2026-12-01	2026-12-07	2026-05-28
+Tech	n/a	Shopify, Cloudflare	WordPress, Google Tag Manager, Cloudflare	Shopify, Google Tag Manager, Cloudflare
+Sections competitors have, you do not
+
+Competitor H2 and H3 headings whose main words barely appear on your page. Each one is a sub-topic to consider adding.
+
+Comp 1 · H3
+Loyalty programs
+Comp 1 · H3
+Ecosystem
+Comp 1 · H3
+Resources
+Comp 1 · H2
+Choose a region & language
+Comp 2 · H3
+AI Search and Agentic Commerce: Get Recommended by ChatGPT and Google AI Mode
+Comp 2 · H3
+Personalisation That Lifts Repeat Purchases
+Comp 2 · H3
+Shopify Loyalty Programs: Design for Fast Rewards
+Comp 2 · H2
+Conclusion
+Comp 2 · H3
+Is email, SMS, or push better for Shopify customer retention?
+Comp 3 · H2
+The Core Behavioral Retention Framework
+Comp 3 · H2
+Who Drives Repeat Purchases Using Save Icons?
+Comp 3 · H3
+Step 3: Program Behavior-Driven Outbound Alerts
+Comp 3 · H3
+Step 4: Refactor Dynamic Cross-Sell Sections
+Comp 3 · H3
+High-Velocity DTC Streetwear Studio
+Comp 3 · H3
+Bespoke Fine Jewelry and Charm Studio
+Comp 3 · H2
+Best Practices for Driving Repeat Visits
+Comp 3 · H2
+Summary
+Comp 3 · H3
+Hulk AI Wishlist & Favorites
+Comp 3 · H2
+Your Partner Portal, all in one place
+Comp 3 · H3
+Recommended for you
+Comp 3 · H2
+The brands behind the apps
+Missing terms
+
+Words and phrases repeated on competitor pages that never appear on yours. Use the ones that fit your topic.
+
+Phrases
+repeat purchases
+3/3 · ~4×
+lifetime value
+3/3 · ~3×
+customer lifetime
+3/3 · ~2×
+repeat customers
+2/3 · ~25×
+repeat customer
+2/3 · ~8×
+customer rate
+2/3 · ~6×
+customer retention
+2/3 · ~4×
+loyalty programs
+2/3 · ~4×
+customers buy
+2/3 · ~4×
+loyalty program
+2/3 · ~4×
+loyal customers
+2/3 · ~3×
+repeat buyers
+2/3 · ~3×
+first purchase
+2/3 · ~3×
+order history
+2/3 · ~3×
+repeat purchase
+2/3 · ~3×
+customer acquisition
+2/3 · ~2×
+Words
+retention
+3/3 · ~11×
+purchases
+3/3 · ~8×
+loyalty
+2/3 · ~19×
+mobile
+2/3 · ~14×
+emails
+2/3 · ~8×
+loyal
+2/3 · ~8×
+program
+2/3 · ~8×
+brand
+2/3 · ~7×
+analytics
+2/3 · ~6×
+notifications
+2/3 · ~6×
+higher
+2/3 · ~5×
+different
+2/3 · ~5×
+programs
+2/3 · ~5×
+history
+2/3 · ~5×
+shopping
+2/3 · ~5×
+reward
+2/3 · ~5×
+alerts
+2/3 · ~5×
+saved
+2/3 · ~5×
+consumers
+2/3 · ~4×
+easy
+2/3 · ~4×
+acquisition
+2/3 · ~4×
+existing
+2/3 · ~4×
+based
+2/3 · ~4×
+brands
+2/3 · ~4×
+clicks
+2/3 · ~3×
+
+Format: used by X of Y competitors · average uses per page.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Full audit =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Full audit of your page
+
+64 checks on topedgeai.com
+
+All
+Fails (3)
+Warnings (9)
+Passed (46)
+Info (6)
+Meta & URL
+2/6 passed
+✓
+Title tag
+"Shopify WhatsApp Automation: India Guide (2027) | TopEdge AI" (60 chars, 568 px)
+Likely fits in Google results.
+✕
+Keyword in title
+Not found
+Use the exact keyword phrase in the title.
+!
+Meta description
+"Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Messaging’s new WhatsApp does not cover." (145 chars, 929 px)
+Too wide. Google will cut it on desktop.
+!
+Keyword in meta description
+Not found
+Google bolds matching words in the snippet. Use the keyword once.
+!
+Keyword in URL
+Not in URL
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+✓
+URL length
+71 chars
+Keep URLs short and readable.
+Headings
+3/5 passed
+✓
+H1 tag
+1 H1: "Shopify WhatsApp Automation: India Guide (2027)"
+One clear H1.
+✕
+Keyword in H1
+Not found
+Put the keyword, or a close variant, in the H1.
+✓
+Subheadings (H2)
+17 H2, 20 H3, 0 H4-H6
+Split content into sections with H2s that match sub-topics people search.
+!
+Keyword in an H2
+None
+Use the keyword or a variant in at least one H2.
+✓
+Heading order
+No skipped levels
+Go H1 > H2 > H3 in order. Style with CSS, not heading tags.
+Content & keyword
+4/7 passed
+✓
+Content length
+4,641 words in main content (5,394 incl. header/footer), about 21 min read
+No magic number. Compare with pages that rank and cover every sub-topic they cover.
+!
+Keyword in first 100 words
+Not found
+Say what the page is about early.
+✕
+Keyword usage
+0 exact uses, 0.00% density
+The exact keyword never appears in the content.
+i
+Keyword words used separately
+"how" 10x, "to" 72x, "increase" 0x, "repeat" 1x, "customers" 12x, "shopify" 92x
+Shows partial matches and variations Google also understands.
+✓
+Readability (Flesch, English)
+57 / 100, average 20 words per sentence
+Short sentences and simple words help. Estimate for English text.
+✓
+Text to HTML ratio
+17.5% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+✓
+Content freshness
+Last date found: 2026-12-03 (15 days ago)
+Review key pages at least once a year and update the modified date honestly.
+Links
+6/6 passed
+✓
+Internal links
+137 links, 83 unique pages
+Link to related service, case study and blog pages with descriptive anchors.
+✓
+External links
+25 links, 23 unique, 5 nofollow/sponsored/ugc
+Cite trusted sources where it helps the reader.
+✓
+Links without anchor text
+0 found
+Give every link visible text or an aria-label.
+✓
+Generic anchors
+0 like "click here" or "read more"
+Describe the destination: "see SEO case studies", not "click here".
+✓
+Broken links
+None in 40 checked links (of 106)
+Fix or remove broken links. They waste crawl budget and hurt users.
+✓
+Internal links that redirect
+None
+Point internal links straight to the final URL.
+Images
+4/6 passed
+✓
+Images missing alt
+0 of 16 have no alt (1 empty alt="")
+Describe meaningful images. Empty alt is fine only for decoration.
+!
+Keyword in an image alt
+None
+Describe one relevant image using the keyword naturally.
+✓
+Modern formats (WebP/AVIF)
+9 of 16
+WebP or AVIF files are smaller and load faster.
+✓
+Width and height set
+0 image(s) without both
+Set width and height to stop layout shift (CLS).
+i
+First image in HTML lazy loaded
+No
+If this is your main above-the-fold image, remove lazy loading. It delays LCP. If it is a logo or icon, ignore this.
+✓
+Heavy images (over 200 KB)
+None in 16 measured
+Compress and resize. Aim for under 200 KB for most content images.
+Technical & indexing
+12/15 passed
+✓
+HTTP status
+200
+Page loads.
+✓
+Indexable
+robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+Search engines can index this page.
+✓
+robots.txt (Googlebot)
+Allowed, sitemap declared
+Good.
+!
+Page in XML sitemap
+Not listed in 1 sitemap file(s), 183 URLs
+Important pages belong in the sitemap you submit to Search Console.
+!
+Canonical tag
+https://topedgeai.com/blog/whatsapp-automation-for-shopify (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+✓
+HTTPS
+Secure
+Serve every page on HTTPS.
+✓
+Mixed content
+None
+Load every file over https:// or browsers block it.
+✓
+Mobile viewport
+width=device-width, initial-scale=1.0
+Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+✓
+Language attribute
+en-IN
+Set <html lang="en-IN"> or your language.
+✓
+Doctype and charset
+Doctype ok, charset ok
+Start with <!DOCTYPE html> and <meta charset="utf-8">.
+✓
+HTML size and DOM
+186 KB HTML, 1,270 elements
+Heavy HTML and big DOMs slow rendering. Page builders add extra wrappers.
+!
+Page download time
+924 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+✓
+Render-blocking scripts in head
+0 blocking, 1 external scripts, 9 stylesheets
+Add defer or async to scripts that do not need to run first.
+✓
+Compression
+br
+Enable gzip or brotli on the server.
+✓
+HSTS security header
+Enabled
+Strict-Transport-Security forces HTTPS for returning visitors.
+AI search readiness
+5/6 passed
+✓
+AI search crawlers allowed
+ChatGPT search, Perplexity, Bing/Copilot and Claude search can crawl
+Blocking AI search bots removes you from their answers and citations.
+i
+AI training crawlers
+Not blocked (GPTBot, ClaudeBot, Google-Extended, CCBot)
+Your choice. Blocking training bots does not affect Google rankings.
+✓
+llms.txt file
+Found at /llms.txt (43 KB)
+An optional summary file for AI tools. Low effort, low impact today.
+✓
+Question-style headings
+15 found
+Headings phrased as real questions, answered right below, are easy for AI Overviews and ChatGPT to quote.
+✓
+Lists and tables
+26 lists, 4 tables
+Lists and tables are easy to scan and easy for AI answers to quote.
+✓
+FAQ structured data
+FAQPage found
+FAQ rich results are limited now, but the markup still helps machines read Q&A.
+Schema & trust
+4/4 passed
+✓
+Structured data
+FAQPage, Question, Answer, BreadcrumbList, ListItem, Organization, ImageObject, Person, PostalAddress, Country, Offer, PriceSpecification
+Add JSON-LD that matches the page: LocalBusiness, Service, Article, FAQPage, BreadcrumbList.
+✓
+Breadcrumbs markup
+BreadcrumbList found
+Breadcrumbs show your site path in Google results.
+✓
+Author and dates
+Author: Moksh Patel | Published: 2026-09-21 | Updated: 2026-12-03
+Show who wrote it and when it was updated. Supports E-E-A-T.
+✓
+Trust page links
+About yes, Contact yes, Privacy yes
+Link to About, Contact and Privacy pages from every page.
+Local SEO
+3/6 passed
+✓
+Click-to-call phone
++919429784875
+Local visitors call from mobile. Add a tel: link.
+i
+LocalBusiness schema
+Not found
+For local services add LocalBusiness with name, address, phone, hours and geo.
+✓
+Address on page
+Found (schema or <address>)
+Show the same name, address and phone as your Google Business Profile.
+i
+Map link or embed
+Not found
+Link or embed your Google Maps location.
+i
+Reviews markup
+Not found
+Only mark up genuine reviews shown on the page.
+✓
+WhatsApp contact
+Found
+Useful if customers contact you on WhatsApp.
+Social sharing
+3/3 passed
+✓
+Open Graph tags
+og:title yes, og:description yes, og:image yes
+Controls the preview on WhatsApp, LinkedIn and Facebook.
+✓
+Twitter/X card
+summary_large_image
+Add twitter:card = summary_large_image.
+✓
+Favicon
+Found
+Google shows your favicon next to your results.
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Links & images =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Link health
+
+Live status of 40 unique links (first 40 of 106, internal first). 0 broken, 0 redirecting.
+
+STATUS	TYPE	ANCHOR	URL	NOTE
+200	internal	Signup 14-days trial	https://topedgeai.com/pricing	
+200	internal	TopEdge AI	https://topedgeai.com/	
+200	internal	JourneyAutomate WhatsApp from any Shopify event	https://topedgeai.com/features/journeys	
+200	internal	COD → PrepaidConfirm COD and nudge to prepaid	https://topedgeai.com/features/cod-confirmation	
+200	internal	Flow + Shopify ToolsBots that read live orders	https://topedgeai.com/features/flow-builder	
+200	internal	Opt-in toolsSpin, scratch and popups that grow a list	https://topedgeai.com/features/opt-in-tools	
+200	internal	Audience CampaignsBroadcasts with net-of-Meta revenue	https://topedgeai.com/features/campaigns	
+200	internal	Audience CRMOne profile for every shopper	https://topedgeai.com/features/audience-crm	
+200	internal	WarrantyQR registration and claims on WhatsApp	https://topedgeai.com/features/warranty	
+200	internal	Tracking PixelLive shopper intent from your store	https://topedgeai.com/features/analytics	
+200	internal	Intent detectionRoute Hinglish without AI spend	https://topedgeai.com/features/intent-detection	
+200	internal	AI BrainAnswers grounded in your policies	https://topedgeai.com/features/ai-brain	
+200	internal	Profit & costsTrue profit on every order	https://topedgeai.com/features/profit-loss	
+200	internal	Best Shopify App for Abandoned CartThe 2026 India shortlist, comparedRead the co	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india	
+200	internal	Docs	https://topedgeai.com/docs	
+200	internal	Customers	https://topedgeai.com/customers	
+200	internal	Partners	https://topedgeai.com/partners	
+200	internal	Log in	https://topedgeai.com/login	
+200	internal	Start free	https://topedgeai.com/signup	
+200	internal	Blog	https://topedgeai.com/blog	
+200	internal	Automation	https://topedgeai.com/blog/category/automation	
+200	internal	Moksh Patel	https://topedgeai.com/about	
+200	internal	best WhatsApp apps for Shopify	https://topedgeai.com/blog/best-whatsapp-apps-for-shopify	
+200	internal	Shopify abandoned cart recovery with WhatsApp	https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify	
+200	internal	what ecommerce automation means on Shopify WhatsApp	https://topedgeai.com/blog/what-is-ecommerce-automation-shopify-whatsapp	
+200	internal	TopEdge AI vs Shopify Messaging	https://topedgeai.com/compare/shopify-messaging	
+200	internal	how you collect WhatsApp opt-in	https://topedgeai.com/blog/whatsapp-opt-in-shopify-india	
+200	internal	WhatsApp journey examples with costs	https://topedgeai.com/whatsapp-journey-examples	
+200	internal	WhatsApp abandoned cart recovery app	https://topedgeai.com/whatsapp-abandoned-cart-recovery-app	
+200	internal	COD confirmation on WhatsApp	https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation	
+200	internal	shared inbox with Shopify orders	https://topedgeai.com/blog/whatsapp-shared-inbox-shopify-order-context	
+200	internal	AI WhatsApp chatbot for Shopify India	https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india	
+200	internal	Comment, story or mention interest	https://topedgeai.com/integrations	
+200	internal	Shopify WhatsApp automation checklist	https://topedgeai.com/blog/shopify-automation-checklist-whatsapp-cart-recovery	
+200	internal	WhatsApp Business app vs API for Shopify	https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify	
+200	internal	Shopify WhatsApp integration	https://topedgeai.com/shopify-whatsapp-integration	
+200	internal	Meta WhatsApp Cloud API templates	https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates	
+200	internal	Live Chat	https://topedgeai.com/features	
+200	internal	Meta Manager	https://topedgeai.com/features/meta-manager	
+200	internal	WhatsApp vs email automation	https://topedgeai.com/blog/ecommerce-automation-whatsapp-vs-email-india	
+
+Some sites block automated checks (403/999). Open those links by hand before removing them.
+
+Image weight
+
+File size of the first 16 images. Over 200 KB is heavy for most web images.
+
+SIZE	STATUS	ALT	IMAGE
+83 KB	200	How to stop fake COD orders on Shopify: a ₹0.115 WhatsApp COD confirmation and a fake order blocked before dispatch, beside a woman in a black blazer	https://topedgeai.com/blog/fake-cod-orders-shopify-india-v2.jpg
+77 KB	200	Best WhatsApp apps for Shopify compared, with a Meta Business Partner badge and a WhatsApp-to-Shopify sync panel showing orders, customers and messages at 0% Meta markup	https://topedgeai.com/blog/best-whatsapp-apps-for-shopify.jpg
+64 KB	200	Automating a Shopify store in India, with an active Shopify-to-WhatsApp workflow running order, support and delivery updates	https://topedgeai.com/blog/how-to-automate-ecommerce-store-india.jpg
+63 KB	200	WhatsApp automation for Shopify India: automated journeys linking a Shopify order to WhatsApp messages, tags and tracking	https://topedgeai.com/blog/whatsapp-automation-for-shopify.jpg
+50 KB	200	The COD confirmation journey in TopEdge AI: an Order placed trigger filtered to COD, a 10 minute wait, the confirm or cancel template, and a separate WhatsApp reply for each answer	https://topedgeai.com/blog/whatsapp-automation-cod-journey.jpg
+39 KB	200	Best Shopify app for abandoned cart recovery in India, the TopEdge AI 2026 shortlist	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india.webp
+15 KB	200	TopEdge AI logo	https://topedgeai.com/logo.png
+12 KB	200	(empty)	https://topedgeai.com/brand-mark-56.png
+9 KB	200	Meta Business Partner	https://topedgeai.com/badges/meta-business-partner.webp?v=5
+9 KB	200	Shopify Available on App Store	https://topedgeai.com/badges/shopify-app-store.webp?v=5
+9 KB	200	ChatGPT logo	https://topedgeai.com/ai/chatgpt.webp
+9 KB	200	WhatsApp Business Partner	https://topedgeai.com/badges/whatsapp-cloud-api.webp?v=6
+7 KB	200	Gemini logo	https://topedgeai.com/ai/gemini.webp
+5 KB	200	Claude logo	https://topedgeai.com/ai/claude.webp
+4 KB	200	Grok logo	https://topedgeai.com/ai/grok.webp
+4 KB	200	Perplexity logo	https://topedgeai.com/ai/perplexity.webp
+All links and images on the page
+Links164 total, 83 internal pages, 23 external
+Images16 total, 0 missing alt
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Structure =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Heading outline
+
+The structure Google sees. Switch pages to compare how competitors split the topic.
+
+You: topedgeai.com (38)
+Comp 1: shopify.com (33)
+Comp 2: appmaker.xyz (52)
+Comp 3: shopcircle.co (22)
+H1
+Shopify WhatsApp Automation: India Guide (2027)
+H2
+Read this first
+H2
+What WhatsApp automation for Shopify actually is
+H2
+Shopify Messaging now sends WhatsApp: what it covers and what it doesn’t
+H2
+How a Shopify event becomes a WhatsApp message
+H2
+What to automate, in the order that pays
+H3
+1. Abandoned Cart Recovery
+H3
+2. COD Confirmation
+H3
+3. Order Confirmation
+H3
+4. Shipping & Delivery Updates
+H3
+5. Customer Support
+H3
+6. Product Questions & Recommendations
+H3
+7. Reviews
+H3
+8. Cross-Sells & Upsells
+H3
+9. Win-Back Campaigns
+H3
+10. Instagram-to-WhatsApp Conversations
+H3
+What not to automate first
+H2
+WhatsApp Business app vs the WhatsApp Business Platform
+H2
+Shopify WhatsApp Automation vs Manual WhatsApp Messaging
+H2
+Setting it up, step by step
+H3
+Your first 30 days of Shopify WhatsApp automation
+H2
+Important WhatsApp Opt-In & Messaging Rules
+H2
+WhatsApp Automation for Shopify in India
+H2
+What automation costs per month at 100, 500 and 1,500 orders
+H2
+Common Shopify WhatsApp Automation Mistakes
+H2
+What to Look for in a Shopify WhatsApp Automation Tool
+H2
+Where TopEdge AI fits
+H2
+Frequently asked questions about WhatsApp automation for Shopify
+H3
+What is WhatsApp automation for Shopify?
+H3
+Can Shopify send automatic WhatsApp messages?
+H3
+How do I connect WhatsApp to Shopify?
+H3
+How much does Shopify WhatsApp automation cost in India?
+H3
+Is the free WhatsApp Business app enough for a Shopify store?
+H3
+Does WhatsApp automation work for COD orders?
+H3
+Is WhatsApp marketing on Shopify worth it?
+H3
+What should I automate first on Shopify WhatsApp?
+H2
+Run cart recovery on your Shopify store
+H2
+Related playbooks
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Previews =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+Google preview
+
+Desktop and mobile estimates, truncated by measured pixel width. Google may also rewrite titles and descriptions.
+
+Desktop
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-automation-for-shopify
+Shopify WhatsApp Automation: India Guide (2027) | TopEdge AI
+Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Messaging’s new WhatsApp does not ...
+
+Mobile
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-automation-for-shopify
+Shopify WhatsApp Automation: India Guide (2027) | ...
+Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what ...
+Social share preview
+
+How a shared link looks on WhatsApp, Facebook and LinkedIn, built from your Open Graph tags.
+
+TOPEDGEAI.COM
+Shopify WhatsApp Automation: India Guide (2027) | TopEdge AI
+Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Messaging’s new WhatsApp does not cover.
+og:title
+Shopify WhatsApp Automation: India Guide (2027) | TopEdge AI
+og:description
+Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Messaging’s new WhatsApp does not cover.
+og:image
+https://topedgeai.com/blog/whatsapp-automation-for-shopify.jpg
+og:type
+article
+twitter:card
+summary_large_image
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== AI & tech =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+3
+Links & images
+Structure
+Previews
+AI & tech
+AI crawler access
+
+What your robots.txt allows for this URL. Search bots decide if AI assistants can cite you. Training bots only collect data.
+
+BOT	USED FOR	TYPE	THIS PAGE	RULE
+OAI-SearchBot	ChatGPT search results	Search / answers	Allowed	Allow: /
+PerplexityBot	Perplexity answers	Search / answers	Allowed	Allow: /
+Bingbot	Bing and Copilot	Search / answers	Allowed	Allow: /
+Claude-SearchBot	Claude search	Search / answers	Allowed	Allow: /
+GPTBot	OpenAI model training	Training	Allowed	Allow: /
+ClaudeBot	Anthropic model training	Training	Allowed	Allow: /
+Google-Extended	Gemini training	Training	Allowed	Allow: /
+CCBot	Common Crawl dataset	Training	Allowed	Allow: /
+Applebot-Extended	Apple AI training	Training	Allowed	Allow: /
+Detected technology
+Nothing detected from the HTML.
+Head and server data
+Canonical
+https://topedgeai.com/blog/whatsapp-automation-for-shopify
+Meta robots
+index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+X-Robots-Tag
+not found
+Lang
+en-IN
+hreflang
+en-IN, x-default
+AMP
+not found
+Cache-Control
+public,max-age=0,must-revalidate
+Compression
+br
+Preconnect / preload
+3 / 1
+Sitemaps
+https://topedgeai.com/sitemap.xml
+Social profiles linked
+developers.facebook.com, twitter.com, linkedin.com, facebook.com, instagram.com, youtube.com
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.

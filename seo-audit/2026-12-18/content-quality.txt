@@ -1,0 +1,21 @@
+== /blog/how-to-increase-repeat-customers-shopify
+Overall quality:       87/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 0.59
+  Repetition:          19/100 (higher = worse)
+  Tokens:              2999 (715 unique)
+== /blog/best-whatsapp-apps-for-shopify
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 0.93
+  Repetition:          22/100 (higher = worse)
+  Tokens:              6065 (959 unique)
+== /blog/updatrr-alternative-shopify-india
+Overall quality:       96/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 0.95
+  Repetition:          20/100 (higher = worse)
+  Tokens:              2989 (720 unique)

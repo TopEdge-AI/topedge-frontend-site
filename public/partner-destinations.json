@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T01:20:30.440Z",
+  "generatedAt": "2026-12-18T05:21:05.032Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -316,6 +316,11 @@
     {
       "path": "/blog/best-shopify-order-tracking-app",
       "label": "Best Shopify Order Tracking App (2027): 7 Picks",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/how-to-increase-repeat-customers-shopify",
+      "label": "How to Increase Repeat Customers on Shopify (2027)",
       "group": "blog"
     },
     {

@@ -779,6 +779,44 @@ const BEST_ORDER_TRACKING_APP_FAQS: Faq[] = [
   },
 ];
 
+const REPEAT_CUSTOMERS_FAQS: Faq[] = [
+  {
+    question: 'How do I increase repeat customers on Shopify?',
+    answer:
+      'Find your reorder window first: the median days between a buyer’s first and second order, from Shopify’s Returning customers report. Then send a reorder reminder on WhatsApp or email just before that gap ends, keep discounts for buyers who are past it, and hold back a small test group so you can count the extra orders.',
+  },
+  {
+    question: 'What is a good repeat customer rate for a Shopify store?',
+    answer:
+      'A good repeat customer rate is one that beats your own rate from the same period last year, because the natural rate depends on what you sell. A refill product earns repeat orders on its own; a mattress rarely does. Shopify defines the rate as customers who bought more than once divided by total customers, times 100.',
+  },
+  {
+    question: 'How do I see repeat customers in Shopify?',
+    answer:
+      'Open Analytics, then Reports, and filter the category to Customers. The Returning customers report lists everyone with two or more orders, with their first and most recent order dates, number of orders and total spent. Shopify says customer reports may not include the last 12 hours.',
+  },
+  {
+    question: 'Should I give a discount to bring customers back?',
+    answer:
+      'Only to buyers who are well past your reorder window. A buyer inside the window is likely to reorder at full price, so a discount there costs margin and teaches them to wait for the next code. Send lapsed buyers one offer, and check the result against a group you did not message.',
+  },
+  {
+    question: 'How much does a WhatsApp win-back message cost in India?',
+    answer:
+      'Meta charges ₹0.8631 per delivered marketing message to an Indian number, checked 15 December 2026, so 1,000 win-back messages cost ₹863.10. The rate is billed to your own WhatsApp Business Account. TopEdge AI passes it through at 0% markup; other platforms may add their own markup on top.',
+  },
+  {
+    question: 'Is WhatsApp or email better for repeat purchases in India?',
+    answer:
+      'Use both, for different jobs. WhatsApp suits the one well-timed reorder reminder, because Indian buyers read it, but each marketing message costs ₹0.8631 and Meta may cap how many marketing messages a person gets. Email costs far less per send and suits longer content such as new launches and care guides.',
+  },
+  {
+    question: 'Do I need consent to send repeat purchase messages on WhatsApp?',
+    answer:
+      'Yes. A reorder reminder or win-back offer is a marketing message, and WhatsApp marketing needs the customer’s recorded opt-in. Order, shipping and delivery updates are different: they go as utility templates and do not need marketing consent, as long as they carry no offer.',
+  },
+];
+
 const BEST_COD_APP_FAQS: Faq[] = [
   {
     question: 'Which is the best COD app for Shopify in India?',
@@ -1797,7 +1835,7 @@ ${faqHtml(OPTIN_FAQS)}
     description:
       'Updatrr alternative for Shopify India: plans from ₹1,999/mo, a 14-day trial and BYOK AI on every plan, against USD tiers with AI handover at $99.99.',
     summary: [
-      'Updatrr publishes USD tiers from $29.99 to $99.99 with a 7-day trial and no order limits, and states it adds no markup on Meta’s fees.',
+      'Updatrr publishes USD tiers from $29.99 to $99.99 with a 30-day trial (checked 17 December 2026) and no order limits, and states it adds no markup on Meta’s fees.',
       'Its AI chatbot with human handover sits on the $99.99 Pro AI tier, about ₹1,12,700 a year at the 6 November 2026 exchange rate.',
       'Updatrr Growth is the cheaper bill at 500 and 1,500 orders a month. TopEdge AI is cheaper at 100 orders, and whenever AI is the reason you are buying.',
     ],
@@ -5594,6 +5632,174 @@ ${faqHtml(BEST_ORDER_TRACKING_APP_FAQS, 'Frequently asked questions about Shopif
 <p class="mkt-blog-footnote">Sources: each app’s Shopify App Store listing, checked 17 December 2026 from India; <a href="https://www.cwill.com/carriers/" target="_blank" rel="noopener noreferrer">CWILL carriers</a>; <a href="https://www.track123.com/carriers/delhivery" target="_blank" rel="noopener noreferrer">Track123 Delhivery tracking</a>; <a href="https://www.clickpost.ai/" target="_blank" rel="noopener noreferrer">ClickPost</a> and <a href="https://www.clickpost.ai/pricing" target="_blank" rel="noopener noreferrer">its pricing page</a>; <a href="https://play.google.com/store/apps/details?id=com.shopify.arrive" target="_blank" rel="noopener noreferrer">Shop on Google Play</a>; <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing</a>.</p>
 
 <p>Related: <a href="/blog/best-cod-app-for-shopify-india">the best COD app for Shopify India</a>, <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a> and <a href="/shopify-whatsapp-order-notifications">Shopify WhatsApp order notifications</a>.</p>
+`,
+  },
+  {
+    id: 78,
+    title: 'How to Increase Repeat Customers on Shopify (2027)',
+    description:
+      'How to increase repeat customers on Shopify: find your reorder window in Shopify reports, then remind buyers on WhatsApp before it closes, at ₹0.8631 a message.',
+    summary: [
+      'Measure first: Shopify’s Returning customers report gives each repeat buyer’s first and latest order dates.',
+      'Time it: the median gap between a first and second order is your reorder window. Remind buyers just before it ends.',
+      'Save discounts for lapsed buyers. A buyer inside the window often reorders at full price.',
+      'Budget it: 1,000 WhatsApp marketing messages cost ₹863.10 in Meta fees in India.',
+      'TopEdge AI builds the segments from your Shopify orders and sends the reminders, from ₹1,999 a month.',
+    ],
+    slug: 'how-to-increase-repeat-customers-shopify',
+    date: '2026-12-18',
+    readTime: '9 min',
+    category: 'Growth',
+    author: 'Moksh Patel',
+    image: '/blog/how-to-increase-repeat-customers-shopify.jpg',
+    imageWebp: '/blog/how-to-increase-repeat-customers-shopify.webp',
+    imageAlt:
+      'How to increase repeat customers on Shopify cover by TopEdge AI: a WhatsApp campaign review for 1,240 past buyers of running shoes, template approved',
+    keywords: [
+      'how to increase repeat customers shopify',
+      'repeat customer rate shopify',
+      'shopify returning customers report',
+      'increase repeat purchase shopify',
+      'whatsapp win back campaign shopify',
+      'reorder reminder whatsapp',
+    ],
+    faqHeading: 'Frequently asked questions about increasing repeat customers on Shopify',
+    faqs: REPEAT_CUSTOMERS_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>To increase repeat customers on Shopify, find how many days your buyers take to order again, then remind them on WhatsApp just before that gap ends. Shopify’s <strong>Returning customers</strong> report gives you the dates. A WhatsApp marketing message costs <strong>₹0.8631</strong> in India (Meta’s rate, checked <strong>15 December 2026</strong>), so reminding 1,000 buyers costs <strong>₹863.10</strong>. Send only to buyers who opted in, and keep discounts for those who have lapsed.</p>
+</details>
+
+<p>A repeat order is the cheapest order a D2C brand gets, because you already paid once to win that buyer. This guide sits in our <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a> series and covers the part after the first delivery. TopEdge AI is our own app, and we say where it fits at the end.</p>
+
+<h2>How to increase repeat customers on Shopify?</h2>
+<p>Send the right buyer one useful message on the day they are likely to need you again. Unlike a loyalty program, which rewards buyers after they come back, a reorder reminder reaches them before they drift to another store.</p>
+<ol>
+<li><strong>Measure your repeat customer rate</strong> in Shopify, so you know where you start.</li>
+<li><strong>Find your reorder window:</strong> the typical number of days between a first and second order.</li>
+<li><strong>Split buyers by where they sit in that window:</strong> just delivered, due soon, overdue, lapsed.</li>
+<li><strong>Send one message per group,</strong> a reminder before the window ends and an offer only after it.</li>
+<li><strong>Hold back a test group</strong> and count the orders the messages added.</li>
+</ol>
+<p>The sections below take each step in order.</p>
+
+<h2>How do you calculate your repeat customer rate on Shopify?</h2>
+<p>Divide the customers who bought more than once by your total customers, then multiply by 100. A store with 2,000 customers, 500 of whom have ordered twice or more, has a 25% repeat customer rate.</p>
+<p class="mkt-blog-footnote">Source: <a href="https://www.shopify.com/blog/repeat-customers" target="_blank" rel="noopener noreferrer">Shopify Blog, repeat customers</a>, 1 December 2026.</p>
+<p>Shopify gives you the inputs without a spreadsheet. Open <strong>Analytics</strong>, then <strong>Reports</strong>, and filter the category to <strong>Customers</strong>. Four reports matter here:</p>
+<ul>
+<li><strong>New vs returning customers:</strong> the split over any date range.</li>
+<li><strong>Returning customers:</strong> everyone with two or more orders, with first and latest order dates and total spent.</li>
+<li><strong>One-time customers:</strong> the buyers your win-back is for.</li>
+<li><strong>Customer cohort analysis:</strong> how each month’s new buyers come back over time.</li>
+</ul>
+<p>Customer reports may leave out the last 12 hours, so read them the next morning after a sale day.</p>
+<p class="mkt-blog-footnote">Source: <a href="https://help.shopify.com/en/manual/reports-and-analytics/shopify-reports/report-types/default-reports/customers-reports" target="_blank" rel="noopener noreferrer">Shopify Help Center, customers reports</a>.</p>
+
+<h2>What is a good repeat customer rate for a Shopify store?</h2>
+<p>A good repeat customer rate is one that beats your own rate for the same months last year. What you sell sets the natural ceiling: a face wash runs out, a mattress does not.</p>
+<p>So compare like with like. Measure over the same date range each time, and keep sale months apart, because a festive sale brings in new buyers who lower the rate for a few weeks. Shopify’s own guide gives the formula and no benchmark, and a single industry average would hide the difference between a refill and a one-time product.</p>
+
+<h2>How to find your reorder window in Shopify</h2>
+<p>Your reorder window is the median number of days between a buyer’s first and second order. It tells you when to send the reminder.</p>
+<ol>
+<li>Export the <strong>Returning customers</strong> report.</li>
+<li>Keep only customers with exactly two orders. For them, the latest order date minus the first order date is the gap between order one and order two.</li>
+<li>Sort the gaps and take the middle value. Use the median, not the average, because a few buyers who came back a year later drag the average out.</li>
+<li>Repeat per main product if you sell both a refill and a one-off item. Each has its own window.</li>
+</ol>
+<p>Send the reminder a few days before the median. Earlier and the buyer still has stock; later and some of them have already bought elsewhere.</p>
+
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Where the buyer is</th><th>What to send</th><th>Template type</th></tr></thead>
+<tbody>
+<tr><td><strong>Just delivered</strong></td><td>Delivery confirmation plus one ask: a review or how to use the product</td><td>Utility, if it carries no offer</td></tr>
+<tr><td><strong>A few days before the window</strong></td><td>A reorder reminder with the product they bought</td><td>Marketing</td></tr>
+<tr><td><strong>Past the window</strong></td><td>A reason to come back: new stock, a bundle, a refill pack</td><td>Marketing</td></tr>
+<tr><td><strong>Lapsed, about twice the window</strong></td><td>One win-back offer, then stop</td><td>Marketing</td></tr>
+<tr><td><strong>Two or more orders</strong></td><td>Early access and restocks</td><td>Marketing</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Which customers should get a win-back message?</h2>
+<p>Buyers who opted in, bought at least once, and are past your reorder window. Everyone else gets either a reminder or nothing. These are the segments worth building first:</p>
+<ul>
+<li><strong>Recent buyers,</strong> ordered in the last 30 days: a cross-sell or a review ask.</li>
+<li><strong>Repeat customers,</strong> two or more orders with consent: early access and restocks. This is your most valuable list.</li>
+<li><strong>Lapsed buyers,</strong> last order 90 to 180 days ago: a real reason to return. This is where a discount earns its keep.</li>
+<li><strong>High-value buyers,</strong> lifetime spend above your threshold: a personal message from your team often beats a broadcast.</li>
+<li><strong>Prepaid-only buyers:</strong> safe to push harder, because they never cost you RTO.</li>
+<li><strong>Buyers with several returns to origin:</strong> nothing promotional. Ask for prepayment instead.</li>
+</ul>
+<p>Swap 90 to 180 days for your own window. A refill brand with a 30-day window may call a buyer lapsed at 60 days.</p>
+<figure class="mkt-blog-figure">
+<img src="/docs/img/segments.webp" alt="TopEdge AI Audience segments list with saved customer segments and their live matching counts" width="1600" height="1176" loading="lazy" decoding="async" />
+<figcaption>Saved segments in TopEdge AI. Each one re-checks its conditions, so a buyer moves into “lapsed” on the day they cross the line.</figcaption>
+</figure>
+
+<h2>Should you offer a discount to bring customers back?</h2>
+<p>Only to buyers who are well past the window. A buyer who is due to reorder will often pay full price if you simply remind them, so a code there gives away margin you would have kept.</p>
+<p>Discounts also train buyers. Send a code with every reminder and your best customers learn to wait for it. Keep the offer for the lapsed group, send it once, and stop if they do not answer.</p>
+<p>To know what the messages added, keep back a random tenth of each segment and send them nothing. After two weeks, compare the order rate of the two groups. The difference is the lift, and it is the only number that tells you whether the campaign paid.</p>
+
+<h2>How much does a WhatsApp repeat-purchase campaign cost in India?</h2>
+<p>₹0.8631 per delivered marketing message, so ₹863.10 for 1,000 buyers. The table turns that into the orders you need to cover it, using a working example of ₹300 left per order after product, shipping and payment fees. Put your own figure in its place.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Buyers messaged</th><th>500</th><th>1,000</th><th>5,000</th></tr></thead>
+<tbody>
+<tr><td>Meta fee at ₹0.8631 a message</td><td>₹431.55</td><td>₹863.10</td><td>₹4,315.50</td></tr>
+<tr class="mkt-blog-row-key"><td>Orders needed at ₹300 each to cover it</td><td>2</td><td>3</td><td>15</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Source: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing</a>, India marketing rate, checked 15 December 2026.</p>
+<div class="mkt-blog-callout">
+<p><strong>TopEdge AI insight:</strong> the message is rarely the expensive part. Three orders cover a 1,000-buyer reminder. A 10% code sent to buyers who would have reordered anyway can cost more than every message in the campaign.</p>
+</div>
+
+<h2>WhatsApp or email for repeat purchases in India?</h2>
+<p>Use WhatsApp for the one reminder that has to be seen, and email for everything else. Our <a href="/blog/ecommerce-automation-whatsapp-vs-email-india">WhatsApp vs email comparison for India</a> covers the cost and reach of each in more depth.</p>
+<p>WhatsApp has two limits to plan around. Every marketing message needs the buyer’s recorded opt-in, which our <a href="/blog/whatsapp-opt-in-shopify-india">guide to WhatsApp opt-in on Shopify</a> explains. And Meta may cap how many marketing messages one person receives from all businesses, based on how often they read them. Meta publishes no number for that cap. A buyer who ignores your weekly promotions may stop receiving the reorder reminder that matters, so send fewer, better-timed messages.</p>
+<p class="mkt-blog-footnote">Source: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/" target="_blank" rel="noopener noreferrer">Meta’s per-user marketing message limits</a>, 17 June 2026.</p>
+
+<h2>Why does a delivered message become a marketing message?</h2>
+<p>Because it carries an offer. A delivery update is a utility template at ₹0.1150. Add “10% off your next order” and Meta treats it as marketing, at ₹0.8631, and it needs marketing consent.</p>
+<p>Keep the delivered message to the confirmation plus one ask, such as a review. Send the reorder offer later, as its own marketing template. If a template keeps getting rejected for the wrong category, our <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">guide to fixing rejected WhatsApp templates</a> walks through it.</p>
+<p class="mkt-blog-footnote">Source: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
+
+<h2>Other ways to increase repeat purchases on Shopify</h2>
+<p>Messages work best next to a product and service that give buyers a reason to return.</p>
+<ul>
+<li><strong>Refill and bundle packs:</strong> a cheaper second order for a product that runs out.</li>
+<li><strong>Subscriptions:</strong> for consumables, a Shopify subscription app removes the need to remember at all.</li>
+<li><strong>Loyalty points:</strong> they reward buyers who already came back, so they help most once the reminder is in place.</li>
+<li><strong>A smooth first delivery:</strong> shipped and delivered updates on WhatsApp mean fewer “where is my order?” chats. Our list of the <a href="/blog/best-shopify-order-tracking-app">best Shopify order tracking apps</a> covers this step.</li>
+<li><strong>Cart recovery for returning buyers:</strong> a repeat buyer who leaves a cart is your warmest lead. See our <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">WhatsApp abandoned cart recovery guide</a>.</li>
+</ul>
+
+<h2>When are repeat-customer campaigns not worth it?</h2>
+<p>When the product is bought once or twice in a lifetime: furniture, wedding wear, a mattress. Reminders there annoy more buyers than they bring back, and they spend Meta’s per-user marketing allowance for nothing.</p>
+<p>For those stores, ask delivered buyers for a review and a referral instead. A happy buyer who brings a friend is the repeat order you can get.</p>
+
+<h2>How TopEdge AI helps you increase repeat customers on Shopify</h2>
+<p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. The repeat-purchase loop runs on one customer record:</p>
+<ul>
+<li><strong>Segments:</strong> in <a href="/features/audience-crm">Audience</a>, build groups on order count, spend, tags, consent and last order date, with a live count. A “lapsed 90 days” segment stays current without exports. The <a href="/docs/guides/segment-your-customers">segment guide</a> shows the steps.</li>
+<li><strong>Campaigns:</strong> <a href="/features/campaigns">send an approved marketing template</a> to that segment. A consent check runs before the send, and the report shows attributed orders after Meta fees.</li>
+<li><strong>Journeys:</strong> the delivered message goes out automatically when Shopify marks the order delivered.</li>
+</ul>
+<p><strong>Pricing:</strong> Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including 18% GST, with 3,000, 15,000 and 30,000 campaign and email sends. Meta’s ₹0.8631 per marketing message is passed through at 0% markup. See <a href="/pricing">all plans</a>.</p>
+<p><strong>Rating:</strong> 4.3 out of 5 on <a href="https://www.trustpilot.com/review/topedgeai.com" target="_blank" rel="noopener noreferrer">Trustpilot</a> from 8 reviews (checked 18 December 2026) and 5.0 on <a href="https://www.producthunt.com/products/topedge-ai/reviews" target="_blank" rel="noopener noreferrer">Product Hunt</a> from 8 (checked 17 December 2026).</p>
+<p class="mkt-blog-pick-cta"><a href="https://dash.topedgeai.com/signup" class="mkt-btn-primary">Start a 14-day trial</a><a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+<p>The trial includes 20 orders and 200 campaign and email sends, enough to send your first reorder reminder to a small consented segment and see the replies.</p>
+
+${faqHtml(REPEAT_CUSTOMERS_FAQS, 'Frequently asked questions about increasing repeat customers on Shopify')}
+
+<p>Related: <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>, <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">WhatsApp abandoned cart recovery</a> and <a href="/blog/whatsapp-opt-in-shopify-india">WhatsApp opt-in on Shopify</a>.</p>
 `,
   },
 ];

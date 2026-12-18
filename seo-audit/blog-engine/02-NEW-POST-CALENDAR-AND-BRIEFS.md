@@ -22,8 +22,8 @@ They live in `00-BLOG-ENGINE-RULES.md` (which post today, the four-test gate, fr
 | 28 | Tue 15 Dec | B. Set up and switching | /blog/whatsapp-business-app-vs-api-shopify | WhatsApp Business App vs API for Shopify | whatsapp business app vs api | Done 15 Dec, 7171ffd |
 | 29 | Wed 16 Dec | E. App lists | /blog/best-cod-app-for-shopify-india (slug changed to the query words, 16 Dec) | Best COD App for Shopify India (2027): 7 Picks | best cod app for shopify india | Done 16 Dec, commit in PLAN-AND-LOG Day 29 row |
 | 30 | Thu 17 Dec | E. App lists | /blog/best-shopify-order-tracking-app (slug changed to the query words, 17 Dec) | Best Shopify Order Tracking App (2027): 7 Picks | best shopify order tracking app | Done 17 Dec, 75f03ec |
-| 31 | Fri 18 Dec | C. Repeat revenue | /blog/ecommerce-sale-calendar-india-2027 | Ecommerce Sale Calendar India 2027 | ecommerce sale calendar 2027 india | |
-| 32 | Sat 19 Dec | C. Repeat revenue | /blog/increase-repeat-purchase-shopify-whatsapp | How to Get Repeat Customers on Shopify | how to increase repeat customers shopify | |
+| 31 | Fri 18 Dec | C. Repeat revenue | /blog/ecommerce-sale-calendar-india-2027 | Ecommerce Sale Calendar India 2027 | ecommerce sale calendar 2027 india | Skipped 18 Dec: no buyer demand proof. People also ask and related searches are shoppers (sale dates, trading days), 0 GSC impressions, page 1 is nine near-identical calendars |
+| 32 | Sat 19 Dec | C. Repeat revenue | /blog/how-to-increase-repeat-customers-shopify (slug changed to the query words, 18 Dec) | How to Increase Repeat Customers on Shopify (2027) | how to increase repeat customers shopify | Done 18 Dec (ran on Day 31), commit in PLAN-AND-LOG |
 | 33 | Sun 20 Dec | D. Our unique modules | /blog/shopify-warranty-registration | Shopify Warranty Registration on WhatsApp | shopify warranty registration | |
 | 34 | Mon 21 Dec | B. Set up and switching | /blog/how-to-get-whatsapp-business-api-shopify | How to Get WhatsApp Business API (2027) | how to get whatsapp business api | |
 | 35 | Tue 22 Dec | E. App lists | /blog/best-shopify-marketing-apps-india | Best Shopify Marketing Apps for India (2027) | best shopify marketing apps | |
@@ -218,7 +218,7 @@ Review days 40 (Sun 27 Dec) and 45 (Fri 1 Jan) run no page. A skipped row moves 
 - **Buyer stage:** MOFU. **Category:** Growth. **Length:** 2,000 to 2,600 words.
 - **Images:** segments.webp, audience-customers.webp
 - **Questions to answer (FAQ and H2 bank):** How do I segment customers in Shopify? / What segments should a D2C brand send on WhatsApp? / What is RFM segmentation? / How many segments does a small store need? / Can I segment by COD and prepaid buyers? / How often should segments update?
-- **Links out:** /features/audience-crm; /blog/increase-repeat-purchase-shopify-whatsapp; /docs/guides/segment-your-customers
+- **Links out:** /features/audience-crm; /blog/how-to-increase-repeat-customers-shopify; /docs/guides/segment-your-customers
 - **Facts to read on the day:** Shopify segment editor capabilities read on the day; our segment fields from docs
 - **Product fit and Skip if:** Audience CRM segments. This post also links the unindexed doc /docs/guides/segment-your-customers
 - **Rivals covering it (14 Dec):** Kanal (CRM lists), Wati (CRM)
