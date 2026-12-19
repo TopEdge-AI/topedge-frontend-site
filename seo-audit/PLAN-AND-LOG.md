@@ -235,6 +235,8 @@ Stop rule (kept from 15 Nov): if India commercial impressions are flat two weeks
 
 ## 6. Open items for the owner
 
+- [ ] **19 Dec (reference doc):** in Search Console > Settings, check that topedgeai.com is **included** under "Search generative AI features". Read only. If it is excluded, no page can appear in AI Overviews or AI Mode (`SEO-AEO-REFERENCE.md` 15 #8).
+- [ ] **19 Dec (reference doc), decision:** WebSite schema on 143 pages instead of only the home page, and the full Organization node on 194 pages (15 #1 and #2). Fix in one planned schema day, after 25 Dec? Also: author pages for each byline (15 #5)?
 - [ ] **Day 32:** request indexing of https://topedgeai.com/blog/best-shopify-marketing-apps and https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix; sign off both files in `2026-12-19/review/`.
 - [ ] **Day 32:** post the Medium article `medium/2026-12-19-read-the-plan-page-twice.md`.
 - [ ] **Day 32 (Claude, from 25 Dec):** the December core update ended about 18 Dec. From 25 Dec, title tests are allowed again: template-rejected ("WhatsApp Template Rejected? ..."), the chat button title held on Day 29, and the SOP rewrites in `2026-12-16/sop-sweep.md`.

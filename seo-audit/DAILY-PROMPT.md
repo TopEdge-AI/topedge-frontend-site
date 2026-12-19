@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 17, 15 December 2026)
+# Daily prompt and rule book (version 18, 19 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -42,6 +42,7 @@ Think before you decide. Check the evidence first so you never have to take a de
 1. `seo-audit/PLAN-AND-LOG.md`: all of section 9, the newest 3 rows of section 5, and section 6.
 2. `seo-audit/PAGE-ANALYSIS-PROMPT.md` on Fix days, and `seo-audit/blog-engine/00-BLOG-ENGINE-RULES.md` plus today's row of `02-NEW-POST-CALENDAR-AND-BRIEFS.md` on every day with a New page.
 3. `seo-audit/2026-12-07/01-google-and-saas-evidence.md` (why these rules exist) and `seo-audit/2026-11-20/01-google-ai-content-guidance.md`.
+3a. **`seo-audit/SEO-AEO-REFERENCE.md` (owner, 19 Dec 2026): the SEO, AEO and GEO knowledge base.** It summarises Google Search Central (the starter guide and the 183 pages it links to), Google's 2026 guide to AI features, the Ahrefs SEO guide, Bing, OpenAI, Perplexity, Semrush and the Shopify App Store rules, and compares each with our site. Read sections 1 to 4 and 16 every day before planning. On Fix days also read 6 and 7. When touching schema read 8. On Mondays read 9, 10 and the open findings in 15. For App Store work read 17. Every page you plan or build must pass its section 16 checklist. When you fix a section 15 finding, mark it Done with the date. This file wins where they differ; if the reference shows a rule here is out of date, tell me before changing it.
 4. The newest `seo-audit/<date>/` folder: yesterday's reviews and drafts.
 5. `git fetch`, `git status`, `git log -5`. Other sessions push to this branch. Uncommitted edits to DAILY-PROMPT.md, PLAN-AND-LOG.md, `seo-audit/2026-12-07/`, `seo-audit/medium/` and `.claude/skills/` are ours: commit them with today's work. Any other change you did not make: tell me and leave it alone.
 6. Memory is point-in-time: check it against the code and the plan.
