@@ -76,3 +76,21 @@ What they share:
 
 **What this means for us:** our own standard (DAILY-PROMPT section 7) already matches the
 best of these. The gap is topic choice, not page build.
+
+## 3. Deeper read, 19 Dec 2026 (38 posts read as raw HTML, 9 sitemaps; working files were in the session scratchpad)
+
+**Correction to section 1:** Wati's "about 10 a day" was lastmod re-stamps and translations, not new posts. Real new English posts: about 1 to 3 a week for Wati, Getgabs and Kanal. Lastmod spikes at AiSensy, Zoko, GoKwik and Gallabox are bulk re-stamps and year bumps.
+
+**Self-ranking:** 24 of 24 rival listicles and alternative pages put the vendor #1 in its own category. None says plainly "this is our product". Only Zoko gives itself real "Not ideal for" lines and a "Who should not pick Zoko" H2; Kanal writes "When Wati is the better choice" on its vs page. **Outside its category, Kanal leaves itself out of the ranking** ("Kanal has no tracking page, so it is not ranked") and shows itself in a separate featured box; Zoko leaves itself out of its COD list.
+
+**What ranks (US index, approximate):**
+- AiSensy and Zoko win the listicles.
+- "X alternative" queries go to G2, Capterra and AlternativeTo.
+- COD confirmation and cart recovery queries go almost entirely to Shopify App Store listings, so our App Store listing matters more there than any post.
+
+**Signals to avoid (seen at rivals):**
+- placeholder headings and editing notes left in published text (Gallabox);
+- no-author template posts (Interakt "[EXPLAINED]");
+- FAQs shown without answers (GoKwik);
+- "2 min read" stamped on 3,500 words (Getgabs);
+- ratings that disagree inside one post (GoKwik).

@@ -191,7 +191,7 @@ replace effort.
 
 | Policy | Definition (paraphrased) | Our risk and rule |
 |---|---|---|
-| Scaled content abuse | Many pages made mainly to rank, however made (AI, scraping, stitching, translating), with little value | **Our biggest risk.** Comparison, best-of and pricing pages from one template are fine only when each has original data, sums and judgement. Keep the one-New-page-a-day cap. Never make one page per wording or fan-out query |
+| Scaled content abuse | Many pages made mainly to rank, however made (AI, scraping, stitching, translating), with little value | **Our biggest risk.** Comparison, best-of and pricing pages from one template are fine only when each has original data, sums and judgement. Keep the pace cap: at most 3 New pages a week (DAILY-PROMPT section 0). Never make one page per wording or fan-out query |
 | Thin affiliation | Affiliate or listicle pages that copy merchant text with no added value | Not thin: prices we read ourselves, our own testing, ratings, comparisons, which-to-pick-when. Every best-of entry needs that, not App Store blurbs |
 | Doorway abuse | Many near-identical pages (for example one per city) that funnel users to one page | No city or region pages. Festival template pages must each stay distinct |
 | Site reputation abuse | Third-party content placed on a trusted host to borrow its ranking | Not relevant unless we host guest or partner content. If we do, it must be authored, edited and integrated. Since 30 Aug 2026, manual actions under this policy apply outside the EEA only; inside the EEA the section is ranked on its own |
@@ -249,8 +249,7 @@ Google's "write high quality reviews" list, item by item, with how we apply it:
 13. **Every "best for X" claim needs a reason and first-hand evidence.**
 14. A ranked list must be useful on its own, even when separate reviews exist.
 
-**Owner rule (16 Dec 2026):** TopEdge AI is first, with its real ratings. This is allowed because
-the page discloses that we make TopEdge AI. Keep the disclosure line on every list where we appear.
+**Owner rule (19 Dec 2026, replaces 16 Dec):** TopEdge AI is #1 only in our own category, with the own-product disclosure near the top and one honest "Not ideal for" line; outside our category it is not ranked, only shown in a "Where TopEdge AI fits" box. Full rule: DAILY-PROMPT section 4, gate 5.
 
 ---
 
@@ -635,7 +634,7 @@ retracted its own earlier claim that schema helps AI crawlers.
 | Mobile-friendly | Responsive, checked at 375 px |
 | Backlinks from authoritative sites; the article suggests link trades | **We do not do link trades** (owner rule, and Google's link spam policy covers "excessive exchanges") |
 | Fix broken links | Ahrefs Site Audit project 10574646; run monthly |
-| Publish regularly | Two pages a day, one of them new |
+| Publish regularly | At most 3 new pages a week plus daily fixes (DAILY-PROMPT section 0, 19 Dec 2026) |
 | Track rivals | Rival lists and on-page tool every day |
 
 Click share it quotes, from Backlinko: position 1 gets 27.6% of clicks, position 2 21.5% and

@@ -82,6 +82,9 @@ function lastmodFor(p) {
   if (p === '/pricing/meta-rates') return dates.metaRates || dates.pricing;
   if (p === '/privacy' || p === '/terms') return dates.legal || dates.featurePages;
   if (p.startsWith('/watch/')) return '2026-12-08';
+  // The festival hub's own content date: 19 Dec 2026, when 21 festival pages
+  // were folded into it (brief table). Move it only when the hub's copy changes.
+  if (p === '/whatsapp-festival-templates') return '2026-12-19';
   if (p === '/customers') return dates.customers || dates.featurePages;
   if (p === '/contact') return dates.contact || dates.featurePages;
   if (p === '/about') return dates.about || dates.featurePages;

@@ -197,35 +197,11 @@ export function blogPageNumbers() {
  * Googlebot is never told about.
  */
 export const FESTIVAL_SLUGS = [
-  // January
+  // Only festivals with their own page (owner, 19 Dec 2026). The other 21 were
+  // folded into the hub and 301 there; see FESTIVAL_PAGE_SLUGS.
   'new-year',
   'makar-sankranti-pongal',
-  'vasant-panchami',
-  // February to April
-  'maha-shivaratri',
-  'holi',
-  'ugadi-gudi-padwa',
-  'eid-ul-fitr',
-  'rama-navami',
-  'good-friday',
-  'easter',
-  'akshaya-tritiya',
-  // May to August
-  'eid-ul-adha',
-  'onam',
-  'milad-un-nabi',
-  'raksha-bandhan',
-  // September to November
-  'krishna-janmashtami',
-  'ganesh-chaturthi',
-  'navratri-durga-puja',
-  'dussehra',
-  'karwa-chauth',
-  'dhanteras',
   'diwali',
-  'bhai-dooj',
-  'chhath-puja',
-  // December
   'christmas',
 ];
 

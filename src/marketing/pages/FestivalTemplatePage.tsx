@@ -18,6 +18,7 @@ import {
   FESTIVAL_SEQUENCE_COST,
   FESTIVAL_TRADITION_LABEL,
   festivalBySlug,
+  festivalHasPage,
   festivalPath,
   festivalTemplateItems,
   festivalTiming,
@@ -46,7 +47,7 @@ import '../styles/festival-templates.css';
  */
 export default function FestivalTemplatePage({ slug }: { slug: string }) {
   const festival = festivalBySlug(slug);
-  if (!festival) return <Navigate to={FESTIVAL_HUB_PATH} replace />;
+  if (!festival || !festivalHasPage(festival.slug)) return <Navigate to={FESTIVAL_HUB_PATH} replace />;
 
   const path = festivalPath(festival.slug);
   const timing = festivalTiming(festival);

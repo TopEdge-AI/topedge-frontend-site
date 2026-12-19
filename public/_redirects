@@ -103,14 +103,14 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 /features/rules/  /features/chat-rules  301!
 
 # Retired topic / marketing URLs
-/whatsapp-cart-recovery  /features/journeys  301!
-/whatsapp-cart-recovery/  /features/journeys  301!
+/whatsapp-cart-recovery  /whatsapp-abandoned-cart-recovery-app  301!
+/whatsapp-cart-recovery/  /whatsapp-abandoned-cart-recovery-app  301!
 # The ad page was renamed when it stopped being a COD-only page (11 Oct 2026).
 # Any ad, bookmark or QR still pointing at the old path lands on the new one.
-/lp/cod-confirmation  /whatsapp-app-for-shopify  301!
-/lp/cod-confirmation/  /whatsapp-app-for-shopify  301!
-/cod-confirmation-whatsapp  /features/journeys  301!
-/cod-confirmation-whatsapp/  /features/journeys  301!
+/lp/cod-confirmation  /features/cod-confirmation  301!
+/lp/cod-confirmation/  /features/cod-confirmation  301!
+/cod-confirmation-whatsapp  /features/cod-confirmation  301!
+/cod-confirmation-whatsapp/  /features/cod-confirmation  301!
 /booking  /contact  301!
 /testimonials  /customers  301!
 /testimonials/  /customers  301!
@@ -125,7 +125,7 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 # Voice calling is not a TopEdge AI feature, so no page is an equivalent: 410 (1 Dec 2026,
 # Google crawling-errors guidance: redirect only to an equivalent replacement).
 /ai-caller  /404.html  410!
-/ai-chatbot  /features  301!
+/ai-chatbot  /features/ai-brain  301!
 
 # Do not add `/blog/:file.jpg` or `/blog/*.jpg`. Netlify treats the
 # extension as part of the placeholder and 301s every post to /blog-media/.
@@ -189,6 +189,59 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 #   covered by the survivor. Retired copy: seo-audit/2026-12-19/retired-*.ts.txt.
 /blog/best-whatsapp-automation-tools-shopify-india  /blog/best-whatsapp-apps-for-shopify  301!
 /blog/best-whatsapp-automation-tools-shopify-india/  /blog/best-whatsapp-apps-for-shopify  301!
+
+# 19 Dec 2026: /whatsapp-cart-recovery, /lp/cod-confirmation, /cod-confirmation-whatsapp and
+#   /ai-chatbot now 301 to their equivalent page (they pointed at a general page, which
+#   Google can read as a soft 404). /security, /solutions and /features/inbox have no
+#   equivalent and stay on /features.
+# 19 Dec 2026, owner said "do it festival page": 21 festival pages folded into the hub.
+#   Evidence: 21 of 25 were "Discovered, currently not indexed" (GSC, 14 Dec); 3-month
+#   impressions 0 to 8 each; the set shared 52% of sentences (71% with the name blanked).
+#   Their four templates stay in the hub library (#templates-<slug>) and their demand
+#   window, what sells and watch-out moved into the hub's brief table. Kept pages:
+#   new-year, makar-sankranti-pongal, diwali, christmas (FESTIVAL_PAGE_SLUGS).
+/whatsapp-festival-templates/vasant-panchami  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/vasant-panchami/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/maha-shivaratri  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/maha-shivaratri/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/holi  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/holi/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/ugadi-gudi-padwa  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/ugadi-gudi-padwa/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/eid-ul-fitr  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/eid-ul-fitr/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/rama-navami  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/rama-navami/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/good-friday  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/good-friday/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/easter  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/easter/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/akshaya-tritiya  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/akshaya-tritiya/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/eid-ul-adha  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/eid-ul-adha/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/onam  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/onam/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/milad-un-nabi  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/milad-un-nabi/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/raksha-bandhan  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/raksha-bandhan/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/krishna-janmashtami  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/krishna-janmashtami/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/ganesh-chaturthi  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/ganesh-chaturthi/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/navratri-durga-puja  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/navratri-durga-puja/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/dussehra  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/dussehra/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/karwa-chauth  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/karwa-chauth/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/dhanteras  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/dhanteras/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/bhai-dooj  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/bhai-dooj/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/chhath-puja  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/chhath-puja/  /whatsapp-festival-templates  301!
 
 # BEGIN GENERATED — do not edit (scripts/generate-redirects.mjs)
 # PostHog through our own domain (docs/tracking-plan.md, design 5.6). Ad blockers

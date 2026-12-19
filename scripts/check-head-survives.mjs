@@ -42,7 +42,7 @@ const ROUTES = [
   '/compare/alternatives',
   '/features/cod-confirmation',
   '/whatsapp-festival-templates',
-  '/whatsapp-festival-templates/holi',
+  '/whatsapp-festival-templates/diwali',
   '/docs/quickstart',
 ];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

@@ -24,7 +24,7 @@ The plan and log live in `seo-audit/PLAN-AND-LOG.md`. The prompt the owner paste
 - Direct answer box: solid light yellow, thin border, no gradient, no left bar.
 - Prose fills the article column up to the contents rail; no capped measure leaving an empty band (overrides the SOP's 65 to 75ch rule).
 - No monospace or `<code>` styling in articles; paths and file names use the body font.
-- Question-first structure (owner, 24 Nov 2026): research real questions (GSC queries, People Also Ask, free keyword tools in DAILY-PROMPT 5.3); the first H2 above the list or body is the main searched question with a one-line direct answer; list entries are numbered "1. Name: best for Y" with a spec box; a "Which X is best for your Y?" section answers long-tail queries in one line each; FAQ heading is "Frequently asked questions about <topic>" (`faqHeading`), numbered questions, answers start with Yes/No or the answer. Full rule: DAILY-PROMPT 5.16.
+- Question-first structure (owner, 24 Nov 2026): research real questions (GSC queries, People Also Ask, free keyword tools in DAILY-PROMPT 5.3); the first H2 above the list or body is the main searched question with a one-line direct answer; list entries are numbered "1. Name: best for Y" with a spec box; a "Which X is best for your Y?" section answers long-tail queries in one line each; FAQ heading is "Frequently asked questions about <topic>" (`faqHeading`), numbered questions, answers start with Yes/No or the answer. Full rule: DAILY-PROMPT sections 6.4 and 7; FAQs have no minimum (7.5).
 
 ## 1. Data (free tools only; OpenSEO paid calls are off since 14 Dec 2026, DAILY-PROMPT 5.3)
 - Google Search Status Dashboard (Ranking history): note any core or spam update in progress before reading Search Console numbers; never judge a page inside a rollout window.
@@ -41,7 +41,7 @@ Folder: `seo-audit/<YYYY-MM-DD>/page-audits/<short-name>/`.
    - The brief is built from `gap.md`. After deploy, re-run the tool into `after/` with the same keyword and rivals.
 1. Save `gsc-export-india-28-days.csv` and `gsc-export-all-countries-3-months.csv`.
 2. `node seo-audit/tools/onpage-audit.mjs <url> "<keyword>" <folder>/before <comp1> <comp2> <comp3>` with the top 3 India results above us. This is the exploremayank.in free on-page SEO audit tool run locally (https://exploremayank.in/tools/free-on-page-seo-audit-tool/); background it. Read its keyword-placement map, competitor table, headings, links and images sections into `gap.md`.
-3. List the real questions for the topic (GSC queries, People Also Ask from the SERP read, question forms from Keyword Planner or autocomplete) with their source; they decide the opening question H2, the "which is best for" H3s and the FAQ (DAILY-PROMPT 5.16).
+3. List the real questions for the topic (GSC queries, People Also Ask from the SERP read, question forms from Keyword Planner or autocomplete) with their source; they decide the opening question H2, the "which is best for" H3s and the FAQ (DAILY-PROMPT sections 6.4 and 7.5).
 4. Run `seo-audit/PAGE-ANALYSIS-PROMPT.md`; write `analysis-report.html`, render with `node seo-audit/tools/html-to-pdf.mjs`.
 5. Re-read every competitor price or feature the page states, on the live page, every billing toggle; date the reading; register new hosts in `src/data/sources.ts`.
 6. Implement. On-page standard is DAILY-PROMPT section 7. People-first gate: `node seo-audit/tools/people-first-audit.mjs dist <folder>/people-first --only <route>` before and after; no new flags.
@@ -70,7 +70,7 @@ The day's item from the table. Drafts only; the owner sends, submits and signs i
 - Publish a page whose main query already has an owner in `seo-audit/QUERY-OWNERS.md`, or remove a post without the retire checklist (DAILY-PROMPT section 10).
 - Publish a page whose main query already has an owner in `seo-audit/QUERY-OWNERS.md`, or remove a post without the retire checklist (DAILY-PROMPT section 10).
 - Invent a number, a customer result or a competitor fact. Unknown means `[NEEDS REAL DATA]`.
-- Write bare "TopEdge", em dashes, or 2026 in new titles (use 2027).
+- Write bare "TopEdge", em dashes, or a year in a title unless the page was really rewritten that day (DAILY-PROMPT 7.1).
 - Touch the title on /blog/best-whatsapp-apps-for-shopify, or a /compare/* title outside the Track C template (topedge-compare-board skill).
 - Change the home page or feature pages beyond factual fixes (PLAN-AND-LOG section 1).
 - Turn on slash 301s, paste gtag into index.html, add Product schema, or click Validate fix in Search Console.

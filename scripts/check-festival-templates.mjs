@@ -189,8 +189,21 @@ for (const field of ['title', 'description', 'h1']) {
   }
 }
 
-/* 5 — route registry */
-const dataSlugs = festivals.map((f) => f.slug);
+/* 5: route registry, only festivals with a page of their own are routed */
+const pageList = festivalsSrc.match(/FESTIVAL_PAGE_SLUGS\s*=\s*\[([^\]]*)\]/);
+if (!pageList) fail('FESTIVAL_PAGE_SLUGS not found in festivalTemplates.ts');
+const pageSlugs = pageList ? [...pageList[1].matchAll(/'([a-z0-9-]+)'/g)].map((m) => m[1]) : [];
+for (const s of pageSlugs) {
+  if (!festivals.some((f) => f.slug === s)) fail(`FESTIVAL_PAGE_SLUGS lists ${s}, which has no festival data`);
+}
+const dataSlugs = festivals.map((f) => f.slug).filter((s) => pageSlugs.includes(s));
+const redirectsSrc = fs.readFileSync(path.join(root, 'public/_redirects'), 'utf8');
+for (const f of festivals) {
+  if (pageSlugs.includes(f.slug)) continue;
+  if (!redirectsSrc.includes(`/whatsapp-festival-templates/${f.slug} `)) {
+    fail(`${f.slug} has no page and no 301 in public/_redirects: its old URL would 404`);
+  }
+}
 const missing = dataSlugs.filter((s) => !REGISTERED_SLUGS.includes(s));
 const extra = REGISTERED_SLUGS.filter((s) => !dataSlugs.includes(s));
 if (missing.length) {

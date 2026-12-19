@@ -19,7 +19,10 @@ import {
   FESTIVAL_MARKETING_RATE,
   FESTIVAL_SEQUENCE_COST,
   FESTIVAL_TEMPLATE_COUNT,
+  festivalHasPage,
   festivalPath,
+  festivalTemplatesAnchor,
+  festivalTiming,
   festivalsByCluster,
 } from '../data/festivalTemplates';
 import {
@@ -221,8 +224,8 @@ export default function FestivalTemplatesPage() {
             '@context': 'https://schema.org',
             '@type': 'ItemList',
             name: 'Festival WhatsApp template collections',
-            numberOfItems: FESTIVALS.length,
-            itemListElement: FESTIVALS.map((f, i) => ({
+            numberOfItems: FESTIVALS.filter((f) => festivalHasPage(f.slug)).length,
+            itemListElement: FESTIVALS.filter((f) => festivalHasPage(f.slug)).map((f, i) => ({
               '@type': 'ListItem',
               position: i + 1,
               name: `${f.name} WhatsApp templates`,
@@ -256,7 +259,7 @@ export default function FestivalTemplatesPage() {
           <FxHead
             title="The festivals you can still act on"
             accent="still act on"
-            subtitle="Meta approval takes hours once your business is verified, so anything more than a week out is comfortably reachable. Each one opens on its own page with the four messages and when to send them."
+            subtitle="Meta approval takes hours once your business is verified, so anything more than a week out is comfortably reachable. Each one opens its four messages and when to send them."
           />
           <FestivalCalendarRail />
         </section>
@@ -274,7 +277,7 @@ export default function FestivalTemplatesPage() {
           <FxHead
             title="Browse festivals by when they land"
             accent="when they land"
-            subtitle="Grouped the way a merchant plans: by the quarter the festival falls in, not the alphabet. Each card opens a page with the four templates, the demand window and what sells."
+            subtitle="Grouped the way a merchant plans: by the quarter the festival falls in, not the alphabet. Each card opens that festival's four templates."
           />
           {groups.map(({ cluster, festivals }) => (
             <section key={cluster.id} className="mkt-fgroup" aria-labelledby={`cluster-${cluster.id}`}>
@@ -294,6 +297,44 @@ export default function FestivalTemplatesPage() {
               </ul>
             </section>
           ))}
+        </section>
+
+        <section className="fx-sec" id="festival-briefs">
+          <FxHead
+            title="When the money moves, festival by festival"
+            accent="festival by festival"
+            subtitle="The demand window, what sells and the one mistake to avoid for every festival in the library. Diwali, Christmas, New Year and Makar Sankranti also have a full page each."
+          />
+          <div className="mkt-fbrief" role="region" aria-label="Festival briefs" tabIndex={0}>
+            <table className="mkt-fbrief__table">
+              <thead>
+                <tr>
+                  <th scope="col">Festival</th>
+                  <th scope="col">When the money moves</th>
+                  <th scope="col">What sells</th>
+                  <th scope="col">Watch out for</th>
+                </tr>
+              </thead>
+              <tbody>
+                {FESTIVALS.map((f) => {
+                  const when = festivalTiming(f).fullLabel;
+                  return (
+                    <tr key={f.slug} id={`festival-${f.slug}`}>
+                      <th scope="row">
+                        <a href={festivalHasPage(f.slug) ? festivalPath(f.slug) : festivalTemplatesAnchor(f.slug)}>
+                          {f.name}
+                        </a>
+                        {when && <span className="mkt-fbrief__date">{when}</span>}
+                      </th>
+                      <td>{f.peak}</td>
+                      <td>{f.sells.slice(0, 3).join('; ')}</td>
+                      <td>{f.watchOut}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
         </section>
 
         <section className="fx-sec" id="library">

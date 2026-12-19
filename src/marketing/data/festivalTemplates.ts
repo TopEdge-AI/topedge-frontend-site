@@ -1780,8 +1780,31 @@ export const FESTIVALS: Festival[] = [
 
 export const FESTIVAL_HUB_PATH = '/whatsapp-festival-templates';
 
+/**
+ * Festivals that keep a page of their own (owner, 19 Dec 2026).
+ *
+ * Twenty-five pages from one template read as scaled content: 21 of them sat in
+ * Search Console as "Discovered, currently not indexed", and the 21 shared most
+ * of their sentences with only the festival name changed. The four that earned
+ * impressions keep their page. The other festivals live on the hub: their four
+ * templates in the library, their demand window and what sells in the brief
+ * table, and their old URLs 301 to the hub (public/_redirects).
+ * scripts/marketing-urls.mjs FESTIVAL_SLUGS must list exactly these, in order.
+ */
+export const FESTIVAL_PAGE_SLUGS = ['new-year', 'makar-sankranti-pongal', 'diwali', 'christmas'];
+
+export function festivalHasPage(slug: string): boolean {
+  return FESTIVAL_PAGE_SLUGS.includes(slug);
+}
+
+/** The hub anchor that opens the library filtered to one festival. */
+export function festivalTemplatesAnchor(slug: string): string {
+  return `${FESTIVAL_HUB_PATH}#templates-${slug}`;
+}
+
+/** A festival's own page where it has one, otherwise its templates on the hub. */
 export function festivalPath(slug: string): string {
-  return `${FESTIVAL_HUB_PATH}/${slug}`;
+  return festivalHasPage(slug) ? `${FESTIVAL_HUB_PATH}/${slug}` : festivalTemplatesAnchor(slug);
 }
 
 /**
@@ -1891,15 +1914,19 @@ export function upcomingFestivals(
 export function nearbyFestivals(festival: Festival, limit = 3): Festival[] {
   const i = FESTIVALS.findIndex((f) => f.slug === festival.slug);
   if (i < 0) return FESTIVALS.slice(0, limit);
+  // Only festivals with a page: a rail card that jumps to the hub reads as a
+  // broken link on a detail page.
+  const pages = FESTIVALS.filter((f) => festivalHasPage(f.slug));
+  const j = pages.findIndex((f) => f.slug === festival.slug);
   const out: Festival[] = [];
-  for (let k = 1; k <= limit && k < FESTIVALS.length; k += 1) {
-    out.push(FESTIVALS[(i + k) % FESTIVALS.length]);
+  for (let k = 1; k <= limit && k < pages.length; k += 1) {
+    out.push(pages[(Math.max(j, 0) + k) % pages.length]);
   }
   return out;
 }
 
-/** Slugs in calendar order — the route registry mirrors this list. */
-export const FESTIVAL_SLUGS = FESTIVALS.map((f) => f.slug);
+/** Slugs with a page, in calendar order: the route registry mirrors this list. */
+export const FESTIVAL_SLUGS = FESTIVALS.map((f) => f.slug).filter(festivalHasPage);
 
 /**
  * A stage's send window as real dates, taken from the festival's own date.

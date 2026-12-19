@@ -26,7 +26,7 @@ The files in this folder:
 4. **When the gate (section 2) fails,** write `Skipped: <reason>` in the Status column and take the next row the same day. Never skip a row because it is hard.
 5. **When the post ships,** write `Done <date>, <commit>` in the Status column.
 
-One New page a day, never more. More new URLs a day is the scaled-content pattern Google penalises.
+At most 3 New pages a week, never two on one day, and none while New pages are paused (DAILY-PROMPT section 0, 19 Dec 2026). More new URLs is the scaled-content pattern Google penalises.
 
 ## 2. The gate: four tests, all free
 
@@ -74,11 +74,8 @@ The brief gives the title, H1, description draft, canonical, query, questions, l
 
 1. **Exact query words** go in the title, H1, slug, the start of the description and the first sentence (DAILY-PROMPT section 7.1). If People also ask uses different words from the brief, use People also ask's words and change the brief.
 2. **Length:** the brief's range, taken from what ranking rivals write. Never pad, never cut a real answer.
-3. **Opening:**
-   - a Direct answer box with the main answer and a dated number;
-   - a short "Read this first";
-   - the main question as the first H2, with a one-line answer.
-4. **Questions:** 6 to 9 FAQs (blog SOP rule 4), from the brief's bank plus People also ask and Search Console on the day. The FAQ heading names the topic.
+3. **Opening:** answer the main question in the first screen (DAILY-PROMPT gate 6). A Direct answer box, a short "Read this first" and the main question as an early H2 are the default tools; use the ones this query needs and vary the H2 structure from the last post of the same type (DAILY-PROMPT 7.7). Never a fixed skeleton copied post to post.
+4. **Questions:** FAQs only for real questions (the brief's bank, People also ask, Search Console) that the body has not already answered. No minimum and no target count (DAILY-PROMPT 7.5, corrected 19 Dec 2026: the old "6 to 9" here padded posts). Always open, numbered; the heading names the topic.
 5. **Images:**
    - real TopEdge AI dashboard screenshots from `public/docs/img/` (the brief names them), cropped to 1200x675 WebP, with alt text describing the screen;
    - the cover in the house share-card style (`scripts/og/`);
@@ -89,11 +86,11 @@ The brief gives the title, H1, description draft, canonical, query, questions, l
    - meta description 110 to 160 characters;
    - self-referencing canonical `https://topedgeai.com/blog/<slug>` with no trailing slash;
    - `og:title`, `og:description`, `og:image`, `twitter:card` summary_large_image;
-   - robots index, follow.
+   - robots `index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1` (the site default; never drop the snippet controls, they keep the page eligible for AI answers).
    - No meta keywords tag: Google ignores it.
 7. **Category (our "tag"):** one of the existing blog categories named in the brief. Never a new category for one post.
 8. **Schema:**
-   - BlogPosting with author and dateModified, BreadcrumbList, FAQPage (text equal to the visible FAQ);
+   - BlogPosting with author and dateModified, BreadcrumbList; FAQPage only when the post has a visible FAQ, with equal text (it gives no rich result since May 2026);
    - ItemList on list posts only;
    - never Product.
 9. **Facts:**
@@ -105,7 +102,7 @@ The brief gives the title, H1, description draft, canonical, query, questions, l
     - the brief's links out, and /pricing;
     - at least 3 links in from related posts, added the same day.
 11. **Disclosure:** where TopEdge AI appears in a list or comparison, say near the top that it is our product.
-12. **List posts:** every entry has Best for, Skip if, a dated rating with its review count, and plan prices read today. Our own entry gets a Skip if too. Getgabs stays #2 on /blog/best-whatsapp-apps-for-shopify (that post only).
+12. **List posts:** every entry has Best for, Skip if, a dated rating with its review count, and plan prices read today. TopEdge AI's place follows DAILY-PROMPT gate 5: #1 with "Pair it with" and one "Not ideal for" line in our own category; not ranked, only a "Where TopEdge AI fits" box, outside it. Getgabs stays #2 on /blog/best-whatsapp-apps-for-shopify (that post only).
 13. **Then:** the ten gates and `review/<slug>.md`, build, preview, one deploy, IndexNow (script and OpenSEO), and Request indexing URLs for the owner, all as in DAILY-PROMPT.
 
 ## 5. After a post ships
@@ -126,7 +123,7 @@ Every new row passes test d against `seo-audit/QUERY-OWNERS.md` before it is wri
 3. For each candidate:
    - write which TopEdge AI module it leads to. No module, no row.
    - check it against the trap list.
-4. Group candidates into clusters of 3 to 5 and publish one cluster at a time. That is the Kaching and Kanal pattern behind `01-RIVAL-BLOG-PATTERNS.md`.
+4. **One post per buyer question, never a cluster in a row (changed 19 Dec 2026).** The old rule "publish clusters of 3 to 5" made several posts on one theme in a row, which is how near-twins appear. A candidate that shares a head term with an existing page becomes a section on that page, not a new row. Space any two new posts on the same topic at least 4 weeks apart, so Search Console shows whether the first one works before the second is written.
 5. Write each brief in the same format as `02-...` and add the rows to the end of the calendar. Log the refill in PLAN-AND-LOG.
 
 ## 7. What this file does not cover

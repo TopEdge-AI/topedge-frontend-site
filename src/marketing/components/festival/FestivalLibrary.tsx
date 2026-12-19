@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import FestivalTemplateCard from './FestivalTemplateCard';
 import { downloadTemplatesCsv } from '../../lib/templateExport';
 import {
@@ -32,6 +33,20 @@ export default function FestivalLibrary() {
   const [stage, setStage] = useState<FestivalStageId | 'all'>('all');
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(PAGE);
+
+  // #templates-<slug> opens the library on one festival. Festivals without a
+  // page of their own (19 Dec 2026) link here from every card and rail. Router
+  // links change the hash without a hashchange event, so follow the location.
+  const { hash } = useLocation();
+  useEffect(() => {
+    const m = hash.match(/^#templates-([a-z0-9-]+)$/);
+    if (!m || !FESTIVALS.some((f) => f.slug === m[1])) return;
+    setFestivalSlug(m[1]);
+    setStage('all');
+    setQuery('');
+    setLimit(PAGE);
+    document.getElementById('library')?.scrollIntoView({ block: 'start' });
+  }, [hash]);
 
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
