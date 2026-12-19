@@ -103,7 +103,6 @@ export const BLOG_SLUGS = [
   'meta-whatsapp-cloud-api-shopify-templates',
   'whatsapp-shared-inbox-shopify-order-context',
   'shopify-automation-checklist-whatsapp-cart-recovery',
-  'best-whatsapp-automation-tools-shopify-india',
   'how-to-reduce-rto-with-whatsapp-cod-confirmation',
   'what-is-ecommerce-automation-shopify-whatsapp',
   'ai-whatsapp-chatbot-for-shopify-india',

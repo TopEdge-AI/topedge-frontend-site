@@ -181,6 +181,14 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 #   -> "How to Reduce RTO on Shopify COD Orders" (the step-by-step SOP)
 /blog/cod-confirmation-whatsapp-reduce-rto-shopify  /blog/how-to-reduce-rto-with-whatsapp-cod-confirmation  301!
 /blog/cod-confirmation-whatsapp-reduce-rto-shopify/  /blog/how-to-reduce-rto-with-whatsapp-cod-confirmation  301!
+#
+# 19 Dec 2026 (owner approved in chat): "WhatsApp Automation Tools: Shopify India"
+#   -> "Best WhatsApp Apps for Shopify". Search Console 16 Sep to 16 Dec: three of our
+#   posts split "best whatsapp app for shopify" and all sat on page 2 to 3; this one drew
+#   24 impressions and 0 clicks. Its cost, scoring and red-flag sections were already
+#   covered by the survivor. Retired copy: seo-audit/2026-12-19/retired-*.ts.txt.
+/blog/best-whatsapp-automation-tools-shopify-india  /blog/best-whatsapp-apps-for-shopify  301!
+/blog/best-whatsapp-automation-tools-shopify-india/  /blog/best-whatsapp-apps-for-shopify  301!
 
 # BEGIN GENERATED — do not edit (scripts/generate-redirects.mjs)
 # PostHog through our own domain (docs/tracking-plan.md, design 5.6). Ad blockers

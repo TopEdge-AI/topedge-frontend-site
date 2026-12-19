@@ -1057,7 +1057,7 @@ ${faqHtml(WATI_FAQS)}
 
 <p>Also compare: <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
 
-<p>Related: <a href="/blog/best-whatsapp-automation-tools-shopify-india">best WhatsApp automation tools for Shopify India</a>, <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">how to choose a WhatsApp app</a>, <a href="/compare/alternatives">all alternatives</a>.</p>
+<p>Related: <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">how to choose a WhatsApp app</a>, <a href="/compare/alternatives">all alternatives</a>.</p>
 <p class="mkt-blog-footnote">WATI prices, user limits and per-message rates were read off wati.io/pricing and WATI’s INR rate cards (dated 1 October 2026) on 7 November 2026 and again on 13 December 2026, unchanged. Other WATI feature statements reflect public listings and our September 2026 research. Confirm on wati.io before you buy. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
 `,
   },
@@ -1682,7 +1682,7 @@ ${faqHtml(BITESPEED_FAQS, 'Frequently asked questions about Bitespeed alternativ
 
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a>, <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
 
-<p>Related: <a href="/blog/best-whatsapp-automation-tools-shopify-india">best WhatsApp automation tools for Shopify India</a>, <a href="/compare/alternatives">all ten WhatsApp tools compared</a>, <a href="/features">every TopEdge AI module</a>.</p>
+<p>Related: <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/compare/alternatives">all ten WhatsApp tools compared</a>, <a href="/features">every TopEdge AI module</a>.</p>
 <p class="mkt-blog-footnote">Rival prices were checked 28 November 2026 on the pages linked above and change often, so check them before you buy. TopEdge AI prices include 18% GST on our site; App Store prices are billed by Shopify in USD. Per-message rates and categories: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Opt-in rules: <a href="https://whatsappbusiness.com/policy/" target="_blank" rel="noopener noreferrer">the WhatsApp Business Messaging Policy</a>.</p>
 `,
   },
@@ -1879,7 +1879,7 @@ ${verdict(`<p><strong>To collect WhatsApp opt-in on Shopify in India, ask in fou
 ${faqHtml(OPTIN_FAQS)}
 
 
-<p>Related: <a href="/blog/meta-whatsapp-cloud-api-shopify-templates">Meta Cloud API templates for Shopify</a>, <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">WhatsApp abandoned cart recovery</a> and <a href="/blog/best-whatsapp-apps-for-shopify">the best WhatsApp apps for Shopify</a>.</p>
+<p>Related: <a href="/blog/meta-whatsapp-cloud-api-shopify-templates">Meta Cloud API templates for Shopify</a>, <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">WhatsApp abandoned cart recovery</a> and <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>.</p>
 
 <p>Related: <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation on WhatsApp</a>, <a href="/docs/quickstart">quickstart</a>.</p>
 <p class="mkt-blog-footnote">This article is general information, not legal advice. Check <a href="https://whatsappbusiness.com/policy/" target="_blank" rel="noopener noreferrer">Meta’s current WhatsApp Business Platform policy</a> and take advice on India’s data protection rules for your own flows.</p>
@@ -6050,7 +6050,7 @@ ${faqHtml(REPEAT_CUSTOMERS_FAQS, 'Frequently asked questions about increasing re
 
 <h2>When Klaviyo or Shopify Messaging is the better pick</h2>
 <p>If you sell mostly prepaid, mostly outside India, or mostly by email newsletter, start with Klaviyo or Shopify Messaging instead. WhatsApp order messages matter most where buyers pay on delivery and expect updates on WhatsApp. A store whose buyers read email every day gets less from a WhatsApp-first stack.</p>
-<p>Above 1,500 orders a month, TopEdge AI plans stop. At that size, look at our <a href="/blog/best-whatsapp-automation-tools-shopify-india">WhatsApp automation tools for Shopify in India</a> list for vendors that quote custom plans.</p>
+<p>Above 1,500 orders a month, TopEdge AI plans stop. At that size, look at our <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a> list for vendors that quote custom plans.</p>
 
 ${faqHtml(BEST_MARKETING_APPS_FAQS, 'Frequently asked questions about Shopify marketing apps')}
 

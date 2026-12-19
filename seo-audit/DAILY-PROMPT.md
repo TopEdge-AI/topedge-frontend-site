@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 19, 19 December 2026)
+# Daily prompt and rule book (version 20, 19 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -237,7 +237,12 @@ Why this exists: on 15 Dec our own JavaScript was found deleting the canonical, 
 **D. Buyer intent first**
 1. The New and Fix slots go only to pages a buyer searches: best app, rival pricing, rival alternative, rival vs, WhatsApp API cost, cart recovery app, COD confirmation app.
 2. No new off-target post (shipping, SEO experts, ecommerce profit, trending products, RTO meaning). Keep the ones we have; do not expand them.
-3. One query, one page. Before touching a buyer page, check query + page in Search Console. If two of our pages show for the same query, point links at the owner page. Do not write a third.
+3. One query, one page (owner, 19 Dec 2026: three of our posts split "best whatsapp app for shopify" and all sat on page 2 to 3; one was merged). `seo-audit/QUERY-OWNERS.md` names the one owner page for each search.
+   - **Before any New page (step 7a):** list every existing page whose title, H1, slug or main query shares the new page's head term (`grep` titles and slugs in `src/data/blogPosts*.ts`, `scripts/marketing-urls.mjs` and the built `dist/`). If the new page's searcher wants the same answer as an existing page, do not publish: improve the existing page instead. If the intent differs, write one line in the brief on why ("best app" is a list to buy from; "how to" is steps), and the new page links to the owner and never uses the owner's query in its title, H1, slug or first sentence. Add the new row to QUERY-OWNERS.md the day it ships.
+   - **Before touching a buyer page:** check query + page in Search Console. If two of our pages show for the same query, point links and anchors at the owner page. Do not write a third.
+   - **Every Monday (cannibalisation check):** Search Console query x page, last 28 days (OpenSEO, free). Any query where two of our pages both sit below position 10 gets one owner (the page with more clicks, or the better match). The other page loses the competing section, title words and anchors. Both on page 1 is fine; leave it. Save to `seo-audit/<date>/cannibalisation.md`.
+   - **Merging:** a 301 from the weaker page into the owner only with the owner's yes in chat, after moving any unique, still-true section into the owner. Never delete a page to 404 and never 410 a page that has an equivalent. Log every merge in QUERY-OWNERS.md "Retired by merge" and in `public/_redirects` with the reason and evidence.
+   - **A page under 6 weeks old** is too new to judge on Search Console. Compare intent by title and query only.
 4. Positions 8 to 20 come first: closest to page one, so the cheapest wins.
 5. Every Monday report buyer impressions, clicks and position apart from off-target ones. A rise made only of off-target pages is not growth.
 
@@ -272,6 +277,7 @@ Two pages a day (section 0): run steps 5 to 9 for the Fix page, then again for t
    - From the tool and the reads, write a **gap table**: keyword placements they have and we lack (title, H1, H2, first 100 words, URL, alt, anchors); questions and H2 topics they cover and we do not; their schema types; their internal and external links; their images and video; their word counts. Then a **cluster**: the main query, the supporting queries and People also ask questions for this page, and which of our pages each one belongs to (section 5.1).
    - Off-page: note who links to the top 3 when a tool can show it (seo-backlinks, Ahrefs when signed in, otherwise say "not available"). Never guess.
    - Re-read every rival price today.
+7a. **Overlap check, New days (section 11b D3):** existing pages sharing the head term, their intent, the owner from QUERY-OWNERS.md, and the verdict (new page, or improve the old one). Same intent means no new page.
 7. **Brief, before writing:** the exact query phrasing (it becomes the title, H1 and slug, section 7.1), buyer, the gap table and cluster from step 6, what all rivals miss, the one thing only we can show, sections to add, sections to cut, next step for the reader. Nothing only we can show: do not publish, tell me, take the next row.
 8. **Write or fix** with the blog SOP and claude-seo skills (section 2) to the section 7 standard.
 9. **Ten gates** (section 4): Pass or Fail with proof in `seo-audit/<date>/review/<page>.md`, with title, description, H1, alt, FAQ questions, each competitor fact with source and date, and each untraced number with its sum. One Fail stops the publish.

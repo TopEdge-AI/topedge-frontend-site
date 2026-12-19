@@ -353,8 +353,8 @@ export default function CompareAlternativesPage() {
             <Link to="/compare/topedge-vs-wati-vs-aisensy" className="fx-link">
               3-way board
             </Link>
-            <Link to="/blog/best-whatsapp-automation-tools-shopify-india" className="fx-link">
-              Best tools pillar
+            <Link to="/blog/best-whatsapp-apps-for-shopify" className="fx-link">
+              Best WhatsApp apps for Shopify
             </Link>
             <a href="/whatsapp-app-for-shopify" className="fx-link">
               WhatsApp app for Shopify

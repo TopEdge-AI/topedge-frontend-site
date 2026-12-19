@@ -58,7 +58,6 @@ const CHANGED_PHASE_E = [
   '/compare/dondy',
   '/compare/updatrr',
   '/blog/dondy-alternative-shopify-india',
-  '/blog/best-whatsapp-automation-tools-shopify-india',
   '/blog/how-to-choose-whatsapp-app-shopify-app-store',
   '/blog/whatsapp-business-api-pricing-india',
   '/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation',
@@ -86,7 +85,6 @@ const CHANGED_OCT_CONTENT = [
   '/blog/how-to-choose-whatsapp-app-shopify-app-store',
   '/blog/cod-rto-benchmark-india-2026',
   '/blog/organic-vs-paid-ecommerce-marketing-2026',
-  '/blog/best-whatsapp-automation-tools-shopify-india',
 ];
 
 const DONDYY = ['/compare/dondy', '/blog/dondy-alternative-shopify-india'];
