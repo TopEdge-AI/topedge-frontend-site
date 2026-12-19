@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T05:55:29.066Z",
+  "generatedAt": "2026-12-19T07:58:46.411Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -166,11 +166,6 @@
     {
       "path": "/blog/shopify-automation-checklist-whatsapp-cart-recovery",
       "label": "WhatsApp Cart Recovery Go-Live Checklist for Shopify India",
-      "group": "blog"
-    },
-    {
-      "path": "/blog/best-whatsapp-automation-tools-shopify-india",
-      "label": "WhatsApp Automation Tools: Shopify India 2027",
       "group": "blog"
     },
     {
