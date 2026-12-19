@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 18, 19 December 2026)
+# Daily prompt and rule book (version 19, 19 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -230,7 +230,7 @@ Why this exists: on 15 Dec our own JavaScript was found deleting the canonical, 
 1. A normal link from pages Google crawls often: homepage or footer, the matching hub, and at least 3 related posts in the body text. No new page ships without them.
 2. The page is in the sitemap, and its lastmod moves only for a real change.
 3. The owner clicks Request indexing in Search Console: buyer pages first, about 10 a day, once per page per change. Repeating it does not help.
-4. IndexNow after each deploy (Bing and others; Google does not use it).
+4. IndexNow after each deploy (Bing and others; Google does not use it), changed URLs only. A full-sitemap IndexNow resubmission was done once on 19 Dec 2026 at the owner's request; repeat it only when the owner asks or after a site-wide template change, never as a daily habit (Bing treats repeated unchanged submissions as noise).
 5. Still not indexed after 14 days: make the page clearly more useful or merge it. Never publish more of the same kind.
 6. Never: paid indexing services, link farms, the Google Indexing API for normal pages (Google allows it only for job and livestream pages), or fake date changes.
 
@@ -241,10 +241,27 @@ Why this exists: on 15 Dec our own JavaScript was found deleting the canonical, 
 4. Positions 8 to 20 come first: closest to page one, so the cheapest wins.
 5. Every Monday report buyer impressions, clicks and position apart from off-target ones. A rise made only of off-target pages is not growth.
 
+## 11c. SHOPIFY APP STORE LISTING (owner, 19 Dec 2026)
+
+The listing is a second search engine for the same buyers. Rules live in `SEO-AEO-REFERENCE.md` section 17; the live copy, image list and rollback values in `seo-audit/app-store-listing/LISTING-COPY.md`. Edit only in the Partner Dashboard, account TopEdge AI (org 4881970, app 353322401793) > Distribution > Manage listing > English. Never the Delitech org's "topedgeai-final" app: it is not the store app.
+
+**Every day (2 minutes, read only):**
+1. Open https://apps.shopify.com/topedge-ai. Note reviews (count and newest), rating, and whether the listing still shows our subtitle, intro and 6 screenshots. Anything changed that we did not change, or a new review: report it.
+2. Search the App Store by hand for "whatsapp", "cod confirmation" and "abandoned cart whatsapp". Record our position on page 1 or "not on page 1" in `seo-audit/app-store-listing/RANKS.md` (date, term, position). Never scrape; never more than these 3 searches.
+3. The Partner Dashboard inbox and the Dev Dashboard banner: any "required" warning (like Allowed sources on 19 Dec) is that day's first job. Fix it only with the owner's yes in chat.
+
+**Every Monday (full check):**
+4. Every field against section 17 and the live limits: subtitle 62, intro 100, details 500, 3 to 5 features of 80, 5 search terms of 20 (complete words, one idea each), screenshot alt 64, title tag 60, meta 160. No prices, stats, reviews, "best", "first" or "only", and no Shopify logo in any image.
+5. Compare with the top 3 apps for "whatsapp" on the App Store: their subtitle, first screenshot, search-term angle, review count. Write gaps in `seo-audit/<date>/app-store.md`.
+6. One change at most a week, so a rank move can be tied to it. Log what changed and the date in LISTING-COPY.md, with the old value for rollback.
+
+**Never:** buy or swap reviews, offer anything for a review, put a competitor name in search terms, use the Shopify logo, or click Save without the owner's yes on the exact text.
+
 ## 12. DAILY WORKFLOW (tick each step; never skip one silently)
 
 1. **Read** (section 1) and give today's agenda (section 1, last paragraph).
 2. **Google status:** open status.search.google.com. Core or spam update running? Section 11 applies.
+2a. **App Store check:** section 11c steps 1 to 3 (Mondays also 4 to 6).
 3. **Search Console:** the losing-pages check (section 11a) first; yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions).
 4. **Sort the questions:** not a buyer = ignore; we have a page = add it there when that page is due; no page = only if it passes the new-page gate. Save to `seo-audit/<date>/questions.md`.
 Two pages a day (section 0): run steps 5 to 9 for the Fix page, then again for the New page. Steps 10 to 13 run once for both.
@@ -268,6 +285,7 @@ Two pages a day (section 0): run steps 5 to 9 for the Fix page, then again for t
 Simple English, one screen at most, in this order:
 1. Done and verified (live links).
 2. Numbers: buyer impressions, clicks and signup clicks against last week, or "too early to tell".
+2a. App Store: reviews, rating, our position for the 3 terms, any dashboard warning.
 3. Not done, failed or not checked, and why. Where the plan or I was wrong.
 4. My 3 jobs today, most valuable first, with exact links and text ready to paste. Never the whole backlog.
 5. Decisions needed from me.
