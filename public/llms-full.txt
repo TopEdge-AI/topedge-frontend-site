@@ -710,6 +710,18 @@ Sourcing: Shopify Messaging read 7 December 2026 in the Shopify Help Center (Wha
 
 ## Playbooks
 
+### Best Shopify Marketing Apps for India (2027): 7 Picks
+
+https://topedgeai.com/blog/best-shopify-marketing-apps · published 2026-12-19 · by Moksh Patel
+
+The best Shopify marketing apps for an Indian store are TopEdge AI for WhatsApp cart recovery, COD confirmation and broadcasts (from ₹1,999 a month ), Shopify Messaging for email (free for the first 10,000 a month) and Judge.me for reviews (free). Add Smile for loyalty once buyers come back. A store doing 500 orders a month pays about ₹7,167 a month for that stack. Prices checked on 19 December 2026 .
+
+- **What is the best marketing app for a Shopify store in India?** For an Indian store that takes COD orders, TopEdge AI, our own app: WhatsApp cart recovery, COD confirmation, broadcasts and email from one plan, from ₹1,999 a month including GST or $19 on the Shopify App Store, with Meta’s message rates at 0% markup. Add Judge.me for reviews. For email alone, Shopify Messaging is free for the first 10,000 emails a month.
+- **Which Shopify marketing apps are free?** Six of the seven apps here have a free plan, checked 19 December 2026: Shopify Messaging (first 10,000 emails a month), Klaviyo (250 active profiles, 500 emails a month), Omnisend (250 people, 500 emails a month), Judge.me (unlimited reviews), Smile (up to 200 orders a month) and Brevo PushOwl (500 web push notifications a month). TopEdge AI has a 14-day free trial with 20 orders and 200 sends.
+- **Which marketing apps should a new Shopify store install first?** A reviews app before you spend on traffic, then email capture and a welcome email, then WhatsApp order and cart messages once orders come in every day. COD-heavy stores should add COD confirmation from the first COD order. Leave loyalty points until you have repeat buyers to reward.
+- **What is the best email marketing app for Shopify in India?** Shopify Messaging if you want to start free: the first 10,000 emails a month cost nothing, then $1 per 1,000. Move to Klaviyo or Omnisend when you need deeper segments and flows; both price by contacts, so the bill grows with your list.
+- **Should an Indian Shopify store start with WhatsApp or email?** WhatsApp for anything about an order, email for newsletters. Order updates and COD confirmations are utility messages at ₹0.1150 each in India, and the buyer sees them on the phone they ordered from. Email costs less per send for long content and lists that have not opted in to WhatsApp.
+
 ### How to Increase Repeat Customers on Shopify (2027)
 
 https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify · published 2026-12-18 · by Moksh Patel
@@ -1078,13 +1090,13 @@ Bitespeed publishes no price. On 28 November 2026 bitespeed.co/pricing redirecte
 
 ### WhatsApp Message Template Rejected? Fix It on Shopify
 
-https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix · published 2026-10-08 · updated 2026-10-21 · by Moksh Patel
+https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix · published 2026-10-08 · updated 2026-12-19 · by Moksh Patel
 
-A WhatsApp message template rejected by Meta almost always fails on one of five fixable things: wrong category, badly placed variables, missing sample values, promotional wording in a utility template, or vague or misleading text. Fix the cause shown in Meta Business Manager, then resubmit; never resubmit unchanged. Start from our copyable WhatsApp order and COD templates .
+WhatsApp template rejected by Meta? It almost always fails on one of six fixable things: the wrong category, badly formatted variables, missing sample values, too many variables for the text, a duplicate of a template you already have, or wording that breaks WhatsApp policy. Read the reason in Business Support Home, fix that one thing, then resubmit or appeal; never resubmit unchanged. Start from our copyable WhatsApp order and COD templates .
 
-- **Why was my WhatsApp template rejected?** The most common causes are a category that does not match the content (promotional text in a utility template), variables that are not in order or sit at the very start or end, missing sample values, and wording that Meta’s review flags as misleading or as asking for sensitive data. The rejection reason shown in Meta Business Manager tells you which one applies.
-- **Can I appeal a rejected WhatsApp template?** Yes. Fix the issue and resubmit, or use the review request option in Meta Business Manager when you believe the rejection was wrong. Appealing without changing anything rarely works, so change the wording, sample values or category first.
-- **How long does WhatsApp template approval take?** Many templates are reviewed within minutes and most within a day, but Meta does not guarantee a time. Submit templates before a campaign or sale, never the same hour you need them.
+- **Why was my WhatsApp template rejected?** The most common causes are a category that does not match the content (promotional text in a utility template), variables that are not in order or sit at the very start or end, missing sample values, and wording that Meta’s review flags as misleading or as asking for sensitive data. Two more are on Meta’s list: a template that duplicates the body and footer of one you already have, and wording that asks for sensitive identifiers or threatens the customer. The reason is shown in Business Support Home and sent to your admins by email.
+- **Can I appeal a rejected WhatsApp template?** Yes. Open the template in WhatsApp Manager under Account tools and Message templates, edit it, add sample values with Add Sample, and submit. Meta does not accept an appeal without a sample and says it decides within 24 hours. Appealing without changing anything rarely works, so change the wording, sample values or category first.
+- **How long does WhatsApp template approval take?** Meta says an approval decision can take up to 24 hours, and an appeal is also decided within 24 hours. Submit templates at least a day before a campaign or sale, never the same hour you need them.
 - **Why did Meta change my template category to marketing?** Because the content reads as promotional: Meta can reclassify a template even if you submitted it as utility. Marketing messages are billed at a higher rate, so strip offers and calls to buy out of utility templates such as order updates.
 
 ### WhatsApp Opt-In for Shopify India: Checkout, Popups & DPDP

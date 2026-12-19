@@ -8,7 +8,7 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-03',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-18',
+  blogPosts: '2026-12-19',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-07',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -45,7 +45,7 @@ export const BLOG_DATES_BY_SLUG = {
   "aisensy-alternative-shopify-india": "2026-12-09",
   "interakt-alternative-shopify-india": "2026-12-11",
   "bitespeed-alternative-shopify-india": "2026-11-28",
-  "whatsapp-template-rejected-meta-shopify-fix": "2026-10-21",
+  "whatsapp-template-rejected-meta-shopify-fix": "2026-12-19",
   "whatsapp-opt-in-shopify-india": "2026-10-21",
   "updatrr-alternative-shopify-india": "2026-12-17",
   "cod-to-prepaid-whatsapp-shopify-india": "2026-12-04",
@@ -65,7 +65,9 @@ export const BLOG_DATES_BY_SLUG = {
   "shiprocket-engage-alternative": "2026-12-13",
   "whatsapp-business-app-vs-api-shopify": "2026-12-15",
   "best-cod-app-for-shopify-india": "2026-12-16",
+  "best-shopify-order-tracking-app": "2026-12-17",
   "how-to-increase-repeat-customers-shopify": "2026-12-18",
+  "best-shopify-marketing-apps": "2026-12-19",
   "best-shopify-upsell-apps": "2026-11-03",
   "shopify-seo-experts": "2026-11-03",
   "best-shopify-development-companies-india": "2026-11-22"

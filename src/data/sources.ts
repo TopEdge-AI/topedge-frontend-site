@@ -1702,8 +1702,17 @@ export const SOURCES = {
     label: 'Meta’s template pausing documentation',
     publisher: 'Meta',
     claim:
-      'Read 5 December 2026 (page header “Updated: Jun 17, 2026”). A template that reaches the lowest quality rating (Active - Low quality in WhatsApp Manager, quality_score RED via the API) is paused automatically: 1st instance 3 hours, 2nd instance 6 hours, 3rd instance disabled. A paused template cannot be sent; attempts are rejected by the API, are not charged, and do not count against the messaging limit. Pausing “will initially not impact the business phone number” and other high-quality templates keep sending, but “if a business consistently sends message templates that reach a Low quality status, the phone number may eventually be impacted”. A template unpauses on its own after the pause duration and its quality rating resets from the most recent feedback, except for templates paused under Template Pacing, which must be unpaused manually through the API or WhatsApp Manager.',
-    verified: '2026-12-05',
+      'Read 5 December 2026 (page header “Updated: Jun 17, 2026”). A template that reaches the lowest quality rating (Active - Low quality in WhatsApp Manager, quality_score RED via the API) is paused automatically: 1st instance 3 hours, 2nd instance 6 hours, 3rd instance disabled. A paused template cannot be sent; attempts are rejected by the API, are not charged, and do not count against the messaging limit. Pausing “will initially not impact the business phone number” and other high-quality templates keep sending, but “if a business consistently sends message templates that reach a Low quality status, the phone number may eventually be impacted”. A template unpauses on its own after the pause duration and its quality rating resets from the most recent feedback, except for templates paused under Template Pacing, which must be unpaused manually through the API or WhatsApp Manager.  Re-read 19 December 2026: unchanged (header still “Updated: Jun 17, 2026”); it adds that editing a paused template and resubmitting it sets the status to In Review, and it cannot be sent until re-approved.',
+    verified: '2026-12-19',
+  },
+  metaTemplateReview: {
+    id: 'metaTemplateReview',
+    url: 'https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-review',
+    label: 'Meta’s template review page',
+    publisher: 'Meta',
+    claim:
+      'Read 19 December 2026 (page header “Updated: Jun 17, 2026”). An approval decision “can take up to 24 hours”. Templates with variables must include sample values. Common rejection reasons: parameters missing or with mismatched braces, parameters containing special characters such as #, $ or %, parameters not sequential, too many parameters relative to message length, a template starting or ending with a parameter; content breaking the WhatsApp Commerce Policy or Business Policy (requesting full payment card, financial account or national ID numbers; partial identifiers are OK); abusive or threatening content such as threatening legal action or public shaming; character and emoji limits; a duplicate of an existing template with the same body and footer wording (not checked for AUTHENTICATION). The rejection notice with its reason appears in Business Support Home (Account Overview > View my accounts > business account > WABA > Rejected message templates) and by email; for a duplicate it names the existing template. Appeals must include a sample; in WhatsApp Manager: Account tools > Message templates, open the template, edit, Add Sample, Submit; “The appeal will be reviewed and a decision made within 24 hours.” A disabled approved template may be edited and resubmitted.',
+    verified: '2026-12-19',
   },
   metaTemplateQuality: {
     id: 'metaTemplateQuality',
@@ -1848,13 +1857,22 @@ export const SOURCES = {
       'Read 16 December 2026 in the browser: TrustScore 4.3 out of 5, “Excellent”, from 8 reviews; claimed profile since September 2026. Trustpilot notes the company has not invited reviews recently. Re-read 17 December 2026: 4.3, Excellent, 8 reviews. Re-read 18 December 2026: 4.3, 8 reviews.',
     verified: '2026-12-18',
   },
+  shopifyMarketingAppListings: {
+    id: 'shopifyMarketingAppListings',
+    url: 'https://apps.shopify.com/categories/marketing-and-conversion',
+    label: 'Shopify App Store marketing apps',
+    publisher: 'Shopify',
+    claim:
+      'Read 19 December 2026 from India, each app’s listing; rupee figures are Shopify’s estimates at 1 INR = 0.0108 USD. Klaviyo (apps.shopify.com/klaviyo-email-marketing): 4.7 from 3,531; Free up to 250 active profiles and 500 emails a month; SMS ₹1,384.59 a month for 1,250 SMS/MMS credits; Email ₹1,846.13 a month for 251 to 500 contacts; external charges may be billed separately. Omnisend (apps.shopify.com/omnisend): 4.7 from 3,270; Free 250 people, 500 emails a month; Standard ₹1,476.90 a month from 500 contacts, 6,000 emails, unlimited web push; Pro ₹5,446.07 from 2,500 contacts, unlimited emails, SMS from $0.007 a message; 30% off first 3 months. Judge.me (apps.shopify.com/judgeme): 5.0 from 51,695; Forever Free unlimited reviews, photo and video, Google rich snippets; Awesome ₹1,384.59 a month with Google Shopping and Meta sync, 15-day trial. Brevo PushOwl (apps.shopify.com/pushowl): 4.8 from 2,347; Basic free with 500 web pushes a month and Brevo email and popups; Plus ₹1,753.82 a month, 10,000 pushes; Power ₹7,292.20, 25,000 pushes. Shopify Messaging (apps.shopify.com/shopify-messaging, shopify-email redirects there): 4.8 from 5,074; first 10,000 emails a month free, then from $1 per 1,000; billed in USD; email, SMS and WhatsApp campaigns. Smile (apps.shopify.com/smile-io): 4.9 from 4,707; Free up to 200 monthly orders; Essential ₹1,384.59 up to 500; Standard ₹7,292.20 up to 1,000; Growth ₹18,368.95 for 2,500 orders; 14-day trial. TopEdge AI (apps.shopify.com/topedge-ai): Launch ₹1,753.82, Growth ₹3,599.94, Scale ₹5,999.91 a month (estimates of $19, $39, $65); 0 reviews; launched 30 September 2026.',
+    verified: '2026-12-19',
+  },
   topedgeProductHunt: {
     id: 'topedgeProductHunt',
     url: 'https://www.producthunt.com/products/topedge-ai/reviews',
     label: 'TopEdge AI reviews on Product Hunt',
     publisher: 'Product Hunt',
-    claim: 'Read 16 December 2026 in the browser: 5.0 out of 5 from 8 reviews. Re-read 17 December 2026: unchanged.',
-    verified: '2026-12-17',
+    claim: 'Read 16 December 2026 in the browser: 5.0 out of 5 from 8 reviews. Re-read 17 December 2026: unchanged. Re-read 19 December 2026: 5.0, 8 reviews.',
+    verified: '2026-12-19',
   },
   shopifyRepeatCustomersBlog: {
     id: 'shopifyRepeatCustomersBlog',

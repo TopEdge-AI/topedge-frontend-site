@@ -1,0 +1,16 @@
+# Fact-check, 2026-12-19
+
+## /blog/best-shopify-marketing-apps
+
+Numbers found: 136 traced to sources.ts, 0 to our catalog, **7 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **₹7,167**: A lean stack for a store doing 500 orders a month comes to about ₹7,167 a month, our sum from prices checked 19 December 2026..
+- **₹7,167**: A store doing 500 orders a month pays about ₹7,167 a month for that stack.
+- **₹57.50**: ₹57.50. .
+- **₹1,726.20**: ₹1,726.20. .
+- **₹7,167.29**: ₹7,167.29 . . . .
+- **₹57.50**: On 500 orders that moves ₹57.50 to ₹431.55 a month.
+- **₹431.55**: On 500 orders that moves ₹57.50 to ₹431.55 a month.
+

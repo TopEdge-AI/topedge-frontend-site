@@ -346,17 +346,17 @@ const TEMPLATE_FAQS: Faq[] = [
   {
     question: 'Why was my WhatsApp template rejected?',
     answer:
-      'The most common causes are a category that does not match the content (promotional text in a utility template), variables that are not in order or sit at the very start or end, missing sample values, and wording that Meta’s review flags as misleading or as asking for sensitive data. The rejection reason shown in Meta Business Manager tells you which one applies.',
+      'The most common causes are a category that does not match the content (promotional text in a utility template), variables that are not in order or sit at the very start or end, missing sample values, and wording that Meta’s review flags as misleading or as asking for sensitive data. Two more are on Meta’s list: a template that duplicates the body and footer of one you already have, and wording that asks for sensitive identifiers or threatens the customer. The reason is shown in Business Support Home and sent to your admins by email.',
   },
   {
     question: 'Can I appeal a rejected WhatsApp template?',
     answer:
-      'Yes. Fix the issue and resubmit, or use the review request option in Meta Business Manager when you believe the rejection was wrong. Appealing without changing anything rarely works, so change the wording, sample values or category first.',
+      'Yes. Open the template in WhatsApp Manager under Account tools and Message templates, edit it, add sample values with Add Sample, and submit. Meta does not accept an appeal without a sample and says it decides within 24 hours. Appealing without changing anything rarely works, so change the wording, sample values or category first.',
   },
   {
     question: 'How long does WhatsApp template approval take?',
     answer:
-      'Many templates are reviewed within minutes and most within a day, but Meta does not guarantee a time. Submit templates before a campaign or sale, never the same hour you need them.',
+      'Meta says an approval decision can take up to 24 hours, and an appeal is also decided within 24 hours. Submit templates at least a day before a campaign or sale, never the same hour you need them.',
   },
   {
     question: 'Why did Meta change my template category to marketing?',
@@ -814,6 +814,34 @@ const REPEAT_CUSTOMERS_FAQS: Faq[] = [
     question: 'Do I need consent to send repeat purchase messages on WhatsApp?',
     answer:
       'Yes. A reorder reminder or win-back offer is a marketing message, and WhatsApp marketing needs the customer’s recorded opt-in. Order, shipping and delivery updates are different: they go as utility templates and do not need marketing consent, as long as they carry no offer.',
+  },
+];
+
+const BEST_MARKETING_APPS_FAQS: Faq[] = [
+  {
+    question: 'What is the best marketing app for a Shopify store in India?',
+    answer:
+      'For an Indian store that takes COD orders, TopEdge AI, our own app: WhatsApp cart recovery, COD confirmation, broadcasts and email from one plan, from ₹1,999 a month including GST or $19 on the Shopify App Store, with Meta’s message rates at 0% markup. Add Judge.me for reviews. For email alone, Shopify Messaging is free for the first 10,000 emails a month.',
+  },
+  {
+    question: 'Which Shopify marketing apps are free?',
+    answer:
+      'Six of the seven apps here have a free plan, checked 19 December 2026: Shopify Messaging (first 10,000 emails a month), Klaviyo (250 active profiles, 500 emails a month), Omnisend (250 people, 500 emails a month), Judge.me (unlimited reviews), Smile (up to 200 orders a month) and Brevo PushOwl (500 web push notifications a month). TopEdge AI has a 14-day free trial with 20 orders and 200 sends.',
+  },
+  {
+    question: 'Which marketing apps should a new Shopify store install first?',
+    answer:
+      'A reviews app before you spend on traffic, then email capture and a welcome email, then WhatsApp order and cart messages once orders come in every day. COD-heavy stores should add COD confirmation from the first COD order. Leave loyalty points until you have repeat buyers to reward.',
+  },
+  {
+    question: 'What is the best email marketing app for Shopify in India?',
+    answer:
+      'Shopify Messaging if you want to start free: the first 10,000 emails a month cost nothing, then $1 per 1,000. Move to Klaviyo or Omnisend when you need deeper segments and flows; both price by contacts, so the bill grows with your list.',
+  },
+  {
+    question: 'Should an Indian Shopify store start with WhatsApp or email?',
+    answer:
+      'WhatsApp for anything about an order, email for newsletters. Order updates and COD confirmations are utility messages at ₹0.1150 each in India, and the buyer sees them on the phone they ordered from. Email costs less per send for long content and lists that have not opted in to WhatsApp.',
   },
 ];
 
@@ -1662,16 +1690,17 @@ ${faqHtml(BITESPEED_FAQS, 'Frequently asked questions about Bitespeed alternativ
     id: 31,
     title: 'WhatsApp Message Template Rejected? Fix It on Shopify',
     description:
-      'WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart and COD templates.',
+      'WhatsApp template rejected by Meta? The six common causes, where to read the reason, how to appeal, and order, cart and COD rewrites for Shopify.',
     summary: [
-      'Five things get templates rejected, and missing sample values is the most common. The copy is rarely the problem.',
+      'Six things get templates rejected: category, variable format, missing samples, too many variables, a duplicate of an existing template, and policy breaks. The copy is rarely the problem.',
+      'Meta shows the reason in Business Support Home and by email. Edit and resubmit, or appeal with a sample; Meta decides within 24 hours.',
       'Category is the expensive mistake: a template approved as marketing costs roughly seven times the same message as utility.',
       'Fix the workflow, not just the template. Submit, wait, then publish, with the journey gated on approval state.',
     ],
     slug: 'whatsapp-template-rejected-meta-shopify-fix',
     date: '2026-10-08',
-    updated: '2026-10-21',
-    readTime: '9 min',
+    updated: '2026-12-19',
+    readTime: '11 min',
     category: 'Meta & templates',
     author: 'Moksh Patel',
     image: '/blog/whatsapp-template-rejected-meta-shopify-fix.jpg',
@@ -1687,21 +1716,44 @@ ${faqHtml(BITESPEED_FAQS, 'Frequently asked questions about Bitespeed alternativ
     ],
     faqs: TEMPLATE_FAQS,
     content: `
-${verdict(`<p><strong>A WhatsApp message template rejected by Meta almost always fails on one of five fixable things:</strong> wrong category, badly placed variables, missing sample values, promotional wording in a utility template, or vague or misleading text. Fix the cause shown in Meta Business Manager, then resubmit; never resubmit unchanged. Start from our <a href="/whatsapp-templates">copyable WhatsApp order and COD templates</a>.</p>`)}
+${verdict(`<p><strong>WhatsApp template rejected by Meta? It almost always fails on one of six fixable things:</strong> the wrong category, badly formatted variables, missing sample values, too many variables for the text, a duplicate of a template you already have, or wording that breaks WhatsApp policy. Read the reason in Business Support Home, fix that one thing, then resubmit or appeal; never resubmit unchanged. Start from our <a href="/whatsapp-templates">copyable WhatsApp order and COD templates</a>.</p>`)}
 
 <p>A rejected template blocks a cart or COD journey completely, because a good platform will not send until the template is APPROVED. Knowing the common causes saves days. Always read the reason Meta shows first, and re-check Meta’s current template guidelines because rules change.</p>
 
-<h2>The five reasons templates get rejected</h2>
+<h2>Why WhatsApp templates get rejected: the six common reasons</h2>
 <table>
 <thead><tr><th>Cause</th><th>What it looks like</th><th>Fix</th></tr></thead>
 <tbody>
 <tr><td>Wrong category</td><td>An offer inside a utility order update</td><td>Move offers to a marketing template</td></tr>
-<tr><td>Variable placement</td><td>Text starts or ends with {{1}}, or numbers skip</td><td>Add fixed words around variables and keep them in order</td></tr>
+<tr><td>Variable format</td><td>Text starts or ends with {{1}}, numbers skip ({{1}}, {{2}}, {{5}}), braces do not match, or a variable holds a #, $ or %</td><td>Add fixed words around variables, number them in order and use only the {{1}} format</td></tr>
 <tr><td>Missing samples</td><td>No example value for each variable</td><td>Add a realistic sample such as an order number</td></tr>
 <tr><td>Too many variables</td><td>Long text built from placeholders</td><td>Write more fixed copy, fewer variables</td></tr>
-<tr><td>Misleading or sensitive</td><td>Asks for card or OTP details in the body</td><td>Link to a secure page instead</td></tr>
+<tr><td>Duplicate</td><td>Same body and footer as a template you already have</td><td>Edit the existing template instead of cloning it</td></tr>
+<tr><td>Policy break</td><td>Asks for full card, bank or ID numbers, or threatens the customer (for example legal action over a refused COD parcel)</td><td>Ask only for partial identifiers, link to a secure page, and keep a polite tone</td></tr>
 </tbody>
 </table>
+
+<p>Five of these six are on <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-review" target="_blank" rel="noopener noreferrer">Meta’s template review page</a> (checked 19 December 2026). The sixth, the wrong category, is the one that costs money, so it has its own section below.</p>
+<p><strong>A Shopify trap with the policy row:</strong> a COD follow-up that warns a customer they will be blocked or taken to court for refusing a parcel reads as a threat to a reviewer. State the order and the choice. Leave out the consequence.</p>
+
+<h2>Where to see why your template was rejected</h2>
+<p>Meta tells you the reason in three places. The rejection notice sits in Business Support Home under Account Overview, then View my accounts, your business account, your WhatsApp account and Rejected message templates. Meta also emails your Business Suite admins and sends a status webhook to your platform.</p>
+<p>For a duplicate, the notice names the existing template with the same wording, so you know which one to edit.</p>
+<figure class="mkt-blog-figure">
+<img src="/docs/img/meta-template-library.webp" alt="TopEdge AI WhatsApp templates screen listing five templates with their category and status: four approved or in review and a Shipping Update utility template marked Rejected" width="1596" height="639" loading="lazy" decoding="async" />
+<figcaption>The templates screen in TopEdge AI, with sample store data. Each template shows its Meta category and status, so you can spot a rejected one next to the journeys that use it.</figcaption>
+</figure>
+
+<h2>How to appeal or resubmit a rejected WhatsApp template</h2>
+<p>You have two choices: edit the template and resubmit it, or appeal if you think Meta got it wrong. Both run through the same screen.</p>
+<ol>
+<li>In WhatsApp Manager, open Account tools (the suitcase icon) and click Message templates.</li>
+<li>Pick the right WhatsApp account from the menu at the top right if you have more than one.</li>
+<li>Open the rejected template and change what the reason names.</li>
+<li>Click Add Sample and fill a realistic value for every variable. Meta does not accept an appeal without a sample.</li>
+<li>Click Submit. Meta says it decides within 24 hours, the same window as a first review.</li>
+</ol>
+<p>Edit the rejected template rather than creating a copy with the same text. A new template whose body and footer match one you already have is rejected as a duplicate.</p>
 
 <h2>Utility or marketing: the category that costs money</h2>
 <p>Meta bills marketing templates at a higher rate than utility ones, and can reclassify a utility template that reads as promotional. An order confirmed message should state the order, items and delivery date. Add a discount code and it can flip to marketing.</p>
@@ -1722,6 +1774,10 @@ ${verdict(`<p><strong>A WhatsApp message template rejected by Meta almost always
 <p><strong>Why this clears review as marketing:</strong> it is honest about what it is. No order exists, so it is submitted as marketing and priced at ₹0.8631, and because the category is correct there is nothing for Meta to reclassify later.</p>
 <p><strong>What gets this one rejected</strong> is almost always urgency theatre: “last chance”, “only 2 left” or stacked exclamation marks when the claim is not true. Meta reads deceptive urgency as a policy problem rather than a style one, and the rejection reason you receive will be vague.</p>
 <p>Tradeoff: a plain template converts less than a persuasive one, but a rejected template converts nothing. Start plain, get approved, then test one change at a time and resubmit as a new variant rather than editing the one carrying your live traffic.</p>
+
+<h2>After approval: paused or disabled is not rejected</h2>
+<p>An approved template can still stop sending. If customers block or report it and its quality rating drops to the lowest level, Meta pauses it: 3 hours the first time, 6 hours the second, and the third time it is disabled. Sends to a paused template fail but are not charged.</p>
+<p>A disabled template can be edited and resubmitted, just like a rejected one. Editing puts it back In Review, so it cannot send until Meta approves it again. Read <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-pausing" target="_blank" rel="noopener noreferrer">Meta’s template pausing rules</a> (checked 19 December 2026) before you change a template that carries live cart or COD traffic.</p>
 
 <h2>Workflow that avoids rejections</h2>
 <ol>
@@ -5396,6 +5452,7 @@ ${faqHtml(APP_VS_API_FAQS, 'Frequently asked questions about the WhatsApp Busine
 <li><strong>A COD form or OTP at checkout:</strong> Releasit, COD King or CODFIRM.</li>
 <li><strong>Partial COD:</strong> COD King or Kwik COD & Checkout.</li>
 <li><strong>A full checkout with RTO scoring:</strong> Kwik COD & Checkout.</li>
+<li><strong>Reviews, loyalty and email:</strong> our list of the <a href="/blog/best-shopify-marketing-apps">best Shopify marketing apps</a> prices each in rupees.</li>
 </ul>
 <p>Make sure only one app messages the buyer after the order. <a href="https://dash.topedgeai.com/signup">Start a TopEdge AI trial</a>: 14 days, 20 orders and 200 sends.</p>
 
@@ -5405,7 +5462,8 @@ ${faqHtml(BEST_COD_APP_FAQS, 'Frequently asked questions about COD apps for Shop
 
 <p>Related: <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a>, <a href="/blog/how-to-stop-fake-cod-orders-shopify">how to stop fake COD orders on Shopify</a>, <a href="/blog/best-shopify-order-tracking-app">the best Shopify order tracking app</a> for the updates after dispatch and <a href="/blog/gokwik-pricing-india">GoKwik pricing in India</a>.</p>
 `,
-  },  {
+  },
+  {
     id: 77,
     title: 'Best Shopify Order Tracking App (2027): 7 Picks',
     description:
@@ -5631,7 +5689,7 @@ ${faqHtml(BEST_ORDER_TRACKING_APP_FAQS, 'Frequently asked questions about Shopif
 
 <p class="mkt-blog-footnote">Sources: each app’s Shopify App Store listing, checked 17 December 2026 from India; <a href="https://www.cwill.com/carriers/" target="_blank" rel="noopener noreferrer">CWILL carriers</a>; <a href="https://www.track123.com/carriers/delhivery" target="_blank" rel="noopener noreferrer">Track123 Delhivery tracking</a>; <a href="https://www.clickpost.ai/" target="_blank" rel="noopener noreferrer">ClickPost</a> and <a href="https://www.clickpost.ai/pricing" target="_blank" rel="noopener noreferrer">its pricing page</a>; <a href="https://play.google.com/store/apps/details?id=com.shopify.arrive" target="_blank" rel="noopener noreferrer">Shop on Google Play</a>; <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing</a>.</p>
 
-<p>Related: <a href="/blog/best-cod-app-for-shopify-india">the best COD app for Shopify India</a>, <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a> and <a href="/shopify-whatsapp-order-notifications">Shopify WhatsApp order notifications</a>.</p>
+<p>Related: <a href="/blog/best-cod-app-for-shopify-india">the best COD app for Shopify India</a>, <a href="/blog/best-shopify-marketing-apps">the best Shopify marketing apps</a>, <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a> and <a href="/shopify-whatsapp-order-notifications">Shopify WhatsApp order notifications</a>.</p>
 `,
   },
   {
@@ -5799,7 +5857,206 @@ ${faqHtml(BEST_ORDER_TRACKING_APP_FAQS, 'Frequently asked questions about Shopif
 
 ${faqHtml(REPEAT_CUSTOMERS_FAQS, 'Frequently asked questions about increasing repeat customers on Shopify')}
 
-<p>Related: <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>, <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">WhatsApp abandoned cart recovery</a> and <a href="/blog/whatsapp-opt-in-shopify-india">WhatsApp opt-in on Shopify</a>.</p>
+<p>Related: <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>, <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">WhatsApp abandoned cart recovery</a>, <a href="/blog/whatsapp-opt-in-shopify-india">WhatsApp opt-in on Shopify</a> and the <a href="/blog/best-shopify-marketing-apps">best Shopify marketing apps</a>, including loyalty apps.</p>
+`,
+  },
+  {
+    id: 79,
+    title: 'Best Shopify Marketing Apps for India (2027): 7 Picks',
+    description:
+      'Best Shopify marketing apps for Indian stores: TopEdge AI, Shopify Messaging, Klaviyo, Omnisend, Judge.me, Smile and PushOwl, priced in rupees.',
+    summary: [
+      'Best overall for Indian COD-heavy stores: TopEdge AI, our own app. WhatsApp cart recovery, COD confirmation, broadcasts and email on one plan from ₹1,999 a month including GST, or $19 on the Shopify App Store.',
+      'Best free email: Shopify Messaging, free for the first 10,000 emails a month. Best for reviews: Judge.me, free with unlimited reviews and rated 5.0 from 51,695.',
+      'A lean stack for a store doing 500 orders a month comes to about ₹7,167 a month, our sum from prices checked 19 December 2026.',
+    ],
+    slug: 'best-shopify-marketing-apps',
+    date: '2026-12-19',
+    readTime: '11 min',
+    category: 'Comparisons',
+    author: 'Moksh Patel',
+    image: '/blog/best-shopify-marketing-apps.jpg',
+    imageWebp: '/blog/best-shopify-marketing-apps.webp',
+    imageAlt:
+      'Best Shopify marketing apps for India cover by TopEdge AI, showing the real campaign review screen with the audience, send time and Meta cost before sending',
+    keywords: [
+      'best shopify marketing apps',
+      'best shopify marketing apps india',
+      'best shopify marketing apps free',
+      'best email marketing app for shopify india',
+      'shopify whatsapp marketing app',
+      'best marketing app in india for shopify',
+    ],
+    itemList: [
+      {
+        name: 'TopEdge AI',
+        url: 'https://apps.shopify.com/topedge-ai',
+        description: 'Our own app, and the best marketing app overall for Indian COD-heavy Shopify stores: WhatsApp cart recovery, COD confirmation, broadcasts and email on one plan from ₹1,999 a month. Rated 4.3 on Trustpilot and 5.0 on Product Hunt.',
+      },
+      {
+        name: 'Shopify Messaging',
+        url: 'https://apps.shopify.com/shopify-messaging',
+        description: 'Best free email app: the first 10,000 emails a month are free, then $1 per 1,000. Rated 4.8 from 5,074 reviews.',
+      },
+      {
+        name: 'Klaviyo: Email Marketing & SMS',
+        url: 'https://apps.shopify.com/klaviyo-email-marketing',
+        description: 'Best for deep email segments and flows: free to 250 active profiles, Email plan from ₹1,846.13 a month. Rated 4.7 from 3,531 reviews.',
+      },
+      {
+        name: 'Omnisend Email Marketing & SMS',
+        url: 'https://apps.shopify.com/omnisend',
+        description: 'Best email app with web push included: Standard from ₹1,476.90 a month with unlimited web push. Rated 4.7 from 3,270 reviews.',
+      },
+      {
+        name: 'Judge.me Product Reviews',
+        url: 'https://apps.shopify.com/judgeme',
+        description: 'Best for reviews: unlimited product reviews with photos and Google rich snippets on the free plan. Rated 5.0 from 51,695 reviews.',
+      },
+      {
+        name: 'Smile: Loyalty Program Rewards',
+        url: 'https://apps.shopify.com/smile-io',
+        description: 'Best for loyalty points and referrals: free up to 200 orders a month, Essential ₹1,384.59 a month up to 500. Rated 4.9 from 4,707 reviews.',
+      },
+      {
+        name: 'Brevo PushOwl',
+        url: 'https://apps.shopify.com/pushowl',
+        description: 'Best for web push notifications: 500 a month free, Plus ₹1,753.82 a month for 10,000. Rated 4.8 from 2,347 reviews.',
+      },
+    ],
+    faqHeading: 'Frequently asked questions about Shopify marketing apps',
+    faqs: BEST_MARKETING_APPS_FAQS,
+    content: `
+<details class="mkt-blog-verdict" open>
+<summary>Direct answer</summary>
+<p>The best Shopify marketing apps for an Indian store are <strong>TopEdge AI</strong> for WhatsApp cart recovery, COD confirmation and broadcasts (from <strong>₹1,999 a month</strong>), <strong>Shopify Messaging</strong> for email (free for the first 10,000 a month) and <strong>Judge.me</strong> for reviews (free). Add <strong>Smile</strong> for loyalty once buyers come back. A store doing 500 orders a month pays about <strong>₹7,167 a month</strong> for that stack. Prices checked on <strong>19 December 2026</strong>.</p>
+</details>
+
+<p>TopEdge AI is our own app, and it is first on this list for Indian stores that take cash on delivery. The other six do jobs it does not, and we say which to pair with it. For WhatsApp tools only, see our list of the <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>.</p>
+
+<h2>Best Shopify marketing apps for India at a glance</h2>
+<p>Marketing apps on Shopify do five jobs: messages (WhatsApp, email, SMS), reviews, loyalty, push notifications and popups. No single app does all five well. Of the lists that rank for this search, we read three in full on 19 December 2026 (ecommerce-gold, CommerceGurus, TCF Ecommerce): none gives a rupee price or mentions cash on delivery, so this table adds both.</p>
+
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>#</th><th>App</th><th>Job</th><th>Best for</th><th>Entry price</th><th>Rating</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><strong>TopEdge AI</strong> (ours)</td><td>WhatsApp and email: carts, COD, broadcasts</td><td>Best overall for Indian COD-heavy stores</td><td>₹1,999 a month incl. GST, or $19 on the App Store</td><td>4.3 Trustpilot (8), 5.0 Product Hunt (8)</td></tr>
+<tr><td>2</td><td><strong>Shopify Messaging</strong></td><td>Email, SMS and WhatsApp campaigns</td><td>Free email to start</td><td>Free to 10,000 emails a month</td><td>4.8 (5,074)</td></tr>
+<tr><td>3</td><td><strong>Klaviyo</strong></td><td>Email and SMS</td><td>Deep segments and flows</td><td>Free to 250 profiles; Email ₹1,846.13 a month</td><td>4.7 (3,531)</td></tr>
+<tr><td>4</td><td><strong>Omnisend</strong></td><td>Email, SMS, web push</td><td>Email with push included</td><td>Free to 250 people; Standard ₹1,476.90 a month</td><td>4.7 (3,270)</td></tr>
+<tr><td>5</td><td><strong>Judge.me</strong></td><td>Product reviews</td><td>Reviews and star ratings</td><td>Free; Awesome ₹1,384.59 a month</td><td>5.0 (51,695)</td></tr>
+<tr><td>6</td><td><strong>Smile</strong></td><td>Loyalty points and referrals</td><td>Rewarding repeat buyers</td><td>Free to 200 orders; Essential ₹1,384.59 a month</td><td>4.9 (4,707)</td></tr>
+<tr><td>7</td><td><strong>Brevo PushOwl</strong></td><td>Web push and email</td><td>Back-in-stock and price-drop alerts</td><td>Free to 500 pushes; Plus ₹1,753.82 a month</td><td>4.8 (2,347)</td></tr>
+</tbody>
+</table>
+</div>
+<p class="mkt-blog-footnote">Plans, ratings and review counts from each app’s Shopify App Store listing, checked 19 December 2026 from India. Rupee figures are Shopify’s estimates at 1 INR = 0.0108 USD; these apps bill in US dollars. TopEdge AI joined the App Store on 30 September 2026 and has no App Store reviews yet, so its row shows <a href="https://www.trustpilot.com/review/topedgeai.com" target="_blank" rel="noopener noreferrer">Trustpilot</a> (checked 18 December 2026) and <a href="https://www.producthunt.com/products/topedge-ai/reviews" target="_blank" rel="noopener noreferrer">Product Hunt</a> (checked 19 December 2026).</p>
+
+<h2>1. TopEdge AI: Best overall for COD-heavy Indian stores</h2>
+<p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. For marketing, that means WhatsApp cart recovery, broadcast <a href="/features/campaigns">campaigns</a> to opted-in buyers, opt-in popups, and email journeys, on the same customer record as COD confirmation and order updates.</p>
+<p><strong>Best for:</strong> Indian brands doing about 100 to 1,500 orders a month with a large share of COD, who sell to buyers on WhatsApp.</p>
+<p><strong>Pair it with:</strong> Judge.me for reviews and Smile for loyalty points. TopEdge AI has no SMS or web push, and its plans stop at 1,500 orders a month.</p>
+<p><strong>Pricing:</strong> on topedgeai.com, Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including 18% GST, for 100, 800 and 1,500 orders. On the Shopify App Store, $19, $39 and $65 a month, billed by Shopify in US dollars. COD to prepaid starts on Growth. Meta bills WhatsApp messages to your own account at 0% markup. See <a href="/pricing">TopEdge AI pricing</a>.</p>
+<p><strong>Rating:</strong> 4.3 out of 5 on Trustpilot from 8 reviews (checked 18 December 2026) and 5.0 out of 5 on Product Hunt from 8 reviews (checked 19 December 2026). No App Store reviews yet.</p>
+<p><strong>Verdict:</strong> The best first marketing app for an Indian COD store, because the same WhatsApp number that confirms the order also brings the buyer back.</p>
+<p class="mkt-blog-pick-cta"><a href="https://dash.topedgeai.com/signup" class="mkt-btn-primary">Start a 14-day trial</a><a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>2. Shopify Messaging: Best free email app</h2>
+<p><a href="https://apps.shopify.com/shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Messaging</a> is Shopify’s own app, the one many stores still call Shopify Email. It sends email, SMS and WhatsApp campaigns from inside Shopify, with welcome and abandoned cart automations.</p>
+<p><strong>Best for:</strong> New stores that want welcome, abandoned cart and newsletter emails without another bill.</p>
+<p><strong>Skip if:</strong> You want every charge in rupees. Its charges are billed in US dollars.</p>
+<p><strong>Pricing:</strong> Free to install. The first 10,000 emails a month are free, then from $1 per 1,000 emails.</p>
+<p><strong>Rating:</strong> 4.8 out of 5 from 5,074 reviews.</p>
+<p><strong>Verdict:</strong> Start your email here; most Indian stores will not pass 10,000 emails a month for a while.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/shopify-messaging" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>3. Klaviyo: Best for deep email segments and flows</h2>
+<p><a href="https://apps.shopify.com/klaviyo-email-marketing" target="_blank" rel="noopener noreferrer">Klaviyo</a> builds email, SMS and WhatsApp campaigns with segments and automated flows, and unifies data from 350+ integrations. Its free plan now sets up inside Shopify Admin.</p>
+<p><strong>Best for:</strong> Brands with a large email list and a person who owns email full time.</p>
+<p><strong>Skip if:</strong> Your list is growing fast and your budget is fixed. The Email plan is priced by contacts and rises as the list grows.</p>
+<p><strong>Pricing:</strong> Free up to 250 active profiles and 500 emails a month. Email from ₹1,846.13 a month for 251 to 500 contacts. SMS from ₹1,384.59 a month for 1,250 SMS or MMS credits. Klaviyo may bill some charges outside your Shopify invoice.</p>
+<p><strong>Rating:</strong> 4.7 out of 5 from 3,531 reviews.</p>
+<p><strong>Verdict:</strong> The pick when email is your main channel and your list is large.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/klaviyo-email-marketing" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>4. Omnisend: Best email app with web push included</h2>
+<p><a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer">Omnisend</a> covers email, SMS, popups and web push. Paid plans add unlimited web push notifications, so you may not need a separate push app.</p>
+<p><strong>Best for:</strong> Stores that want email and push from one bill.</p>
+<p><strong>Skip if:</strong> SMS is your main channel. On Pro, SMS is billed per message on top of the plan.</p>
+<p><strong>Pricing:</strong> Free for 250 people and 500 emails a month. Standard from ₹1,476.90 a month for up to 500 contacts and 6,000 emails. Pro from ₹5,446.07 a month for up to 2,500 contacts and unlimited emails, with SMS from $0.007 a message. Both paid plans showed 30% off the first 3 months.</p>
+<p><strong>Rating:</strong> 4.7 out of 5 from 3,270 reviews.</p>
+<p><strong>Verdict:</strong> Good value when you want email and push without two apps.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/omnisend" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>5. Judge.me: Best for product reviews</h2>
+<p><a href="https://apps.shopify.com/judgeme" target="_blank" rel="noopener noreferrer">Judge.me</a> collects product and store reviews, with photo and video reviews, star badges and Google review snippets. It has more App Store reviews than any other app on this list.</p>
+<p><strong>Best for:</strong> Every store, before spending on ads or campaigns. Reviews make every other message more convincing.</p>
+<p><strong>Skip if:</strong> You need reviews pushed into Meta or Google Shopping on the free plan. Those sit on Awesome.</p>
+<p><strong>Pricing:</strong> Forever Free with unlimited reviews. Awesome ₹1,384.59 a month, with a 15-day free trial.</p>
+<p><strong>Rating:</strong> 5.0 out of 5 from 51,695 reviews.</p>
+<p><strong>Verdict:</strong> Install it on day one. The free plan is enough for most Indian D2C brands.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/judgeme" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>6. Smile: Best for loyalty points and referrals</h2>
+<p><a href="https://apps.shopify.com/smile-io" target="_blank" rel="noopener noreferrer">Smile</a> runs points, rewards and referral programs, with VIP tiers on higher plans. Its plans are set by monthly orders, which makes the bill easy to predict.</p>
+<p><strong>Best for:</strong> Stores with buyers who reorder, such as beauty, food and personal care.</p>
+<p><strong>Skip if:</strong> You sell one-time products. Points need a second order to mean anything.</p>
+<p><strong>Pricing:</strong> Free up to 200 orders a month. Essential ₹1,384.59 a month up to 500 orders, Standard ₹7,292.20 up to 1,000, Growth ₹18,368.95 for 2,500 orders. Paid plans have a 14-day free trial.</p>
+<p><strong>Rating:</strong> 4.9 out of 5 from 4,707 reviews.</p>
+<p><strong>Verdict:</strong> The loyalty app to add once you have repeat buyers to reward.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/smile-io" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>7. Brevo PushOwl: Best for web push notifications</h2>
+<p><a href="https://apps.shopify.com/pushowl" target="_blank" rel="noopener noreferrer">Brevo PushOwl</a> sends browser push notifications, with back-in-stock and price-drop alerts, and now bundles Brevo’s email and popups.</p>
+<p><strong>Best for:</strong> Stores with many visitors who browse but do not leave a phone number or email.</p>
+<p><strong>Skip if:</strong> Your shoppers rarely allow browser notifications. Web push only reaches people who clicked Allow.</p>
+<p><strong>Pricing:</strong> Basic free with 500 web pushes a month. Plus ₹1,753.82 a month for 10,000 pushes. Power ₹7,292.20 a month for 25,000.</p>
+<p><strong>Rating:</strong> 4.8 out of 5 from 2,347 reviews.</p>
+<p><strong>Verdict:</strong> A cheap extra channel for shoppers who never gave you a number.</p>
+<p class="mkt-blog-pick-cta"><a href="https://apps.shopify.com/pushowl" target="_blank" rel="noopener noreferrer">See on App Store</a></p>
+
+<h2>What a marketing stack costs at 500 orders a month</h2>
+<p>Here is the monthly bill for a lean stack at 500 orders, using the prices above. The store sends an order update on every order and two WhatsApp broadcasts a month to 1,000 opted-in buyers.</p>
+<div class="mkt-blog-table-wrap">
+<table>
+<thead><tr><th>Line</th><th>Plan</th><th>Monthly cost</th></tr></thead>
+<tbody>
+<tr><td>TopEdge AI</td><td>Growth (Launch caps at 100 orders)</td><td>₹3,999</td></tr>
+<tr><td>Meta, order updates</td><td>500 utility messages x ₹0.1150</td><td>₹57.50</td></tr>
+<tr><td>Meta, broadcasts</td><td>2,000 marketing messages x ₹0.8631</td><td>₹1,726.20</td></tr>
+<tr><td>Shopify Messaging</td><td>Under 10,000 emails</td><td>₹0</td></tr>
+<tr><td>Judge.me</td><td>Forever Free</td><td>₹0</td></tr>
+<tr><td>Smile</td><td>Essential (free stops at 200 orders)</td><td>₹1,384.59</td></tr>
+<tr><td>Brevo PushOwl</td><td>Basic</td><td>₹0</td></tr>
+<tr><td><strong>Total</strong></td><td></td><td><strong>₹7,167.29</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p>The two broadcasts cost less than half of the TopEdge AI plan, and they are the line you control: halve the audience and that row halves. Meta’s India rates are on our <a href="/pricing/meta-rates">Meta WhatsApp rate card</a>. Growth includes 15,000 campaign and email sends a month, so the 2,000 broadcast messages fit inside it.</p>
+<div class="mkt-blog-callout">
+<p><strong>TopEdge AI insight:</strong> a dispatch update that adds a discount line can be billed as marketing instead of utility. On 500 orders that moves ₹57.50 to ₹431.55 a month. Keep offers in their own broadcast. Our guide to <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">rejected WhatsApp templates</a> shows how the category is decided.</p>
+</div>
+
+<h2>Which marketing apps should a new Shopify store install first?</h2>
+<p>Install by stage, not by list. Every app adds a setting to watch, and two apps sending the same buyer a message is worse than one.</p>
+<ol>
+<li><strong>Before your first ads:</strong> Judge.me, so the product page has proof when traffic arrives.</li>
+<li><strong>From your first COD order:</strong> TopEdge AI, to confirm COD orders on WhatsApp and send order updates. A parcel that comes back costs more than a month of messages.</li>
+<li><strong>Once you have 100 or more email subscribers:</strong> a welcome email in Shopify Messaging.</li>
+<li><strong>Once orders come in daily:</strong> WhatsApp cart recovery and one broadcast a month to opted-in buyers. Our <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">WhatsApp abandoned cart recovery guide</a> has the message order.</li>
+<li><strong>Once buyers reorder:</strong> Smile for points, and reorder reminders, as in <a href="/blog/how-to-increase-repeat-customers-shopify">how to increase repeat customers on Shopify</a>.</li>
+</ol>
+
+<h2>When Klaviyo or Shopify Messaging is the better pick</h2>
+<p>If you sell mostly prepaid, mostly outside India, or mostly by email newsletter, start with Klaviyo or Shopify Messaging instead. WhatsApp order messages matter most where buyers pay on delivery and expect updates on WhatsApp. A store whose buyers read email every day gets less from a WhatsApp-first stack.</p>
+<p>Above 1,500 orders a month, TopEdge AI plans stop. At that size, look at our <a href="/blog/best-whatsapp-automation-tools-shopify-india">WhatsApp automation tools for Shopify in India</a> list for vendors that quote custom plans.</p>
+
+${faqHtml(BEST_MARKETING_APPS_FAQS, 'Frequently asked questions about Shopify marketing apps')}
+
+<p class="mkt-blog-footnote">Sources: each app’s Shopify App Store listing, checked 19 December 2026 from India; <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp pricing</a> for the India rates; <a href="https://www.trustpilot.com/review/topedgeai.com" target="_blank" rel="noopener noreferrer">Trustpilot</a> and <a href="https://www.producthunt.com/products/topedge-ai/reviews" target="_blank" rel="noopener noreferrer">Product Hunt</a> for TopEdge AI’s ratings.</p>
+
+<p>Related: <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/best-cod-app-for-shopify-india">best COD app for Shopify India</a>, <a href="/blog/best-shopify-upsell-apps">best Shopify upsell apps</a> and <a href="/blog/best-shopify-order-tracking-app">the best Shopify order tracking app</a>.</p>
 `,
   },
 ];

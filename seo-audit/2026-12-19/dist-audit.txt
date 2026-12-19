@@ -1,0 +1,25 @@
+== best-shopify-marketing-apps
+ title(53): Best Shopify Marketing Apps for India (2027): 7 Picks
+ desc(143) h1=1 canonical=['https://topedgeai.com/blog/best-shopify-marketing-apps'] types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting', 'ItemList'] dateModified=['2026-12-19T12:00:00.000Z']
+ imgs=15 noalt=0 emdash=0 product=False bare=['TopEdge  AI      Produ', 'TopEdge  AI           ']
+ visible: ['datetime="2026-12-19"']
+== whatsapp-template-rejected-meta-shopify-fix
+ title(53): WhatsApp Message Template Rejected? Fix It on Shopify
+ desc(145) h1=1 canonical=['https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix'] types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting'] dateModified=['2026-12-19T12:00:00.000Z']
+ imgs=16 noalt=0 emdash=0 product=False bare=['TopEdge  AI      Produ', 'TopEdge  AI           ']
+ visible: ['datetime="2026-10-08"', 'Updated ', 'datetime="2026-12-19"']
+== best-cod-app-for-shopify-india
+ title(59): Best COD App for Shopify India (2027): 7 Picks | TopEdge AI
+ desc(142) h1=1 canonical=['https://topedgeai.com/blog/best-cod-app-for-shopify-india'] types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting', 'ItemList'] dateModified=['2026-12-16T12:00:00.000Z']
+ imgs=15 noalt=0 emdash=0 product=False bare=['TopEdge  AI      Produ', 'TopEdge  AI           ']
+ visible: ['datetime="2026-12-16"']
+== best-shopify-order-tracking-app
+ title(60): Best Shopify Order Tracking App (2027): 7 Picks | TopEdge AI
+ desc(147) h1=1 canonical=['https://topedgeai.com/blog/best-shopify-order-tracking-app'] types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting', 'ItemList'] dateModified=['2026-12-17T12:00:00.000Z']
+ imgs=16 noalt=0 emdash=0 product=False bare=['TopEdge  AI      Produ', 'TopEdge  AI           ']
+ visible: ['datetime="2026-12-17"']
+== how-to-increase-repeat-customers-shopify
+ title(50): How to Increase Repeat Customers on Shopify (2027)
+ desc(160) h1=1 canonical=['https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify'] types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting'] dateModified=['2026-12-18T12:00:00.000Z']
+ imgs=16 noalt=0 emdash=0 product=False bare=['TopEdge  AI      Produ', 'TopEdge  AI           ']
+ visible: ['datetime="2026-12-18"']

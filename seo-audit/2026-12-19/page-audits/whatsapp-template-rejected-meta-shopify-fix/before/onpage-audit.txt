@@ -1,0 +1,970 @@
+On-page audit: https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix?v=2026-12-19
+Keyword: whatsapp template rejected
+Competitors: https://www.brixus365.com/blog/whatsapp-template-rejected, https://usetenashi.com/blog/whatsapp-template-rejected, https://www.spurnow.com/en/blogs/why-are-my-whatsapp-templates-getting-rejected
+Run: 2026-12-19T05:39:05.914Z
+
+
+===== Overview =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+On-page score
+
+Weighted share of checks passed. Warnings count half, info items do not count. It measures on-page setup, not backlinks or authority.
+
+87
+YOU
+topedgeai.com
+49 pass · 8 warn · 1 fail
+96
+COMP 1
+brixus365.com
+44 pass · 4 warn · 0 fail
+95
+COMP 2
+usetenashi.com
+39 pass · 5 warn · 0 fail
+88
+COMP 3
+spurnow.com
+38 pass · 11 warn · 1 fail
+Page at a glance
+1,233
+Content words
+2
+Exact keyword uses
+70
+Internal pages linked
+15
+Images
+0
+Broken links
+676 ms
+HTML download time
+148 KB
+HTML size
+17
+Schema types
+Fix these first
+
+Your biggest issues, ordered by the weight each check carries in this audit.
+
+Keyword in H1: Not found
+Put the keyword, or a close variant, in the H1.
+High impact
+Keyword in title: All words present, not as a phrase
+Use the exact keyword phrase in the title.
+High impact
+Meta description: "WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples)...
+Too wide. Google will cut it on desktop.
+Medium impact
+Keyword in meta description: Not found
+Google bolds matching words in the snippet. Use the keyword once.
+Medium impact
+Keyword in first 100 words: Not found
+Say what the page is about early.
+Medium impact
+Page in XML sitemap: Not listed in 1 sitemap file(s), 184 URLs
+Important pages belong in the sitemap you submit to Search Console.
+Medium impact
+Canonical tag: https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+Medium impact
+Keyword in an H2: None
+Use the keyword or a variant in at least one H2.
+Low impact
+Your Google result
+
+An estimate of how your title and description may look. Widths are measured in Arial on your device; Google’s real cut-off varies by device and query.
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-template-rejected-meta-shopify-fix
+WhatsApp Message Template Rejected? Fix It on Shopify
+WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart ...
+Title: 510 px of about 600 px
+Description: 1018 px of about 920 px (cut off)
+
+Google may rewrite titles and descriptions. A clear, matching title and H1 lowers that chance.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Keyword =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Keyword placement map
+
+Exact matches of “whatsapp template rejected” in every spot Google reads. Red cells are spots where the keyword is missing.
+
+PAGE	TITLE	META DESC	URL	H1	H2-H6	FIRST 100 WORDS	BODY	IMAGE ALT	LINK ANCHORS
+You: topedgeai.com	0	0	yes	0	1	0	2	1	0
+Comp 1: brixus365.com	1	0	yes	1	0	1	2	0	0
+Comp 2: usetenashi.com	1	0	yes	1	1	1	2	0	0
+Comp 3: spurnow.com	1	0	no	1	0	0	0	1	0
+missing
+low
+medium
+highest
+Keyword numbers
+Exact
+2 uses in 1,233 words (0.49%)
+Word
+“whatsapp” appears 12 times
+Word
+“template” appears 22 times
+Word
+“rejected” appears 9 times
+Anchors
+0 links use the keyword
+What your page talks about
+
+Most used phrases and words. If your topic is not near the top, Google may see the page as being about something else.
+
+sample values
+3×
+utility template
+3×
+meta business
+3×
+business manager
+3×
+clears review
+3×
+cloud api
+3×
+whatsapp template
+3×
+cart recovery
+3×
+template rejected
+2×
+almost always
+2×
+wrong category
+2×
+missing sample
+2×
+template
+21×
+meta
+20×
+order
+19×
+utility
+13×
+templates
+12×
+marketing
+12×
+whatsapp
+11×
+category
+10×
+rejected
+8×
+cart
+8×
+change
+7×
+review
+7×
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Competitors =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+You vs competitors
+
+Your real numbers against the average of the competitor pages that loaded.
+
+Content depth
+You have 1,233 words. Competitors average 2,226.
+Sections
+You use 8 H2 sections. Competitors average 16.
+Internal linking
+You link to 70 internal pages. Competitors average 47.
+Schema types
+Competitors use SpeakableSpecification, Article. You do not.
+Keyword placement
+Competitors place the keyword in: Title, H1, First 100 words. You do not.
+Question headings
+You have 4. Competitors average 6.
+METRIC	YOU
+topedgeai.com	COMP 1
+brixus365.com	COMP 2
+usetenashi.com	COMP 3
+spurnow.com
+On-page score	87	96	95	88
+Content words	1,233	1,722	1,850	3,106
+Exact keyword uses	2	2	2	0
+Keyword density %	0.49	0.35	0.32	0
+Title width px	510	557	549	581
+Keyword in title	✕ no	✓ yes	✓ yes	✓ yes
+Meta description chars	159	151	154	150
+Keyword in meta	✕ no	✕ no	✕ no	✕ no
+Keyword in URL	✓ yes	✓ yes	✓ yes	✕ no
+H1 count	1	1	1	1
+Keyword in H1	✕ no	✓ yes	✓ yes	✓ yes
+H2 sections	8	14	16	19
+H3 sections	7	3	5	68
+Question headings	4	3	8	7
+Images	15	4	0	21
+Images missing alt	0	0	0	0
+Videos	0	0	0	0
+Unique internal links	70	42	29	71
+Unique external links	20	8	2	31
+Lists / tables	18 / 1	18 / 2	3 / 2	53 / 0
+Schema types	FAQPage, Question, Answer, BreadcrumbList, ListItem	Organization, ImageObject, PostalAddress, ContactPoint, BlogPosting	Organization, ContactPoint, WebSite, Article, ImageObject	Organization, ImageObject, ContactPoint, WebSite, Blog
+Readability (Flesch)	56	54	58	43
+HTML size KB	148	86	75	495
+HTML download ms	676	237	196	336
+Last updated	2026-10-21	2026-11-22	2026-10-29	2026-09-18
+Tech	n/a	Google Analytics, Meta Pixel, Cloudflare	Google Analytics	n/a
+Sections competitors have, you do not
+
+Competitor H2 and H3 headings whose main words barely appear on your page. Each one is a sub-topic to consider adding.
+
+Comp 1 · H2
+Table of contents
+Comp 1 · H2
+What you'll learn
+Comp 1 · H2
+Format problems Meta rejects
+Comp 1 · H2
+Template limits at a glance
+Comp 1 · H2
+After approval: quality and pausing
+Comp 1 · H2
+FAQ
+Comp 1 · H2
+New guides, straight to your inbox
+Comp 1 · H2
+Brixus365 site links
+Comp 2 · H2
+Where Tenashi fits
+Comp 2 · H2
+Product
+Comp 2 · H2
+Guides
+Comp 2 · H2
+Company
+Comp 3 · H3
+1) Variables Are Clean and Sequential
+Comp 3 · H3
+4) Language Selection Matches the Actual Text
+Comp 3 · H3
+5) Links Are "Boring"
+Comp 3 · H3
+6) You've Provided Samples Where Needed
+Comp 3 · H3
+8) Formatting Isn't Weird
+Comp 3 · H3
+9) It's Not a Duplicate
+Comp 3 · H3
+10) It Doesn't Touch Policy Landmines
+Comp 3 · H3
+1) Misformatted or Non-Sequential Variables
+Comp 3 · H3
+5) Language Mismatch
+Comp 3 · H3
+6) Link Issues (Shorteners, wa.me, Off-Brand Domains)
+Comp 3 · H3
+9) Messy Formatting (Tabs/Newlines/Spacing Tricks)
+Comp 3 · H3
+10) Header/Footer Problems
+Comp 3 · H3
+12) Policy Violations (Business Policy / Commerce Policy / Prohibited Verticals)
+Comp 3 · H3
+Variables: Use Them Like Seatbelts, Not Like Duct Tape
+Comp 3 · H2
+WhatsApp Media Templates: Sample Files & Format Requirements
+Comp 3 · H3
+2. Resubmit a Safer Version
+Comp 3 · H3
+Marketing: Back in Stock (With Opt-Out)
+Comp 3 · H3
+Pre-Submission Validation
+Missing terms
+
+Words and phrases repeated on competitor pages that never appear on yours. Use the ones that fit your topic.
+
+Phrases
+message templates
+3/3 · ~2×
+gets rejected
+2/3 · ~8×
+approved templates
+2/3 · ~4×
+whatsapp manager
+2/3 · ~4×
+business support
+2/3 · ~4×
+invalid format
+2/3 · ~3×
+approved template
+2/3 · ~3×
+full card
+2/3 · ~3×
+authentication templates
+2/3 · ~3×
+special characters
+2/3 · ~2×
+since april
+2/3 · ~2×
+Words
+format
+3/3 · ~7×
+characters
+3/3 · ~5×
+full
+3/3 · ~4×
+formatting
+2/3 · ~7×
+media
+2/3 · ~7×
+hours
+2/3 · ~6×
+support
+2/3 · ~6×
+authentication
+2/3 · ~6×
+info
+2/3 · ~4×
+language
+2/3 · ~4×
+parameters
+2/3 · ~4×
+duplicate
+2/3 · ~4×
+scam
+2/3 · ~3×
+footer
+2/3 · ~3×
+times
+2/3 · ~3×
+inbox
+2/3 · ~3×
+
+Format: used by X of Y competitors · average uses per page.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Full audit =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Full audit of your page
+
+64 checks on topedgeai.com
+
+All
+Fails (1)
+Warnings (8)
+Passed (49)
+Info (6)
+Meta & URL
+3/6 passed
+✓
+Title tag
+"WhatsApp Message Template Rejected? Fix It on Shopify" (53 chars, 510 px)
+Likely fits in Google results.
+!
+Keyword in title
+All words present, not as a phrase
+Use the exact keyword phrase in the title.
+!
+Meta description
+"WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart and COD templates." (159 chars, 1018 px)
+Too wide. Google will cut it on desktop.
+!
+Keyword in meta description
+Not found
+Google bolds matching words in the snippet. Use the keyword once.
+✓
+Keyword in URL
+Exact slug match
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+✓
+URL length
+83 chars
+Keep URLs short and readable.
+Headings
+3/5 passed
+✓
+H1 tag
+1 H1: "WhatsApp Message Template Rejected? Fix It on Shopify"
+One clear H1.
+✕
+Keyword in H1
+Not found
+Put the keyword, or a close variant, in the H1.
+✓
+Subheadings (H2)
+8 H2, 7 H3, 0 H4-H6
+Split content into sections with H2s that match sub-topics people search.
+!
+Keyword in an H2
+None
+Use the keyword or a variant in at least one H2.
+✓
+Heading order
+No skipped levels
+Go H1 > H2 > H3 in order. Style with CSS, not heading tags.
+Content & keyword
+4/7 passed
+✓
+Content length
+1,233 words in main content (1,750 incl. header/footer), about 6 min read
+No magic number. Compare with pages that rank and cover every sub-topic they cover.
+!
+Keyword in first 100 words
+Not found
+Say what the page is about early.
+✓
+Keyword usage
+2 exact uses, 0.49% density
+Natural usage. Write for readers, not a density target.
+i
+Keyword words used separately
+"whatsapp" 12x, "template" 22x, "rejected" 9x
+Shows partial matches and variations Google also understands.
+✓
+Readability (Flesch, English)
+56 / 100, average 18 words per sentence
+Short sentences and simple words help. Estimate for English text.
+!
+Text to HTML ratio
+7.2% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+✓
+Content freshness
+Last date found: 2026-10-21 (59 days ago)
+Review key pages at least once a year and update the modified date honestly.
+Links
+6/6 passed
+✓
+Internal links
+97 links, 70 unique pages
+Link to related service, case study and blog pages with descriptive anchors.
+✓
+External links
+20 links, 20 unique, 5 nofollow/sponsored/ugc
+Cite trusted sources where it helps the reader.
+✓
+Links without anchor text
+0 found
+Give every link visible text or an aria-label.
+✓
+Generic anchors
+0 like "click here" or "read more"
+Describe the destination: "see SEO case studies", not "click here".
+✓
+Broken links
+None in 40 checked links (of 90)
+Fix or remove broken links. They waste crawl budget and hurt users.
+✓
+Internal links that redirect
+None
+Point internal links straight to the final URL.
+Images
+5/6 passed
+✓
+Images missing alt
+0 of 15 have no alt (1 empty alt="")
+Describe meaningful images. Empty alt is fine only for decoration.
+✓
+Keyword in an image alt
+1 image(s)
+Describe one relevant image using the keyword naturally.
+✓
+Modern formats (WebP/AVIF)
+9 of 15
+WebP or AVIF files are smaller and load faster.
+✓
+Width and height set
+0 image(s) without both
+Set width and height to stop layout shift (CLS).
+i
+First image in HTML lazy loaded
+No
+If this is your main above-the-fold image, remove lazy loading. It delays LCP. If it is a logo or icon, ignore this.
+✓
+Heavy images (over 200 KB)
+None in 15 measured
+Compress and resize. Aim for under 200 KB for most content images.
+Technical & indexing
+13/15 passed
+✓
+HTTP status
+200
+Page loads.
+✓
+Indexable
+robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+Search engines can index this page.
+✓
+robots.txt (Googlebot)
+Allowed, sitemap declared
+Good.
+!
+Page in XML sitemap
+Not listed in 1 sitemap file(s), 184 URLs
+Important pages belong in the sitemap you submit to Search Console.
+!
+Canonical tag
+https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+✓
+HTTPS
+Secure
+Serve every page on HTTPS.
+✓
+Mixed content
+None
+Load every file over https:// or browsers block it.
+✓
+Mobile viewport
+width=device-width, initial-scale=1.0
+Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+✓
+Language attribute
+en-IN
+Set <html lang="en-IN"> or your language.
+✓
+Doctype and charset
+Doctype ok, charset ok
+Start with <!DOCTYPE html> and <meta charset="utf-8">.
+✓
+HTML size and DOM
+148 KB HTML, 845 elements
+Heavy HTML and big DOMs slow rendering. Page builders add extra wrappers.
+✓
+Page download time
+676 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+✓
+Render-blocking scripts in head
+0 blocking, 1 external scripts, 9 stylesheets
+Add defer or async to scripts that do not need to run first.
+✓
+Compression
+br
+Enable gzip or brotli on the server.
+✓
+HSTS security header
+Enabled
+Strict-Transport-Security forces HTTPS for returning visitors.
+AI search readiness
+5/6 passed
+✓
+AI search crawlers allowed
+ChatGPT search, Perplexity, Bing/Copilot and Claude search can crawl
+Blocking AI search bots removes you from their answers and citations.
+i
+AI training crawlers
+Not blocked (GPTBot, ClaudeBot, Google-Extended, CCBot)
+Your choice. Blocking training bots does not affect Google rankings.
+✓
+llms.txt file
+Found at /llms.txt (44 KB)
+An optional summary file for AI tools. Low effort, low impact today.
+✓
+Question-style headings
+4 found
+Headings phrased as real questions, answered right below, are easy for AI Overviews and ChatGPT to quote.
+✓
+Lists and tables
+18 lists, 1 tables
+Lists and tables are easy to scan and easy for AI answers to quote.
+✓
+FAQ structured data
+FAQPage found
+FAQ rich results are limited now, but the markup still helps machines read Q&A.
+Schema & trust
+4/4 passed
+✓
+Structured data
+FAQPage, Question, Answer, BreadcrumbList, ListItem, Organization, ImageObject, Person, PostalAddress, Country, Offer, PriceSpecification
+Add JSON-LD that matches the page: LocalBusiness, Service, Article, FAQPage, BreadcrumbList.
+✓
+Breadcrumbs markup
+BreadcrumbList found
+Breadcrumbs show your site path in Google results.
+✓
+Author and dates
+Author: Moksh Patel | Published: 2026-10-08 | Updated: 2026-10-21
+Show who wrote it and when it was updated. Supports E-E-A-T.
+✓
+Trust page links
+About yes, Contact yes, Privacy yes
+Link to About, Contact and Privacy pages from every page.
+Local SEO
+3/6 passed
+✓
+Click-to-call phone
++919429784875
+Local visitors call from mobile. Add a tel: link.
+i
+LocalBusiness schema
+Not found
+For local services add LocalBusiness with name, address, phone, hours and geo.
+✓
+Address on page
+Found (schema or <address>)
+Show the same name, address and phone as your Google Business Profile.
+i
+Map link or embed
+Not found
+Link or embed your Google Maps location.
+i
+Reviews markup
+Not found
+Only mark up genuine reviews shown on the page.
+✓
+WhatsApp contact
+Found
+Useful if customers contact you on WhatsApp.
+Social sharing
+3/3 passed
+✓
+Open Graph tags
+og:title yes, og:description yes, og:image yes
+Controls the preview on WhatsApp, LinkedIn and Facebook.
+✓
+Twitter/X card
+summary_large_image
+Add twitter:card = summary_large_image.
+✓
+Favicon
+Found
+Google shows your favicon next to your results.
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Links & images =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Link health
+
+Live status of 40 unique links (first 40 of 90, internal first). 0 broken, 0 redirecting.
+
+STATUS	TYPE	ANCHOR	URL	NOTE
+200	internal	Signup 14-days trial	https://topedgeai.com/pricing	
+200	internal	TopEdge AI	https://topedgeai.com/	
+200	internal	JourneyAutomate WhatsApp from any Shopify event	https://topedgeai.com/features/journeys	
+200	internal	COD → PrepaidConfirm COD and nudge to prepaid	https://topedgeai.com/features/cod-confirmation	
+200	internal	Flow + Shopify ToolsBots that read live orders	https://topedgeai.com/features/flow-builder	
+200	internal	Opt-in toolsSpin, scratch and popups that grow a list	https://topedgeai.com/features/opt-in-tools	
+200	internal	Audience CampaignsBroadcasts with net-of-Meta revenue	https://topedgeai.com/features/campaigns	
+200	internal	Audience CRMOne profile for every shopper	https://topedgeai.com/features/audience-crm	
+200	internal	WarrantyQR registration and claims on WhatsApp	https://topedgeai.com/features/warranty	
+200	internal	Tracking PixelLive shopper intent from your store	https://topedgeai.com/features/analytics	
+200	internal	Intent detectionRoute Hinglish without AI spend	https://topedgeai.com/features/intent-detection	
+200	internal	AI BrainAnswers grounded in your policies	https://topedgeai.com/features/ai-brain	
+200	internal	Profit & costsTrue profit on every order	https://topedgeai.com/features/profit-loss	
+200	internal	Best Shopify App for Abandoned CartThe 2026 India shortlist, comparedRead the co	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india	
+200	internal	Docs	https://topedgeai.com/docs	
+200	internal	Customers	https://topedgeai.com/customers	
+200	internal	Partners	https://topedgeai.com/partners	
+200	internal	Log in	https://topedgeai.com/login	
+200	internal	Start free	https://topedgeai.com/signup	
+200	internal	Blog	https://topedgeai.com/blog	
+200	internal	Meta & templates	https://topedgeai.com/blog/category/meta-templates	
+200	internal	Moksh Patel	https://topedgeai.com/about	
+200	internal	copyable WhatsApp order and COD templates	https://topedgeai.com/whatsapp-templates	
+200	internal	Meta India rate card and cost calculator	https://topedgeai.com/pricing/meta-rates	
+200	internal	WhatsApp Business API pricing in India	https://topedgeai.com/blog/whatsapp-business-api-pricing-india	
+200	internal	Meta Manager	https://topedgeai.com/features/meta-manager	
+200	internal	Meta Cloud API templates for Shopify	https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates	
+200	internal	WhatsApp abandoned cart recovery	https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify	
+200	internal	quickstart	https://topedgeai.com/docs/quickstart	
+200	internal	ChecklistWhatsApp Cart Recovery Go-Live Checklist for Shopify India7 Sept 2026 ·	https://topedgeai.com/blog/shopify-automation-checklist-whatsapp-cart-recovery	
+200	internal	Services	https://topedgeai.com/services	
+200	internal	Demo video	https://topedgeai.com/watch/topedge-ai-demo	
+200	internal	Compare	https://topedgeai.com/compare	
+200	internal	Contact	https://topedgeai.com/contact	
+200	internal	Journey examples	https://topedgeai.com/whatsapp-journey-examples	
+200	internal	Festival templatesNew	https://topedgeai.com/whatsapp-festival-templates	
+200	internal	Shopify WhatsApp integration	https://topedgeai.com/shopify-whatsapp-integration	
+200	internal	WhatsApp app for Shopify	https://topedgeai.com/whatsapp-app-for-shopify	
+200	internal	WhatsApp cart recovery app	https://topedgeai.com/whatsapp-abandoned-cart-recovery-app	
+200	internal	WhatsApp order notifications	https://topedgeai.com/shopify-whatsapp-order-notifications	
+
+Some sites block automated checks (403/999). Open those links by hand before removing them.
+
+Image weight
+
+File size of the first 15 images. Over 200 KB is heavy for most web images.
+
+SIZE	STATUS	ALT	IMAGE
+77 KB	200	WhatsApp template rejected by Meta and how to fix it for a Shopify store, with the Meta Business Partner mark	https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix.jpg
+73 KB	200	Shopify WhatsApp go-live checklist: templates approved, flows approved, opt-in confirmed and domain verified before launch	https://topedgeai.com/blog/shopify-automation-checklist-whatsapp-cart-recovery.jpg
+72 KB	200	Meta WhatsApp Cloud API templates for Shopify, with an order update template approved in the utility category	https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates.jpg
+71 KB	200	WhatsApp Business API pricing in India: marketing at ₹0.8631, and utility, authentication and service at 0% vendor markup	https://topedgeai.com/blog/whatsapp-business-api-pricing-india.jpg
+39 KB	200	Best Shopify app for abandoned cart recovery in India, the TopEdge AI 2026 shortlist	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india.webp
+15 KB	200	TopEdge AI logo	https://topedgeai.com/logo.png
+12 KB	200	(empty)	https://topedgeai.com/brand-mark-56.png
+9 KB	200	Meta Business Partner	https://topedgeai.com/badges/meta-business-partner.webp?v=5
+9 KB	200	Shopify Available on App Store	https://topedgeai.com/badges/shopify-app-store.webp?v=5
+9 KB	200	ChatGPT logo	https://topedgeai.com/ai/chatgpt.webp
+9 KB	200	WhatsApp Business Partner	https://topedgeai.com/badges/whatsapp-cloud-api.webp?v=6
+7 KB	200	Gemini logo	https://topedgeai.com/ai/gemini.webp
+5 KB	200	Claude logo	https://topedgeai.com/ai/claude.webp
+4 KB	200	Grok logo	https://topedgeai.com/ai/grok.webp
+4 KB	200	Perplexity logo	https://topedgeai.com/ai/perplexity.webp
+All links and images on the page
+Links119 total, 70 internal pages, 20 external
+Images15 total, 0 missing alt
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Structure =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Heading outline
+
+The structure Google sees. Switch pages to compare how competitors split the topic.
+
+You: topedgeai.com (16)
+Comp 1: brixus365.com (18)
+Comp 2: usetenashi.com (22)
+Comp 3: spurnow.com (88)
+H1
+WhatsApp Message Template Rejected? Fix It on Shopify
+H2
+Read this first
+H2
+The five reasons templates get rejected
+H2
+Utility or marketing: the category that costs money
+H2
+Rewrite examples for Shopify
+H3
+Order confirmation (utility)
+H3
+COD confirmation (utility)
+H3
+Cart reminder (marketing)
+H2
+Workflow that avoids rejections
+H2
+Frequently asked questions
+H3
+Why was my WhatsApp template rejected?
+H3
+Can I appeal a rejected WhatsApp template?
+H3
+How long does WhatsApp template approval take?
+H3
+Why did Meta change my template category to marketing?
+H2
+Run cart recovery on your Shopify store
+H2
+Related playbooks
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Previews =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+Google preview
+
+Desktop and mobile estimates, truncated by measured pixel width. Google may also rewrite titles and descriptions.
+
+Desktop
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-template-rejected-meta-shopify-fix
+WhatsApp Message Template Rejected? Fix It on Shopify
+WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart ...
+
+Mobile
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-template-rejected-meta-shopify-fix
+WhatsApp Message Template Rejected? Fix It on Shopify
+WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, ...
+Social share preview
+
+How a shared link looks on WhatsApp, Facebook and LinkedIn, built from your Open Graph tags.
+
+TOPEDGEAI.COM
+WhatsApp Message Template Rejected? Fix It on Shopify
+WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart and COD templates.
+og:title
+WhatsApp Message Template Rejected? Fix It on Shopify
+og:description
+WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart and COD templates.
+og:image
+https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix.jpg
+og:type
+article
+twitter:card
+summary_large_image
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== AI & tech =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+1
+Links & images
+Structure
+Previews
+AI & tech
+AI crawler access
+
+What your robots.txt allows for this URL. Search bots decide if AI assistants can cite you. Training bots only collect data.
+
+BOT	USED FOR	TYPE	THIS PAGE	RULE
+OAI-SearchBot	ChatGPT search results	Search / answers	Allowed	Allow: /
+PerplexityBot	Perplexity answers	Search / answers	Allowed	Allow: /
+Bingbot	Bing and Copilot	Search / answers	Allowed	Allow: /
+Claude-SearchBot	Claude search	Search / answers	Allowed	Allow: /
+GPTBot	OpenAI model training	Training	Allowed	Allow: /
+ClaudeBot	Anthropic model training	Training	Allowed	Allow: /
+Google-Extended	Gemini training	Training	Allowed	Allow: /
+CCBot	Common Crawl dataset	Training	Allowed	Allow: /
+Applebot-Extended	Apple AI training	Training	Allowed	Allow: /
+Detected technology
+Nothing detected from the HTML.
+Head and server data
+Canonical
+https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix
+Meta robots
+index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+X-Robots-Tag
+not found
+Lang
+en-IN
+hreflang
+en-IN, x-default
+AMP
+not found
+Cache-Control
+public,max-age=0,must-revalidate
+Compression
+br
+Preconnect / preload
+3 / 1
+Sitemaps
+https://topedgeai.com/sitemap.xml
+Social profiles linked
+developers.facebook.com, twitter.com, linkedin.com, facebook.com, instagram.com, youtube.com
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.

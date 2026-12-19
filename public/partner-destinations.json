@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T05:21:05.032Z",
+  "generatedAt": "2026-12-19T05:55:29.066Z",
   "base": "https://topedgeai.com",
   "destinations": [
     {
@@ -321,6 +321,11 @@
     {
       "path": "/blog/how-to-increase-repeat-customers-shopify",
       "label": "How to Increase Repeat Customers on Shopify (2027)",
+      "group": "blog"
+    },
+    {
+      "path": "/blog/best-shopify-marketing-apps",
+      "label": "Best Shopify Marketing Apps for India (2027): 7 Picks",
       "group": "blog"
     },
     {

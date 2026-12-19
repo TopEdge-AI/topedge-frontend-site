@@ -134,6 +134,7 @@ export const BLOG_SLUGS = [
   'best-cod-app-for-shopify-india',
   'best-shopify-order-tracking-app',
   'how-to-increase-repeat-customers-shopify',
+  'best-shopify-marketing-apps',
   'facebook-ads-cost-india-by-category',
   'bitespeed-alternative-shopify-india',
   'whatsapp-template-rejected-meta-shopify-fix',

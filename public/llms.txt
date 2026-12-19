@@ -136,6 +136,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Playbooks
 
+- [Best Shopify Marketing Apps for India (2027): 7 Picks](https://topedgeai.com/blog/best-shopify-marketing-apps): Best Shopify marketing apps for Indian stores: TopEdge AI, Shopify Messaging, Klaviyo, Omnisend, Judge.me, Smile and PushOwl, priced in rupees.
 - [How to Increase Repeat Customers on Shopify (2027)](https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify): How to increase repeat customers on Shopify: find your reorder window in Shopify reports, then remind buyers on WhatsApp before it closes, at ₹0.8631 a message.
 - [Best Shopify Order Tracking App (2027): 7 Picks](https://topedgeai.com/blog/best-shopify-order-tracking-app): Best Shopify order tracking app for India: TopEdge AI, CWILL, Track123, 17TRACK, AfterShip, ClickPost and Shop, on rupee price and Indian couriers.
 - [Best COD App for Shopify India (2027): 7 Picks](https://topedgeai.com/blog/best-cod-app-for-shopify-india): Best COD app for Shopify India: TopEdge AI, COD King, Releasit, GoKwik, CODFIRM, Hillteck and Razorpay compared on price, partial COD and OTP.
@@ -163,7 +164,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 - [AiSensy Alternative (2027): AI Replies, Cost, Gallabox](https://topedgeai.com/blog/aisensy-alternative-shopify-india): AiSensy alternative for Shopify India: which tools include AI replies, what 1,000 AI replies cost on each, and AiSensy vs Gallabox at 100 to 1,500 orders.
 - [Interakt Alternative for Shopify India (2027)](https://topedgeai.com/blog/interakt-alternative-shopify-india): Best Interakt alternative for Shopify India: TopEdge AI, Updatrr, WATI and AiSensy with prices read 11 Dec 2026, AI reply costs and when to stay.
 - [Bitespeed Alternative for Shopify India (2027)](https://topedgeai.com/blog/bitespeed-alternative-shopify-india): Bitespeed alternative for Shopify India, read 28 Nov 2026: Bitespeed publishes no price, so here are four apps that do, from ₹1,999 or $19 a month.
-- [WhatsApp Message Template Rejected? Fix It on Shopify](https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix): WhatsApp message template rejected by Meta? The five causes for Shopify stores (category, variables, samples) and how to rewrite order, cart and COD templates.
+- [WhatsApp Message Template Rejected? Fix It on Shopify](https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix): WhatsApp template rejected by Meta? The six common causes, where to read the reason, how to appeal, and order, cart and COD rewrites for Shopify.
 - [WhatsApp Opt-In for Shopify India: Checkout, Popups & DPDP](https://topedgeai.com/blog/whatsapp-opt-in-shopify-india): WhatsApp opt-in on Shopify in India: collect it at checkout, in popups, by QR and in chat, what to record, and how to keep your quality rating healthy.
 - [Is Ecommerce Profitable in India? 2027 Margins, CAC, RTO](https://topedgeai.com/blog/profitable-ecommerce-business-india): Is ecommerce profitable in India? Yes, on the right numbers. 2027 net margins, what kills them, and the arithmetic on one ₹799 order.
 - [How to Automate a Shopify Store in India (2026)](https://topedgeai.com/blog/how-to-automate-ecommerce-store-india): A step-by-step guide to automating an Indian Shopify store: order processing, inventory, support, WhatsApp and email workflows, and the tool stack to use.
@@ -191,7 +192,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Canonical URL directory
 
-All 184 indexable URLs on this domain, no trailing slash except the root.
+All 185 indexable URLs on this domain, no trailing slash except the root.
 
 - https://topedgeai.com/
 - https://topedgeai.com/pricing
@@ -319,6 +320,7 @@ All 184 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/blog/best-cod-app-for-shopify-india
 - https://topedgeai.com/blog/best-shopify-order-tracking-app
 - https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify
+- https://topedgeai.com/blog/best-shopify-marketing-apps
 - https://topedgeai.com/blog/facebook-ads-cost-india-by-category
 - https://topedgeai.com/blog/bitespeed-alternative-shopify-india
 - https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix
