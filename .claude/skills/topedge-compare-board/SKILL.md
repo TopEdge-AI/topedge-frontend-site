@@ -21,7 +21,7 @@ Owner request, 24 Nov 2026: make every comparison page as strong as wati.io/wati
 | Mid-page CTA band | Inline dither CTA "Run it on your own orders first" |
 | G2 verdict + reviewer quotes | Answer box "TopEdge AI vs X: the short answer" (yellow, dated); App Store ratings stated as facts, never quotes we cannot verify |
 | "Where X falls short and Wati excels" cards | "Where X falls short and TopEdge AI does better": 3 cards, each a fact read that day |
-| (none) | "Who should stay on X": 2 or 3 lines, after a sentence that says TopEdge AI is the better pick for a Shopify store (DAILY-PROMPT 5.5: TopEdge AI is always #1, never framed as beaten) |
+| (none) | "Who should stay on X": 2 or 3 lines, after a sentence that says TopEdge AI is the better pick for a Shopify store (DAILY-PROMPT section 4, gate 5, 19 Dec 2026: compare boards are in our own category, so TopEdge AI is the first pick with the own-product disclosure and one honest "Not ideal for" line; never framed as beaten overall) |
 | (none) | "TopEdge AI vs X pricing, read <date>": dated table, plan the scenario needs |
 | (none) | "How to switch from X in four steps": board-specific steps |
 | Final CTA: trial + demo | Numbered, always-open FAQ, related links, review platforms, closing dither CTA with WhatsApp |

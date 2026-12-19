@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 22, 19 December 2026)
+# Daily prompt and rule book (version 23, 19 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -17,6 +17,12 @@ Order of precedence, highest first:
 Anything in `seo-audit/<date>/` is dated evidence, never a rule. Memory is point-in-time: verify
 against the code, and this file wins over memory.
 
+**What changed in v23 (19 Dec 2026, owner):** one daily-slot rule while New pages are paused;
+the sign-off queue is read first and brakes New pages; the blog SOP skill is read in full
+(2,373 lines, Phases 1 to 8) and never shortened; 21 festival pages were folded into the hub
+and are never re-created; the shared-date trap (section 10); open owner decisions are listed in
+section 3 instead of being decided by a session; the core-update date line is corrected.
+
 Paste everything below the line every day. Nothing needs changing.
 
 ---
@@ -31,14 +37,14 @@ Think before you decide. Check the evidence first so you never have to take a de
 
 ## 0. WHICH DAY, AND WHAT KIND
 
-- Take today's date from the system. PLAN-AND-LOG section 9 is the plan. Today's row is the first row in 9.4 with no finished row in the section 5 log (Day 20 = 7 Dec 2026). Run today's Fix row every day; add the next New row only when the pace rule below allows a New page this week (owner, 19 Dec 2026, replacing the 14 Dec "New page every day"). Log each as its own row. The New page is the first open row of `seo-audit/blog-engine/02-NEW-POST-CALENDAR-AND-BRIEFS.md`, picked, researched and built as `seo-audit/blog-engine/00-BLOG-ENGINE-RULES.md` says (topics and briefs made 14 Dec from the rival blog study in `01-RIVAL-BLOG-PATTERNS.md`); mark it Done or "Skipped: reason" in its Status column. Do not brainstorm topics on the day. The Fix page stays in PLAN-AND-LOG 9.4. If an earlier row is half done, finish it first. On a Review day, run no page. While the new-page brake (section 11) is on, both pages are Fix pages. Rows tied to a date (Christmas, New Year, Monday scorecards) keep their date.
+- Take today's date from the system. PLAN-AND-LOG section 9 is the plan. Today's row is the first row in 9.4 with no finished row in the section 5 log (Day 20 = 7 Dec 2026). Run today's Fix row every day; add the next New row only when the pace rule and both brakes below allow a New page (owner, 19 Dec 2026, replacing the 14 Dec "New page every day"). Log each as its own row. The New page is the first open row of `seo-audit/blog-engine/02-NEW-POST-CALENDAR-AND-BRIEFS.md`, picked, researched and built as `seo-audit/blog-engine/00-BLOG-ENGINE-RULES.md` says (topics and briefs made 14 Dec from the rival blog study in `01-RIVAL-BLOG-PATTERNS.md`); mark it Done or "Skipped: reason" in its Status column. Do not brainstorm topics on the day. The Fix page stays in PLAN-AND-LOG 9.4. If an earlier row is half done, finish it first. On a Review day, run no page. While any brake is on (core update, sign-off, or the section 11 new-page brake), the day is Fix only: one Fix page, plus a second Fix page only if the next 9.4 row also qualifies and passes the 14-day rule. Rows tied to a date (Christmas, New Year, Monday scorecards) keep their date.
 - **Fix day:** improve one live page at position 5 to 30, or on page 1 without clicks. Change only what Search Console and the on-page tool prove is needed.
 - **New day:** build one page, only if it passes the ten gates and the new-page gate in section 4. If it fails, tell me and take the next New row.
 - **Review day:** change no pages. Measure, then recommend keep, change or stop.
 - **Pace (owner, 19 Dec 2026; replaces "one New page every day"):** at most **3 New pages per week** (Monday to Sunday), never two on one day, never two on the same topic within 4 weeks. Other days run the Fix page only. Rivals publish 1 to 3 real new posts a week (`blog-engine/01` section 3); one a day was our own scaled-content risk.
-- **New pages paused until the December 2026 core update is complete plus 7 days.** It started 2 Dec 2026. "Complete" means status.search.google.com marks it complete: quote that page in the log, never infer it. Until then both daily slots are Fix pages (or one Fix if no Fix row qualifies), and New rows wait in order.
+- **New pages paused until the December 2026 core update is complete plus 7 days.** It started 2 Dec 2026. "Complete" means status.search.google.com marks it complete: quote that page in the log, never infer it. Until then the day is Fix only (rule above), and New rows wait in order. While it runs, Fix pages get factual, technical and missing-answer fixes only: no title, H1 or URL changes made to chase rankings.
 - Sign-off brake (owner, 19 Dec 2026): read `seo-audit/SIGN-OFF-QUEUE.md` first. List every row unsigned for more than 24 hours in the agenda. While more than 3 rows wait, no New page ships; Fix rows still run. Add today's pages to the queue before the end-of-day report. Claude never signs.
-- Cap: two pages a day at most (one Fix, plus a New page only on a New day allowed by the pace above), plus any small extra the row names. Each page passes the ten gates on its own, with its own `review/<page>.md`; one Fail stops that page only. Both pages ship in the one daily deploy. If I ask for more in chat, do it and log it.
+- Cap: two pages a day at most (one Fix, plus either a New page on a day the pace and brakes allow, or a second Fix page while a brake is on), plus any small extra the row names. Each page passes the ten gates on its own, with its own `review/<page>.md`; one Fail stops that page only. Both pages ship in the one daily deploy. If I ask for more in chat, do it and log it.
 
 ## 1. READ FIRST, IN THIS ORDER
 
@@ -46,10 +52,12 @@ Think before you decide. Check the evidence first so you never have to take a de
 
 1. `seo-audit/PLAN-AND-LOG.md`: all of section 9, the newest 3 rows of section 5, and section 6.
 2. `seo-audit/PAGE-ANALYSIS-PROMPT.md` on Fix days, and `seo-audit/blog-engine/00-BLOG-ENGINE-RULES.md` plus today's row of `02-NEW-POST-CALENDAR-AND-BRIEFS.md` on every day with a New page.
+2a. **The blog SOP skill, in full, on every day that writes or changes a blog post** (`~/.claude/skills/topedge-ai-blog-engineering-ui-ux-and-editorial-publishing-sop/SKILL.md`, 2,373 lines): Phase 1 UI, Phase 2 writing, Phase 3 Medium, Phase 4 before writing (the overlap hard stop), Phase 5 technical SEO, Phase 6 AEO and GEO, Phase 7 ranking lists, Phase 8 checklist and sign-off, then the full technical brief. Read it in parts to the last line. **Never shorten, split or summarise this skill (owner, 19 Dec 2026)**: add detail to it instead.
 3. `seo-audit/2026-12-07/01-google-and-saas-evidence.md` (why these rules exist) and `seo-audit/2026-11-20/01-google-ai-content-guidance.md`.
 3a. **`seo-audit/SEO-AEO-REFERENCE.md` (owner, 19 Dec 2026): the SEO, AEO and GEO knowledge base.** It summarises Google Search Central (the starter guide and the 183 pages it links to), Google's 2026 guide to AI features, the Ahrefs SEO guide, Bing, OpenAI, Perplexity, Semrush and the Shopify App Store rules, and compares each with our site. Read sections 1 to 4 and 16 every day before planning. On Fix days also read 6 and 7. When touching schema read 8. On Mondays read 9, 10 and the open findings in 15. For App Store work read 17. Every page you plan or build must pass its section 16 checklist. When you fix a section 15 finding, mark it Done with the date. This file wins where they differ; if the reference shows a rule here is out of date, tell me before changing it.
 3b. **`seo-audit/MISTAKES-REGISTER.md` (owner, 19 Dec 2026): every real mistake on this project and the check that now stops it.** Read it every day before the agenda. Add a row the same day you find a new mistake, with the rule and the file that enforces it.
 3c. **`seo-audit/QUERY-OWNERS.md`:** the one owner page per search. Read before planning any page.
+3d. **`seo-audit/SIGN-OFF-QUEUE.md`:** pages waiting for the owner's sign-off (section 0, sign-off brake).
 4. The newest `seo-audit/<date>/` folder: yesterday's reviews and drafts.
 5. `git fetch`, `git status`, `git log -5`. Other sessions push to this branch. Uncommitted edits to DAILY-PROMPT.md, PLAN-AND-LOG.md, `seo-audit/2026-12-07/`, `seo-audit/medium/` and `.claude/skills/` are ours: commit them with today's work. Any other change you did not make: tell me and leave it alone.
 6. Memory is point-in-time: check it against the code and the plan.
@@ -59,7 +67,7 @@ Then, before any other work, **give me today's agenda (owner, 13 Dec 2026)**: th
 
 ## 2. SKILLS (use them, not memory)
 
-- Blog posts: the account skill `topedge-ai-blog-engineering-ui-ux-and-editorial-publishing-sop`. **This file overrides it on FAQ count, answer length and keyword headings (section 7).**
+- Blog posts: the account skill `topedge-ai-blog-engineering-ui-ux-and-editorial-publishing-sop`, read in full (section 1, 2a). It was aligned with this file on 19 Dec 2026; if they ever differ again, this file wins and the conflict goes in the agenda.
 - Project skills in `.claude/skills/`: `topedge-seo-day`, `topedge-landing-page`, `topedge-compare-board`, `topedge-positioning`, `google-search-policies`.
 - claude-seo, in this order:
 
@@ -84,7 +92,8 @@ Where a skill's advice conflicts with Google's documentation, Google wins. Repor
 - Order caps: Launch 100, Growth 800, Scale 1,500 a month. Trial: 14 days, 20 orders, 200 sends. COD to prepaid and Journey Branch from Growth. 0% markup on Meta rates.
 - Unknown, never state: seats per plan, what happens above 30,000 sends. Write [NEEDS REAL DATA] and list it for me.
 - Founders: Moksh Patel and Smit Tilva (the only bylines).
-- **Fixed rule:** Getgabs stays at #2 on /blog/best-whatsapp-apps-for-shopify (table and reviews). Never move it; re-read its prices whenever that post is touched; never mention why.
+- **Getgabs on /blog/best-whatsapp-apps-for-shopify: OPEN OWNER DECISION (19 Dec 2026).** The 2 Dec rule kept Getgabs at #2 for a link exchange and said never mention why; gate 5 requires `rel="sponsored"` and disclosure for any place agreed for a link. Until the owner decides (rank it on merit, or disclose and mark the links sponsored), do not change its position or the post's ranking, re-read its prices when the post is touched, and list this as open in every Monday agenda.
+- **Other open owner decisions (19 Dec 2026), never settled by a session:** the link-swap posts /blog/best-shopify-upsell-apps (Candy Rack) and /blog/shopify-seo-experts (Rahul), same question as Getgabs; which of the two WATI/AiSensy compare boards survives (the 3-way ranks 26.0 for "wati vs aisensy", the 4-way 39.5; decide on full-week data after the core update, then merge with the owner's yes).
 
 ## 4. TRUTH RULES AND PUBLISHING GATES
 
@@ -109,7 +118,7 @@ These apply to new and rewritten pages; a small factual fix only needs gates 5, 
    - Existing posts to bring in line on their next Fix slot (after the 14-day rule): /blog/best-shopify-order-tracking-app (changed 17 Dec, earliest 31 Dec) and /blog/best-shopify-marketing-apps (changed 19 Dec, earliest 2 Jan) move TopEdge AI out of the ranking into the fits box; /blog/best-cod-app-for-shopify-india and /blog/best-whatsapp-apps-for-shopify add the "Not ideal for" line.
 6. **Finished answer.** The main question is answered in the first screen, and the reader need not search again.
 7. **True and sourced.** Section 4 truth rules; titles, descriptions, alt text and schema are fact-checked too.
-8. **Honest date.** The updated date changes only for a real change to the main content. Visible date equals schema date. Never a future date.
+8. **Honest date.** The updated date changes only for a real change to the main content. Visible date equals schema date. Never a future date. A small edit to a shared data file must not move the dates of pages whose content did not change (section 10, shared-date trap).
 9. **Not scaled.** It is not a template with a name swapped. Substantial passages shared with another page of ours: fail.
 10. **Next step.** One clear link or button that fits the page (trial, App Store or calculator), and the signup click is tracked.
 
@@ -187,8 +196,9 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 ## 10. CODE, MEDIA AND DEPLOY RULES
 
 - One deploy a day on update-pricing unless I ask for more. `npm run build:netlify` must exit 0 **and** its log must contain no line with ✖ or FAILED (19 Dec: a chained `; echo EXIT` hid a failed check). Run it as `npm run build:netlify > <log> 2>&1; echo "EXIT $?"` and then `grep -c "✖\|FAILED" <log>`, which must print 0.
-- **Before every commit:** `git diff --stat` shows only files you meant to change; `grep -n "^  },  {"` on the blog data files finds nothing; `git diff public/sitemap.xml` changes lastmod only on pages whose main content you changed; no em dash in the diff. Project skills live in two copies (`.claude/skills/` in the repo and in the parent folder): edit both and `diff -q` them.
-- **Retiring a page (merge), only with the owner's yes in chat:** (1) save the removed object to `seo-audit/<date>/retired-<slug>.ts.txt`; (2) move any unique, still-true section into the owner page; (3) repoint every internal link (`grep -rn "/blog/<slug>" src scripts public`) with the owner's words as anchor; (4) remove the slug from BLOG_SLUGS and `scripts/indexnow.mjs`; (5) add the 301 and its slash variant above `# BEGIN GENERATED` in `public/_redirects`, with the date, reason and Search Console evidence; (6) `npm run check:blog`: any post that falls under 3 inbound links gets a real, relevant link before the build; (7) after deploy, `curl -sI` the old URL (301 to the owner) and the owner (200); (8) log it in PLAN-AND-LOG section 5 and QUERY-OWNERS "Retired by merge". Never delete to a 404. Set `PRERENDER_CHROMIUM_PATH` and `VITE_META_PIXEL_ID=1000357309333700` locally so the build matches Netlify.
+- **Before every commit:** `git diff --stat` shows only files you meant to change; `grep -n "^  },  {"` on the blog data files finds nothing; `git diff public/sitemap.xml` changes lastmod only on pages whose main content you changed (**shared-date trap, 19 Dec 2026:** `scripts/generate-content-dates.mjs` dates groups of pages by the last commit of one file, so a one-link edit to `src/marketing/data/productPages.ts` moved all 30 feature pages to today; if an edit re-dates pages you did not change, hold it until those pages really change, or give the one page its own date in `generate-sitemap.mjs`); no em dash in the diff. Project skills live in two copies (`.claude/skills/` in the repo and in the parent folder): edit both and `diff -q` them.
+- **Retiring a page (merge), only with the owner's yes in chat:** (1) save the removed object to `seo-audit/<date>/retired-<slug>.ts.txt`; (2) move any unique, still-true section into the owner page; (3) repoint every internal link (`grep -rn "/blog/<slug>" src scripts public`) with the owner's words as anchor; (4) remove the slug from BLOG_SLUGS and `scripts/indexnow.mjs`; (5) add the 301 and its slash variant above `# BEGIN GENERATED` in `public/_redirects`, with the date, reason and Search Console evidence; (6) `npm run check:blog`: any post that falls under 3 inbound links gets a real, relevant link before the build; (7) after deploy, `curl -sI` the old URL (301 to the owner) and the owner (200); (8) log it in PLAN-AND-LOG section 5 and QUERY-OWNERS "Retired by merge". Never delete to a 404. A 301 goes only to an equivalent page; with no equivalent, keep the general parent, never an unrelated page.
+- **Festival pages (19 Dec 2026):** only new-year, makar-sankranti-pongal, diwali and christmas have pages (`FESTIVAL_PAGE_SLUGS` in `festivalTemplates.ts`, `FESTIVAL_SLUGS` in `marketing-urls.mjs`). The other 21 live on the hub (brief table, library at `#templates-<slug>`) and 301 there. Never re-create a festival page or add a page per festival; `check-festival-templates.mjs` fails the build if a festival without a page has no 301. Set `PRERENDER_CHROMIUM_PATH` and `VITE_META_PIXEL_ID=1000357309333700` locally so the build matches Netlify.
 - **Local-build trap:** without the pixel or PostHog env, the build strips the te-track loader from /privacy, /terms and the static landing pages. Check `git diff public/` before committing; restore those files if the loader disappeared.
 - Landing pages have a 102,400-byte budget; /whatsapp-app-for-shopify sits about 10 bytes under it. Any addition there needs a matching cut.
 - A new blog post needs all four: post data in `src/data/blogPostsQ4.ts`, BLOG_SLUGS in `scripts/marketing-urls.mjs`, `public/blog/<slug>.jpg` and `.webp`, sources.ts entries; plus 3 links out and 3 in.
@@ -201,16 +211,16 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 
 ## 11. GOOGLE UPDATES, MONDAYS AND JUDGING RESULTS
 
-- **Core or spam update running** (status.search.google.com): keep working, fix facts, but judge no positions and make no panic edits. Wait until a full week after it ends, then compare with the week before it began. A small drop (2 to 4) means leave it alone. A large one (4 to 29) means a deep review. The December 2026 core update was announced on 24 Nov and had not started on 7 Dec.
+- **Core or spam update running** (status.search.google.com): keep working, fix facts, but judge no positions and make no panic edits. Wait until a full week after it ends, then compare with the week before it began. A small drop (2 to 4) means leave it alone. A large one (4 to 29) means a deep review. The December 2026 core update started on 2 Dec 2026; on 19 Dec it was not confirmed complete (a session wrongly logged "ended about 18 Dec": MISTAKES-REGISTER E5). Read the dashboard; never infer an end date.
 - **Every Monday:** Search Console Insights (what is trending up, AI query groups and impression share if shown), pages with the best CTR and what they do well, AI report by page, rank tracker, backlinks, index state of the last 7 pages, owner actions still open.
 - **14-day rule:** no second rewrite of a page within 14 days, or nobody knows what worked. Before running any Fix row, check `git log -1 --format=%cs -- <data file>` and the page's `updated` date; if the page changed in the last 14 days, take the next row and say so in the agenda.
 - **Success is measured in this order:** signups, signup clicks, buyer clicks, buyer impressions. Report buyer and off-target separately, and buyer impressions with and without "zoko alternative" and "getkanal alternatives".
 - **Google searches:** Google bans automated querying. At most 5 searches a day, one at a time in the browser, never scripted. Plan them: one per New post, the rest for Fix pages.
 
 - **Reading impressions (added 14 Dec 2026 after the owner's question):** never judge the last 3 days in Search Console; they are still filling (13 Dec showed 421 on 14 Dec). Compare complete weeks only, Sunday to Saturday against the week before, because weekends run 20 to 30% lower. Every Monday export page x date for the last 6 weeks (OpenSEO, dimensions page and date, rowLimit 1000, page through `startRow`) and run `node seo-audit/tools/impressions-watch.mjs --today <date> seo-audit/<date>/impressions/watch.md <exports>`. Act only on its alerts (site down 20% or more, or a page down 40% or more from at least 100). Impressions before 28 Sep 2026 were about 90% other businesses' Maps listings (Chili's, spas, salons) on our domain: never use them as a baseline. Root cause and the 10,000-a-day plan: `seo-audit/2026-12-14/impressions/ROOT-CAUSE-AND-SCALE-PLAN.md`.
-- **New-page brake (owner, 14 Dec 2026):** every Monday, inspect the last 14 new URLs. If fewer than 10 are indexed 14 days after publishing, publish no New page for 7 days and spend New slots deepening existing pages. Pages Google discovers and skips are the first sign it reads our output as scaled content (21 of 25 festival pages, 11 Dec).
+- **New-page brake (owner, 14 Dec 2026):** every Monday, inspect the last 14 new URLs. If fewer than 10 are indexed 14 days after publishing, publish no New page for 7 days and spend New slots deepening existing pages. Pages Google discovers and skips are the first sign it reads our output as scaled content (21 of 25 festival pages, 11 Dec; folded into the hub 19 Dec).
 
-- **Reading "not indexed" (owner question, 14 Dec 2026):** the Search Console Pages report counts every URL Google has seen, not only sitemap URLs: slash variants (`/compare/wati/`, served 200 with a canonical to the slash-less URL; never add slash 301s), `?ref=` and UTM variants, `www` and `http` (301), old 301s, `/login` and `/signup` (noindex on purpose), api.topedgeai.com (403). Those rise as Google finds more links and are expected. The number that matters is sitemap URLs not indexed: on Mondays inspect every sitemap URL with OpenSEO `inspect_urls` (10 a call) and compare with the last count in the log. 14 Dec: 31 of 179 (21 festival, 10 docs), down from 32 on 11 Dec and 38 on 19 Nov. Noindex does not lower the report's count; it only moves a URL to another "not indexed" reason.
+- **Reading "not indexed" (owner question, 14 Dec 2026):** the Search Console Pages report counts every URL Google has seen, not only sitemap URLs: slash variants (`/compare/wati/`, served 200 with a canonical to the slash-less URL; never add slash 301s), `?ref=` and UTM variants, `www` and `http` (301), old 301s, `/login` and `/signup` (noindex on purpose), api.topedgeai.com (403). Those rise as Google finds more links and are expected. The number that matters is sitemap URLs not indexed: on Mondays inspect every sitemap URL with OpenSEO `inspect_urls` (10 a call) and compare with the last count in the log. 14 Dec: 31 of 179 (21 festival, 10 docs), down from 32 on 11 Dec and 38 on 19 Nov. 19 Dec: the 21 festival pages were folded into the hub, so the sitemap has 163 URLs; measure against 163 from now on. Noindex does not lower the report's count; it only moves a URL to another "not indexed" reason.
 - **Docs stay at topedgeai.com/docs (decided 14 Dec 2026):** not a `docs.` subdomain, not dash.topedgeai.com (which already 301s `/docs` to the main site). A subfolder shares the domain's authority, and 28 of 38 docs pages are indexed. Never move, merge or noindex docs pages to chase the count; strengthen them with contextual links from blog posts when a post really uses the step.
 
 ## 11a. LOSING PAGES AND WORKING PAGES (owner, 13 Dec 2026)
@@ -282,7 +292,7 @@ The listing is a second search engine for the same buyers. Rules live in `SEO-AE
 2a. **App Store check:** section 11c steps 1 to 3 (Mondays also 4 to 6).
 3. **Search Console:** the losing-pages check (section 11a) first; yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions).
 4. **Sort the questions:** not a buyer = ignore; we have a page = add it there when that page is due; no page = only if it passes the new-page gate. Save to `seo-audit/<date>/questions.md`.
-Two pages a day (section 0): run steps 5 to 9 for the Fix page, then again for the New page. Steps 10 to 13 run once for both.
+Up to two pages a day (section 0): run steps 5 to 9 for the first page, then again for the second. Steps 10 to 13 run once for both.
 5. **Drift baseline** for every live page you will change.
 6. **Deep competitor audit, before any writing (owner, 10 Dec 2026), on every Fix and New day.** Save it as `seo-audit/<date>/page-audits/<page>/before/`.
    - Read the top 5 India results and the AI Overview. For each: URL and slug, title, H1, H2 list, date, word count, what it answers, its proof, what it gets wrong, which pages it links to and which pages link to it where a tool can show it.
@@ -293,7 +303,7 @@ Two pages a day (section 0): run steps 5 to 9 for the Fix page, then again for t
 7a. **Overlap check, New days (section 11b D3):** existing pages sharing the head term, their intent, the owner from QUERY-OWNERS.md, and the verdict (new page, or improve the old one). Same intent means no new page.
 7. **Brief, before writing:** the exact query phrasing (it becomes the title, H1 and slug, section 7.1), buyer, the gap table and cluster from step 6, what all rivals miss, the one thing only we can show, sections to add, sections to cut, next step for the reader. Nothing only we can show: do not publish, tell me, take the next row.
 8. **Write or fix** with the blog SOP and claude-seo skills (section 2) to the section 7 standard.
-9. **Ten gates** (section 4): Pass or Fail with proof in `seo-audit/<date>/review/<page>.md`, with title, description, H1, alt, FAQ questions, each competitor fact with source and date, and each untraced number with its sum. One Fail stops the publish.
+9. **Ten gates** (section 4) and the blog SOP Phase 8 checklist: Pass or Fail with proof in `seo-audit/<date>/review/<page>.md`, with the live URL, title, description, H1, alt, FAQ questions, each competitor fact with source and date, and each untraced number with its sum. One Fail stops the publish. Add the page to `seo-audit/SIGN-OFF-QUEUE.md` the same day.
 10. **Medium article:** write today's row from `seo-audit/medium/QUEUE.md` (section 8). Then **off-page:** if 9.5 has an action today, draft it ready to copy. Never send it.
 11. **Build and check** (section 10), desktop and phone. Commit only our files. Push once.
 12. **Prove it live:** `BASE_URL=https://topedgeai.com node scripts/check-head-survives.mjs` first (section 11b), then every changed URL, schema, IndexNow, drift compare, and the on-page tool again into `after/` with the same keyword and rivals. Our score should beat the rivals' and every keyword-placement fail should be fixed or explained (an exact phrase that is not English stays out). Fix any failure before reporting.
@@ -307,6 +317,6 @@ Simple English, one screen at most, in this order:
 2a. App Store: reviews, rating, our position for the 3 terms, any dashboard warning.
 3. Not done, failed or not checked, and why. Where the plan or I was wrong.
 4. My 3 jobs today, most valuable first, with exact links and text ready to paste. Never the whole backlog.
-5. Decisions needed from me.
+5. Decisions needed from me, including the open decisions in section 3 and the sign-off queue (how many rows wait, oldest first).
 6. Tomorrow's two pages (New and Fix), or the brake if it is on.
 7. Today's Medium article, in full and ready to paste (this part is not counted in the one-screen limit).
