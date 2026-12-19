@@ -45,13 +45,13 @@ Folder: `seo-audit/<YYYY-MM-DD>/page-audits/<short-name>/`.
 4. Run `seo-audit/PAGE-ANALYSIS-PROMPT.md`; write `analysis-report.html`, render with `node seo-audit/tools/html-to-pdf.mjs`.
 5. Re-read every competitor price or feature the page states, on the live page, every billing toggle; date the reading; register new hosts in `src/data/sources.ts`.
 6. Implement. On-page standard is DAILY-PROMPT section 7. People-first gate: `node seo-audit/tools/people-first-audit.mjs dist <folder>/people-first --only <route>` before and after; no new flags.
-7. Two body-only fixes on other ICP posts.
+7. Before a New page: the overlap check (DAILY-PROMPT 11b D3 and step 7a) against `seo-audit/QUERY-OWNERS.md`. Same intent as an existing page means improve that page, not publish.
 
-## 3. Track B: one landing page (Days 6 to 10)
-Use the `topedge-landing-page` skill and the map in PLAN-AND-LOG section 3b.
+## 3. Track B: landing pages
+Only when a plan row names one. Use the `topedge-landing-page` skill and the map in PLAN-AND-LOG section 3b.
 
-## 3c. Track C: three compare boards a day
-Use the `topedge-compare-board` skill and the schedule in PLAN-AND-LOG section 3c.
+## 3c. Track C: compare boards
+Only when a plan row names one (the old "three a day" ended). Use the `topedge-compare-board` skill.
 
 ## 4. Off-page
 The day's item from the table. Drafts only; the owner sends, submits and signs in. At most 20 sends a week. Do-not-approach list: `seo-audit/2026-11-05/24-outreach-templates.md`.
@@ -67,6 +67,8 @@ The day's item from the table. Drafts only; the owner sends, submits and signs i
 7. Log the day in PLAN-AND-LOG section 5, tick section 3, update owner items. Memory: new facts only.
 
 ## Never
+- Publish a page whose main query already has an owner in `seo-audit/QUERY-OWNERS.md`, or remove a post without the retire checklist (DAILY-PROMPT section 10).
+- Publish a page whose main query already has an owner in `seo-audit/QUERY-OWNERS.md`, or remove a post without the retire checklist (DAILY-PROMPT section 10).
 - Invent a number, a customer result or a competitor fact. Unknown means `[NEEDS REAL DATA]`.
 - Write bare "TopEdge", em dashes, or 2026 in new titles (use 2027).
 - Touch the title on /blog/best-whatsapp-apps-for-shopify, or a /compare/* title outside the Track C template (topedge-compare-board skill).

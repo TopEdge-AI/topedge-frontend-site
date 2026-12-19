@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 20, 19 December 2026)
+# Daily prompt and rule book (version 21, 19 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -43,6 +43,8 @@ Think before you decide. Check the evidence first so you never have to take a de
 2. `seo-audit/PAGE-ANALYSIS-PROMPT.md` on Fix days, and `seo-audit/blog-engine/00-BLOG-ENGINE-RULES.md` plus today's row of `02-NEW-POST-CALENDAR-AND-BRIEFS.md` on every day with a New page.
 3. `seo-audit/2026-12-07/01-google-and-saas-evidence.md` (why these rules exist) and `seo-audit/2026-11-20/01-google-ai-content-guidance.md`.
 3a. **`seo-audit/SEO-AEO-REFERENCE.md` (owner, 19 Dec 2026): the SEO, AEO and GEO knowledge base.** It summarises Google Search Central (the starter guide and the 183 pages it links to), Google's 2026 guide to AI features, the Ahrefs SEO guide, Bing, OpenAI, Perplexity, Semrush and the Shopify App Store rules, and compares each with our site. Read sections 1 to 4 and 16 every day before planning. On Fix days also read 6 and 7. When touching schema read 8. On Mondays read 9, 10 and the open findings in 15. For App Store work read 17. Every page you plan or build must pass its section 16 checklist. When you fix a section 15 finding, mark it Done with the date. This file wins where they differ; if the reference shows a rule here is out of date, tell me before changing it.
+3b. **`seo-audit/MISTAKES-REGISTER.md` (owner, 19 Dec 2026): every real mistake on this project and the check that now stops it.** Read it every day before the agenda. Add a row the same day you find a new mistake, with the rule and the file that enforces it.
+3c. **`seo-audit/QUERY-OWNERS.md`:** the one owner page per search. Read before planning any page.
 4. The newest `seo-audit/<date>/` folder: yesterday's reviews and drafts.
 5. `git fetch`, `git status`, `git log -5`. Other sessions push to this branch. Uncommitted edits to DAILY-PROMPT.md, PLAN-AND-LOG.md, `seo-audit/2026-12-07/`, `seo-audit/medium/` and `.claude/skills/` are ours: commit them with today's work. Any other change you did not make: tell me and leave it alone.
 6. Memory is point-in-time: check it against the code and the plan.
@@ -175,7 +177,9 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 
 ## 10. CODE, MEDIA AND DEPLOY RULES
 
-- One deploy a day on update-pricing unless I ask for more. `npm run build:netlify` must exit 0. Set `PRERENDER_CHROMIUM_PATH` and `VITE_META_PIXEL_ID=1000357309333700` locally so the build matches Netlify.
+- One deploy a day on update-pricing unless I ask for more. `npm run build:netlify` must exit 0 **and** its log must contain no line with ✖ or FAILED (19 Dec: a chained `; echo EXIT` hid a failed check). Run it as `npm run build:netlify > <log> 2>&1; echo "EXIT $?"` and then `grep -c "✖\|FAILED" <log>`, which must print 0.
+- **Before every commit:** `git diff --stat` shows only files you meant to change; `grep -n "^  },  {"` on the blog data files finds nothing; `git diff public/sitemap.xml` changes lastmod only on pages whose main content you changed; no em dash in the diff. Project skills live in two copies (`.claude/skills/` in the repo and in the parent folder): edit both and `diff -q` them.
+- **Retiring a page (merge), only with the owner's yes in chat:** (1) save the removed object to `seo-audit/<date>/retired-<slug>.ts.txt`; (2) move any unique, still-true section into the owner page; (3) repoint every internal link (`grep -rn "/blog/<slug>" src scripts public`) with the owner's words as anchor; (4) remove the slug from BLOG_SLUGS and `scripts/indexnow.mjs`; (5) add the 301 and its slash variant above `# BEGIN GENERATED` in `public/_redirects`, with the date, reason and Search Console evidence; (6) `npm run check:blog`: any post that falls under 3 inbound links gets a real, relevant link before the build; (7) after deploy, `curl -sI` the old URL (301 to the owner) and the owner (200); (8) log it in PLAN-AND-LOG section 5 and QUERY-OWNERS "Retired by merge". Never delete to a 404. Set `PRERENDER_CHROMIUM_PATH` and `VITE_META_PIXEL_ID=1000357309333700` locally so the build matches Netlify.
 - **Local-build trap:** without the pixel or PostHog env, the build strips the te-track loader from /privacy, /terms and the static landing pages. Check `git diff public/` before committing; restore those files if the loader disappeared.
 - Landing pages have a 102,400-byte budget; /whatsapp-app-for-shopify sits about 10 bytes under it. Any addition there needs a matching cut.
 - A new blog post needs all four: post data in `src/data/blogPostsQ4.ts`, BLOG_SLUGS in `scripts/marketing-urls.mjs`, `public/blog/<slug>.jpg` and `.webp`, sources.ts entries; plus 3 links out and 3 in.
@@ -190,7 +194,7 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 
 - **Core or spam update running** (status.search.google.com): keep working, fix facts, but judge no positions and make no panic edits. Wait until a full week after it ends, then compare with the week before it began. A small drop (2 to 4) means leave it alone. A large one (4 to 29) means a deep review. The December 2026 core update was announced on 24 Nov and had not started on 7 Dec.
 - **Every Monday:** Search Console Insights (what is trending up, AI query groups and impression share if shown), pages with the best CTR and what they do well, AI report by page, rank tracker, backlinks, index state of the last 7 pages, owner actions still open.
-- **14-day rule:** no second rewrite of a page within 14 days, or nobody knows what worked.
+- **14-day rule:** no second rewrite of a page within 14 days, or nobody knows what worked. Before running any Fix row, check `git log -1 --format=%cs -- <data file>` and the page's `updated` date; if the page changed in the last 14 days, take the next row and say so in the agenda.
 - **Success is measured in this order:** signups, signup clicks, buyer clicks, buyer impressions. Report buyer and off-target separately, and buyer impressions with and without "zoko alternative" and "getkanal alternatives".
 - **Google searches:** Google bans automated querying. At most 5 searches a day, one at a time in the browser, never scripted. Plan them: one per New post, the rest for Fix pages.
 

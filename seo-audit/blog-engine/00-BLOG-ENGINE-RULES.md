@@ -37,7 +37,7 @@ A row is built only if all four pass. Record the proof in `seo-audit/<date>/ques
 | a. Buyer | The searcher runs a Shopify store, or will, and the post leads to a TopEdge AI module | The brief's "Product fit" line, checked against the docs and `public/llms-full.txt` today |
 | b. Demand | Real people ask it | Any one of: Search Console impressions for the query family; the question in People also ask or "People also search for" in a Google search done by hand; a Google Keyword Planner range above "0 to 10" (owner's Google Ads account, read only); Bing keyword research showing impressions; Google Trends showing non-zero interest in India over 12 months |
 | c. Winnable | Small sites hold some of positions 3 to 10 in India | One Google search by hand, in Chrome |
-| d. Not owned | No page of ours already gets impressions for the query | Search Console query + page (the OpenSEO connector, free calls); search the repo; open the live URL |
+| d. Not owned | No page of ours already gets impressions for the query, and no page of ours answers the same intent (19 Dec 2026: three posts split "best whatsapp app for shopify") | `seo-audit/QUERY-OWNERS.md` first; Search Console query + page (OpenSEO, free calls); grep titles and slugs in `src/data/blogPosts*.ts`; open the live URL. A post under 6 weeks old has no data yet: compare by title and intent. Same intent = improve the old page, skip the row |
 
 The trap list in DAILY-PROMPT section 5 still applies. Never target chatbot, bulk sender, BSP or Meta Flows keywords. The broadcast row targets "WhatsApp broadcast from Shopify", never "bulk message sender".
 
@@ -117,6 +117,9 @@ The brief gives the title, H1, description draft, canonical, query, questions, l
 - Record both checks in the calendar's Status column, e.g. `Done 15 Dec, abc123; indexed 29 Dec; 28-day: 40 impr`.
 
 ## 6. Refilling the calendar (every 4 weeks, or when 5 rows are left)
+
+Every new row passes test d against `seo-audit/QUERY-OWNERS.md` before it is written into the calendar, not on the day it runs (19 Dec 2026: three rows had to be blocked for overlap or off-target intent).
+
 
 1. Re-pull rival sitemaps with `python3 seo-audit/tools/rival-sitemaps.py <out.json>` and compare with the last saved file. Only the new slugs matter: they show what rivals started investing in.
 2. Pull Search Console questions that are 5 or more words long, with their page (free). Any buyer question we rank badly for, with no good page, is a candidate.

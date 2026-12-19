@@ -1,0 +1,57 @@
+# Mistakes register: what went wrong, and the rule that stops it (started 19 Dec 2026)
+
+Read every day (DAILY-PROMPT section 1, step 3b). Each row is a real mistake on this project, the damage it did or could do, and the check that now prevents it. Add a row the same day a new mistake is found. A rule here is enforced in the file named in the last column. If that file and this one differ, DAILY-PROMPT wins; fix this file.
+
+## A. Indexing and technical
+
+| # | Date | Mistake | Damage | Rule now | Enforced in |
+|---|---|---|---|---|---|
+| A1 | 15 Dec | A `<Helmet>` in a shared layout deleted the canonical, robots tag and schema while pages loaded | Google saw no canonical on home, pricing and rival pages | No Helmet outside a page component; check-head-survives runs in every build and live after deploy | CLAUDE.md, DAILY-PROMPT 11b A |
+| A2 | 7 Nov | Slash 301 rule turned on | Redirect loops on every path | Never turn on slash 301s | DAILY-PROMPT 10, netlify.toml comment |
+| A3 | 4 Dec | Prerender baked the video error fallback into every feature page | No video in the HTML Google read | Check the built HTML of changed pages, not the browser view | memory topedge-media-cdn |
+| A4 | Nov | A post missing from the hardcoded BLOG_SLUGS | Absent from sitemap and never prerendered while every check passed | A post ships only when all four places agree | DAILY-PROMPT 10 |
+| A5 | 13 Dec, 18 Dec | Two post objects joined on one line (`},  {`) | Old posts' sitemap dates moved to "today" (fake freshness) | `grep -n "^  },  {"` before commit; check `git diff public/sitemap.xml` | DAILY-PROMPT 10 |
+| A6 | repeated | A local build strips the tracking loader from static pages | Signups stop being counted on those pages | After a local build, restore every static page you did not mean to change; commit only intended files | DAILY-PROMPT 10 |
+| A7 | 19 Dec | The build ran as `npm run build:netlify; echo EXIT`, so a failed check still looked like exit 0 | A broken build could have been pushed | Never chain the build with `;`. Read the log: any line with ✖ or FAILED means the build failed | DAILY-PROMPT 10 |
+| A8 | 19 Dec | Removing a post dropped another post (bitespeed-pricing-india) below 3 inbound links | Build failed; the post would have lost link support | Retire checklist: run `npm run check:blog` after any removal, and add a real link where a post falls under 3 | DAILY-PROMPT 10 |
+
+## B. Content, overlap and Google policy
+
+| # | Date | Mistake | Damage | Rule now | Enforced in |
+|---|---|---|---|---|---|
+| B1 | Sep to Oct | Three posts targeted "best whatsapp app for shopify" | All stuck on page 2 to 3; Google could not pick one | One search, one owner page; overlap check before every New page; Monday cannibalisation check | QUERY-OWNERS.md, DAILY-PROMPT 11b D3, step 7a |
+| B2 | 7 Dec | Four planned pages duplicated pages we already had | Wasted days, near-duplicate URLs | Search the repo and open the live URL before planning a page | DAILY-PROMPT 1.7 |
+| B3 | 19 Dec | The new-post calendar still held a topic cut on 7 Dec (support apps), a near-duplicate (shared inbox) and an off-target "meaning" post (NDR) | Would have repeated B1 and the RTO-meaning trap | Every calendar row passes the overlap check before it is written; blocked rows marked in the calendar | blog-engine calendar, DAILY-PROMPT 7a |
+| B4 | Dec | 21 of 25 festival pages discovered but not indexed | The scaled-content signal Google penalises | New-page brake; never more than one New page a day | DAILY-PROMPT 0, 11 |
+| B5 | Sep to Nov | Off-target posts (shipping, SEO experts, trending products, RTO meaning) | Impressions from people who never buy | Buyer-only New slots; keep the old ones, never expand them | DAILY-PROMPT 11b D |
+| B6 | 19 Dec | A plan row scheduled a rewrite 11 days after the page changed | Breaks the 14-day rule; nobody can tell which change worked | Before running a Fix row, read the page's last change date in git; under 14 days, move the row | DAILY-PROMPT 11, PLAN-AND-LOG 9.4 |
+| B7 | 10 Dec | Titles reworded the query ("Fake COD Orders: How to Stop Them") | The searched phrase was missing from title and URL | Title, H1, slug and first sentence use the searched words | DAILY-PROMPT 7.1 |
+| B8 | 7 Nov | A redirect sent a removed page to an unrelated one | Google treats it as a soft 404 | 301 only to an equivalent page; otherwise 410 | public/_redirects comments, DAILY-PROMPT 11b D3 |
+
+## C. Facts and truth
+
+| # | Date | Mistake | Damage | Rule now | Enforced in |
+|---|---|---|---|---|---|
+| C1 | 5 Dec | A stale copy of a rule in two files stripped a correct "Meta Business Partner" badge | Real proof removed from a live page | DAILY-PROMPT is the only rule file; others point to it | DAILY-PROMPT header |
+| C2 | Nov | Getgabs shows USD to visitors outside India | Wrong price on a page | Read rival prices in the built-in browser, dated, on every billing view | DAILY-PROMPT 4 |
+| C3 | 25 Nov | Copy said "plus GST" after prices became GST-inclusive | Wrong price stated | Prices include 18% GST; grep for "plus GST" when prices change | DAILY-PROMPT 3 |
+| C4 | Nov | Impressions before 28 Sep used as a baseline | 90% were other businesses' Maps listings | Never compare with pre-28 Sep data; never judge the last 3 days | DAILY-PROMPT 11 |
+
+## D. Accounts, listings and outside tools
+
+| # | Date | Mistake | Damage | Rule now | Enforced in |
+|---|---|---|---|---|---|
+| D1 | 19 Dec | Work started in the Delitech org's "topedgeai-final" app, not the App Store app | The live listing's warnings were not fixed | App Store app = TopEdge AI partner org 4881970, app 353322401793; check the app name and install count before editing | DAILY-PROMPT 11c |
+| D2 | 19 Dec | Listing copy drafted to remembered limits (7 features) when the editor allows 5, alt text 64, terms 20 | Copy would not fit | Read the live editor's limits first, then write | DAILY-PROMPT 11c, SEO-AEO-REFERENCE 17 |
+| D3 | 19 Dec | Deck slides carried small Shopify logos | Listing rejection risk | Scan every listing image for the Shopify bag before upload | DAILY-PROMPT 11c |
+| D4 | 19 Dec | Full-sitemap IndexNow resend | Fine once; repeated, Bing treats it as noise | Changed URLs only; full resend only when the owner asks | DAILY-PROMPT 11b C |
+| D5 | 14 Dec | Paid OpenSEO calls | Credits spent the owner will not top up | Free calls only | DAILY-PROMPT 5.3 |
+
+## E. Process
+
+| # | Date | Mistake | Damage | Rule now | Enforced in |
+|---|---|---|---|---|---|
+| E1 | 19 Dec | The plan and skills still said "three compare boards a day" after the cap became two pages a day | A run could follow the stale cadence | Superseded sections are labelled SUPERSEDED in their heading; skills point to DAILY-PROMPT for cadence | PLAN-AND-LOG 3c and 8, skills |
+| E2 | 19 Dec | Project skills exist in two copies (repo `.claude/skills` and the parent folder's) | An edit to one copy drifts from the other | Edit both, then `diff -q` them | DAILY-PROMPT 1.5 |
+| E3 | 19 Dec | Plan section 9 ends on 1 Jan 2027 | Days after that have no rows | On Day 45, write the next plan from the review before running another day | DAILY-PROMPT 0 |
+| E4 | repeated | Memory said "section 8 is the live plan" after section 9 replaced it | A fresh session reads the wrong plan | Memory is point-in-time; the plan headings say which section is LIVE | memory, PLAN-AND-LOG headings |

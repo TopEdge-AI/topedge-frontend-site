@@ -10,7 +10,7 @@ description: Refresh a TopEdge AI two-way comparison board (/compare/<competitor
 
 # TopEdge AI compare board refresh (Track C)
 
-Owner request, 24 Nov 2026: make every comparison page as strong as wati.io/wati-vs-interakt and wati.io/wati-vs-aisensy, three boards a day, keeping our capability board exactly as it is. Read `.claude/skills/topedge-positioning/SKILL.md` before writing copy and `.claude/skills/google-search-policies/SKILL.md` before shipping.
+Owner request, 24 Nov 2026: make every comparison page as strong as wati.io/wati-vs-interakt and wati.io/wati-vs-aisensy, three boards a day, keeping our capability board exactly as it is. (Cadence: "three boards a day" ended; how many pages a day is DAILY-PROMPT section 0.) Read `.claude/skills/topedge-positioning/SKILL.md` before writing copy and `.claude/skills/google-search-policies/SKILL.md` before shipping.
 
 ## What WATI's pages do (read 24 Nov 2026), and what we copy
 | WATI section | Ours |
