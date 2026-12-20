@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { SITE_URL } from '../data/marketingSeo';
-import { ORG_ID, organizationJsonLd } from '../data/pageSeo';
+import { FULL_ORG_PATHS, ORG_ID, organizationJsonLd, organizationRefJsonLd } from '../data/pageSeo';
 import { shareCardFor } from '../data/shareCards';
 import { OG_IMAGE_ALT_DEFAULT, TITLE_SUFFIX_MAX } from '../data/seoContracts';
 
@@ -127,8 +127,15 @@ export default function MarketingSEO({
   if (!noIndex && !schemas.some((n) => n['@id'] === ORG_ID)) {
     schemas.push(organizationJsonLd());
   }
+  // Full Organization only on / and /about; a slim node with the same @id
+  // elsewhere. WebSite only on the home page (section 15 #1 and #2, 20 Dec 2026).
+  const isHome = !path || path === '/';
+  const fullOrg = (FULL_ORG_PATHS as readonly string[]).includes(isHome ? '/' : path);
+  const scoped = schemas
+    .filter((n) => isHome || n['@type'] !== 'WebSite')
+    .map((n) => (!fullOrg && n['@id'] === ORG_ID && n['@type'] === 'Organization' ? organizationRefJsonLd() : n));
   const seenIds = new Set<string>();
-  const uniqueSchemas = schemas.filter((n) => {
+  const uniqueSchemas = scoped.filter((n) => {
     const id = typeof n['@id'] === 'string' ? (n['@id'] as string) : null;
     if (!id) return true;
     if (seenIds.has(id)) return false;

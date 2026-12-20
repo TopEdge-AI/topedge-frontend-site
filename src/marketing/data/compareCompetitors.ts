@@ -237,7 +237,7 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
       competitor,
     })),
     matrixNote:
-      'Read 25 Nov 2026: bitespeed.co/pricing redirects to a demo request, and Bitespeed’s Shopify listing (B: WhatsApp, Voice, SMS & Chat, 4.6 from 408 reviews) shows “Free to install. Additional charges may apply.” with no plan prices or message rates. Rows we could not re-read that day are as checked in September 2026. Confirm live before purchase.',
+      'Read 25 Nov 2026: bitespeed.co/pricing redirects to a demo request, and Bitespeed’s Shopify listing (B: WhatsApp, Voice, SMS & Chat; 4.6 from 408 reviews then, 4.4 from 410 on 20 Dec 2026) shows “Free to install. Additional charges may apply.” with no plan prices or message rates. Rows we could not re-read that day are as checked in September 2026. Confirm live before purchase.',
     related: [
       { label: 'Bitespeed pricing in India', href: '/blog/bitespeed-pricing-india' },
       { label: 'Bitespeed alternative guide', href: '/blog/bitespeed-alternative-shopify-india' },
@@ -419,7 +419,7 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
       competitor,
     })),
     matrixNote:
-      'Read off updatrr.com/pricing on 26 Nov 2026: Growth $29.99/mo, Pro $49.99/mo, Pro AI $99.99/mo, 7-day no-card trial, country-wise prices inside its dashboard, annual pricing on request, and its pricing FAQ says Updatrr adds no markup on Meta’s fees (so the Meta line matches ours). Its Shopify listing (apps.shopify.com/prizma-updatrr) bills in USD, shows a 15-day trial on ProAI and 5.0 from 45 reviews that day. Capability rows reflect its publicly described Shopify-app surface, not its roadmap.',
+      'Read off updatrr.com/pricing on 26 Nov 2026: Growth $29.99/mo, Pro $49.99/mo, Pro AI $99.99/mo (unchanged on 20 Dec 2026), a no-card trial that was 7 days then and is 30 days on every plan on 20 Dec 2026, country-wise prices inside its dashboard, annual pricing on request, and its pricing FAQ says Updatrr adds no markup on Meta’s fees (so the Meta line matches ours). Its Shopify listing (apps.shopify.com/prizma-updatrr) bills in USD, showed 5.0 from 45 reviews that day and 4.9 from 51 on 20 Dec 2026. Capability rows reflect its publicly described Shopify-app surface, not its roadmap.',
     researchAsOf: 'Nov 2026',
     related: [
       { label: 'All comparisons', href: '/compare' },

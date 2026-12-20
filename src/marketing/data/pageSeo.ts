@@ -619,6 +619,26 @@ export function featureSoftwareJsonLd(opts: { name: string; description: string;
   };
 }
 
+/**
+ * Paths that carry the full Organization node (owner fix prompt, 20 Dec 2026;
+ * SEO-AEO-REFERENCE section 15 #2). Every other page carries a slim node with
+ * the same @id, so publisher and about still resolve to a name, URL and logo
+ * without repeating the address, hours and contact block on every page.
+ */
+export const FULL_ORG_PATHS = ['/', '/about'] as const;
+
+export function organizationRefJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': ORG_ID,
+    name: 'TopEdge AI',
+    url: SITE_URL,
+    logo: { '@type': 'ImageObject', url: ORG_LOGO_URL, width: 1024, height: 1024 },
+  };
+}
+
+/** WebSite markup belongs on the home page only (Google site names; section 15 #1). */
 export function websiteJsonLd() {
   return {
     '@context': 'https://schema.org',
@@ -659,7 +679,8 @@ export function webPageJsonLd(opts: {
         }
       : {}),
     inLanguage: 'en-IN',
-    isPartOf: { '@type': 'WebSite', '@id': WEBSITE_ID, name: 'TopEdge AI', url: SITE_URL },
+    // A reference only: the WebSite node itself is emitted on the home page alone.
+    isPartOf: { '@id': WEBSITE_ID },
     // Full SoftwareApplication+Product (with image + merchant offer fields) lives
     // on home/pricing/SEO topics via softwareApplicationJsonLd(). Compare pages
     // intentionally omit priced Offers so Merchant listings do not apply.

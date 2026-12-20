@@ -166,7 +166,13 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
   const hasFaqs = Boolean(page.faqs?.length);
   const hasRelated = Boolean(page.related?.length);
   const proof = page.proofTable;
-  const modifiedIso = featurePagesModifiedIso();
+  // A page's own content date, when its entry in productPages.ts carries
+  // `updated: 'YYYY-MM-DD'` (generate-sitemap.mjs reads the same field). Read
+  // without touching the ProductPage type: any edit to productPages.ts moves the
+  // shared date of every feature page (20 Dec 2026, shared-date trap). Whoever
+  // first sets `updated` adds it to the type in that same edit.
+  const ownDate = (page as { updated?: unknown }).updated;
+  const modifiedIso = typeof ownDate === 'string' ? ownDate : featurePagesModifiedIso();
   // Every feature hero now plays its launch film; the screen recording a page
   // used to carry is no longer on the page, so it gets no VideoObject either.
   const heroClip = clipFor(page.id, 'h');

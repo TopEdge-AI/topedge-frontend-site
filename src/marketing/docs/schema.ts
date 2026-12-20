@@ -54,7 +54,7 @@ function techArticle(article: DocArticle): Record<string, unknown> {
     image: [`${SITE_URL}/share/docs.jpg`, ...screenshotUrls(article)],
     author: ORG_REF,
     publisher: ORG_REF,
-    isPartOf: { '@type': 'WebSite', '@id': WEBSITE_ID, name: 'TopEdge AI', url: `${SITE_URL}/` },
+    isPartOf: { '@id': WEBSITE_ID },
     audience: { '@type': 'Audience', audienceType: 'Shopify merchants using WhatsApp' },
   };
 }

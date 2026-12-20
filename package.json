@@ -42,7 +42,7 @@
     "lint": "eslint . --fix",
     "preview": "vite preview",
     "capture-showcases": "node scripts/capture-showcases.mjs",
-    "check:blog": "node scripts/check-blog-links.mjs && node scripts/check-blog-sources.mjs",
+    "check:blog": "node scripts/check-blog-slugs.mjs && node scripts/check-blog-links.mjs && node scripts/check-blog-sources.mjs",
     "check:festivals": "node scripts/check-festival-templates.mjs",
     "check:links": "node scripts/check-internal-links.mjs",
     "check:blog-sources": "node scripts/check-blog-sources.mjs",

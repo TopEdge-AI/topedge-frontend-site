@@ -1,6 +1,6 @@
 ---
 name: topedge-landing-page
-description: Build or upgrade a TopEdge AI keyword landing page (SEO, AEO and ad-ready) in the static /lp design with product videos, the exact keyword in URL, title and H1, both pricing doors and Google-policy checks. Use for any page in PLAN-AND-LOG section 3b or any request for a "landing page" for a keyword.
+description: Build or upgrade a TopEdge AI keyword landing page (SEO, AEO and ad-ready) in the static /lp design with product videos, the exact keyword in URL, title and H1, both pricing doors and Google-policy checks. Use for any landing page named in PLAN-AND-LOG section 9 or QUERY-OWNERS.md, or any request for a "landing page" for a keyword.
 ---
 > **Precedence (5 December 2026).** `seo-audit/DAILY-PROMPT.md` is the one source of truth for
 > the rules. Where this skill disagrees with it, DAILY-PROMPT wins. This file is how-to for its
@@ -10,7 +10,7 @@ description: Build or upgrade a TopEdge AI keyword landing page (SEO, AEO and ad
 
 # TopEdge AI keyword landing page
 
-Landing pages own commercial product keywords ("whatsapp abandoned cart recovery app", "whatsapp app for shopify", "shopify cod app"). Blog posts keep "best X" and "how to" queries. One keyword, one owner page: check `seo-audit/2026-11-10/01-page-by-page-audit.csv` and PLAN-AND-LOG section 3b first. If a page already serves the intent, upgrade it instead of making a second one.
+Landing pages own commercial product keywords ("whatsapp abandoned cart recovery app", "whatsapp app for shopify", "shopify cod app"). Blog posts keep "best X" and "how to" queries. One keyword, one owner page: check `seo-audit/QUERY-OWNERS.md` first (the only owner map since 19 Dec 2026). If a page already serves the intent, upgrade it instead of making a second one.
 
 ## The design the owner chose (20 Nov 2026)
 
@@ -45,7 +45,7 @@ Every landing page uses the static design that was the Google Ads page (`/lp/sho
 
 ## Facts you may state (re-check before each page)
 - Canonical sentence: "TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite." The landing page's H1 names its one job (its keyword); the body says that job is one module of the suite. Rules: `.claude/skills/topedge-positioning/SKILL.md`.
-- Plans: Launch ₹1,999, Growth ₹3,999, Scale ₹6,499 a month plus GST on the website; $19, $39, $65 on the App Store. Orders: 100, 800, 1,500. Trial 14 days, 20 orders, 200 sends.
+- Plans: Launch ₹1,999, Growth ₹3,999, Scale ₹6,499 a month including 18% GST (₹1,694, ₹3,389, ₹5,508 before GST), billed in INR on the website; Shopify App Store: $19, $39, $65 a month in USD. Orders: 100, 800, 1,500. Trial 14 days, 20 orders, 200 sends.
 - COD confirmation on every plan; COD to prepaid and Journey Branch on Growth and up. No NDR handling, no partial COD, no Meta WhatsApp Flows.
 - Meta India: ₹0.8631 marketing, ₹0.1150 utility, billed per message (sources.ts `metaPricing`). Never "per conversation".
 - Shopify Messaging WhatsApp (read 20 Nov 2026): marketing only, abandoned browse, cart and checkout templates, marketing subscribers only, India $0.024 per message.

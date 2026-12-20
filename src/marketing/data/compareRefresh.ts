@@ -306,7 +306,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   bitespeed: {
-    updated: '2026-11-25',
+    updated: '2026-12-20',
     // Bitespeed publishes no message rate, so the default closing line about its markup would be unverified.
     closeTitle: 'See your bill before a sales call',
     closeHighlight: 'before a sales call',
@@ -345,7 +345,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     betterPick: [
       'You want AI voice calls for cart recovery and COD confirmation: Bitespeed’s listing names an AI voice agent, and TopEdge AI does not make calls.',
       'You want WhatsApp, SMS, email, Instagram and Messenger from one vendor’s inbox, with SMS campaigns as well.',
-      'Review history matters to you: Bitespeed is rated 4.6 from 408 reviews on the Shopify App Store (25 November 2026), and TopEdge AI has none yet.',
+      'Review history matters to you: Bitespeed is rated 4.4 from 410 reviews on the Shopify App Store (20 December 2026), and TopEdge AI has none yet.',
     ],
     priceRows: [
       { label: 'Entry price, monthly billing', topedge: '₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Not published (pricing page redirects to a demo request)' },
@@ -353,7 +353,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       { label: 'Shopify App Store', topedge: '$19, $39 or $65 a month, billed by Shopify', competitor: 'Free to install, additional charges not listed' },
       { label: 'India marketing message', topedge: '₹0.8631, Meta’s rate', competitor: 'Not published' },
       { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: 'Not shown on the listing' },
-      { label: 'Shopify App Store rating', topedge: 'No reviews yet', competitor: '4.6 from 408 reviews' },
+      { label: 'Shopify App Store rating', topedge: 'No reviews yet', competitor: '4.4 from 410 reviews (20 Dec 2026)' },
     ],
     priceNote:
       'Sources: bitespeed.co/pricing (a 301 redirect to bitespeed.co/request-demo), Bitespeed’s Shopify App Store listing “B: WhatsApp, Voice, SMS & Chat” and bitespeed.co. TopEdge AI prices include 18% GST on our site.',
@@ -377,7 +377,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'What do Shopify merchants rate Bitespeed?',
         answer:
-          'Bitespeed was rated 4.6 from 408 reviews on the Shopify App Store on 25 November 2026: 374 five-star and 23 one-star. TopEdge AI had no App Store reviews yet that day, so judge both on a trial with your own orders.',
+          'Bitespeed was rated 4.4 from 410 reviews on the Shopify App Store on 20 December 2026: 372 five-star and 28 one-star. TopEdge AI had no App Store reviews yet that day, so judge both on a trial with your own orders.',
       },
       {
         question: 'Does Bitespeed do COD confirmation?',
@@ -563,19 +563,15 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   updatrr: {
-    updated: '2026-11-26',
+    updated: '2026-12-20',
     heroSub:
       'Rupee plans from ₹1,999 with a 14-day trial, against Updatrr’s USD plans that keep AI replies and voice calls on the $99.99 tier.',
     verdict:
-      'Both pass Meta’s message rates through with no markup, so the bill comes down to the plan. TopEdge AI costs less at each tier: ₹1,999 a month including GST or $19 on the App Store, against Updatrr’s $29.99, and $65 against $99.99 at the top. Updatrr is the better pick when you want AI voice calls to confirm COD orders, or an app with 45 five-star reviews. Read 26 November 2026.',
+      'Both pass Meta’s message rates through with no markup, so the bill comes down to the plan. TopEdge AI costs less at each tier: ₹1,999 a month including GST or $19 on the App Store, against Updatrr’s $29.99, and $65 against $99.99 at the top. Updatrr is the better pick when you want AI voice calls to confirm COD orders, a longer free trial, or an app with App Store reviews (4.9 from 51). Prices read 26 November and again 20 December 2026, unchanged.',
     switchReasons: [
       {
         title: 'Less at every tier',
         body: 'On the Shopify App Store TopEdge AI is $19, $39 and $65 a month against Updatrr’s $29.99, $49.99 and $99.99. On topedgeai.com the same plans are ₹1,999, ₹3,999 and ₹6,499 including GST, billed in INR.',
-      },
-      {
-        title: 'Fourteen days on real COD orders',
-        body: 'TopEdge AI’s trial runs 14 days with 20 orders and 200 sends. Updatrr’s is 7 days on Growth and Pro, which may end before your first confirmed COD order is delivered.',
       },
       {
         title: 'More of the store in one plan',
@@ -598,7 +594,8 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     ],
     betterPick: [
       'You want an AI voice call to confirm COD orders or chase abandoned carts: Updatrr Pro AI includes AI voice calling, and TopEdge AI does not make calls.',
-      'Review history matters to you: Updatrr is rated 5.0 from 45 reviews on the Shopify App Store (26 November 2026), and TopEdge AI has none yet.',
+      'You want a longer trial: Updatrr gives 30 days free on every plan, no card needed (its pricing page and Shopify listing, 20 December 2026). TopEdge AI’s trial is 14 days with 20 orders and 200 sends.',
+      'Review history matters to you: Updatrr is rated 4.9 from 51 reviews on the Shopify App Store (20 December 2026), and TopEdge AI has none yet.',
     ],
     priceRows: [
       { label: 'Entry plan', topedge: 'Launch ₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Growth $29.99/mo, billed in USD' },
@@ -606,7 +603,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       { label: 'Top plan', topedge: 'Scale ₹6,499/mo incl. GST, or $65', competitor: 'Pro AI $99.99/mo' },
       { label: 'AI replies', topedge: 'Bring your own AI key, every plan', competitor: 'AI chatbot with human handover on Pro AI' },
       { label: 'Meta message fees', topedge: 'Meta’s rate, 0% markup', competitor: 'Meta’s rate, no markup (Updatrr’s pricing FAQ)' },
-      { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: '7 days, no card (15 days on ProAI per its Shopify listing)' },
+      { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: '30 days on every plan, no card (20 Dec 2026)' },
       { label: 'Billed yearly', topedge: '₹1,599/mo billed yearly', competitor: 'On request' },
     ],
     priceNote:
@@ -631,12 +628,12 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'Does Updatrr have a free trial?',
         answer:
-          'Yes, 7 days with no card on its website, and its Shopify listing shows 15 days on ProAI. TopEdge AI’s trial runs 14 days with 20 orders and 200 sends.',
+          'Yes, 30 days on every plan with no card, on its website and its Shopify listing (read 20 December 2026). That is longer than TopEdge AI’s 14-day trial with 20 orders and 200 sends.',
       },
       {
         question: 'What do Shopify merchants rate Updatrr?',
         answer:
-          'Updatrr WhatsApp AI Automation was rated 5.0 from 45 reviews on the Shopify App Store on 26 November 2026. TopEdge AI had no App Store reviews yet that day.',
+          'Updatrr WhatsApp AI Automation was rated 4.9 from 51 reviews on the Shopify App Store on 20 December 2026. TopEdge AI had no App Store reviews yet that day.',
       },
       {
         question: 'Is Updatrr or TopEdge AI better for COD orders?',

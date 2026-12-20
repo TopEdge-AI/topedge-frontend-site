@@ -61,6 +61,19 @@ const compareBoardDates = new Map(
 );
 
 /**
+ * A feature page's own content date (productPages.ts `updated`, directly under
+ * `featureSlug` or `path`), set only when that page's copy changed. Others keep
+ * the shared feature date (20 Dec 2026, shared-date trap).
+ */
+const featurePageDates = new Map(
+  [
+    ...fs
+      .readFileSync(path.join(root, 'src/marketing/data/productPages.ts'), 'utf8')
+      .matchAll(/^    path: '(\/[a-z0-9/-]+)',\n(?:    featureSlug: '[a-z0-9-]+',\n)?    updated: '(\d{4}-\d{2}-\d{2})'/gm),
+  ].map(([, p, updated]) => [p, updated]),
+);
+
+/**
  * A festival page's own content date (festivalTemplates.ts `updated`), set only
  * when that one page's copy changed. The other festival pages keep the shared
  * date, so editing Christmas does not move the lastmod of all 26.
@@ -131,6 +144,7 @@ function lastmodFor(p) {
   if (blogArchiveDates.has(p)) return blogArchiveDates.get(p);
   if (compareBoardDates.has(p)) return compareBoardDates.get(p);
   if (festivalDates.has(p)) return festivalDates.get(p);
+  if (featurePageDates.has(p)) return featurePageDates.get(p);
   if (docDates.has(p)) return docDates.get(p);
   if (p === '/') return dates.home || dates.featurePages;
   if (p === '/pricing') return dates.pricing;

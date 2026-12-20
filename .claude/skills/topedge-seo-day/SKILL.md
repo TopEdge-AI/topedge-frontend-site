@@ -14,7 +14,7 @@ The plan and log live in `seo-audit/PLAN-AND-LOG.md`. The prompt the owner paste
 
 ## 0. Before anything
 1. `git fetch`, `git status -sb`, `git log --oneline -10`. Other sessions push to `update-pricing`; Netlify deploys that branch. If the tree is dirty, tell the owner what is uncommitted first.
-2. Read PLAN-AND-LOG in full: sections 1 (goal, two tracks), 2 (routine), 3 (day table), 3b (landing page map), 5 (last log row), 6 (open items). Run the row labelled Day N (owner's count; Day 1 = 15 Nov 2026). If it is Done, run the next row that is not and say so in one line.
+2. Read the files DAILY-PROMPT section 1 lists, in full. In PLAN-AND-LOG: all of section 9 (the live plan; 9.4 is the day rows), the newest 3 rows of section 5 (the log) and section 6 (owner items). Sections 1 to 4 and 8 are history. Today's row is the first 9.4 row with no finished row in the section 5 log (Day 1 = 15 Nov 2026); say so in one line if you skip one.
 3. Read memory `topedge-seo-plan-nov15` and `feedback-ai-content-people-first`. The plan file wins over memory.
 4. Give the owner a five-line status (done per log, today's pages, what you need, blockers), then start.
 
@@ -30,9 +30,8 @@ The plan and log live in `seo-audit/PLAN-AND-LOG.md`. The prompt the owner paste
 - Before any New page or new section, apply DAILY-PROMPT 11b D2: it leads to one of our modules, the reader runs an Indian Shopify D2C store, and the topic is inside our own category. Lists of other categories' apps fail, even with a fits box.
 - A short buyer search (two to four words) whose owner page sits past position 25 needs earned links and App Store reviews, not a rewrite (11d). Authority is read from Search Console's Links report, never Ahrefs DR.
 
-## 0c. Topic boundary and authority (owner, 20 Dec 2026; rule text in DAILY-PROMPT gate 1, gate 5, 11b D2 and 11d)
-- Before any New page or new section, apply DAILY-PROMPT 11b D2: it leads to one of our modules, the reader runs an Indian Shopify D2C store, and the topic is inside our own category. Lists of other categories' apps fail, even with a fits box.
-- A short buyer search (two to four words) whose owner page sits past position 25 needs earned links and App Store reviews, not a rewrite (11d). Authority is read from Search Console's Links report, never Ahrefs DR.
+## 0d. Monday extras (DAILY-PROMPT v25, section 11)
+- PostHog funnel: signup_click to signup_complete over the last 28 days, read only; Bing Webmaster AI Performance report when the owner is signed in. Write both into the Monday PLAN-AND-LOG row.
 
 ## 1. Data (free tools only; OpenSEO paid calls are off since 14 Dec 2026, DAILY-PROMPT 5.3)
 - Google Search Status Dashboard (Ranking history): note any core or spam update in progress before reading Search Console numbers; never judge a page inside a rollout window.
@@ -56,13 +55,13 @@ Folder: `seo-audit/<YYYY-MM-DD>/page-audits/<short-name>/`.
 7. Before a New page: the overlap check (DAILY-PROMPT 11b D3 and step 7a) against `seo-audit/QUERY-OWNERS.md`. Same intent as an existing page means improve that page, not publish.
 
 ## 3. Track B: landing pages
-Only when a plan row names one. Use the `topedge-landing-page` skill and the map in PLAN-AND-LOG section 3b.
+Only when a plan row names one. Use the `topedge-landing-page` skill; the owner page for each keyword is in `seo-audit/QUERY-OWNERS.md` (the old PLAN-AND-LOG 3b map is history).
 
 ## 3c. Track C: compare boards
 Only when a plan row names one (the old "three a day" ended). Use the `topedge-compare-board` skill.
 
 ## 4. Off-page
-The day's item from the table. Drafts only; the owner sends, submits and signs in. At most 20 sends a week. Do-not-approach list: `seo-audit/2026-11-05/24-outreach-templates.md`.
+The day's item from PLAN-AND-LOG 9.5 and the link plan in DAILY-PROMPT 11d. Medium: weekly, not daily, from v25 (DAILY-PROMPT section 8). Drafts only; the owner sends, submits and signs in. At most 20 sends a week. Do-not-approach list: `seo-audit/2026-11-05/24-outreach-templates.md`.
 
 ## 5. Ship
 0. **Penalty-safety gate first** (`.claude/skills/google-search-policies/SKILL.md`, owner 26 Nov 2026): update calendar read, `fact-check.mjs` on every changed page with every UNTRACED line resolved, people-first and `content_quality.py`, spam table for the page type, honesty and technical checks. A page that fails any step does not ship.
@@ -71,14 +70,13 @@ The day's item from the table. Drafts only; the owner sends, submits and signs i
 3. Preview: `preview_start` name `topedge-dist` (port 4190); check each changed page renders, console clean.
 4. Commit with the attribution line, push `update-pricing`. One deploy a day unless the owner asks for more. Log-only commits carry `[skip netlify]`.
 5. Live check with curl (new text present, HTTP 200), re-run the on-page tool into `after/` with `?v=<date>`.
-6. `npm run indexnow -- <urls>` and OpenSEO `submit_indexnow_urls`; give the owner the full URLs for Search Console Request indexing.
-7. Log the day in PLAN-AND-LOG section 5, tick section 3, update owner items. Memory: new facts only.
+6. `npm run indexnow:changed -- --submit` on a build of the committed code (DAILY-PROMPT 10), and OpenSEO `submit_indexnow_urls` for the pages you edited only; give the owner the full URLs for Search Console Request indexing.
+7. Log the day in PLAN-AND-LOG section 5, mark the 9.4 row, update section 6 owner items, and add each page to the sign-off queue in its tier (DAILY-PROMPT section 0). Memory: new facts only.
 
 ## Never
-- Publish a page whose main query already has an owner in `seo-audit/QUERY-OWNERS.md`, or remove a post without the retire checklist (DAILY-PROMPT section 10).
 - Publish a page whose main query already has an owner in `seo-audit/QUERY-OWNERS.md`, or remove a post without the retire checklist (DAILY-PROMPT section 10).
 - Invent a number, a customer result or a competitor fact. Unknown means `[NEEDS REAL DATA]`.
 - Write bare "TopEdge", em dashes, or a year in a title unless the page was really rewritten that day (DAILY-PROMPT 7.1).
 - Touch the title on /blog/best-whatsapp-apps-for-shopify, or a /compare/* title outside the Track C template (topedge-compare-board skill).
-- Change the home page or feature pages beyond factual fixes (PLAN-AND-LOG section 1).
+- Change the home page or feature pages beyond factual fixes (DAILY-PROMPT 7.11).
 - Turn on slash 301s, paste gtag into index.html, add Product schema, or click Validate fix in Search Console.

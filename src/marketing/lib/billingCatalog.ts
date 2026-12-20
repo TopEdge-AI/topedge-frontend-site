@@ -322,11 +322,16 @@ export function inrAmountFromLabel(label: string): string {
   return rest.length ? `${whole}.${rest.join('')}` : whole;
 }
 
-/** priceValidUntil ~1 year out (schema freshness); recomputed at call time. */
-export function offerPriceValidUntil(from = new Date()): string {
-  const d = new Date(from);
-  d.setFullYear(d.getFullYear() + 1);
-  return d.toISOString().slice(0, 10);
+/**
+ * Fixed end date for the published prices (owner, 20 Dec 2026). It used to be
+ * build date + 1 year, so every build changed the Offer schema on 21 pages whose
+ * content had not changed and sent them to IndexNow daily (MISTAKES-REGISTER A11).
+ * Move it forward only when prices change or the date comes within 3 months.
+ */
+export const PRICES_VALID_UNTIL = '2027-12-31';
+
+export function offerPriceValidUntil(): string {
+  return PRICES_VALID_UNTIL;
 }
 
 /**

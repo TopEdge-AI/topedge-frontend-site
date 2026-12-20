@@ -629,7 +629,7 @@ https://topedgeai.com/compare/bitespeed
 
 TopEdge AI vs Bitespeed for Shopify India, read 25 Nov 2026: plans from ₹1,999/mo incl. GST and 0% Meta markup vs no published Bitespeed prices.
 
-Sourcing: Read 25 Nov 2026: bitespeed.co/pricing redirects to a demo request, and Bitespeed’s Shopify listing (B: WhatsApp, Voice, SMS & Chat, 4.6 from 408 reviews) shows “Free to install. Additional charges may apply.” with no plan prices or message rates. Rows we could not re-read that day are as checked in September 2026. Confirm live before purchase.
+Sourcing: Read 25 Nov 2026: bitespeed.co/pricing redirects to a demo request, and Bitespeed’s Shopify listing (B: WhatsApp, Voice, SMS & Chat; 4.6 from 408 reviews then, 4.4 from 410 on 20 Dec 2026) shows “Free to install. Additional charges may apply.” with no plan prices or message rates. Rows we could not re-read that day are as checked in September 2026. Confirm live before purchase.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
 - Bitespeed: No plan prices published: bitespeed.co/pricing redirects to a demo request, and the Shopify listing reads “Free to install. Additional charges may apply.” (read 25 Nov 2026)
@@ -684,7 +684,7 @@ https://topedgeai.com/compare/updatrr
 
 TopEdge AI vs Updatrr for Shopify India, read 26 Nov 2026: ₹1,999 INR plans and a 14-day trial vs Updatrr’s $29.99 USD plans, with AI on $99.99.
 
-Sourcing: Read off updatrr.com/pricing on 26 Nov 2026: Growth $29.99/mo, Pro $49.99/mo, Pro AI $99.99/mo, 7-day no-card trial, country-wise prices inside its dashboard, annual pricing on request, and its pricing FAQ says Updatrr adds no markup on Meta’s fees (so the Meta line matches ours). Its Shopify listing (apps.shopify.com/prizma-updatrr) bills in USD, shows a 15-day trial on ProAI and 5.0 from 45 reviews that day. Capability rows reflect its publicly described Shopify-app surface, not its roadmap.
+Sourcing: Read off updatrr.com/pricing on 26 Nov 2026: Growth $29.99/mo, Pro $49.99/mo, Pro AI $99.99/mo (unchanged on 20 Dec 2026), a no-card trial that was 7 days then and is 30 days on every plan on 20 Dec 2026, country-wise prices inside its dashboard, annual pricing on request, and its pricing FAQ says Updatrr adds no markup on Meta’s fees (so the Meta line matches ours). Its Shopify listing (apps.shopify.com/prizma-updatrr) bills in USD, showed 5.0 from 45 reviews that day and 4.9 from 51 on 20 Dec 2026. Capability rows reflect its publicly described Shopify-app surface, not its roadmap.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
 - Updatrr: 7-day free trial with no card, then $29.99, $49.99 or $99.99 a month (updatrr.com/pricing, read 26 Nov 2026; country-wise prices show inside its dashboard, and its Shopify listing shows a 15-day trial on ProAI)
