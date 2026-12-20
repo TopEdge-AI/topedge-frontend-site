@@ -8,7 +8,7 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-03',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-19',
+  blogPosts: '2026-12-20',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-07',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -43,7 +43,7 @@ export const BLOG_DATES_BY_SLUG = {
   "wati-alternative-shopify-india": "2026-12-13",
   "aisensy-alternative-shopify-india": "2026-12-09",
   "interakt-alternative-shopify-india": "2026-12-11",
-  "bitespeed-alternative-shopify-india": "2026-11-28",
+  "bitespeed-alternative-shopify-india": "2026-12-20",
   "whatsapp-template-rejected-meta-shopify-fix": "2026-12-19",
   "whatsapp-opt-in-shopify-india": "2026-10-21",
   "updatrr-alternative-shopify-india": "2026-12-17",

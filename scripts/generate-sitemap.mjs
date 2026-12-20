@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { getSitemapPaths, loadDocsContent, docPathFor } from './marketing-urls.mjs';
+import { getSitemapPaths, loadDocsContent, docPathFor, BLOG_PAGE_SIZE } from './marketing-urls.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -73,7 +73,62 @@ const festivalDates = new Map(
   ].map(([, slug, updated]) => [`/whatsapp-festival-templates/${slug}`, updated]),
 );
 
+/**
+ * Blog archive pages (/blog, /blog/page/N, /blog/category/<slug>) date from the
+ * posts they actually show, not from the last edit of the blog data files
+ * (20 Dec 2026: one factual fix to one post moved all 11 archive pages to that
+ * day, though 10 of them were byte-identical; DAILY-PROMPT 10, shared-date trap;
+ * MISTAKES-REGISTER A10). Mirrors src/pages/Blog.tsx: posts sorted by publish
+ * date, newest first, hiddenFromMarketing left out, BLOG_PAGE_SIZE a page;
+ * categories grouped by BLOG_CATEGORIES.matches in blogCategories.ts.
+ * A page's date is the newest `updated` (or `date`) of the posts on it. The
+ * paginated pages also take the newest publish date of any post, because a new
+ * post shifts every card down one slot. stamp-date-modified.mjs then copies the
+ * lastmod into each archive page's WebPage dateModified.
+ */
+function loadBlogArchiveDates() {
+  const src = ['blogPosts.ts', 'blogPostsQ4.ts', 'blogPostsRoundups.ts']
+    .map((f) => path.join(root, 'src/data', f))
+    .filter((f) => fs.existsSync(f))
+    .map((f) => fs.readFileSync(f, 'utf8'))
+    .join('\n');
+  const posts = [];
+  for (const block of src.split(/\n  \{\n    id:\s*\d+/).slice(1)) {
+    const slug = block.match(/\n    slug:\s*'([^']+)'/)?.[1];
+    const date = block.match(/\n    date:\s*'(\d{4}-\d{2}-\d{2})'/)?.[1];
+    if (!slug || !date) continue;
+    if (/\n    hiddenFromMarketing:\s*true/.test(block)) continue;
+    const updated = block.match(/\n    updated:\s*'(\d{4}-\d{2}-\d{2})'/)?.[1];
+    const category = block.match(/\n    category:\s*'([^']+)'/)?.[1] || '';
+    posts.push({ slug, date, modified: updated && updated > date ? updated : date, category });
+  }
+  if (!posts.length) return new Map();
+  posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  const newest = (list) => list.reduce((m, x) => (x > m ? x : m), '');
+  const newestPublish = newest(posts.map((x) => x.date));
+  const byPath = new Map();
+  const pages = Math.max(1, Math.ceil(posts.length / BLOG_PAGE_SIZE));
+  for (let n = 1; n <= pages; n++) {
+    const slice = posts.slice((n - 1) * BLOG_PAGE_SIZE, n * BLOG_PAGE_SIZE);
+    const d = newest([newestPublish, ...slice.map((x) => x.modified)]);
+    byPath.set(n === 1 ? '/blog' : `/blog/page/${n}`, d);
+  }
+  const catFile = path.join(root, 'src/marketing/data/blogCategories.ts');
+  if (fs.existsSync(catFile)) {
+    const cats = fs.readFileSync(catFile, 'utf8');
+    for (const m of cats.matchAll(/slug:\s*'([^']+)'[\s\S]*?matches:\s*\[([^\]]*)\]/g)) {
+      const matches = [...m[2].matchAll(/'([^']+)'/g)].map((x) => x[1]);
+      const inCat = posts.filter((x) => matches.includes(x.category));
+      if (inCat.length) byPath.set(`/blog/category/${m[1]}`, newest(inCat.map((x) => x.modified)));
+    }
+  }
+  return byPath;
+}
+
+const blogArchiveDates = loadBlogArchiveDates();
+
 function lastmodFor(p) {
+  if (blogArchiveDates.has(p)) return blogArchiveDates.get(p);
   if (compareBoardDates.has(p)) return compareBoardDates.get(p);
   if (festivalDates.has(p)) return festivalDates.get(p);
   if (docDates.has(p)) return docDates.get(p);

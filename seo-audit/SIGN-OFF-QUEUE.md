@@ -45,3 +45,4 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 32 | https://topedgeai.com/pricing/meta-rates | 2026-11-30 | `2026-11-30/review/meta-rates.md` | yes |  |  |
 | 33 | https://topedgeai.com/ | 2026-11-30 | `2026-11-30/review/home.md` |  |  |  |
 | 34 | https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india | 2026-11-30 | `2026-11-30/review/ai-whatsapp-chatbot-for-shopify-india.md` |  |  |  |
+| 35 | https://topedgeai.com/blog/bitespeed-alternative-shopify-india | 2026-12-20 | `2026-12-20/review/bitespeed-alternative-shopify-india.md` |  |  | Day 33 Fix: small factual fix (dates, Bitespeed rating 4.4 from 410, demo page wording) plus gate 5 "Not ideal for" and "Pair it with" lines |
