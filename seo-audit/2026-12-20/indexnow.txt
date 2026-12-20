@@ -1,0 +1,58 @@
+
+> topedge-frontend@1.0.0 indexnow:changed
+> node scripts/indexnow-changed.mjs --submit
+
+23 of 163 sitemap pages changed since the last IndexNow submission
+  https://topedgeai.com/
+  https://topedgeai.com/pricing
+  https://topedgeai.com/blog/page/3
+  https://topedgeai.com/blog/category/comparisons
+  https://topedgeai.com/blog/category/cod-rto
+  https://topedgeai.com/blog/category/ai-and-inbox
+  https://topedgeai.com/blog/category/growth
+  https://topedgeai.com/tools/best-whatsapp-tool-for-shopify
+  https://topedgeai.com/tools/rto-cost-calculator
+  https://topedgeai.com/tools/cart-recovery-calculator
+  https://topedgeai.com/tools/whatsapp-link-generator
+  https://topedgeai.com/whatsapp-templates
+  https://topedgeai.com/whatsapp-festival-templates
+  https://topedgeai.com/whatsapp-festival-templates/new-year
+  https://topedgeai.com/whatsapp-festival-templates/makar-sankranti-pongal
+  https://topedgeai.com/whatsapp-festival-templates/diwali
+  https://topedgeai.com/whatsapp-festival-templates/christmas
+  https://topedgeai.com/whatsapp-journey-examples
+  https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery
+  https://topedgeai.com/whatsapp-journey-examples/cod-confirmation
+  https://topedgeai.com/whatsapp-journey-examples/cod-to-prepaid
+  https://topedgeai.com/whatsapp-journey-examples/order-status-updates
+  https://topedgeai.com/blog/bitespeed-alternative-shopify-india
+IndexNow → https://api.indexnow.org/indexnow
+Host: topedgeai.com
+URLs (23):
+  https://topedgeai.com/
+  https://topedgeai.com/pricing
+  https://topedgeai.com/blog/page/3
+  https://topedgeai.com/blog/category/comparisons
+  https://topedgeai.com/blog/category/cod-rto
+  https://topedgeai.com/blog/category/ai-and-inbox
+  https://topedgeai.com/blog/category/growth
+  https://topedgeai.com/tools/best-whatsapp-tool-for-shopify
+  https://topedgeai.com/tools/rto-cost-calculator
+  https://topedgeai.com/tools/cart-recovery-calculator
+  https://topedgeai.com/tools/whatsapp-link-generator
+  https://topedgeai.com/whatsapp-templates
+  https://topedgeai.com/whatsapp-festival-templates
+  https://topedgeai.com/whatsapp-festival-templates/new-year
+  https://topedgeai.com/whatsapp-festival-templates/makar-sankranti-pongal
+  https://topedgeai.com/whatsapp-festival-templates/diwali
+  https://topedgeai.com/whatsapp-festival-templates/christmas
+  https://topedgeai.com/whatsapp-journey-examples
+  https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery
+  https://topedgeai.com/whatsapp-journey-examples/cod-confirmation
+  https://topedgeai.com/whatsapp-journey-examples/cod-to-prepaid
+  https://topedgeai.com/whatsapp-journey-examples/order-status-updates
+  https://topedgeai.com/blog/bitespeed-alternative-shopify-india
+✅ Key live: https://topedgeai.com/db2d3b12e5f047e48445607a75862b1f.txt
+Response: HTTP 200
+✅ Submitted. Verify in Bing Webmaster Tools → URL Submission / IndexNow.
+Recorded 163 fingerprints in seo-audit/indexnow-state.json
