@@ -26,6 +26,14 @@ The plan and log live in `seo-audit/PLAN-AND-LOG.md`. The prompt the owner paste
 - No monospace or `<code>` styling in articles; paths and file names use the body font.
 - Question-first structure (owner, 24 Nov 2026): research real questions (GSC queries, People Also Ask, free keyword tools in DAILY-PROMPT 5.3); the first H2 above the list or body is the main searched question with a one-line direct answer; list entries are numbered "1. Name: best for Y" with a spec box; a "Which X is best for your Y?" section answers long-tail queries in one line each; FAQ heading is "Frequently asked questions about <topic>" (`faqHeading`), numbered questions, answers start with Yes/No or the answer. Full rule: DAILY-PROMPT sections 6.4 and 7; FAQs have no minimum (7.5).
 
+## 0c. Topic boundary and authority (owner, 20 Dec 2026; rule text in DAILY-PROMPT gate 1, gate 5, 11b D2 and 11d)
+- Before any New page or new section, apply DAILY-PROMPT 11b D2: it leads to one of our modules, the reader runs an Indian Shopify D2C store, and the topic is inside our own category. Lists of other categories' apps fail, even with a fits box.
+- A short buyer search (two to four words) whose owner page sits past position 25 needs earned links and App Store reviews, not a rewrite (11d). Authority is read from Search Console's Links report, never Ahrefs DR.
+
+## 0c. Topic boundary and authority (owner, 20 Dec 2026; rule text in DAILY-PROMPT gate 1, gate 5, 11b D2 and 11d)
+- Before any New page or new section, apply DAILY-PROMPT 11b D2: it leads to one of our modules, the reader runs an Indian Shopify D2C store, and the topic is inside our own category. Lists of other categories' apps fail, even with a fits box.
+- A short buyer search (two to four words) whose owner page sits past position 25 needs earned links and App Store reviews, not a rewrite (11d). Authority is read from Search Console's Links report, never Ahrefs DR.
+
 ## 1. Data (free tools only; OpenSEO paid calls are off since 14 Dec 2026, DAILY-PROMPT 5.3)
 - Google Search Status Dashboard (Ranking history): note any core or spam update in progress before reading Search Console numbers; never judge a page inside a rollout window.
 - Search Console through OpenSEO (project `852f0ce0-39cf-43e3-9b80-84ff3449a4a8`): `inspect_urls` for yesterday's pages; striking-distance list (query + page, country `ind`, last 28 days, minPosition 8, minImpressions 3, query notContains `spa`). Ignore local junk (restaurants, salons, massage).

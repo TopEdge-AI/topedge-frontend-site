@@ -34,10 +34,12 @@ A row is built only if all four pass. Record the proof in `seo-audit/<date>/ques
 
 | Test | Pass when | Free proof |
 |---|---|---|
-| a. Buyer | The searcher runs a Shopify store, or will, and the post leads to a TopEdge AI module | The brief's "Product fit" line, checked against the docs and `public/llms-full.txt` today |
+| a. Buyer, inside the topic boundary | The searcher runs a Shopify D2C store in India (or chooses tools for one), the post leads to a TopEdge AI module they could switch on this week, and the topic is inside our own category (DAILY-PROMPT gate 1, gate 5, 11b D2, 20 Dec 2026). A "best X apps" list for another category fails even with a fits box | The brief's "Product fit" line, checked against the docs and `public/llms-full.txt` today, plus one line naming the module |
 | b. Demand | Real people ask it | Any one of: Search Console impressions for the query family; the question in People also ask or "People also search for" in a Google search done by hand; a Google Keyword Planner range above "0 to 10" (owner's Google Ads account, read only); Bing keyword research showing impressions; Google Trends showing non-zero interest in India over 12 months |
 | c. Winnable | Small sites hold some of positions 3 to 10 in India | One Google search by hand, in Chrome |
 | d. Not owned | No page of ours already gets impressions for the query, and no page of ours answers the same intent (19 Dec 2026: three posts split "best whatsapp app for shopify") | `seo-audit/QUERY-OWNERS.md` first; Search Console query + page (OpenSEO, free calls); grep titles and slugs in `src/data/blogPosts*.ts`; open the live URL. A post under 6 weeks old has no data yet: compare by title and intent. Same intent = improve the old page, skip the row |
+
+**Short buyer searches need authority, not a new post (DAILY-PROMPT 11d, 20 Dec 2026).** If the main query is two to four words and its owner page sits past position 25, the gap is links and App Store reviews: skip the row and note it for the link plan. New slots go to longer, specific questions that a page can win on content.
 
 The trap list in DAILY-PROMPT section 5 still applies. Never target chatbot, bulk sender, BSP or Meta Flows keywords. The broadcast row targets "WhatsApp broadcast from Shopify", never "bulk message sender".
 
@@ -122,6 +124,7 @@ Every new row passes test d against `seo-audit/QUERY-OWNERS.md` before it is wri
 2. Pull Search Console questions that are 5 or more words long, with their page (free). Any buyer question we rank badly for, with no good page, is a candidate.
 3. For each candidate:
    - write which TopEdge AI module it leads to. No module, no row.
+   - check the topic boundary (DAILY-PROMPT 11b D2): reader is an Indian Shopify D2C operator, topic inside our own category. Rival blogs publish outside their category too (shipping, SEO, agencies); copying those topics is how our off-target posts started, so never take a row from a rival list without this check.
    - check it against the trap list.
 4. **One post per buyer question, never a cluster in a row (changed 19 Dec 2026).** The old rule "publish clusters of 3 to 5" made several posts on one theme in a row, which is how near-twins appear. A candidate that shares a head term with an existing page becomes a section on that page, not a new row. Space any two new posts on the same topic at least 4 weeks apart, so Search Console shows whether the first one works before the second is written.
 5. Write each brief in the same format as `02-...` and add the rows to the end of the calendar. Log the refill in PLAN-AND-LOG.
