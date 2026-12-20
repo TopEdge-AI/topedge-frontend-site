@@ -33,3 +33,22 @@ The substance is strong, about 9 out of 10. What keeps the total down is interna
 9. Line 216: rename the heading to "Solid warm yellow".
 
 Who can change it: the `~/.claude/skills` copy can be edited from this computer. The claude.ai account upload changes only when the owner uploads a new file (memory: blog-sop-skill-two-copies).
+
+## v3 (20 Dec 2026, same day): fixes applied, re-scored 9.4 / 10
+
+Owner asked to fix every low-scoring area. The edits are in `~/.claude/skills/topedge-ai-blog-engineering-ui-ux-and-editorial-publishing-sop/SKILL.md`. That file went from 2,373 to 2,442 lines, sha256 `4909eb9e…`, and is packaged as `seo-audit/2026-12-20/topedge-ai-blog-engineering-ui-ux-and-editorial-publishing-sop-v3-20-dec-2026.skill`. The v2 backup is in `skill-v2-backup/`. Nothing was cut. A script confirmed that every v2 line is still there word for word, except the 19 lines that carried a wrong fact or a contradiction. Each of those was rewritten in place with the correction. No em dashes.
+
+| Area | v2 | v3 | What changed |
+|---|---|---|---|
+| Business facts | 7.0 | 9.5 | Full ground-truth block from DAILY-PROMPT 3 and topedge-positioning: the canonical sentence, modules, INR prices including GST with ex-GST figures, the App Store door, order caps, trial, Growth-only features, 0% markup, integrations, bylines, one email, unknowns, the full "never claim" list. ICP corrected to 100 to 1,500 orders |
+| UI and theme | 8.0 | 9.5 | New Phase 1 section 0 with the live site values read from blog.css, marketing.css and DESIGN-SYSTEM.md: colours, type scale, reading width per breakpoint, fixed components (answer box, FAQ cards, contents rail, BlogEndCta, breadcrumb), "AI-like" patterns to avoid. 2A width, 5A box (solid, no stripe), 6 hover (no motion) and 7A FAQ (always open on our site) are marked where they appear |
+| Internal consistency | 5.0 | 9.0 | Precedence order and a "Known differences, settled" list at the top. The FAQ count is the same everywhere (no minimum, 9 at most). The site-wide brief carries a precedence note, and its title, keyword, deploy, Product and description lines are each marked |
+| Technical SEO | 8.5 | 9.5 | Build grep covers ✘ and [ERROR], plus the local env vars. 5.7 adds the shared-date, archive-date and priceValidUntil traps. 5.9 redirects match DAILY-PROMPT 10. Author-page status is stated truthfully |
+| AEO and GEO | 9.0 | 9.5 | Google-Extended clarified (Gemini training and grounding only, not AI Overviews eligibility). FAQPage noted as earning no rich result since May 2026 |
+| Editorial | 8.5 | 9.5 | Rule 16 now allows one dated "checked" or "read" word per fact (gate 4), one form per post |
+| Ease of use | 6.0 | 8.5 | Phase order explained in the index. The brief is still long (kept in full by the owner's rule), so it loses a little |
+| Google policy fit, process | 9.5 | 9.5 | Unchanged |
+
+What still holds it below 10: the brief is long, and the file has to be read in parts every session (owner rule: never shorten it). There are two open owner decisions: pinning priceValidUntil, and author ProfilePage pages.
+
+The claude.ai upload is still v2 until the owner uploads the v3 file.
