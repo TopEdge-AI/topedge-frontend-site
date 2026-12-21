@@ -1,0 +1,32 @@
+== /private/tmp/claude-501/s/087529008573/scratchpad/dist-before /blog/cod-to-prepaid-whatsapp-shopify-india
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          35/100 (higher = worse)
+  Tokens:              24576 (2188 unique)
+  Flags:               repetitive
+== dist /blog/cod-to-prepaid-whatsapp-shopify-india
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          35/100 (higher = worse)
+  Tokens:              25170 (2232 unique)
+  Flags:               repetitive
+== /private/tmp/claude-501/s/087529008573/scratchpad/dist-before /blog/whatsapp-abandoned-cart-recovery-shopify
+Overall quality:       96/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          30/100 (higher = worse)
+  Tokens:              24140 (2454 unique)
+  Flags:               repetitive
+== dist /blog/whatsapp-abandoned-cart-recovery-shopify
+Overall quality:       96/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          30/100 (higher = worse)
+  Tokens:              24147 (2454 unique)
+  Flags:               repetitive

@@ -39,6 +39,7 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 20 | (listed in the file) | 2026-12-07 | `2026-12-07/review/compare-shopify-messaging.md` | not in the top-50 export |  |  |
 | 31 | https://topedgeai.com/blog/whatsapp-business-api-pricing-india | 2026-11-30 | `2026-11-30/review/whatsapp-business-api-pricing-india.md` | not in the top-50 export |  |  |
 | 35 | https://topedgeai.com/blog/bitespeed-alternative-shopify-india | 2026-12-20 | `2026-12-20/review/bitespeed-alternative-shopify-india.md` | not in the top-50 export |  | Day 33 Fix: small factual fix (dates, Bitespeed rating 4.4 from 410, demo page wording) plus gate 5 "Not ideal for" and "Pair it with" lines |
+| 36 | https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india | 2026-12-21 | `2026-12-21/review/cod-to-prepaid-whatsapp-shopify-india.md` | 206 (28 days to 18 Dec) |  | Day 34 Fix. Replaces row 24: signing this clears both. The Shopify Flow steps are from Shopify's help pages and were not run in a store |
 
 ### Tier 2: quick batch clear
 
@@ -55,3 +56,4 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 26 | (listed in the file) | 2026-12-03 | `2026-12-03/review/day-16b-four-pages.md` | not in the top-50 export |  |  |
 | 28 | https://topedgeai.com/blog/facebook-ads-cost-india-by-category | 2026-12-02 | `2026-12-02/review/facebook-ads-cost-india-by-category.md` | not in the top-50 export |  |  |
 | 34 | https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india | 2026-11-30 | `2026-11-30/review/ai-whatsapp-chatbot-for-shopify-india.md` | not in the top-50 export |  |  |
+| 37 | https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify | 2026-12-21 | `2026-12-21/review/cart-recovery-messaging-limit.md` | one sentence |  | Day 34: Meta changed its messaging limit page on 17 Dec |

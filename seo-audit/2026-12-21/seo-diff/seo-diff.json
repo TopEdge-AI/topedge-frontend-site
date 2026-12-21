@@ -1,0 +1,28 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-21",
+ "results": [
+  {
+   "route": "/blog/whatsapp-abandoned-cart-recovery-shopify",
+   "hard": [],
+   "soft": [],
+   "words": [
+    6454,
+    6458
+   ]
+  },
+  {
+   "route": "/blog/cod-to-prepaid-whatsapp-shopify-india",
+   "hard": [],
+   "soft": [
+    "h2 added (1): Can Shopify Flow convert COD orders to prepaid?",
+    "h3 added (1): Change the courier booking to prepaid as well",
+    "words: 5413 → 5817 (+404)"
+   ],
+   "words": [
+    5413,
+    5817
+   ]
+  }
+ ]
+}

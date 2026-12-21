@@ -392,12 +392,12 @@ const COD_PREPAID_FAQS: Faq[] = [
   {
     question: 'How do you convert COD orders to prepaid?',
     answer:
-      'Confirm the COD order on WhatsApp first, then send a separate message with a payment link and a small incentive to the orders worth converting. Hold dispatch until the payment clears or the buyer confirms COD, then mark the Shopify order as paid. On Meta\u2019s India card the confirmation costs \u20b90.1150 and the offer \u20b90.8631.',
+      'Confirm the COD order on WhatsApp first, then send a separate message with a payment link and a small incentive to the orders worth converting. Hold dispatch until the payment clears or the buyer confirms COD, then make sure the original order is marked as paid or replaced, so it never ships twice. On Meta\u2019s India card the confirmation costs \u20b90.1150 and the offer \u20b90.8631.',
   },
   {
     question: 'What is a good COD to prepaid conversion rate?',
     answer:
-      'No one publishes a verified benchmark with a named sample, so use your own break-even instead. On Growth at 500 COD orders a month, 63 converted orders a month cover the plan and the messages on the \u20b968 fee saving alone, which is 12.6% of COD orders. Measure the rate as converted orders divided by orders offered the link.',
+      'One that beats your own break-even. On TopEdge AI Growth at 500 COD orders a month, with the link offered to 200 of them, 63 paid orders cover the plan and Meta’s fees on the ₹68 fee saving alone: 31.5% of the orders offered. Published rates name no sample, so measure paid orders divided by orders offered the link.',
   },
   {
     question: 'How big a prepaid discount can I offer without losing money?',
@@ -422,7 +422,7 @@ const COD_PREPAID_FAQS: Faq[] = [
   {
     question: 'How do I set COD charges in Shopify?',
     answer:
-      'Not from Shopify\u2019s payment settings. Shopify treats cash on delivery as a manual payment method, and its Help Center describes no fee field for one (checked 27 November 2026), so a COD charge needs a checkout app or a fee app. You can deactivate COD entirely under Settings, then Payments, but most Indian stores keep it and filter it instead.',
+      'Not from Shopify\u2019s payment settings. Shopify treats cash on delivery as a manual payment method, and its Help Center describes no fee field for one (checked 21 December 2026), so a COD charge needs a checkout app or a fee app. You can deactivate COD entirely under Settings, then Payments, but most Indian stores keep it and filter it instead.',
   },
   {
     question: 'Which TopEdge AI plan includes COD to prepaid?',
@@ -2085,11 +2085,11 @@ ${faqHtml(UPDATRR_FAQS)}
       'Keep the offer out of the confirmation. A confirm-or-cancel message costs ₹0.1150 as utility; adding the discount makes every one of them ₹0.8631 marketing.',
       'The offer is a marketing template, so Meta’s per-user limit can block it before it is delivered. A blocked send returns error 131049 and needs a 24-hour wait.',
       'Target the ₹500 to ₹1,000 band first, not the biggest orders. Shipway put that band at 28% RTO against 24% above ₹1,000.',
-      'Meta’s INR card effective 1 January 2027, checked 4 December 2026, keeps India at ₹0.8631 marketing and ₹0.1150 utility.',
+      'Meta’s pricing page, checked 21 December 2026, lists no change to India’s INR rates on 1 January 2027: ₹0.8631 marketing and ₹0.1150 utility.',
     ],
     slug: 'cod-to-prepaid-whatsapp-shopify-india',
     date: '2026-10-22',
-    updated: '2026-12-04',
+    updated: '2026-12-21',
     readTime: '14 min',
     category: 'COD',
     author: 'Moksh Patel',
@@ -2110,7 +2110,7 @@ ${faqHtml(UPDATRR_FAQS)}
     faqs: COD_PREPAID_FAQS,
     content: `
 ${verdict(`<p><strong>To convert COD to prepaid on Shopify, confirm the order on WhatsApp first, then send the payment link as a separate second message to the orders worth converting.</strong> The confirmation is a utility template at ₹0.1150. The offer is a marketing template at ₹0.8631. Each converted order saves you about ₹68 in COD fee and amortised RTO before a single avoided return is counted. Hold dispatch until the payment clears or the buyer confirms COD. Rates read on Meta’s card on 4 December 2026, including the card that takes effect on 1 January 2027.</p>
-<p>To see what a returned parcel costs your store first, use the <a href="/tools/rto-cost-calculator">RTO cost calculator</a>. The wider playbook is in <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO in ecommerce</a>.</p>`)}
+<p>TopEdge AI is our own app, and it is one of the setups compared below. To see what a returned parcel costs your store first, use the <a href="/tools/rto-cost-calculator">RTO cost calculator</a>. The wider playbook is in <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO in ecommerce</a>.</p>`)}
 
 <p>Every Indian D2C brand knows prepaid orders behave better. Few can say what one is worth in rupees, which is why the prepaid discount is usually picked by feel and quietly dropped when nobody can prove it paid.</p>
 
@@ -2120,7 +2120,7 @@ ${verdict(`<p><strong>To convert COD to prepaid on Shopify, confirm the order on
 <li><strong>Confirm.</strong> A utility template with Confirm and Cancel buttons, minutes after the order.</li>
 <li><strong>Qualify.</strong> Pick the confirmed orders worth an offer: the ₹500 to ₹1,000 band, pincodes that refuse often, repeat refusers.</li>
 <li><strong>Offer.</strong> A second message with a payment link and an incentive under ₹68.</li>
-<li><strong>Hold and sync.</strong> Ship once the payment clears or the buyer confirms COD, and mark the Shopify order as paid.</li>
+<li><strong>Hold and sync.</strong> Ship once the payment clears or the buyer keeps COD. Then make sure the original order is either marked as paid or cancelled and replaced, so it never ships twice.</li>
 </ol>
 <p>The rest of this guide is the arithmetic behind each step, the template copy, and the two things that quietly break the flow: the wrong message category, and Meta’s per-user cap on the offer.</p>
 
@@ -2154,7 +2154,7 @@ ${verdict(`<p><strong>To convert COD to prepaid on Shopify, confirm the order on
 </div>
 
 <h2>What a converted COD order is worth: about ₹68</h2>
-<p>Two cost lines disappear the moment an order is paid for, and <a href="https://shipping.amazon.in/blog/true-cost-of-shipping-per-order-india" target="_blank" rel="noopener noreferrer">Amazon Shipping India publishes both</a> in its worked unit-economics breakdown (checked 26 November 2026).</p>
+<p>Two cost lines disappear the moment an order is paid for, and <a href="https://shipping.amazon.in/blog/true-cost-of-shipping-per-order-india" target="_blank" rel="noopener noreferrer">Amazon Shipping India publishes both</a> in its worked unit-economics breakdown (checked 21 December 2026).</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Cost line on a COD order</th><th>Typical figure</th><th>Still there if prepaid?</th></tr></thead>
@@ -2256,9 +2256,27 @@ COD hi theek hai? Koi baat nahin, hum waise hi bhej denge.</p>
 </div>
 <p>Every template needs Meta approval before it can send, and the category is assigned by Meta, not by you. Put a discount in template 1 and Meta will reclassify it as marketing, which is the whole trap above. Our own library is at <a href="/whatsapp-journey-examples/cod-to-prepaid">the COD to prepaid journey example</a>.</p>
 
+<h2>Can Shopify Flow convert COD orders to prepaid?</h2>
+<p><strong>Shopify Flow can run the order side of a COD to prepaid offer: it finds the COD order, tags it, holds it, waits, and releases it.</strong> The WhatsApp message and the payment link come from an app, because <a href="https://help.shopify.com/en/manual/shopify-flow/reference/actions" target="_blank" rel="noopener noreferrer">Shopify’s list of Flow actions</a> (checked 21 December 2026) has no WhatsApp action.</p>
+<p>Flow is Shopify’s own free app. This is the workflow to copy:</p>
+<ol>
+<li><strong>Trigger:</strong> Fulfillment order ready to fulfill.</li>
+<li><strong>Condition:</strong> the order’s payment gateway names include your cash on delivery method, and the order does not already carry the tag cod-prepaid-offer.</li>
+<li><strong>Actions:</strong> Add order tags (cod-prepaid-offer), then <a href="https://help.shopify.com/en/manual/shopify-flow/reference/actions/hold-fulfillment" target="_blank" rel="noopener noreferrer">Hold fulfillment order</a>.</li>
+<li><strong>Wait:</strong> until shortly before you pack. Close the payment link before this step ends.</li>
+<li><strong>Condition:</strong> if the order is now paid, add the tag cod-converted.</li>
+<li><strong>Action:</strong> <a href="https://help.shopify.com/en/manual/shopify-flow/reference/actions/release-fulfillment-hold" target="_blank" rel="noopener noreferrer">Release fulfillment order holds</a>, so paid orders and COD orders both ship on time.</li>
+</ol>
+<p>The tag in step 2 stops the same order from entering the workflow twice. Test it with one order before you turn it on.</p>
+<p>Two limits matter here. The release action removes every hold on that fulfillment order, including one placed by another app, so do not run this beside an app that already holds COD orders. And Flow’s Send order invoice action goes out by email, only to customers on payment terms, so it does not replace the WhatsApp payment link.</p>
+
+<h3>Change the courier booking to prepaid as well</h3>
+<p>A paid order can still be collected in cash at the door if your shipping tool booked it as COD. Change the payment mode before you book the parcel.</p>
+<p>In Shiprocket, first turn on COD to Prepaid under Settings, then Shipment Features. Then open the order in the New tab, choose Edit Order, switch COD to Prepaid and click Update. Those steps are from <a href="https://support.shiprocket.in/support/solutions/articles/43000617520-how-to-change-the-payment-mode-of-my-order-" target="_blank" rel="noopener noreferrer">Shiprocket’s support article</a>, checked 21 December 2026.</p>
+
 <h2>The Meta limit that can stop your prepaid offer reaching the buyer</h2>
 <p><strong>The prepaid offer is a marketing template, so Meta can decline to deliver it even though your template is approved and your account is healthy.</strong></p>
-<p><a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/" target="_blank" rel="noopener noreferrer">Meta’s per-user marketing template limits page</a> (updated 17 June 2026, checked 4 December 2026) says WhatsApp limits how many marketing templates a person receives <strong>from any business</strong>, based on a dynamic view of their recent marketing read rate and how full their inbox already is. Meta publishes no number for it. Razorpay’s own documentation describes the cap as 5 to 6 marketing messages per customer a day and warns that a conversion message may fail if the buyer has already hit it elsewhere.</p>
+<p><a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/" target="_blank" rel="noopener noreferrer">Meta’s per-user marketing template limits page</a> (updated 17 June 2026, checked 21 December 2026) says WhatsApp limits how many marketing templates a person receives <strong>from any business</strong>, based on a dynamic view of their recent marketing read rate and how full their inbox already is. Meta publishes no number for it.</p>
 <p>Three consequences for this flow, which no amount of better copy will fix:</p>
 <ul>
 <li><strong>Your offer competes with every other brand’s campaign</strong> for that buyer’s cap on that day. A sale weekend is the worst time to launch it.</li>
@@ -2285,7 +2303,7 @@ COD hi theek hai? Koi baat nahin, hum waise hi bhej denge.</p>
 <p>The honest reading: at 100 COD orders, the ₹68 alone does not pay for the prepaid switch. It pays only through the returns it prevents, and one avoided parcel is worth ₹180 to ₹240. From a few hundred orders a month, the fee saving covers the plan by itself.</p>
 
 <h2>What is a good COD to prepaid conversion rate?</h2>
-<p><strong>Nobody publishes a verified one, so use your own break-even rather than someone else’s screenshot.</strong></p>
+<p><strong>A good COD to prepaid conversion rate is any rate above your own break-even: 31.5% of the orders you offer the link to at 500 COD orders a month, and 17.7% at 1,500.</strong> Those two figures are our estimate. They count only the ₹68 fee saving against the TopEdge AI plan and Meta’s fees.</p>
 <p>The rate itself is simple arithmetic:</p>
 <div class="mkt-blog-callout">
 <p>Conversion rate = orders paid online ÷ orders that were offered the link × 100</p>
@@ -2302,11 +2320,11 @@ COD hi theek hai? Koi baat nahin, hum waise hi bhej denge.</p>
 </table>
 </div>
 <p>Read the first row carefully. At 100 COD orders a month you would have to convert more orders than you offered the link to, which is impossible, so the fee saving alone never covers the plan at that size. It has to be justified by avoided returns, or you should stay on Launch and just confirm.</p>
-<p>Published rates to treat as claims rather than benchmarks: Razorpay’s documentation says a discount "increases the probability of conversion by up to 30%", with no sample named, and FlowHippo, a playbook site that runs on Zoko’s own contact address, puts conversion at “5% to 10% of COD orders” depending on the discount, on a page dated 21 December 2022. Neither is a measured India D2C average, and note that FlowHippo’s figure is a share of all COD orders rather than of the orders you actually offered the link to.</p>
+<p>Treat published rates as claims, not benchmarks. FlowHippo, a playbook site that runs on Zoko’s own contact address, puts conversion at “5% to 10% of COD orders” depending on the discount, on a page dated 21 December 2022. That figure is a share of all COD orders, not of the orders that were offered the link.</p>
 
 <h2>Which COD orders to target first, and why it is not the biggest ones</h2>
 <p><strong>Offer prepaid to the ₹500 to ₹1,000 band before you offer it to your high-value orders.</strong></p>
-<p>The instinct is to protect the expensive parcels. The data points the other way. Shipway’s ShipNotes FY25 figures, carried in <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s RTO guide</a> (checked 29 November 2026), put RTO by order value like this:</p>
+<p>The instinct is to protect the expensive parcels. The data points the other way. Shipway’s ShipNotes FY25 figures, carried in <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s RTO guide</a> (checked 21 December 2026), put RTO by order value like this:</p>
 <div class="mkt-blog-table-wrap">
 <table class="mkt-blog-table--matrix">
 <thead><tr><th>Order value</th><th>RTO rate</th></tr></thead>
@@ -2322,16 +2340,16 @@ COD hi theek hai? Koi baat nahin, hum waise hi bhej denge.</p>
 
 <h2>Which COD to prepaid setup fits your store?</h2>
 <h3>1. By hand, under 100 COD orders a month</h3>
-<p>Confirm from the WhatsApp Business app and paste a payment link to the orders you want to convert.</p>
+<p>Confirm from the WhatsApp Business app and paste a payment link to the orders you want to convert. Shopify can also email the link: open the order while it shows Payment pending, click Collect payment, then <a href="https://help.shopify.com/en/manual/fulfillment/managing-orders/payments/deferred-payments" target="_blank" rel="noopener noreferrer">Send invoice</a>, and the buyer pays at a Shopify checkout.</p>
 <p><strong>Best for:</strong> stores where the founder still sees every order, and anyone testing whether buyers take the offer at all before paying for software.</p>
 <p><strong>Skip if:</strong> replies are already running behind dispatch, or nobody is watching the inbox at 9pm.</p>
 <p><strong>Cost:</strong> free, plus your own time.</p>
 
 <h3>2. Razorpay Magic Checkout, if you already use it</h3>
-<p>Razorpay can send its own conversion link after a COD order. Its <a href="https://razorpay.com/docs/payments/magic-checkout/order-settings/prepay-cod" target="_blank" rel="noopener noreferrer">setup page</a> (last modified 8 October 2026, checked 4 December 2026) describes a flat or percentage discount, a minimum order value and a conversion validity window, with an option to target by RTO risk if manual COD review is on. It is enabled on request by writing to Razorpay support, and only for Shopify and WooCommerce stores.</p>
+<p>Razorpay sends its own payment link on WhatsApp after a COD order. Its <a href="https://razorpay.com/docs/payments/magic-checkout/order-settings/prepay-cod" target="_blank" rel="noopener noreferrer">setup page</a> (last modified 7 December 2026, checked 21 December 2026) offers this to Shopify stores on Magic Checkout Pro. You choose which orders qualify, a flat or percentage discount, and how long the link stays valid, from 15 minutes to 72 hours. The COD order is on hold while the link is live and is released when it expires.</p>
 <p><strong>Best for:</strong> a store already on Magic Checkout that wants the conversion link without adding another tool.</p>
-<p><strong>Skip if:</strong> you want the message to come from your own WhatsApp number. The link is sent from Razorpay’s WhatsApp handle, with your display name on it, and the discount is applied excluding shipping and the COD fee.</p>
-<p><strong>Cost:</strong> inside your Magic Checkout commercials; Meta’s marketing rate still applies to the message.</p>
+<p><strong>Skip if:</strong> you want your own WhatsApp number, your own wording or a reminder. Razorpay sends one fixed message from its own number, and a percentage discount leaves out shipping and the COD fee.</p>
+<p><strong>Cost:</strong> part of your Magic Checkout pricing. Ask Razorpay whether the WhatsApp message is billed on top.</p>
 
 <h3>3. On your own WhatsApp Business Account, with a journey</h3>
 <p>Confirmation, qualification, offer, one reminder and the write-back to Shopify, running on your own number.</p>
@@ -2356,23 +2374,24 @@ COD hi theek hai? Koi baat nahin, hum waise hi bhej denge.</p>
 </div>
 
 <h2>Should you charge a COD fee or switch COD off instead?</h2>
-<p>Both come up as soon as COD to prepaid is on the table. Shopify treats cash on delivery as a manual payment method: you can deactivate it under Settings, then Payments, but <a href="https://help.shopify.com/en/manual/payments/manual-payments" target="_blank" rel="noopener noreferrer">its Help Center</a> describes no fee setting for it (checked 27 November 2026). A COD charge therefore needs a checkout app.</p>
+<p>Both come up as soon as COD to prepaid is on the table. Shopify treats cash on delivery as a manual payment method: you can deactivate it under Settings, then Payments, but <a href="https://help.shopify.com/en/manual/payments/manual-payments" target="_blank" rel="noopener noreferrer">its Help Center</a> describes no fee setting for it (checked 21 December 2026). A COD charge therefore needs a checkout app.</p>
 <p>A fee pushes buyers before they order; a prepaid offer rewards them after. Turning COD off loses the buyers who only order on cash, so most Indian stores keep it and filter it with a confirmation instead.</p>
 
 <h2>What we could not verify about COD to prepaid conversion</h2>
-<p>No one we found publishes a conversion rate for post-order WhatsApp prepaid offers with a named sample. Unicommerce says a prepaid incentive converts 20% to 30% of COD intenders, and Razorpay’s docs say a discount raises the chance of conversion by up to 30%. Neither separates a WhatsApp offer after the order from a nudge at checkout, so we do not use either figure in the bill above.</p>
+<p>No one we found publishes a conversion rate for post-order WhatsApp prepaid offers with a named sample. Unicommerce says a prepaid incentive converts 20% to 30% of COD intenders. That figure does not separate a WhatsApp offer after the order from a nudge at checkout, so we do not use it in the bill above.</p>
 <p>We also could not settle whether a Confirm tap on a utility template exempts the following marketing offer from Meta’s per-user limit, as explained in the section above. And we hold no TopEdge AI merchant conversion data we are allowed to publish, so there are no customer results on this page.</p>
 <p>Measure three things in your first month: the share of offered orders that pay, RTO on converted against unconverted orders, and net margin after the incentive. <a href="/features/profit-loss">Profit and costs</a> builds that last number from your own Shopify data.</p>
 
 <h2>Where TopEdge AI fits in COD to prepaid conversion</h2>
 <p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite, and COD to prepaid is one module of it. COD confirmation is on every plan, from Launch at ₹1,999 a month including GST. The automated prepaid switch, with the payment link and the suppression rule above, is on <strong>Growth</strong> at ₹3,999 a month (₹3,199 billed yearly) and on Scale. On the Shopify App Store the same plans are $19, $39 and $65 a month, billed by Shopify in USD.</p>
 <p>Meta bills your own WhatsApp Business Account directly at its published rates, and we add 0%. TopEdge AI integrates with GoKwik and Shiprocket; if you run GoKwik checkout, <a href="/blog/gokwik-pricing-india">GoKwik’s own price cards</a> are worth reading next to ours. Plans and limits are on <a href="/pricing">pricing</a>, the flow on <a href="/features/cod-confirmation">COD confirmation</a>, and the branching on <a href="/features/journeys">Journeys</a>.</p>
-<p>Two dates while you cost this. Eligible Indian WhatsApp Business accounts must move to INR billing by <strong>31 December 2026</strong>, after which Meta stops delivering messages from accounts that have not. And Meta’s INR rate card for <strong>1 January 2027</strong>, checked 4 December 2026, keeps India at ₹0.8631 marketing and ₹0.1150 utility, so none of the arithmetic on this page changes in the new year.</p>
+<p><strong>Not ideal for:</strong> stores that want buyers called by phone, a part payment taken in advance on COD orders, or a new checkout. TopEdge AI does none of those three.</p>
+<p>Two dates while you cost this. Eligible Indian WhatsApp Business accounts must move to INR billing by <strong>31 December 2026</strong>, after which Meta stops delivering messages from accounts that have not. And Meta’s pricing page, checked 21 December 2026, lists no change to India’s INR rates on <strong>1 January 2027</strong>. They stay at ₹0.8631 marketing and ₹0.1150 utility, so none of the arithmetic on this page changes in the new year.</p>
 
 ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid conversion')}
 
 <p>Related: <a href="/rto-reduction-shopify">RTO reduction for Shopify</a>, the <a href="/blog/best-cod-app-for-shopify-india">best COD app for Shopify India</a>, the <a href="/blog/shiprocket-engage-alternative">Shiprocket Engage alternative</a>, <a href="/blog/rto-meaning-ecommerce">what RTO means in ecommerce</a>, <a href="/blog/cod-rto-benchmark-india-2026">the 2026 India COD and RTO benchmark</a>, <a href="/blog/whatsapp-business-api-pricing-india">India WhatsApp API pricing</a> and <a href="/blog/profitable-ecommerce-business-india">net profit after COD and RTO</a>.</p>
-<p class="mkt-blog-footnote">Sources. COD remittance fee (₹30 or 1.5% of product value), amortised RTO cost (₹38 per shipped order at 30% RTO): <a href="https://shipping.amazon.in/blog/true-cost-of-shipping-per-order-india" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s true cost per order breakdown</a>, checked 26 November 2026. RTO by order value (25%, 28%, 24%), the 22% against 35% first-attempt figures and ₹180 to ₹240 per returned parcel: its <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">RTO guide</a>, carrying Shipway ShipNotes FY25, checked 29 November 2026; the ₹180 to ₹240 band is labelled an illustrative estimate. Festive COD and prepaid return rates and the 20% to 30% incentive figure: <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a>, checked 26 November 2026. GoKwik’s RTO figures, the intent split and ClickPost’s ₹450 to ₹900 fully loaded cost: <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a>, checked 26 November 2026. Per-message rates, categories, the 31 December 2026 INR deadline and the INR card effective 1 January 2027: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing</a> and its INR rate files, checked 4 December 2026. Per-user marketing limits and error 131049: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/" target="_blank" rel="noopener noreferrer">Meta’s per-user marketing template message limits</a>, checked 4 December 2026. Razorpay Magic Checkout prepay-COD settings and the 5 to 6 message description: <a href="https://razorpay.com/docs/payments/magic-checkout/order-settings/prepay-cod" target="_blank" rel="noopener noreferrer">Razorpay’s docs</a>, checked 4 December 2026. FlowHippo’s 5% to 10% conversion range: its COD conversion page, checked 4 December 2026. Shopify manual payments: checked 27 November 2026. The plan bill and the break-even table are our own arithmetic; gateway fees vary by provider.</p>
+<p class="mkt-blog-footnote">Sources. COD remittance fee (₹30 or 1.5% of product value), amortised RTO cost (₹38 per shipped order at 30% RTO): <a href="https://shipping.amazon.in/blog/true-cost-of-shipping-per-order-india" target="_blank" rel="noopener noreferrer">Amazon Shipping India’s true cost per order breakdown</a>, checked 21 December 2026. RTO by order value (25%, 28%, 24%), the 22% against 35% first-attempt figures and ₹180 to ₹240 per returned parcel: its <a href="https://shipping.amazon.in/blog/what-is-rto-how-to-reduce-return-to-origin" target="_blank" rel="noopener noreferrer">RTO guide</a>, carrying Shipway ShipNotes FY25, checked 21 December 2026; the ₹180 to ₹240 band is labelled an illustrative estimate. Festive COD and prepaid return rates and the 20% to 30% incentive figure: <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce’s India D2C Report 2026</a>, checked 21 December 2026. GoKwik’s RTO figures, the intent split and ClickPost’s ₹450 to ₹900 fully loaded cost: <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a>, checked 26 November 2026. Per-message rates, categories, the 31 December 2026 INR deadline and the INR card effective 1 January 2027: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing</a>, checked 21 December 2026, and its INR rate files, checked 4 December 2026. Per-user marketing limits and error 131049: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits/" target="_blank" rel="noopener noreferrer">Meta’s per-user marketing template message limits</a>, checked 21 December 2026. Razorpay Magic Checkout prepay-COD settings: <a href="https://razorpay.com/docs/payments/magic-checkout/order-settings/prepay-cod" target="_blank" rel="noopener noreferrer">Razorpay’s docs</a>, checked 21 December 2026. Shopify Flow triggers and actions: <a href="https://help.shopify.com/en/manual/shopify-flow" target="_blank" rel="noopener noreferrer">Shopify’s Flow documentation</a>, checked 21 December 2026. FlowHippo’s 5% to 10% conversion range: its COD conversion page, checked 4 December 2026. Shopify manual payments: checked 21 December 2026. The plan bill and the break-even table are our own arithmetic; gateway fees vary by provider.</p>
 `,
   },
   {

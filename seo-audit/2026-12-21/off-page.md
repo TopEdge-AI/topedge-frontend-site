@@ -1,0 +1,24 @@
+# Day 34 off-page (drafts only, nothing sent)
+
+## 1. App Store review ask (PLAN 9.5, Day 34)
+Rules: real merchants who use the app; no reward, no suggested wording, no request for stars; never a store we own or control; not Delitech.
+
+> Hi [name], Moksh from TopEdge AI. Could you leave an honest review of our app on the Shopify App Store? Good or bad, whatever your experience has been: https://apps.shopify.com/topedge-ai#reviews. No problem at all if you would rather not.
+
+If someone was already asked on 7 or 14 December, do not ask a third time.
+
+## 2. GoKwik integration listing
+Page read 21 Dec 2026: https://www.gokwik.co/integrations lists Meta Ads, CleverTap, Netcore, Google Ads and others (first screen; the list has "Load More"). We saw no WhatsApp app in the part that loaded. It has a "Request An Integration" button that opens a Google Form: https://forms.gle/oainjmHCtrysCE976. The form's fields were not read.
+
+> TopEdge AI is all-in-one D2C software for Shopify stores, and it already connects to GoKwik. Your integrations page lists CleverTap and Netcore. Could you list TopEdge AI there too? A one-line description: "TopEdge AI sends WhatsApp cart recovery, COD confirmation and COD to prepaid journeys for Shopify stores." Please link to https://topedgeai.com/features/cod-confirmation. We can send a logo, setup steps and a test store.
+
+## 3. Shiprocket partner programme
+Page read 21 Dec 2026: https://www.shiprocket.in/partners/ covers affiliate, channel and incubator partners. It does not list software apps. "Become a partner" opens partner.shiprocket.in. Lower priority than GoKwik: there may be no public listing to gain.
+
+> We run TopEdge AI, all-in-one D2C software for Shopify stores, and we connect to Shiprocket so stores can send shipped and delivered updates on WhatsApp. Do you have a page where merchants can see the software that works with Shiprocket? We would like to be on it, and can send setup steps and a test store.
+
+## 4. List corrections (plan method 6)
+Not drafted: a correction needs each list re-read on the day it is sent, and no list was read today.
+
+## 5. Medium, Day 34 review
+Two views from one person carry Medium's tag in 28 days (PostHog). Keep the weekly pace; do not add more.

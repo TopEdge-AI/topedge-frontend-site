@@ -335,7 +335,7 @@ export const blogPosts: BlogPost[] = [
 <p>A new business portfolio can message <strong>250</strong> unique people in a moving 24 hours, outside a customer service window.</p>
 <p>From there Meta’s published ladder is <strong>2,000</strong>, then <strong>10,000</strong>, then <strong>100,000</strong>, then unlimited. Checked 5 December 2026.</p>
 <p>You reach 2,000 by one of three scaling paths: verify your business, have the partner who onboarded you verify it, or deliver 2,000 messages to unique numbers in a 30-day moving window “using templates with a high quality rating”.</p>
-<p>After 2,000 it is automatic, on two conditions Meta states: you send high-quality messages across every number and template, and in the last 7 days you used at least half your current limit. Meet both and the limit moves up one level within six hours.</p>
+<p>After 2,000, Meta raises the limit itself, based on your message quality and how much of the current limit you use. Meta’s page, updated 17 December 2026, no longer gives fixed conditions: it says requirements vary by business portfolio, and the Messaging limits tab in WhatsApp Manager shows yours.</p>
 <p>What this means for a store at our ICP size: at 100 to 1,500 orders a month, a capped cart sequence sits well inside 250 a day, so the limit is almost never your constraint. The constraint is the quality rating, because it gates the limit.</p>
 
 <p>So the rules that keep a recovery sequence healthy are the same rules that make it profitable:</p>

@@ -1,6 +1,6 @@
 # Medium queue (owner request, 7 Dec 2026)
 
-One article a day. How to write it: blog SOP skill, "Phase 3". Change a row when Search Console or a real merchant question gives a better angle. Titles are working titles; every number is re-checked against the main post on its day. Mark "Drafted" when handed over and add the Medium URL when the owner posts it.
+One article a week, on Mondays (owner, 20 Dec 2026, DAILY-PROMPT v25). From row 35, take the next open row each Monday and ignore its printed date. How to write it: blog SOP skill, "Phase 3". Change a row when Search Console or a real merchant question gives a better angle. Titles are working titles; every number is re-checked against the main post on its day. Mark "Drafted" when handed over and add the Medium URL when the owner posts it.
 
 | Day | Date | Main post (/blog/...) | Its section | Medium article | Status |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@ One article a day. How to write it: blog SOP skill, "Phase 3". Change a row when
 | 31 | 18 Dec | whatsapp-abandoned-cart-recovery-shopify | What should an abandoned cart message say? | Three cart messages, and the job each one does | Drafted: `2026-12-18-three-cart-messages.md` |
 | 32 | 19 Dec | interakt-pricing-india | What Interakt’s Plan Price Leaves Out, and Per-Message Rates vs Meta’s | Read the plan page twice: the WhatsApp costs that appear after you sign up | Drafted: `2026-12-19-read-the-plan-page-twice.md` |
 | 33 | 20 Dec | cod-rto-benchmark-india-2026 | How to calculate your RTO percentage | Two founders, same store, two different RTO rates | Drafted: `2026-12-20-two-rto-rates.md` |
-| 34 | 21 Dec | whatsapp-business-api-pricing-india | How many messages can you send in a day? | Why your WhatsApp sale broadcast stopped halfway | |
+| 34 | 21 Dec | whatsapp-business-api-pricing-india | How many messages can you send in a day? | Why your WhatsApp sale broadcast stopped halfway | Drafted: `2026-12-21-broadcast-stopped-halfway.md` |
 | 35 | 22 Dec | whatsapp-opt-in-shopify-india | Keep quality rating healthy | What to check before your next WhatsApp broadcast | |
 | 36 | 23 Dec | cod-to-prepaid-whatsapp-shopify-india | What is a good conversion rate? | Work out your own COD to prepaid target | |
 | 37 | 24 Dec | whatsapp-shared-inbox-shopify-order-context | Pick from its contents on the day | "Where is my order?" is a data problem | |
