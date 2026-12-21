@@ -72,7 +72,8 @@ If you are working out what a send will cost at your own list size, I keep [the 
 ## Hand-over (not part of the article)
 
 - **Topics (5):** Ecommerce, WhatsApp, Shopify, D2C, Marketing
-- **Image:** a screenshot of your own Messaging limits panel in WhatsApp Manager with the phone number hidden. If you do not have one, use public/blog/whatsapp-business-api-pricing-india.jpg.
+- **Live:** https://medium.com/@topedge-ai/why-your-whatsapp-sale-broadcast-stopped-halfway-57fc369a8389
+- **Image used:** public/marketing/feature-clips/home/campaigns4-poster.jpg, caption "A campaign screen in TopEdge AI, our own app. Sample data." The pricing post's cover was not used: it says "per conversation" and shows old utility and authentication rates.
 - **Numbers and sources:** limits, scaling routes and the panel's location: Meta's messaging limits page (updated 17 Dec 2026, read 21 Dec 2026). Per-person limit and the 24-hour wait: Meta's per-user limits page (updated 17 June 2026, read 21 Dec 2026). 5,000 x ₹0.8631 = ₹4,315.50. The store in the opening is an example, not a customer.
 - **LinkedIn post (under 120 words):**
 
@@ -89,4 +90,4 @@ Before your next sale, open WhatsApp Manager > Account tools > Messaging limits 
 
 Then sort your list so your best buyers go first.
 
-Full article: [Medium link]
+Full article: https://medium.com/@topedge-ai/why-your-whatsapp-sale-broadcast-stopped-halfway-57fc369a8389

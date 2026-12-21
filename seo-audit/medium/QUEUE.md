@@ -18,7 +18,7 @@ One article a week, on Mondays (owner, 20 Dec 2026, DAILY-PROMPT v25). From row 
 | 31 | 18 Dec | whatsapp-abandoned-cart-recovery-shopify | What should an abandoned cart message say? | Three cart messages, and the job each one does | Drafted: `2026-12-18-three-cart-messages.md` |
 | 32 | 19 Dec | interakt-pricing-india | What Interakt’s Plan Price Leaves Out, and Per-Message Rates vs Meta’s | Read the plan page twice: the WhatsApp costs that appear after you sign up | Drafted: `2026-12-19-read-the-plan-page-twice.md` |
 | 33 | 20 Dec | cod-rto-benchmark-india-2026 | How to calculate your RTO percentage | Two founders, same store, two different RTO rates | Drafted: `2026-12-20-two-rto-rates.md` |
-| 34 | 21 Dec | whatsapp-business-api-pricing-india | How many messages can you send in a day? | Why your WhatsApp sale broadcast stopped halfway | Drafted: `2026-12-21-broadcast-stopped-halfway.md` |
+| 34 | 21 Dec | whatsapp-business-api-pricing-india | How many messages can you send in a day? | Why your WhatsApp sale broadcast stopped halfway | **Posted 21 Dec** (owner asked Claude to publish): https://medium.com/@topedge-ai/why-your-whatsapp-sale-broadcast-stopped-halfway-57fc369a8389 ; text: `2026-12-21-broadcast-stopped-halfway.md` |
 | 35 | 22 Dec | whatsapp-opt-in-shopify-india | Keep quality rating healthy | What to check before your next WhatsApp broadcast | |
 | 36 | 23 Dec | cod-to-prepaid-whatsapp-shopify-india | What is a good conversion rate? | Work out your own COD to prepaid target | |
 | 37 | 24 Dec | whatsapp-shared-inbox-shopify-order-context | Pick from its contents on the day | "Where is my order?" is a data problem | |

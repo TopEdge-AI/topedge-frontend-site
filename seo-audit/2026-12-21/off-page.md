@@ -27,3 +27,7 @@ Not drafted: a correction needs each list re-read on the day it is sent, and no 
 
 ## 5. Medium, Day 34 review
 Two views from one person carry Medium's tag in 28 days (PostHog). Keep the weekly pace; do not add more.
+
+**Added 21 Dec after posting:** the Day 34 article is live on Medium (link in medium/QUEUE.md). Two findings, nothing changed:
+1. Five Medium stories published 15 to 19 Dec target the same main queries as our own posts (cart recovery, Bitespeed alternatives, WhatsApp API pricing, best WhatsApp apps, reduce RTO). Each has Medium's own canonical, not ours. QUEUE.md rule: Medium must not use the main post's target query. Owner decision: set the canonical link to our post in each story's advanced settings, or unpublish.
+2. The cover of /blog/whatsapp-business-api-pricing-india says "per conversation" and shows utility 0.2877 and authentication 0.1439; the current rate is 0.1150 per message. Replace the cover.
