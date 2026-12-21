@@ -2,7 +2,7 @@
 
 **Status, 21 Dec 2026 (owner asked Claude to submit both):**
 - **GoKwik: submitted.** Google Forms answered "Your response has been recorded." Contact team@topedgeai.com. Said plainly that we are a software vendor, not a store; tool type Remarketing Tools; timeline 1 to 3 months; not mandatory. The form says a request does not guarantee an integration.
-- **Shiprocket: filled, not submitted.** The form ("Shiprocket Partnership Program", type Channel Partnership) requires recording the signed-in Google account's email, a personal address, so it waits for the owner's yes.
+- **Shiprocket: submitted** after the owner's yes to sharing the signed-in Google account's email, which the form requires. Google Forms answered "Your response has been recorded." Type Channel Partnership; contact team@topedgeai.com.
 - Both webhook claims were checked in the app code (`thirdPartyCheckoutHandler.js`, `logisticsWebhookNormalizer.js`).
 
 ## 1. App Store review ask (PLAN 9.5, Day 34)
