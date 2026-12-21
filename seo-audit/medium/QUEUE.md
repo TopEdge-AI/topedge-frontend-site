@@ -32,3 +32,5 @@ One article a week, on Mondays (owner, 20 Dec 2026, DAILY-PROMPT v25). From row 
 | 45 | 1 Jan | ai-whatsapp-chatbot-for-shopify-india | Pick from its contents on the day | What your store's AI should never answer on its own | |
 
 **Review on Days 27, 34 and 40:** GA4 sessions and signup clicks with source `medium`; whether each story is indexed; whether a Medium story outranks our own post for that post's main query (if so, change the Medium title and angle). No visits from 10 live stories: recommend one or two a week. A spam notice from Medium: stop and tell the owner.
+
+**Canonical rule (21 Dec 2026):** if a Medium story covers the same topic as one of our posts' main query, set Story settings > Advanced settings > "This story was originally published elsewhere" to our post's URL on the day it is posted. Done for the five stories of 15 to 19 Dec.
