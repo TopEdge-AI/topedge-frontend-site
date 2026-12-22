@@ -9,3 +9,6 @@
 | 2026-12-21 | whatsapp | not on page 1 | 1,348 apps; organic top 3 WhatsApp 4.4 (1,041), Dondy 4.9 (838), EAZE 4.8 (136) |
 | 2026-12-21 | cod confirmation | not on page 1 | COD King, Courierify, OrderPilot first; AiSensy, Spur, YCloud, Confirmify on it |
 | 2026-12-21 | abandoned cart whatsapp | not on page 1 | 5,800 apps; DoubleTick, WhatsApp, WhatFlow on it |
+| 2026-12-22 | whatsapp | not read | the results page stayed blank in the built-in browser on every load; no position recorded |
+| 2026-12-22 | cod confirmation | not read | same blank page |
+| 2026-12-22 | abandoned cart whatsapp | not on page 1 | 5,835 apps; Rly, DoubleTick, Attribuly, Uppush, Wiz AI, WhatsApp among the first results |

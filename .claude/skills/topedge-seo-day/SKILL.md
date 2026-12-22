@@ -30,7 +30,8 @@ The plan and log live in `seo-audit/PLAN-AND-LOG.md`. The prompt the owner paste
 - Before any New page or new section, apply DAILY-PROMPT 11b D2: it leads to one of our modules, the reader runs an Indian Shopify D2C store, and the topic is inside our own category. Lists of other categories' apps fail, even with a fits box.
 - A short buyer search (two to four words) whose owner page sits past position 25 needs earned links and App Store reviews, not a rewrite (11d). Authority is read from Search Console's Links report, never Ahrefs DR.
 
-## 0d. Monday extras (DAILY-PROMPT v25, section 11)
+## 0d. Monday extras (DAILY-PROMPT sections 11 and 11e)
+- Internal link pass, how-to: save the 28-day query and page export as `seo-audit/<date>/qp.json`, run `python3 -I seo-audit/tools/internal-links.py dist seo-audit/<date>/qp.json seo-audit/<date>/internal-links.md` on a fresh build, pick receivers and givers by 11e, read each paragraph before adding a link, then run the tool again and check the count rose.
 - PostHog funnel: signup_click to signup_complete over the last 28 days, read only; Bing Webmaster AI Performance report when the owner is signed in. Write both into the Monday PLAN-AND-LOG row.
 
 ## 1. Data (free tools only; OpenSEO paid calls are off since 14 Dec 2026, DAILY-PROMPT 5.3)
@@ -45,6 +46,7 @@ Folder: `seo-audit/<YYYY-MM-DD>/page-audits/<short-name>/`.
    - Query phrasing: copy it from People also ask or Search Console. It is the title's opening, the H1, the start of the description and first sentence, and on a new page the slug (`how-to-stop-fake-cod-orders-shopify`, not `fake-cod-orders-shopify-india`). Indexed pages keep their slug.
    - Rivals: the top 3 to 5 India URLs from the live SERP (never guessed). Run the on-page tool into `before/` (step 2 below). On a New day, run it with our closest page or the #1 result as the subject.
    - Write `gap.md` in the page folder: keyword-placement gaps (title, H1, H2, first 100 words, URL, alt, anchors), H2 topics and PAA questions they answer and we do not, schema types, links in and out, images and video, word counts, and the cluster (main query, supporting queries, which of our pages owns each). Backlinks only where a tool shows them; otherwise write "not available".
+   - Also in `gap.md`: the facts only we have, counted against the top 3, and the one-line prediction (DAILY-PROMPT 12, step 7). The prediction is copied into the log row.
    - The brief is built from `gap.md`. After deploy, re-run the tool into `after/` with the same keyword and rivals.
 1. Save `gsc-export-india-28-days.csv` and `gsc-export-all-countries-3-months.csv`.
 2. `node seo-audit/tools/onpage-audit.mjs <url> "<keyword>" <folder>/before <comp1> <comp2> <comp3>` with the top 3 India results above us. This is the exploremayank.in free on-page SEO audit tool run locally (https://exploremayank.in/tools/free-on-page-seo-audit-tool/); background it. Read its keyword-placement map, competitor table, headings, links and images sections into `gap.md`.

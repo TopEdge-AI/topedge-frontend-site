@@ -920,7 +920,7 @@ AiSensy pricing in India is a plan of ₹1,500 (Basic), ₹3,200 (Pro), ₹9,100
 
 https://topedgeai.com/blog/wati-pricing-india · published 2026-11-10 · updated 2026-12-07 · by Moksh Patel
 
-Wati pricing in India is ₹2,999 (Growth), ₹6,499 (Pro) or ₹18,499 (Business) a month on monthly billing, checked 7 December 2026. Messages are extra: on Growth, ₹1.0357 per marketing message and ₹0.1495 per order update. A Shopify store with 500 orders a month pays about ₹14,325 before GST .
+Wati pricing in India is ₹2,999 (Growth), ₹6,499 (Pro) or ₹18,499 (Business) a month on monthly billing, checked 22 December 2026. Messages are extra: on Growth, ₹1.0357 per marketing message and ₹0.1495 per order update. A Shopify store with 500 orders a month pays about ₹14,325 before GST .
 
 - **Is Wati free to use?** No. Wati has a 7-day free trial and no setup fee, checked 7 December 2026. After that the cheapest plan in India is Growth, at ₹2,999 a month billed monthly or ₹2,199 a month billed annually. Template messages are charged on top of every plan.
 - **How much does Wati cost for a Shopify store in India?** About ₹14,325 a month before GST on Growth for a store with 500 orders a month, on our worked example. That is ₹2,999 for the plan, about ₹469 for the USD 4.99 Shopify add-on and ₹10,857 in messages. If order updates use up Wati’s automation triggers, add about ₹1,000.
@@ -995,12 +995,12 @@ Ecommerce funnel drop-off benchmarks for 2026: the median Shopify store converts
 
 ### Best Shopify App for Abandoned Cart Recovery India (2027)
 
-https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india · published 2026-10-30 · updated 2026-12-05 · by Moksh Patel
+https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india · published 2026-10-30 · updated 2026-12-22 · by Moksh Patel
 
 The best Shopify abandoned cart app for India is the one that passes four tests: it fires on both abandoned cart and abandoned checkout, stops the moment an order is created, holds a timestamped opt-in record, and adds no markup to Meta’s ₹0.8631 per-message rate. In India that means WhatsApp first; TopEdge AI, our own app, leads our ten.
 
 - **What is the best Shopify app for abandoned cart recovery in India?** A WhatsApp-first app that fires on both abandoned cart and abandoned checkout, stops the moment an order is created, logs opt-in and adds nothing to Meta’s ₹0.8631 marketing rate. TopEdge AI, our own app, leads our list of ten; Zoko and Interakt are the closest picks for a COD-heavy store.
-- **Is there a free abandoned cart app for Shopify?** Yes. Shopify’s own abandoned checkout email is included in your plan, and Wiz AI, Klaviyo and Omnisend have free tiers capped at 500 or 250 contacts. No WhatsApp app is free to run, because Meta bills ₹0.8631 per India marketing message whichever app sends it.
+- **Is there a free abandoned cart app for Shopify?** Yes. Shopify’s own abandoned checkout email is included in your plan, and Klaviyo and Omnisend have free tiers capped at 250 contacts. No WhatsApp app is free to run, because Meta bills ₹0.8631 per India marketing message whichever app sends it.
 - **Does Shopify have abandoned cart recovery built in?** Yes. Shopify emails a link back to the checkout when it stays incomplete for more than ten minutes after the shopper gave an email, and since 28 October 2026 it can send the same reminders on WhatsApp to marketing subscribers at $0.024 a message in India. It does not branch on COD or send order updates on WhatsApp.
 - **How do I view abandoned carts on Shopify?** Go to Orders and then Abandoned checkouts in your Shopify admin. The list shows contact details, the items left behind and an Email status column, and each checkout’s payment events show failed payments. Carts that never reached checkout do not appear, and old entries are cleared, so export what you want to keep.
 - **Which abandoned cart app works best for COD orders?** One that branches on payment method, so COD carts get COD copy and a placed COD order gets a confirmation. TopEdge AI confirms COD orders on every plan from ₹1,999 a month including GST and runs COD to prepaid from Growth at ₹3,999; Zoko, Updatrr and BiteSpeed also list COD confirmation on their own pages.
@@ -1224,7 +1224,7 @@ The case for a Dondy alternative is the message rate: Dondy’s published rate t
 
 https://topedgeai.com/blog/whatsapp-automation-for-shopify · published 2026-09-21 · updated 2026-12-19 · by Moksh Patel
 
-WhatsApp automation for Shopify sends approved WhatsApp messages when a store event happens, to customers who opted in, and routes their replies to someone who can see the order. In India each order update costs ₹0.1150 and each cart reminder ₹0.8631 on Meta’s card (checked 16 November 2026). Shopify Messaging has sent WhatsApp cart and checkout reminders since 28 October 2026, but its help pages list no order updates or COD confirmation (checked 20 November 2026).
+WhatsApp automation for Shopify sends approved WhatsApp messages when a store event happens, to customers who opted in, and routes their replies to someone who can see the order. In India each order update costs ₹0.1150 and each cart reminder ₹0.8631 on Meta’s card (checked 22 December 2026). Shopify Messaging has sent WhatsApp cart and checkout reminders since 28 October 2026, but its help pages list no order updates or COD confirmation (checked 22 December 2026).
 
 - **What is WhatsApp automation for Shopify?** It connects store events (carts, checkouts, orders, fulfilments) to Meta-approved WhatsApp messages and to a team inbox that shows the Shopify order. Customers who opted in get the right message, and their replies reach someone who can act on them.
 - **Can Shopify send automatic WhatsApp messages?** Yes since 28 October 2026, but only marketing ones. Shopify Messaging can send WhatsApp abandoned browse, cart and checkout reminders to marketing subscribers, at $0.024 a message in India. Its help pages list no order updates or COD confirmation, which still need a WhatsApp app.
@@ -1251,7 +1251,7 @@ The best Zoko alternative depends on why you are leaving Zoko.
 
 ### Best Getgabs Alternative for Shopify India 2026
 
-https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp · published 2026-09-20 · updated 2026-11-24 · by Moksh Patel
+https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp · published 2026-09-20 · updated 2026-12-22 · by Moksh Patel
 
 A Getgabs alternative is for teams that outgrew free-to-install WhatsApp entry, not for winning a sticker-price fight. Getgabs stays cheaper to start. TopEdge AI, our own app, fits when COD to prepaid, warranty, and unified identity need to ship natively. Details: TopEdge AI vs Getgabs .
 
@@ -1261,7 +1261,7 @@ A Getgabs alternative is for teams that outgrew free-to-install WhatsApp entry, 
 
 ### Kanal Alternative for Shopify India: INR vs EUR
 
-https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify · published 2026-09-20 · updated 2026-11-02 · by Moksh Patel
+https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify · published 2026-09-20 · updated 2026-12-22 · by Moksh Patel
 
 A Kanal WhatsApp alternative for India D2C is about INR floors and COD workflows, not dismissing Klaviyo. Kanal fits global ESP-first stacks from €89/mo; TopEdge AI fits Shopify India recovery on flat order-based plans. Compare: TopEdge AI vs Kanal .
 

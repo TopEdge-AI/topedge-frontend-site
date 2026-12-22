@@ -29,6 +29,7 @@ The full reading, with Google's sources and dates, is `seo-audit/2026-11-20/01-g
 - "Humaniser", paraphrasing or undetectable-AI tools (Google lists automated synonymising as obfuscation).
 - Deliberate typos, invented stories, invented customer results or quotes, fake reviews or incentivised reviews.
 - Hidden text for crawlers, keyword lists, doorway variants (city or industry pages), sneaky redirects, bought links or new link exchanges.
+- Paid press-release syndication for links, and the same exact keyword forced into every internal link (link spam and keyword stuffing; internal link rules: DAILY-PROMPT 11e).
 - Tactics Google says it ignores: llms.txt for Google, chunking content for AI, rewriting for LLMs, schema added "for AI", seeded mentions.
 
 ## The 16 spam policies, one line each

@@ -1,0 +1,47 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-22",
+ "results": [
+  {
+   "route": "/blog/best-shopify-app-for-abandoned-cart-recovery-india",
+   "hard": [
+    "description: \"The best Shopify abandoned cart app for India: 10 WhatsApp and email apps ranked on Meta markup, COD and price, with ratings re-read 2 Dec 2026.\" → \"The best Shopify abandoned cart app for India: 10 WhatsApp and email apps ranked on Meta markup, COD and price, with ratings re-read 22 Dec 2026.\""
+   ],
+   "soft": [
+    "h3 removed (1): 3. Wiz AI Email & Abandoned Cart: best free email sequence",
+    "h3 added (1): 3. Wiz AI Email & Abandoned Cart: best AI-written email sequence"
+   ],
+   "words": [
+    9657,
+    9671
+   ]
+  },
+  {
+   "route": "/blog/getgabs-alternative-shopify-whatsapp",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1802,
+    1783
+   ]
+  },
+  {
+   "route": "/blog/kanal-whatsapp-alternative-shopify",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2197,
+    2232
+   ]
+  },
+  {
+   "route": "/blog/updatrr-alternative-shopify-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2760,
+    2760
+   ]
+  }
+ ]
+}

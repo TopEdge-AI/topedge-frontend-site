@@ -49,6 +49,7 @@ update, and at least every 3 months. Then update the "Checked" date in section 0
 | docs.perplexity.ai/guides/bots | Perplexity crawlers | 19 Dec 2026 |
 | shopify.com/blog/seo-best-practices (1 Dec 2026) | 13 tips | 19 Dec 2026 |
 | shopify.dev/docs/apps/launch/shopify-app-store/app-store-requirements, /best-practices, /marketing, /app-store-review/app-listing-categories, /pass-app-review | App Store listing rules | 19 Dec 2026 |
+| Five Instagram posts sent by the owner (section 19); Google's crawlable links page; Google blog 1 Dec 2026 on AI reports; Zyppy internal links study; Ahrefs on ChatGPT citations; Search Engine Land on citation position | Section 19 | 22 Dec 2026 |
 
 **Not read:**
 - Bing's Webmaster Guidelines page returned only its title.
@@ -769,3 +770,25 @@ From shopify.dev requirements and best practices, read 19 Dec 2026.
 - **After deploy and Mondays:** sections 9, 10, 11 (traffic drops) and 15 (open findings).
 - **App Store work:** section 17.
 - When a finding in section 15 is fixed, mark it Done with the date and commit.
+
+---
+
+## 19. Five SEO and AEO posts the owner sent (read 22 Dec 2026)
+
+Social posts are leads, not sources. Each idea was checked against Google, the study behind it, or our own data. The rules that came out of it are in DAILY-PROMPT v26.
+
+| Post | What it teaches | Verdict |
+|---|---|---|
+| edward.builds, instagram.com/p/DfWMb0EPoF4 | Filter Search Console with a pattern of buying words; put those words first in title, slug, H1 and first sentence | **Had it** (DAILY-PROMPT 6 and 7.1). Its pattern found 137 buyer queries of ours, our four found 147. Took a few words from it and added a topic pattern that finds all 224. **Rejected:** changing the slug of an indexed page |
+| borja.obeso, instagram.com/p/DgxHBGsx--o | Link from "power pages" (most outside links) to pages at position 5 to 15, with the search as link text | **Used, with limits** (DAILY-PROMPT 11e). The best new idea of the five |
+| lawrenceaiseo, instagram.com/p/DfmE_kEHxi6 and DhM9soMk11o | One map in two designs: 44 questions over 7 branches | **Mostly had it.** Took three: count the facts only we have, predict before changing, and "would this link send a customer without search engines?" |
+| ryandoesaiseo, instagram.com/p/DhOJu5khesi | 11 AI search terms | **Mostly had it.** Took one: record which outside pages AI answers cite. **Rejected:** press syndication, and "entity stacking" beyond keeping our facts the same everywhere |
+
+### What the evidence says
+- **Internal links** (zyppy.com/seo/internal-links-study, updated 23 Feb 2026): pages with 40 to 44 links in had about 4 times the clicks of pages with 0 to 4, and pages with at least one exact-match link text had at least 5 times the traffic. The reel left out two things: the gain reverses past about 45 to 50 links, and the authors call it mostly a correlation.
+- **Google on links** (developers.google.com/search/docs/crawling-indexing/links-crawlable): short, descriptive link text; no ideal number of links; forcing keywords into link text is stuffing.
+- **Titles and ChatGPT** (ahrefs.com/blog/why-chatgpt-cites-pages): cited pages had titles closer to the question (0.602 against 0.484). ChatGPT only, and a correlation. It supports 7.1.
+- **Where citations come from** (searchengineland.com/chatgpt-citations-content-study-469483): 44% come from the first 30% of a page. It supports answering in the first screen.
+- **Google's AI reports** (developers.google.com/search/blog/2026/12/search-generative-ai-insights, 1 Dec 2026): clicks and CTR for AI features, AI query groups in Insights (rolling out).
+- **Not needed for Google's AI features:** llms.txt, chunking, special schema (section 2, unchanged).
+- **Not traced, do not quote:** "declarative openings +14%", "85% of mentions come from other sites", "Shopify AI orders +197%".

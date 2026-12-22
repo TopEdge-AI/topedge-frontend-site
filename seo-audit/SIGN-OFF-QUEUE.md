@@ -40,6 +40,10 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 31 | https://topedgeai.com/blog/whatsapp-business-api-pricing-india | 2026-11-30 | `2026-11-30/review/whatsapp-business-api-pricing-india.md` | not in the top-50 export |  |  |
 | 35 | https://topedgeai.com/blog/bitespeed-alternative-shopify-india | 2026-12-20 | `2026-12-20/review/bitespeed-alternative-shopify-india.md` | not in the top-50 export |  | Day 33 Fix: small factual fix (dates, Bitespeed rating 4.4 from 410, demo page wording) plus gate 5 "Not ideal for" and "Pair it with" lines |
 | 36 | https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india | 2026-12-21 | `2026-12-21/review/cod-to-prepaid-whatsapp-shopify-india.md` | 206 (28 days to 18 Dec) |  | Day 34 Fix. Replaces row 24: signing this clears both. The Shopify Flow steps are from Shopify's help pages and were not run in a store |
+| 38 | https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india | 2026-12-22 | `2026-12-22/review/best-shopify-app-for-abandoned-cart-recovery-india.md` | 312 in 28 days |  | Day 35 facts: Wiz AI free plan gone, Updatrr trial 30 days; one heading changed |
+| 39 | https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify | 2026-12-22 | `2026-12-22/review/kanal-whatsapp-alternative-shopify.md` | 43 in 28 days |  | Day 35 facts: extra-market fee gone, COD verification listed |
+| 40 | https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp | 2026-12-22 | `2026-12-22/review/getgabs-alternative-shopify-whatsapp.md` | 36 in 28 days |  | Day 35 facts: App Store listing live, COD to prepaid listed |
+| 41 | https://topedgeai.com/blog/updatrr-alternative-shopify-india | 2026-12-22 | `2026-12-22/review/updatrr-alternative-shopify-india.md` | not in the 28-day export |  | Day 35: one Getgabs price |
 
 ### Tier 2: quick batch clear
 

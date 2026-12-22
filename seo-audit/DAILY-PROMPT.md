@@ -1,4 +1,4 @@
-# Daily prompt and rule book (version 25, 20 December 2026)
+# Daily prompt and rule book (version 26, 22 December 2026)
 
 **This file is the one source of truth for the rules.** Where it disagrees with
 `PLAN-AND-LOG.md`, a skill in `.claude/skills/`, the account blog SOP skill or anything in an
@@ -19,13 +19,15 @@ against the code, and this file wins over memory.
 
 **What changed in v23 (19 Dec 2026, owner):** one daily-slot rule while New pages are paused;
 the sign-off queue is read first and brakes New pages; the blog SOP skill is read in full
-(2,373 lines, Phases 1 to 8) and never shortened; 21 festival pages were folded into the hub
+(to its last line, Phases 1 to 8) and never shortened; 21 festival pages were folded into the hub
 and are never re-created; the shared-date trap (section 10); open owner decisions are listed in
 section 3 instead of being decided by a session; the core-update date line is corrected.
 
 **What changed in v24 (20 Dec 2026, owner: "write all findings in the rules so we never do off-topic blogs again"):** a topic boundary for every page (gate 1, gate 5 and 11b D2: no new page outside our own category, not even a "best X apps" list with a fits box); a new section 11d on authority (Search Console's Links report is the measure, never Ahrefs DR; short buyer searches need links and App Store reviews, not rewrites; Google's signed-out sign-in wall past result 30 from about 16 Dec); the December core update is confirmed complete on 18 Dec and the 8 to 9 Dec spam update is recorded; the build log grep catches ✘ and [ERROR]. Evidence: `seo-audit/2026-12-20/traffic-drop/`.
 
 **What changed in v25 (20 Dec 2026, owner's fix prompt):** the sign-off queue is split into Tier 1 (buyer pages and price claims, signed one by one) and Tier 2 (batch clear), and the New-page brake counts Tier 1 rows; the daily Medium article becomes weekly; Mondays add the PostHog signup funnel and Bing's AI Performance report; the project skills folder is one folder (the parent folder's `.claude/skills` is a link to the repo's), so "edit both copies" means edit once.
+
+**What changed in v26 (22 Dec 2026, owner: five SEO and AEO posts studied, "proper rules and everything into it"):** a new section 11e, the Monday internal link pass; a fifth Search Console pattern (our topics) and wider buying and comparing words (section 6); the brief now lists the facts only we have and a one-line prediction (section 12, step 7); the off-page test question and no paid press syndication (section 8); factual re-read batches (section 0); the fair compare for the December update is the week 15 to 21 November, read when the data is final on 29 December (section 11). What the five posts say, checked against Google and the studies they quote: `seo-audit/SEO-AEO-REFERENCE.md` section 19.
 
 Paste everything below the line every day. Nothing needs changing.
 
@@ -49,6 +51,7 @@ Think before you decide. Check the evidence first so you never have to take a de
 - **New pages paused until the December 2026 core update is complete plus 7 days.** status.search.google.com (incident AXrqxXXdtSjj3672ux7X, read 20 Dec 2026) says "The rollout was complete as of December 18, 2026", so New pages may resume on **Fri 25 Dec 2026** if the sign-off brake and the pace rule allow. For any future update, "complete" means the dashboard marks it complete: quote that page in the log, never infer it. Until then the day is Fix only (rule above), and New rows wait in order. While it runs, Fix pages get factual, technical and missing-answer fixes only: no title, H1 or URL changes made to chase rankings.
 - Sign-off brake (owner, 19 Dec 2026; tiers added 20 Dec 2026): read `seo-audit/SIGN-OFF-QUEUE.md` first. Rows are Tier 1 (buyer pages, prices, rival rankings: the owner signs each) or Tier 2 (small technical, factual or non-buyer changes: the owner may clear them as a batch). List every Tier 1 row unsigned for more than 24 hours in the agenda, and the Tier 2 count. While more than 3 Tier 1 rows wait, no New page ships; Fix rows still run. Add today's pages to the queue in their tier before the end-of-day report. Claude never signs.
 - Cap: two pages a day at most (one Fix, plus either a New page on a day the pace and brakes allow, or a second Fix page while a brake is on), plus any small extra the row names. Each page passes the ten gates on its own, with its own `review/<page>.md`; one Fail stops that page only. Both pages ship in the one daily deploy. If I ask for more in chat, do it and log it.
+- **Factual re-read batch (22 Dec 2026):** a day whose 9.4 row says "re-read" checks up to 8 live pages for stale prices, ratings, trials and plans instead of running a Fix page. No title, heading, section or link changes. Gates 5, 7 and 8 apply. A page's date moves only when a fact on it changed; only those pages join the sign-off queue.
 
 ## 1. READ FIRST, IN THIS ORDER
 
@@ -56,7 +59,7 @@ Think before you decide. Check the evidence first so you never have to take a de
 
 1. `seo-audit/PLAN-AND-LOG.md`: all of section 9, the newest 3 rows of section 5, and section 6.
 2. `seo-audit/PAGE-ANALYSIS-PROMPT.md` on Fix days, and `seo-audit/blog-engine/00-BLOG-ENGINE-RULES.md` plus today's row of `02-NEW-POST-CALENDAR-AND-BRIEFS.md` on every day with a New page.
-2a. **The blog SOP skill, in full, on every day that writes or changes a blog post** (`~/.claude/skills/topedge-ai-blog-engineering-ui-ux-and-editorial-publishing-sop/SKILL.md`, 2,373 lines): Phase 1 UI, Phase 2 writing, Phase 3 Medium, Phase 4 before writing (the overlap hard stop), Phase 5 technical SEO, Phase 6 AEO and GEO, Phase 7 ranking lists, Phase 8 checklist and sign-off, then the full technical brief. Read it in parts to the last line. **Never shorten, split or summarise this skill (owner, 19 Dec 2026)**: add detail to it instead.
+2a. **The blog SOP skill, in full, on every day that writes or changes a blog post** (`~/.claude/skills/topedge-ai-blog-engineering-ui-ux-and-editorial-publishing-sop/SKILL.md`, read to its last line): Phase 1 UI, Phase 2 writing, Phase 3 Medium, Phase 4 before writing (the overlap hard stop), Phase 5 technical SEO, Phase 6 AEO and GEO, Phase 7 ranking lists, Phase 8 checklist and sign-off, then the full technical brief. Read it in parts to the last line. **Never shorten, split or summarise this skill (owner, 19 Dec 2026)**: add detail to it instead.
 3. `seo-audit/2026-12-07/01-google-and-saas-evidence.md` (why these rules exist) and `seo-audit/2026-11-20/01-google-ai-content-guidance.md`.
 3a. **`seo-audit/SEO-AEO-REFERENCE.md` (owner, 19 Dec 2026): the SEO, AEO and GEO knowledge base.** It summarises Google Search Central (the starter guide and the 183 pages it links to), Google's 2026 guide to AI features, the Ahrefs SEO guide, Bing, OpenAI, Perplexity, Semrush and the Shopify App Store rules, and compares each with our site. Read sections 1 to 4 and 16 every day before planning. On Fix days also read 6 and 7. When touching schema read 8. On Mondays read 9, 10 and the open findings in 15. For App Store work read 17. Every page you plan or build must pass its section 16 checklist. When you fix a section 15 finding, mark it Done with the date. This file wins where they differ; if the reference shows a rule here is out of date, tell me before changing it.
 3b. **`seo-audit/MISTAKES-REGISTER.md` (owner, 19 Dec 2026): every real mistake on this project and the check that now stops it.** Read it every day before the agenda. Add a row the same day you find a new mistake, with the rule and the file that enforces it.
@@ -143,17 +146,19 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 
 ## 6. QUESTION RESEARCH AND AI ANSWERS (every Fix and New day)
 
-1. **Search Console, four patterns every day** (built-in browser, read only, last 28 days): Performance > Add filter > Query > Custom (regex):
+1. **Search Console, five patterns every day** (built-in browser, read only, last 28 days): Performance > Add filter > Query > Custom (regex):
    - Questions: `^(who|what|where|when|why|how|which|can|is|are|does|do|should|will)\b|\?`
-   - Comparing: `\b(best|top|vs|versus|reviews?|compare|comparison|alternatives?)\b`
-   - Buying: `\b(buy|prices?|pricing|costs?|charges?|rates?|plans?|fees?|discount|coupon|deal|order|for sale|cheap(est)?)\b`
+   - Comparing: `\b(best|top|vs|versus|reviews?|compare|comparison|alternativ(e|es|a|as)|competitors?)\b`
+   - Buying: `\b(buy|prices?|pricing|costs?|charges?|rates?|plans?|fees?|discount|coupon|deal|order|for sale|cheap(est)?|demo|trial|sign ?up|payments?)\b`
    - Long, 5+ words, buyers only (the plain version hits the 1,000-row cap): `^(\S+\s+){4,}.*(whatsapp|cart|checkout|cod|prepaid|interakt|wati|sensy|bitespeed|zoko|kwik|gallabox|d2c|inbox|chatbot)`
 
+   - Our topics, any length (added 22 Dec 2026; it caught all 224 buyer-topic queries in a 793-row test, against 147 for the other four together): `whats ?app|abandoned cart|cart recovery|\bcod\b|prepaid|interakt|wati|sensy|bitespeed|zoko|kwik|gallabox|kanal|getgabs|dondy|updatrr|shiprocket engage`
+
    Drop restaurant, spa, salon, shipping, SEO-expert and RTO-meaning rows. Read every row, not the 10 on screen: the table cells' `textContent` includes hidden rows. For each new buyer query, check which page Google shows (OpenSEO, query + page) before planning anything. Save to `seo-audit/<date>/questions.md`.
-2. **Generative AI features report** (Performance > Generative AI features): note the page's AI impressions and clicks.
+2. **Generative AI features report** (Performance > Generative AI features): note the page's AI impressions, clicks and CTR (Google added clicks and CTR on 1 Dec 2026). Many AI impressions and no clicks on a buyer page: check that the answer gives a reason to open the page, such as a full table, a calculator or a sum.
 3. People Also Ask in the live India SERP (a Google search by hand), plus a Keyword Planner or Bing range when signed in (section 5.3). Keep only questions with impressions, a volume range or a People also ask listing; record each source.
 4. Structure: the direct answer with its number and reading date; a short "Read this first"; the main searched question as an early H2; a table where it helps; who should stay on or pick the other option, where true (gate 5); how to choose. This is for readers. Skip any part the page does not need.
-5. **AI answer check:** search the day's main question on Google in the built-in browser and read the AI Overview or AI Mode answer. Record whether topedgeai.com is cited and which pages are. Never judge from one prompt.
+5. **AI answer check:** search the day's main question on Google in the built-in browser and read the AI Overview or AI Mode answer. Record whether topedgeai.com is cited and which pages are, by address. An outside page cited in two or more of our checks goes on the off-page list as a page worth being included in (section 8), unless it is a direct rival's. Never judge from one prompt.
 
 ## 7. ON-PAGE STANDARD FOR EVERY PAGE TOUCHED
 
@@ -177,6 +182,7 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 ## 8. OFF-PAGE RULES
 
 - Order of value: App Store reviews, real merchant outreach and partner apps, inclusion in lists that already rank, YouTube demos, citable tools, a few good listings. Every link asked for points at a buyer page (section 11d). The plan that does not rely on cold email: `seo-audit/2026-12-20/links/REFERRING-DOMAINS-PLAN.md`.
+- **The test for every link and mention (22 Dec 2026):** would it send us a customer even if search engines did not exist? If not, do not spend time on it. Paid press-release syndication fails this test and Google treats links in distributed releases as link spam when they are made to rank.
 - **Directories:** only T1 rows in `outreach/directory-submissions.csv`. Google lists low-quality directory links as link spam, so never bulk-submit the 300-site sheet.
 - **Reddit, Shopify Community, Quora:** the owner posts from their own account, says they founded TopEdge AI, answers the question fully, and links only if it helps. No seeded threads, second accounts or bought mentions. Reddit is blocked to Claude's tools: the owner pastes a thread, Claude drafts the reply.
 - **Medium, once a week (owner, 20 Dec 2026; was daily from 7 Dec):** on Mondays, write one article from a section of an existing buyer post, with one link back to that post. Medium links are nofollow (read 20 Dec) and 14 days of daily articles sent 0 tracked visits (PostHog, Day 27), so it is for readers and AI answers, not links. The row is in `seo-audit/medium/QUEUE.md`; how to write it is Phase 3 of the blog SOP skill. Save it in `seo-audit/medium/` and paste the full article in that day's report. The owner posts it.
@@ -217,8 +223,8 @@ All four tests in PLAN-AND-LOG 9.3. A Search Console question alone is not enoug
 ## 11. GOOGLE UPDATES, MONDAYS AND JUDGING RESULTS
 
 - **Core or spam update running** (status.search.google.com): keep working, fix facts, but judge no positions and make no panic edits. Wait until a full week after it ends, then compare with the week before it began. A small drop (2 to 4) means leave it alone. A large one (4 to 29) means a deep review. Read the dashboard; never infer an end date (MISTAKES-REGISTER E5, E11).
-  - **Recorded on 20 Dec 2026 from the dashboard:** December 2026 spam update, 8 Dec, ran 1 day 4 hours. December 2026 core update, complete as of 18 Dec 2026. January 2027 core update pre-announced on 16 Dec for January: "freshness, especially when people ask longer, more complex questions". First fair compare: Sat 26 Dec (the full week 19 to 25 Dec against the week before the update).
-- **Every Monday:** Search Console Insights (what is trending up, AI query groups and impression share if shown), pages with the best CTR and what they do well, AI report by page, rank tracker, the authority reading in section 11d, index state of the last 7 pages, owner actions still open. Also (v25): the PostHog signup funnel, signup_click to signup_complete for the last 28 days (read only; a drop or a ratio under 1 in 10 goes to the owner as that day's first item), and Bing Webmaster Tools' AI Performance report when the owner is signed in.
+  - **Recorded on 20 Dec 2026 from the dashboard:** December 2026 spam update, 8 Dec, ran 1 day 4 hours. December 2026 core update, complete as of 18 Dec 2026. January 2027 core update pre-announced on 16 Dec for January: "freshness, especially when people ask longer, more complex questions". The core update began about 24 Nov (completion time minus the 23 days 19 hours the dashboard gives). **Fair compare (corrected 22 Dec): 19 to 25 Dec against 15 to 21 Nov, never against the early December peak, which was inside the rollout.** Save a provisional export on 26 Dec; the data is final about 29 Dec, so judge then. Two notes go with it: 19 to 25 Dec is a holiday week, and impressions past position 30 shrink from 16 Dec (section 11d, 7). First reading, 22 Dec: the total is back at the November level (5,451 impressions and 43 clicks for 15 to 21 Nov; 5,648 and 47 for 13 to 19 Dec, not final), and buyer pages are about 16% lower.
+- **Every Monday:** the internal link pass (section 11e); Search Console Insights (what is trending up, AI query groups and impression share if shown), pages with the best CTR and what they do well, AI report by page, rank tracker, the authority reading in section 11d, index state of the last 7 pages, owner actions still open. Also (v25): the PostHog signup funnel, signup_click to signup_complete for the last 28 days (read only; a drop or a ratio under 1 in 10 goes to the owner as that day's first item), and Bing Webmaster Tools' AI Performance report when the owner is signed in.
 - **14-day rule:** no second rewrite of a page within 14 days, or nobody knows what worked. Before running any Fix row, check `git log -1 --format=%cs -- <data file>` and the page's `updated` date; if the page changed in the last 14 days, take the next row and say so in the agenda.
 - **Success is measured in this order:** signups, signup clicks, buyer clicks, buyer impressions. Report buyer and off-target separately, and buyer impressions with and without "zoko alternative" and "getkanal alternatives".
 - **Google searches:** Google bans automated querying. At most 5 searches a day, one at a time in the browser, never scripted. Plan them: one per New post, the rest for Fix pages.
@@ -236,6 +242,7 @@ Every day, before the day's row, find the pages that are losing and protect the 
 - **Find them.** Search Console > Performance > Search results > Date > Compare: last 28 days against the previous 28 days, and last 7 days against the 7 before. Pages tab, with Clicks, Impressions and Position on. Read every row (table textContent, not the 10 on screen). Save to `seo-audit/<date>/losing-pages.md`: page, buyer or off-target, clicks, impressions and position for both periods, and the change.
 - **Losing** means a buyer page with at least 50 impressions in the earlier period and one of: clicks down 3 or more and at least 30%; impressions down 30% or more; average position worse by 3 or more. Smaller moves are noise: write them down and do nothing.
 - **Find the cause before touching anything:** not indexed or wrong canonical (URL Inspection); a query that moved to another page of ours (query + page); a rival that overtook us (live India SERP, one of the 5 searches); a stale price or fact; a title, H1 or URL change of ours (section 5 log, git log); an AI Overview now answering the query; a core update (section 11); a seasonal drop (festival pages after the festival). No cause found: change nothing and check again in 7 days.
+- **Our edit or Google's update? (22 Dec 2026)** Before blaming either, export the page by date and mark our edit dates (`git log`) and the update dates on it. Several pages falling on the same day with no edit is Google. One page falling in the days after our edit is a reason to look at that edit first. Under about 50 impressions in either period, positions are noise: say "too little data".
 - **What to do:** a technical or factual cause is fixed the same day (it counts as a small factual fix). A real ranking loss on a buyer page with a clear cause takes the Fix slot ahead of today's 9.4 row, which moves down one; say so in the agenda. While a core update runs, or less than a week after it ends, list the losers but make no ranking edits (section 11).
 - **Do not over-change working pages.** A working page is one with clicks and a steady or better position over 28 days. Touch it only for a factual or technical fix, or a single change the data proves (for example a title for CTR). Never rewrite it, restructure it, cut sections or change its URL. On a Fix day, change only what the evidence names: the smallest edit that answers it, and log every change so it can be undone.
 - **Judge each fix** 14 days later against the same compare view, and log keep or undo.
@@ -293,6 +300,20 @@ Why this exists: on 20 Dec the owner asked why we rank behind rivals although "o
 6. **Wrong-business listings** that use our domain (wanderlog, magicpin, bestsalons, mappls, infobel, sulekha: spa and salon pages) are corrected, not celebrated: they send spa queries and no buyers. The correction requests drafted 24 Nov are an owner job until done.
 7. **Google's signed-out limit (reported from about 16 Dec 2026, no Google post):** signed-out searchers see about 30 results; page 4 onward asks them to sign in. Impressions at positions 31 and beyond shrink even when the rank does not move. Any impressions compare that crosses 16 Dec says so, and judges clicks and positions first.
 
+## 11e. INTERNAL LINK PASS (owner, 22 Dec 2026), Mondays
+
+Why this exists: our outside links reach the home page (181 of 248), /pricing (30) and /docs (13), and almost none reach the buyer pages we want to rank. Links between our own pages are the part we control. On 22 Dec the pricing posts for Gallabox, Bitespeed, GoKwik and AiSensy had only 3 to 7 pages linking to them in the text.
+
+1. **Run the tool** on a fresh build: export query and page for the last 28 days (OpenSEO, free) and run `python3 -I seo-audit/tools/internal-links.py dist <query-page.json> seo-audit/<date>/internal-links.md`. It counts links in the page text only (no menu, footer or cards) and lists pages that already use the words but do not link.
+2. **Receivers:** buyer owner pages (QUERY-OWNERS.md) at position 4 to 20, fewest links in first. An owner page past 25 for a short buyer search may also receive links; it still gets no rewrite (11d, 3).
+3. **Givers:** pages with outside links (Search Console Links report) or the most clicks, on the same topic. Open the paragraph and read it. Add the link only where a reader would want that page next; the tool's list is a lead, not an instruction.
+4. **At most 5 receivers a pass, and one new link from a giver to a receiver.** Prefer a link on words already there; add at most one short sentence when there are none.
+5. **Link text:** name the page plainly. Each owner page should have at least one link that uses its main search in natural words; the others vary. Never the same exact phrase everywhere, never a phrase that is not English: Google calls that keyword stuffing.
+6. **No target number of links.** The study behind this advice (Zyppy, 23 million links) is a correlation, and its gain reverses past about 45 to 50 links.
+7. **Limits:** the home page, heroes and feature copy stay frozen (7.11). Off-target posts give a link only where it truly helps their reader; buyer pages never link to them (11b D2). None during a core update or the 7 days after it.
+8. **Dates:** a link alone never moves the giver's Updated date (gate 8), and is not a rewrite of the giver. The receiver gets no other ranking edit for 14 days, so the result can be read.
+9. **After deploy:** IndexNow for the givers, and put the giver on the owner's Request indexing list. Log giver, receiver and link text in the section 5 row, and judge after 14 days (final data).
+
 ## 11c. SHOPIFY APP STORE LISTING (owner, 19 Dec 2026)
 
 The listing is a second search engine for the same buyers. Rules live in `SEO-AEO-REFERENCE.md` section 17; the live copy, image list and rollback values in `seo-audit/app-store-listing/LISTING-COPY.md`. Edit only in the Partner Dashboard, account TopEdge AI (org 4881970, app 353322401793) > Distribution > Manage listing > English. Never the Delitech org's "topedgeai-final" app: it is not the store app.
@@ -314,7 +335,7 @@ The listing is a second search engine for the same buyers. Rules live in `SEO-AE
 1. **Read** (section 1) and give today's agenda (section 1, last paragraph).
 2. **Google status:** open status.search.google.com. Core or spam update running? Section 11 applies.
 2a. **App Store check:** section 11c steps 1 to 3 (Mondays also 4 to 6).
-3. **Search Console:** the losing-pages check (section 11a) first; yesterday's page (indexed? queries?); all four patterns in section 6, every row; today's page (queries, clicks, position, AI impressions).
+3. **Search Console:** the losing-pages check (section 11a) first; yesterday's page (indexed? queries?); all five patterns in section 6, every row; today's page (queries, clicks, position, AI impressions).
 4. **Sort the questions:** not a buyer = ignore; we have a page = add it there when that page is due; no page = only if it passes the new-page gate. Save to `seo-audit/<date>/questions.md`.
 Up to two pages a day (section 0): run steps 5 to 9 for the first page, then again for the second. Steps 10 to 13 run once for both.
 5. **Drift baseline** for every live page you will change.
@@ -325,7 +346,7 @@ Up to two pages a day (section 0): run steps 5 to 9 for the first page, then aga
    - Off-page: note who links to the top 3 when a tool can show it (seo-backlinks, Ahrefs when signed in, otherwise say "not available"). Never guess.
    - Re-read every rival price today.
 7a. **Overlap check, New days (section 11b D3):** existing pages sharing the head term, their intent, the owner from QUERY-OWNERS.md, and the verdict (new page, or improve the old one). Same intent means no new page.
-7. **Brief, before writing:** the exact query phrasing (it becomes the title, H1 and slug, section 7.1), buyer, the gap table and cluster from step 6, what all rivals miss, the one thing only we can show, sections to add, sections to cut, next step for the reader. Nothing only we can show: do not publish, tell me, take the next row.
+7. **Brief, before writing:** the exact query phrasing (it becomes the title, H1 and slug, section 7.1), buyer, the gap table and cluster from step 6, what all rivals miss, the facts only we have (list and count them, against the top 3), sections to add, sections to cut, next step for the reader, and **one prediction**: which search, from what position or clicks to what, by which date. Write it before the change, copy it into the log row, and mark it right or wrong when the page is judged. Nothing only we can show: do not publish, tell me, take the next row.
 8. **Write or fix** with the blog SOP and claude-seo skills (section 2) to the section 7 standard.
 9. **Ten gates** (section 4) and the blog SOP Phase 8 checklist: Pass or Fail with proof in `seo-audit/<date>/review/<page>.md`, with the live URL, title, description, H1, alt, FAQ questions, each competitor fact with source and date, and each untraced number with its sum. One Fail stops the publish. Add the page to `seo-audit/SIGN-OFF-QUEUE.md` the same day.
 10. **Medium article (Mondays):** write the week's row from `seo-audit/medium/QUEUE.md` (section 8). Then **off-page:** if 9.5 has an action today, draft it ready to copy. Never send it.

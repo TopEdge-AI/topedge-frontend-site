@@ -221,7 +221,7 @@ const WHATSAPP_BILL: Calculator = {
     };
   },
   footnote:
-    'Meta India rates read off Meta’s WhatsApp Business Platform pricing documentation on 21 October 2026, AiSensy’s rate off its own pricing page the same day, Dondy’s off dondy.net on 8 November 2026. Dondy’s dollar rate is converted at ₹93.92, the ECB reference rate for 6 November 2026, and the rupee figure moves with it. Volume tiers are ignored here because utility tiers start at 25,000,000 messages a month. Your own rate card in Meta Business Manager is the only number that will match your invoice.',
+    'Meta India rates read off Meta’s WhatsApp Business Platform pricing documentation on 21 October 2026, AiSensy’s off its own pricing page and Dondy’s off dondy.net, all re-read unchanged on 22 December 2026. Dondy’s dollar rate is converted at ₹93.92, the ECB reference rate for 6 November 2026, and the rupee figure moves with it. Volume tiers are ignored here because utility tiers start at 25,000,000 messages a month. Your own rate card in Meta Business Manager is the only number that will match your invoice.',
 };
 
 const RTO_COST: Calculator = {
@@ -405,7 +405,7 @@ const CART_RECOVERY: Calculator = {
     };
   },
   footnote:
-    'Marketing rate from Meta’s published India card, ₹0.8631 per delivered message, read 21 October 2026. Cart reminders are always marketing templates. The recovery share is your own estimate: we do not know of an independent benchmark for WhatsApp recovery rates in India that we would stand behind, so measure yours against real orders. Message cost assumes every reminder goes to every cart, so your real bill will be lower.',
+    'Marketing rate from Meta’s published India card, ₹0.8631 per delivered message, re-read 22 December 2026. Cart reminders are always marketing templates. The recovery share is your own estimate: we do not know of an independent benchmark for WhatsApp recovery rates in India that we would stand behind, so measure yours against real orders. Message cost assumes every reminder goes to every cart, so your real bill will be lower.',
 };
 
 const CALCULATORS: Record<string, Calculator> = {

@@ -160,7 +160,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 <h3>What Shopify’s native recovery covers</h3>
 <p>Shopify’s own recovery now includes WhatsApp. Since a <a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog post dated 28 October 2026</a>, Shopify Messaging can send WhatsApp reminders for abandoned browse, cart and checkout, alongside email and SMS. Abandoned checkout recovery emails also include a link back to the incomplete checkout, and Shopify documents cases where it does <strong>not</strong> send, for example when the customer completes a purchase first, products are unavailable, or a payment error occurred.</p>
-<p>The limits are in the detail, read on <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s Help Center</a> on 20 November 2026:</p>
+<p>The limits are in the detail, read on <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s Help Center</a> on 22 December 2026:</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Question</th><th>Shopify Messaging (WhatsApp)</th><th>A WhatsApp app on your own number</th></tr></thead>
@@ -171,7 +171,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Source for the price row: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing</a> (checked 20 November 2026) and <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s rate card</a> (checked 16 November 2026). At the 1 INR = 0.0106 USD rate Shopify used on our own listing on 9 November, $0.024 is about ₹2.26, so Shopify’s per-message price is roughly 2.6 times Meta’s (Estimate: the exchange rate moves).</p>
+<p>Source for the price row: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing</a> (checked 22 December 2026) and <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s rate card</a> (checked 22 December 2026). At the 1 INR = 0.0108 USD rate Shopify used on our own listing on 22 December, $0.024 is about ₹2.22, so Shopify’s per-message price is roughly 2.6 times Meta’s (Estimate: the exchange rate moves).</p>
 <p><strong>When Shopify is enough:</strong> most of your buyers subscribe to marketing, you sell mostly prepaid, and you only need reminders. <strong>When it is not:</strong> COD is a large share of orders, you want <a href="/shopify-whatsapp-order-notifications">order updates on WhatsApp</a> from the same number, or many checkouts come from shoppers who never ticked the marketing box. The full costs are in <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a>.</p>
 
 <h2>How WhatsApp abandoned cart recovery works on Shopify</h2>
@@ -1913,13 +1913,13 @@ export const blogPosts: BlogPost[] = [
     description:
       'A Getgabs alternative for Shopify India: Getgabs wins on entry price, so this is about when teams outgrow free-to-install WhatsApp apps, not a price fight.',
     summary: [
-      'The best Getgabs alternative for Shopify India is the one that runs the workflows you have outgrown, not a cheaper plan: Getgabs wins on entry price at ₹699 to ₹2,999 a month on getgabs.com, checked 24 November 2026. TopEdge AI costs more but adds native COD to prepaid, a warranty hub and India P&L in one workspace.',
+      'The best Getgabs alternative for Shopify India is the one that runs the workflows you have outgrown, not a cheaper plan: Getgabs wins on entry price at ₹699 to ₹2,999 a month on getgabs.com, checked 22 December 2026. TopEdge AI costs more but adds native COD to prepaid, a warranty hub and India P&L in one workspace.',
       'Getgabs labels every plan 0% markup and lists Meta’s own ₹0.8631 and ₹0.115 India rates, so the message bill is the same as on TopEdge AI.',
       'COD to prepaid needs TopEdge AI Growth at ₹3,999 a month, so price Growth, not Launch, if RTO is why you are switching.',
     ],
     slug: 'getgabs-alternative-shopify-whatsapp',
     date: '2026-09-20',
-    updated: '2026-11-24',
+    updated: '2026-12-22',
     readTime: '9 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -1974,8 +1974,8 @@ export const blogPosts: BlogPost[] = [
 <p><strong>A Getgabs alternative</strong> is for teams that outgrew free-to-install WhatsApp entry, not for winning a sticker-price fight. Getgabs stays cheaper to start. TopEdge AI, our own app, fits when COD to prepaid, warranty, and unified identity need to ship natively. Details: <a href="/compare/getgabs">TopEdge AI vs Getgabs</a>.</p>
 
 <h2>Is Getgabs cheaper than TopEdge AI?</h2>
-<p>Getgabs is dramatically cheaper to start than TopEdge AI Launch. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com</a> publishes Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each labelled 0% markup, checked 24 November 2026. Its Shopify App Store listing showed Plus ₹1,033.72 and Pro ₹5,544.49 on 8 November, read "This app is not currently available on the Shopify App Store" on 24 November, and was live again on 29 November with Plus at about ₹1,022 and Pro at about ₹5,482 a month, shown as rupee estimates and billed in your store’s currency. <strong>Verify live</strong> the day you buy. This post will not pretend TopEdge AI wins on sticker price. It will not.</p>
-<p><strong>Check which price you are paying.</strong> The Shopify listing and getgabs.com show different plans, so ask Getgabs which one your store is on and who bills you for it. Screenshot the plan page on the day you buy; that is good practice with any app whose price could change.</p>
+<p>Getgabs is dramatically cheaper to start than TopEdge AI Launch. <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com</a> publishes Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, each labelled 0% markup, checked 22 December 2026. Its Shopify App Store listing the same day showed Plus at about ₹1,477 and Business at about ₹2,678 a month, as rupee estimates billed in your store’s currency. Those listing prices have moved before: in November it showed Plus at about ₹1,022 and a Pro plan at about ₹5,482. <strong>Verify live</strong> the day you buy. This post will not pretend TopEdge AI wins on sticker price. It will not.</p>
+<p><strong>Check which price you are paying.</strong> The Shopify listing and getgabs.com do not show identical plans or features, so ask Getgabs which one your store is on and who bills you for it. Screenshot the plan page on the day you buy; that is good practice with any app whose price could change.</p>
 <p><strong>Price the gap honestly, in rupees, at your volume.</strong> Getgabs publishes no order limit, so its price does not climb with orders. TopEdge AI plans do: Launch covers 100 orders a month, Growth 800, Scale 1,500. And COD to prepaid is on Growth and Scale only, so if RTO is why you are looking, Launch is the wrong plan to price.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -1987,7 +1987,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Monthly prices checked 24 November 2026, before GST on both sides. Getgabs is cheaper at every volume we priced. The question is not which number is smaller, it is whether the gap buys anything you will use this quarter.</p>
+<p>Monthly prices checked 22 December 2026, before GST on both sides. Getgabs is cheaper at every volume we priced. The question is not which number is smaller, it is whether the gap buys anything you will use this quarter.</p>
 <p><strong>On the Meta line the two are level.</strong> getgabs.com labels every plan “0% Markup” and lists Meta’s own India rates: ₹0.8631 per delivered marketing message and ₹0.115 per utility, authentication or service message. That is the same card TopEdge AI customers pay Meta directly. So the per-message bill does not separate these two products; the subscription, and what it unlocks, does.</p>
 
 <h2>What does cheap WhatsApp entry usually still gate?</h2>
@@ -2018,15 +2018,15 @@ export const blogPosts: BlogPost[] = [
 </tr>
 </thead>
 <tbody>
-<tr><td><strong>Entry price</strong></td><td>Launch ₹1,999/mo, or ₹1,599/mo billed yearly, incl. 18% GST</td><td>Basic ₹699, Plus ₹1,499, Business ₹2,999 a month on getgabs.com (24 Nov 2026)</td></tr>
-<tr><td><strong>Shopify App Store</strong></td><td>Listed, $19 to $65 a month billed by Shopify in USD</td><td>Listing not available on 24 Nov 2026; the website still offers a Shopify integration</td></tr>
+<tr><td><strong>Entry price</strong></td><td>Launch ₹1,999/mo, or ₹1,599/mo billed yearly, incl. 18% GST</td><td>Basic ₹699, Plus ₹1,499, Business ₹2,999 a month on getgabs.com (22 Dec 2026)</td></tr>
+<tr><td><strong>Shopify App Store</strong></td><td>Listed, $19 to $65 a month billed by Shopify in USD</td><td>Listed, free to install; Plus about ₹1,477 and Business about ₹2,678 a month (22 Dec 2026)</td></tr>
 <tr><td><strong>Meta message cost</strong></td><td>0% markup, billed by Meta to your own Business Account</td><td>0% markup on every plan, with Meta’s ₹0.8631 and ₹0.115 India rates listed on getgabs.com</td></tr>
-<tr><td><strong>COD to prepaid</strong></td><td>Native journey on Growth and Scale; COD confirmation on every plan</td><td>Not a named workflow on getgabs.com</td></tr>
+<tr><td><strong>COD to prepaid</strong></td><td>Native journey on Growth and Scale; COD confirmation on every plan</td><td>Named on the Business plan of its Shopify listing (22 Dec 2026)</td></tr>
 <tr><td><strong>Depth past messaging</strong></td><td>Unified customer identity, warranty hub, visitor pixel and India P&L in the same workspace</td><td>Chatbot and API messaging</td></tr>
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Getgabs figures as published on <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com/pricing</a>, read from India on 24 November 2026 (monthly view). <a href="https://apps.shopify.com/getgabs-whatsapp-chatbot-api" target="_blank" rel="noopener noreferrer">Its Shopify App Store listing</a> showed different rupee tiers on 8 November, was unavailable on 24 November and was live again on 29 November.</p>
+<p class="mkt-blog-footnote">Getgabs figures as published on <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">getgabs.com/pricing</a>, read from India on 22 December 2026 (monthly view). <a href="https://apps.shopify.com/getgabs-whatsapp-chatbot-api" target="_blank" rel="noopener noreferrer">Its Shopify App Store listing</a> was read the same day.</p>
 
 <h2>Other Getgabs alternatives, and who each suits</h2>
 <div class="mkt-blog-table-wrap">
@@ -2034,9 +2034,9 @@ export const blogPosts: BlogPost[] = [
 <thead><tr><th>Tool</th><th>Price, as read</th><th>Suits</th></tr></thead>
 <tbody>
 <tr><td><strong>TopEdge AI</strong></td><td>₹1,999, ₹3,999 and ₹6,499 a month including GST, 0% on Meta’s rates</td><td>COD-heavy Indian Shopify stores up to 1,500 orders a month</td></tr>
-<tr><td><strong>Updatrr</strong></td><td>Growth $29.99 a month, no markup stated (checked 9 Nov 2026)</td><td>Shopify stores that want one simple app. <a href="/blog/updatrr-alternative-shopify-india">Updatrr comparison</a></td></tr>
-<tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,973.48 a month, rates 10% to 39% above Meta (checked 9 Nov 2026)</td><td>Teams that want Instagram in the same inbox. <a href="/blog/interakt-alternative-shopify-india">Interakt alternatives</a></td></tr>
-<tr><td><strong>Dondy</strong></td><td>Free widget, Pro $6.99 a month, about ₹1.77 a marketing message to India (checked 8 Nov 2026)</td><td>Stores that mostly need a chat button. <a href="/blog/dondy-alternative-shopify-india">Dondy alternatives</a></td></tr>
+<tr><td><strong>Updatrr</strong></td><td>Growth $29.99 a month, no markup stated (checked 22 Dec 2026)</td><td>Shopify stores that want one simple app. <a href="/blog/updatrr-alternative-shopify-india">Updatrr comparison</a></td></tr>
+<tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,939.06 a month, rates 10% to 39% above Meta (checked 22 Dec 2026)</td><td>Teams that want Instagram in the same inbox. <a href="/blog/interakt-alternative-shopify-india">Interakt alternatives</a></td></tr>
+<tr><td><strong>Dondy</strong></td><td>Free widget, Pro $6.99 a month, about ₹1.74 a marketing message to India (checked 22 Dec 2026)</td><td>Stores that mostly need a chat button. <a href="/blog/dondy-alternative-shopify-india">Dondy alternatives</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -2060,7 +2060,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Also read <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">how to choose a WhatsApp app from the Shopify App Store</a> and <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation for RTO</a>.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
-<p class="mkt-blog-footnote">Getgabs pricing checked 24 November 2026 on getgabs.com/pricing; its App Store listing was unavailable that day and live again on 29 November. TopEdge AI plan limits and prices from our own pricing page. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
+<p class="mkt-blog-footnote">Getgabs pricing checked 22 December 2026 on getgabs.com/pricing and its Shopify App Store listing. TopEdge AI plan limits and prices from our own pricing page. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
 `,
   },
   {
@@ -2069,13 +2069,13 @@ export const blogPosts: BlogPost[] = [
     description:
       'Kanal is strong for global WhatsApp + Klaviyo stacks. When India COD and INR pricing matter more than an EUR floor, here is how to evaluate alternatives.',
     summary: [
-      'A Kanal alternative for Shopify India makes sense when COD and rupee budgeting matter more than a Klaviyo-first global stack. Kanal is priced in EUR, from €89 to €1,900 a month, and is not built for cash on delivery. TopEdge AI starts at ₹1,999 a month including 18% GST, with COD confirmation on every plan.',
+      'A Kanal alternative for Shopify India makes sense when COD and rupee budgeting matter more than a Klaviyo-first global stack. Kanal is priced in EUR, from €89 to €1,900 a month, and names COD verification but no COD to prepaid flow. TopEdge AI starts at ₹1,999 a month including 18% GST, with COD confirmation on every plan.',
       'India D2C diverges on COD. An EUR floor with no COD-to-prepaid path is the usual reason teams start looking.',
       'If you budget in rupees, compare rupee prices with GST included on both sides, or you are not comparing like with like.',
     ],
     slug: 'kanal-whatsapp-alternative-shopify',
     date: '2026-09-20',
-    updated: '2026-11-02',
+    updated: '2026-12-22',
     readTime: '14 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -2127,7 +2127,7 @@ export const blogPosts: BlogPost[] = [
         name: 'Kanal',
         url: 'https://getkanal.com/',
         description:
-          'WhatsApp marketing and automation platform for Shopify, priced in USD.',
+          'WhatsApp marketing and automation platform for Shopify, priced in euros on its own site.',
         software: { category: 'BusinessApplication', operatingSystem: 'Web' },
       },
     ],
@@ -2137,7 +2137,7 @@ export const blogPosts: BlogPost[] = [
 <h2>What is Kanal genuinely good at?</h2>
 <p>Give credit where it is due: abandoned cart on WhatsApp, campaigns, official API positioning, and native Klaviyo (plus tools like Recharge / Gorgias) on published plans starting at Pro €89/mo on getkanal.com. Shopify’s listing may show USD. <strong>Verify live</strong> before you budget.</p>
 <p>If your lifecycle center of gravity is already Klaviyo and WhatsApp is a complementary channel across markets, Kanal is a rational shortlist item, not a straw man.</p>
-<p><strong>The euro pricing is the thing to think through rather than dismiss.</strong> Pro at €89 a month is roughly ₹8,200 at around ₹92 to the euro, and that figure moves monthly against revenue that does not. For a store selling across Europe and India the currency exposure is hedged by the euro revenue. For a store selling only in India it is an unhedged cost with no upside.</p>
+<p><strong>The euro pricing is the thing to think through rather than dismiss.</strong> Pro at €89 a month is roughly ₹8,800 at ₹98.91 to the euro (ECB rate, 21 December 2026), and that figure moves monthly against revenue that does not. For a store selling across Europe and India the currency exposure is hedged by the euro revenue. For a store selling only in India it is an unhedged cost with no upside.</p>
 <p><strong>Native Klaviyo is a genuine moat if you are already there.</strong> Replacing an ESP is a far bigger project than replacing a WhatsApp tool: flows, segments, deliverability reputation and years of behavioural data. A WhatsApp product that plugs into that rather than asking you to rebuild it is worth paying for, and any comparison that waves this away is not being straight with you.</p>
 
 <h2>Where does India D2C usually diverge from Kanal?</h2>
@@ -2149,7 +2149,7 @@ export const blogPosts: BlogPost[] = [
 <p>That India/INR angle is the same one that holds on our Bitespeed compare; it does <em>not</em> hold against India-native tools like Zoko.</p>
 
 <h2>What does Kanal cost once it is in rupees?</h2>
-<p>Re-checked on <a href="https://getkanal.com/pricing" rel="noopener noreferrer" target="_blank">getkanal.com/pricing</a> on 2 November 2026: Pro 89&euro; a month with 1 user account, Scale 149&euro; with 5, Business 350&euro; and Agency 1,900&euro; with unlimited users. The same page adds a line that matters more to an India buyer than the headline tier: <strong>from Scale, each extra market costs 50&euro; a month.</strong> If India is a market you are adding rather than the market you sell in, that is a recurring line item on top.</p>
+<p>Re-checked on <a href="https://getkanal.com/pricing" rel="noopener noreferrer" target="_blank">getkanal.com/pricing</a> on 22 December 2026: Pro 89&euro; a month with 1 user account, Scale 149&euro; with 5, Business 350&euro; and Agency 1,900&euro; with unlimited users. The 50&euro; a month for each extra market that we read there in November is <strong>no longer on the page</strong>, and Kanal’s Shopify listing does not show it either. If India is a market you are adding rather than the market you sell in, ask Kanal whether extra markets still cost more.</p>
 <p>The forecasting problem is not that euros are expensive. It is that a euro price is a moving rupee price. The same three plans, at three different exchange rates:</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -2176,10 +2176,10 @@ export const blogPosts: BlogPost[] = [
 <p>Kanal sits on the global, euro-billed side of this market. The useful way to shortlist against it is to decide which side of that line you are on, because the India-native tools and the global ones fail in different directions.</p>
 <ul>
 <li><strong>Still global, still ESP-first.</strong> If Klaviyo is the centre of gravity and India is one market of several, the honest answer may be to stay where you are, or to look at other multi-market platforms rather than at India specialists. An India-shaped tool will feel narrow to you.</li>
-<li><strong>Interakt</strong>, for a conventional rupee plan ladder. Read off <a href="https://www.interakt.shop/pricing/" rel="noopener noreferrer" target="_blank">interakt.shop/pricing</a> on 9 November 2026: web Starter ₹999 a month (Instagram only on monthly billing), Growth ₹2,799, Advanced ₹3,799. Its Shopify integration is on separate Shopify App Store plans from ₹1,973.48 a month, detailed in our <a href="/blog/interakt-pricing-india">Interakt pricing breakdown</a>. Priced in rupees, so the table above does not apply to it. See <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>.</li>
-<li><strong>AiSensy</strong>, if broadcast is the main job, with one number to check: on <a href="https://aisensy.com/pricing" rel="noopener noreferrer" target="_blank">aisensy.com/pricing</a>, read 21 October 2026, service messages past the first 1,000 a month run ₹0.145 against Meta's published India rate of ₹0.1150. More in the <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a> piece.</li>
+<li><strong>Interakt</strong>, for a conventional rupee plan ladder. Read off <a href="https://www.interakt.shop/pricing/" rel="noopener noreferrer" target="_blank">interakt.shop/pricing</a> on 22 December 2026: web Starter ₹999 a month (Instagram only on monthly billing), Growth ₹2,799, Advanced ₹3,799. Its Shopify integration is on separate Shopify App Store plans from about ₹1,939 a month as Shopify’s estimate, detailed in our <a href="/blog/interakt-pricing-india">Interakt pricing breakdown</a>. Priced in rupees, so the table above does not apply to it. See <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>.</li>
+<li><strong>AiSensy</strong>, if broadcast is the main job, with one number to check: on <a href="https://aisensy.com/pricing" rel="noopener noreferrer" target="_blank">aisensy.com/pricing</a>, read 22 December 2026, service messages past the first 1,000 a month run ₹0.145 against Meta's published India rate of ₹0.1150. More in the <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a> piece.</li>
 <li><strong>Zoko</strong>, if catalog-in-chat selling is what you actually do. It bills in dollars, so it has the same currency characteristic as Kanal, just in a different currency. The <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a> post works through its conversation metering.</li>
-<li><strong>Getgabs</strong>, if entry price is the binding constraint: <a href="https://getgabs.com" rel="noopener noreferrer" target="_blank">getgabs.com</a> listed Basic $15, Plus $21 and Pro $59 in September 2026, though its Shopify listing showed different figures. See <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>.</li>
+<li><strong>Getgabs</strong>, if entry price is the binding constraint: <a href="https://getgabs.com" rel="noopener noreferrer" target="_blank">getgabs.com</a> lists Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month, read from India on 22 December 2026. Its Shopify listing shows Plus at about ₹1,477 and Business at about ₹2,678. See <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>.</li>
 <li><strong>TopEdge AI</strong>, if India is the market rather than a market, COD is most of the order book, and you want the platform fee fixed in rupees. The section below is the case against that.</li>
 </ul>
 <p class="mkt-blog-footnote">We sell one of the tools on this list. Prices carry the date someone last opened the page, because all of them move.</p>
@@ -2202,22 +2202,22 @@ export const blogPosts: BlogPost[] = [
 </tr>
 </thead>
 <tbody>
-<tr><td><strong>Entry price</strong></td><td>Launch ₹1,999/mo, or ₹1,599/mo billed yearly, incl. 18% GST</td><td>Pro €89/mo, Scale €149, Business €350, Agency €1,900 (Sep 2026)</td></tr>
+<tr><td><strong>Entry price</strong></td><td>Launch ₹1,999/mo, or ₹1,599/mo billed yearly, incl. 18% GST</td><td>Pro €89/mo, Scale €149, Business €350, Agency €1,900 (read 22 Dec 2026)</td></tr>
 <tr><td><strong>Currency risk</strong></td><td>INR, so the number on the invoice is the number you budgeted</td><td>EUR, so your India cost moves with the exchange rate</td></tr>
 <tr><td><strong>Meta message cost</strong></td><td>0% markup, billed by Meta to your own Business Account</td><td>Plan fee plus Meta conversation charges</td></tr>
-<tr><td><strong>COD and RTO</strong></td><td>COD confirmation on every plan, COD to prepaid on Growth and Scale</td><td>Built for global WhatsApp and Klaviyo, not for cash on delivery</td></tr>
+<tr><td><strong>COD and RTO</strong></td><td>COD confirmation on every plan, COD to prepaid on Growth and Scale</td><td>COD verification named on its Shopify listing; no COD to prepaid flow there or on its pricing page</td></tr>
 <tr><td><strong>What it is best at</strong></td><td>India-only stores where COD is most of the order book</td><td>Global brands running WhatsApp alongside Klaviyo email</td></tr>
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Kanal tiers re-checked on getkanal.com/pricing on 2 November 2026 and unchanged since the September reading. Its Shopify App Store listing has shown the same tiers in USD, so currency display differs by surface; confirm which one you are buying from.</p>
+<p class="mkt-blog-footnote">Kanal tiers re-checked on getkanal.com/pricing on 22 December 2026, prices unchanged since the September reading. Its Shopify App Store listing shows Pro at about ₹8,218 and Scale at about ₹13,758 a month as rupee estimates, billed in your store’s billing currency, so confirm which one you are buying from.</p>
 
 <h2>When should you stay on Kanal?</h2>
 <p>Three cases where switching away would be the wrong call.</p>
 <ul>
 <li><strong>Klaviyo is your system of record.</strong> Kanal is built to sit beside an ESP rather than replace it. If your flows, segments and attribution already live in Klaviyo, moving WhatsApp away from a native integration costs you more than the plan fee saves.</li>
-<li><strong>You sell into several markets.</strong> The 50&euro; per extra market line reads as a cost until you need it, at which point it is a product that expects multi-market operation. Tools built for India alone generally do not model that at all.</li>
-<li><strong>You want RCS and iMessage.</strong> Kanal's pricing page lists RCS and SMS alongside WhatsApp, with iMessage marked as coming. If that roadmap is why you bought it, a WhatsApp-only tool is a step backwards regardless of currency.</li>
+<li><strong>You sell into several markets.</strong> Kanal is built for that, with the app in French, English, Spanish, Italian, German and Portuguese. Tools built for India alone generally do not model that at all.</li>
+<li><strong>You want RCS and iMessage.</strong> Kanal's pricing page puts SMS, RCS and iMessage next to WhatsApp from the Scale plan. If those channels are why you bought it, a WhatsApp-only tool is a step backwards regardless of currency.</li>
 </ul>
 <p>The honest summary is narrower than most comparison pages will give you. Kanal is a good product that bills in the wrong currency for an India-only P&amp;L, and the currency is the complaint. If euros are not a problem for you, most of this page is not about you.</p>
 
@@ -2227,7 +2227,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Related: <a href="/blog/whatsapp-business-api-pricing-india">Meta Cloud API pricing in India</a>, <a href="/pricing">TopEdge AI pricing</a>.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
-<p class="mkt-blog-footnote">Kanal plans: confirm on getkanal.com/pricing and apps.shopify.com/kanal-marketing-ai. Snapshot used on our compare page: Sep 2026. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
+<p class="mkt-blog-footnote">Kanal plans: confirm on getkanal.com/pricing and apps.shopify.com/kanal-marketing-ai. Snapshot used on our compare page: Nov 2026. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>.</p>
 `,
   },
   {
@@ -2868,7 +2868,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer: what it is and what it costs</summary>
-<p><strong>WhatsApp automation for Shopify</strong> sends approved WhatsApp messages when a store event happens, to customers who opted in, and routes their replies to someone who can see the order. In India each order update costs ₹0.1150 and each cart reminder ₹0.8631 on Meta’s card (checked 16 November 2026). Shopify Messaging has sent WhatsApp cart and checkout reminders since 28 October 2026, but its help pages list no order updates or COD confirmation (checked 20 November 2026).</p>
+<p><strong>WhatsApp automation for Shopify</strong> sends approved WhatsApp messages when a store event happens, to customers who opted in, and routes their replies to someone who can see the order. In India each order update costs ₹0.1150 and each cart reminder ₹0.8631 on Meta’s card (checked 22 December 2026). Shopify Messaging has sent WhatsApp cart and checkout reminders since 28 October 2026, but its help pages list no order updates or COD confirmation (checked 22 December 2026).</p>
 </details>
 
 <p>This page covers the whole job for an Indian Shopify store: what to switch on first, what each message costs, where Shopify’s own WhatsApp is enough and where it is not. If you are choosing software, the shortlist is <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>. Cart timing and copy are in <a href="/blog/whatsapp-abandoned-cart-recovery-shopify">Shopify abandoned cart recovery with WhatsApp</a>, and the ranked recovery tools in <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery India</a>.</p>
@@ -2884,7 +2884,7 @@ export const blogPosts: BlogPost[] = [
 <p>Miss the first and you send broadcasts with no context. Miss the third and customers reply into a void. A shorter definition of the category is in <a href="/blog/what-is-ecommerce-automation-shopify-whatsapp">what ecommerce automation means on Shopify WhatsApp</a>.</p>
 
 <h2>Shopify Messaging now sends WhatsApp: what it covers and what it doesn’t</h2>
-<p>On 28 October 2026 Shopify added WhatsApp to its own marketing automations (<a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog</a>). Three templates can now send WhatsApp: abandoned browse, abandoned cart and abandoned checkout. Welcome, post-purchase and customer appreciation automations are still email only, according to <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s help page on automations</a>, checked 20 November 2026.</p>
+<p>On 28 October 2026 Shopify added WhatsApp to its own marketing automations (<a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog</a>). Three templates can now send WhatsApp: abandoned browse, abandoned cart and abandoned checkout. Welcome, post-purchase and customer appreciation automations are still email only, according to <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s help page on automations</a>, checked 22 December 2026.</p>
 <p>So a founder can fairly ask: if Shopify sends cart reminders itself, why pay for an app? Here is the split, as each side publishes it.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -2939,7 +2939,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Shopify’s India price comes from its <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">WhatsApp pricing page</a>, checked 20 November 2026. It is about twice Meta’s own USD list rate for India, $0.0118 a marketing message from 1 October 2026.</p>
+<p>Shopify’s India price comes from its <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">WhatsApp pricing page</a>, checked 22 December 2026. It is about twice Meta’s own USD list rate for India, $0.0118 a marketing message from 1 October 2026.</p>
 <p><strong>Where Shopify Messaging is enough.</strong> A mostly prepaid store that only wants cart and checkout reminders to its marketing subscribers, and likes having one Shopify bill. At 100 reminders a month Shopify charges $2.40, far less than any app plan. <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a> shows the volume where that flips.</p>
 <p><strong>Where it is not.</strong> COD. Shopify’s WhatsApp help pages describe nothing for confirming a COD order before it ships, or for order and delivery updates, and in India those are the messages that save money. They are also about seven times cheaper per message than a reminder, because Meta prices them as utility. Opt-in is the other limit: automations reach marketing subscribers only, so <a href="/blog/whatsapp-opt-in-shopify-india">how you collect WhatsApp opt-in</a> decides your reach on either route.</p>
 
@@ -2991,7 +2991,7 @@ export const blogPosts: BlogPost[] = [
 <h3>6. Product Questions &amp; Recommendations</h3>
 <p>Menus or catalogue-grounded AI for size, shade, shipping windows and COD policy, then a hand-off when confidence is low.</p>
 <p><strong>Grounding is the difference between useful and dangerous.</strong> An assistant reading your live catalogue and order data can say whether the medium is in stock and when it will reach Nagpur. An ungrounded model will invent both, confidently, and you will either honour it or lose the customer. Ask any vendor to show the data source, not the chat window.</p>
-<p>Watch how AI is billed, because it varies more than any other line. Interakt lists WhatsApp AI Agents as an add-on at ₹3,000 for its Growth and Advanced plans, with 100 free AI messages and ₹0.50 per AI message after that. Updatrr puts its AI chatbot with human handover on its $99.99 Pro AI plan, around ₹9,400 a month at ₹93.92 to the dollar. Both checked 20 November 2026. Bring-your-own-key setups, where you pay the model provider directly, bill per token, so the cost depends on the model and the length of the answers. Related: <a href="/blog/ai-whatsapp-chatbot-for-shopify-india">AI WhatsApp chatbot for Shopify India</a>.</p>
+<p>Watch how AI is billed, because it varies more than any other line. Interakt lists WhatsApp AI Agents as an add-on at ₹3,000 for its Growth and Advanced plans, with 100 free AI messages and ₹0.50 per AI message after that. Updatrr puts its AI chatbot with human handover on its $99.99 Pro AI plan, around ₹9,240 a month at ₹92.37 to the dollar (21 December 2026). Both checked 22 December 2026. Bring-your-own-key setups, where you pay the model provider directly, bill per token, so the cost depends on the model and the length of the answers. Related: <a href="/blog/ai-whatsapp-chatbot-for-shopify-india">AI WhatsApp chatbot for Shopify India</a>.</p>
 
 <h3>7. Reviews</h3>
 <p>After delivery, and once support has gone quiet, ask for a review or a photo on a short, compliant path.</p>
@@ -3139,7 +3139,7 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <h2>What automation costs per month at 100, 500 and 1,500 orders</h2>
-<p>Three lines make up the bill: the app plan, Meta’s fee per message, and any markup the app adds to Meta’s fee. Meta has charged per delivered message, by category, since 1 July 2025 (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>). The table is the bill for order messages on TopEdge AI, using Meta’s India card as checked 16 November 2026.</p>
+<p>Three lines make up the bill: the app plan, Meta’s fee per message, and any markup the app adds to Meta’s fee. Meta has charged per delivered message, by category, since 1 July 2025 (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>). The table is the bill for order messages on TopEdge AI, using Meta’s India card as checked 22 December 2026.</p>
 <p>The assumption, so you can change it: every order is COD and gets five utility messages (order confirmation, COD confirmation and three shipping updates). Few stores send that many, so treat the Meta column as a ceiling.</p>
 <div class="mkt-blog-table-wrap">
 <table>
