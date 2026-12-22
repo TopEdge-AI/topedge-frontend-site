@@ -1,13 +1,13 @@
 /**
  * Profit per campaign, 8 s. Revenue ₹48,230 stands as one solid bar, drawn to scale. A thin slice at its end is what Meta charged:
  * it breaks off, tips forward and shows its price, and the big number rolls down to what is left.
- * Figures: revenue from the campaigns screen; fees at the same ₹0.88 a message the screen's totals give (5,561 / 6,320), x 4,820 sent.
+ * Figures: revenue from the campaigns screen; fees at Meta's India marketing rate on the site, ₹0.8631 x 4,820 sent.
  */
 import { film, inr } from '../../kit';
 import { silk, text, icon, box, MUTE, HAIR, OK, INK, clamp, lerp, prog, spring, E } from '../../studio';
 import { rim, tick, okBack, front, turn, hop, GREENBG, GREENFG } from '../journeys/parts.mjs';
 
-const K = 0.0029, REV = 48230, FEE = 4241, CUT = 1.7, ROLL = 3.1, DONE = 4.1, BACK = 6.7, BW = 500, FW = Math.round(BW * FEE / REV);
+const K = 0.0029, REV = 48230, FEE = 4160, CUT = 1.7, ROLL = 3.1, DONE = 4.1, BACK = 6.7, BW = 500, FW = Math.round(BW * FEE / REV);
 export default film({
   tone: 'emerald', dur: 8, start: 0.1, still: 5.3, bloom: 1, fov: 24, room: silk('emerald'),
   cam: [
@@ -25,7 +25,7 @@ export default film({
       text(c, inr(REV - FEE * k), 33, 254, 94, { w: 660, track: -0.055, fill: k > 0.6 ? GREENFG : INK });
       box(c, 35, 300, BW, 110, 26, '#f0eef4');
     }, parts: {
-      pill: { x: 386, y: 34, w: 152, h: 48, r: 24, z: 0.12, d: 0.026, bg: GREENBG, draw: front('Completed', 152, 48, 21, GREENFG), back: okBack('Net profit', 152, 48, 21) },
+      pill: { x: 386, y: 34, w: 152, h: 48, r: 24, z: 0.12, d: 0.026, bg: GREENBG, draw: front('Completed', 152, 48, 21, GREENFG), back: okBack('Profit', 152, 48, 21) },
     } });
     const keep = st.piece({ w: BW - FW - 4, h: 110, r: 26, k: K, d: 0.09, bg: '#19ad63', edge: '#19ad63', draw: (c, t) => { const g = c.createLinearGradient(0, 0, 500, 0); g.addColorStop(0, '#12a05c'); g.addColorStop(1, '#2cc67b'); c.fillStyle = g; c.fillRect(0, 0, 500, 110); const k = low(t); if (k > 0) { c.globalAlpha = k; tick(c, 30, 38, 34, prog(t, DONE, DONE + 0.4), '#fff', 7); text(c, 'You keep this', 84, 66, 32, { w: 640, fill: '#fff', track: -0.03 }); c.globalAlpha = 1; } } });
     const fee = st.piece({ w: FW, h: 110, r: 14, k: K, d: 0.09, bg: '#ffb02e', edge: '#f5a01c', draw: (c) => { const g = c.createLinearGradient(0, 0, 0, 110); g.addColorStop(0, '#ffc14f'); g.addColorStop(1, '#f79b16'); c.fillStyle = g; c.fillRect(0, 0, FW, 110); } });

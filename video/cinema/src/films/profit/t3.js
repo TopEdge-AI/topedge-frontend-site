@@ -1,6 +1,6 @@
 /**
  * COD and returns, 8 s. A return rate is hard to feel, so ten cash on delivery orders stand under the field. Type 10 % and one in ten turns over:
- * refused, ₹40 lost. The other nine step back and leave it standing alone.
+ * refused, ₹200 lost. The other nine step back and leave it standing alone.
  */
 import { film } from '../../kit';
 import { silk, field, label, caret, box, text, icon, INK, BODY, MUTE, clamp, lerp, prog, spring, E } from '../../studio';
@@ -18,11 +18,11 @@ export default film({
     const st = s.studio, keep = (t) => 1 - prog(t, BACK, BACK + 0.6, E.move);
     const p = st.panel({ w: W, h: H, r: 38, k: K1, res: 3, base: (c) => { text(c, 'COD, delivery & returns', 32, 60, 30, { w: 650, track: -0.035 }); label(c, 'COD return rate', 32, 112, 23); label(c, 'Loss per refused COD', 310, 112, 23); }, parts: {
       rate: { x: 30, y: 130, w: 262, h: 88, r: 22, z: 0.14, draw: (c, t) => { const n = t < BACK + 0.2 ? Math.floor(clamp((t - TYPE) / (TYPED - TYPE)) * 2.99) : 0, on = prog(t, 0.9, 1.15) * (1 - prog(t, 2.1, 2.5)); field(c, 262, 88, { r: 22, on }); text(c, n ? '10'.slice(0, n) : '0', 24, 59, 40, { w: 640, fill: n ? INK : '#c9c4d2' }); if (on > 0.5) caret(c, 30 + n * 23, 25, 40, t); text(c, '%', 238, 58, 34, { align: 'right', fill: MUTE }); } },
-      loss: { x: 308, y: 130, w: 262, h: 88, r: 22, z: 0.08, draw: (c) => { field(c, 262, 88, { r: 22 }); text(c, '40', 24, 59, 40, { w: 640 }); text(c, '₹', 238, 58, 34, { align: 'right', fill: MUTE }); } },
+      loss: { x: 308, y: 130, w: 262, h: 88, r: 22, z: 0.08, draw: (c) => { field(c, 262, 88, { r: 22 }); text(c, '200', 24, 59, 40, { w: 640 }); text(c, '₹', 238, 58, 34, { align: 'right', fill: MUTE }); } },
     } });
     const T = 118, TH = 150;
     const cards = [...Array(10)].map((_, i) => st.piece({ w: T, h: TH, r: 24, k: K1, d: 0.04, res: 3, draw: (c) => { icon(c, 'package', 33, 24, 52, '#b06a2c', 1.7); text(c, 'COD', T / 2, 122, 28, { w: 640, align: 'center', fill: '#b4500b' }); },
-      back: i === HIT ? (c) => { box(c, 0, 0, T, TH, 0, '#dc2f2f'); icon(c, 'undo-2', 34, 14, 48, '#fff', 2.3); text(c, 'Refused', T / 2, 90, 25, { w: 620, align: 'center', fill: '#fff', track: -0.03 }); text(c, '−₹40', T / 2, 130, 36, { w: 680, align: 'center', fill: '#fff', track: -0.04 }); } : undefined }));
+      back: i === HIT ? (c) => { box(c, 0, 0, T, TH, 0, '#dc2f2f'); icon(c, 'undo-2', 34, 14, 48, '#fff', 2.3); text(c, 'Refused', T / 2, 90, 25, { w: 620, align: 'center', fill: '#fff', track: -0.03 }); text(c, '−₹200', T / 2, 130, 36, { w: 680, align: 'center', fill: '#fff', track: -0.04 }); } : undefined }));
     const red = st.halo({ size: 2.2, color: '#ff3b3b' });
     return (t, wave) => {
       s.put(p, { y: 0.5, rx: -0.02 }); p.open(0.5);
