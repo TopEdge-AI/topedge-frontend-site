@@ -15,16 +15,16 @@ const server = http.createServer((q, r) => {
   fs.readFile(f, (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(f)] ?? 'application/octet-stream' }); r.end(b); });
 }).listen(PORT, '127.0.0.1');
 const BASE = `http://127.0.0.1:${PORT}`;
-const root = path.resolve(__dirname, '..'), out = path.resolve(root, '../../public/marketing/feature-clips');
+const root = path.resolve(__dirname, '..'), out = path.resolve(process.env.OUT || path.join(root, '../../public/marketing/feature-clips'));
 const [work, ...names] = process.argv.slice(2);
 const films = names.length ? names : execFileSync('find', ['src/films', '-name', '*.js'], { cwd: root }).toString().trim().split('\n').map((f) => f.slice(10, -3)).sort();
 const kind = (n) => (/\/t\d$/.test(n) ? [800, 800] : /\/s\d$/.test(n) ? [1280, 800] : [1600, 900]);
 /** [file, filter, crf]: heroes also ship the phone cuts, showcases a square one. */
 const cuts = (n) => {
-  if (/\/t\d$/.test(n)) return [[`${n}-3d`, 'null', 23]];
-  if (/\/s\d$/.test(n)) return [[`${n}-3d`, 'null', 23], [`${n}-3d-sq`, 'crop=800:800,scale=720:720:flags=lanczos', 24]];
-  if (/\/h$/.test(n)) return [[`${n}6`, 'null', 22], [`${n}6-m`, 'crop=720:900', 24]];
-  return [[`home/${n}6`, 'null', 22], [`home/${n}6-mobile`, 'crop=720:900', 24]];
+  if (/\/t\d$/.test(n)) return [[`${n}-3d`, 'null', 26]];
+  if (/\/s\d$/.test(n)) return [[`${n}-3d`, 'null', 26], [`${n}-3d-sq`, 'crop=800:800,scale=720:720:flags=lanczos', 27]];
+  if (/\/h$/.test(n)) return [[`${n}6`, 'null', 25], [`${n}6-m`, 'crop=720:900', 27]];
+  return [[`home/${n}6`, 'null', 25], [`home/${n}6-mobile`, 'crop=720:900', 27]];
 };
 const run = (args) => new Promise((ok, no) => execFile('ffmpeg', ['-v', 'error', '-y', ...args], (e, _o, err) => (e ? no(new Error(err)) : ok())));
 const bt = 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p';
@@ -33,7 +33,7 @@ async function encode(n, dir, still) {
   for (const [file, vf, crf] of cuts(n)) {
     const f = `${out}/${file}`;
     fs.mkdirSync(path.dirname(f), { recursive: true });
-    await run(['-framerate', FPS, '-i', `${dir}/%04d.jpg`, '-vf', `${vf},${bt}`, '-c:v', 'libx264', '-preset', 'slow', '-crf', crf, '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-movflags', '+faststart', '-an', `${f}.mp4`]);
+    await run(['-framerate', FPS, '-i', `${dir}/%04d.jpg`, '-vf', `${vf},hqdn3d=1.2:1.2:3:3,${bt}`, '-c:v', 'libx264', '-preset', 'slow', '-crf', crf, '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-movflags', '+faststart', '-an', `${f}.mp4`]);
     await run(['-i', `${dir}/0000.jpg`, '-vf', vf, '-q:v', '4', `${f}-poster.jpg`]);
     await run(['-i', `${dir}/${s}.jpg`, '-vf', vf, '-q:v', '4', `${f}-result.jpg`]);
   }
