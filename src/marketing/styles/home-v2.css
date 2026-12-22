@@ -184,6 +184,9 @@ body:has(.hp) {
 }
 .hp-brand__mark--shopify { width: 0.98em; height: 0.98em; margin-right: 0.1em; vertical-align: -0.12em; }
 
+/* Holds the footer down until the lazy sections mount, so it never jumps. */
+.hp:not(:has(.hp-cta)) { min-height: 600vh; }
+
 /* ---------- Hero ---------- */
 
 .hp-hero__top {

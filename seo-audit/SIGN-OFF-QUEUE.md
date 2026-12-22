@@ -44,6 +44,7 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 39 | https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify | 2026-12-22 | `2026-12-22/review/kanal-whatsapp-alternative-shopify.md` | 43 in 28 days |  | Day 35 facts: extra-market fee gone, COD verification listed |
 | 40 | https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp | 2026-12-22 | `2026-12-22/review/getgabs-alternative-shopify-whatsapp.md` | 36 in 28 days |  | Day 35 facts: App Store listing live, COD to prepaid listed |
 | 41 | https://topedgeai.com/blog/updatrr-alternative-shopify-india | 2026-12-22 | `2026-12-22/review/updatrr-alternative-shopify-india.md` | not in the 28-day export |  | Day 35: one Getgabs price |
+| 42 | https://topedgeai.com/ | not shipped | `2026-12-22/review/home-redesign.md` | not checked |  | Home page redesign, on a branch. Sign before it is merged |
 
 ### Tier 2: quick batch clear
 

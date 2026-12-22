@@ -304,7 +304,7 @@ export default function HomeHeroVideo() {
         width={1280}
         height={720}
         loop
-        autoPlay
+        autoPlay={!reduced}
         playsInline
         preload="auto"
         aria-label={LABEL}

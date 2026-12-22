@@ -1,3 +1,4 @@
+import { Helmet } from 'react-helmet-async';
 import { Suspense, lazy, useEffect, useState } from 'react';
 import '../marketing/styles/home-v2.css';
 import MarketingSEO from '../marketing/components/MarketingSEO';
@@ -80,6 +81,10 @@ export default function Home() {
           type: 'image/webp',
         }}
       />
+
+      <Helmet>
+        <link rel="preload" as="font" type="font/woff2" href="/fonts/geist-latin.woff2" crossOrigin="anonymous" />
+      </Helmet>
 
       {/* Owner, 22 Dec 2026: the home page leaves the shared `fx` frame for its own
           look (styles/home-v2.css). Every other page keeps the frame. */}
