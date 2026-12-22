@@ -52,7 +52,7 @@ export default function WhatsAppPhone({ chat, shown, typing, time }: WhatsAppPho
   const listRef = useRef<HTMLDivElement>(null);
   const height = useRef(0);
 
-  // The thread hangs from its last message. Older ones glide up by transform, so nothing on the page shifts.
+  // Starts under the header and, once full, hangs from its last message. Older ones glide up by transform, so nothing on the page shifts.
   useLayoutEffect(() => {
     const list = listRef.current;
     if (!list) return;

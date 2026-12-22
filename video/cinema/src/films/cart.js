@@ -292,8 +292,8 @@ export default async function build(engine, art) {
     bubbleObj.scale.setScalar(lerp(0.55, 1, rise) * (1 + 0.13 * lift) * (1 - 0.02 * tapAt(t, T_TAP)));
     bubbleObj.rotation.set(-0.35 * (1 - rise), -0.16 * lift + 0.04 * Math.sin(t * 1.3) * lift, 0);
     const off = spring(t, T_BUBBLE + 0.28, 1.1, 0.24) * (1 - sink);
-    const shirtScale = lerp(0.72, 1.02, off);
-    shirt.position.set(-0.05 * off, (BUBBLE.h / 2 - 5 - BUBBLE.photo / 2) * PT + 0.012 * off, 0.012 + 0.13 * off - 0.02 * (1 - off));
+    const shirtScale = lerp(0.86, 1.02, off);
+    shirt.position.set(-0.05 * off, (BUBBLE.h / 2 - 5 - BUBBLE.photo / 2) * PT + 0.012 * off, 0.012 + 0.13 * off);
     shirt.scale.set(shirtScale, shirtScale, lerp(0.05, 1, clamp(off)));
     shirt.rotation.set(0.02, 0.1 * Math.sin((t - 7) * 1.7) * off, 0.05 * Math.sin((t - 7) * 2.3) * Math.exp(-Math.max(0, t - 7) * 0.5) * off);
 

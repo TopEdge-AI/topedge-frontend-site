@@ -58,8 +58,8 @@
   margin: 0 auto;
   font-family: var(--mkt-font);
   font-size: clamp(1.7rem, 3.8vw, 2.4rem);
-  font-weight: 400;
-  letter-spacing: -0.032em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.12;
   color: var(--mkt-ink);
   text-wrap: balance;
@@ -1299,9 +1299,9 @@
   margin-bottom: 1.5rem;
   font-family: var(--mkt-font);
   font-size: clamp(1.45rem, 2.8vw, 2.05rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.034em;
+  letter-spacing: -0.045em;
   text-align: center;
   color: var(--mkt-ink);
 }
@@ -2506,9 +2506,6 @@
 }
 
 .mkt-blog-index.fx .mkt-blog-index__title-accent {
-  padding: 0.04em 0.24em 0.1em;
-  border-radius: 0.3em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
 }
 

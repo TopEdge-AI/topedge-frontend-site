@@ -1,5 +1,12 @@
 # TopEdge AI website design system: the framed layout
 
+> **Brand update (owner, 22 Dec 2026).** Every page now follows the homepage. Where this box and the text below disagree, this box wins.
+> - Type: Geist everywhere (`--mkt-font`, self-hosted, preloaded in `index.html`). Titles weight 600, tracking about -0.045em. Body 450.
+> - Titles have no highlight chip. The closing phrase is set in quiet grey (`--hl-fg: #8a8495`), nothing else.
+> - Ink `#0b0910`, body `#4a4554`, muted `#625e6b`, hairline `#e9e7ed`, soft surface `#f8f7fa`, column 1200px.
+> - Primary button: violet gradient pill. Second button: white pill with a hairline.
+> - Product films may be replaced: the owner asked for new 3D films (`video/cinema/`). The long hero film on the homepage stays.
+
 Set 24 Nov 2026. This is the one layout language for every marketing page. It is lifted from `/partners` (the page the owner chose as the reference) and from two reference sites read the same day: kachingappz.com (framed column, hairline rails, cell grids, stat strips) and instantly.ai (one consistent stage behind every product visual).
 
 Read this before building or restyling any page. The primitives live in `src/marketing/styles/frame.css` (loaded globally from `src/main.tsx`). The worked example is the feature page template: `src/marketing/pages/ProductFeaturePage.tsx` plus the "Framed layout" layer at the end of `src/marketing/styles/product-feature.css`.

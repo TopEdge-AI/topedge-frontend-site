@@ -69,8 +69,8 @@
 .mkt-blk__h2 {
   font-family: var(--mkt-font);
   font-size: clamp(1.35rem, 2.4vw, 1.7rem);
-  font-weight: 400;
-  letter-spacing: -0.02em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.2;
   color: var(--mkt-ink);
   margin: 0;
@@ -662,9 +662,6 @@
 
 .mkt-topic.fx .mkt-blk__h2 .mkt-hl {
   margin: 0;
-  padding: 0.08em 0.28em 0.14em;
-  border-radius: 0.35em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
 }
 

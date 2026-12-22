@@ -399,20 +399,16 @@
   margin: 0 0 0.6rem;
   font-family: var(--mkt-font);
   font-size: clamp(1.45rem, 2.8vw, 2.05rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.034em;
+  letter-spacing: -0.045em;
   color: #0c1222;
 }
 
 .mkt-pwall-section__hl {
   display: inline-block;
   margin-top: 0.3rem;
-  padding: 0.12em 0.28em 0.16em;
-  border-radius: 0.35em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
-  font-weight: 400;
 }
 
 .mkt-pwall-section__sub {

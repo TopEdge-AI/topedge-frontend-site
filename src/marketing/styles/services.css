@@ -29,20 +29,15 @@
   margin: 0 auto;
   font-family: var(--mkt-font);
   font-size: clamp(2.05rem, 4.6vw, 3.35rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.16;
-  letter-spacing: -0.042em;
+  letter-spacing: -0.045em;
   color: var(--mkt-ink);
   text-wrap: balance;
 }
 
 .mkt-svc.fx .mkt-svc__title-accent {
-  padding: 0.02em 0.24em 0.1em;
-  border-radius: 0.3em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
 }
 
 .mkt-svc.fx .mkt-svc__sub {
@@ -238,7 +233,6 @@
 
 .mkt-svc.fx .mkt-trust__title .mkt-hl {
   margin: 0;
-  padding: 0.08em 0.28em 0.14em;
   color: var(--hl-fg);
 }
 

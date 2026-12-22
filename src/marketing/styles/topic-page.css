@@ -76,8 +76,8 @@
   margin: 1.15rem 0 0;
   font-family: var(--mkt-font);
   font-size: clamp(1.6rem, 4vw, 2.85rem);
-  font-weight: 400;
-  letter-spacing: -0.036em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.14;
   color: var(--mkt-ink);
   text-wrap: balance;
@@ -280,8 +280,8 @@
   margin: 0;
   font-family: var(--mkt-font);
   font-size: clamp(1.4rem, 2.6vw, 2rem);
-  font-weight: 400;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.2;
   color: var(--mkt-ink);
   text-wrap: balance;
@@ -565,9 +565,6 @@
   position: relative;
   z-index: -1;
   margin: 0;
-  padding: 0.04em 0.24em 0.1em;
-  border-radius: 0.3em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
   white-space: normal;
 }
@@ -717,9 +714,6 @@
 .mkt-topic.fx .mkt-trust__title .mkt-hl,
 .mkt-topic.fx .mkt-topic__sec-title .mkt-hl {
   margin: 0;
-  padding: 0.08em 0.28em 0.14em;
-  border-radius: 0.35em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
 }
 

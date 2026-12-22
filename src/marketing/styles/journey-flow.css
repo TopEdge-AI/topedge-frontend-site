@@ -455,8 +455,8 @@
 .mkt-jh__title {
   margin: 0.7rem 0 0;
   font-family: var(--mkt-font);
-  font-weight: 400;
-  letter-spacing: -0.032em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.1;
   color: var(--mkt-ink);
   font-size: clamp(1.7rem, 4vw, 2.6rem);
@@ -573,14 +573,7 @@
 /* Same highlighter as the homepage hero (.home-hero__title-brand). */
 .mkt-jh__hl {
   color: var(--hl-fg);
-  background: var(--hl-bg);
-  font-weight: 400;
-  border-radius: 0.35em;
-  padding: 0.04em 0.28em 0.1em;
-  margin: 0 0.04em;
   white-space: nowrap;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
 }
 
 /*
@@ -795,8 +788,8 @@
 .mkt-trust__title {
   margin: 0;
   font-size: clamp(1.5rem, 3vw, 2.1rem);
-  font-weight: 400;
-  letter-spacing: -0.025em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.2;
   color: var(--mkt-ink);
   text-wrap: balance;
@@ -940,8 +933,8 @@
   margin: 0;
   text-align: center;
   font-size: clamp(1.5rem, 3vw, 2.1rem);
-  font-weight: 400;
-  letter-spacing: -0.025em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   color: var(--mkt-ink);
 }
 
@@ -1219,9 +1212,6 @@
 
 .mkt-jx.fx .mkt-jh__hl {
   margin: 0;
-  padding: 0.04em 0.24em 0.1em;
-  border-radius: 0.3em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
   white-space: nowrap;
 }
@@ -1570,8 +1560,6 @@
 
 .mkt-jx.fx .mkt-trust__title .mkt-hl {
   margin: 0;
-  padding: 0.08em 0.28em 0.14em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
 }
 
@@ -1921,8 +1909,6 @@
 
 .mkt-jx.fx .mkt-jx__blk .mkt-blk__h2 .mkt-hl {
   margin: 0;
-  padding: 0.08em 0.28em 0.14em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
 }
 

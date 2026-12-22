@@ -234,7 +234,7 @@
   overflow: hidden;
   background: url('/marketing/phone/chat-wall.svg') 0 0 / calc(var(--pt) * 216);
 }
-.wp-list { position: absolute; right: 0; bottom: 0; left: 0; padding: calc(var(--pt) * 10) calc(var(--pt) * 12) calc(var(--pt) * 5); }
+.wp-list { position: absolute; right: 0; bottom: 0; left: 0; box-sizing: border-box; min-height: 100%; padding: calc(var(--pt) * 10) calc(var(--pt) * 12) calc(var(--pt) * 5); }
 .wp .wp-note {
   width: fit-content;
   margin: calc(var(--pt) * 4) auto calc(var(--pt) * 10);

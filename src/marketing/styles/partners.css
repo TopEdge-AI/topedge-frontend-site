@@ -86,9 +86,9 @@
   margin: 0;
   font-family: var(--mkt-font);
   font-size: clamp(1.7rem, 3.4vw, 2.75rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.16;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.045em;
   color: var(--pk-ink);
   text-wrap: balance;
 }
@@ -103,13 +103,7 @@
 .pk-hero__accent {
   display: inline;
   margin-top: 0.1em;
-  padding: 0.08em 0.26em 0.14em;
-  border-radius: 0.32em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
-  font-weight: 400;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
 }
 
 .pk-hero__sub {
@@ -566,20 +560,16 @@
   margin: 0;
   font-family: var(--mkt-font);
   font-size: clamp(1.6rem, 3.2vw, 2.3rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.034em;
+  letter-spacing: -0.045em;
   color: var(--pk-ink);
 }
 
 .pk-head__hl {
   display: inline-block;
   margin-top: 0.3rem;
-  padding: 0.1em 0.28em 0.15em;
-  border-radius: 0.35em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
-  font-weight: 400;
 }
 
 .pk-head__sub {
@@ -618,9 +608,9 @@
   margin: 0 0 1.25rem;
   font-family: var(--mkt-font);
   font-size: clamp(1.3rem, 2.3vw, 1.7rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.034em;
+  letter-spacing: -0.045em;
   text-align: center;
   color: var(--pk-ink);
 }
@@ -1416,9 +1406,9 @@
 .mkt-pterms.fx .mkt-pterms__title {
   font-family: var(--mkt-font);
   font-size: clamp(2.05rem, 4.4vw, 3rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.12;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.045em;
 }
 
 .mkt-pterms.fx .mkt-pterms__draft {

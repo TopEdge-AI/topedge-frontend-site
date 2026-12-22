@@ -34,8 +34,8 @@
 .mkt-tp__title {
   margin: 0;
   font-size: clamp(1.45rem, 3vw, 2.1rem);
-  font-weight: 400;
-  letter-spacing: -0.032em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.18;
   color: var(--mkt-plan-ink, #0c1222);
   text-wrap: balance;

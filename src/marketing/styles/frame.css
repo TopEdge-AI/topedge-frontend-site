@@ -23,13 +23,13 @@
  */
 
 :root {
-  --fx-line: #ececf2;
-  --fx-max: 1240px;
+  --fx-line: #e9e7ed;
+  --fx-max: 1200px;
   --fx-gut: clamp(1.25rem, 3vw, 2.5rem);
-  --fx-tint: #faf9fd;
+  --fx-tint: #f8f7fa;
   --fx-tint-2: #f4f1fb;
-  --fx-body: #4b5363;
-  --fx-muted: #6b7280;
+  --fx-body: #4a4554;
+  --fx-muted: #625e6b;
   --fx-deep: #5b21b6;
   --fx-dither: url('/marketing/partners/partner-dither.webp');
   --fx-radius: 20px;
@@ -37,6 +37,8 @@
 
 .fx {
   background: #fff;
+  font-weight: 450;
+  letter-spacing: -0.014em;
   overflow-x: clip;
 }
 
@@ -100,9 +102,9 @@
   margin: 0;
   font-family: var(--mkt-font);
   font-size: clamp(1.6rem, 3.2vw, 2.3rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.22;
-  letter-spacing: -0.034em;
+  letter-spacing: -0.045em;
   color: var(--mkt-ink);
   text-wrap: balance;
 }
@@ -110,20 +112,15 @@
 .fx-head__title .mkt-hl,
 .fx-head__title > span,
 .fx-hl {
-  padding: 0.08em 0.28em 0.14em;
-  border-radius: 0.35em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
-  font-weight: 400;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
 }
 
 .fx-head__sub {
-  max-width: 34rem;
-  margin: 1rem auto 0;
-  font-size: 1.02rem;
-  line-height: 1.6;
+  max-width: 36rem;
+  margin: 0.8rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
   color: var(--fx-muted);
 }
 

@@ -313,16 +313,13 @@
 .mkt-finder__result-title {
   margin: 0.6rem 0 0;
   font-size: clamp(1.5rem, 3.6vw, 2.2rem);
-  font-weight: 400;
-  letter-spacing: -0.025em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.2;
   color: var(--mkt-ink);
 }
 
 .mkt-finder__result-title span {
-  padding: 0.02em 0.25em 0.08em;
-  border-radius: 0.35em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
   white-space: nowrap;
 }
@@ -1151,20 +1148,15 @@
   margin: 0 auto;
   font-family: var(--mkt-font);
   font-size: clamp(2.05rem, 4.4vw, 3.2rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.14;
-  letter-spacing: -0.042em;
+  letter-spacing: -0.045em;
   color: var(--mkt-ink);
   text-wrap: balance;
 }
 
 .mkt-toolpage.fx .mkt-toolpage__hl {
-  padding: 0.04em 0.24em 0.1em;
-  border-radius: 0.3em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
 }
 
 .mkt-toolpage.fx .mkt-toolpage__sub {
@@ -2047,7 +2039,6 @@
 }
 
 .mkt-toolpage.fx .mkt-finder__result-title span {
-  padding: 0.08em 0.28em 0.14em;
   color: var(--hl-fg);
 }
 
@@ -2450,7 +2441,6 @@
 
 .mkt-toolpage.fx .mkt-trust__title .mkt-hl {
   margin: 0;
-  padding: 0.08em 0.28em 0.14em;
   color: var(--hl-fg);
   white-space: normal;
 }

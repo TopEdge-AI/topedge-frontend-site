@@ -35,20 +35,15 @@
   margin: 1rem 0 0;
   font-family: var(--mkt-font);
   font-size: clamp(2rem, 5vw, 2.75rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.16;
-  letter-spacing: -0.038em;
+  letter-spacing: -0.045em;
   color: var(--mkt-ink);
   text-wrap: balance;
 }
 
 .mkt-nf.fx .mkt-nf__title .mkt-hl {
-  padding: 0.04em 0.26em 0.1em;
-  border-radius: 0.32em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
 }
 
 .mkt-nf.fx .mkt-nf__sub {

@@ -25,7 +25,7 @@ const film = (name: string, ed = 4): DemoVideo => ({
 });
 
 export const HOME_FILMS = {
-  cart: film('cart'),
+  cart: film('cart', 5), // rendered in 3D, video/cinema/
   campaigns: film('campaigns'),
   optin: film('optin'),
   pixel: film('pixel', 5),

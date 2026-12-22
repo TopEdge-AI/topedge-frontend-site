@@ -239,9 +239,9 @@ a.mkt-about2__mark--ul:hover {
 .mkt-about2__h2 {
   margin: 0 0 0.85rem;
   font-size: clamp(1.6rem, 3.2vw, 2.3rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.034em;
+  letter-spacing: -0.045em;
   color: var(--ab-ink);
 }
 
@@ -504,7 +504,6 @@ a.mkt-about2__mark--ul:hover {
 }
 
 .mkt-about2.fx .mkt-about2__h2 .mkt-hl {
-  padding: 0.08em 0.28em 0.14em;
   color: var(--hl-fg);
 }
 

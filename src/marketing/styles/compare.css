@@ -67,8 +67,8 @@
   justify-content: center;
   gap: 0.35rem 0.55rem;
   font-size: clamp(1.45rem, 2.8vw, 2.35rem);
-  font-weight: 400;
-  letter-spacing: -0.034em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.15;
   color: #0c1222;
   text-align: center;
@@ -82,14 +82,9 @@
   gap: 0.38rem;
   white-space: nowrap;
   font-size: 1em;
-  font-weight: 400;
   letter-spacing: -0.034em;
   line-height: 1;
   color: var(--hl-fg);
-  padding: 0.12em 0.28em 0.16em;
-  margin: 0 0.06em;
-  border-radius: 0.35em;
-  background: var(--hl-bg);
   isolation: isolate;
 }
 
@@ -285,18 +280,14 @@
 .mkt-cmp__block-head h2 {
   margin: 0;
   font-size: clamp(1.35rem, 2.6vw, 1.85rem);
-  font-weight: 400;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   color: #0c1222;
   line-height: 1.25;
 }
 
 .mkt-cmp__hl {
   color: var(--hl-fg);
-  font-weight: 450;
-  background: var(--hl-bg);
-  border-radius: 0.35em;
-  padding: 0.06em 0.26em 0.1em;
 }
 
 .mkt-cmp__block-head p {
@@ -2203,8 +2194,8 @@
 .mkt-cmpx__head h2 {
   margin: 0;
   font-size: clamp(1.4rem, 2.6vw, 1.95rem);
-  font-weight: 400;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.25;
   color: var(--ink);
 }
@@ -3055,21 +3046,15 @@
   margin: 0;
   font-family: var(--mkt-font);
   font-size: clamp(1.6rem, 3.2vw, 2.3rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.22;
-  letter-spacing: -0.034em;
+  letter-spacing: -0.045em;
   color: var(--mkt-ink);
   text-wrap: balance;
 }
 
 .mkt-cmp.fx .mkt-cmp__hl {
-  padding: 0.08em 0.28em 0.14em;
-  border-radius: 0.35em;
-  background: var(--hl-bg);
   color: var(--hl-fg);
-  font-weight: 400;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
 }
 
 .mkt-cmp.fx .mkt-cmp__block-head .mkt-cmp__hl {

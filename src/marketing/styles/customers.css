@@ -58,8 +58,8 @@
   margin: 0 auto;
   font-family: var(--mkt-font);
   font-size: clamp(1.5rem, 3.4vw, 2.6rem);
-  font-weight: 400;
-  letter-spacing: -0.034em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.16;
   color: var(--mkt-ink);
   max-width: 24ch;
@@ -240,8 +240,8 @@
   margin: 0;
   font-family: var(--mkt-font);
   font-size: clamp(1.4rem, 2.6vw, 2rem);
-  font-weight: 400;
-  letter-spacing: -0.03em;
+  font-weight: 600;
+  letter-spacing: -0.045em;
   line-height: 1.2;
   color: var(--mkt-ink);
   text-wrap: balance;
@@ -611,8 +611,6 @@
 
 .mkt-customers.fx .mkt-customers__title .mkt-hl {
   margin: 0;
-  padding: 0.04em 0.24em 0.1em;
-  border-radius: 0.3em;
   color: var(--hl-fg);
 }
 
@@ -818,9 +816,9 @@
   max-width: 24ch;
   margin-top: clamp(1.6rem, 2.6vw, 2.1rem);
   font-size: clamp(1.5rem, 2.5vw, 1.95rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.2;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.045em;
 }
 
 /* A pull quote, not a boxed testimonial: larger type on one thin violet rule. */
