@@ -303,6 +303,14 @@
 
 .pk-sticky { display: none; }
 
+/* Three rates and three steps stay side by side down to a phone. */
+@media (max-width: 899px) {
+  .pk .pk-tiers { --fx-cols: 3; }
+}
+@media (min-width: 600px) {
+  .pk .fx-cells:has(.fx-step) { --fx-cols: 3; }
+}
+
 @media (max-width: 1000px) {
   .pk-hero, .pk-value { grid-template-columns: minmax(0, 1fr); }
   .pk .pk-hero__stage { margin-right: 0; padding: 2.5rem 1.25rem; }
@@ -330,7 +338,6 @@
   .mkt-pdash__cell dt { font-size: 0.8125rem; }
   .mkt-pdash__cell dd { font-size: 1.0625rem; }
   .mkt-pdash__list { padding-inline: 1rem; }
-  .pk .pk-tiers { --fx-cols: 3; }
   .pk-tiers__item { padding: 1.25rem 0.75rem 1.5rem; }
   .pk-tiers__track { height: 8.5rem; margin-bottom: 1rem; }
   .pk-tiers__bar { border-radius: 12px; }

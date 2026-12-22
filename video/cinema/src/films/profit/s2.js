@@ -21,13 +21,12 @@ export default film({
       });
       icons.forEach((m, i) => { const a = spring(t, 1.0 + i * 0.2, 0.7, 0.2) * (1 - prog(t, 6.6, 7.1, E.move)); s.put(m, { x: X(i + 1), y: Y + LOW[i + 1] - 0.16, z: 0.2 + (i === 0 ? big * 0.12 : 0), s: a * (i === 0 ? 1 + 0.12 * big : 1) }); });
       // the coin
-      const beat = [1.5, 2.35, 3.0, 3.6], tops = [TOP[0], TOP[2], TOP[3], TOP[4]], xs = [X(0), X(1.9), X(3), X(4)];
-      const r = 0.15; let x = xs[0], y = tops[0], hop = 0, turn = 0;
-      const S = [[2.0, 0, 1, 0.75], [2.85, 1, 2, 0.5], [3.45, 2, 3, 0.55]];
-      const pos = [[X(0), TOP[0]], [X(2), TOP[2]], [X(3), TOP[3]], [X(4), TOP[4]]];
+      const r = 0.15; let x, y, hop = 0, turn = 0;
+      const S = [[1.95, 0, 1, 0.45], [2.45, 1, 2, 0.62], [3.12, 2, 3, 0.48], [3.65, 3, 4, 0.52]];
+      const pos = [[X(0), TOP[0]], [X(1), TOP[1]], [X(2), TOP[2]], [X(3), TOP[3]], [X(4), TOP[4]]];
       [x, y] = pos[0];
-      for (const [at, a, b, d] of S) { const k = clamp((t - at) / d); if (k <= 0) break; x = lerp(pos[a][0], pos[b][0], k); y = lerp(pos[a][1], pos[b][1], k * k); hop = Math.sin(k * Math.PI) * (a ? 0.12 : 0.16); turn += k; }
-      const drop = clamp((t - 1.2) / 0.45), sq = t > 4 ? Math.exp(-(t - 4) * 6) * Math.abs(Math.sin((t - 4) * 11)) * 0.05 : 0;
+      for (const [at, a, b, d] of S) { const k = clamp((t - at) / d); if (k <= 0) break; x = lerp(pos[a][0], pos[b][0], k); y = lerp(pos[a][1], pos[b][1], k * k); hop = Math.sin(k * Math.PI) * 0.15; turn += k; }
+      const drop = clamp((t - 1.2) / 0.45), sq = t > 4.17 ? Math.exp(-(t - 4.17) * 6) * Math.abs(Math.sin((t - 4.17) * 11)) * 0.05 : 0;
       s.put(coin, { x, y: Y + y + r + 0.005 + hop + sq + (1 - drop * drop) * 0.9 + off * 1.6, z: 0.16, ry: turn * Math.PI * 2, s: t > 1.2 && off < 1 ? 1.0 : 0 });
     };
   },

@@ -1,6 +1,6 @@
 /** A line draws itself around the shoppers you want. The rest step back; the group goes to the campaign. */
 import { film, show, prog, spring, lerp, clamp, E, THREE } from '../../kit';
-import { ghost } from './parts.mjs';
+import { ghost, priya } from './parts.mjs';
 
 export default film({
   tone: 'sky', dur: 8, start: 0.5, still: 3.2,
@@ -8,7 +8,7 @@ export default film({
   build(s) {
     const inn = [[-0.2, 0.22], [0.2, 0.2], [-0.21, -0.19], [0.19, -0.21]], far = [[-0.72, 0.58], [0.0, 0.72], [0.7, 0.56], [-0.8, 0.02], [0.8, -0.05], [-0.68, -0.6], [0.02, -0.74], [0.7, -0.62]];
     const club = new THREE.Group(); s.stage.add(club);
-    const people = inn.map((_, i) => i === 1 ? s.person('priya', { size: 0.33, parent: club }) : ghost(s, { size: 0.33, parent: club, bg: '#2b74c9', fg: '#cfe2fa' }));
+    const people = inn.map((_, i) => i === 1 ? priya(s, { size: 0.33, parent: club }) : ghost(s, { size: 0.33, parent: club, bg: '#2b74c9', fg: '#cfe2fa' }));
     const rest = far.map(() => ghost(s, { size: 0.29 }));
     const N = 16, ring = s.cable(Array.from({ length: N + 1 }, (_, i) => { const a = 1.9 - (i / N) * Math.PI * 2.02; return [Math.cos(a) * 0.5, Math.sin(a) * 0.5, 0.13]; }), { r: 0.018, color: 0xffffff, parent: club });
     const horn = s.tile('megaphone', { size: 0.5, bg: '#2b74c9', fg: '#fff' });

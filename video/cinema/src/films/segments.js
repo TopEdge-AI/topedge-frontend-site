@@ -1,6 +1,6 @@
 /** The right few, 12 s. words. A crowd stands there; most drop away, three stay and step forward. words. Each of the three gets a WhatsApp. */
 import { film, show, prog, spring, lerp, clamp, E } from '../kit';
-import { ghost } from './crm/parts.mjs';
+import { ghost, priya } from './crm/parts.mjs';
 
 export default film({
   tone: 'violet', dur: 12, start: 0.85, still: 5.6,
@@ -13,7 +13,7 @@ export default film({
       home.push([(q - 2.5) * 0.285 + (r % 2 ? 0.03 : -0.03), (1.5 - r) * 0.38 + 0.03 * Math.sin(i * 2.3)]);
       return ghost(s, { size: 0.25, d: 0.04, bg: '#dcd6ea', fg: '#978caf' });
     });
-    const few = who.map((w, i) => s.person(w, { size: 0.46, bg: tint[i] })), chat = who.map(() => s.tile('whatsapp', { size: 0.24, d: 0.06 }));
+    const few = who.map((w, i) => (i === 1 ? priya : (_, o) => s.person(w, o))(s, { size: 0.46, bg: tint[i] })), chat = who.map(() => s.tile('whatsapp', { size: 0.24, d: 0.06 }));
     return (t, wave) => {
       crowd.forEach((g, i) => {
         const [x, y] = home[i], k = show(t, 2.05 + ((i * 7) % 24) * 0.022, 99, { dur: 0.8, bounce: 0.22 });

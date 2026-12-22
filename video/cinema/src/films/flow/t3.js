@@ -11,6 +11,7 @@ export default film({
     const wire = s.cable([[0, 0.34, 0.1], [0, 0.2, 0.1], [0, 0.06, 0.1]], { r: 0.017, bead: 0.06 });
     const board = new THREE.Group(); s.stage.add(board);
     const body = new THREE.Mesh(block(1.42, 0.9, 0.12, 0.09, 0.02), s.std({ color: 0xffffff })); body.castShadow = body.receiveShadow = true; body.position.z = -0.075; board.add(body);
+    const seam = new THREE.Mesh(block(1.28, 0.74, 0.02, 0.05, 0.004), s.std({ color: 0x04200f })); seam.position.z = -0.012; board.add(seam);
     const half = (c, i, top) => {
       box(c, 0, 0, W, H, 0, '#0a4227'); const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(top ? 1 : 0, 'rgba(0,0,0,.22)'); g.addColorStop(top ? 0.7 : 0.3, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
       text(c, WORDS[i][0], W / 2, (top ? H : 0) + 23, 68, { w: 600, align: 'center', track: -0.04, fill: WORDS[i][1] });
@@ -21,7 +22,7 @@ export default film({
     const low = card((c, t) => { const a = at(t); half(c, a.k >= 1 ? a.next : a.cur, false); });
     const flap = new THREE.Group(); board.add(flap);
     const leaf = s.card({ w: W, h: H, r: 12, d: 0.014, edge: 0x0a4227, glow: 0.6, parent: flap, draw: (c, t) => half(c, at(t).cur, true), back: (c, t) => half(c, at(t).next, false) });
-    const off = (H * s.K) / 2 + 0.006;
+    const off = (H * s.K) / 2 + 0.003;
     top.position.y = off; low.position.y = -off; leaf.position.y = off; flap.position.z = 0.022;
     return (t, wave) => {
       const u = t % 2, a = at(t), beat = Math.sin(prog(u, 0.6, 1.0, E.linear) * Math.PI);

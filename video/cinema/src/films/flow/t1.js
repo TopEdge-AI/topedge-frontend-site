@@ -18,10 +18,10 @@ export default film({
     const b = s.parcel({ size: 0.27, parent: map }), bg = up(b, 0, 0);
     // paths on the board, by hand: start, junction, a step to the left, then all the way right
     return (t, wave) => {
-      s.put(map, { y: -0.12, z: 0.1, rx: -0.92, rz: 0.03 * wave(1) });
+      s.put(map, { y: -0.2, z: 0.1, rx: -0.92, rz: 0.03 * wave(1) });
       const hop = prog(t, 2.0, 2.85, E.move) - prog(t, 5.2, 5.9, E.move), air = Math.sin(clamp(hop) * Math.PI);
       const land = t < 4 ? Math.sin(prog(t, 2.8, 3.2, E.linear) * Math.PI) : 0;
-      pg.position.x = lerp(-0.44, 0.44, hop); p.position.y = 0.4 + 0.42 * air - 0.05 * land + 0.012 * wave(3); p.rotation.z = -0.5 * Math.sin(clamp(hop) * Math.PI * 2) * 0.6; p.rotation.y = hop * Math.PI * 2;
+      pg.position.x = lerp(-0.44, 0.44, hop); p.position.y = 0.4 + 0.2 * air - 0.05 * land + 0.012 * wave(3); p.rotation.z = -0.5 * Math.sin(clamp(hop) * Math.PI * 2) * 0.6; p.rotation.x = -0.5; p.rotation.y = hop * Math.PI * 2;
       h.forEach((o, i) => o.scale.setScalar(1 + 0.12 * (i ? land : 0)));
       const x = keys(t, [[0.9, 0], [1.7, -0.2], [2.7, -0.2], [3.9, 0.44]]), y = keys(t, [[0.1, -0.5], [1.0, -0.12], [3.7, -0.12], [4.5, 0.12]]);
       const k = show(t, 0.02, 1e9, { bounce: 0.2, dur: 0.7 }) * (1 - prog(t, 4.6, 5.1, E.move));

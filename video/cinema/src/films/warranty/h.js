@@ -8,7 +8,7 @@ const T0 = 6.05;
 export default film({
   tone: 'emerald', dur: 12.5, start: 0.85, still: 11.1,
   words: [{ at: 0, to: 2.1, lines: ['Paper warranties', 'get lost.'] }, { at: 4.4, to: 6.0, lines: ['Keep them on', 'WhatsApp.'] }],
-  cam: [[0, { yaw: -0.16, dist: 4.4 }], [2.4, { yaw: 0.1, dist: 4.1 }, 1.8], [4.4, { yaw: -0.14, dist: 4 }, 0.1], [6.3, { yaw: 0.1, dist: 3.6, at: [0, -0.04, 0] }, 2.2], [9.3, { yaw: -0.16, dist: 4.4 }, 1.9]],
+  cam: [[0, { yaw: -0.16, dist: 4.4 }], [2.4, { yaw: 0.1, dist: 4.1 }, 1.8], [4.4, { yaw: -0.14, dist: 4 }, 0.1], [6.3, { yaw: 0.1, dist: 4.05 }, 2.2], [9.3, { yaw: -0.16, dist: 4.4 }, 1.9]],
   build(s) {
     const paper = s.card({ w: 300, h: 250, r: 8, d: 0.006, edge: 0xfff6e2, draw: (c) => {
       box(c, 12, 12, 276, 226, 4, null, '#b9a47c', 2.5); text(c, 'Warranty', 150, 76, 40, { w: 600, align: 'center', fill: '#4f3f1d' });
@@ -34,9 +34,9 @@ export default film({
       s.put(phone, { y: -0.02 - (1 - up) * 1.9, z: 0.1 - 0.012 * press, ry: -0.08 + (1 - clamp(up)) * 0.7, rx: -0.03 + 0.012 * press, s: up > 0.002 ? 1.16 : 0 });
       const seen = show(t, T0 + 1.95, T0 + 3.1, { bounce: 0 }), [bx, by, bz] = onPhone(210, 490);
       f.set(bx * 1.16 + (1 - clamp(seen)) * 0.35, phone.position.y + by * 1.16 - (1 - clamp(seen)) * 0.45, 0.1 + bz * 1.16 + 0.03, press, seen);
-      const r = show(t, 9.65, 12.4, { dur: 1, bounce: 0.16, leave: 0.6 });
+      const r = show(t, 9.4, 12.4, { dur: 1, bounce: 0.16, leave: 0.6 });
       s.put(rec, { y: -0.04 + 0.012 * wave(3), z: 0.2, ry: (1 - clamp(r)) * -1.5 + 0.06, s: r * 1.08 });
-      const h = show(t, 10.25, 12.3, { dur: 0.8, bounce: 0.3, leave: 0.5 });
+      const h = show(t, 10.0, 12.3, { dur: 0.8, bounce: 0.3, leave: 0.5 });
       s.put(shield, { x: 0.56, y: 0.54, z: 0.42, ry: (1 - clamp(h)) * 2.6 - 0.16, rz: 0.06, s: h });
     };
   },

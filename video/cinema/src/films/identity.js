@@ -1,6 +1,6 @@
 /** One shopper, 12 s. words. Two unknown numbers swing together and turn into one Priya. words. Her order and her chat hang on one line. */
 import { film, show, prog, spring, text, lerp, clamp, E, INK } from '../kit';
-import { nobody, priyaCard, NUM1, NUM2 } from './crm/parts.mjs';
+import { nobody, priyaCard, NUM1, NUM2, priya } from './crm/parts.mjs';
 
 export default film({
   tone: 'sky', dur: 12, start: 0.85, still: 5.6,
@@ -9,7 +9,7 @@ export default film({
   build(s) {
     const half = (n) => s.card({ w: 172, h: 226, r: 28, d: 0.035, draw: (c) => { nobody(c, 86, 88, 56); text(c, n, 86, 190, 27, { w: 600, align: 'center', track: -0.02, fill: INK }); } });
     const a = half(NUM1), b = half(NUM2), one = priyaCard(s);
-    const her = s.person('priya', { size: 0.62 }), line = s.cable([[0, 0.3, 0.1], [0, 0, 0.1], [0, -0.3, 0.1], [0, -0.62, 0.1]], { r: 0.016 });
+    const her = priya(s, { size: 0.62 }), line = s.cable([[0, 0.3, 0.1], [0, 0, 0.1], [0, -0.3, 0.1], [0, -0.62, 0.1]], { r: 0.016 });
     const box = s.parcel({ size: 0.42 }), chat = s.tile('whatsapp', { size: 0.4 });
     const arms = [[-1, 0], [1, -0]].map(([k]) => s.cable([[0, -0.02, 0.1], [k * 0.1, -0.2, 0.1], [k * 0.34, -0.25, 0.1], [k * 0.42, -0.42, 0.1]], { r: 0.016 }));
     line.visible = false;

@@ -2,12 +2,12 @@
  * Abandoned cart recovery, 12 s. One idea at a time.
  * 0.0 words. 1.9 a shirt goes into a cart, and is left there. 5.0 words. 6.4 WhatsApp brings it back, one tap. 10.2 Paid.
  */
-import { film, show, prog, spring, tapAt, thread, onPhone, tag, text, image, inr, lerp, clamp, E, INK, MUTED } from '../kit';
+import { film, show, prog, spring, tapAt, thread, onPhone, tag, text, image, lerp, clamp, E, INK, MUTED } from '../kit';
 
 export default film({
   tone: 'coral', dur: 12, start: 0.85, still: 7.9,
   words: [{ at: 0, to: 2.1, lines: ['She almost', 'bought it.'] }, { at: 4.9, to: 6.5, lines: ['So her cart', 'finds her.'] }],
-  cam: [[0, { yaw: -0.14, dist: 4.4 }], [2.6, { yaw: 0.1, dist: 3.9 }, 2.2], [4.9, { yaw: -0.2, dist: 4.1 }, 0.2], [7.2, { yaw: 0.1, dist: 3.5, at: [0, -0.06, 0] }, 2.4], [9.9, { yaw: -0.14, dist: 4.4 }, 1.4]],
+  cam: [[0, { yaw: -0.12, dist: 3.9 }], [2.1, { yaw: 0.12, dist: 3.1, at: [0.03, 0, 0] }, 2.4], [4.9, { yaw: -0.16, dist: 3.9 }, 0.1], [6.6, { yaw: 0.14, dist: 2.35, at: [0, 0.24, 0] }, 2.2], [9.1, { yaw: -0.12, dist: 3.9 }, 1.5]],
   dusk: (t) => prog(t, 3.5, 4.8, E.move) * (1 - prog(t, 8.9, 10.3, E.move)),
   build(s) {
     const shirt = s.shirt({ size: 1.15 });
@@ -22,7 +22,7 @@ export default film({
       c.beginPath(); c.arc(0, 0, 62, 0, 7); c.fillStyle = '#16a45c'; c.fill();
       c.strokeStyle = '#fff'; c.lineWidth = 10; c.lineCap = c.lineJoin = 'round'; c.setLineDash([90]); c.lineDashOffset = 90 * (1 - prog(t, 10.4, 10.8));
       c.beginPath(); c.moveTo(-26, 2); c.lineTo(-8, 20); c.lineTo(28, -18); c.stroke(); c.restore();
-      text(c, inr(2419 * prog(t, 10.35, 11.1)), 165, 256, 58, { w: 600, align: 'center', track: -0.045 });
+      text(c, '₹2,419', 165, 256, 58, { w: 600, align: 'center', track: -0.045 });
       text(c, 'Paid', 165, 293, 23, { w: 500, align: 'center', fill: '#0c6f3d' });
     } });
     return (t, wave) => {

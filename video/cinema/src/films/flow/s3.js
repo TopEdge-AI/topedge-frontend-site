@@ -1,10 +1,10 @@
 /** The simulator: a test ball finds the missing step, the step is fixed, the ball runs through. */
 import { film, THREE, prog, spring, keys, clamp, lerp, E, show } from '../../kit';
 
-const W = 0.36, X = [-1.5, -0.5, 0.5, 1.5].map((k) => k * (W + 0.008)), TOP = -0.2 + W / 2, R = 0.085;
+const W = 0.36, X = [-1.5, -0.5, 0.5, 1.5].map((k) => k * (W + 0.008)), TOP = -0.2 + W / 2, R = 0.1;
 export default film({
   tone: 'emerald', dur: 8, start: 0.35, still: 6.7,
-  cam: [[0, { yaw: 0.2, pitch: 0.12, dist: 4.1 }], [3.0, { yaw: -0.12, pitch: 0.12, dist: 3.9 }, 1.9], [6.3, { yaw: 0.2, pitch: 0.12, dist: 4.1 }, 1.7]],
+  cam: [[0, { yaw: 0.2, pitch: 0.12, dist: 3.7, at: [0, 0.06, 0] }], [3.0, { yaw: -0.12, pitch: 0.12, dist: 3.5, at: [0, 0.06, 0] }, 1.9], [6.3, { yaw: 0.2, pitch: 0.12, dist: 3.7, at: [0, 0.06, 0] }, 1.7]],
   build(s) {
     const step = ['message-circle', 'package', 'map-pin', 'user'].map((n, i) => s.tile(n, { size: W, d: 0.3, bg: i === 2 ? '#128a58' : '#ffffff', fg: i === 2 ? '#ffffff' : '#0a4227', pad: 0.26, lw: 2 }));
     const ball = new THREE.Mesh(new THREE.SphereGeometry(R, 40, 26), new THREE.MeshStandardMaterial({ color: 0xe0502f, roughness: 0.32, metalness: 0.05, envMap: s.env, envMapIntensity: 0.6 }));

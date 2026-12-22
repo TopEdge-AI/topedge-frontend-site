@@ -2,7 +2,7 @@
 import { film, prog, spring, clamp, lerp, E } from '../../kit';
 import { box, icon, disc } from './parts.mjs';
 
-const FROM = [[-1.0, 0.5, 0.5, 0.5, -0.4], [0.95, 0.62, 0.35, -0.5, 0.45], [-0.85, -0.6, 0.6, -0.6, 0.35]]; // x y z ry rz
+const FROM = [[-0.62, 0.42, 0.2, 0.4, -0.2], [0.68, 0.08, 0.16, -0.4, 0.24], [-0.5, -0.4, 0.26, 0.35, 0.16]]; // x y z ry rz
 export default film({
   tone: 'emerald', dur: 8, start: 0.5, still: 4.6,
   cam: [[0, { yaw: -0.16, pitch: 0.06, dist: 4.4 }], [1, { yaw: 0.12, pitch: 0.06, dist: 4 }, 3], [5.9, { yaw: -0.16, pitch: 0.06, dist: 4.4 }, 1.9]],
@@ -17,7 +17,7 @@ export default film({
       s.put(board, { z: 0 });
       slips.forEach((m, i) => {
         const [x, y, z, ry, rz] = FROM[i], k = spring(t, 1.0 + i * 0.5, 1.1, 0.08) * (1 - prog(t, 6.2 + i * 0.12, 7.6 + i * 0.12, E.move)), f = 1 - k;
-        s.put(m, { x: x * 0.62 * f, y: lerp(0.5 - i * 0.496, y, f), z: lerp(0.045, z + 0.1 * i, f) + Math.sin(clamp(k) * Math.PI) * 0.14, ry: ry * f, rz: rz * f + 0.02 * wave(1, i) * f });
+        s.put(m, { x: x * f, y: lerp(0.5 - i * 0.496, y, f), z: lerp(0.045, z + 0.1 * i, f) + Math.sin(clamp(k) * Math.PI) * 0.14, ry: ry * f, rz: rz * f + 0.02 * wave(1, i) * f });
       });
     };
   },

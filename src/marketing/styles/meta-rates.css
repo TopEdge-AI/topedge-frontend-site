@@ -23,7 +23,7 @@
 /* ---------- Calculator on its stage ---------- */
 
 .mkt-rates__calc { padding-bottom: 0; }
-.mkt-rates .mkt-rates__stage { display: block; margin-inline: calc(var(--fx-gut) * -1); }
+.mkt-rates .mkt-rates__stage { display: block; justify-items: normal; margin-inline: calc(var(--fx-gut) * -1); }
 .mkt-rates__stage .mkt-calc { max-width: 62rem; margin: 0 auto; border: 0; border-radius: 22px; box-shadow: var(--fr-ring); }
 .mkt-rates__sums { padding: clamp(2rem, 4vw, 3rem) 0; }
 .mkt-rates__sums-title { margin: 0; font-size: 1.5rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.045em; }

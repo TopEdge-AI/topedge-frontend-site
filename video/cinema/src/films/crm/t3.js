@@ -1,6 +1,6 @@
 /** Lead score: a purchase and a chat each lift Priya higher than the rest, until she earns the star. */
 import { film, show, prog, spring, lerp, clamp, E } from '../../kit';
-import { ghost } from './parts.mjs';
+import { ghost, priya } from './parts.mjs';
 
 export default film({
   tone: 'sky', dur: 6, start: 0, still: 3.9,
@@ -8,7 +8,7 @@ export default film({
   build(s) {
     const bars = s.bars(3, { w: 0.4, gap: 0.08, d: 0.34, color: 0xffffff });
     bars.children[1].material.color.set(s.tone.deep);
-    const heads = [ghost(s, { size: 0.34 }), s.person('priya', { size: 0.4 }), ghost(s, { size: 0.34 })];
+    const heads = [ghost(s, { size: 0.34 }), priya(s, { size: 0.4 }), ghost(s, { size: 0.34 })];
     const coin = s.coin({ size: 0.32 }), chat = s.tile('whatsapp', { size: 0.32 }), star = s.medal('star', { size: 0.3, bg: '#f2b632', fg: '#ffffff' });
     return (t) => {
       const down = prog(t, 4.95, 5.75, E.move);

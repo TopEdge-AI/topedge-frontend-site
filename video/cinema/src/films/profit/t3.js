@@ -21,11 +21,11 @@ export default film({
       s.put(house, { x: 0.4, y: 0.12, z: -0.05 + slam * 0.012, ry: -0.24 });
       leaf.rotation.y = open * 1.25 + slam * 0.02;
       const go = prog(t, 0.6, 1.75, E.move), back = prog(t, 2.35, 3.5, E.move);
-      const at = go - back, x = lerp(-0.46, 0.12, at), jolt = t > 2.3 ? Math.exp(-(t - 2.3) * 5) * Math.sin((t - 2.3) * 16) : 0;
+      const at = go - back, x = lerp(-0.46, -0.1, at), jolt = t > 2.3 ? Math.exp(-(t - 2.3) * 5) * Math.sin((t - 2.3) * 16) : 0;
       s.put(parcel, { x, y: -0.36 + 0.035 * Math.abs(Math.sin(at * Math.PI * 3)), z: 0.4, rx: 0.1, ry: 0.35 - 0.2 * at, rz: jolt * 0.06 - 0.05 * Math.sin(back * Math.PI) });
       coins.forEach((c, i) => {
-        const a = 2.75 + i * 0.5, k = t - a, up = k * 1.45 - 1.05 * k * k;
-        s.put(c, { x: lerp(-0.02, -0.3, i) + k * 0.12 * (i ? -1 : 1), y: -0.12 + up, z: 0.66, ry: k * 3.2, rz: 0.2, s: k > 0 && k < 2.1 ? clamp(k * 6) : 0 });
+        const a = 2.75 + i * 0.5, k = t - a, up = k * 0.85 - 1.0 * k * k;
+        s.put(c, { x: lerp(-0.12, -0.5, i) + k * 0.1 * (i ? -1 : 1), y: -0.12 + up, z: 0.66, ry: k * 3.2, rz: 0.2, s: k > 0 && k < 2.1 ? clamp(k * 6) : 0 });
       });
     };
   },

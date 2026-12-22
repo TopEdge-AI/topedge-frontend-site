@@ -3,7 +3,7 @@ import { film, prog, spring, text, clamp, E, THREE } from '../../kit';
 import { bot, cyl, brass, solid, PI } from './parts.mjs';
 
 export default film({
-  tone: 'violet', dur: 6, start: 1.15, still: 3.4,
+  tone: 'violet', dur: 6, start: 1.65, still: 3.75,
   cam: [[0, { yaw: -0.2, pitch: 0.09, dist: 4.1 }]],
   build(s) {
     const g = new THREE.Group(), roll = new THREE.Group(); s.stage.add(g); g.add(roll);

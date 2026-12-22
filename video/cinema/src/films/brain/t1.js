@@ -3,7 +3,7 @@ import { film, show, prog, spring, text, box, image, clamp, lerp, E, THREE } fro
 import { bot, bubble, block } from './parts.mjs';
 
 export default film({
-  tone: 'violet', dur: 6, start: 1.95, still: 4.4,
+  tone: 'violet', dur: 6, start: 2.45, still: 4.4,
   cam: [[0, { yaw: -0.14, pitch: 0.2, dist: 4.3 }]],
   build(s) {
     const gulps = [1.25, 3.0], gulp = (t) => gulps.reduce((a, g) => a + (t > g ? Math.exp(-(t - g) * 5) * Math.sin((t - g) * 13) : 0), 0);

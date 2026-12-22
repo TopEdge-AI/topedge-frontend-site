@@ -57,7 +57,7 @@ export default function LegalPageShell({
             <a href="https://dash.topedgeai.com/login" className="legal-page__nav-link">
               Log in
             </a>
-            <a href="https://dash.topedgeai.com/signup" className="mkt-btn-primary legal-page__nav-cta">
+            <a href="https://dash.topedgeai.com/signup" className="legal-page__nav-cta">
               Get started
             </a>
           </nav>

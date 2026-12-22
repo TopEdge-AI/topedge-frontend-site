@@ -337,6 +337,10 @@
 
 /* ---------- Smaller screens ---------- */
 
+@media (min-width: 600px) {
+  .mkt-pricing .mkt-included__grid { --fx-cols: 3; }
+}
+
 @media (max-width: 1023px) {
   .mkt-trialrow { grid-template-columns: 1fr auto; }
   .mkt-trialrow__facts { grid-column: 1 / -1; grid-row: 2; }

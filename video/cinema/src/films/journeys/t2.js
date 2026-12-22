@@ -1,19 +1,20 @@
-/** Ready made: one deck fans out into four finished journeys, like a hand of cards. */
-import { film, prog, lerp, spring, icon, text, box, E } from '../../kit';
+/** Ready made: one deck deals itself out into the four journeys that come pre-built. */
+import { film, prog, lerp, clamp, spring, icon, text, box, E } from '../../kit';
 
-const DECK = [['shopping-cart', 'Cart', '#6d28d9', '#efe7fd'], ['shopping-bag', 'Order', '#128a58', '#dff4e7'], ['banknote', 'COD', '#a35a00', '#fdeccd'], ['truck', 'Shipping', '#2b74c9', '#dfecfb']];
+const DECK = [['truck', 'Shipping', '#2b74c9', '#dfecfb'], ['banknote', 'COD', '#a35a00', '#fdeccd'], ['shopping-bag', 'Order', '#128a58', '#dff4e7'], ['shopping-cart', 'Cart', '#6d28d9', '#efe7fd']];
+const AT = [[0.39, -0.4], [-0.39, -0.4], [0.39, 0.42], [-0.39, 0.42]];
 export default film({
-  tone: 'violet', dur: 6, start: 0.35, still: 2.8,
-  cam: [[0, { yaw: -0.2, dist: 4.3 }], [0.4, { yaw: 0.14, dist: 4.5 }, 2.6], [4.2, { yaw: -0.2, dist: 4.3 }, 1.6]],
+  tone: 'violet', dur: 6, start: 0.35, still: 3,
+  cam: [[0, { yaw: -0.24, pitch: 0.08, dist: 4.1 }], [0.5, { yaw: 0.08, pitch: 0.04, dist: 4.4 }, 2.4], [4.4, { yaw: -0.24, pitch: 0.08, dist: 4.1 }, 1.5]],
   build(s) {
-    const cards = DECK.map(([ic, name, fg, bg]) => s.card({ w: 190, h: 270, r: 26, d: 0.03, draw: (c) => {
-      box(c, 14, 14, 162, 178, 18, bg); icon(c, ic, 50, 58, 90, fg, 1.8);
-      text(c, name, 95, 242, 34, { w: 600, align: 'center' });
+    const cards = DECK.map(([ic, name, fg, bg]) => s.card({ w: 172, h: 188, r: 28, d: 0.035, draw: (c) => {
+      box(c, 11, 11, 150, 118, 19, bg); icon(c, ic, 48, 32, 76, fg, 1.9);
+      text(c, name, 86, 167, 30, { w: 600, align: 'center' });
     } }));
     return (t) => cards.forEach((c, i) => {
-      const j = i - 1.5, k = spring(t, 0.55 + i * 0.07, 1.0, 0.2) * (1 - prog(t, 4.7 + i * 0.05, 5.6 + i * 0.05, E.move));
-      const a = lerp(0.015 * j, -j * 0.27, k), R = 1.75, lift = Math.sin(prog(t, 2.0 + i * 0.42, 2.75 + i * 0.42, E.linear) * Math.PI);
-      s.put(c, { x: -Math.sin(a) * (R + lift * 0.16), y: Math.cos(a) * (R + lift * 0.16) - R + 0.06, z: 0.1 + i * 0.06 + lift * 0.02, rz: a, s: 1 });
+      const n = 3 - i, out = spring(t, 0.7 + n * 0.32, 0.85, 0.14), back = prog(t, 4.55 + i * 0.12, 5.35 + i * 0.12, E.move), k = out * (1 - back);
+      const arc = Math.sin(clamp(k) * Math.PI);
+      s.put(c, { x: AT[i][0] * k + 0.012 * (1 - k) * (i - 1.5), y: AT[i][1] * k + 0.012 * (1 - k) * (i - 1.5), z: lerp(0.1 + i * 0.045, 0.1, clamp(k)) + arc * 0.2, rz: arc * 0.16 * Math.sign(-AT[i][0]) + (1 - k) * 0.03 * (i - 1.5), s: lerp(1.25, 1, clamp(k)) });
     });
   },
 });

@@ -10,7 +10,7 @@ export default film({
     // faces are one printed coin, cut like a cake
     const c2 = new OffscreenCanvas(900, 900), c = c2.getContext('2d'); c.scale(4.5, 4.5);
     box(c, 0, 0, 200, 200, 0, '#ffd05a'); c.beginPath(); c.arc(100, 100, 85, 0, 7); c.fillStyle = '#f7bb35'; c.fill();
-    text(c, '₹', 84, 143, 112, { w: 700, align: 'center', fill: '#8a5600' });
+    text(c, '₹', 97, 143, 112, { w: 700, align: 'center', fill: '#8a5600' });
     const map = new THREE.CanvasTexture(c2); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 4;
     const cut = (a, b) => {
       const sh = new THREE.Shape(); sh.moveTo(0, 0); sh.absarc(0, 0, R, a, b, false); sh.lineTo(0, 0);
@@ -22,17 +22,17 @@ export default film({
     };
     const deg = Math.PI / 180, A = [[62, 100], [22, 62], [-22, 22]]; // three slices, right side
     const main = cut(100 * deg, 338 * deg), bits = A.map(([a, b]) => cut(a * deg, b * deg));
-    const tiles = ['megaphone', 'credit-card', 'shopify'].map((n) => s.tile(n, { size: 0.3, d: 0.06 }));
+    const tiles = ['megaphone', 'credit-card', 'shopify'].map((n) => s.tile(n, { size: 0.27, d: 0.06 }));
     return (t) => {
       const spin = prog(t, 5.0, 5.95, E.move);
-      s.put(coin, { x: -0.16, y: -0.02, z: 0.15, ry: 0 });
+      s.put(coin, { x: -0.2, y: -0.18, z: 0.15, s: 0.8 });
       s.put(main, {});
       bits.forEach((m, i) => {
         const at = 0.75 + i * 0.75, mid = ((A[i][0] + A[i][1]) / 2) * deg, k = spring(t, at, 0.8, 0.2) * (1 - spin);
         const lift = k * 0.2;
         s.put(m, { x: Math.cos(mid) * lift, y: Math.sin(mid) * lift, z: k * 0.04 });
-        const g = spring(t, at + 0.2, 0.75, 0.25) * (1 - prog(t, 4.75, 5.3, E.move)), r = 1.02;
-        s.put(tiles[i], { x: -0.16 + Math.cos(mid) * r * [0.92, 0.95, 0.95][i], y: -0.02 + Math.sin(mid) * r * [0.86, 0.88, 1][i], z: 0.3, ry: (1 - clamp(g)) * 1.5 - 0.08, s: g });
+        const g = spring(t, at + 0.2, 0.75, 0.25) * (1 - prog(t, 4.75, 5.3, E.move)), r = 0.84;
+        s.put(tiles[i], { x: -0.2 + Math.cos(mid) * r, y: -0.18 + Math.sin(mid) * r, z: 0.3, ry: (1 - clamp(g)) * 1.5 - 0.08, s: g });
       });
     };
   },

@@ -3,7 +3,10 @@ import { box, text, icon, image, INK } from '../../kit';
 
 export const NUM1 = '98••• ••210', NUM2 = '70••• ••458';
 /** A round portrait painted on a card. */
-export const face = (c, img, x, y, r) => image(c, img, x - r, y - r, 2 * r, 2 * r, r, 0.4);
+export const face = (c, img, x, y, r) => { // slightly tighter crop: the source photo has a cut edge
+  c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.clip(); const q = r * 1.14; c.drawImage(img, x - q * 1.03, y - q, 2 * q, 2 * q); c.restore();
+};
+export const priya = (s, { size = 0.4, d = 0.05, parent } = {}) => s.card({ w: 200, h: 200, r: 100, d, k: size / 200, parent, draw: (c) => face(c, s.art.priya, 100, 100, 90) });
 export const nobody = (c, x, y, r, bg = '#d9dfe8', fg = '#8a96a8') => {
   c.save(); c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = bg; c.fill(); c.clip();
   c.fillStyle = fg; c.beginPath(); c.arc(x, y - r * 0.2, r * 0.36, 0, 7); c.fill();

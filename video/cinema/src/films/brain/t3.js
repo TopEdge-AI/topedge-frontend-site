@@ -26,7 +26,7 @@ export default film({
       s.put(rail, { y: -0.36, z: 0.1 }); knob.position.x = x;
       const len = x + 0.47; fill.visible = len > 0.02; fill.scale.x = Math.max(len, 0.01); fill.position.x = -0.47 + len / 2;
       const hop = (on) => 1 + 0.16 * on;
-      s.put(work, { x: -0.42, y: -0.7, z: 0.1, s: hop(1 - k) }); s.put(smile, { x: 0.42, y: -0.7, z: 0.1, s: hop(k) });
+      s.put(work, { x: -0.42, y: -0.725, z: 0.1, s: hop(1 - k) }); s.put(smile, { x: 0.42, y: -0.725, z: 0.1, s: hop(k) });
       const seen = prog(t, 0.75, 1.15) * (1 - prog(t, 2.2, 2.6, E.move)) + prog(t, 3.9, 4.25) * (1 - prog(t, 5.3, 5.7, E.move));
       f.set(x + 0.01, -0.36 - (1 - seen) * 0.22, 0.285, t < 3 ? prog(t, 1.1, 1.3) * (1 - prog(t, 2.05, 2.25)) : prog(t, 4.2, 4.4) * (1 - prog(t, 5.15, 5.35)), seen);
     };

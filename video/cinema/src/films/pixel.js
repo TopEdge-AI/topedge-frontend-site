@@ -1,13 +1,13 @@
 /** From nobody to Priya, 12.5 s. words. A faceless visitor looks at a shirt; a number docks and the face appears. words. Her phone gets the shirt. */
 import { film, show, prog, spring, tapAt, thread, onPhone, lerp, clamp, E } from '../kit';
-import { ghost, coinFlip, number, NUM1 } from './crm/parts.mjs';
+import { ghost, coinFlip, number, NUM1, priya } from './crm/parts.mjs';
 
 export default film({
   tone: 'teal', dur: 12.5, start: 0.85, still: 6,
   words: [{ at: 0, to: 2.1, lines: ['Who just looked', 'at your shirt?'], size: 98 }, { at: 6.8, to: 8.4, lines: ['Now you can', 'say hello.'] }],
   cam: [[0, { yaw: -0.12 }], [2.5, { yaw: 0.12, dist: 4.1 }, 2.4], [6.8, { yaw: 0.16, dist: 4 }, 0.2], [8.5, { yaw: -0.02, dist: 3.7 }, 2], [10.9, { yaw: -0.12 }, 1.5]],
   build(s) {
-    const shirt = s.shirt({ size: 1.2 }), who = coinFlip(s, (g) => ghost(s, { size: 0.42, parent: g, bg: '#d3dedd', fg: '#839694' }), (g) => s.person('priya', { size: 0.42, parent: g }));
+    const shirt = s.shirt({ size: 1.2 }), who = coinFlip(s, (g) => ghost(s, { size: 0.42, parent: g, bg: '#d3dedd', fg: '#839694' }), (g) => priya(s, { size: 0.42, parent: g }));
     const num = number(s, NUM1), f = s.finger();
     const phone = s.phone((c, t) => thread(c, t, [{ at: 9.35, photo: s.art.photo, title: 'Hi Priya', text: 'Sky Linen Shirt, ₹2,419', buttons: ['View product'], tap: { i: 0, at: 10.6 } }]));
     return (t, wave) => {

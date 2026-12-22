@@ -27,7 +27,7 @@ export const TONES = {
 };
 const V = (x, y, z) => new THREE.Vector3(x, y, z), col = (h) => new THREE.Color(h);
 const DAY = { dir: V(-1.5, 2.05, 2.5), sun: col(0xffecd6), sunK: 2.35, skyK: 1.75, air: 1.15 };
-const DUSK = { dir: V(2.3, 1.3, 2.4), sun: col(0xffb08a), sunK: 0.7, skyK: 0.7, air: 0.62 };
+const DUSK = { dir: V(2.3, 1.3, 2.4), sun: col(0xffb08a), sunK: 0.75, skyK: 0.95, air: 0.85 };
 
 /** Window panes and a palm frond, blurred: the light every room shares. */
 let goboTex;
@@ -254,7 +254,7 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       const n = dusk ? clamp(dusk(t)) : 0;
       out.sunDir.copy(DAY.dir).lerp(DUSK.dir, n);
       sun.color.copy(DAY.sun).lerp(DUSK.sun, n); sun.intensity = lerp(DAY.sunK, DUSK.sunK, n);
-      sky.color.copy(tint); sky.intensity = lerp(DAY.skyK, DUSK.skyK, n); air.intensity = lerp(DAY.air, DUSK.air, n);
+      sky.color.copy(tint).lerp(col(0x9d86ff), n * 0.85); air.color.setHex(0xffffff).lerp(col(0xa99bff), n); sky.intensity = lerp(DAY.skyK, DUSK.skyK, n); air.intensity = lerp(DAY.air, DUSK.air, n);
       sway.value.set(0.006 * wave(1) * (plate ? 0 : calm(t)), 0);
       lit.value = shade ? lerp(1, 0.55, n) : 0;
       stage.visible = !plate;
