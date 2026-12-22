@@ -2,10 +2,12 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import '../styles/pricing.css';
+import '../styles/framed-page.css';
 import '../styles/partners.css';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
+import DitherCanvas from '../components/effects/DitherCanvas';
 import ProofBadges from '../components/ProofBadges';
 import FaqAccordion from '../components/topic/FaqAccordion';
 import PartnerCalculator from '../components/partners/PartnerCalculator';
@@ -117,13 +119,12 @@ export default function PartnersPage() {
           ]),
         ]}
       />
-      <MarketingPage className="pk">
-        <div className="pk-shell">
+      <MarketingPage className="pk fx fr">
+        <div className="fx-shell">
           {/* Hero: copy on white, the earnings card on the dithered panel */}
-          <header className="pk-hero" ref={heroRef}>
+          <header className="pk-hero fx-row" ref={heroRef}>
             <div className="pk-hero__copy">
-              <p className="pk-hero__pill">
-                <span className="pk-hero__pill-dot" aria-hidden />
+              <p className="pk-hero__for">
                 For agencies, freelancers and creators who work with Shopify brands
               </p>
               <h1 className="pk-hero__title">
@@ -144,7 +145,8 @@ export default function PartnersPage() {
               </div>
               <ProofBadges compact brief className="pk-hero__proof" />
             </div>
-            <div className="pk-hero__stage">
+            <div className="pk-hero__stage fr-stage">
+              <DitherCanvas tone="violet" interactive />
               <PartnerCalculator plans={plans} />
             </div>
           </header>
@@ -157,7 +159,7 @@ export default function PartnersPage() {
           <PartnerPayouts plans={plans} />
           <DeckLibrary />
 
-          <Reveal className="pk-sec" labelledBy="partners-faq">
+          <Reveal className="fx-sec" labelledBy="partners-faq">
             <SecHead
               id="partners-faq"
               title="Questions"

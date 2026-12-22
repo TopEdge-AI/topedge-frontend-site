@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useReducedMotion } from 'framer-motion';
+import { ArrowRight } from 'lucide-react';
+import '../styles/framed-page.css';
 import '../styles/pricing.css';
 import MarketingSEO from '../components/MarketingSEO';
 import {
@@ -12,7 +13,8 @@ import {
 } from '../data/pageSeo';
 import { pricingModifiedIso } from '../data/contentDates';
 import MarketingPage from '../components/MarketingPage';
-import CycleToggle from '../components/pricing/CycleToggle';
+import DitherCanvas from '../components/effects/DitherCanvas';
+import MetaBill from '../components/pricing/MetaBill';
 import PlanGrid from '../components/pricing/PlanGrid';
 import FeatureMatrix from '../components/pricing/FeatureMatrix';
 import IncludedFeatures from '../components/pricing/IncludedFeatures';
@@ -30,8 +32,6 @@ import {
   fetchBillingCatalog,
 } from '../lib/billingCatalog';
 
-const ease = [0.22, 1, 0.36, 1] as const;
-
 export default function PricingPage() {
   const [catalog, setCatalog] = useState<BillingCatalog>(FALLBACK_CATALOG);
   const [cycle, setCycle] = useState<BillingCycle>('yearly');
@@ -39,7 +39,6 @@ export default function PricingPage() {
   // Starts false so the note can never reach prerendered / server HTML, where
   // `catalog` is still the un-fetched FALLBACK_CATALOG seed.
   const [catalogFetchFailed, setCatalogFetchFailed] = useState(false);
-  const reduceMotion = useReducedMotion();
 
   useEffect(() => {
     let alive = true;
@@ -71,15 +70,6 @@ export default function PricingPage() {
   const faqSchema = PRICING_FAQS.map((f) => ({ question: f.q, answer: f.a }));
   const modifiedIso = pricingModifiedIso();
 
-  const rise = (delay = 0) =>
-    reduceMotion
-      ? undefined
-      : {
-          initial: { opacity: 1, y: 14 },
-          animate: { opacity: 1, y: 0 },
-          transition: { duration: 0.55, delay, ease },
-        };
-
   return (
     <>
       <MarketingSEO
@@ -104,67 +94,57 @@ export default function PricingPage() {
           ]),
         ]}
       />
-      <MarketingPage className="mkt-pricing fx">
-        <div className="fx-shell">
-          {/* Hero row: headline, proof, and the billing-cycle switch that
-              drives the plan block directly underneath. */}
-          <header className="mkt-pricing__hero fx-row">
-            <motion.div {...rise(0)}>
-              <PricingSectionHead
-                as="h1"
-                title="TopEdge AI pricing, by the orders you ship,"
-                highlight="with 0% Meta markup."
-                sub={
-                  <>
-                    Three plans built around how many orders you actually process:{' '}
-                    <span className="mkt-psec__keep">100 to 1,500 a month.</span>
-                  </>
-                }
-              />
-            </motion.div>
-
-            {/* The rating and the customer marks sit with the headline rather
-                than at the bottom of the page. Someone who lands on /pricing
-                from an ad has already decided to judge the number; who else is
-                paying it is the question they ask in the same breath. */}
-            <motion.div className="mkt-pricing__proof" {...rise(0.1)}>
-              <ProofBadges compact />
-              <div className="mkt-pricing__proof-logos">
-                <HomeTrust onStage />
-              </div>
-            </motion.div>
-
-            <CycleToggle value={cycle} onChange={setCycle} />
+      <MarketingPage className="mkt-pricing fx fr">
+        {/* Headline, then the whole price block on one living backdrop. */}
+        <div className="fr-top">
+          <div className="fr-top__wash" aria-hidden>
+            <DitherCanvas tone="violet" shape="rise" interactive />
+          </div>
+          <header className="mkt-pricing__hero">
+            <PricingSectionHead
+              as="h1"
+              title="TopEdge AI pricing, by the orders you ship,"
+              highlight="with 0% Meta markup."
+              sub={
+                <>
+                  Three plans built around how many orders you actually process:{' '}
+                  <span className="mkt-psec__keep">100 to 1,500 a month.</span>
+                </>
+              }
+            />
+            <ProofBadges compact />
           </header>
 
-          {/* One framed block: four plan cells sharing hairlines, the GST note
-              as its footer row. */}
-          <section
-            className="mkt-pricing__plans fx-sec fx-sec--flush"
-            id="plans"
-            role="tabpanel"
-            aria-labelledby={`mkt-cycle-tab-${cycle}`}
-            data-section="pricing-plans"
-          >
-            <PlanGrid plans={catalog.plans} cycle={cycle} />
-            <div className="mkt-pricing__footnote">
-              <p className="mkt-gst">{GST_FOOTNOTE}</p>
-              <p className="mkt-gst">
-                Not sure yet?{' '}
-                <Link to="/whatsapp-app-for-shopify">See what the app does before you pick a plan</Link>, with the
-                four ways a Shopify store can run WhatsApp side by side.
-              </p>
-              {catalogFetchFailed ? (
-                <p className="mkt-fallback">
-                  Live pricing is unavailable right now · showing our last published prices
-                </p>
-              ) : null}
-            </div>
+          <section className="mkt-pricing__plans" aria-label="Plans" data-section="pricing-plans">
+            <PlanGrid
+              plans={catalog.plans}
+              cycle={cycle}
+              onCycle={setCycle}
+              footnote={
+                <>
+                  <p>{GST_FOOTNOTE}</p>
+                  <p>
+                    Not sure yet?{' '}
+                    <Link to="/whatsapp-app-for-shopify">See what the app does before you pick a plan</Link>, with the
+                    four ways a Shopify store can run WhatsApp side by side.
+                  </p>
+                  {catalogFetchFailed ? (
+                    <p>Live pricing is unavailable right now · showing our last published prices</p>
+                  ) : null}
+                </>
+              }
+            />
           </section>
+        </div>
+
+        <div className="fx-shell">
+          <div className="fr-trust fx-row">
+            <HomeTrust />
+          </div>
 
           <IncludedFeatures />
 
-          <div className="mkt-pricing__reviews fx-sec">
+          <div className="fx-sec">
             <ProofWall
               title="What merchants say."
               highlight="Reviews from Shopify brands, as written."
@@ -174,53 +154,52 @@ export default function PricingPage() {
 
           <FeatureMatrix plans={catalog.plans} cycle={cycle} />
 
-          {/* The Meta rate card used to live here in full: two four-column
-              tables, a markup board, a calculator and a sourcing footnote.
-              It is the right proof and it was in the wrong place, between a
-              plan grid and a buy button. Three figures and a link now, the
-              detail on /pricing/meta-rates. */}
-          <section className="mkt-pricing__block mkt-pricing__meta fx-sec" aria-labelledby="meta-fees" data-section="pricing-meta-fees">
-            <PricingSectionHead
-              id="meta-fees"
-              eyebrow="META FEES"
-              title="Meta bills you directly."
-              highlight="We add ₹0."
-              sub="Your WhatsApp messages are charged by Meta to your own Business Account at its published India rates. We never sit in the middle of that line."
-            />
-            <ul className="mkt-pricing__meta-figures fx-cells fx-cells--bleed">
-              <li className="fx-stat">
-                <b className="fx-stat__fig">₹0.8631</b>
-                <span className="fx-stat__label">Marketing, per delivered message</span>
-              </li>
-              <li className="fx-stat">
-                <b className="fx-stat__fig">₹0.1150</b>
-                <span className="fx-stat__label">Utility, authentication and service</span>
-              </li>
-              <li className="fx-stat is-accent">
-                <b className="fx-stat__fig">₹0</b>
-                <span className="fx-stat__label">Our markup on either</span>
-              </li>
-            </ul>
-            <p className="mkt-pricing__meta-link">
-              <Link to="/pricing/meta-rates">
-                See the full rate card, markup comparison and cost calculator
-                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-                  <path d="M5 12h14M13 6l6 6-6 6" />
-                </svg>
+          {/* The full rate card lives on /pricing/meta-rates. Three figures, a
+              bill you can drag, and a link stay here. */}
+          <section className="mkt-pricing__meta fx-sec fx-sec--flush" aria-labelledby="meta-fees" data-section="pricing-meta-fees">
+            <div className="mkt-pricing__meta-copy">
+              <PricingSectionHead
+                id="meta-fees"
+                align="left"
+                title="Meta bills you directly."
+                highlight="We add ₹0."
+                sub="Your WhatsApp messages are charged by Meta to your own Business Account at its published India rates. We never sit in the middle of that line."
+              />
+              <ul className="mkt-pricing__meta-figures">
+                <li>
+                  <b>₹0.8631</b>
+                  <span>Marketing, per delivered message</span>
+                </li>
+                <li>
+                  <b>₹0.1150</b>
+                  <span>Utility, authentication and service</span>
+                </li>
+                <li className="is-accent">
+                  <b>₹0</b>
+                  <span>Our markup on either</span>
+                </li>
+              </ul>
+              <Link className="fr-link" to="/pricing/meta-rates">
+                See the full rate card, markup comparison and cost calculator <ArrowRight aria-hidden />
               </Link>
-            </p>
+            </div>
+            <div className="fr-stage">
+              <DitherCanvas tone="emerald" />
+              <MetaBill />
+            </div>
           </section>
 
-          <section className="mkt-pricing__block mkt-pricing__faq fx-sec" data-section="pricing-faq">
+          <section className="mkt-pricing__faq fx-sec" data-section="pricing-faq">
             <PricingSectionHead
-              eyebrow="FAQ"
               title="Common"
               highlight="questions"
               sub="Billing, trial, and checkout, answered in one place."
             />
             <PricingFaq />
-            <p className="mkt-pricing__note mkt-pricing__partner-link">
-              <Link to="/partners">Run an agency? See the partner program</Link>
+            <p className="mkt-pricing__partner-link">
+              <Link className="fr-link" to="/partners">
+                Run an agency? See the partner program <ArrowRight aria-hidden />
+              </Link>
             </p>
           </section>
 

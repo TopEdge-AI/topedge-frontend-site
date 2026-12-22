@@ -94,7 +94,7 @@
 }
 
 .mkt-ftc__festival {
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.25;
   color: var(--mkt-ink);
@@ -109,7 +109,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-ftc__stage {
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 500;
   color: var(--mkt-violet);
 }
@@ -119,7 +119,7 @@ a.mkt-ftc__festival:hover {
   padding: 0.2rem 0.5rem;
   border-radius: 999px;
   background: #f4f1fe;
-  font-size: 0.66rem;
+  font-size: 0.875rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
   color: #6d28d9;
@@ -161,7 +161,7 @@ a.mkt-ftc__festival:hover {
   overflow: hidden;
   min-height: 2.46rem;
   margin: 0.35rem 0 0;
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   line-height: 1.5;
   color: var(--mkt-muted);
 }
@@ -174,7 +174,7 @@ a.mkt-ftc__festival:hover {
   margin: 0.75rem 0 0;
   padding: 0.65rem 0 0;
   border-top: 1px dashed var(--mkt-border);
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   line-height: 1.4;
   color: var(--mkt-muted);
 }
@@ -196,7 +196,7 @@ a.mkt-ftc__festival:hover {
   border-radius: 5px;
   background: #f6f4fd;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-  font-size: 0.68rem;
+  font-size: 0.875rem;
   color: #5b21b6;
   overflow-wrap: anywhere;
 }
@@ -207,7 +207,7 @@ a.mkt-ftc__festival:hover {
   gap: 0.3rem;
   align-self: flex-start;
   margin-top: 0.85rem;
-  font-size: 0.83rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--mkt-violet);
   text-decoration: none;
@@ -289,7 +289,7 @@ a.mkt-ftc__festival:hover {
   right: 0.55rem;
   padding: 0.18rem 0.52rem;
   border-radius: 999px;
-  font-size: 0.66rem;
+  font-size: 0.875rem;
   font-weight: 600;
   white-space: nowrap;
   backdrop-filter: blur(6px);
@@ -317,14 +317,14 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-fc__date {
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   color: var(--mkt-faint);
   font-variant-numeric: tabular-nums;
 }
 
 .mkt-fc__peak {
   margin-top: 0.2rem;
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   line-height: 1.5;
   color: var(--mkt-muted);
 }
@@ -340,7 +340,7 @@ a.mkt-ftc__festival:hover {
   padding: 0.14rem 0.45rem;
   border: 1px solid var(--mkt-border);
   border-radius: 999px;
-  font-size: 0.66rem;
+  font-size: 0.875rem;
   font-weight: 500;
   color: var(--mkt-muted);
 }
@@ -353,7 +353,7 @@ a.mkt-ftc__festival:hover {
   gap: 0.3rem;
   margin-top: auto;
   padding-top: 0.7rem;
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--mkt-violet);
   transition: gap 0.15s ease;
@@ -406,7 +406,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-flib__label {
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--mkt-faint);
 }
@@ -490,7 +490,7 @@ a.mkt-ftc__festival:hover {
   border-radius: 999px;
   background: #ffffff;
   font: inherit;
-  font-size: 0.84rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--mkt-body-2);
   cursor: pointer;
@@ -518,7 +518,7 @@ a.mkt-ftc__festival:hover {
   padding: 0 0.32rem;
   border-radius: 999px;
   background: #f1f5f9;
-  font-size: 0.7rem;
+  font-size: 0.875rem;
   font-variant-numeric: tabular-nums;
   color: var(--mkt-muted);
 }
@@ -530,7 +530,7 @@ a.mkt-ftc__festival:hover {
 
 .mkt-flib__status {
   margin: 0;
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   color: var(--mkt-faint);
   font-variant-numeric: tabular-nums;
 }
@@ -674,7 +674,7 @@ a.mkt-ftc__festival:hover {
 
 .mkt-fst__when {
   margin: 0.25rem 0 0;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: var(--mkt-violet);
 }
@@ -698,7 +698,7 @@ a.mkt-ftc__festival:hover {
   margin: 0.45rem 0 0;
   padding-left: 0.75rem;
   border-left: 2px solid #e9e3fb;
-  font-size: 0.88rem;
+  font-size: 0.9375rem;
   line-height: 1.6;
   color: var(--mkt-muted);
 }
@@ -708,7 +708,7 @@ a.mkt-ftc__festival:hover {
   padding: 0.8rem 1rem;
   border-radius: var(--mkt-radius-control);
   background: var(--mkt-violet-light);
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
   line-height: 1.6;
   color: #5b21b6;
 }
@@ -769,7 +769,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-fcal__name {
-  font-size: 0.86rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--mkt-ink);
   overflow: hidden;
@@ -778,7 +778,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-fcal__date {
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   color: var(--mkt-faint);
   font-variant-numeric: tabular-nums;
 }
@@ -787,7 +787,7 @@ a.mkt-ftc__festival:hover {
   flex: none;
   padding: 0.14rem 0.45rem;
   border-radius: 999px;
-  font-size: 0.66rem;
+  font-size: 0.875rem;
   font-weight: 600;
   white-space: nowrap;
 }
@@ -890,7 +890,7 @@ a.mkt-ftc__festival:hover {
 .mkt-fper__detail {
   display: block;
   margin-top: 0.2rem;
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
   line-height: 1.6;
   color: var(--mkt-muted);
 }
@@ -918,7 +918,7 @@ a.mkt-ftc__festival:hover {
   border-radius: 999px;
   background: var(--mkt-violet);
   color: #ffffff;
-  font-size: 0.76rem;
+  font-size: 0.875rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
@@ -934,7 +934,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-fper__link {
-  font-size: 0.88rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--mkt-violet);
   text-decoration: none;
@@ -946,7 +946,7 @@ a.mkt-ftc__festival:hover {
 
 .mkt-fper__fine {
   margin: 0.7rem 0 0;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   line-height: 1.5;
   color: var(--mkt-faint);
 }
@@ -972,7 +972,7 @@ a.mkt-ftc__festival:hover {
   border: 1px solid var(--mkt-border);
   border-radius: 999px;
   background: #ffffff;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 500;
   color: var(--mkt-body-2);
   font-variant-numeric: tabular-nums;
@@ -1030,7 +1030,7 @@ a.mkt-ftc__festival:hover {
   align-items: center;
   gap: 0.4rem;
   margin: 0;
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--mkt-violet);
 }
@@ -1130,7 +1130,7 @@ a.mkt-ftc__festival:hover {
   padding: 0.12rem 0.45rem;
   border-radius: 999px;
   background: var(--mkt-violet-light);
-  font-size: 0.7rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #6d28d9;
   font-variant-numeric: tabular-nums;
@@ -1188,7 +1188,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-fhero-actions__link {
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--mkt-violet);
   text-decoration: none;
@@ -1301,7 +1301,7 @@ a.mkt-ftc__festival:hover {
   border-radius: 999px;
   background: #ffffff;
   font: inherit;
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--mkt-body-2);
   cursor: pointer;
@@ -1351,7 +1351,7 @@ a.mkt-ftc__festival:hover {
   border-radius: 999px;
   background: var(--mkt-violet-light);
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: #5b21b6;
   cursor: pointer;
@@ -1385,7 +1385,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-fdl__note {
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   line-height: 1.5;
   color: var(--mkt-faint);
 }
@@ -1693,7 +1693,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-fc__date {
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
   color: var(--fx-muted);
 }
 
@@ -1704,7 +1704,7 @@ a.mkt-ftc__festival:hover {
 .mkt-jx.fx .mkt-fc__chip {
   padding: 0.16rem 0.5rem;
   border-color: var(--fx-line);
-  font-size: 0.7rem;
+  font-size: 0.875rem;
   color: var(--fx-muted);
 }
 
@@ -1853,7 +1853,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-fdl__note {
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
   color: var(--fx-muted);
 }
 
@@ -1924,7 +1924,7 @@ a.mkt-ftc__festival:hover {
 
 .mkt-jx.fx .mkt-ftc__purpose {
   margin-top: 0.45rem;
-  font-size: 0.88rem;
+  font-size: 0.9375rem;
   color: var(--fx-muted);
 }
 
@@ -1935,7 +1935,7 @@ a.mkt-ftc__festival:hover {
   margin-top: 0.85rem;
   padding-top: 0;
   border-top: 0;
-  font-size: 0.74rem;
+  font-size: 0.875rem;
 }
 
 .mkt-jx.fx .mkt-ftc__meta > span {
@@ -1983,7 +1983,7 @@ a.mkt-ftc__festival:hover {
   background: #fff;
   backdrop-filter: none;
   font-family: inherit;
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   color: var(--mkt-ink);
 }
 
@@ -2065,7 +2065,7 @@ a.mkt-ftc__festival:hover {
   border-radius: 0;
   background: none;
   color: var(--mkt-violet);
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   letter-spacing: 0.04em;
 }
 
@@ -2140,7 +2140,7 @@ a.mkt-ftc__festival:hover {
 
 .mkt-jx.fx .mkt-fplate__pill {
   padding: 0.3rem 0.75rem;
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
 }
 
 /* --- What moves: brief cells --- */
@@ -2161,7 +2161,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-fbrief__label {
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   letter-spacing: 0.01em;
 }
 
@@ -2253,5 +2253,5 @@ a.mkt-ftc__festival:hover {
 .mkt-fbrief__table tbody th { width: 17%; font-weight: 600; color: #18181B; }
 .mkt-fbrief__table tbody th a { color: #6D28D9; text-decoration: none; }
 .mkt-fbrief__table tbody th a:hover { text-decoration: underline; }
-.mkt-fbrief__date { display: block; margin-top: 4px; font-size: 13px; font-weight: 400; color: #71717A; }
+.mkt-fbrief__date { display: block; margin-top: 4px; font-size: 13px; font-weight: 450; color: #71717A; }
 .mkt-fbrief__table tbody tr:target { background: #FAF5FF; }

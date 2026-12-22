@@ -12,14 +12,14 @@
 /* ── Desktop ───────────────────────────────────────────────────────────── */
 @media (min-width: 1024px) {
   html .mkt-nav .mkt-nav__capsule--mega {
-    border-bottom-color: rgba(15, 23, 42, 0.06);
+    border-bottom-color: var(--mkt-border);
   }
 
   html .mkt-nav .mkt-nav__mega {
     top: calc(100% + 10px);
     left: 50%;
     right: auto;
-    width: min(1240px, calc(100vw - 48px));
+    width: min(1200px, calc(100vw - 48px));
     transform: translateX(-50%) translateY(10px) scale(0.985);
     transform-origin: top center;
     transition:
@@ -39,13 +39,11 @@
   html .mkt-nav .mkt-nav__mega-card,
   html .mkt-nav .mkt-nav__capsule--mega .mkt-nav__mega-card {
     padding: 14px;
-    border: 1px solid rgba(15, 23, 42, 0.08);
+    border: 1px solid var(--mkt-border);
     border-radius: 24px;
     background: #ffffff;
     box-shadow:
-      0 1px 2px rgba(15, 23, 42, 0.04),
-      0 24px 48px -16px rgba(15, 23, 42, 0.16),
-      0 40px 80px -40px rgba(76, 29, 149, 0.22);
+      0 30px 60px -30px rgb(23 19 31 / 0.28);
   }
 
   html .mkt-nav .mkt-nav__mega-cols {
@@ -64,11 +62,11 @@
   html .mkt-nav .mkt-nav__mega-title {
     margin: 0;
     padding: 10px 12px 8px;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #98a2b3;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    text-transform: none;
+    color: var(--mkt-faint);
   }
 
   html .mkt-nav .mkt-nav__mega-links {
@@ -94,12 +92,10 @@ html .mkt-nav .mkt-nav__mega-link::before {
 
 html .mkt-nav .mkt-nav__mega-link:hover,
 html .mkt-nav .mkt-nav__mega-link:focus-visible {
-  background: #f5f5f8;
+  background: #f8f7fa;
 }
 
-/* The icon: no tile behind it. A bare line icon with a soft emboss (a white
-   highlight under the stroke and a faint drop shadow) so it reads as a small
-   object, grey at rest and violet on hover. */
+/* The icon: a bare line icon, no tile behind it. */
 html .mkt-nav .mkt-nav__mega-link-icon,
 html .mkt-nav .mkt-nav__mobile-item-icon {
   flex: none;
@@ -107,10 +103,9 @@ html .mkt-nav .mkt-nav__mobile-item-icon {
   place-items: center;
   width: 36px;
   height: 36px;
-  color: #5b6474;
+  color: var(--mkt-body-2);
   background: none;
   box-shadow: none;
-  filter: drop-shadow(0 1px 0 #ffffff) drop-shadow(0 2px 3px rgba(15, 23, 42, 0.12));
 }
 
 html .mkt-nav .mkt-nav__mega-link-icon svg,
@@ -131,21 +126,21 @@ html .mkt-nav .mkt-nav__mobile-item-text {
 html .mkt-nav .mkt-nav__mega-link-label,
 html .mkt-nav .mkt-nav__mega-link:hover .mkt-nav__mega-link-label,
 html .mkt-nav .mkt-nav__mega-link:focus-visible .mkt-nav__mega-link-label {
-  font-size: 14.5px;
+  font-size: 15.5px;
   font-weight: 500;
   line-height: 1.3;
-  letter-spacing: -0.012em;
-  color: #0c1222;
+  letter-spacing: -0.03em;
+  color: var(--mkt-ink);
 }
 
 html .mkt-nav .mkt-nav__mega-link-desc,
 html .mkt-nav .mkt-nav__mobile-item-desc {
   display: block;
-  font-size: 13px;
-  font-weight: 400;
+  font-size: 14px;
+  font-weight: 450;
   line-height: 1.35;
-  letter-spacing: -0.005em;
-  color: #667085;
+  letter-spacing: -0.015em;
+  color: var(--mkt-muted);
 }
 
 /* ── Promo card ────────────────────────────────────────────────────────── */
@@ -158,17 +153,12 @@ html .mkt-nav .mkt-nav__mega-promo {
   padding: 8px;
   border-radius: 18px;
   overflow: hidden;
-  background:
-    radial-gradient(90% 60% at 100% 0%, rgba(139, 92, 246, 0.35), transparent 70%),
-    linear-gradient(180deg, #17122e 0%, #0d0a1f 100%);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
-  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+  background: #0b0910;
 }
 
 html .mkt-nav .mkt-nav__mega-promo:hover {
   translate: none;
-  transform: translateY(-2px);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1), 0 20px 40px -20px rgba(46, 16, 101, 0.7);
+  box-shadow: none;
 }
 
 /* 16:9 box for a 16:9 image: the whole picture shows, nothing is cropped. */
@@ -176,7 +166,7 @@ html .mkt-nav .mkt-nav__mega-promo-media {
   aspect-ratio: 16 / 9;
   border-radius: 12px;
   overflow: hidden;
-  background: #1f1838;
+  background: #17131f;
 }
 
 html .mkt-nav .mkt-nav__mega-promo-media img {
@@ -189,28 +179,6 @@ html .mkt-nav .mkt-nav__mega-promo-media img {
 
 html .mkt-nav .mkt-nav__mega-promo:hover .mkt-nav__mega-promo-media img {
   transform: scale(1.03);
-}
-
-html .mkt-nav .mkt-nav__mega-promo-go {
-  position: absolute;
-  top: 16px;
-  right: 16px;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  color: #fff;
-  background: rgba(13, 10, 31, 0.55);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
-  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-html .mkt-nav .mkt-nav__mega-promo:hover .mkt-nav__mega-promo-go {
-  transform: rotate(45deg);
 }
 
 html .mkt-nav .mkt-nav__mega-promo-body {
@@ -229,9 +197,9 @@ html .mkt-nav .mkt-nav__mega-promo:focus-visible .mkt-nav__mega-promo-h {
 
 html .mkt-nav .mkt-nav__mega-promo-p {
   margin-top: 4px;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.45;
-  color: rgba(255, 255, 255, 0.68);
+  color: #a8a1b6;
 }
 
 /* ── Phones and tablets: the sheet ─────────────────────────────────────── */
@@ -246,11 +214,11 @@ html .mkt-nav .mkt-nav__mega-promo-p {
   html .mkt-nav .mkt-nav__mobile-grouphead {
     margin: 14px 0 4px;
     padding: 0 10px;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #98a2b3;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    text-transform: none;
+    color: var(--mkt-faint);
   }
 
   html .mkt-nav .mkt-nav__mobile-grouphead:first-child {
@@ -270,7 +238,7 @@ html .mkt-nav .mkt-nav__mega-promo-p {
 
   html .mkt-nav .mkt-nav__mobile-item:active,
   html .mkt-nav .mkt-nav__mobile-item:focus-visible {
-    background: #f5f5f8;
+    background: #f8f7fa;
   }
 
   html .mkt-nav .mkt-nav__mobile-item-icon {
@@ -284,15 +252,11 @@ html .mkt-nav .mkt-nav__mega-promo-p {
   }
 
   html .mkt-nav .mkt-nav__mobile-item-label {
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 500;
     line-height: 1.3;
-    letter-spacing: -0.012em;
-    color: #0c1222;
-  }
-
-  html .mkt-nav .mkt-nav__mobile-item-desc {
-    font-size: 12.5px;
+    letter-spacing: -0.03em;
+    color: var(--mkt-ink);
   }
 }
 
@@ -317,7 +281,7 @@ html .mkt-nav .mkt-nav__mega-promo-cta {
   padding-top: 12px;
   width: calc(100% - 20px);
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 500;
   color: #c4b5fd;
 }
@@ -332,7 +296,7 @@ html .mkt-nav .mkt-nav__mobile-item:hover .mkt-nav__mobile-item-icon,
 html .mkt-nav .mkt-nav__mobile-item:active .mkt-nav__mobile-item-icon,
 html .mkt-nav .mkt-nav__mobile-item:focus-visible .mkt-nav__mobile-item-icon {
   background: none;
-  color: #5b6474;
+  color: var(--mkt-body-2);
   transform: none;
   box-shadow: none;
 }

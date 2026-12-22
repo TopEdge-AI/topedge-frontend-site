@@ -26,7 +26,7 @@
   margin: 0;
   padding: 0;
   cursor: pointer;
-  background: rgba(15, 23, 42, 0.42);
+  background: rgb(11 9 16 / 0.5);
   backdrop-filter: blur(2px);
   pointer-events: auto;
   animation: mkt-convert-fade 0.22s ease;
@@ -50,11 +50,10 @@
   pointer-events: auto;
   overflow: hidden;
   border-radius: 1.35rem;
-  border: 1px solid #efeaf8;
+  border: 1px solid var(--mkt-border);
   background: #fff;
   box-shadow:
-    0 28px 64px -32px rgba(15, 23, 42, 0.45),
-    0 8px 20px -12px rgba(76, 29, 149, 0.18);
+    0 40px 80px -36px rgb(11 9 16 / 0.55);
   padding: 1.45rem 1.4rem 1.2rem;
   text-align: center;
   animation: mkt-convert-up 0.28s cubic-bezier(0.22, 1, 0.36, 1);
@@ -96,8 +95,8 @@
     justify-content: center;
     gap: 0;
     padding: 0;
-    border-left: 1px solid #f1eefb;
-    background: #faf9fd;
+    border-left: 1px solid var(--mkt-border);
+    background: #f8f7fa;
     overflow: hidden;
   }
 }
@@ -164,7 +163,7 @@
   .mkt-convert__points li {
     position: relative;
     padding-left: 1.45rem;
-    font-size: 0.875rem;
+    font-size: 0.9375rem;
     line-height: 1.5;
     color: var(--mkt-body-2);
   }
@@ -220,7 +219,7 @@
 
 .mkt-convert__close:hover {
   background: #f8fafc;
-  color: #0c1222;
+  color: var(--mkt-ink);
 }
 
 .mkt-convert__brand {
@@ -242,7 +241,7 @@
   font-size: 0.92rem;
   font-weight: 550;
   letter-spacing: -0.02em;
-  color: #0c1222;
+  color: var(--mkt-ink);
 }
 
 .mkt-convert__brand-name span {
@@ -255,25 +254,25 @@
   font-weight: 500;
   letter-spacing: -0.01em;
   text-transform: none;
-  color: #7c3aed;
+  color: var(--mkt-violet);
 }
 
 .mkt-convert__title {
   margin: 0.55rem auto 0;
   max-width: 22rem;
-  font-size: 1.28rem;
-  font-weight: 500;
-  letter-spacing: -0.035em;
-  line-height: 1.4;
-  color: #0c1222;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.045em;
+  line-height: 1.18;
+  color: var(--mkt-ink);
 }
 
 @media (min-width: 760px) {
   .mkt-convert__title {
     margin-left: 0;
     max-width: 18ch;
-    font-size: 1.75rem;
-    line-height: 1.22;
+    font-size: 2rem;
+    line-height: 1.14;
   }
 
   .mkt-convert__sub {
@@ -292,8 +291,8 @@
 }
 
 .mkt-convert__sub {
-  margin: 0.65rem 0 0;
-  font-size: 0.875rem;
+  margin: 0.75rem 0 0;
+  font-size: 1rem;
   line-height: 1.45;
   color: var(--mkt-muted);
 }
@@ -301,10 +300,6 @@
 .mkt-convert__trial {
   display: none;
 }
-
-
-
-
 
 
 .mkt-convert__brands {
@@ -321,8 +316,8 @@
     flex: none;
     margin-top: 0;
     padding: 0.9rem 1.4rem 1.1rem;
-    border-top: 1px solid #f1eefb;
-    background: #faf9fd;
+    border-top: 1px solid var(--mkt-border);
+    background: #f8f7fa;
   }
 }
 
@@ -384,35 +379,33 @@
   align-items: center;
   justify-content: center;
   gap: 0.4rem;
-  min-height: 2.45rem;
+  min-height: 2.75rem;
   padding: 0 1.15rem;
   border-radius: 999px;
-  font-size: 0.875rem;
+  font-size: 1rem;
   font-weight: 500;
+  letter-spacing: -0.03em;
   text-decoration: none;
   white-space: nowrap;
 }
 
 .mkt-convert__primary {
-  background: #7c3aed;
+  background: linear-gradient(#8b52f2, #6d28d9);
   color: #fff;
-  box-shadow: 0 8px 18px -10px rgba(124, 58, 237, 0.65);
 }
 
 .mkt-convert__primary:hover {
-  background: #6d28d9;
+  filter: brightness(1.08);
 }
 
 .mkt-convert__secondary {
-  border: 1px solid #e2e8f0;
+  border: 1px solid #dcd9e2;
   background: #fff;
-  color: #0c1222;
+  color: var(--mkt-ink);
 }
 
 .mkt-convert__secondary:hover {
-  border-color: #bbf7d0;
-  background: #f0fdf4;
-  color: #166534;
+  border-color: #a9a4b5;
 }
 
 .mkt-convert__wa-icon {
@@ -428,7 +421,7 @@
   border: 0;
   background: transparent;
   padding: 0.25rem 0.5rem;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 500;
   color: var(--mkt-faint);
   cursor: pointer;
@@ -549,9 +542,7 @@
   }
 
   .mkt-convert__title {
-    font-size: 1.15rem;
     max-width: 100%;
-    line-height: 1.4;
   }
 
   .mkt-convert__title-accent {
@@ -576,9 +567,8 @@
   .mkt-convert__secondary {
     width: 100%;
     min-width: 0;
-    min-height: 2.35rem;
     padding: 0 0.75rem;
-    font-size: 0.8125rem;
+    font-size: 0.9375rem;
   }
 
   .mkt-convert__wa-icon {
@@ -604,10 +594,7 @@
   .mkt-convert__secondary {
     width: 100%;
     min-width: 0;
-    min-height: 2.05rem;
-    height: 2.05rem;
     padding: 0 0.55rem;
-    font-size: 0.75rem;
     gap: 0.28rem;
   }
 
@@ -619,19 +606,5 @@
   .mkt-convert__primary svg {
     width: 0.85rem;
     height: 0.85rem;
-  }
-}
-
-@media (max-width: 360px) {
-  .mkt-convert__actions {
-    gap: 0.3rem;
-  }
-
-  .mkt-convert__primary,
-  .mkt-convert__secondary {
-    min-height: 1.95rem;
-    height: 1.95rem;
-    padding: 0 0.4rem;
-    font-size: 0.7rem;
   }
 }

@@ -1,8 +1,12 @@
 import { useMemo, useState } from 'react';
 import qrcode from 'qrcode-generator';
 import { Check, Copy, Download, ExternalLink } from 'lucide-react';
+import DitherCanvas from '../effects/DitherCanvas';
+import WhatsAppPhone from '../phone/WhatsAppPhone';
 import { highlightTitle } from '../../lib/highlight';
+import '../../styles/phone-scenarios.css';
 import '../../styles/tools.css';
+import type { ChatBeat } from '../../data/phoneScenarios';
 import { track } from '../../lib/tracking';
 
 const COUNTRIES = [
@@ -76,13 +80,17 @@ export default function WhatsAppLinkGenerator() {
     return text ? `${base}?text=${encodeURIComponent(text)}` : base;
   }, [country, digits, message]);
 
+  const chat = useMemo<ChatBeat[]>(
+    () => (message.trim() ? [{ from: 'shopper', text: message.trim() }] : []),
+    [message],
+  );
+
   const qrSvg = useMemo(() => {
-    if (!valid) return '';
     const qr = qrcode(0, 'M');
     qr.addData(link);
     qr.make();
     return qr.createSvgTag({ cellSize: 4, margin: 2, scalable: true });
-  }, [link, valid]);
+  }, [link]);
 
   const downloadSvg = () => download('whatsapp-qr.svg', new Blob([qrSvg], { type: 'image/svg+xml' }));
 
@@ -108,7 +116,8 @@ export default function WhatsAppLinkGenerator() {
   return (
     <>
       <div className="mkt-wlg">
-        <div className="mkt-wlg__form">
+        <div>
+          <div className="mkt-wlg__form">
           <label className="mkt-wlg__field">
             <span className="mkt-wlg__label">Your WhatsApp number</span>
             <span className="mkt-wlg__phone">
@@ -159,9 +168,9 @@ export default function WhatsAppLinkGenerator() {
               </button>
             ))}
           </div>
-        </div>
+          </div>
 
-        <div className="mkt-wlg__out fx-stage fx-stage--soft" aria-live="polite">
+        <div className="mkt-wlg__out" aria-live="polite">
           <div className="mkt-wlg__result">
             <p className="mkt-wlg__out-label">Your WhatsApp link</p>
             <p className="mkt-wlg__link">{link}</p>
@@ -192,7 +201,7 @@ export default function WhatsAppLinkGenerator() {
             <p className="mkt-wlg__out-label">QR code</p>
             <div className="mkt-wlg__qr">
               <div
-                className="mkt-wlg__qr-box"
+                className={`mkt-wlg__qr-box${valid ? '' : ' is-empty'}`}
                 role="img"
                 aria-label={valid ? 'QR code for your WhatsApp link' : 'QR code appears here'}
                 dangerouslySetInnerHTML={{ __html: qrSvg }}
@@ -216,6 +225,12 @@ export default function WhatsAppLinkGenerator() {
               </div>
             </div>
           </div>
+        </div>
+        </div>
+
+        <div className="mkt-wlg__stage">
+          <DitherCanvas tone="teal" />
+          <WhatsAppPhone chat={chat} shown={chat.length} typing={null} time="4:48" />
         </div>
       </div>
 

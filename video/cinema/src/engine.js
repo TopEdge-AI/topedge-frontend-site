@@ -60,13 +60,13 @@ export class Engine {
 
     this.sun = new THREE.DirectionalLight(0xffffff, 3);
     this.sky = new THREE.DirectionalLight(0xffffff, 1);
-    for (const [light, res, blur] of [[this.sun, 2048, 2.5], [this.sky, 512, 5]]) {
+    for (const [light, res, blur] of [[this.sun, 1024, 3.5], [this.sky, 512, 6]]) {
       light.castShadow = true;
       light.shadow.mapSize.set(res, res);
       light.shadow.radius = blur;
       light.shadow.bias = -0.0008;
       light.shadow.normalBias = 0.006;
-      Object.assign(light.shadow.camera, { left: -2.6, right: 2.6, top: 2.2, bottom: -2.2, near: 0.1, far: 14 });
+      Object.assign(light.shadow.camera, { left: -2, right: 2, top: 2, bottom: -2, near: 0.1, far: 14 });
       this.scene.add(light, light.target);
     }
 

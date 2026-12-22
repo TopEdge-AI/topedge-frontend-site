@@ -136,7 +136,7 @@ export default function CartRecoveryCalculatorPage() {
         subtitle: 'Switch on the ready-made cart recovery journey on your Shopify store. Free for 14 days.',
       }}
     >
-      <CostCalculator calc="cart-recovery">
+      <CostCalculator calc="cart-recovery" tone="emerald">
         <p>
           At 1,000 abandoned checkouts a month, a ₹1,500 order value and 10% recovered, three
           reminders bring back about ₹1,50,000 a month for at most ₹2,589 in Meta message fees.

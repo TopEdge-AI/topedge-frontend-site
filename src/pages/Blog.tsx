@@ -11,6 +11,7 @@ import { SITE_URL } from '../marketing/data/marketingSeo';
 import { articleDatePublishedIso } from '../marketing/data/contentDates';
 import MarketingPage from '../marketing/components/MarketingPage';
 import MarketingCtaBand from '../marketing/components/MarketingCtaBand';
+import DitherCanvas from '../marketing/components/effects/DitherCanvas';
 import { blogIndex } from '../data/blogContent';
 import { filterMarketingBlogPosts } from '../marketing/data/blog';
 import {
@@ -42,6 +43,7 @@ function PostCard({ post, featured }: { post: BlogPostModel; featured?: boolean 
     <article className={featured ? 'mkt-blog-card is-featured' : 'mkt-blog-card'}>
       <Link to={`/blog/${post.slug}`} className="mkt-blog-card__link">
         <div className="mkt-blog-card__media">
+          {featured ? <DitherCanvas tone="violet" /> : null}
           <picture>
             {post.imageWebp ? <source type="image/webp" srcSet={post.imageWebp} /> : null}
             <img

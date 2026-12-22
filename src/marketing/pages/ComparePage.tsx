@@ -266,7 +266,7 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
           </div>
         </header>
 
-        {refresh ? <CompareRefreshed refresh={refresh} name={data.name} logo={data.logo} logoAlt={data.logoAlt} part="top" /> : null}
+        {refresh ? <CompareRefreshed refresh={refresh} name={data.name} logo={data.logo} part="top" /> : null}
 
         {lean && data.answerFirst ? (
           <section className="mkt-cmp__block mkt-cmp__block--answer fx-sec fx-sec--tight" aria-label="Quick verdict" data-section="compare-verdict">
@@ -363,7 +363,7 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
           {data.matrixNote ? <p className="mkt-cmp__fine">{data.matrixNote}</p> : null}
         </section>
 
-        {refresh ? <CompareRefreshed refresh={refresh} name={data.name} logo={data.logo} logoAlt={data.logoAlt} part="bottom" /> : null}
+        {refresh ? <CompareRefreshed refresh={refresh} name={data.name} logo={data.logo} part="bottom" /> : null}
 
         {hasScorecard ? (
           <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-score">

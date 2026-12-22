@@ -1,0 +1,44 @@
+/* /partners/terms: a reading page. Contents rail beside the text, one hairline
+   between sections, text held to 70ch. */
+
+.mkt-pterms__head { padding: calc(var(--mkt-nav-h, 4.5rem) + clamp(2.25rem, 5vw, 3.75rem)) var(--fx-gut) clamp(2rem, 4vw, 3rem); }
+.mkt-pterms__crumb { margin: 0 0 1rem; font-weight: 500; }
+.mkt-pterms__crumb a { font-weight: 450; color: var(--fx-muted); text-decoration: none; }
+.mkt-pterms__crumb a:hover { color: var(--mkt-violet); }
+.mkt-pterms__title { margin: 0; font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 600; line-height: 1.1; letter-spacing: -0.055em; }
+.mkt-pterms__draft { max-width: 70ch; margin: 1.6rem 0 0; padding: 1.1rem 1.35rem; border-radius: 16px; background: var(--fx-tint); line-height: 1.55; color: var(--fx-body); }
+.mkt-pterms__draft strong { font-weight: 600; color: var(--mkt-ink); }
+
+.mkt-pterms__toc { border-bottom: 1px solid var(--fx-line); }
+.mkt-pterms__toc ol { columns: 2; column-gap: var(--fx-gut); margin: 0; padding: 1.5rem var(--fx-gut); list-style: none; }
+.mkt-pterms__toc a { display: block; padding: 0.4rem 0; line-height: 1.4; color: var(--fx-body); text-decoration: none; }
+.mkt-pterms__toc a:hover { color: var(--mkt-violet); }
+
+.mkt-pterms__section { padding: clamp(1.75rem, 3.2vw, 2.75rem) var(--fx-gut); scroll-margin-top: calc(var(--mkt-ann-h, 0px) + var(--mkt-nav-h, 4.5rem)); }
+.mkt-pterms__section + .mkt-pterms__section { border-top: 1px solid var(--fx-line); }
+.mkt-pterms__section > * { max-width: 70ch; }
+.mkt-pterms__section h2 { margin: 0 0 0.85rem; font-size: 1.5rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.045em; }
+.mkt-pterms__section p, .mkt-pterms__section ul { margin: 0 0 0.9rem; font-size: 1.0625rem; line-height: 1.65; color: var(--fx-body); }
+.mkt-pterms__section ul { padding-left: 1.2rem; list-style: disc; }
+.mkt-pterms__section li { margin: 0.3rem 0; }
+.mkt-pterms__section li::marker { color: #a78bfa; }
+.mkt-pterms__section > :last-child { margin-bottom: 0; }
+.mkt-pterms__section a { font-weight: 500; color: var(--mkt-ink); text-decoration: underline; text-decoration-color: #bdb6ca; text-underline-offset: 3px; }
+.mkt-pterms__section a:hover { color: var(--mkt-violet); }
+
+@media (max-width: 599px) {
+  .mkt-pterms__toc ol { columns: 1; }
+}
+
+@media (min-width: 1024px) {
+  .mkt-pterms__body { display: grid; grid-template-columns: 20rem minmax(0, 1fr); }
+  .mkt-pterms__toc { border-right: 1px solid var(--fx-line); border-bottom: 0; }
+  .mkt-pterms__toc ol {
+    position: sticky;
+    top: calc(var(--mkt-ann-h, 0px) + var(--mkt-nav-h, 4.5rem));
+    columns: 1;
+    max-height: calc(100vh - var(--mkt-ann-h, 0px) - var(--mkt-nav-h, 4.5rem));
+    overflow-y: auto;
+    padding-block: clamp(1.75rem, 3.2vw, 2.75rem);
+  }
+}

@@ -1,1717 +1,371 @@
-/* Shared priority product pages — hero · outcomes · 3-col bento · showcases · steps */
+/*
+ * Feature pages (/features and /features/*), drawn like the homepage (home-v2.css):
+ * full-width bands, a 1200px framed column, hairline dividers.
+ * Films fill their frames edge to edge: nothing goes around or on top of them.
+ */
 
 .mkt-pf {
-  --pf-ink: #0c1222;
-  --pf-muted: var(--mkt-muted);
-  --pf-soft: var(--mkt-faint);
-  --pf-line: #eef0f4;
-  --pf-violet: #7c3aed;
-  --pf-wash: #f8f6ff;
-  background: #ffffff;
-  color: var(--pf-ink);
+  --ink: #17131f;
+  --ink-strong: #0b0910;
+  --muted: #625e6b;
+  --line: #e9e7ed;
+  --soft: #f8f7fa;
+  --grey: #8a8495;
+  --gutter: 2rem;
+  color: var(--ink);
 }
 
-/* First-viewport mesh under transparent nav (homepage-style, tinted per page) */
-.mkt-pf__stage {
-  position: relative;
-  isolation: isolate;
-  overflow: clip;
-  min-height: min(100svh, 100dvh);
-  background-color: #f7f8fc;
-  box-sizing: border-box;
-}
-
-.mkt-pf__stage--compact {
-  min-height: 0;
-}
-
-.mkt-pf__mesh {
-  position: absolute;
-  inset: -10% -6% -4%;
-  z-index: 0;
-  pointer-events: none;
-  background-color: #f7f8fc;
-  background-size: cover;
-  background-position: 55% 38%;
-  background-repeat: no-repeat;
-  transform: scale(1.04);
-  transform-origin: center top;
-}
-
-.mkt-pf__stage-content {
-  position: relative;
-  z-index: 3;
-}
-
-.mkt-pf__hero {
-  max-width: min(100%, 48rem);
-  margin: 0 auto;
-  padding: clamp(5.5rem, 10vw, 7rem) 1.25rem 1.5rem;
-  text-align: center;
-}
-
-.mkt-pf__eyebrow {
-  display: none;
-}
-
-.mkt-pf__title {
-  margin: 0;
-  font-size: clamp(1.45rem, 2.8vw, 2.35rem);
-  font-weight: 600;
-  letter-spacing: -0.045em;
-  line-height: 1.15;
-  text-wrap: balance;
-  color: #0c1222;
-}
-
-.mkt-pf__title-accent {
-  color: var(--hl-fg);
-}
-
-.mkt-pf__sub {
-  margin: 0.95rem auto 0;
-  max-width: 32rem;
-  font-size: clamp(0.9rem, 1.5vw, 1.05rem);
-  line-height: 1.5;
-  color: var(--pf-muted);
-  text-wrap: balance;
-}
-
-.mkt-pf__faq {
-  max-width: 40rem;
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-}
-
-.mkt-pf__faq-item {
-  border: 1px solid var(--pf-line);
-  border-radius: 12px;
-  background: #fff;
-  padding: 0.85rem 1rem;
-}
-
-/* Always open: answer engines read plain HTML */
-.mkt-pf__faq-item h3 {
-  margin: 0;
-  font-weight: 600;
-  font-size: 0.95rem;
-  line-height: 1.4;
-  color: var(--pf-ink);
-}
-
-.mkt-pf__faq-item p {
-  margin: 0.65rem 0 0;
-  font-size: 0.875rem;
-  line-height: 1.55;
-  color: var(--pf-muted);
-}
-
-.mkt-pf__section--related .mkt-pf__related {
-  margin-top: 0.35rem;
-}
-
-.mkt-pf__trust {
-  width: min(100%, 28rem);
-  margin: 1.15rem auto 0;
-  padding: 0.15rem 0 0;
-}
-
-.mkt-pf__trust .home-trust-logos {
-  margin: 0 auto;
-  max-width: none;
-  text-align: center;
-}
-
-.mkt-pf__trust .home-trust-logos__label,
-.mkt-pf__trust .home-trust-logos--on-stage .home-trust-logos__label {
-  margin: 0 0 0.7rem;
-  font-size: 0.625rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: rgba(15, 23, 42, 0.5);
-  text-shadow: none;
-}
-
-.mkt-pf__trust .home-trust-logos__viewport {
-  overflow: hidden;
-  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
-}
-
-.mkt-pf__trust .home-trust-logos__track {
-  display: flex;
-  align-items: center;
-  width: max-content;
-  gap: 2.75rem;
-  animation: mkt-pf-trust-marquee 28s linear infinite;
-}
-
-.mkt-pf__trust .home-trust-logos__item {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  opacity: 1;
-  padding: 0;
-  text-decoration: none;
-}
-
-.mkt-pf__trust .home-trust-logos__item img,
-.mkt-pf__trust .home-trust-logos--on-stage .home-trust-logos__item img {
-  display: block;
-  height: 20px;
-  width: auto;
-  max-width: 110px;
-  object-fit: contain;
-  /* white trust marks → solid dark */
-  filter: brightness(0) opacity(0.72);
-  opacity: 1;
-  transition: filter 0.2s ease;
-}
-
-.mkt-pf__trust .home-trust-logos__item:hover img,
-.mkt-pf__trust .home-trust-logos--on-stage .home-trust-logos__item:hover img {
-  filter: brightness(0) opacity(0.92);
-}
-
-@keyframes mkt-pf-trust-marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .mkt-pf__trust .home-trust-logos__track {
-    animation: none;
-  }
-}
-
-@media (max-width: 640px) {
-  .mkt-pf__title {
-    font-size: clamp(2.15rem, 9vw, 2.55rem);
-    line-height: 1.1;
-    letter-spacing: -0.038em;
-  }
-
-  .mkt-pf__sub {
-    margin-top: 0.9rem;
-    max-width: 21rem;
-    font-size: 0.9375rem;
-    line-height: 1.45;
-  }
-
-  .mkt-pf__trust {
-    width: min(100%, 22rem);
-    margin-top: 0.9rem;
-  }
-
-  .mkt-pf__trust .home-trust-logos__label {
-    margin-bottom: 0.6rem;
-    color: rgba(15, 23, 42, 0.48);
-  }
-
-  .mkt-pf__trust .home-trust-logos__track {
-    gap: 2.25rem;
-  }
-
-  .mkt-pf__trust .home-trust-logos__item img {
-    height: 16px;
-    max-width: 88px;
-    filter: brightness(0) opacity(0.7);
-  }
-}
-
-.mkt-pf__media {
-  width: min(100%, 1040px);
-  margin: 0 auto;
-  padding: 0.5rem 1.25rem 0.25rem;
-}
-
-.mkt-pf__media .demo-video-glow {
-  width: 100%;
-  max-width: none;
-}
-
-.mkt-pf__media .demo-video-glow::before,
-.mkt-pf__media .demo-video-glow::after {
-  content: none;
-  display: none;
-}
-
-.mkt-pf__media .demo-video-glow__frame {
-  border: 1px solid #e8e4f2;
-  border-radius: 18px;
-  background: #fff;
-  box-shadow: 0 12px 32px -26px rgba(15, 23, 42, 0.18);
-}
+/* ---------- Shared ---------- */
 
 .mkt-pf__section {
-  width: min(100%, 1280px);
-  margin: 0 auto;
-  padding: 2.75rem 1.25rem 0.5rem;
+  scroll-margin-top: var(--mkt-nav-h, 5rem);
+  border-top: 1px solid var(--line);
+  background: #fff;
 }
-
-.mkt-pf__section--last {
-  padding-bottom: 1rem;
+.mkt-pf__section--soft { background: var(--soft); }
+/* Dark band: re-points the tokens, so children need no dark variants. */
+.mkt-pf__section--ink {
+  --ink: #fff;
+  --ink-strong: #fff;
+  --muted: #a8a1b6;
+  --line: #252030;
+  background: #0b0910;
+  color: var(--ink);
 }
-
+.mkt-pf__frame {
+  width: min(100%, 1200px);
+  margin-inline: auto;
+  border-inline: 1px solid var(--line);
+}
 .mkt-pf__head {
-  max-width: 34rem;
-  margin: 0 auto 1.65rem;
-  text-align: center;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem 3rem;
+  padding: 5.5rem var(--gutter) 2.5rem;
+  border-bottom: 1px solid var(--line);
 }
-
-.mkt-pf__head-title {
+.mkt-pf__head--center { flex-direction: column; align-items: center; text-align: center; }
+.mkt-pf__h2 {
+  max-width: 40rem;
   margin: 0;
-  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  color: var(--ink);
+  font-size: clamp(1.75rem, 3.2vw, 2.375rem);
   font-weight: 600;
-  letter-spacing: -0.045em;
-  line-height: 1.3;
+  line-height: 1.15;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
 }
-
-.mkt-pf__head-title span {
-  color: var(--hl-fg);
-}
-
+.mkt-pf__h2--lg { font-size: clamp(2rem, 4vw, 3rem); }
+.mkt-pf__h2 > span:not(.mkt-pf__brand) { color: var(--grey); }
+.mkt-pf__brand { white-space: nowrap; }
 .mkt-pf__head-sub {
-  margin: 0.55rem auto 0;
-  font-size: 0.875rem;
-  line-height: 1.55;
-  color: var(--pf-muted);
-}
-
-/* Outcomes — 3 across */
-.mkt-pf__outcomes {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0.85rem;
-}
-
-@media (min-width: 720px) {
-  .mkt-pf__outcomes {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1rem;
-  }
-}
-
-.mkt-pf__outcome {
-  padding: 1.2rem 1.15rem;
-  border-radius: 18px;
-  border: 1px solid var(--pf-line);
-  background: #fcfcfd;
-  text-align: center;
-}
-
-.mkt-pf__outcome-metric {
+  flex: 0 1 27rem;
   margin: 0;
-  font-size: 1.25rem;
-  font-weight: 500;
-  letter-spacing: -0.03em;
-  color: #5b21b6;
-}
-
-.mkt-pf__outcome-label {
-  margin: 0.35rem 0 0;
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: -0.015em;
-  color: var(--pf-ink);
-}
-
-.mkt-pf__outcome-detail {
-  margin: 0.35rem 0 0;
-  font-size: 0.8125rem;
+  color: var(--muted);
+  font-size: 1.0625rem;
   line-height: 1.45;
-  color: var(--pf-muted);
-}
-
-/* Bento — three equal columns in a straight row */
-.mkt-pf__bento {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
-  align-items: stretch;
-}
-
-@media (min-width: 900px) {
-  .mkt-pf__bento {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .mkt-pf__bento--five {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .mkt-pf__tile--third,
-  .mkt-pf__tile--half,
-  .mkt-pf__tile--full,
-  .mkt-pf__tile--wide {
-    grid-column: auto;
-  }
-}
-
-@media (min-width: 1200px) {
-  .mkt-pf__bento--five {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
-}
-
-.mkt-pf__tile {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  height: 100%;
-  border-radius: 20px;
-  border: none;
-  background: #ffffff;
-  overflow: hidden;
-  box-shadow:
-    0 0 0 1px rgba(15, 23, 42, 0.03),
-    0 2px 8px rgba(15, 23, 42, 0.05),
-    0 8px 24px -8px rgba(15, 23, 42, 0.1),
-    0 18px 40px -20px rgba(76, 29, 149, 0.08);
-}
-
-.mkt-pf__tile-visual {
-  position: relative;
-  flex: 0 0 auto;
-  overflow: hidden;
-  background: #f1f5f9;
-  /* Square product shots — fill the tile edge-to-edge */
-  aspect-ratio: 1 / 1;
-}
-
-.mkt-pf__tile-visual .mkt-pf__shot-img {
-  object-fit: cover;
-  object-position: center;
-}
-
-.mkt-pf__tile-body {
-  flex: 1 1 auto;
-  padding: 1.05rem 1.15rem 1.25rem;
-  border-top: 1px solid #f3f0fa;
-  background: #fff;
-}
-
-.mkt-pf__tile-title {
-  margin: 0;
-  font-size: 1rem;
-  font-weight: 500;
   letter-spacing: -0.02em;
-  line-height: 1.35;
-  color: var(--pf-ink);
+  text-wrap: pretty;
 }
-
-.mkt-pf__tile-accent {
-  color: var(--hl-fg);
+.mkt-pf__h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
 }
-
-.mkt-pf__tile-copy {
-  margin: 0.4rem 0 0;
-  font-size: 0.84375rem;
+.mkt-pf__copy {
+  margin: 0.6rem 0 0;
+  color: var(--muted);
+  font-size: 1rem;
   line-height: 1.5;
-  color: var(--pf-muted);
+  letter-spacing: -0.015em;
+  text-wrap: pretty;
 }
+.mkt-pf :is(a, button):focus-visible { outline: 2px solid #7c3aed; outline-offset: 3px; }
 
-/* Shot frame — ready for dashboard screenshots */
-.mkt-pf__shot {
+/* Neighbours share one hairline; the outer ones are clipped. */
+.mkt-pf__cells {
+  display: grid;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mkt-pf__cells > * {
+  min-width: 0;
+  margin: 0 -1px -1px 0;
+  border: solid var(--line);
+  border-width: 0 1px 1px 0;
+}
+.mkt-pf__cells--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.mkt-pf__cells--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mkt-pf__cells--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.mkt-pf__cells--2 > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* ---------- Films ---------- */
+
+.mkt-pf__clip {
   position: relative;
-  width: 100%;
-  height: 100%;
-  min-height: 100%;
-  background: #f8fafc;
+  overflow: hidden;
+  aspect-ratio: 1;
+  border-radius: 20px;
+  background: var(--soft);
 }
+.mkt-pf__clip.is-wide { aspect-ratio: 16 / 10; }
+.mkt-pf__still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fclip { position: absolute; inset: 0; overflow: hidden; }
+.fclip__media { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
 
-.mkt-pf__shot-img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
+/* ---------- Hero ---------- */
+
+.mkt-pf__hero {
+  /* Stands in for the dither until its canvas draws. */
+  --wash: #d3bcff, #a07bf8;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: calc(var(--mkt-nav-h, 5rem) + 4rem) 1.25rem 4.5rem;
+  background: var(--soft);
 }
-
-.mkt-pf__shot.is-empty {
+.mkt-pf__hero[data-tone='emerald'] { --wash: #aeeac2, #5fcb8f; }
+.mkt-pf__hero[data-tone='amber'] { --wash: #ffe588, #fbc83f; }
+.mkt-pf__hero[data-tone='coral'] { --wash: #ffc9ab, #ff9870; }
+.mkt-pf__hero[data-tone='sky'] { --wash: #b5d8ff, #6fb0fb; }
+.mkt-pf__hero[data-tone='indigo'] { --wash: #c3caff, #8f98fb; }
+.mkt-pf__hero[data-tone='teal'] { --wash: #a4ebdf, #51cbbd; }
+.mkt-pf__hero[data-tone='stone'] { --wash: #e2d8c5, #bfae92; }
+.mkt-pf__hero[data-tone='lime'] { --wash: #dceca0, #b5d355; }
+.mkt-pf__hero[data-tone='navy'] { --wash: #8fb0e8, #3f6cc0; }
+.mkt-pf__hero[data-tone='forest'] { --wash: #8bdcab, #2fa36c; }
+.mkt-pf__hero[data-tone='rose'] { --wash: #ffc4d5, #f98fb0; }
+.mkt-pf__hero[data-tone='sand'] { --wash: #eed8a9, #d5ab68; }
+.mkt-pf__wash {
+  position: absolute;
+  z-index: -1;
+  inset: 24% 0 0;
+  overflow: hidden;
+  background: linear-gradient(to bottom, transparent 10%, var(--wash));
+}
+.mkt-pf__wash:has(canvas[data-ready]) { background: none; }
+.mkt-pf__wash canvas { position: absolute; top: 0; left: 0; image-rendering: pixelated; pointer-events: none; }
+.mkt-pf__hero-copy {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: 0.35rem;
-  min-height: 12rem;
-  padding: 1.5rem 1rem;
-  background:
-    linear-gradient(180deg, #faf9ff 0%, #f4f6fa 100%);
-  border: 0;
-}
-
-.mkt-pf__shot.is-wide.is-empty {
-  min-height: 16rem;
-  aspect-ratio: 16 / 10;
-}
-
-.mkt-pf__shot-label {
-  font-size: 0.8125rem;
-  font-weight: 500;
-  letter-spacing: -0.015em;
-  color: #4c1d95;
   text-align: center;
 }
-
-/* Showcases — image + text beside it (no card chrome) */
-.mkt-pf__showcases {
-  display: flex;
-  flex-direction: column;
-  gap: 5.25rem;
-}
-
-.mkt-pf__showcase {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.15rem;
-  align-items: center;
-  padding: 0;
-  border-radius: 0;
-  border: none;
-  background: transparent;
-  box-shadow: none;
-  scroll-margin-top: 5.5rem;
-}
-
-@media (min-width: 860px) {
-  .mkt-pf__showcase {
-    grid-template-columns: minmax(0, 1.4fr) minmax(14rem, 0.85fr);
-    grid-template-areas: 'media copy';
-    gap: 2rem;
-    align-items: center;
-  }
-
-  .mkt-pf__showcase.is-reverse {
-    grid-template-columns: minmax(14rem, 0.85fr) minmax(0, 1.4fr);
-    grid-template-areas: 'copy media';
-  }
-
-  .mkt-pf__showcase-media {
-    grid-area: media;
-  }
-
-  .mkt-pf__showcase-copy {
-    grid-area: copy;
-    text-align: left;
-    max-width: 22rem;
-  }
-
-  .mkt-pf__showcase.is-reverse .mkt-pf__showcase-copy {
-    justify-self: end;
-  }
-}
-
-.mkt-pf__showcase-media {
-  min-width: 0;
-  width: 100%;
-  border-radius: 0;
-  overflow: visible;
-  background: transparent;
-  border: none;
-  box-shadow: none;
-  line-height: 0;
-}
-
-.mkt-pf__showcase-media .mkt-pf__shot {
-  width: 100%;
-  height: auto;
-  min-height: 0;
-  aspect-ratio: auto;
-  background: transparent;
-  border-radius: 18px;
-  overflow: hidden;
-  box-shadow:
-    0 0 0 1px rgba(15, 23, 42, 0.03),
-    0 2px 8px rgba(15, 23, 42, 0.05),
-    0 8px 24px -8px rgba(15, 23, 42, 0.1),
-    0 18px 40px -20px rgba(76, 29, 149, 0.08);
-}
-
-.mkt-pf__showcase-media .mkt-pf__shot.is-empty {
-  aspect-ratio: 16 / 9;
-  min-height: 0;
-}
-
-.mkt-pf__showcase-media .mkt-pf__shot-img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  object-position: center;
-}
-
-.mkt-pf__showcase-copy {
-  padding: 0;
-  text-align: left;
-}
-
-@media (min-width: 860px) {
-  .mkt-pf__showcase-copy {
-    padding: 0.25rem 0;
-  }
-}
-
-.mkt-pf__showcase-title {
+.mkt-pf__title {
+  max-width: 54rem;
   margin: 0;
-  font-size: clamp(1.15rem, 1.6vw, 1.35rem);
-  font-weight: 450;
-  letter-spacing: -0.025em;
-  line-height: 1.3;
-  color: var(--pf-ink);
+  color: var(--ink);
+  font-size: clamp(2rem, 4.4vw, 3.375rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
 }
-
-.mkt-pf__showcase-body {
-  margin: 0.55rem 0 0;
-  font-size: 0.9375rem;
-  line-height: 1.55;
-  color: var(--pf-muted);
-}
-
-/* Steps — connected process rail (no card grid) */
-.mkt-pf__section--steps {
-  padding-top: 3.25rem;
-}
-
-.mkt-pf__section--steps .mkt-pf__head {
-  margin-bottom: 2rem;
-}
-
-.mkt-pf__steps {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: grid;
-  gap: 0;
-  border-top: 1px solid #e8edf3;
-}
-
-@media (min-width: 900px) {
-  .mkt-pf__steps {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    border-top: 0;
-    position: relative;
-  }
-
-  /* Single continuous rail behind the indices */
-  .mkt-pf__steps::before {
-    content: '';
-    position: absolute;
-    top: 1.15rem;
-    left: 0.85rem;
-    right: 0.85rem;
-    height: 1px;
-    background: #e2e8f0;
-    pointer-events: none;
-  }
-}
-
-.mkt-pf__step {
-  display: grid;
-  grid-template-columns: 2.75rem minmax(0, 1fr);
-  gap: 0.85rem 1rem;
-  align-items: start;
-  padding: 1.35rem 0;
-  border-bottom: 1px solid #eef0f4;
-  min-height: 0;
-  background: transparent;
-}
-
-.mkt-pf__step:last-child {
-  border-bottom: 0;
-  padding-bottom: 0.25rem;
-}
-
-@media (min-width: 900px) {
-  .mkt-pf__step {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    padding: 0 1.15rem 0 0;
-    border-bottom: 0;
-  }
-
-  .mkt-pf__step:last-child {
-    padding-right: 0;
-    padding-bottom: 0;
-  }
-}
-
-.mkt-pf__step-index {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: flex-start;
-}
-
-@media (min-width: 900px) {
-  .mkt-pf__step-index {
-    height: 2.3rem;
-  }
-}
-
-.mkt-pf__step-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 2.3rem;
-  height: 2.3rem;
-  padding: 0 0.35rem;
-  border-radius: 999px;
-  border: 1px solid #e2e8f0;
-  background: #fff;
-  font-size: 0.72rem;
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-  letter-spacing: 0.06em;
-  color: var(--mkt-muted);
-  line-height: 1;
-}
-
-.mkt-pf__step-body {
-  min-width: 0;
-  padding-top: 0.2rem;
-}
-
-@media (min-width: 900px) {
-  .mkt-pf__step-body {
-    padding-top: 0;
-  }
-}
-
-.mkt-pf__step-title {
-  margin: 0;
-  font-size: 0.98rem;
-  font-weight: 500;
-  letter-spacing: -0.02em;
-  line-height: 1.35;
-  color: var(--pf-ink);
-}
-
-.mkt-pf__step-copy {
-  margin: 0.45rem 0 0;
-  font-size: 0.8125rem;
-  line-height: 1.55;
-  color: var(--pf-muted);
-  max-width: 18.5rem;
-}
-
-.mkt-pf__related {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.65rem;
-}
-
-.mkt-pf__related-link {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.4rem;
-  padding: 0 1.1rem;
-  border-radius: 999px;
-  border: 1px solid #e8e4f2;
-  background: #fff;
-  color: var(--pf-ink);
-  font-size: 0.875rem;
-  font-weight: 500;
-  text-decoration: none;
-}
-
-.mkt-pf__related-link:hover {
-  border-color: #ddd6fe;
-  background: var(--pf-wash);
-}
-
-@media (max-width: 640px) {
-  .mkt-pf__bento {
-    gap: 2.15rem;
-  }
-
-  .mkt-pf__tile {
-    border-radius: 18px;
-  }
-
-  .mkt-pf__tile-body {
-    padding: 1.1rem 0.95rem 1.3rem;
-    text-align: center;
-  }
-}
-
-/* ——— Mobile + tablet polish (desktop ≥900/860 unchanged) ——— */
-
-.mkt-pf {
-  overflow-x: clip;
-}
-
-.mkt-pf__stage {
-  overflow-x: clip;
-}
-
-.mkt-pf__title-accent,
-.mkt-pf__head-title span,
-.mkt-pf__tile-accent {
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
-@media (max-width: 899px) {
-  /* ~65–70% viewport mesh band — not full-bleed flush like homepage */
-  .mkt-pf__stage {
-    display: flex;
-    flex-direction: column;
-    min-height: 68svh;
-    min-height: 68dvh;
-    box-sizing: border-box;
-    /* keep media above the stage floor */
-    padding-bottom: 1.35rem;
-  }
-
-  .mkt-pf__stage--compact {
-    min-height: 0;
-    padding-bottom: 0;
-  }
-
-  .mkt-pf__stage-content {
-    flex: 1 1 auto;
-    display: flex;
-    flex-direction: column;
-    min-height: 0;
-  }
-
-  .mkt-pf__mesh {
-    inset: -6% -4% 0;
-    transform: scale(1.02);
-    background-position: 50% 28%;
-  }
-
-  .mkt-pf__hero {
-    flex: 0 0 auto;
-    /* title sits lower under the nav */
-    padding:
-      max(7.25rem, calc(env(safe-area-inset-top, 0px) + 6.15rem))
-      1rem
-      0.25rem;
-    max-width: min(100%, 26rem);
-  }
-
-  .mkt-pf__sub {
-    max-width: 22rem;
-    padding-inline: 0.2rem;
-    margin-top: 0.85rem;
-  }
-
-  .mkt-pf__trust {
-    margin-top: 0.75rem;
-  }
-
-  .mkt-pf__media {
-    /* close under trust logos — leftover mesh height sits below the media */
-    margin-top: 0.65rem;
-    margin-bottom: 0;
-    padding: 0 0.4rem 0.35rem;
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-  }
-
-  .mkt-pf__media .demo-video-glow {
-    width: 100%;
-    max-width: 100%;
-    overflow: hidden;
-  }
-
-  .mkt-pf__media .demo-video-glow__frame {
-    border-radius: 14px;
-    border-width: 2px;
-  }
-
-  .mkt-pf__media .demo-video-glow__still {
-    aspect-ratio: 16 / 9;
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    object-position: center top;
-  }
-
-  .mkt-pf__section {
-    padding: 2.15rem 0.4rem 0.35rem;
-    width: 100%;
-    box-sizing: border-box;
-  }
-
-  .mkt-pf__section--steps {
-    padding-top: 2.5rem;
-  }
-
-  .mkt-pf__head {
-    margin-bottom: 1.35rem;
-    padding-inline: 0.45rem;
-  }
-
-  .mkt-pf__head-sub {
-    font-size: 0.8125rem;
-  }
-
-  .mkt-pf__bento {
-    gap: 1.85rem;
-  }
-
-  .mkt-pf__tile-visual {
-    aspect-ratio: 1 / 1;
-    max-height: min(100vw - 0.8rem, 28rem);
-  }
-
-  .mkt-pf__tile-visual .mkt-pf__shot,
-  .mkt-pf__tile-visual .mkt-pf__shot-img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-  }
-
-  .mkt-pf__tile-body {
-    padding: 1.15rem 1rem 1.35rem;
-    text-align: center;
-  }
-
-  .mkt-pf__tile-title {
-    text-wrap: balance;
-  }
-
-  .mkt-pf__tile-copy {
-    margin-top: 0.5rem;
-    margin-left: auto;
-    margin-right: auto;
-    max-width: 22rem;
-    text-wrap: pretty;
-  }
-
-  .mkt-pf__showcases {
-    gap: 3.75rem;
-  }
-
-  .mkt-pf__showcase {
-    padding: 0;
-    border-radius: 0;
-    gap: 1.35rem;
-    background: transparent;
-    box-shadow: none;
-    scroll-margin-top: 6.25rem;
-  }
-
-  .mkt-pf__showcase-media {
-    order: 2;
-    border-radius: 0;
-    background: transparent;
-    box-shadow: none;
-  }
-
-  .mkt-pf__showcase-media .mkt-pf__shot {
-    border-radius: 12px;
-  }
-
-  .mkt-pf__showcase-media .mkt-pf__shot,
-  .mkt-pf__showcase-media .mkt-pf__shot.is-empty {
-    aspect-ratio: auto;
-    min-height: 0;
-  }
-
-  /* Title + body above the screenshot on phone */
-  .mkt-pf__showcase-copy {
-    order: 1;
-    padding: 0 0.35rem;
-    text-align: center;
-  }
-
-  .mkt-pf__showcase-title {
-    font-size: 1.15rem;
-  }
-
-  .mkt-pf__showcase-body {
-    font-size: 0.875rem;
-    line-height: 1.55;
-    margin-top: 0.5rem;
-    max-width: 22rem;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  .mkt-pf__step {
-    padding: 1.15rem 0;
-    gap: 0.7rem 0.85rem;
-  }
-
-  .mkt-pf__step-copy {
-    max-width: none;
-  }
-
-  .mkt-pf__related {
-    gap: 0.5rem;
-    padding-inline: 0.15rem;
-  }
-
-  .mkt-pf__related-link {
-    min-height: 2.35rem;
-    padding: 0 0.95rem;
-    font-size: 0.8125rem;
-  }
-}
-
-/* Tablet: 2-up bentos — desktop 3-up from 900px stays as-is */
-@media (min-width: 640px) and (max-width: 899px) {
-  .mkt-pf__bento {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.35rem;
-  }
-
-  .mkt-pf__bento--five {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .mkt-pf__tile-visual {
-    max-height: none;
-  }
-
-  .mkt-pf__tile-body {
-    text-align: center;
-  }
-
-  .mkt-pf__hero {
-    padding-inline: 1.25rem;
-  }
-
-  .mkt-pf__media,
-  .mkt-pf__section {
-    padding-inline: 0.65rem;
-  }
-}
-
-@media (max-width: 639px) {
-  .mkt-pf__title {
-    font-size: clamp(2.05rem, 8.8vw, 2.45rem);
-    line-height: 1.1;
-    padding-inline: 0.1rem;
-  }
-
-  .mkt-pf__title-accent {
-    padding: 0.05em 0.2em 0.07em;
-  }
-
-  .mkt-pf__outcome {
-    padding: 1.05rem 1rem;
-    border-radius: 16px;
-  }
-
-  .mkt-pf__shot.is-empty {
-    min-height: 10.5rem;
-  }
-
-  .mkt-pf__shot.is-wide.is-empty {
-    min-height: 0;
-    aspect-ratio: 16 / 9;
-  }
-}
-
-/* ——— Proof table: a sourced worked example (see ProductProofTable) ———
-   Matches the FAQ card treatment rather than inventing a new surface, and
-   stacks to label/value pairs on phones so no cost line is cut off. */
-.mkt-pf__proof {
-  width: min(100%, 60rem);
-  margin: 0 auto;
-}
-
-.mkt-pf__proof-scroll {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  border: 1px solid var(--pf-line);
-  border-radius: 0.9rem;
-  background: #fff;
-}
-
-.mkt-pf__proof-table {
-  width: 100%;
-  min-width: 34rem;
-  border-collapse: collapse;
-  font-size: 0.8125rem;
+.mkt-pf__title > span:not(.mkt-pf__brand) { color: var(--grey); }
+.mkt-pf__sub {
+  max-width: 36rem;
+  margin: 1.15rem 0 0;
+  color: #4d4858;
+  font-size: 1.125rem;
   line-height: 1.5;
-  color: var(--pf-muted);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
 }
-
-.mkt-pf__proof-table th,
-.mkt-pf__proof-table td {
-  padding: 0.6rem 0.8rem;
-  text-align: left;
-  vertical-align: top;
-  border-bottom: 1px solid var(--pf-line);
-}
-
-.mkt-pf__proof-table thead th {
-  font-weight: 600;
-  color: var(--pf-ink);
-  background: var(--pf-wash);
-  white-space: nowrap;
-}
-
-.mkt-pf__proof-table tbody th {
-  font-weight: 600;
-  color: var(--pf-ink);
-}
-
-.mkt-pf__proof-table tbody tr:last-child th,
-.mkt-pf__proof-table tbody tr:last-child td {
-  border-bottom: 0;
-}
-
-.mkt-pf__proof-row--strong th,
-.mkt-pf__proof-row--strong td {
-  background: var(--pf-wash);
-  color: var(--pf-ink);
-  font-weight: 600;
-}
-
-.mkt-pf__proof-list {
-  margin: 1.15rem 0 0;
-  padding: 0 0 0 1.1rem;
-  font-size: 0.8125rem;
-  line-height: 1.65;
-  color: var(--pf-muted);
-}
-
-.mkt-pf__proof-list li + li {
-  margin-top: 0.5rem;
-}
-
-.mkt-pf__proof-note {
-  margin: 1.15rem 0 0;
-  font-size: 0.75rem;
-  line-height: 1.6;
-  color: var(--pf-soft);
-}
-
-@media (max-width: 600px) {
-  .mkt-pf__proof-table {
-    min-width: 0;
-  }
-
-  .mkt-pf__proof-table thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
-    border: 0;
-  }
-
-  .mkt-pf__proof-table tbody tr {
-    display: block;
-    border-bottom: 1px solid var(--pf-line);
-  }
-
-  .mkt-pf__proof-table tbody tr:last-child {
-    border-bottom: 0;
-  }
-
-  .mkt-pf__proof-table tbody th {
-    display: block;
-    border-bottom: 0;
-    background: var(--pf-wash);
-  }
-
-  .mkt-pf__proof-table tbody td {
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-    border-bottom: 0;
-    text-align: right;
-  }
-
-  .mkt-pf__proof-table tbody td::before {
-    content: attr(data-label);
-    flex: 0 0 auto;
-    font-weight: 600;
-    color: var(--pf-ink);
-    text-align: left;
-  }
-}
-
-/* ==================================================================== *
-   The stage, set the way the homepage sets its board
-   --------------------------------------------------------------------
-   The mesh ran full bleed from the top of the document, so it passed
-   under the fixed nav and its top corners were never seen: the first
-   thing on a feature page was a seam where the homepage shows an edge.
-   The film then started wherever the copy left off and was cut by the
-   fold rather than sized to fit above it.
-
-   Same three rules as the home board, so the two pages read as one
-   product: start below the band, inset from the page edge with a
-   radius, and give the film the height the copy did not use.
- * ==================================================================== */
-.mkt-pf {
-  /* The window, less the announcement strip, less the fixed band. Both
-     publish their own height; the fallbacks are the CSS defaults. */
-  --pf-stage-h: calc(100svh - var(--mkt-ann-h, 0px) - var(--mkt-nav-h, 4rem));
-}
-
-.mkt-pf .mkt-pf__stage {
-  display: flex;
-  flex-direction: column;
-  margin: var(--mkt-nav-h, 4rem) 0.75rem 0;
-  min-height: var(--pf-stage-h);
-  border-radius: 22px;
-}
-
-.mkt-pf .mkt-pf__stage--compact {
-  min-height: 0;
-}
-
-.mkt-pf .mkt-pf__stage-content {
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
-  min-height: 0;
-}
-
-/* No longer clearing a navbar: this is air above the headline. */
-.mkt-pf .mkt-pf__hero {
-  flex: 0 0 auto;
-  padding-top: clamp(2rem, 4.5vw, 3rem);
-  padding-bottom: 0;
-}
-
 .mkt-pf__actions {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   justify-content: center;
-  gap: 0.55rem;
-  margin-top: 1.5rem;
+  gap: 0.6rem;
+  margin-top: 1.75rem;
 }
-
-.mkt-pf .mkt-pf__trust {
-  margin-top: 1.5rem;
-}
-
-/* The homepage shot is drawn to be cut by the fold: square bottom corners
-   and no bottom border. This frame is rounded on all four sides, so the
-   same clip reads as broken. The board grows past one viewport instead and
-   the film sits whole inside it, with air under it. */
-.mkt-pf .mkt-pf__media {
-  flex: 0 0 auto;
-  margin-top: auto;
-  padding-top: clamp(1.25rem, 2.5vw, 2rem);
-  padding-bottom: clamp(1.5rem, 3vw, 2.5rem);
-}
-
-@media (min-width: 768px) {
-  .mkt-pf .mkt-pf__stage {
-    margin-inline: 1.15rem;
-    border-radius: 30px;
-  }
-}
-
-/* Phones: the stage is a band rather than a full screen, so it ends under
-   the film instead of stretching empty mesh below it. */
-@media (max-width: 899px) {
-  .mkt-pf .mkt-pf__stage {
-    min-height: 0;
-    padding-bottom: 1.15rem;
-  }
-
-  .mkt-pf .mkt-pf__hero {
-    padding-top: clamp(1.75rem, 6vw, 2.5rem);
-  }
-
-  .mkt-pf .mkt-pf__actions {
-    margin-top: 1.15rem;
-  }
-
-  .mkt-pf .mkt-pf__trust {
-    margin-top: 1.1rem;
-  }
-
-  .mkt-pf .mkt-pf__media {
-    margin-top: 1.15rem;
-    padding-top: 0;
-    padding-bottom: 0;
-  }
-}
-
-/* The five marks, static on a phone.
-   The marquee slices the first and last logo mid-letter inside a 360px
-   window, and a mask that narrow reads as a broken image rather than as
-   motion. Same rule lives in home.css and pricing.css: the component's
-   styles are duplicated per page sheet, so a fix in one does not reach
-   the others. */
-@media (max-width: 767px) {
-  .mkt-pf__trust {
-    width: 100%;
-    max-width: none;
-  }
-
-  .mkt-pf__trust .home-trust-logos__viewport {
-    -webkit-mask-image: none;
-    mask-image: none;
-  }
-
-  .mkt-pf__trust .home-trust-logos__track {
-    width: 100%;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.45rem 0.95rem;
-    animation: none;
-  }
-
-  .mkt-pf__trust .home-trust-logos__item[aria-hidden='true'] {
-    display: none;
-  }
-
-  .mkt-pf__trust .home-trust-logos__item {
-    padding: 0.3rem 0.2rem;
-    min-width: 0;
-  }
-
-  .mkt-pf__trust .home-trust-logos__item img,
-  .mkt-pf__trust .home-trust-logos--on-stage .home-trust-logos__item img {
-    height: 15px;
-    max-width: 68px;
-  }
-}
-
-/* ==================================================================== *
-   Type scale and section rhythm
-   --------------------------------------------------------------------
-   Two complaints, one cause. Section heads capped at 1.5rem and showcase
-   heads at 1.35rem, which is a body-copy size doing a heading's job: on
-   a 1440px screen "Automation with store context" was barely larger than
-   the sentence under it, and the page read as one long column with no
-   hierarchy. Sections then sat 2.75rem apart, which is close enough that
-   a heading looks attached to the block above it rather than the one it
-   introduces.
-
-   Scale and spacing move together, because a bigger heading in the same
-   gap is just a bigger crowd.
- * ==================================================================== */
-.mkt-pf .mkt-pf__head-title {
-  font-size: clamp(1.6rem, 3.1vw, 2.25rem);
-  letter-spacing: -0.03em;
-  line-height: 1.18;
-  text-wrap: balance;
-}
-
-.mkt-pf .mkt-pf__head-sub {
-  margin-top: 0.85rem;
-  font-size: clamp(0.95rem, 1.2vw, 1.05rem);
-  line-height: 1.6;
-  text-wrap: pretty;
-}
-
-.mkt-pf .mkt-pf__head {
-  max-width: 40rem;
-  margin-bottom: clamp(2rem, 3.5vw, 2.75rem);
-}
-
-.mkt-pf .mkt-pf__showcase-title {
-  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
-  font-weight: 600;
-  letter-spacing: -0.045em;
-  line-height: 1.2;
-}
-
-.mkt-pf .mkt-pf__showcase-body {
-  margin-top: 0.75rem;
-  font-size: clamp(0.95rem, 1.15vw, 1.0625rem);
-  line-height: 1.6;
-}
-
-.mkt-pf .mkt-pf__tile-title {
-  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
-  font-weight: 500;
-  line-height: 1.3;
-}
-
-.mkt-pf .mkt-pf__tile-copy {
-  font-size: 0.95rem;
-  line-height: 1.6;
-}
-
-.mkt-pf .mkt-pf__step-title {
-  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
-}
-
-/* Air between sections. The old 2.75rem is a paragraph break, not a
-   section break. */
-.mkt-pf .mkt-pf__section {
-  padding-top: clamp(3.75rem, 7vw, 6rem);
-  padding-bottom: 0;
-}
-
-.mkt-pf .mkt-pf__section--last {
-  padding-bottom: clamp(3.75rem, 7vw, 6rem);
-}
-
-@media (max-width: 899px) {
-  .mkt-pf .mkt-pf__section {
-    padding-top: clamp(3rem, 9vw, 4rem);
-  }
-
-  .mkt-pf .mkt-pf__head {
-    margin-bottom: 1.75rem;
-  }
-
-  .mkt-pf .mkt-pf__head-title {
-    font-size: clamp(1.55rem, 6.6vw, 2rem);
-  }
-
-  .mkt-pf .mkt-pf__showcase-title {
-    font-size: clamp(1.35rem, 6vw, 1.7rem);
-  }
-}
-
-/* ==================================================================== *
-   Framed layout (24 Nov 2026)
-   --------------------------------------------------------------------
-   Feature pages now sit in the same frame as /partners (styles/frame.css):
-   one column between two hairline rails, hairline rows between sections,
-   cells that share their dividers. The full-bleed pastel aurora behind the
-   hero is gone; the film plays on the violet dither stage instead, the
-   one backdrop every product visual on the site uses. Films, copy,
-   headings and schema are unchanged.
-
-   Every rule is scoped `.mkt-pf.fx` so it wins over the layers above
-   without touching them.
- * ==================================================================== */
-
-/* Hero and film stage: not part of this layer. The owner asked on 24 Nov
-   2026 for every hero to stay exactly as it was (aurora stage included). */
-
-/* ——— Sections ——— */
-.mkt-pf.fx .mkt-pf__section {
-  width: auto;
-  margin: 0;
-  padding: var(--fx-sec-y) var(--fx-gut);
-}
-
-.mkt-pf.fx .mkt-pf__section.fx-sec--flush {
-  padding: 0;
-}
-
-.mkt-pf.fx .mkt-pf__head {
-  max-width: 42rem;
-  margin: 0 auto clamp(2rem, 4vw, 3rem);
-}
-
-.mkt-pf.fx .mkt-pf__head-title {
-  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
-  line-height: 1.22;
-  letter-spacing: -0.034em;
-}
-
-.mkt-pf.fx .mkt-pf__head-title span {
-  color: var(--hl-fg);
-}
-
-.mkt-pf.fx .mkt-pf__head-sub {
-  max-width: 34rem;
-  margin: 1rem auto 0;
-  font-size: 1.02rem;
-  line-height: 1.6;
-  color: var(--fx-muted);
-}
-
-/* ——— Capability cells (was the shadowed bento) ——— */
-.mkt-pf.fx .mkt-pf__bento {
-  gap: 1px;
-  align-items: stretch;
-}
-
-.mkt-pf.fx .mkt-pf__bento--five {
-  --fx-cols: 3;
-}
-
-.mkt-pf.fx .mkt-pf__tile {
-  height: auto;
-  padding: clamp(1rem, 1.8vw, 1.5rem);
-  border-radius: 0;
-  background: #fff;
-  box-shadow: var(--fx-cell-lines);
-  overflow: visible;
-}
-
-.mkt-pf.fx .mkt-pf__theme .mkt-pf__tile-visual {
-  border-radius: 14px;
+.mkt-pf__film {
+  position: relative;
   overflow: hidden;
-  background: var(--fx-tint);
-  box-shadow: inset 0 0 0 1px rgba(12, 18, 34, 0.05);
+  width: min(100%, 1120px);
+  aspect-ratio: 16 / 9;
+  margin: 3rem auto 0;
+  border-radius: 22px;
+  background: var(--soft);
+  line-height: 0;
 }
 
-.mkt-pf.fx .mkt-pf__tile-body {
-  padding: 1.35rem 0.35rem 0.6rem;
-  text-align: left;
-}
+/* ---------- Customer logos ---------- */
 
-.mkt-pf.fx .mkt-pf__tile-title {
-  margin: 0;
-  font-size: 1.12rem;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: -0.02em;
-  color: var(--mkt-ink);
-}
+.mkt-pf__trusted { display: flex; justify-content: center; padding: 1.6rem 1.25rem; background: #fff; }
+.mkt-pf__trusted .home-trust-logos { display: flex; align-items: center; gap: 2rem; width: min(100%, 1136px); }
+.mkt-pf__trusted .home-trust-logos__label { flex-shrink: 0; margin: 0; color: var(--muted); font-size: 0.9375rem; }
+.mkt-pf__trusted .home-trust-logos__viewport { flex: 1; min-width: 0; }
+.mkt-pf__trusted .home-trust-logos__track { display: flex; align-items: center; }
 
-.mkt-pf.fx .mkt-pf__tile-accent {
-  color: var(--hl-fg);
-}
+/* ---------- Bento ---------- */
 
-.mkt-pf.fx .mkt-pf__tile-copy {
-  margin: 0.6rem 0 0;
-  font-size: 0.95rem;
-  line-height: 1.6;
-  color: var(--fx-muted);
-}
+.mkt-pf__tile { padding: var(--gutter); }
+.mkt-pf__tile .mkt-pf__h3 { margin-top: 1.4rem; }
 
-/* ——— Showcase rows: film on a tinted half, copy on the white half ——— */
-.mkt-pf.fx .mkt-pf__showcases {
-  display: block;
-  counter-reset: pf-show;
-}
+/* ---------- Phone ---------- */
 
-.mkt-pf.fx .mkt-pf__showcase {
+.mkt-pf .mkt-pf__frame .ps { border: 0; border-radius: 0; }
+.mkt-pf .ps-copy { padding: 2.5rem var(--gutter); border-right: 1px solid var(--line); }
+
+/* ---------- Showcases ---------- */
+
+.mkt-pf__showcase > .mkt-pf__frame {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: 'media' 'copy';
-  gap: 0;
-  align-items: stretch;
-  counter-increment: pf-show;
-}
-
-.mkt-pf.fx .mkt-pf__showcase + .mkt-pf__showcase {
-  border-top: 1px solid var(--fx-line);
-}
-
-.mkt-pf.fx .mkt-pf__showcase-media {
-  grid-area: media;
-  display: flex;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
   align-items: center;
-  padding: clamp(1rem, 2.6vw, 2.25rem);
-  background: var(--fx-tint);
-  border-bottom: 1px solid var(--fx-line);
+  gap: 3.5rem;
+  padding: var(--gutter);
 }
+.mkt-pf__showcase.is-reverse > .mkt-pf__frame { grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr); }
+.mkt-pf__showcase.is-reverse .mkt-pf__clip { order: 1; }
+.mkt-pf__showcase-copy { padding-right: 1rem; }
+.mkt-pf__showcase.is-reverse .mkt-pf__showcase-copy { padding: 0; }
+.mkt-pf__showcase-copy .mkt-pf__copy { margin-top: 0.9rem; font-size: 1.125rem; line-height: 1.45; }
 
-.mkt-pf.fx .mkt-pf__showcase-media .mkt-pf__shot {
-  width: 100%;
-}
+/* ---------- Worked example ---------- */
 
-.mkt-pf.fx .mkt-pf__theme .mkt-pf__showcase-media .mkt-pf__shot.is-scene,
-.mkt-pf.fx .mkt-pf__showcase-media .mkt-pf__shot {
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.05), 0 28px 56px -40px rgba(46, 16, 101, 0.4);
-}
-
-.mkt-pf.fx .mkt-pf__showcase-copy {
-  grid-area: copy;
-  align-self: center;
-  justify-self: start;
-  max-width: 34rem;
-  padding: clamp(1.75rem, 4vw, 3.5rem) var(--fx-gut);
-  text-align: left;
-}
-
-.mkt-pf.fx .mkt-pf__showcase-copy::before {
-  content: counter(pf-show, decimal-leading-zero);
-  display: block;
-  margin-bottom: 1.1rem;
-  font-size: 0.82rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: var(--mkt-violet);
+.mkt-pf__table { width: 100%; border-collapse: collapse; background: #fff; text-align: left; }
+.mkt-pf__table :is(th, td) {
+  padding: 1.05rem 1.5rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 450;
+  line-height: 1.45;
+  letter-spacing: -0.015em;
+  vertical-align: top;
   font-variant-numeric: tabular-nums;
 }
+.mkt-pf__table :is(th, td):first-child { padding-left: var(--gutter); }
+.mkt-pf__table :is(th, td):last-child { padding-right: var(--gutter); }
+.mkt-pf__table tbody th { color: var(--ink); font-weight: 500; }
+.mkt-pf__table td:nth-child(2) { color: var(--ink); }
+.mkt-pf__table thead th { padding-block: 0.8rem; background: var(--soft); font-size: 0.9375rem; }
+.mkt-pf__table .is-strong > * { background: #f5f0ff; color: var(--ink-strong); font-weight: 600; }
+.mkt-pf__notes { padding: 1.75rem var(--gutter) 3rem; color: var(--muted); letter-spacing: -0.01em; }
+.mkt-pf__notes ul { display: grid; gap: 0.75rem; max-width: 52rem; margin: 0 0 1.5rem; padding: 0 0 0 1.1rem; font-size: 1rem; line-height: 1.55; list-style: disc; }
+.mkt-pf__notes li::marker { color: #7c3aed; }
+.mkt-pf__notes p { max-width: 60rem; margin: 0; font-size: 0.9375rem; line-height: 1.55; }
 
-.mkt-pf.fx .mkt-pf__showcase-title {
-  margin: 0;
-  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: -0.045em;
-  color: var(--mkt-ink);
-  text-wrap: balance;
-}
+/* ---------- Steps ---------- */
 
-.mkt-pf.fx .mkt-pf__showcase-body {
-  margin: 0.95rem 0 0;
-  font-size: 1.02rem;
-  line-height: 1.65;
-  color: var(--fx-body);
-}
-
-@media (min-width: 860px) {
-  .mkt-pf.fx .mkt-pf__showcase {
-    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
-    grid-template-areas: 'media copy';
-  }
-
-  .mkt-pf.fx .mkt-pf__showcase.is-reverse {
-    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
-    grid-template-areas: 'copy media';
-  }
-
-  .mkt-pf.fx .mkt-pf__showcase-media {
-    border-bottom: 0;
-    border-right: 1px solid var(--fx-line);
-  }
-
-  .mkt-pf.fx .mkt-pf__showcase.is-reverse .mkt-pf__showcase-media {
-    border-right: 0;
-    border-left: 1px solid var(--fx-line);
-  }
-
-  .mkt-pf.fx .mkt-pf__showcase.is-reverse .mkt-pf__showcase-copy {
-    justify-self: start;
-  }
-}
-
-/* ——— Proof table ——— */
-.mkt-pf.fx .mkt-pf__proof {
-  max-width: 60rem;
-  margin: 0 auto;
-}
-
-.mkt-pf.fx .mkt-pf__proof-scroll {
-  border: 1px solid var(--fx-line);
-  border-radius: var(--fx-radius);
-  background: #fff;
-  box-shadow: none;
-}
-
-.mkt-pf.fx .mkt-pf__proof-table thead th {
-  background: var(--fx-tint);
-}
-
-/* ——— Steps ——— */
-.mkt-pf.fx .mkt-pf__steps {
+.mkt-pf__step { padding: var(--gutter) var(--gutter) 3.5rem; }
+.mkt-pf__step-num {
   display: grid;
-  gap: 1px;
-  border-top: 1px solid var(--fx-line);
-}
-
-.mkt-pf.fx .mkt-pf__steps::before {
-  content: none;
-}
-
-.mkt-pf.fx .mkt-pf__step {
-  display: block;
-  min-height: 0;
-  padding: clamp(1.5rem, 2.6vw, 2.1rem) var(--fx-gut) clamp(1.75rem, 3vw, 2.5rem);
-  border-bottom: 0;
-  background: #fff;
-}
-
-.mkt-pf.fx .mkt-pf__step-index {
-  display: block;
-  height: auto;
-}
-
-.mkt-pf.fx .mkt-pf__step-num {
-  display: block;
-  min-width: 0;
-  height: auto;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: none;
-  font-size: 0.82rem;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  margin-bottom: 3.5rem;
+  border-radius: 10px;
+  background: #7c3aed;
+  color: #fff;
+  font-size: 0.9375rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  color: var(--mkt-violet);
-  line-height: 1.2;
 }
 
-.mkt-pf.fx .mkt-pf__step-body {
-  padding: 0;
-}
+/* ---------- Title beside a list: questions, related pages ---------- */
 
-.mkt-pf.fx .mkt-pf__step-title {
-  margin: 1.1rem 0 0;
-  font-size: 1.08rem;
-  font-weight: 600;
-  line-height: 1.35;
-  letter-spacing: -0.018em;
-}
-
-.mkt-pf.fx .mkt-pf__step-copy {
-  max-width: none;
-  margin: 0.55rem 0 0;
-  font-size: 0.95rem;
-  line-height: 1.6;
-  color: var(--fx-muted);
-}
-
-/* ——— Related links ——— */
-.mkt-pf.fx .mkt-pf__related {
-  display: grid;
-  gap: 1px;
-  margin-top: 0;
-}
-
-.mkt-pf.fx .mkt-pf__related-link {
-  padding: 1.15rem var(--fx-gut);
-  border: 0;
-  border-radius: 0;
-  background: #fff;
-  box-shadow: var(--fx-cell-lines);
-  font-size: 0.95rem;
+.mkt-pf__split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
+.mkt-pf__split > .mkt-pf__h2 { padding: 2.5rem var(--gutter); }
+.mkt-pf__split > :last-child { border-left: 1px solid var(--line); background: #fff; }
+.mkt-pf__related {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 5.5rem;
+  padding: 1rem var(--gutter);
+  color: var(--ink);
+  font-size: 1.0625rem;
   font-weight: 500;
-  color: var(--mkt-ink);
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+  text-decoration: none;
+}
+.mkt-pf__related svg { flex-shrink: 0; width: 1rem; height: 1rem; color: var(--grey); transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1); }
+.mkt-pf__related:hover svg { transform: translateX(3px); }
+.mkt-pf .mkt-pf__cells > a:focus-visible { outline-offset: -4px; }
+
+.mkt-pf .mkt-pf__split > .mkt-faq { width: auto; margin: 0; padding-block: 1.25rem; border: 0; border-left: 1px solid var(--line); border-radius: 0; }
+.mkt-pf .mkt-faq__item.is-open { background: none; }
+.mkt-pf .mkt-faq__trigger { padding: 1.4rem var(--gutter); }
+.mkt-pf .mkt-faq__q,
+.mkt-pf .mkt-faq__item .mkt-faq__q,
+.mkt-pf .mkt-faq__item.is-open .mkt-faq__q { color: var(--ink); font-size: 1.125rem; letter-spacing: -0.03em; }
+.mkt-pf .mkt-faq__a { max-width: 44rem; padding: 0 calc(var(--gutter) + 2.5rem) 1.6rem var(--gutter); color: var(--muted); font-size: 1rem; line-height: 1.55; }
+
+/* ---------- Smaller screens ---------- */
+
+@media (max-width: 1023px) {
+  .mkt-pf__showcase > .mkt-pf__frame,
+  .mkt-pf__showcase.is-reverse > .mkt-pf__frame { gap: 2rem; }
+  .mkt-pf__cells--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mkt-pf__step { padding-bottom: 2.5rem; }
+  .mkt-pf__step-num { margin-bottom: 2rem; }
 }
 
-.mkt-pf.fx .mkt-pf__related-link:hover {
-  background: var(--fx-tint);
-  color: var(--fx-deep);
-  transform: none;
+/* The COD film changes to its portrait cut earlier than the others (DemoProductVideoFrame, NARROW). */
+@media (max-width: 900px) {
+  .mkt-pf__film:has(.demo-video-glow--portrait-m) { width: min(100%, 560px); aspect-ratio: 4 / 5; }
 }
 
 @media (max-width: 899px) {
-  .mkt-pf.fx .mkt-pf__section {
-    --fx-sec-y: clamp(2.75rem, 9vw, 3.75rem);
-  }
-
-  .mkt-pf.fx .mkt-pf__section.fx-sec--flush {
-    padding: 0;
-  }
-
-  .mkt-pf.fx .mkt-pf__bento {
-    --fx-cols: 1;
-  }
-
-  .mkt-pf.fx .mkt-pf__tile-visual {
-    aspect-ratio: 1 / 1;
-  }
+  .mkt-pf__head { flex-direction: column; align-items: flex-start; }
+  .mkt-pf__head--center { align-items: center; }
+  .mkt-pf__head-sub { flex: none; max-width: 36rem; }
+  .mkt-pf .ps-copy { padding: 1.5rem var(--gutter); border-right: 0; border-bottom: 1px solid var(--line); }
+  .mkt-pf__split { grid-template-columns: minmax(0, 1fr); }
+  .mkt-pf__split > .mkt-pf__h2 { padding-block: 3.5rem 1.75rem; border-bottom: 1px solid var(--line); }
+  .mkt-pf .mkt-pf__split > :last-child { border-left: 0; }
+  .mkt-pf .mkt-pf__split > .mkt-faq { padding-block: 0; }
+  .mkt-pf__related { min-height: 4rem; }
 }
 
-@media (min-width: 640px) and (max-width: 899px) {
-  .mkt-pf.fx .mkt-pf__bento {
-    --fx-cols: 2;
-  }
+@media (max-width: 767px) {
+  .mkt-pf { --gutter: 1.25rem; }
+  .mkt-pf__frame { border-inline: 0; }
+  .mkt-pf__head { gap: 0.9rem; padding-block: 3.5rem 1.75rem; }
 
-  .mkt-pf.fx .mkt-pf__bento > :last-child:nth-child(odd) {
-    grid-column: span 2;
-  }
+  .mkt-pf__hero { padding: calc(var(--mkt-nav-h, 5rem) + 2.25rem) 1rem 2rem; }
+  .mkt-pf__title { font-size: clamp(1.875rem, 9vw, 2.5rem); }
+  .mkt-pf__sub { font-size: 1.0625rem; }
+  /* Phones get the portrait cut (clips.tsx PHONE_HERO). */
+  .mkt-pf__film { aspect-ratio: 4 / 5; margin-top: 2rem; border-radius: 16px; }
+  .mkt-pf__trusted .home-trust-logos { flex-direction: column; gap: 0.75rem; }
+  .mkt-pf__trusted .home-trust-logos__viewport { width: 100%; }
 
-  .mkt-pf.fx .mkt-pf__bento > :last-child:nth-child(odd) .mkt-pf__tile-visual {
-    aspect-ratio: 16 / 9;
-  }
+  .mkt-pf__clip { border-radius: 16px; }
+  .mkt-pf__cells { grid-template-columns: minmax(0, 1fr); }
+
+  .mkt-pf__showcase > .mkt-pf__frame,
+  .mkt-pf__showcase.is-reverse > .mkt-pf__frame { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; padding-bottom: 2.25rem; }
+  .mkt-pf__showcase.is-reverse .mkt-pf__clip { order: 0; }
+  .mkt-pf__showcase .mkt-pf__showcase-copy { padding: 0; }
+  .mkt-pf__showcase-copy .mkt-pf__copy { font-size: 1.0625rem; }
+
+  .mkt-pf__step { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1rem; padding-block: 1.5rem; }
+  .mkt-pf__step-num { grid-row: span 2; margin: 0; }
+
+  /* Each row of the table becomes a block: name, then label and value pairs. */
+  .mkt-pf__table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .mkt-pf__table :is(tbody, tr, th, td) { display: block; }
+  .mkt-pf__table tr { padding: 1.1rem var(--gutter); border-bottom: 1px solid var(--line); }
+  .mkt-pf__table tbody :is(th, td):nth-child(n) { padding: 0; border: 0; }
+  .mkt-pf__table tbody td:nth-child(n) { margin-top: 0.35rem; }
+  .mkt-pf__table .is-strong,
+  .mkt-pf__table .is-strong > * { background: #f5f0ff; }
 }
 
+@media (max-width: 640px) {
+  .mkt-pf__clip.is-wide { aspect-ratio: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkt-pf__related svg { transition: none; }
+}

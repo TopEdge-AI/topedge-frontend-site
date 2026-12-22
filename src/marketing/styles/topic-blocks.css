@@ -25,10 +25,9 @@
 }
 
 .mkt-toc__label {
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
   color: var(--mkt-violet);
   margin: 0 0 0.75rem;
 }
@@ -150,10 +149,9 @@
 }
 
 .mkt-spec__row--head .mkt-spec__cell {
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
   color: var(--mkt-ink);
 }
 
@@ -167,14 +165,14 @@
 .mkt-spec__note {
   display: block;
   margin-top: 0.3rem;
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   line-height: 1.5;
   color: var(--mkt-faint);
 }
 
 .mkt-spec__footnote {
   margin: 0.9rem 0 0;
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   line-height: 1.6;
   color: var(--mkt-faint);
 }
@@ -228,10 +226,9 @@
   .mkt-spec__cell[data-col]::before {
     content: attr(data-col);
     display: block;
-    font-size: 0.68rem;
+    font-size: 0.875rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    letter-spacing: -0.01em;
     color: var(--mkt-faint);
     margin-bottom: 0.15rem;
   }
@@ -288,7 +285,7 @@
   background: #ffffff;
   border: 1px solid #e2d8f8;
   color: var(--mkt-violet);
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
@@ -303,7 +300,7 @@
 
 .mkt-steps__body {
   margin: 0.3rem 0 0;
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   line-height: 1.6;
   color: var(--mkt-body-2);
 }
@@ -315,10 +312,9 @@
   border-radius: 999px;
   background: #ffffff;
   border: 1px solid var(--mkt-border);
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 500;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
   color: var(--mkt-muted);
 }
 
@@ -359,7 +355,7 @@
 
 .mkt-figs__label {
   margin: 0.5rem 0 0;
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   line-height: 1.55;
   color: var(--mkt-body-2);
   flex: 1;
@@ -367,7 +363,7 @@
 
 .mkt-figs__cite {
   margin: 0.85rem 0 0;
-  font-size: 0.74rem;
+  font-size: 0.875rem;
   line-height: 1.5;
   color: var(--mkt-faint);
 }
@@ -419,10 +415,9 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
   margin: 0 0 0.85rem;
 }
 
@@ -531,7 +526,7 @@
   background: #ffffff;
   border: 1px solid #ddd6fe;
   color: var(--mkt-violet);
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   text-decoration: none;
   transition: border-color 0.15s ease, transform 0.15s ease;
@@ -580,7 +575,7 @@
 
 .fx .mkt-toc__label {
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: -0.01em;
   color: var(--fx-muted);
 }
 
@@ -732,9 +727,9 @@
 .mkt-topic.fx .mkt-spec__row--head .mkt-spec__cell {
   padding-top: 0.9rem;
   padding-bottom: 0.9rem;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: -0.01em;
   color: var(--fx-muted);
 }
 
@@ -749,14 +744,14 @@
 }
 
 .mkt-topic.fx .mkt-spec__note {
-  font-weight: 400;
+  font-weight: 450;
   color: var(--fx-muted);
 }
 
 .mkt-topic.fx .mkt-topic__article .mkt-spec__footnote {
   max-width: 46rem;
   margin: 1.1rem auto 0;
-  font-size: 0.84rem;
+  font-size: 0.9375rem;
   text-align: center;
   color: var(--fx-muted);
 }
@@ -793,7 +788,7 @@
 
   .mkt-topic.fx .mkt-spec__cell[data-col]::before {
     margin-bottom: 0.2rem;
-    letter-spacing: 0.08em;
+    letter-spacing: -0.01em;
     color: var(--fx-muted);
   }
 }
@@ -878,7 +873,7 @@
 
 .mkt-topic.fx .mkt-steps__n::before {
   content: counter(topic-step, decimal-leading-zero);
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   color: var(--mkt-violet);
@@ -906,8 +901,8 @@
   padding: 0.22rem 0.65rem;
   border: 1px solid var(--fx-line);
   background: var(--fx-tint);
-  font-size: 0.7rem;
-  letter-spacing: 0.06em;
+  font-size: 0.875rem;
+  letter-spacing: -0.01em;
   color: var(--fx-muted);
 }
 
@@ -937,7 +932,7 @@
   margin: 1.1rem 0 0;
   padding-top: 0.9rem;
   border-top: 1px solid var(--fx-line);
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   line-height: 1.55;
   color: var(--fx-muted);
 }
@@ -962,8 +957,8 @@
 
 .mkt-topic.fx .mkt-check__head {
   margin: 0 0 1.15rem;
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
+  font-size: 0.875rem;
+  letter-spacing: -0.01em;
 }
 
 .mkt-topic.fx .mkt-check__list {

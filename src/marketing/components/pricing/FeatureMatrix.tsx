@@ -106,7 +106,6 @@ export default function FeatureMatrix({
       <motion.div {...rise(0)}>
         <PricingSectionHead
           id="mkt-compare-title"
-          eyebrow="Comparison"
           title="Compare"
           highlight="all plans"
           sub="Volume and journey powers change by tier, everything else stays on every plan."

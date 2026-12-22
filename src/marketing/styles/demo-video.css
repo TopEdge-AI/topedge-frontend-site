@@ -1,341 +1,38 @@
-/* Product demo videos — frameless (no macOS chrome / traffic lights) */
+/*
+ * Product films that play on their own: ProductDemoVideo (features hub) and
+ * DemoProductVideoFrame (COD confirmation hero). Decorative, so they never take the wheel or a tap.
+ */
 
-.mkt-demo-video {
-  width: 100%;
-  display: block;
-  /* Decorative autoplay — never steal wheel/trackpad from Lenis */
-  pointer-events: none;
-  touch-action: pan-y;
-}
-
+.mkt-demo-video { width: 100%; pointer-events: none; }
 .mkt-demo-video__frame {
   position: relative;
-  width: 100%;
-  margin: 0 auto;
-  aspect-ratio: 16 / 9;
-  border-radius: 16px;
   overflow: hidden;
-  background: #fff;
-  border: 3px solid #7c3aed;
-  box-shadow:
-    0 8px 24px -14px rgba(15, 23, 42, 0.12),
-    0 0 0 1px rgba(124, 58, 237, 0.08);
-}
-
-.mkt-demo-video__el {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  background: transparent;
-  pointer-events: none;
-}
-
-@media (max-width: 900px) {
-  .mkt-demo-video__frame {
-    border-radius: 14px;
-  }
-}
-
-@media (max-width: 640px) {
-  .mkt-demo-video__frame {
-    border-radius: 12px;
-  }
-}
-
-/* ——— Glow video (hero + sticky moments) ——— */
-.demo-video-glow {
-  --video-border: #7c3aed;
-  --video-glow: rgba(124, 58, 237, 0.16);
-  --video-glow-soft: rgba(167, 139, 250, 0.12);
-  --video-glow-strong: rgba(124, 58, 237, 0.42);
-  --video-glow-mid: rgba(167, 139, 250, 0.28);
-  position: relative;
-  width: min(100%, 1040px);
-  max-width: 1040px;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 0;
-  overflow: visible;
-  /* Decorative autoplay — never steal wheel/trackpad from Lenis */
-  pointer-events: none;
-  touch-action: pan-y;
-  -webkit-user-select: none;
-  user-select: none;
-}
-
-.demo-video-glow--hero {
-  width: min(100%, 920px);
-  max-width: 920px;
-}
-
-.demo-video-glow[data-glow='violet'] {
-  --video-border: #7c3aed;
-  --video-glow: rgba(124, 58, 237, 0.18);
-  --video-glow-soft: rgba(167, 139, 250, 0.12);
-  --video-glow-strong: rgba(124, 58, 237, 0.48);
-  --video-glow-mid: rgba(167, 139, 250, 0.3);
-}
-
-.demo-video-glow[data-glow='emerald'] {
-  --video-border: #6ee7b7;
-  --video-glow: rgba(16, 185, 129, 0.16);
-  --video-glow-soft: rgba(52, 211, 153, 0.1);
-  --video-glow-strong: rgba(16, 185, 129, 0.46);
-  --video-glow-mid: rgba(52, 211, 153, 0.3);
-}
-
-.demo-video-glow[data-glow='sky'] {
-  --video-border: #7dd3fc;
-  --video-glow: rgba(14, 165, 233, 0.16);
-  --video-glow-soft: rgba(56, 189, 248, 0.1);
-  --video-glow-strong: rgba(14, 165, 233, 0.46);
-  --video-glow-mid: rgba(56, 189, 248, 0.3);
-}
-
-.demo-video-glow[data-glow='amber'] {
-  --video-border: #fcd34d;
-  --video-glow: rgba(245, 158, 11, 0.16);
-  --video-glow-soft: rgba(251, 191, 36, 0.1);
-  --video-glow-strong: rgba(245, 158, 11, 0.44);
-  --video-glow-mid: rgba(251, 191, 36, 0.28);
-}
-
-.demo-video-glow[data-glow='rose'] {
-  --video-border: #fda4af;
-  --video-glow: rgba(244, 63, 94, 0.16);
-  --video-glow-soft: rgba(251, 113, 133, 0.1);
-  --video-glow-strong: rgba(244, 63, 94, 0.42);
-  --video-glow-mid: rgba(251, 113, 133, 0.28);
-}
-
-.demo-video-glow[data-glow='indigo'] {
-  --video-border: #a5b4fc;
-  --video-glow: rgba(99, 102, 241, 0.16);
-  --video-glow-soft: rgba(129, 140, 248, 0.1);
-  --video-glow-strong: rgba(99, 102, 241, 0.46);
-  --video-glow-mid: rgba(129, 140, 248, 0.3);
-}
-
-/* Accent color rising from the bottom edge only */
-.demo-video-glow::before {
-  content: '';
-  position: absolute;
-  z-index: 0;
-  left: 50%;
-  bottom: -10%;
-  width: min(92%, 820px);
-  height: 38%;
-  transform: translateX(-50%);
-  pointer-events: none;
-  border-radius: 50%;
-  background:
-    radial-gradient(
-      ellipse 70% 75% at 50% 100%,
-      var(--video-glow-strong) 0%,
-      var(--video-glow-mid) 40%,
-      transparent 72%
-    );
-  filter: blur(28px);
-  opacity: 0.45;
-}
-
-.demo-video-glow::after {
-  content: '';
-  position: absolute;
-  z-index: 0;
-  left: 50%;
-  bottom: 0;
-  width: min(72%, 620px);
-  height: 26%;
-  transform: translateX(-50%);
-  pointer-events: none;
-  border-radius: 999px;
-  background: linear-gradient(
-    180deg,
-    transparent 0%,
-    var(--video-glow-soft) 50%,
-    var(--video-glow-mid) 100%
-  );
-  filter: blur(14px);
-  opacity: 0.4;
-}
-
-.demo-video-glow__frame {
-  position: relative;
-  z-index: 1;
-  width: 100%;
   aspect-ratio: 16 / 9;
-  line-height: 0;
-  border-radius: 14px;
-  overflow: hidden;
-  background: #fff;
-  border: 3px solid var(--video-border);
-  box-shadow:
-    0 8px 22px -16px rgba(15, 23, 42, 0.12),
-    0 18px 36px -28px var(--video-glow-mid);
+  border-radius: 20px;
+  background: #f8f7fa;
 }
+.mkt-demo-video__el { display: block; width: 100%; height: 100%; object-fit: cover; }
 
-.demo-video-glow__poster {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  background: #fff;
-  transition: opacity 0.35s ease;
-}
-
-.demo-video-glow__frame.is-ready .demo-video-glow__poster {
-  opacity: 0;
-  pointer-events: none;
-}
-
-.demo-video-glow__el {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  pointer-events: none;
-}
-
-/* Stills match video frame — 16:9 cover like demo videos. */
-.demo-video-glow__still {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-}
-
+/* The page's own frame sets the size and the corners. */
+.demo-video-glow { position: absolute; inset: 0; pointer-events: none; }
+.demo-video-glow__frame { position: absolute; inset: 0; }
+.demo-video-glow__frame :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .demo-video-glow__play {
   position: absolute;
-  z-index: 4;
-  left: 50%;
   top: 50%;
-  transform: translate(-50%, -50%);
-  min-width: 7.5rem;
+  left: 50%;
   min-height: 2.75rem;
-  padding: 0.65rem 1.15rem;
+  padding: 0 1.15rem;
   border: 0;
   border-radius: 999px;
-  background: rgba(15, 23, 42, 0.82);
+  background: rgb(11 9 16 / 0.72);
   color: #fff;
-  font: 600 0.875rem/1.2 Inter, system-ui, sans-serif;
-  letter-spacing: 0.01em;
+  font: 500 1rem/1 var(--mkt-font);
   cursor: pointer;
-  /* Parent glow shell is pointer-events:none for Lenis — re-enable for the CTA */
   pointer-events: auto;
-  touch-action: manipulation;
-  backdrop-filter: blur(8px);
-  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.28);
+  transform: translate(-50%, -50%);
 }
 
-.demo-video-glow__play:focus-visible {
-  outline: 2px solid #8b5cf6;
-  outline-offset: 3px;
-}
-
-@media (max-width: 720px) {
-  .demo-video-glow__frame {
-    border-radius: 12px;
-  }
-
-  .demo-video-glow::before {
-    bottom: -8%;
-    height: 32%;
-    filter: blur(20px);
-    opacity: 0.35;
-  }
-
-  .demo-video-glow::after {
-    height: 22%;
-    filter: blur(10px);
-    opacity: 0.3;
-  }
-}
-
-@media (max-width: 640px) {
-  .demo-video-glow {
-    width: 100%;
-    max-width: 100%;
-    overflow: hidden;
-  }
-
-  .demo-video-glow__frame {
-    border-width: 2px;
-    border-radius: 12px;
-  }
-
-  .demo-video-glow__still,
-  .mkt-demo-video__frame {
-    aspect-ratio: 16 / 9;
-  }
-
-  .demo-video-glow__el {
-    max-width: 100%;
-  }
-}
-
-@media (min-width: 960px) {
-  .home-hero__visual .demo-video-glow {
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .demo-video-glow::before,
-  .demo-video-glow::after {
-    filter: blur(18px);
-    opacity: 0.7;
-  }
-}
-
-/* ——— Stills, cropped rather than shrunk, on a phone ———
-   A 1400px dashboard inside a 350px 16:9 frame is a picture of a product too
-   small to read the product in. Below 768px these serve a 4:3 crop cut from
-   the still's real UI panel (scripts/make-mobile-crops.mjs), so the frame
-   matches the file and `cover` has nothing left to guess at. Videos are
-   exempt: the ones that matter ship their own `mobileSrc`. */
 @media (max-width: 767px) {
-  .demo-video-glow--still .demo-video-glow__frame {
-    aspect-ratio: 4 / 3;
-  }
-
-  .demo-video-glow--still .demo-video-glow__still {
-    aspect-ratio: auto;
-    object-position: center;
-  }
-}
-
-/* ——— Portrait phone films ———
-   Home films ship a 4:5 phone encode composed for a tall screen (bigger
-   objects, readable type) instead of a shrunken 16:9. Below 900px — the same
-   breakpoint as the <source media> that picks it — the frame turns 4:5. */
-@media (max-width: 900px) {
-  .demo-video-glow--portrait-m {
-    max-width: min(100%, 520px);
-    margin-inline: auto;
-  }
-
-  .demo-video-glow--portrait-m .demo-video-glow__frame {
-    aspect-ratio: 4 / 5;
-  }
-
-  .demo-video-glow--portrait-m .demo-video-glow__poster,
-  .demo-video-glow--portrait-m .demo-video-glow__el {
-    object-position: center;
-  }
+  .mkt-demo-video__frame { border-radius: 14px; }
 }

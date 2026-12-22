@@ -244,13 +244,84 @@ const SCENARIOS = {
       { from: 'shopper', text: 'That was quick, thank you' },
     ],
   },
+  warrantyRegister: {
+    pill: 'Register a warranty',
+    lead: 'One code on WhatsApp, and the warranty is registered.',
+    body: 'She uses the number she ordered with, on a mobile page. No app and no login.',
+    time: '5:10',
+    chat: [
+      { from: 'shop', title: 'Your code is 482 913', text: 'Use it to register the warranty for order #1042.', buttons: [{ label: 'Copy code' }] },
+      { from: 'shop', title: 'Warranty registered', text: 'Travel Backpack, order #1042. Message us here if you ever need to claim.' },
+      { from: 'shopper', text: 'That was easy, thanks' },
+    ],
+  },
+  warrantyClaim: {
+    pill: 'Claim status',
+    lead: 'The claim stays tied to the order she bought.',
+    body: 'Status updates reach her as WhatsApp utility messages, so nobody chases a spreadsheet.',
+    time: '5:22',
+    chat: [
+      { from: 'shopper', text: 'The zip on my backpack broke' },
+      { from: 'shop', text: 'Sorry about that, Priya. A claim is open on order #1042.' },
+      { from: 'shop', title: 'Update on your claim', text: 'Your claim for the Travel Backpack now has a teammate working on it.', buttons: [{ label: 'See claim status', link: true }] },
+      { from: 'shopper', text: 'Good, thank you' },
+    ],
+  },
+  warrantyPerson: {
+    pill: 'Your team replies',
+    lead: 'The teammate on the claim already has the order.',
+    body: 'Your team assigns and closes warranty work beside Live Chat, with the same order context.',
+    time: '5:40',
+    chat: [
+      { from: 'shopper', text: 'Any news on my backpack claim?' },
+      { from: 'note', text: 'Aditi joined the chat' },
+      { from: 'shop', agent: 'Aditi', text: 'Hi Priya, I have your claim and order #1042 open. We will fix the zip.' },
+      { from: 'shopper', text: 'Perfect' },
+    ],
+  },
+  codRule: {
+    pill: 'COD question',
+    lead: 'She writes “COD”. The right person answers.',
+    body: 'A keyword rule assigns the chat before anyone digs through the inbox.',
+    time: '3:05',
+    chat: [
+      { from: 'shopper', text: 'I need to change my COD order' },
+      { from: 'note', text: 'Rahul joined the chat' },
+      { from: 'shop', agent: 'Rahul', text: 'Hi Priya, I look after COD orders. I have #1042 open. What should we change?' },
+      { from: 'shopper', text: 'Size M to L please' },
+    ],
+  },
+  refundRule: {
+    pill: 'Refund request',
+    lead: 'Refunds go to the person who owns refunds.',
+    body: 'Match the word or the intent, then assign or escalate. The thread history comes along.',
+    time: '3:18',
+    chat: [
+      { from: 'shopper', text: 'refund kab milega?' },
+      { from: 'note', text: 'Neha joined the chat' },
+      { from: 'shop', agent: 'Neha', text: 'Hi Priya, Neha from refunds. Let me check #1042 for you.' },
+      { from: 'shopper', text: 'ok, thank you' },
+    ],
+  },
+  vipRule: {
+    pill: 'VIP shopper',
+    lead: 'Your best shoppers skip the line.',
+    body: 'High-LTV shoppers route when you say so. Bots stay quiet until your teammate releases the chat.',
+    time: '3:30',
+    chat: [
+      { from: 'shopper', text: 'Hi, can I get two shirts by Friday?' },
+      { from: 'note', text: 'Aditi joined the chat' },
+      { from: 'shop', agent: 'Aditi', text: 'Hi Priya, good to see you again. Tell me the sizes and I will check.' },
+      { from: 'shopper', text: 'One M, one L' },
+    ],
+  },
 } satisfies Record<string, Omit<PhoneScenario, 'id'>>;
 
 type ScenarioId = keyof typeof SCENARIOS;
 
 const pick = (...ids: ScenarioId[]): PhoneScenario[] => ids.map((id) => ({ id, ...SCENARIOS[id] }));
 
-/** Feature pages keep the violet stage (docs/DESIGN-SYSTEM.md, rule 3). */
+/** Pages with a shopper-facing chat. The stage takes the page's own tone (ProductFeaturePage). */
 export const PAGE_PHONE: Partial<Record<ProductPageId, PhoneScenario[]>> = {
   journeys: pick('cart', 'orderConfirmed', 'shipped'),
   'cod-confirmation': pick('codConfirm', 'codPrepaid', 'codCancel'),
@@ -259,6 +330,8 @@ export const PAGE_PHONE: Partial<Record<ProductPageId, PhoneScenario[]>> = {
   'flow-builder': pick('trackOrder', 'changeAddress', 'handoff'),
   'intent-detection': pick('hinglish', 'returnIntent', 'personIntent'),
   'ai-brain': pick('sizeQuestion', 'policyQuestion', 'agentTakeover'),
+  'chat-rules': pick('codRule', 'refundRule', 'vipRule'),
+  warranty: pick('warrantyRegister', 'warrantyClaim', 'warrantyPerson'),
 };
 
 type HomeScenario = PhoneScenario & { tone: DitherTone; href: string; cta: string };

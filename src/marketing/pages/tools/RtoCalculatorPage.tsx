@@ -123,7 +123,7 @@ export default function RtoCalculatorPage() {
         subtitle: 'Switch on WhatsApp COD confirmation on your Shopify store today. Free for 14 days.',
       }}
     >
-      <CostCalculator calc="rto-cost">
+      <CostCalculator calc="rto-cost" tone="coral">
         <p>
           At 1,000 orders a month, 60% of them COD and a 26% RTO rate on COD, about 156 parcels come
           back. That is ₹28,080 to ₹37,440 a month in direct logistics, while confirming all 600 COD

@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
+import DitherCanvas from '../components/effects/DitherCanvas';
 import { COMPARE_ALTERNATIVES } from '../data/compareAlternatives';
 import { breadcrumbJsonLd, organizationJsonLd, webPageJsonLd } from '../data/pageSeo';
 import { updatedKicker } from '../data/contentDates';
@@ -113,6 +114,17 @@ export default function CompareAlternativesPage() {
             <ProofBadges compact />
           </div>
         </header>
+
+        <div className="mkt-cmp-alt__wall fx-row" aria-hidden>
+          <DitherCanvas tone="violet" interactive />
+          {COMPARE_ALTERNATIVES.slice(0, 5).map((a) => (
+            <img key={a.name} src={a.logo} alt="" width={76} height={76} decoding="async" />
+          ))}
+          <img className="is-te" src="/logo.png" alt="" width={104} height={104} decoding="async" />
+          {COMPARE_ALTERNATIVES.slice(5).map((a) => (
+            <img key={a.name} src={a.logo} alt="" width={76} height={76} decoding="async" />
+          ))}
+        </div>
 
         {/*
           The decision table. This page was a logo directory with one line each

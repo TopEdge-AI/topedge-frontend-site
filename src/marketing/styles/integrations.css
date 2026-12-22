@@ -41,7 +41,7 @@
   border-radius: 999px;
   border: 1px solid #ebe4ff;
   background: #faf8ff;
-  font-size: 0.78rem;
+  font-size: 0.875rem;
   font-weight: 500;
   color: var(--int-violet-deep);
 }
@@ -320,7 +320,7 @@
 
 .mkt-int-card__kind {
   margin: 0.15rem 0 0;
-  font-size: 0.8rem;
+  font-size: 0.9375rem;
   font-weight: 500;
   color: var(--tint-ink);
 }
@@ -358,7 +358,7 @@
   padding-top: 0.95rem;
   width: 100%;
   border-top: 1px solid var(--int-line);
-  font-size: 0.86rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   color: var(--int-violet);
   text-decoration: none;
@@ -406,7 +406,7 @@
   border-radius: 999px;
   background: var(--int-violet);
   color: #fff;
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   box-shadow: 0 0 0 5px #efe7ff;
 }
@@ -459,10 +459,9 @@
 }
 
 .mkt-int-guide__label {
-  font-size: 0.72rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
   color: var(--int-violet);
 }
 
@@ -475,7 +474,7 @@
 
 .mkt-int-guide p {
   margin: 0.3rem 0 0;
-  font-size: 0.88rem;
+  font-size: 0.9375rem;
   line-height: 1.5;
   color: var(--int-muted);
 }
@@ -740,7 +739,7 @@
   padding: 0.14rem 0.55rem;
   border-radius: 999px;
   background: var(--fx-tint-2);
-  font-size: 0.74rem;
+  font-size: 0.875rem;
   font-weight: 500;
   line-height: 1.5;
   color: var(--fx-deep);
@@ -827,7 +826,7 @@
   border-radius: 0;
   background: none;
   box-shadow: none;
-  font-size: 0.82rem;
+  font-size: 0.9375rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   line-height: 1.2;
@@ -879,9 +878,9 @@
 .mkt-int.fx .mkt-int-guide__label {
   display: block;
   padding-right: 1.5rem;
-  font-size: 0.75rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: -0.01em;
   color: var(--mkt-violet);
 }
 

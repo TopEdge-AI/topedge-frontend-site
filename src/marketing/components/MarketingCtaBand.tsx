@@ -1,12 +1,12 @@
 import type { ReactNode } from 'react';
-import { ArrowRight } from 'lucide-react';
 import { PrimaryButton, GhostButton } from './ui';
 import { highlightTitle } from '../lib/highlight';
+import DitherCanvas from './effects/DitherCanvas';
 
 /**
- * The closing call to action, the same card on every page: dithered violet at
- * both edges fading out toward the middle, a centred two-line title with the
- * second line highlighted, one grey line, then the buttons.
+ * The closing call to action, the same card on every page: the homepage's ink
+ * card with the live dither, copy on the left, and on the right either the
+ * linked Shopify, TopEdge AI and WhatsApp tiles or whatever `children` holds.
  *
  * A plain-string `title` gets its closing phrase highlighted on its own line
  * (`highlight` picks the phrase; the last two words by default). Pass `actions`
@@ -39,7 +39,7 @@ export default function MarketingCtaBand({
   secondaryLabel?: string;
   secondaryTo?: string;
   secondaryHref?: string;
-  /** Phrase in a plain-string `title` to carry the lilac highlight; defaults to the last two words. */
+  /** Phrase in a plain-string `title` to set in grey; defaults to the last two words. */
   highlight?: string;
   /** Replaces the default buttons. */
   actions?: ReactNode;
@@ -49,14 +49,15 @@ export default function MarketingCtaBand({
   label?: string;
   /** `inline` sits inside a content column (a blog post, a pricing page) instead of spanning the page. */
   variant?: 'page' | 'inline';
-  /** Extra content under the buttons, such as a published review. */
+  /** Replaces the app tiles on the right, such as a published review. */
   children?: ReactNode;
 }) {
-  const arrow = <ArrowRight size={16} aria-hidden />;
-
   return (
     <section className={variant === 'inline' ? 'mkt-cta mkt-cta--inline' : 'mkt-cta'} aria-label={label} data-section="cta-band">
       <div className="mkt-cta__card">
+        <div className="mkt-cta__backdrop" aria-hidden>
+          <DitherCanvas tone="ink" shape="side" interactive />
+        </div>
         <div className="mkt-cta__inner">
           {eyebrow ? <p className="mkt-cta__eyebrow">{eyebrow}</p> : null}
           <h2 className="mkt-cta__title">
@@ -68,11 +69,11 @@ export default function MarketingCtaBand({
               <>
                 {primaryHref ? (
                   <PrimaryButton href={primaryHref} className="mkt-cta__primary" trackId="cta_band.primary">
-                    {primaryLabel} {arrow}
+                    {primaryLabel}
                   </PrimaryButton>
                 ) : (
                   <PrimaryButton to={primaryTo} className="mkt-cta__primary" trackId="cta_band.primary">
-                    {primaryLabel} {arrow}
+                    {primaryLabel}
                   </PrimaryButton>
                 )}
                 {secondaryLabel && (secondaryHref || secondaryTo) ? (
@@ -90,7 +91,21 @@ export default function MarketingCtaBand({
             )}
           </div>
           {meta ? <p className="mkt-cta__meta">{meta}</p> : null}
-          {children}
+        </div>
+        <div className="mkt-cta__aside">
+          {children ?? (
+            <div className="mkt-cta__tiles" aria-hidden>
+              <span className="mkt-cta__tile">
+                <img src="/platforms/shopify.svg" alt="" width={44} height={44} loading="lazy" decoding="async" />
+              </span>
+              <span className="mkt-cta__tile mkt-cta__tile--brand">
+                <img src="/logo.png" alt="" width={76} height={76} loading="lazy" decoding="async" />
+              </span>
+              <span className="mkt-cta__tile">
+                <img src="/platforms/whatsapp.svg" alt="" width={44} height={44} loading="lazy" decoding="async" />
+              </span>
+            </div>
+          )}
         </div>
       </div>
     </section>

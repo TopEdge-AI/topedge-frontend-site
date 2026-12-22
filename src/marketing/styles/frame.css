@@ -452,11 +452,15 @@
 
 /* ——— The closing CTA card sits inside the frame on framed pages ——— */
 .fx .mkt-cta {
-  padding: clamp(1rem, 2vw, 1.5rem);
+  padding: clamp(1.25rem, 4vw, 3.5rem) clamp(0.75rem, 2vw, 1.5rem);
 }
 
 .fx .mkt-cta__card {
   width: 100%;
+}
+
+.fx .mkt-cta--inline {
+  padding: 0;
 }
 
 /* ——— The shared FAQ accordion, framed: rows with hairlines, not cards ——— */
@@ -485,16 +489,11 @@
 }
 
 .fx .mkt-faq__trigger {
-  padding: 1.2rem 1.4rem;
-}
-
-.fx .mkt-faq__q {
-  font-size: 1.02rem;
+  padding: 1.3rem 1.5rem;
 }
 
 .fx .mkt-faq__a {
-  padding: 0 1.4rem 1.3rem;
-  font-size: 0.97rem;
+  padding: 0 1.5rem 1.4rem;
   color: var(--fx-body);
 }
 

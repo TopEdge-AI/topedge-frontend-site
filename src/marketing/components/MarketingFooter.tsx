@@ -199,24 +199,22 @@ const socials = [
 ];
 
 /**
- * Minimal site footer: brand, contact and the social row on the left, sitemap
- * on the right. The newsletter form came out at the owner's request — it was
+ * Minimal site footer: brand, contact and social links in one row, the
+ * sitemap under it, then ratings and legal. The newsletter form came out at the owner's request — it was
  * the only thing in the footer asking for something rather than giving a way
- * through, and the social links now sit under the WhatsApp line where someone
- * already looking for a way to reach us will find them.
+ * through, and the social links sit beside the contact details.
  */
 export default function MarketingFooter() {
   return (
     <footer className="mkt-foot" aria-label="Site footer">
       <div className="mkt-foot__shell">
-        <div className="mkt-foot__main">
           <div className="mkt-foot__brand" aria-label="Company details">
             <Link to="/" className="mkt-foot__logo" aria-label={`${COMPANY_BRAND_NAME} home`}>
               <img
                 src="/logo.png"
                 alt={`${COMPANY_BRAND_NAME} logo`}
-                width={28}
-                height={28}
+                width={36}
+                height={36}
                 className="mkt-foot__logo-mark"
                 decoding="async"
               />
@@ -256,9 +254,7 @@ export default function MarketingFooter() {
               </p>
             </div>
 
-            <div className="mkt-foot__social">
-              <p className="mkt-foot__social-label">Follow</p>
-              <ul className="mkt-foot__social-list">
+            <ul className="mkt-foot__social-list">
                 {socials.map(({ label, href, Icon }) => (
                   <li key={label}>
                     <a
@@ -272,8 +268,7 @@ export default function MarketingFooter() {
                     </a>
                   </li>
                 ))}
-              </ul>
-            </div>
+            </ul>
           </div>
 
           <nav className="mkt-foot__sitemap" aria-label="Sitemap">
@@ -313,7 +308,6 @@ export default function MarketingFooter() {
               </div>
             ))}
           </nav>
-        </div>
 
         <div className="mkt-foot__trust" aria-label="Ratings and platform partnerships">
           <p className="mkt-foot__trust-label">Trusted by merchants and platforms</p>

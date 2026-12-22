@@ -1,4 +1,5 @@
 import MarketingCtaBand from '../MarketingCtaBand';
+import { CompareAnswer, ComparePhone } from './CompareStage';
 import type { CompareHeading, CompareRefresh } from '../../data/compareRefresh';
 import { COMPANY_WHATSAPP_URL } from '../../legal/companyIdentity';
 
@@ -17,7 +18,6 @@ type Props = {
   refresh: CompareRefresh;
   name: string;
   logo: string;
-  logoAlt: string;
   part: 'top' | 'bottom';
 };
 
@@ -38,18 +38,16 @@ function Heading({ text, highlight }: CompareHeading) {
   );
 }
 
-export default function CompareRefreshed({ refresh, name, part }: Props) {
+export default function CompareRefreshed({ refresh, name, logo, part }: Props) {
   if (part === 'top') {
     return (
       <>
-        <section className="mkt-cmp__block mkt-cmp__block--answer fx-sec fx-sec--tight" aria-labelledby="cmp-answer">
-          <div className="mkt-cmp__answer">
-            <h2 id="cmp-answer" className="mkt-cmp__answer-label">
-              TopEdge AI vs {name}: the short answer
-            </h2>
-            <p>{refresh.verdict}</p>
-          </div>
-        </section>
+        <CompareAnswer
+          title={`TopEdge AI vs ${name}: the short answer`}
+          verdict={refresh.verdict}
+          peers={[{ name, logo }]}
+          rows={refresh.priceRows}
+        />
 
         <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-switch">
           <div className="mkt-cmp__block-head fx-head">
@@ -116,6 +114,8 @@ export default function CompareRefreshed({ refresh, name, part }: Props) {
   const read = dateLabel(refresh.updated);
   return (
     <>
+      <ComparePhone />
+
       <MarketingCtaBand
         variant="inline"
         label={`Try TopEdge AI instead of ${name}`}

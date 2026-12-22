@@ -56,7 +56,7 @@ export default function ToolsIndexPage() {
           />
 
           <div className="mkt-toolpage__hub">
-            <ul className="mkt-toolpage__tools fx-cells">
+            <ul className="mkt-toolpage__tools fx-cells fx-cells--2">
               <li className="is-feature">
                 <ToolCard tool={feature} />
               </li>
@@ -68,7 +68,7 @@ export default function ToolsIndexPage() {
             </ul>
             <p className="mkt-tool__privacy">
               No sign-up, no email, nothing to install.{' '}
-              <Link to="/contact" className="font-medium text-[#7C3AED] hover:underline">
+              <Link to="/contact">
                 Suggest a tool
               </Link>
             </p>

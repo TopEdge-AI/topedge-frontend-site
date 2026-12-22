@@ -9,6 +9,7 @@ import ProofBadges from '../components/ProofBadges';
 import ReviewPlatforms from '../components/ReviewPlatforms';
 import { COMPARE_REFRESH } from '../data/compareRefresh';
 import { formatUpdatedLabel } from '../data/contentDates';
+import DitherCanvas from '../components/effects/DitherCanvas';
 import '../styles/compare.css';
 
 const FEATURED = [
@@ -47,7 +48,7 @@ const FEATURED = [
       { src: '/marketing/compare/compare-logo-gupshup.svg', alt: 'Gupshup' },
     ],
     badge: 'Index',
-    tone: 'sky',
+    tone: 'coral',
   },
 ] as const;
 
@@ -186,15 +187,16 @@ export default function CompareIndexPage() {
           </h2>
           <div className="mkt-cmpx__featured fx-cells">
             {FEATURED.map((f) => (
-              <Link key={f.href} to={f.href} className={`mkt-cmpx-feat mkt-cmpx-feat--${f.tone}`}>
-                <div className="mkt-cmpx-feat__top">
+              <Link key={f.href} to={f.href} className="mkt-cmpx-feat">
+                <span className="mkt-cmpx-feat__stage">
+                  <DitherCanvas tone={f.tone} />
                   <span className="mkt-cmpx-feat__logos">
                     {f.logos.map((logo) => (
-                      <img key={logo.src} src={logo.src} alt={logo.alt} width={48} height={48} />
+                      <img key={logo.src} src={logo.src} alt={logo.alt} width={56} height={56} />
                     ))}
                   </span>
-                  <span className="mkt-cmpx-feat__badge">{f.badge}</span>
-                </div>
+                </span>
+                <span className="mkt-cmpx-feat__badge">{f.badge}</span>
                 <h3>{f.title}</h3>
                 <p>{f.body}</p>
                 <span className="mkt-cmpx-feat__cta">
@@ -218,7 +220,7 @@ export default function CompareIndexPage() {
               volume needs, not the entry plan.
             </p>
           </div>
-          <div className="mkt-cmpx__grid fx-cells fx-cells--5 fx-cells--bleed fx-cells--keep2">
+          <div className="mkt-cmpx__grid fx-cells fx-cells--4 fx-cells--bleed fx-cells--keep2">
             {competitors.map((c) => (
               <Link key={c.slug} to={`/compare/${c.slug}`} className="mkt-cmpx-card">
                 <span className="mkt-cmpx-card__logo">

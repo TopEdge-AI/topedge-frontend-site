@@ -1,7 +1,7 @@
 /**
  * Rendered film clips for feature-page slots (see docs/video/feature-library and
- * /video). Where a clip exists for a slot's image key it plays instead of the
- * coded scene; the coded scene stays as the fallback if the video can't play.
+ * /video). Where a clip exists for a slot it plays instead of the still image;
+ * the still stays as the fallback if the video can't play.
  *
  * Loading: nothing is fetched until the slot is near the viewport; the clip only
  * plays while visible; reduced-motion users get the result poster, no video.
@@ -14,7 +14,7 @@ type Clip = {
   base: string;
   /** Showcases ship a 1:1 cut for phones (the slot turns square there). */
   square?: boolean;
-  /** 16:9 heroes ship a 4:3 cut for phones (the hero frame turns 4:3 there). */
+  /** 16:9 heroes ship a portrait cut for phones (the hero frame turns 4:5 there). */
   hero?: boolean;
   /** Hero plays this home launch film on desktop (shared file, not a copy). */
   film?: string;
@@ -32,7 +32,7 @@ const V = '20261118a';
 /**
  * Every page's hero is a launch film (Remotion, film project src/k/site). Pages whose
  * story is also on the home page share that home film for desktop (`film`);
- * the rest have their own `h.mp4`. Each hero also has a 4:3 phone cut, `h-m.mp4`.
+ * the rest have their own `h.mp4`. Each hero also has a portrait phone cut, `h-m.mp4`.
  */
 type PageClips = { dir: string; film?: string; /** edition number in the hero's file names */ ed?: number; tiles: number; shows: number };
 const PAGES: Record<string, PageClips> = {
@@ -49,9 +49,6 @@ const PAGES: Record<string, PageClips> = {
   'profit-loss': { dir: 'profit', film: 'profit', tiles: 3, shows: 3 },
   'intent-detection': { dir: 'intent', film: 'intent', tiles: 3, shows: 3 },
 };
-
-/** True when every slot on the page plays a film, so the coded scenes need not load. */
-export const hasClips = (pageId: string) => pageId in PAGES;
 
 /** slot: 'h' | 't1'.. | 's1'.. */
 export function clipFor(pageId: string, slot: string): Clip | null {
@@ -103,7 +100,7 @@ function useMedia(q: string) {
  * Above-the-fold hero: the <video> is written straight into the HTML so the
  * browser starts it before any JavaScript runs (autoplay needs the `muted`
  * attribute, which React does not serialise, hence the raw markup). The browser
- * picks the 4:3 phone cut itself via <source media>. The poster is the film's
+ * picks the phone cut itself via <source media>. The poster is the film's
  * first frame, so poster → playback is seamless.
  */
 function HeroClip({ clip, label, fallback }: { clip: Clip; label: string; fallback: ReactNode }) {
@@ -147,7 +144,7 @@ function HeroClip({ clip, label, fallback }: { clip: Clip; label: string; fallba
   }, []);
 
   if (failed) return <>{fallback}</>;
-  return <div ref={box} className="fclip fclip--fill" role="img" aria-label={label} dangerouslySetInnerHTML={{ __html: html }} />;
+  return <div ref={box} className="fclip" role="img" aria-label={label} dangerouslySetInnerHTML={{ __html: html }} />;
 }
 
 export function FeatureClip({ clip, label, wide, fallback }: { clip: Clip; label: string; wide?: boolean; fallback: ReactNode }) {
@@ -199,7 +196,7 @@ function SlotClip({ clip, label, wide, fallback }: { clip: Clip; label: string; 
   if (failed) return <>{fallback}</>;
 
   return (
-    <div ref={box} className={`fclip${wide ? ' fclip--wide' : ' fclip--square'}${sq ? ' is-sq' : ''}`} role="img" aria-label={label}>
+    <div ref={box} className="fclip" role="img" aria-label={label}>
       {reduced ? (
         near ? <img className="fclip__media" src={mediaUrl(`${base}-result.jpg?v=${V}`)} alt="" decoding="async" /> : null
       ) : (

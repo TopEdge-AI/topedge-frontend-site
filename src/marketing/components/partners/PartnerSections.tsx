@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { BadgeCheck, Check, Gauge, Info, Link2, Users, Wallet } from 'lucide-react';
+import DitherCanvas from '../effects/DitherCanvas';
 import PartnerDashboardPreview from './PartnerDashboardPreview';
 import { inrAmountFromLabel, type CatalogPlan } from '../../lib/billingCatalog';
 import {
@@ -57,9 +58,8 @@ export function Reveal({
 }
 
 /**
- * Section heading, the same as every other section on the site: centred, light
- * weight, the second line carried by the lilac highlight, one short grey line
- * under it.
+ * Section heading, the same as every other section on the site: centred, the
+ * closing phrase in grey, one short line under it.
  */
 export function SecHead({
   id,
@@ -73,17 +73,17 @@ export function SecHead({
   sub?: string;
 }) {
   return (
-    <header className="pk-head">
-      <h2 className="pk-head__title" id={id}>
+    <header className="fx-head">
+      <h2 className="fx-head__title" id={id}>
         {title}
         {highlight ? (
           <>
             <br />
-            <span className="pk-head__hl">{highlight}</span>
+            <span>{highlight}</span>
           </>
         ) : null}
       </h2>
-      {sub ? <p className="pk-head__sub">{sub}</p> : null}
+      {sub ? <p className="fx-head__sub">{sub}</p> : null}
     </header>
   );
 }
@@ -101,7 +101,7 @@ const LOGOS = [
 
 export function PartnerLogos() {
   return (
-    <section className="pk-row pk-logos" aria-label="Shopify brands that use TopEdge AI">
+    <section className="pk-logos fx-row" aria-label="Shopify brands that use TopEdge AI">
       <p className="pk-logos__label">Used by Shopify brands across India</p>
       <ul className="pk-logos__list">
         {LOGOS.map((l) => (
@@ -124,12 +124,12 @@ export function PartnerStats() {
     { fig: `${PARTNER_COOKIE_DAYS} days`, label: 'Link tracking window' },
   ];
   return (
-    <section className="pk-row" aria-label="The offer in four numbers">
-      <ul className="pk-stats">
+    <section className="fx-row" aria-label="The offer in four numbers">
+      <ul className="pk-stats fx-cells fx-cells--4 fx-cells--keep2">
         {stats.map((s) => (
-          <li key={s.label} className="pk-stats__item">
-            <span className="pk-stats__fig">{s.fig}</span>
-            <span className="pk-stats__label">{s.label}</span>
+          <li key={s.label} className="fx-stat">
+            <span className="fx-stat__fig">{s.fig}</span>
+            <span className="fx-stat__label">{s.label}</span>
           </li>
         ))}
       </ul>
@@ -167,20 +167,21 @@ export function PartnerValue({ plans, trialDays }: { plans: CatalogPlan[]; trial
     },
   ];
   return (
-    <Reveal className="pk-sec" labelledBy="partners-why">
+    <Reveal className="pk-sec fx-sec" labelledBy="partners-why">
       <SecHead
         id="partners-why"
         title="A good recommendation."
         highlight="A lasting income."
         sub="You help Shopify brands pick the right tools. We make it worth your while."
       />
-      <div className="pk-value">
-        <div className="pk-frame">
-          <div className="pk-frame__inner">
-            <p className="pk-frame__title">
+      <div className="pk-value pk-bleed">
+        <div className="fr-stage">
+          <DitherCanvas tone="indigo" />
+          <div className="fr-card pk-dash">
+            <p className="pk-dash__title">
               One referral.
               <br />
-              <span className="pk-head__hl">Every payment after.</span>
+              <span>Every payment after.</span>
             </p>
             <PartnerDashboardPreview plans={plans} />
           </div>
@@ -188,9 +189,7 @@ export function PartnerValue({ plans, trialDays }: { plans: CatalogPlan[]; trial
         <ul className="pk-points">
           {points.map(({ icon: Icon, title, body }) => (
             <li key={title} className="pk-points__item">
-              <span className="pk-points__icon" aria-hidden>
-                <Icon size={18} strokeWidth={2} />
-              </span>
+              <Icon className="pk-points__icon" strokeWidth={1.8} aria-hidden />
               <div>
                 <h3 className="pk-points__title">{title}</h3>
                 <p className="pk-points__body">{body}</p>
@@ -204,21 +203,23 @@ export function PartnerValue({ plans, trialDays }: { plans: CatalogPlan[]; trial
 }
 
 /* ——— Tier ladder ——— */
+const TIER_TONES = ['sky', 'indigo', 'violet'] as const;
+
 export function PartnerTierLadder() {
   const reduceMotion = useReducedMotion();
   const animate = !reduceMotion && !isPrerender();
   const maxBp = Math.max(...PARTNER_TIERS.map((t) => t.rateBp));
   return (
-    <Reveal className="pk-sec" labelledBy="partners-tiers">
+    <Reveal className="pk-sec fx-sec" labelledBy="partners-tiers">
       <SecHead
         id="partners-tiers"
         title="Bring more brands."
         highlight="Earn a higher rate."
         sub="Your rate rises with your paying clients and never goes down."
       />
-      <ol className="pk-tiers">
+      <ol className="pk-tiers fx-cells pk-bleed">
         {PARTNER_TIERS.map((t, i) => (
-          <li key={t.minClients} className={`pk-tiers__item pk-tiers__item--${i + 1}`}>
+          <li key={t.minClients} className="pk-tiers__item">
             <div className="pk-tiers__track" aria-hidden>
               <motion.span
                 className="pk-tiers__bar"
@@ -227,7 +228,9 @@ export function PartnerTierLadder() {
                 whileInView={animate ? { scaleY: 1 } : undefined}
                 viewport={{ once: true, amount: 0.4 }}
                 transition={{ duration: 0.6, delay: i * 0.12, ease }}
-              />
+              >
+                <DitherCanvas tone={TIER_TONES[i]} />
+              </motion.span>
             </div>
             <p className="pk-tiers__rate">{pct(t.rateBp)}</p>
             <p className="pk-tiers__range">{tierRangeLabel(i)}</p>
@@ -256,16 +259,16 @@ export function PartnerSteps() {
     },
   ];
   return (
-    <Reveal className="pk-sec" labelledBy="partners-steps">
+    <Reveal className="pk-sec fx-sec" labelledBy="partners-steps">
       <SecHead id="partners-steps" title="From first link" highlight="to first payout." />
-      <ol className="pk-steps">
+      <ol className="fx-cells pk-bleed">
         {steps.map((s, i) => (
-          <li key={s.title} className="pk-steps__item">
-            <span className="pk-steps__num" aria-hidden>
+          <li key={s.title} className="fx-step">
+            <span className="fx-step__num" aria-hidden>
               {String(i + 1).padStart(2, '0')}
             </span>
-            <h3 className="pk-steps__title">{s.title}</h3>
-            <p className="pk-steps__body">{s.body}</p>
+            <h3 className="fx-step__title">{s.title}</h3>
+            <p className="fx-step__copy">{s.body}</p>
           </li>
         ))}
       </ol>
@@ -298,10 +301,10 @@ export function PartnerPayouts({ plans }: { plans: CatalogPlan[] }) {
     'Shopify app billing sign-ups are not covered yet.',
   ];
   return (
-    <Reveal className="pk-sec" id="payouts" labelledBy="partners-payouts">
+    <Reveal className="pk-sec fx-sec" id="payouts" labelledBy="partners-payouts">
       <SecHead id="partners-payouts" title="Clear money," highlight="on a clear date." />
-      <div className="pk-pay">
-        <ol className="pk-pay__timeline" aria-label="Example payout timeline">
+      <div className="pk-pay pk-bleed">
+        <ol className="pk-pay__timeline fx-cells fx-cells--4" aria-label="Example payout timeline">
           {timeline.map((t, i) => (
             <li key={t.what} className={i === timeline.length - 1 ? 'is-last' : undefined}>
               <span className="pk-pay__when">{t.when}</span>
@@ -312,7 +315,7 @@ export function PartnerPayouts({ plans }: { plans: CatalogPlan[] }) {
         <ul className="pk-pay__rules">
           {rules.map((r) => (
             <li key={r}>
-              <Check size={16} strokeWidth={2.4} aria-hidden />
+              <Check aria-hidden />
               <span>{r}</span>
             </li>
           ))}

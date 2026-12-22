@@ -4,6 +4,14 @@ import * as THREE from 'three';
 /** Rounded rectangle with Apple-style continuous corners. */
 export function rounded(w, h, r) {
   const s = new THREE.Shape(), x = w / 2, y = h / 2, k = Math.min(r * 1.3, x, y), c = k * 0.26;
+  if (r >= Math.min(x, y) * 0.96) { // pills and discs are true arcs
+    const q = Math.min(x, y);
+    s.moveTo(-x + q, -y); s.lineTo(x - q, -y); s.absarc(x - q, -y + q, q, -Math.PI / 2, 0, false);
+    s.lineTo(x, y - q); s.absarc(x - q, y - q, q, 0, Math.PI / 2, false);
+    s.lineTo(-x + q, y); s.absarc(-x + q, y - q, q, Math.PI / 2, Math.PI, false);
+    s.lineTo(-x, -y + q); s.absarc(-x + q, -y + q, q, Math.PI, Math.PI * 1.5, false);
+    return s;
+  }
   s.moveTo(-x + k, -y);
   s.lineTo(x - k, -y); s.bezierCurveTo(x - c, -y, x, -y + c, x, -y + k);
   s.lineTo(x, y - k); s.bezierCurveTo(x, y - c, x - c, y, x - k, y);
@@ -32,16 +40,13 @@ const cast = (m, on = true, receive = true) => { m.castShadow = on; m.receiveSha
 
 /** Printed-paper style material: mostly lit by the set, partly self-lit so UI whites stay clean. */
 export const paper = (map, glow = 0.35) =>
-  new THREE.MeshStandardMaterial({
-    map, color: new THREE.Color().setScalar(1 - glow), emissive: 0xffffff, emissiveMap: map, emissiveIntensity: glow,
-    roughness: 0.55, metalness: 0, envMapIntensity: 0.25,
-  });
+  new THREE.MeshLambertMaterial({ map, color: new THREE.Color().setScalar(1 - glow), emissive: 0xffffff, emissiveMap: map, emissiveIntensity: glow });
 
 /** A UI element as a physical object: thickness, edge, a printed face and a real shadow. */
 export function slab({ w, h, d = 0.014, r = 0.03, map, back, edge = 0xffffff, glow }) {
   const g = new THREE.Group();
   const bevel = Math.min(d * 0.45, 0.006);
-  g.add(cast(new THREE.Mesh(block(w, h, d, r, bevel), new THREE.MeshStandardMaterial({ color: edge, roughness: 0.4, envMapIntensity: 0.5 }))));
+  g.add(cast(new THREE.Mesh(block(w, h, d, r, bevel), new THREE.MeshLambertMaterial({ color: edge }))));
   const front = cast(new THREE.Mesh(face(w - bevel, h - bevel, r - bevel / 2), paper(map, glow)), false);
   front.position.z = d / 2 + 0.0006;
   g.add(front);
@@ -59,7 +64,7 @@ export const PHONE = { w: 0.715, h: 1.496, d: 0.083, r: 0.118, screenW: 0.677, s
 
 export function phone(screenMap, env) {
   const g = new THREE.Group();
-  const metal = new THREE.MeshStandardMaterial({ color: 0x8d8279, metalness: 1, roughness: 0.26, envMap: env, envMapIntensity: 1.25 });
+  const metal = new THREE.MeshStandardMaterial({ color: 0xa89c92, metalness: 1, roughness: 0.3, envMap: env, envMapIntensity: 1.7 });
   const dark = new THREE.MeshStandardMaterial({ color: 0x050506, roughness: 0.35, envMap: env, envMapIntensity: 0.4 });
   g.add(cast(new THREE.Mesh(block(PHONE.w, PHONE.h, PHONE.d, PHONE.r, 0.016), metal)));
 
@@ -74,11 +79,11 @@ export function phone(screenMap, env) {
   // The display is its own light source, yet still catches the shadows of cards floating over it.
   const display = new THREE.Mesh(
     face(PHONE.screenW, PHONE.screenH, 0.099),
-    new THREE.MeshStandardMaterial({ map: screenMap, color: 0x6e6e6e, emissive: 0xffffff, emissiveMap: screenMap, emissiveIntensity: 0.6, roughness: 1, envMapIntensity: 0 }),
+    new THREE.MeshLambertMaterial({ map: screenMap, color: 0x5c5c5c, emissive: 0xffffff, emissiveMap: screenMap, emissiveIntensity: 0.62 }),
   );
   display.position.z = PHONE.d / 2 + 0.0012;
   display.receiveShadow = true;
-  const pane = new THREE.MeshStandardMaterial({ color: 0x000000, roughness: 0.04, metalness: 0, envMap: env, envMapIntensity: 1, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false });
+  const pane = new THREE.MeshStandardMaterial({ color: 0x000000, roughness: 0.04, metalness: 0, envMap: env, envMapIntensity: 0.8, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false });
   // Reflects the studio only: point highlights from the lamps would sit on top of the interface.
   pane.onBeforeCompile = (sh) => {
     sh.fragmentShader = sh.fragmentShader.replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\nreflectedLight.directSpecular = vec3(0.);');
@@ -112,9 +117,9 @@ export function phone(screenMap, env) {
 }
 
 /** A seamless plaster studio: floor sweeping up into the wall, an arch, two steps. */
-export function plasterSet(color) {
+export function plasterSet(color, props = 'arch') {
   const g = new THREE.Group();
-  const mat = new THREE.MeshStandardMaterial({ color, roughness: 0.95, envMapIntensity: 0 });
+  const mat = new THREE.MeshLambertMaterial({ color });
   const FLOOR = -0.98, WALL = -1.15, R = 0.7;
   const pts = [[5, FLOOR]];
   for (let i = 0; i <= 24; i++) { const a = (i / 24) * (Math.PI / 2); pts.push([WALL + R - Math.sin(a) * R, FLOOR + R - Math.cos(a) * R]); }
@@ -141,6 +146,7 @@ export function plasterSet(color) {
     m.position.set(x, FLOOR, z);
     g.add(cast(m));
   };
+  if (props === 'none') return Object.assign(g, { mat });
   arch(1.5, 2.15, 0.2, 0.78, WALL + 0.02);
   const step = (w, h, d, x, z) => { const m = new THREE.Mesh(block(w, h, d, 0.02, 0.012), mat); m.position.set(x, FLOOR + h / 2, z); g.add(cast(m)); };
   step(1.05, 0.13, 0.8, 0.62, 0.02);

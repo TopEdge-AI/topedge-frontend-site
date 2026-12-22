@@ -1,0 +1,36 @@
+.rs { overflow: hidden; }
+.rs-track {
+  display: flex;
+  width: max-content;
+  padding: 1rem 0 clamp(2.75rem, 5vw, 4.5rem);
+  animation: rs-drift 70s linear infinite;
+}
+.rs:is(:hover, :focus-visible) .rs-track { animation-play-state: paused; }
+.rs-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 23rem;
+  margin: 0 1.1rem 0 0;
+  padding: 1.6rem;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 0 0 6px rgb(255 255 255 / 0.28), 0 30px 50px -32px rgb(43 16 105 / 0.5);
+}
+.rs-card blockquote { margin: 0; font-size: 1.125rem; line-height: 1.45; letter-spacing: -0.025em; color: var(--mkt-ink); }
+.rs-card figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; font-size: 0.9375rem; }
+.rs-card b { font-weight: 600; }
+.rs-card span { display: inline-flex; align-items: center; flex: none; gap: 0.35rem; color: #625e6b; }
+
+@keyframes rs-drift { to { transform: translateX(-50%); } }
+
+@media (max-width: 767px) {
+  .rs-card { width: 18.5rem; padding: 1.35rem; }
+  .rs-card blockquote { font-size: 1.0625rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rs { overflow-x: auto; }
+  .rs-track { padding-inline: 1.25rem; animation: none; }
+  .rs-card[aria-hidden] { display: none; }
+}

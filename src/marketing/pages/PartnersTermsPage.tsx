@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import '../styles/partners.css';
+import '../styles/framed-page.css';
+import '../styles/partners-terms.css';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import {
@@ -283,9 +284,9 @@ export default function PartnersTermsPage() {
   return (
     <>
       <MarketingSEO title={SEO.title} description={SEO.description} path={PARTNERS_TERMS_PATH} noSuffix noIndex />
-      <MarketingPage className="mkt-pterms fx">
-        <div className="fx-shell mkt-pterms__inner">
-          <header className="mkt-pterms__head">
+      <MarketingPage className="mkt-pterms fx fr">
+        <div className="fx-shell">
+          <header className="mkt-pterms__head fx-row">
             <p className="mkt-pterms__crumb">
               <Link to={PARTNERS_PATH}>Partner program</Link> / Terms
             </p>

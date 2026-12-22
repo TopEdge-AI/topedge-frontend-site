@@ -47,9 +47,7 @@ function DeckCard({ deck, onOpen }: { deck: Deck; onOpen: (startAt: number) => v
         <ul className="pk-deck__covers">
           {deck.covers.map((line) => (
             <li key={line}>
-              <span className="pk-deck__mark" aria-hidden>
-                <Check size={11} strokeWidth={2.5} />
-              </span>
+              <Check aria-hidden />
               <span>{line}</span>
             </li>
           ))}
@@ -100,14 +98,14 @@ export default function DeckLibrary() {
   };
 
   return (
-    <Reveal className="pk-sec pk-decks-sec" labelledBy="partners-decks">
+    <Reveal className="pk-sec fx-sec" labelledBy="partners-decks">
       <SecHead
         id="partners-decks"
         title="Everything you need"
         highlight="to pitch it."
         sub="Read a deck here, or download the PDF and send it to a client as it is."
       />
-      <div className="pk-decks">
+      <div className="pk-decks fx-cells fx-cells--2 pk-bleed">
         {DECKS.map((deck) => (
           <DeckCard key={deck.slug} deck={deck} onOpen={(startAt) => openDeck(deck, startAt)} />
         ))}

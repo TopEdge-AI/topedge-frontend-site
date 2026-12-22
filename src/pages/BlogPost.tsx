@@ -4,6 +4,7 @@ import { useParams, Link, Navigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import MarketingSEO, { canonicalUrlForPath } from '../marketing/components/MarketingSEO';
 import MarketingPage from '../marketing/components/MarketingPage';
+import DitherCanvas from '../marketing/components/effects/DitherCanvas';
 import { SITE_URL } from '../marketing/data/marketingSeo';
 import { ORG_REF, authorJsonLd, breadcrumbJsonLd, DEFAULT_AUTHOR, TEAM } from '../marketing/data/pageSeo';
 import { blogIndex, readBlogPost } from '../data/blogContent';
@@ -224,13 +225,6 @@ export default function BlogPost() {
             related posts are rows of one framed column. Only the outer chrome
             moved; nothing inside the article body changed. */}
         <div className="fx-shell">
-        {/*
-          The hero is a contained card with the cover beside the title rather
-          than a full-bleed violet wash with the image stacked under it. The
-          page background is flat now: a radial violet gradient behind an
-          article is decoration the reader has to look past, and it made every
-          post read as a landing page instead of something to sit and read.
-        */}
         <header className="mkt-blog-hero">
           <div className="marketing-container mkt-blog-shell">
             <div className="mkt-blog-hero__card">
@@ -286,6 +280,7 @@ export default function BlogPost() {
               </div>
 
               <div className="mkt-blog-hero__media">
+                <DitherCanvas tone="violet" />
                 <picture>
                   {post.imageWebp ? <source type="image/webp" srcSet={post.imageWebp} /> : null}
                   <img

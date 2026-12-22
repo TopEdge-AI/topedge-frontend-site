@@ -8,7 +8,6 @@ export type FreeTool = {
   short: string;
   body: string;
   tag: string;
-  icon: 'compass' | 'truck' | 'cart' | 'link' | 'receipt';
   feature?: boolean;
 };
 
@@ -22,7 +21,6 @@ export const FREE_TOOLS: FreeTool[] = [
     short: 'WhatsApp tool finder',
     body: 'Answer six questions and get an honest shortlist of TopEdge AI, WATI, Interakt, AiSensy and Bitespeed, with the reasons.',
     tag: '2-minute quiz',
-    icon: 'compass',
     feature: true,
   },
   {
@@ -32,7 +30,6 @@ export const FREE_TOOLS: FreeTool[] = [
     short: 'RTO cost calculator',
     body: 'See how much returned COD parcels cost your store every month, and what confirming COD orders on WhatsApp costs instead.',
     tag: 'Calculator',
-    icon: 'truck',
   },
   {
     slug: 'cart-recovery-calculator',
@@ -41,7 +38,6 @@ export const FREE_TOOLS: FreeTool[] = [
     short: 'Cart recovery calculator',
     body: 'Work out the revenue WhatsApp reminders could win back from abandoned carts, and what the messages cost.',
     tag: 'Calculator',
-    icon: 'cart',
   },
   {
     slug: 'whatsapp-link-generator',
@@ -50,7 +46,6 @@ export const FREE_TOOLS: FreeTool[] = [
     short: 'WhatsApp link generator',
     body: 'Create a click-to-chat link and QR code with a pre-filled message, plus a chat button you can paste into your Shopify theme.',
     tag: 'Generator',
-    icon: 'link',
   },
   {
     slug: 'meta-rates',
@@ -59,7 +54,6 @@ export const FREE_TOOLS: FreeTool[] = [
     short: 'WhatsApp cost calculator',
     body: 'Meta’s India rate card with a calculator for your own monthly message volume.',
     tag: 'Calculator',
-    icon: 'receipt',
   },
 ];
 

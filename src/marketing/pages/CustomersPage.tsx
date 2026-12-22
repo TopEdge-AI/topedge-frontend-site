@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
 import {
   PAGE_SEO,
@@ -13,7 +13,12 @@ import HomeTrust from '../components/home/HomeTrust';
 import ProofWall from '../components/ProofWall';
 import ProofBadges from '../components/ProofBadges';
 import { PrimaryButton, GhostButton } from '../components/ui';
+import DitherCanvas from '../components/effects/DitherCanvas';
+import ReviewStrip from '../components/ReviewStrip';
+import LoopFilm from '../components/home/LoopFilm';
+import { HOME_FILMS } from '../data/homeFeatureMedia';
 import { CUSTOMER_STORIES, TRUSTPILOT, PRODUCT_HUNT } from '../data/socialProof';
+import '../styles/framed-page.css';
 import '../styles/customers.css';
 
 /**
@@ -79,11 +84,18 @@ const ROLLOUT = [
   },
 ] as const;
 
+/** The product film beside each story: the part of TopEdge AI that customer talks about. */
+const STORY_FILM = {
+  delitech: { film: HOME_FILMS.cod, title: 'COD confirmation in TopEdge AI', tone: 'emerald' },
+  'apex-light': { film: HOME_FILMS.identity, title: 'Order history beside the chat in TopEdge AI', tone: 'sky' },
+} as const;
+
 function CaseStudy({ story }: { story: (typeof CUSTOMER_STORIES)[number] }) {
+  const visual = STORY_FILM[story.slug as keyof typeof STORY_FILM];
   return (
-    <article className="mkt-story" aria-labelledby={`case-${story.slug}`}>
-      <header className="mkt-story__brand">
-        <span className="mkt-story__tile">
+    <article className="mkt-story fx-row" aria-labelledby={`case-${story.slug}`}>
+      <div className="mkt-story__copy">
+        <header className="mkt-story__brand">
           <img
             src={story.logoColor ?? story.logo}
             alt={story.name}
@@ -92,49 +104,46 @@ function CaseStudy({ story }: { story: (typeof CUSTOMER_STORIES)[number] }) {
             loading="lazy"
             decoding="async"
           />
-        </span>
-        <span className="mkt-story__ident">
-          <b>{story.name}</b>
-          <span>{story.category}</span>
-        </span>
-      </header>
+          <span>
+            <b>{story.name}</b>
+            <span>{story.category}</span>
+          </span>
+        </header>
 
-      <h3 className="mkt-story__headline" id={`case-${story.slug}`}>
-        {story.headline}
-      </h3>
+        <h3 className="mkt-story__headline" id={`case-${story.slug}`}>
+          {story.headline}
+        </h3>
 
-      <blockquote className="mkt-story__quote">
-        <p>{story.quote}</p>
-      </blockquote>
-
-      <footer className="mkt-story__attrib">
-        <span className="mkt-story__avatar" aria-hidden>
-          {story.person.trim().charAt(0)}
-        </span>
-        <span className="mkt-story__who">
+        <blockquote className="mkt-story__quote">
+          <p>{story.quote}</p>
+        </blockquote>
+        <p className="mkt-story__by">
           <b>{story.person}</b>
           <span>{story.role}</span>
-        </span>
-      </footer>
-
-      <ul className="mkt-story__facts fx-checks">
-        {story.facts.map((f) => (
-          <li key={f}>{f}</li>
-        ))}
-      </ul>
-
-      {story.href ? (
-        <p className="mkt-story__foot">
-          <a
-            className="mkt-story__site"
-            href={story.href}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Visit {story.name}
-            <ArrowUpRight size={14} strokeWidth={2} aria-hidden />
-          </a>
         </p>
+
+        <ul className="mkt-story__facts">
+          {story.facts.map((f) => (
+            <li key={f}>
+              <Check aria-hidden /> {f}
+            </li>
+          ))}
+        </ul>
+
+        {story.href ? (
+          <a className="fr-link" href={story.href} target="_blank" rel="noopener noreferrer">
+            Visit {story.name}
+            <ArrowUpRight aria-hidden />
+          </a>
+        ) : null}
+      </div>
+      {visual ? (
+        <div className="fr-stage">
+          <DitherCanvas tone={visual.tone} />
+          <div className="fr-card mkt-story__film">
+            <LoopFilm film={visual.film} title={visual.title} />
+          </div>
+        </div>
       ) : null}
     </article>
   );
@@ -162,9 +171,12 @@ export default function CustomersPage() {
           ]),
         ]}
       />
-      <MarketingPage className="mkt-customers fx">
-        <div className="fx-shell">
-          <header className="mkt-customers__hero">
+      <MarketingPage className="mkt-customers fx fr">
+        <header className="fr-top">
+          <div className="fr-top__wash" aria-hidden>
+            <DitherCanvas tone="violet" shape="rise" interactive />
+          </div>
+          <div className="mkt-customers__hero">
             <nav aria-label="Breadcrumb">
               <ol className="fx-crumbs">
                 <li>
@@ -184,21 +196,22 @@ export default function CustomersPage() {
               <GhostButton to="/pricing">See pricing</GhostButton>
             </div>
 
-            <div className="mkt-customers__score">
-              <ProofBadges compact />
-            </div>
+            <ProofBadges compact />
 
             <p className="mkt-customers__rating">
               Rated {TRUSTPILOT.score} out of 5 from {TRUSTPILOT.reviews} Trustpilot reviews, and{' '}
               {PRODUCT_HUNT.rating} out of 5 from {PRODUCT_HUNT.reviews} on Product Hunt.
             </p>
-          </header>
+          </div>
+          <ReviewStrip />
+        </header>
 
-          <div className="mkt-customers__trust fx-row">
-            <HomeTrust onStage />
+        <div className="fx-shell">
+          <div className="fr-trust fx-row">
+            <HomeTrust />
           </div>
 
-          <section className="mkt-customers__creds" aria-label="Platform credentials">
+          <section className="mkt-customers__creds fx-row" aria-label="Platform credentials">
             <ul className="mkt-creds fx-cells">
               {CREDENTIALS.map((c) => (
                 <li className="mkt-creds__item" key={c.label}>
@@ -219,53 +232,50 @@ export default function CustomersPage() {
             </ul>
           </section>
 
-          <section className="mkt-customers__cases fx-sec" aria-labelledby="customers-cases-head">
-            <header className="mkt-sec-head fx-head">
-              <h2 className="mkt-sec-head__title fx-head__title" id="customers-cases-head">
+          <section className="mkt-customers__cases" aria-labelledby="customers-cases-head">
+            <header className="mkt-customers__cases-head fx-head fx-row">
+              <h2 className="fx-head__title" id="customers-cases-head">
                 Shopify stores already <span className="mkt-hl">running this</span>
               </h2>
-              <p className="mkt-sec-head__sub fx-head__sub">
+              <p className="fx-head__sub">
                 Two D2C catalogs, the same stack: abandoned cart recovery, COD confirmation before
                 dispatch, and one shared inbox carrying Shopify order context.
               </p>
             </header>
 
-            <div className="mkt-customers__case-grid fx-cells fx-cells--2 fx-cells--bleed">
-              {CUSTOMER_STORIES.map((story) => (
-                <CaseStudy key={story.slug} story={story} />
-              ))}
-            </div>
+            {CUSTOMER_STORIES.map((story) => (
+              <CaseStudy key={story.slug} story={story} />
+            ))}
           </section>
 
           <section className="mkt-customers__rollout fx-sec" aria-labelledby="customers-rollout-head">
-            <header className="mkt-sec-head fx-head">
-              <h2 className="mkt-sec-head__title fx-head__title" id="customers-rollout-head">
+            <header className="fx-head">
+              <h2 className="fx-head__title" id="customers-rollout-head">
                 What a rollout <span className="mkt-hl">actually looks like</span>
               </h2>
-              <p className="mkt-sec-head__sub fx-head__sub">
+              <p className="fx-head__sub">
                 The same three steps for every brand on this page, whether the catalog is lighting or
                 smart home hardware.
               </p>
             </header>
 
-            <ol className="mkt-steps-row fx-cells fx-cells--bleed">
+            <ol className="fx-cells fx-cells--bleed">
               {ROLLOUT.map((r, i) => (
-                <li className="mkt-steps-row__item fx-step" key={r.step}>
-                  <p className="mkt-steps-row__n fx-step__num">
+                <li className="mkt-rollout__step fx-step" key={r.step}>
+                  <p className="fx-step__num">
                     <span aria-hidden>{String(i + 1).padStart(2, '0')}</span> {r.step}
                   </p>
-                  <h3 className="mkt-steps-row__title fx-step__title">{r.title}</h3>
-                  <p className="mkt-steps-row__detail fx-step__copy">{r.detail}</p>
-                  <Link className="mkt-steps-row__link" to={r.to}>
-                    {r.linkLabel}
-                    <ArrowUpRight size={13} strokeWidth={2} aria-hidden />
+                  <h3 className="fx-step__title">{r.title}</h3>
+                  <p className="fx-step__copy">{r.detail}</p>
+                  <Link className="fr-link" to={r.to}>
+                    {r.linkLabel} <ArrowRight aria-hidden />
                   </Link>
                 </li>
               ))}
             </ol>
           </section>
 
-          <div className="mkt-customers__reviews fx-sec">
+          <div className="fx-sec">
             <ProofWall
               title="More orders from WhatsApp."
               highlight="Fewer carts left behind."

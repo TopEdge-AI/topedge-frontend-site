@@ -334,9 +334,6 @@ export default function MarketingNavbar() {
                             height={225}
                           />
                         </span>
-                        <span className="mkt-nav__mega-promo-go" aria-hidden>
-                          <HugeiconsIcon icon={ArrowUpRight01Icon} size={16} strokeWidth={1.8} />
-                        </span>
                         <span className="mkt-nav__mega-promo-body">
                           <span className="mkt-nav__mega-promo-h">{NAV_PROMO.title}</span>
                           <span className="mkt-nav__mega-promo-p">{NAV_PROMO.blurb}</span>

@@ -11,22 +11,23 @@ import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
 import ProductDemoVideo from '../components/home/ProductDemoVideo';
 import { MARKETING_FEATURES, type MarketingFeature } from '../data/features';
+import LoopFilm from '../components/home/LoopFilm';
+import DitherCanvas from '../components/effects/DitherCanvas';
 /*
  * No videoObjectJsonLd here, deliberately: this is the feature index, and its
  * film belongs to the feature page that claims it (see data/featureFilms.ts).
  */
-import { HOME_FILMS } from '../data/homeFeatureMedia';
+import { HOME_FILMS, PAGE_FILMS, type DemoVideo } from '../data/homeFeatureMedia';
 import { Link } from 'react-router-dom';
 import HomeTrust from '../components/home/HomeTrust';
 import { PrimaryButton, GhostButton } from '../components/ui';
 import {
+  ArrowRight,
   BadgeCheck,
   BrainCircuit,
   GitBranch,
   IndianRupee,
-  Instagram,
   Megaphone,
-  MessagesSquare,
   MousePointerClick,
   RefreshCw,
   ScanSearch,
@@ -36,6 +37,7 @@ import {
   Users,
   Workflow,
 } from 'lucide-react';
+import '../styles/product-feature.css';
 import '../styles/features-hub.css';
 
 const ICON_PROPS = { size: 16, strokeWidth: 1.9, 'aria-hidden': true } as const;
@@ -45,8 +47,6 @@ const CARD_META: Record<string, { label: string; icon: ReactNode }> = {
   campaigns: { label: 'Campaigns', icon: <Megaphone {...ICON_PROPS} /> },
   'flow-builder': { label: 'Flow Builder', icon: <GitBranch {...ICON_PROPS} /> },
   'opt-in-tools': { label: 'Opt-in tools', icon: <UserPlus {...ICON_PROPS} /> },
-  instagram: { label: 'Instagram', icon: <Instagram {...ICON_PROPS} /> },
-  'live-chat': { label: 'Live Chat', icon: <MessagesSquare {...ICON_PROPS} /> },
   'chat-rules': { label: 'Chat rules', icon: <Split {...ICON_PROPS} /> },
   'ai-brain': { label: 'AI Brain', icon: <BrainCircuit {...ICON_PROPS} /> },
   'intent-detection': { label: 'Intent detection', icon: <ScanSearch {...ICON_PROPS} /> },
@@ -91,6 +91,26 @@ const EXTRA_CARDS: Record<string, HubCard> = {
     body: 'Confirmed, shipped with tracking, delivered and cancelled, each a utility template at ₹0.115.',
   },
 };
+
+/** The film on each card. The two journey examples have none and stay as text. */
+const CARD_FILMS: Record<string, DemoVideo> = {
+  journeys: PAGE_FILMS.journeys,
+  campaigns: HOME_FILMS.campaigns,
+  'opt-in-tools': HOME_FILMS.optin,
+  'audience-crm': HOME_FILMS.identity,
+  'meta-manager': PAGE_FILMS.meta,
+  'cod-confirmation': HOME_FILMS.cod,
+  'ai-brain': PAGE_FILMS.brain,
+  'flow-builder': HOME_FILMS.flow,
+  'intent-detection': HOME_FILMS.intent,
+  'chat-rules': PAGE_FILMS.rules,
+  warranty: PAGE_FILMS.warranty,
+  'profit-loss': HOME_FILMS.profit,
+  analytics: HOME_FILMS.pixel,
+};
+
+/** Cards here are wide on phones too, so they keep the 16:9 cut. */
+const wideOnPhones = (film: DemoVideo): DemoVideo => ({ ...film, mobileSrc: film.src, mobilePoster: film.poster });
 
 const GROUPS = [
   {
@@ -146,20 +166,22 @@ function cardFor(slug: string, bySlug: Map<string, MarketingFeature>): HubCard |
   return { key: slug, href: `/features/${slug}`, title: feature.title, body: feature.body };
 }
 
-/*
- * One module, one cell. The whole cell is the link; the chevron in its corner
- * is drawn in CSS, so the link's text is the label, the title and the line.
- */
+/** One module, one cell. The whole cell is the link. */
 function FeatureCard({ card }: { card: HubCard }) {
   const meta = CARD_META[card.key];
+  const film = CARD_FILMS[card.key];
   return (
-    <Link to={card.href} className="mkt-fx-card">
-      <div className="mkt-fx-card__top">
-        <span className="mkt-fx-card__icon">{meta?.icon}</span>
-        <span className="mkt-fx-card__label">{card.label ?? meta?.label ?? card.key}</span>
+    <Link to={card.href} className={`mkt-fx-card${film ? '' : ' mkt-fx-card--text'}`}>
+      {film ? <LoopFilm film={wideOnPhones(film)} title={card.title} /> : null}
+      <div className="mkt-fx-card__body">
+        <span className="mkt-fx-card__label">
+          {meta?.icon}
+          {card.label ?? meta?.label ?? card.key}
+        </span>
+        <h3 className="mkt-pf__h3">{card.title}</h3>
+        <p className="mkt-pf__copy">{card.body}</p>
       </div>
-      <h3>{card.title}</h3>
-      <p>{card.body}</p>
+      <ArrowRight className="mkt-fx-card__arrow" aria-hidden />
     </Link>
   );
 }
@@ -185,9 +207,12 @@ export default function FeaturesPage() {
           // Hero demo is the page's lead visual, so it is main content.
         ]}
       />
-      <MarketingPage className="mkt-fx fx">
-        <div className="fx-shell">
-          <header className="mkt-fx__hero">
+      <MarketingPage className="mkt-pf mkt-fx fx">
+        <header className="mkt-pf__hero mkt-fx__hero">
+          <div className="mkt-pf__wash" aria-hidden>
+            <DitherCanvas tone="violet" shape="rise" interactive />
+          </div>
+          <div className="mkt-pf__hero-copy">
             <nav aria-label="Breadcrumb">
               <ol className="fx-crumbs">
                 <li>
@@ -196,102 +221,124 @@ export default function FeaturesPage() {
                 <li aria-current="page">Features</li>
               </ol>
             </nav>
-            <h1 className="mkt-fx__h1">
-              TopEdge AI features for <span className="mkt-fx__brand"><BrandWord platform="shopify">Shopify</BrandWord></span> brands on{' '}
-              <span className="mkt-fx__brand"><BrandWord platform="whatsapp">WhatsApp</BrandWord></span>,{' '}
-              <span className="mkt-fx__hl">by job</span>
+            <h1 className="mkt-pf__title">
+              TopEdge AI features for <span className="mkt-pf__brand"><BrandWord platform="shopify">Shopify</BrandWord></span> brands on{' '}
+              <span className="mkt-pf__brand"><BrandWord platform="whatsapp">WhatsApp</BrandWord></span>,{' '}
+              <span>by job</span>
             </h1>
-            <p className="mkt-fx__sub">
+            <p className="mkt-pf__sub">
               TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Every module below works on the same customer data, and every
               plan starts with a 14-day free trial, from ₹1,999/mo.
             </p>
-            <div className="mkt-fx__actions">
+            <div className="mkt-pf__actions">
               <PrimaryButton to="/signup">Start free</PrimaryButton>
               <GhostButton to="/pricing">See pricing</GhostButton>
             </div>
-            <div className="mkt-fx__trust">
-              <HomeTrust onStage />
-            </div>
-          </header>
+          </div>
+          <nav className="mkt-fx__jobs" aria-label="Jobs">
+            {GROUPS.map((g) => (
+              <a key={g.id} href={`#mkt-fx-${g.id}`}>
+                <span className="mkt-fx__job-icons" aria-hidden>
+                  {g.slugs.slice(0, 3).map((slug) => (
+                    <span key={slug}>{CARD_META[slug]?.icon}</span>
+                  ))}
+                </span>
+                {g.lead} {g.accent}
+              </a>
+            ))}
+          </nav>
+        </header>
+        <div className="mkt-pf__trusted">
+          <HomeTrust />
+        </div>
 
-          {GROUPS.map((g) => (
-            <section
-              key={g.id}
-              className={`mkt-fx__section mkt-fx-group mkt-fx-group--${g.id} fx-sec`}
-              aria-labelledby={`mkt-fx-${g.id}`}
-            >
-              <div className="mkt-fx__head fx-head">
-                <h2 id={`mkt-fx-${g.id}`} className="fx-head__title">
-                  {g.lead} <span className="mkt-fx__hl">{g.accent}</span>
+        {GROUPS.map((g, i) => (
+          <section
+            key={g.id}
+            id={`mkt-fx-${g.id}`}
+            className={`mkt-pf__section${i % 2 === 0 ? ' mkt-pf__section--soft' : ''}`}
+            aria-labelledby={`mkt-fx-${g.id}-title`}
+            data-section={`features-${g.id}`}
+          >
+            <div className="mkt-pf__frame">
+              <div className="mkt-pf__head">
+                <h2 id={`mkt-fx-${g.id}-title`} className="mkt-pf__h2">
+                  {g.lead} <span>{g.accent}</span>
                 </h2>
-                <p className="fx-head__sub">{g.sub}</p>
+                <p className="mkt-pf__head-sub">{g.sub}</p>
               </div>
-              <div className={`mkt-fx__grid mkt-fx__grid--${g.slugs.length} fx-cells fx-cells--bleed`}>
+              <div className={`mkt-pf__cells mkt-pf__cells--2 mkt-fx__grid${g.slugs.length % 2 ? ' has-lead' : ''}`}>
                 {g.slugs.map((slug) => {
                   const card = cardFor(slug, bySlug);
                   return card ? <FeatureCard key={slug} card={card} /> : null;
                 })}
               </div>
-            </section>
-          ))}
+            </div>
+          </section>
+        ))}
 
-          <section className="mkt-fx__section mkt-fx__section--demo fx-sec" aria-labelledby="mkt-fx-demo">
-            <div className="mkt-fx__head fx-head">
-              <h2 id="mkt-fx-demo" className="fx-head__title">
-                See TopEdge AI in <span className="mkt-fx__hl">motion</span>
+        <section className="mkt-pf__section mkt-pf__section--ink" aria-labelledby="mkt-fx-demo" data-section="features-demo">
+          <div className="mkt-pf__frame">
+            <div className="mkt-pf__head">
+              <h2 id="mkt-fx-demo" className="mkt-pf__h2">
+                See TopEdge AI in <span>motion</span>
               </h2>
-              <p className="fx-head__sub">
+              <p className="mkt-pf__head-sub">
                 A 16-second film of one abandoned cart coming back on WhatsApp.
               </p>
             </div>
-            <div className="mkt-fx__demo fx-stage">
-              <div className="mkt-fx__demo-inner">
-                <ProductDemoVideo
-                  src={HOME_FILMS.cart.src}
-                  poster={HOME_FILMS.cart.poster}
-                  label="Abandoned cart recovery on WhatsApp in TopEdge AI"
-                />
-              </div>
+            <div className="mkt-fx__demo">
+              <ProductDemoVideo
+                src={HOME_FILMS.cart.src}
+                poster={HOME_FILMS.cart.poster}
+                label="Abandoned cart recovery on WhatsApp in TopEdge AI"
+              />
             </div>
-          </section>
+          </div>
+        </section>
 
-          <section className="mkt-fx__section fx-sec" aria-labelledby="mkt-fx-principles">
-            <div className="mkt-fx__head fx-head">
-              <h2 id="mkt-fx-principles" className="fx-head__title">
-                Built for how <span className="mkt-fx__hl">operators</span> work
+        <section className="mkt-pf__section" aria-labelledby="mkt-fx-principles" data-section="features-principles">
+          <div className="mkt-pf__frame">
+            <div className="mkt-pf__head">
+              <h2 id="mkt-fx-principles" className="mkt-pf__h2">
+                Built for how <span>operators</span> work
               </h2>
             </div>
-            <div className="mkt-fx__principles fx-cells fx-cells--bleed">
+            <div className="mkt-pf__cells mkt-pf__cells--3">
               {PRINCIPLES.map((p) => (
-                <div key={p.title} className="mkt-fx-principle fx-step">
-                  <h3 className="fx-step__title">{p.title}</h3>
-                  <p className="fx-step__copy">{p.body}</p>
+                <div key={p.title} className="mkt-fx__principle">
+                  <h3 className="mkt-pf__h3">{p.title}</h3>
+                  <p className="mkt-pf__copy">{p.body}</p>
                 </div>
               ))}
             </div>
-          </section>
+          </div>
+        </section>
 
-          <section className="mkt-fx__section fx-sec" aria-labelledby="mkt-fx-suite">
-            <div className="mkt-fx__head fx-head">
-              <h2 id="mkt-fx-suite" className="fx-head__title">
-                Comparing this against <span className="mkt-fx__hl">the free options</span>
-              </h2>
-              <p className="fx-head__sub">
-                Meta publishes a free WhatsApp app and Shopify Messaging is already in your admin. Both send. Neither
-                confirms a COD order before dispatch.{' '}
-                <Link to="/whatsapp-app-for-shopify">See the full WhatsApp suite for Shopify</Link>, where all four
-                options sit in one table with the prices we read off each vendor's own page.
-              </p>
-            </div>
-          </section>
+        <section className="mkt-pf__section mkt-pf__section--soft" aria-labelledby="mkt-fx-suite" data-section="features-suite">
+          <div className="mkt-pf__frame mkt-pf__head mkt-fx__suite">
+            <h2 id="mkt-fx-suite" className="mkt-pf__h2">
+              Comparing this against <span>the free options</span>
+            </h2>
+            <p className="mkt-pf__head-sub">
+              Meta publishes a free WhatsApp app and Shopify Messaging is already in your admin. Both send. Neither
+              confirms a COD order before dispatch.{' '}
+              <Link to="/whatsapp-app-for-shopify">See the full WhatsApp suite for Shopify</Link>, where all four
+              options sit in one table with the prices we read off each vendor's own page.
+            </p>
+          </div>
+        </section>
 
-          <MarketingCtaBand
-            title="See it live on your store"
-            subtitle="Start free. About 30 minutes of setup. Meta verification and template review are the wait."
-            primaryLabel="Start free"
-            secondaryLabel="See pricing"
-            secondaryTo="/pricing"
-          />
+        <div className="mkt-pf__section">
+          <div className="mkt-pf__frame">
+            <MarketingCtaBand
+              title="See it live on your store"
+              subtitle="Start free. About 30 minutes of setup. Meta verification and template review are the wait."
+              primaryLabel="Start free"
+              secondaryLabel="See pricing"
+              secondaryTo="/pricing"
+            />
+          </div>
         </div>
       </MarketingPage>
     </>

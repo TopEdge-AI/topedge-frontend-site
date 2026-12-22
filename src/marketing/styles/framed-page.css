@@ -1,0 +1,159 @@
+/*
+ * The homepage frame for inner pages: side rails, full-width row lines, a
+ * living dither wash and one stage for product cards. Goes on the page root
+ * next to `.fx`; DitherCanvas draws the backdrops.
+ */
+.fr {
+  --fr-ring: 0 0 0 8px rgb(255 255 255 / 0.28), 0 50px 90px -40px rgb(43 16 105 / 0.55);
+}
+
+@media (min-width: 768px) {
+  .fr > main > .fx-shell { border-inline: 1px solid var(--fx-line); }
+}
+
+/* Row lines run edge to edge, past the rails. */
+.fr :is(.fx-row, .fx-sec) { position: relative; border-bottom: 0; }
+.fr :is(.fx-row, .fx-sec):not(.fx-sec--last)::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  height: 1px;
+  margin-left: -50vw;
+  background: var(--fx-line);
+  pointer-events: none;
+}
+.fr .fx-sec--tint { border-image: conic-gradient(var(--fx-tint) 0 0) fill 0 / 0 / 0 100vw; }
+.fr .fx-sec--tint .fx-cells,
+.fr .fx-sec--tint .fx-cells > * { background: var(--fx-tint); }
+
+/* ---------- Top band ---------- */
+
+.fr-top {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 1px solid var(--fx-line);
+  background: var(--fx-tint);
+}
+.fr-top__wash {
+  position: absolute;
+  z-index: -1;
+  inset: var(--fr-wash-top, 14%) 0 0;
+  overflow: hidden;
+  background: linear-gradient(to bottom, transparent 10%, #d3bcff 75%, #a07bf8);
+}
+.fr-top__wash:has(canvas[data-ready]) { background: none; }
+
+/* ---------- Stage: a real card on the living dither ---------- */
+
+.fr-stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+  background: #d3bcff;
+}
+.fr .hp-dither {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+.fr-card {
+  width: 100%;
+  min-width: 0;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 0 0 7px rgb(255 255 255 / 0.3), 0 36px 70px -34px rgb(23 19 31 / 0.5);
+}
+
+/* ---------- Range input ---------- */
+
+.fr-range {
+  --at: 50%;
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 2.75rem;
+  margin: 0;
+  background: none;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.fr-range::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--mkt-violet) var(--at), #e7e2f1 var(--at));
+}
+.fr-range::-moz-range-track { height: 8px; border-radius: 99px; background: #e7e2f1; }
+.fr-range::-moz-range-progress { height: 8px; border-radius: 99px; background: var(--mkt-violet); }
+.fr-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 28px;
+  height: 28px;
+  margin-top: -10px;
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--mkt-violet) 0 5px, #fff 5.5px);
+  box-shadow: 0 0 0 1px rgb(23 19 31 / 0.1), 0 4px 12px -2px rgb(43 16 105 / 0.4);
+}
+.fr-range::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--mkt-violet) 0 5px, #fff 5.5px);
+  box-shadow: 0 0 0 1px rgb(23 19 31 / 0.1), 0 4px 12px -2px rgb(43 16 105 / 0.4);
+}
+.fr-range:focus-visible { outline: 2px solid var(--mkt-violet); outline-offset: 2px; border-radius: 12px; }
+
+/* ---------- Customer logos ---------- */
+
+.fr-trust { padding: 1.4rem var(--fx-gut); background: #fff; }
+.fr-trust .home-trust-logos { display: flex; align-items: center; gap: 2rem; }
+.fr-trust .home-trust-logos__label { flex-shrink: 0; margin: 0; font-size: 0.9375rem; color: var(--fx-muted); }
+.fr-trust .home-trust-logos__viewport { flex: 1; min-width: 0; }
+.fr-trust .home-trust-logos__track { display: flex; align-items: center; }
+
+/* ---------- Films on a stage, and the review wall ---------- */
+
+.fr .hp-film { position: relative; overflow: hidden; aspect-ratio: 16 / 9; border-radius: inherit; background: var(--fx-tint); }
+.fr .hp-film :is(img, video) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fr .hp-film video { opacity: 0; transition: opacity 0.35s ease; }
+.fr .hp-film video.is-playing { opacity: 1; }
+.fr .mkt-pwall-section { width: min(100%, 44rem); margin: 0 auto; }
+
+/* ---------- Text link ---------- */
+
+.fr-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  color: var(--mkt-ink);
+  text-decoration: none;
+}
+.fr-link svg { flex: none; width: 0.95rem; height: 0.95rem; transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1); }
+.fr-link:hover svg { transform: translateX(3px); }
+.fr a:focus-visible { outline: 2px solid var(--mkt-violet); outline-offset: 3px; }
+
+@media (max-width: 767px) {
+  /* The phone encodes are portrait. */
+  .fr .hp-film { aspect-ratio: 4 / 5; }
+  .fr-trust .home-trust-logos { flex-direction: column; align-items: stretch; gap: 0.75rem; }
+  .fr-trust .home-trust-logos__label { text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fr-link svg { transition: none; }
+}

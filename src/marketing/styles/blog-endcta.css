@@ -1,22 +1,22 @@
 /**
- * The end of a blog post: the shared closing-CTA card (MarketingCtaBand,
- * `inline` variant), with a published Trustpilot review under the buttons,
- * then the share row. The review is the one thing that makes an end-of-post
- * CTA read as evidence rather than as an ad, so it stays; the quote comes
- * verbatim from socialProof.json and the stars are the published aggregate.
- * The only colours here that are not ours are Trustpilot's.
+ * The end of a blog post: the shared closing card (MarketingCtaBand, `inline`)
+ * with a published Trustpilot review on its right side, then the share row.
+ * The quote comes verbatim from socialProof.json and the stars are the
+ * published aggregate, so those colours are Trustpilot's.
  */
 
 .mkt-bend__review {
-  width: min(100%, 30rem);
-  margin: 2rem auto 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid #ececf2;
+  width: min(100%, 22rem);
+  margin: 0;
+  padding: 1.5rem;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 0 0 6px rgb(255 255 255 / 0.2), 0 30px 50px -28px rgb(11 9 16 / 0.8);
+  color: var(--mkt-ink);
 }
 
 .mkt-bend__stars {
   display: flex;
-  justify-content: center;
   gap: 2px;
 }
 
@@ -25,41 +25,39 @@
   border-radius: 2px;
 }
 
-.mkt-bend__score {
+.mkt-bend__score,
+.mkt-bend__by span {
   margin: 0.5rem 0 0;
-  font-size: 0.75rem;
-  line-height: 1.45;
+  font-size: 0.875rem;
+  line-height: 1.4;
   color: var(--mkt-faint);
 }
 
 .mkt-bend__quote {
-  margin: 0.8rem 0 0;
+  margin: 1.1rem 0 0;
 }
 
 .mkt-bend__quote p {
   margin: 0;
-  font-size: 0.92rem;
-  line-height: 1.6;
-  color: var(--mkt-body-2);
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  letter-spacing: -0.025em;
   text-wrap: pretty;
 }
 
 .mkt-bend__by {
   display: flex;
   flex-direction: column;
-  gap: 0.1rem;
-  margin-top: 0.85rem;
+  margin-top: 1.1rem;
 }
 
 .mkt-bend__by b {
-  font-size: 0.85rem;
+  font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--mkt-ink);
 }
 
 .mkt-bend__by span {
-  font-size: 0.74rem;
-  color: var(--mkt-faint);
+  margin: 0.1rem 0 0;
 }
 
 /* ---------- share row ---------- */
@@ -68,99 +66,59 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
   gap: 0.75rem 1rem;
-  margin-top: 1rem;
-  padding: 0.95rem 1.15rem;
-  border: 1px solid var(--mkt-border);
-  border-radius: 16px;
-  background: #ffffff;
+  margin-top: 1.75rem;
 }
 
 .mkt-bshare__label {
   margin: 0;
-  font-size: 0.9rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  letter-spacing: -0.03em;
   color: var(--mkt-ink);
 }
 
 .mkt-bshare__list {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
-  margin: 0 0 0 auto;
+  gap: 0.5rem;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .mkt-bshare__btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  /* 40px, so the row clears the 44px-ish touch target once the 0.45rem gap
-     between buttons is counted. */
-  width: 2.5rem;
-  height: 2.5rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--fx-line);
   border-radius: 999px;
-  border: 1px solid var(--mkt-border);
-  background: #ffffff;
-  color: var(--mkt-muted);
+  background: #fff;
+  color: var(--mkt-ink);
   cursor: pointer;
-  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease,
-    transform 0.15s ease;
+  transition: border-color 0.15s ease;
 }
 
 .mkt-bshare__btn:hover {
-  color: var(--mkt-violet);
-  border-color: #ddd6fe;
-  background: #faf9ff;
-  transform: translateY(-1px);
+  border-color: #a9a4b5;
+}
+
+.mkt-bshare__btn:focus-visible {
+  outline: 2px solid var(--mkt-violet);
+  outline-offset: 2px;
 }
 
 .mkt-bshare__btn--copy.is-copied {
   color: #059669;
-  border-color: #cfece0;
-  background: #f4fbf7;
 }
 
-/* The canonical URL, so a reader can see what the copy button will give them
-   and read it off the page if the clipboard is blocked. */
+/* What the copy button gives, readable when the clipboard is blocked. */
 .mkt-bshare__url {
   flex-basis: 100%;
   margin: 0;
-  font-size: 0.74rem;
-  line-height: 1.45;
+  font-size: 0.875rem;
   color: var(--mkt-faint);
   overflow-wrap: anywhere;
-}
-
-@media (max-width: 599px) {
-  .mkt-bshare__list {
-    margin-left: 0;
-  }
-}
-
-/* ====================================================================
-   Framed layout (24 Nov 2026)
-   --------------------------------------------------------------------
-   Inside a framed post the share row is flat like everything else: a
-   hairline border and no lift on hover.
- * ==================================================================== */
-.mkt-blog-article.fx .mkt-bshare {
-  border-color: var(--fx-line);
-}
-
-.mkt-blog-article.fx .mkt-bshare__btn {
-  border-color: #e7e5ee;
-  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
-}
-
-.mkt-blog-article.fx .mkt-bshare__btn:hover {
-  background: var(--fx-tint);
-  transform: none;
-}
-
-.mkt-blog-article.fx .mkt-bshare__btn:focus-visible {
-  outline: 2px solid #c4b5fd;
-  outline-offset: 2px;
 }

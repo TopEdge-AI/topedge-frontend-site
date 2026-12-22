@@ -1,5 +1,6 @@
 import { Fragment, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import { SOURCES } from '@/data/sources';
 import ProofBadges from '../ProofBadges';
 import FaqAccordion from '../topic/FaqAccordion';
@@ -117,7 +118,7 @@ function CalloutRow({ items }: { items: Callout[] }) {
           </div>
           {c.link ? (
             <a className="mkt-toolpage__more" href={c.link.href}>
-              {c.link.label}
+              {c.link.label} <ArrowRight aria-hidden />
             </a>
           ) : null}
         </aside>

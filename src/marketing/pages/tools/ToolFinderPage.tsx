@@ -3,6 +3,7 @@ import MarketingSEO from '../../components/MarketingSEO';
 import MarketingPage from '../../components/MarketingPage';
 import MarketingCtaBand from '../../components/MarketingCtaBand';
 import type { TopicBlock } from '../../components/topic/TopicBlocks';
+import DitherCanvas from '../../components/effects/DitherCanvas';
 import ToolFinder from '../../components/tools/ToolFinder';
 import { MoreToolsRow, ToolBlocks, ToolFaqRow, ToolHero } from '../../components/tools/ToolFrame';
 import {
@@ -122,8 +123,9 @@ export default function ToolFinderPage() {
             subtitle="A six-question quiz on which WhatsApp tool fits your Shopify store. You get a ranked shortlist, the reasons, and where each tool falls short."
           />
 
-          {/* Single-column tool: one framed card on a tint row. */}
+          {/* Single-column tool: one card on the living dither. */}
           <div className="mkt-toolpage__tool mkt-toolpage__tool--card">
+            <DitherCanvas tone="violet" interactive />
             <ToolFinder />
           </div>
 

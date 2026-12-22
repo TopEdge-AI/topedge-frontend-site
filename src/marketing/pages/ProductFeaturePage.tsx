@@ -1,11 +1,11 @@
-import { useEffect, useState } from 'react';
+import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
+import BrandWord from '../components/BrandWord';
 import DemoProductVideoFrame from '../components/home/demo/DemoProductVideoFrame';
-import DemoProductImageFrame from '../components/home/demo/DemoProductImageFrame';
-import { mobileCropFor } from '../data/mobileCrops';
 import {
   getProductPage,
   type ProductPage,
@@ -21,140 +21,87 @@ import {
   videoObjectJsonLd,
 } from '../data/pageSeo';
 import { featurePagesModifiedIso } from '../data/contentDates';
-import FeatureMeshStage, { AURORA_PALETTE } from '../components/effects/FeatureMeshStage';
+import { HOME_FILMS } from '../data/homeFeatureMedia';
+import DitherCanvas, { type DitherTone } from '../components/effects/DitherCanvas';
 import FaqAccordion from '../components/topic/FaqAccordion';
 import HomeTrust from '../components/home/HomeTrust';
 import { PrimaryButton, GhostButton } from '../components/ui';
-import { ScenesContext, ScenePlaceholder, usePageScenes, useScene } from '../components/visuals';
-import { AccentContext, MeshContext, SceneSlotContext } from '../components/visuals/kit';
-import { FeatureClip, clipFor, hasClips } from '../components/visuals/clips';
+import { FeatureClip, clipFor } from '../components/visuals/clips';
 import { featureFilmFor } from '../data/featureFilms';
 import { PAGE_PHONE } from '../data/phoneScenarios';
 import PhoneScenarios from '../components/phone/PhoneScenarios';
 import { mediaUrl } from '../lib/media';
 import '../styles/product-feature.css';
-import '../styles/feature-premium.css';
 
 type Props = {
   pageId: ProductPageId;
 };
 
-function ShotFrame({
-  src,
-  label,
-  wide,
-  clipKey,
-}: {
-  src: string;
-  label: string;
-  wide?: boolean;
-  /** [pageId, slot] for a rendered film clip, e.g. ['campaigns', 't1']. */
-  clipKey?: [string, string];
-}) {
-  const [failed, setFailed] = useState(false);
-  const empty = failed || !src;
-  // A coded scene (components/visuals) replaces the screenshot where one exists.
-  const { Scene, pending } = useScene(src);
-  // A rendered film clip, where one exists, plays in place of the coded scene.
-  const clip = clipKey ? clipFor(clipKey[0], clipKey[1]) : null;
+/** The colour of each page's hero film. The backdrop around the film and the phone stage take it too. */
+const PAGE_TONE: Record<ProductPageId, DitherTone> = {
+  'flow-builder': 'emerald',
+  'opt-in-tools': 'amber',
+  campaigns: 'coral',
+  'audience-crm': 'sky',
+  journeys: 'indigo',
+  'tracking-pixel': 'teal',
+  'ai-brain': 'stone',
+  'meta-manager': 'sky',
+  'chat-rules': 'lime',
+  warranty: 'navy',
+  'profit-loss': 'forest',
+  'intent-detection': 'rose',
+  'cod-confirmation': 'sand',
+};
 
-  if (clip) {
-    const fallback = Scene ? (
-      <Scene label={label} />
-    ) : src ? (
-      <img className="mkt-pf__shot-img" src={src} alt={label} loading="lazy" decoding="async" />
-    ) : (
-      <ScenePlaceholder label={label} wide={wide} />
-    );
-    return (
-      <div className={`mkt-pf__shot${wide ? ' is-wide' : ''} is-scene is-clip`}>
-        <FeatureClip clip={clip} label={label} wide={wide} fallback={fallback} />
-      </div>
-    );
-  }
-
-  if (Scene || pending) {
-    return (
-      <div className={`mkt-pf__shot${wide ? ' is-wide' : ''} is-scene`}>
-        {Scene ? <Scene label={label} /> : <ScenePlaceholder label={label} wide={wide} />}
-      </div>
-    );
-  }
-
-  // The empty frame deliberately carries no "add dashboard screenshot" note.
-  // That was an instruction to us and it shipped into the crawlable text of
-  // every page whose shot was missing or failed to load. The caption stays,
-  // because the caption is real copy.
-
-  if (empty) {
-    return (
-      <div className={`mkt-pf__shot${wide ? ' is-wide' : ''} is-empty`} role="img" aria-label={label}>
-        <span className="mkt-pf__shot-label">{label}</span>
-      </div>
-    );
-  }
-
+/** A rendered film for the slot, or the page's still image where there is none. */
+function SlotVisual({ pageId, slot, src, label, wide }: { pageId: string; slot: string; src: string; label: string; wide?: boolean }) {
+  const clip = clipFor(pageId, slot);
+  const still = src ? <img className="mkt-pf__still" src={src} alt={label} loading="lazy" decoding="async" /> : null;
   return (
-    <div className={`mkt-pf__shot${wide ? ' is-wide' : ''}`}>
-      <img
-        className="mkt-pf__shot-img"
-        src={src}
-        alt={label}
-        loading="lazy"
-        decoding="async"
-        onError={() => setFailed(true)}
-      />
+    <div className={`mkt-pf__clip${wide ? ' is-wide' : ''}`}>
+      {clip ? <FeatureClip clip={clip} label={label} wide={wide} fallback={still} /> : still}
     </div>
   );
 }
 
-function BentoTile({ tile, slot, pageId }: { tile: ProductBento; slot: number; pageId: string }) {
-  const span = tile.span === 'half' ? 'half' : tile.span === 'full' ? 'full' : 'third';
-  const label = tile.imageAlt || `${tile.titleLead} ${tile.titleAccent}`.trim();
-
+function BentoTile({ tile, index, pageId }: { tile: ProductBento; index: number; pageId: string }) {
   return (
-    <article className={`mkt-pf__tile mkt-pf__tile--${span}`}>
-      <div className="mkt-pf__tile-visual">
-        <SceneSlotContext.Provider value={slot}>
-          <ShotFrame src={tile.image} label={label} clipKey={[pageId, `t${slot + 1}`]} />
-        </SceneSlotContext.Provider>
-      </div>
-      <div className="mkt-pf__tile-body">
-        <h3 className="mkt-pf__tile-title">
-          {tile.titleLead}{' '}
-          <span className="mkt-pf__tile-accent">{tile.titleAccent}</span>
-        </h3>
-        <p className="mkt-pf__tile-copy">{tile.body}</p>
-      </div>
+    <article className="mkt-pf__tile">
+      <SlotVisual
+        pageId={pageId}
+        slot={`t${index + 1}`}
+        src={tile.image}
+        label={tile.imageAlt || `${tile.titleLead} ${tile.titleAccent}`.trim()}
+      />
+      <h3 className="mkt-pf__h3">
+        {tile.titleLead} {tile.titleAccent}
+      </h3>
+      <p className="mkt-pf__copy">{tile.body}</p>
     </article>
   );
 }
 
-function ShowcaseRow({ item, index, slot, pageId }: { item: ProductShowcase; index: number; slot: number; pageId: string }) {
+function ShowcaseRow({ item, index, pageId }: { item: ProductShowcase; index: number; pageId: string }) {
   const reverse = item.reverse ?? index % 2 === 1;
   const label = item.imageLabel || `${item.title}${item.titleAccent ? ` ${item.titleAccent}` : ''}`;
 
   return (
-    <article
-      id={item.anchor}
-      className={`mkt-pf__showcase${reverse ? ' is-reverse' : ''}${item.anchor ? ' has-anchor' : ''}`}
-    >
-      <div className="mkt-pf__showcase-media">
-        <SceneSlotContext.Provider value={slot}>
-          <ShotFrame src={item.image} label={label} wide clipKey={[pageId, `s${index + 1}`]} />
-        </SceneSlotContext.Provider>
-      </div>
-      <div className="mkt-pf__showcase-copy">
-        <h2 className="mkt-pf__showcase-title">
-          {item.title}
-          {item.titleAccent ? (
-            <>
-              {' '}
-              <span className="mkt-pf__tile-accent">{item.titleAccent}</span>
-            </>
-          ) : null}
-        </h2>
-        <p className="mkt-pf__showcase-body">{item.body}</p>
+    <article id={item.anchor} className={`mkt-pf__section mkt-pf__showcase${reverse ? ' is-reverse' : ''}`}>
+      <div className="mkt-pf__frame">
+        <SlotVisual pageId={pageId} slot={`s${index + 1}`} src={item.image} label={label} wide />
+        <div className="mkt-pf__showcase-copy">
+          <h2 className="mkt-pf__h2">
+            {item.title}
+            {item.titleAccent ? (
+              <>
+                {' '}
+                <span>{item.titleAccent}</span>
+              </>
+            ) : null}
+          </h2>
+          <p className="mkt-pf__copy">{item.body}</p>
+        </div>
       </div>
     </article>
   );
@@ -167,7 +114,8 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
   const hasFaqs = Boolean(page.faqs?.length);
   const hasRelated = Boolean(page.related?.length);
   const proof = page.proofTable;
-  const phone = PAGE_PHONE[page.id];
+  const tone = PAGE_TONE[page.id];
+  const phone = PAGE_PHONE[page.id]?.map((scenario) => ({ ...scenario, tone }));
   // A page's own content date, when its entry in productPages.ts carries
   // `updated: 'YYYY-MM-DD'` (generate-sitemap.mjs reads the same field). Read
   // without touching the ProductPage type: any edit to productPages.ts moves the
@@ -182,10 +130,6 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
   // (featureFilms.ts). Until 4 Dec 2026 a page with a clip emitted no video
   // markup at all, so twelve product films were invisible to Google.
   const heroFilm = heroClip ? featureFilmFor(page.id) : undefined;
-  // Pages whose every slot plays a film skip the coded-scene chunk entirely.
-  const scenes = usePageScenes(hasClips(page.id) ? '' : page.id);
-  const HeroScene =
-    page.hero.kind === 'image' ? scenes.map?.[page.hero.src.split('?')[0]] ?? null : null;
 
   useEffect(() => {
     const hash = location.hash.replace(/^#/, '');
@@ -197,9 +141,7 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
   }, [location.hash, page.id]);
 
   return (
-    <ScenesContext.Provider value={scenes}>
-    <AccentContext.Provider value="violet">
-    <MeshContext.Provider value={AURORA_PALETTE[page.id]}>
+    <>
       <MarketingSEO
         title={page.seoTitle}
         description={page.seoDescription}
@@ -244,245 +186,210 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
         ]}
       />
       <MarketingPage className="mkt-pf fx">
-        <div className="mkt-pf__theme">
-        {/* The hero stays outside the frame, exactly as it was (owner, 24 Nov 2026). */}
-        <FeatureMeshStage mesh={page.id}>
-        <header className="mkt-pf__hero">
-          <h1 className="mkt-pf__title">
-            {page.title}{' '}
-            <span className="mkt-pf__title-accent">{page.titleAccent}</span>
-          </h1>
-          <p className="mkt-pf__sub">
-            {page.subtitle.split('\n').map((line, i) => (
-              <span key={`${line}-${i}`}>
-                {i > 0 ? <br /> : null}
-                {line}
-              </span>
-            ))}
-          </p>
-          <div className="mkt-pf__actions">
-            <PrimaryButton to="/signup">
-              Start free trial
-            </PrimaryButton>
-            <GhostButton to="/pricing">See pricing</GhostButton>
+        <div className="mkt-pf__hero" data-tone={tone}>
+          <div className="mkt-pf__wash" aria-hidden>
+            <DitherCanvas tone={tone} shape="rise" interactive />
           </div>
-          <div className="mkt-pf__trust">
-            <HomeTrust onStage />
-          </div>
-        </header>
-
-          <section className="mkt-pf__media" aria-label="Product preview" data-section="feature-preview">
+          <header className="mkt-pf__hero-copy">
+            <h1 className="mkt-pf__title">
+              {page.title} <span>{page.titleAccent}</span>
+            </h1>
+            <p className="mkt-pf__sub">
+              {page.subtitle.split('\n').map((line, i) => (
+                <span key={`${line}-${i}`}>
+                  {i > 0 ? <br /> : null}
+                  {line}
+                </span>
+              ))}
+            </p>
+            <div className="mkt-pf__actions">
+              <PrimaryButton to="/signup">Start free trial</PrimaryButton>
+              <GhostButton to="/pricing">See pricing</GhostButton>
+            </div>
+          </header>
+          <section className="mkt-pf__film" aria-label="Product preview" data-section="feature-preview">
             {heroClip ? (
-              <div className="demo-video-glow demo-video-glow--still" data-glow={page.hero.glow ?? 'violet'}>
-                <div className="demo-video-glow__frame is-ready is-scene is-film">
-                  <FeatureClip
-                    clip={heroClip}
-                    label={page.hero.kind === 'video' ? page.hero.label : page.hero.alt}
-                    wide
-                    fallback={
-                      page.hero.kind === 'video' ? (
-                        <img className="demo-video-glow__still" src={page.hero.poster} alt={page.hero.label} decoding="async" />
-                      ) : HeroScene ? (
-                        <HeroScene label={page.hero.alt} />
-                      ) : (
-                        <img className="demo-video-glow__still" src={page.hero.src} alt={page.hero.alt} decoding="async" />
-                      )
-                    }
-                  />
-                </div>
-              </div>
+              <FeatureClip
+                clip={heroClip}
+                label={page.hero.kind === 'video' ? page.hero.label : page.hero.alt}
+                wide
+                fallback={
+                  page.hero.kind === 'video' ? (
+                    <img className="mkt-pf__still" src={page.hero.poster} alt={page.hero.label} decoding="async" />
+                  ) : (
+                    <img className="mkt-pf__still" src={page.hero.src} alt={page.hero.alt} decoding="async" />
+                  )
+                }
+              />
             ) : page.hero.kind === 'video' ? (
-              <DemoProductVideoFrame
-                src={page.hero.src}
-                mobileSrc={page.hero.mobileSrc}
-                mobilePoster={page.hero.mobilePoster}
-                poster={page.hero.poster}
-                glow={page.hero.glow ?? 'violet'}
-                title={page.hero.label}
-              />
-            ) : HeroScene ? (
-              <div className="demo-video-glow demo-video-glow--still" data-glow={page.hero.glow ?? 'violet'}>
-                <div className="demo-video-glow__frame is-ready is-scene">
-                  <HeroScene label={page.hero.alt} />
-                </div>
-              </div>
+              // COD confirmation: the only page whose film is the home film, phone cut included.
+              <DemoProductVideoFrame {...HOME_FILMS.cod} title={page.hero.label} priority portraitMobile />
             ) : (
-              <DemoProductImageFrame
-                src={page.hero.src}
-                mobileSrc={mobileCropFor(page.hero.src)}
-                alt={page.hero.alt}
-                glow={page.hero.glow ?? 'violet'}
-              />
+              <img className="mkt-pf__still" src={page.hero.src} alt={page.hero.alt} decoding="async" />
             )}
           </section>
-        </FeatureMeshStage>
-        <div className="fx-shell">
+        </div>
+        <div className="mkt-pf__trusted">
+          <HomeTrust />
+        </div>
 
         {page.bentos.length > 0 ? (
-          <section className="mkt-pf__section fx-sec" aria-labelledby="mkt-pf-bento">
-            <div className="mkt-pf__head">
-              <h2 id="mkt-pf-bento" className="mkt-pf__head-title">
-                {page.bentoTitle} <span>{page.bentoAccent}</span>
-              </h2>
-              {page.bentoSub ? <p className="mkt-pf__head-sub">{page.bentoSub}</p> : null}
-            </div>
-            <div className={`mkt-pf__bento fx-cells fx-cells--bleed${page.bentos.length >= 5 ? ' mkt-pf__bento--five' : ''}`}>
-              {page.bentos.map((tile, i) => (
-                <BentoTile key={`${tile.titleLead}-${tile.titleAccent}`} tile={tile} slot={i} pageId={page.id} />
-              ))}
+          <section className="mkt-pf__section mkt-pf__section--soft" aria-labelledby="mkt-pf-bento" data-section="feature-bento">
+            <div className="mkt-pf__frame">
+              <div className="mkt-pf__head">
+                <h2 id="mkt-pf-bento" className="mkt-pf__h2">
+                  {page.bentoTitle} <span>{page.bentoAccent}</span>
+                </h2>
+                {page.bentoSub ? <p className="mkt-pf__head-sub">{page.bentoSub}</p> : null}
+              </div>
+              <div className="mkt-pf__cells mkt-pf__cells--3">
+                {page.bentos.map((tile, i) => (
+                  <BentoTile key={`${tile.titleLead}-${tile.titleAccent}`} tile={tile} index={i} pageId={page.id} />
+                ))}
+              </div>
             </div>
           </section>
         ) : null}
 
         {phone ? (
-          <section className="mkt-pf__section fx-sec" aria-labelledby="mkt-pf-phone" data-section="feature-phone">
-            <div className="mkt-pf__head">
-              <h2 id="mkt-pf-phone" className="mkt-pf__head-title">
-                What your shopper sees <span>on WhatsApp</span>
-              </h2>
+          <section className="mkt-pf__section" aria-labelledby="mkt-pf-phone" data-section="feature-phone">
+            <div className="mkt-pf__frame">
+              <div className="mkt-pf__head mkt-pf__head--center">
+                <h2 id="mkt-pf-phone" className="mkt-pf__h2 mkt-pf__h2--lg">
+                  What your shopper sees on{' '}
+                  <span className="mkt-pf__brand">
+                    <BrandWord platform="whatsapp">WhatsApp</BrandWord>
+                  </span>
+                </h2>
+              </div>
+              <PhoneScenarios key={page.id} name={page.id} scenarios={phone} />
             </div>
-            <PhoneScenarios key={page.id} name={page.id} scenarios={phone} />
           </section>
         ) : null}
 
         {hasShowcases ? (
           <section
-            className="mkt-pf__section mkt-pf__section--showcases fx-sec fx-sec--flush"
             aria-label={`${page.showcasesTitle} ${page.showcasesAccent}`.trim()}
             data-section="feature-showcases"
           >
-            <div className="mkt-pf__showcases">
-              {page.showcases!.map((item, i) => (
-                <ShowcaseRow key={`${item.title}-${i}`} item={item} index={i} slot={page.bentos.length + i} pageId={page.id} />
-              ))}
-            </div>
+            {page.showcases!.map((item, i) => (
+              <ShowcaseRow key={`${item.title}-${i}`} item={item} index={i} pageId={page.id} />
+            ))}
           </section>
         ) : null}
 
         {proof ? (
-          <section className="mkt-pf__section fx-sec" aria-labelledby="mkt-pf-proof">
-            <div className="mkt-pf__head">
-              <h2 id="mkt-pf-proof" className="mkt-pf__head-title">
-                {proof.title} {proof.titleAccent ? <span>{proof.titleAccent}</span> : null}
-              </h2>
-              {proof.intro ? <p className="mkt-pf__head-sub">{proof.intro}</p> : null}
-            </div>
-            <div className="mkt-pf__proof">
-              <div className="mkt-pf__proof-scroll">
-                <table className="mkt-pf__proof-table">
-                  <thead>
-                    <tr>
-                      {proof.columns.map((c) => (
-                        <th key={c} scope="col">
-                          {c}
-                        </th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {proof.rows.map((row, ri) => (
-                      <tr
-                        key={row[0]}
-                        className={
-                          proof.emphasise?.includes(ri) ? 'mkt-pf__proof-row--strong' : undefined
-                        }
-                      >
-                        {row.map((cell, ci) =>
-                          ci === 0 ? (
-                            <th key={ci} scope="row">
-                              {cell}
-                            </th>
-                          ) : (
-                            <td key={ci} data-label={proof.columns[ci]}>
-                              {cell}
-                            </td>
-                          ),
-                        )}
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+          <section className="mkt-pf__section mkt-pf__section--soft" aria-labelledby="mkt-pf-proof" data-section="feature-proof">
+            <div className="mkt-pf__frame">
+              <div className="mkt-pf__head">
+                <h2 id="mkt-pf-proof" className="mkt-pf__h2">
+                  {proof.title} {proof.titleAccent ? <span>{proof.titleAccent}</span> : null}
+                </h2>
+                {proof.intro ? <p className="mkt-pf__head-sub">{proof.intro}</p> : null}
               </div>
-              {proof.takeaways?.length ? (
-                <ul className="mkt-pf__proof-list">
-                  {proof.takeaways.map((t) => (
-                    <li key={t.slice(0, 40)}>{t}</li>
+              <table className="mkt-pf__table">
+                <thead>
+                  <tr>
+                    {proof.columns.map((c) => (
+                      <th key={c} scope="col">
+                        {c}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {proof.rows.map((row, ri) => (
+                    <tr key={row[0]} className={proof.emphasise?.includes(ri) ? 'is-strong' : undefined}>
+                      {row.map((cell, ci) =>
+                        ci === 0 ? (
+                          <th key={ci} scope="row">
+                            {cell}
+                          </th>
+                        ) : (
+                          <td key={ci}>{cell}</td>
+                        ),
+                      )}
+                    </tr>
                   ))}
-                </ul>
-              ) : null}
-              <p className="mkt-pf__proof-note">{proof.note}</p>
+                </tbody>
+              </table>
+              <div className="mkt-pf__notes">
+                {proof.takeaways?.length ? (
+                  <ul>
+                    {proof.takeaways.map((t) => (
+                      <li key={t.slice(0, 40)}>{t}</li>
+                    ))}
+                  </ul>
+                ) : null}
+                <p>{proof.note}</p>
+              </div>
             </div>
           </section>
         ) : null}
 
-        <section
-          className="mkt-pf__section mkt-pf__section--steps fx-sec"
-          aria-labelledby="mkt-pf-steps"
-        >
-          <div className="mkt-pf__head">
-            <h2 id="mkt-pf-steps" className="mkt-pf__head-title">
-              {page.stepsTitle} <span>{page.stepsAccent}</span>
-            </h2>
+        <section className="mkt-pf__section mkt-pf__section--ink" aria-labelledby="mkt-pf-steps" data-section="feature-steps">
+          <div className="mkt-pf__frame">
+            <div className="mkt-pf__head">
+              <h2 id="mkt-pf-steps" className="mkt-pf__h2">
+                {page.stepsTitle} <span>{page.stepsAccent}</span>
+              </h2>
+            </div>
+            <ol className={`mkt-pf__cells mkt-pf__cells--${Math.min(page.steps.length, 4)}`}>
+              {page.steps.map((step, i) => (
+                <li key={step.title} className="mkt-pf__step">
+                  <span className="mkt-pf__step-num" aria-hidden>
+                    {i + 1}
+                  </span>
+                  <h3 className="mkt-pf__h3">{step.title}</h3>
+                  <p className="mkt-pf__copy">{step.body}</p>
+                </li>
+              ))}
+            </ol>
           </div>
-          <ol className={`mkt-pf__steps fx-cells fx-cells--bleed fx-cells--${Math.min(page.steps.length, 4)}`}>
-            {page.steps.map((step, i) => (
-              <li key={step.title} className="mkt-pf__step fx-step">
-                <div className="mkt-pf__step-index" aria-hidden>
-                  <span className="mkt-pf__step-num">{String(i + 1).padStart(2, '0')}</span>
-                </div>
-                <div className="mkt-pf__step-body">
-                  <h3 className="mkt-pf__step-title">{step.title}</h3>
-                  <p className="mkt-pf__step-copy">{step.body}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
         </section>
 
         {hasFaqs ? (
-          <section className="mkt-pf__section mkt-pf__section--faq fx-sec" aria-labelledby="mkt-pf-faq">
-            <div className="mkt-pf__head">
-              <h2 id="mkt-pf-faq" className="mkt-pf__head-title">
+          <section className="mkt-pf__section" aria-labelledby="mkt-pf-faq" data-section="feature-faq">
+            <div className="mkt-pf__frame mkt-pf__split">
+              <h2 id="mkt-pf-faq" className="mkt-pf__h2">
                 Common <span>questions</span>
               </h2>
+              <FaqAccordion items={page.faqs!} />
             </div>
-            <FaqAccordion items={page.faqs!} />
           </section>
         ) : null}
 
         {hasRelated ? (
-          <section
-            className="mkt-pf__section mkt-pf__section--related fx-sec"
-            aria-labelledby="mkt-pf-related"
-          >
-            <div className="mkt-pf__head">
-              <h2 id="mkt-pf-related" className="mkt-pf__head-title">
+          <section className="mkt-pf__section mkt-pf__section--soft" aria-labelledby="mkt-pf-related" data-section="feature-related">
+            <div className="mkt-pf__frame mkt-pf__split">
+              <h2 id="mkt-pf-related" className="mkt-pf__h2">
                 {page.relatedTitle} <span>{page.relatedAccent}</span>
               </h2>
-            </div>
-            <div className="mkt-pf__related fx-cells fx-cells--bleed fx-links">
-              {page.related.map((r) => (
-                <Link key={r.href} to={r.href} className="mkt-pf__related-link fx-link">
-                  {r.label}
-                </Link>
-              ))}
+              <div className="mkt-pf__cells mkt-pf__cells--2">
+                {page.related.map((r) => (
+                  <Link key={r.href} to={r.href} className="mkt-pf__related">
+                    {r.label}
+                    <ArrowRight aria-hidden />
+                  </Link>
+                ))}
+              </div>
             </div>
           </section>
         ) : null}
 
-        <MarketingCtaBand
-          title={page.ctaTitle}
-          subtitle={page.ctaSub}
-          primaryLabel="Start free"
-          secondaryLabel="See pricing"
-          secondaryTo="/pricing"
-        />
-        </div>
+        <div className="mkt-pf__section">
+          <div className="mkt-pf__frame">
+            <MarketingCtaBand
+              title={page.ctaTitle}
+              subtitle={page.ctaSub}
+              primaryLabel="Start free"
+              secondaryLabel="See pricing"
+              secondaryTo="/pricing"
+            />
+          </div>
         </div>
       </MarketingPage>
-    </MeshContext.Provider>
-    </AccentContext.Provider>
-    </ScenesContext.Provider>
+    </>
   );
 }
 

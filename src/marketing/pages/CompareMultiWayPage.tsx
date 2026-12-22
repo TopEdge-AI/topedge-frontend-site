@@ -4,6 +4,7 @@ import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
 import CompareStatus from '../components/compare/CompareStatus';
+import { CompareAnswer, ComparePhone } from '../components/compare/CompareStage';
 import CompareFaq from '../components/compare/CompareFaq';
 import { articleJsonLd, breadcrumbJsonLd, organizationJsonLd, webPageJsonLd } from '../data/pageSeo';
 import { updatedKicker } from '../data/contentDates';
@@ -165,14 +166,7 @@ export default function CompareMultiWayPage<K extends string>({
         </header>
 
         {refresh ? (
-          <section className="mkt-cmp__block mkt-cmp__block--answer fx-sec fx-sec--tight" aria-labelledby="cmp-answer">
-            <div className="mkt-cmp__answer">
-              <h2 id="cmp-answer" className="mkt-cmp__answer-label">
-                {boardLabel}: the short answer
-              </h2>
-              <p>{refresh.verdict}</p>
-            </div>
-          </section>
+          <CompareAnswer title={`${boardLabel}: the short answer`} verdict={refresh.verdict} peers={peers} />
         ) : null}
         <section className="mkt-cmp__block mkt-cmp__block--board fx-sec" aria-labelledby="cmp-multi">
           <div className="mkt-cmp__block-head fx-head">
@@ -260,6 +254,7 @@ export default function CompareMultiWayPage<K extends string>({
 
         {refresh ? (
           <>
+            <ComparePhone />
             <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-cost">
               <div className="mkt-cmp__block-head fx-head">
                 <h2 id="cmp-cost" className="fx-head__title">

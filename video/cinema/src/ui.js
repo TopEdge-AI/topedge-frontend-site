@@ -1,9 +1,10 @@
 /** Product UI, drawn on canvas in phone points (393 x 852) at 3x or more. */
 import * as THREE from 'three';
 import { clamp, lerp, prog, spring, E } from '../../src/lib/time';
+import LUCIDE from './lucide.json';
 
 export const INK = '#0b0a10', MUTED = '#6d6a76', LINE = '#e9e7ee', GREEN = '#12894c';
-const FONT = '"Inter Variable"';
+const FONT = 'Geist';
 
 /** Lucide outlines (ISC licence), 24 px grid. */
 const ICONS = {
@@ -58,16 +59,32 @@ export const text = (c, s, x, y, size, { w = 400, fill = INK, align = 'left', tr
   c.fillStyle = fill;
   c.fillText(s, x, y);
 };
+/** Any Lucide icon by its file name, e.g. 'package-check'. */
+const cache = {};
+const lucide = (name) => (cache[name] ??= (() => {
+  if (!LUCIDE[name]) throw new Error(`no icon ${name}`);
+  const p = new Path2D();
+  for (const [tag, a] of LUCIDE[name]) {
+    const n = (k) => Number(a[k] ?? 0);
+    if (tag === 'path') p.addPath(new Path2D(a.d));
+    else if (tag === 'circle') { p.moveTo(n('cx') + n('r'), n('cy')); p.arc(n('cx'), n('cy'), n('r'), 0, Math.PI * 2); }
+    else if (tag === 'ellipse') { p.moveTo(n('cx') + n('rx'), n('cy')); p.ellipse(n('cx'), n('cy'), n('rx'), n('ry'), 0, 0, Math.PI * 2); }
+    else if (tag === 'rect') p.roundRect(n('x'), n('y'), n('width'), n('height'), n('rx') || n('ry'));
+    else if (tag === 'line') { p.moveTo(n('x1'), n('y1')); p.lineTo(n('x2'), n('y2')); }
+    else { a.points.trim().split(/[ ,]+/).map(Number).forEach((v, i, l) => i % 2 || p[i ? 'lineTo' : 'moveTo'](v, l[i + 1])); if (tag === 'polygon') p.closePath(); }
+  }
+  return p;
+})());
 export const icon = (c, name, x, y, size, color = INK, lw = 2, fill) => {
   c.save();
   c.translate(x, y);
   c.scale(size / 24, size / 24);
-  const p = new Path2D(ICONS[name]);
+  const p = ICONS[name] ? new Path2D(ICONS[name]) : lucide(name);
   if (fill) { c.fillStyle = fill; c.fill(p); }
   if (color) { c.strokeStyle = color; c.lineWidth = lw; c.lineCap = c.lineJoin = 'round'; c.stroke(p); }
   c.restore();
 };
-const image = (c, img, x, y, w, h, r = 0, focusY = 0.5) => {
+export const image = (c, img, x, y, w, h, r = 0, focusY = 0.5) => {
   c.save();
   c.beginPath(); c.roundRect(x, y, w, h, r); c.clip();
   const k = Math.max(w / img.width, h / img.height), iw = img.width * k, ih = img.height * k;
@@ -300,8 +317,8 @@ export async function loadArt() {
     await img.decode();
     return img;
   };
-  const [photo, cut, blank, priya, whatsapp, shopify] = await Promise.all([
-    bmp('/shirt-photo.webp'), bmp('/shirt-cut.webp'), bmp('/shirt-paper.webp'), bmp('/priya.webp'), svg('/brand/whatsapp-badge.svg'), svg('/brand/shopify-rich.svg'),
+  const [meta, photo, cut, blank, priya, whatsapp, shopify] = await Promise.all([
+    bmp('/brand/meta-mark.webp'), bmp('/shirt-photo.webp'), bmp('/shirt-cut.webp'), bmp('/shirt-paper.webp'), bmp('/priya.webp'), svg('/brand/whatsapp-badge.svg'), svg('/brand/shopify-rich.svg'),
   ]);
-  return { photo, cut, paper: blank, priya, whatsapp, shopify };
+  return { meta, photo, cut, paper: blank, priya, whatsapp, shopify };
 }

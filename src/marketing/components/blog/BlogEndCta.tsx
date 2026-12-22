@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 import MarketingCtaBand from '../MarketingCtaBand';
 import { DASH_SIGNUP } from '../../routes';
 import { TRUSTPILOT, TRUSTPILOT_QUOTES } from '../../data/socialProof';
@@ -168,7 +167,7 @@ export default function BlogEndCta({
         actions={
           <>
             <a href={DASH_SIGNUP} className="mkt-btn-primary">
-              Start free <ArrowRight size={16} aria-hidden />
+              Start free
             </a>
             <Link to="/pricing" className="mkt-btn-ghost">
               See pricing
