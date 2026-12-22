@@ -1,0 +1,6 @@
+200 /blog/bitespeed-alternative-shopify-india
+200 /blog/page/3
+200 /blog/category/comparisons
+200 /sitemap.xml
+category/cod-rto</loc><lastmod>2026-12-10
+bitespeed-alternative-shopify-india</loc><lastmod>2026-12-20

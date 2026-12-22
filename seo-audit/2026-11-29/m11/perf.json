@@ -1,0 +1,47 @@
+[
+ {
+  "route": "/blog/cod-rto-benchmark-india-2026",
+  "old_fcp": 2028,
+  "old_lcp": 2912,
+  "old_cls": 0.013,
+  "new_fcp": 328,
+  "new_lcp": 2388,
+  "new_cls": 0.013
+ },
+ {
+  "route": "/pricing",
+  "old_fcp": 1732,
+  "old_lcp": 2424,
+  "old_cls": 0.013,
+  "new_fcp": 348,
+  "new_lcp": 2064,
+  "new_cls": 0.019
+ },
+ {
+  "route": "/features/cod-confirmation",
+  "old_fcp": 1988,
+  "old_lcp": 3284,
+  "old_cls": 0.015,
+  "new_fcp": 328,
+  "new_lcp": 3204,
+  "new_cls": 0.133
+ },
+ {
+  "route": "/compare/interakt",
+  "old_fcp": 1932,
+  "old_lcp": 1932,
+  "old_cls": 0.014,
+  "new_fcp": 332,
+  "new_lcp": 472,
+  "new_cls": 0.014
+ },
+ {
+  "route": "/",
+  "old_fcp": 1948,
+  "old_lcp": 2016,
+  "old_cls": 0.121,
+  "new_fcp": 404,
+  "new_lcp": 2212,
+  "new_cls": 0.138
+ }
+]

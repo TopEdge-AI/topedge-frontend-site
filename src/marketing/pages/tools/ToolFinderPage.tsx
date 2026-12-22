@@ -1,0 +1,163 @@
+import { Link } from 'react-router-dom';
+import MarketingSEO from '../../components/MarketingSEO';
+import MarketingPage from '../../components/MarketingPage';
+import MarketingCtaBand from '../../components/MarketingCtaBand';
+import type { TopicBlock } from '../../components/topic/TopicBlocks';
+import ToolFinder from '../../components/tools/ToolFinder';
+import { MoreToolsRow, ToolBlocks, ToolFaqRow, ToolHero } from '../../components/tools/ToolFrame';
+import {
+  breadcrumbJsonLd,
+  organizationJsonLd,
+  softwareApplicationJsonLd,
+  webPageJsonLd,
+} from '../../data/pageSeo';
+import '../../styles/tools.css';
+
+const PATH = '/tools/best-whatsapp-tool-for-shopify';
+const TITLE = 'Which WhatsApp Tool for Shopify? Free 2-Minute Quiz';
+const DESCRIPTION =
+  'Answer six questions and get an honest shortlist of WhatsApp tools for your Shopify store: TopEdge AI, WATI, Interakt, AiSensy and Bitespeed.';
+
+const FAQS = [
+  {
+    question: 'Is this tool finder neutral?',
+    answer:
+      'TopEdge AI built it, so read it with that in mind. To keep it fair, the scoring is written out on this page, every competitor detail is taken from that vendor’s own published pages, and the finder recommends another tool when your answers point there, for example if you are not on Shopify or sell mainly through Instagram.',
+  },
+  {
+    question: 'Which is the best WhatsApp tool for a Shopify store in India?',
+    answer:
+      'It depends on your store. For a Shopify store doing up to 1,500 orders a month with a lot of Cash on Delivery, a Shopify-native tool with COD confirmation and no markup on Meta’s fees usually fits best. A store on another platform, an Instagram-led seller, or a very large brand will often be better served elsewhere. The quiz works this out from your answers.',
+  },
+  {
+    question: 'Does Meta charge differently depending on the tool?',
+    answer:
+      'No. Meta charges the same India rates whichever tool sends the message: ₹0.8631 per marketing message and ₹0.1150 per utility message, before GST. What differs is whether the tool adds its own charge on top, and how much the plan itself costs.',
+  },
+  {
+    question: 'Will I lose my WhatsApp templates if I switch tools later?',
+    answer:
+      'No. Approved templates belong to your WhatsApp Business Account, not to the tool that submitted them. As long as the new tool connects the same account, your templates come with you. Keep the Meta Business Account in your own name so this stays true.',
+  },
+  {
+    question: 'Can I try TopEdge AI before paying?',
+    answer:
+      'Yes. Every plan starts with a 14-day free trial. Plans start at ₹1,999 a month after that, with Meta’s message fees billed to your own account at 0% markup.',
+  },
+];
+
+const BLOCKS: TopicBlock[] = [
+  {
+    kind: 'steps',
+    id: 'how-we-score',
+    h2: 'How the finder scores',
+    accent: 'finder scores',
+    intro: 'The same rules apply to every tool, including ours.',
+    steps: [
+      {
+        title: 'Your store platform comes first',
+        body: 'A tool that cannot connect to your store is ruled out, whatever else it does well. TopEdge AI and Bitespeed only work with Shopify, so they drop out for other stores.',
+      },
+      {
+        title: 'Each answer scores the tools that handle it',
+        body: 'COD to prepaid, cart recovery, AI replies, plan price and Meta markup are scored from what each vendor publishes about itself.',
+      },
+      {
+        title: 'You see the reasons and the catches',
+        body: 'Every result lists why it fits and what to keep in mind, with a link to the full comparison and to the vendor’s own site.',
+      },
+    ],
+  },
+  {
+    kind: 'checklist',
+    id: 'what-to-check',
+    h2: 'What to check before you buy',
+    accent: 'before you buy',
+    doLabel: 'Ask every vendor',
+    dontLabel: 'Watch out for',
+    doItems: [
+      'Does it connect to your store natively, without a developer?',
+      'Does it add any charge on top of Meta’s message fees?',
+      'Is COD confirmation included, and on which plan is COD to prepaid?',
+      'What is included, and what is an add-on: AI, flows, extra agents?',
+      'Can you try it free before paying?',
+    ],
+    dontItems: [
+      'A low plan price with a per-message charge on top',
+      'AI sold per message on top of the plan',
+      'Flow or trigger caps that you hit in a festive month',
+      'Templates created under the vendor’s account instead of yours',
+      'Pricing that only appears after a sales call',
+    ],
+  },
+];
+
+export default function ToolFinderPage() {
+  return (
+    <>
+      <MarketingSEO
+        title={TITLE}
+        description={DESCRIPTION}
+        keywords="best WhatsApp tool for Shopify, best WhatsApp API for Shopify India, WATI vs Interakt vs AiSensy, WhatsApp marketing tool Shopify, cart recovery app Shopify India, COD confirmation app"
+        path={PATH}
+        noSuffix
+        faqSchema={FAQS}
+        jsonLd={[
+          organizationJsonLd(),
+          softwareApplicationJsonLd(),
+          webPageJsonLd({ name: 'Find the best WhatsApp tool for your Shopify store', description: DESCRIPTION, path: PATH }),
+          breadcrumbJsonLd([
+            { name: 'Home', path: '/' },
+            { name: 'Free tools', path: '/tools' },
+            { name: 'WhatsApp tool finder', path: PATH },
+          ]),
+        ]}
+      />
+      <MarketingPage className="mkt-toolpage mkt-toolpage--finder fx">
+        <div className="fx-shell">
+          <ToolHero
+            crumbs={[{ name: 'Free tools', to: '/tools' }, { name: 'WhatsApp tool finder' }]}
+            title="Help me find the best WhatsApp tool for my Shopify store"
+            accent="best WhatsApp tool"
+            subtitle="A six-question quiz on which WhatsApp tool fits your Shopify store. You get a ranked shortlist, the reasons, and where each tool falls short."
+          />
+
+          {/* Single-column tool: one framed card on a tint row. */}
+          <div className="mkt-toolpage__tool mkt-toolpage__tool--card">
+            <ToolFinder />
+          </div>
+
+          <ToolBlocks blocks={BLOCKS} />
+
+          <ToolFaqRow faqs={FAQS}>
+            <ul className="mkt-toolpage__compare fx-cells fx-cells--bleed fx-links">
+              {[
+                { label: 'TopEdge AI vs WATI', href: '/compare/wati' },
+                { label: 'TopEdge AI vs Interakt', href: '/compare/interakt' },
+                { label: 'TopEdge AI vs AiSensy', href: '/compare/aisensy' },
+                { label: 'TopEdge AI vs Bitespeed', href: '/compare/bitespeed' },
+                { label: '4-way comparison', href: '/compare/topedge-vs-wati-vs-interakt-vs-aisensy' },
+              ].map((r) => (
+                <li key={r.href}>
+                  <Link to={r.href} className="fx-link">
+                    {r.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </ToolFaqRow>
+
+          <MoreToolsRow slug="best-whatsapp-tool-for-shopify" />
+
+          <MarketingCtaBand
+            title="Try TopEdge AI free for 14 days"
+            subtitle="Connect Shopify, switch on COD confirmation and cart recovery, and watch it run on your own orders."
+            primaryLabel="Start free"
+            secondaryLabel="See pricing"
+            secondaryTo="/pricing"
+          />
+        </div>
+      </MarketingPage>
+    </>
+  );
+}

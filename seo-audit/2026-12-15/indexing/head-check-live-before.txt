@@ -1,0 +1,24 @@
+  ✓ / (delayed, 10 chunks)
+
+✖ check-head-survives: JavaScript can strip canonical, robots or schema
+  ✗ / (blocked): head changed while loading: 1|https://topedgeai.com/|1|true  ->  0||0|true
+  ✗ /pricing (delayed): head changed while loading: 1|https://topedgeai.com/pricing|1|true  ->  0||0|false  ->  1|https://topedgeai.com/pricing|1|tr
+  ✗ /pricing (blocked): head changed while loading: 1|https://topedgeai.com/pricing|1|true  ->  0||0|false
+  ✗ /blog (delayed): head changed while loading: 1|https://topedgeai.com/blog|1|true  ->  0||0|false  ->  1|https://topedgeai.com/blog|1|true
+  ✗ /blog (blocked): head changed while loading: 1|https://topedgeai.com/blog|1|true  ->  0||0|false
+  ✗ /blog/best-whatsapp-apps-for-shopify (delayed): head changed while loading: 1|https://topedgeai.com/blog/best-whatsapp-apps-for-shopify|1|true
+  ✗ /blog/best-whatsapp-apps-for-shopify (blocked): head changed while loading: 1|https://topedgeai.com/blog/best-whatsapp-apps-for-shopify|1|true
+  ✗ /blog/aisensy-pricing-india (delayed): head changed while loading: 1|https://topedgeai.com/blog/aisensy-pricing-india|1|true  ->  0||0|false  ->
+  ✗ /blog/aisensy-pricing-india (blocked): head changed while loading: 1|https://topedgeai.com/blog/aisensy-pricing-india|1|true  ->  0||0|false
+  ✗ /compare/wati (delayed): head changed while loading: 1|https://topedgeai.com/compare/wati|1|true  ->  0||0|false  ->  1|https://topedgeai.com/co
+  ✗ /compare/wati (blocked): head changed while loading: 1|https://topedgeai.com/compare/wati|1|true  ->  0||0|false
+  ✗ /compare/alternatives (delayed): head changed while loading: 1|https://topedgeai.com/compare/alternatives|1|true  ->  0||0|false  ->  1|https://
+  ✗ /compare/alternatives (blocked): head changed while loading: 1|https://topedgeai.com/compare/alternatives|1|true  ->  0||0|false
+  ✗ /features/cod-confirmation (delayed): head changed while loading: 1|https://topedgeai.com/features/cod-confirmation|1|true  ->  0||0|false  ->
+  ✗ /features/cod-confirmation (blocked): head changed while loading: 1|https://topedgeai.com/features/cod-confirmation|1|true  ->  0||0|false
+  ✗ /whatsapp-festival-templates (delayed): head changed while loading: 1|https://topedgeai.com/whatsapp-festival-templates|1|true  ->  0||0|false
+  ✗ /whatsapp-festival-templates (blocked): head changed while loading: 1|https://topedgeai.com/whatsapp-festival-templates|1|true  ->  0||0|false
+  ✗ /whatsapp-festival-templates/holi (delayed): head changed while loading: 1|https://topedgeai.com/whatsapp-festival-templates/holi|1|true  ->  0|
+  ✗ /whatsapp-festival-templates/holi (blocked): head changed while loading: 1|https://topedgeai.com/whatsapp-festival-templates/holi|1|true  ->  0|
+  ✗ /docs/quickstart (delayed): head changed while loading: 1|https://topedgeai.com/docs/quickstart|1|true  ->  0||0|false  ->  1|https://topedgeai.
+  ✗ /docs/quickstart (blocked): head changed while loading: 1|https://topedgeai.com/docs/quickstart|1|true  ->  0||0|false

@@ -1,0 +1,64 @@
+== blog/aisensy-alternative-shopify-india
+  WARNING title_changed | Title tag text has changed. Monitor CTR in Search Console over 2 weeks.
+  WARNING meta_description_changed | Meta description has changed. Verify it includes target keywords and CTA.
+  WARNING schema_modified | Schema/JSON-LD content has been modified. Validate with /seo schema.
+  CRITICAL schema_removed | Schema presence unchanged.
+  CRITICAL canonical_changed | Canonical URL unchanged.
+  CRITICAL canonical_removed | Canonical tag presence unchanged.
+  CRITICAL noindex_added | Robots directives unchanged regarding noindex.
+  CRITICAL h1_removed | H1 presence unchanged.
+  CRITICAL h1_changed | H1 text is similar enough (similarity: 85%).
+  CRITICAL title_removed | Title tag presence unchanged.
+  CRITICAL status_code_error | Status code: 200 -> 200.
+  WARNING cwv_regressed | CWV comparison skipped (data unavailable).
+  WARNING perf_score_dropped | Performance score comparison skipped.
+  WARNING og_tags_removed | OG tags presence unchanged.
+  summary: {'total_rules': 17, 'triggered': 5, 'critical': 0, 'warning': 3, 'info': 2}
+== whatsapp-festival-templates/christmas
+  WARNING schema_modified | Schema/JSON-LD content has been modified. Validate with /seo schema.
+  CRITICAL schema_removed | Schema presence unchanged.
+  CRITICAL canonical_changed | Canonical URL unchanged.
+  CRITICAL canonical_removed | Canonical tag presence unchanged.
+  CRITICAL noindex_added | Robots directives unchanged regarding noindex.
+  CRITICAL h1_removed | H1 presence unchanged.
+  CRITICAL h1_changed | H1 text is similar enough (similarity: 100%).
+  CRITICAL title_removed | Title tag presence unchanged.
+  CRITICAL status_code_error | Status code: 200 -> 200.
+  WARNING title_changed | Title text unchanged.
+  WARNING meta_description_changed | Meta description unchanged.
+  WARNING cwv_regressed | CWV comparison skipped (data unavailable).
+  WARNING perf_score_dropped | Performance score comparison skipped.
+  WARNING og_tags_removed | OG tags presence unchanged.
+  summary: {'total_rules': 17, 'triggered': 2, 'critical': 0, 'warning': 1, 'info': 1}
+== blog/getgabs-alternative-shopify-whatsapp
+  CRITICAL schema_removed | Schema presence unchanged.
+  CRITICAL canonical_changed | Canonical URL unchanged.
+  CRITICAL canonical_removed | Canonical tag presence unchanged.
+  CRITICAL noindex_added | Robots directives unchanged regarding noindex.
+  CRITICAL h1_removed | H1 presence unchanged.
+  CRITICAL h1_changed | H1 text is similar enough (similarity: 100%).
+  CRITICAL title_removed | Title tag presence unchanged.
+  CRITICAL status_code_error | Status code: 200 -> 200.
+  WARNING title_changed | Title text unchanged.
+  WARNING meta_description_changed | Meta description unchanged.
+  WARNING cwv_regressed | CWV comparison skipped (data unavailable).
+  WARNING perf_score_dropped | Performance score comparison skipped.
+  WARNING og_tags_removed | OG tags presence unchanged.
+  WARNING schema_modified | Schema content hash unchanged.
+  summary: {'total_rules': 17, 'triggered': 1, 'critical': 0, 'warning': 0, 'info': 1}
+== blog/dondy-alternative-shopify-india
+  CRITICAL schema_removed | Schema presence unchanged.
+  CRITICAL canonical_changed | Canonical URL unchanged.
+  CRITICAL canonical_removed | Canonical tag presence unchanged.
+  CRITICAL noindex_added | Robots directives unchanged regarding noindex.
+  CRITICAL h1_removed | H1 presence unchanged.
+  CRITICAL h1_changed | H1 text is similar enough (similarity: 100%).
+  CRITICAL title_removed | Title tag presence unchanged.
+  CRITICAL status_code_error | Status code: 200 -> 200.
+  WARNING title_changed | Title text unchanged.
+  WARNING meta_description_changed | Meta description unchanged.
+  WARNING cwv_regressed | CWV comparison skipped (data unavailable).
+  WARNING perf_score_dropped | Performance score comparison skipped.
+  WARNING og_tags_removed | OG tags presence unchanged.
+  WARNING schema_modified | Schema content hash unchanged.
+  summary: {'total_rules': 17, 'triggered': 1, 'critical': 0, 'warning': 0, 'info': 1}

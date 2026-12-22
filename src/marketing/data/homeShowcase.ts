@@ -1,184 +1,152 @@
-import { FEATURE_IMAGES, FEATURE_VIDEOS, type DemoVideo } from './homeFeatureMedia';
-
-export type ShowcaseTone = 'violet' | 'emerald' | 'sky' | 'amber' | 'rose' | 'indigo';
-
-export type ShowcaseTab = {
-  id: string;
-  label: string;
-  /** First line of the H1 while this tab is open. Line two never changes. */
-  headline: string;
-  /** Basename in /marketing/hero, rendered at 720w and 1280w. */
-  poster: string;
-  video: DemoVideo;
-  /** Stop before this second (recordings that end on a desktop frame). */
-  endAt?: number;
-  tone: ShowcaseTone;
-};
-
-/** The raw recording ends on the author's desktop from ~26.6s. */
-const INTENT_END = 26.3;
-
-export const SHOWCASE_TABS: ShowcaseTab[] = [
-  {
-    id: 'cart',
-    label: 'Cart recovery',
-    headline: 'Recover lost carts',
-    poster: 'cart-recovery',
-    video: FEATURE_VIDEOS.cart,
-    tone: 'violet',
-  },
-  {
-    id: 'cod',
-    label: 'COD to prepaid',
-    headline: 'Turn COD into prepaid',
-    poster: 'cod-prepaid',
-    video: FEATURE_VIDEOS.cod,
-    tone: 'emerald',
-  },
-  {
-    id: 'flows',
-    label: 'Flow builder',
-    headline: 'Automate every order',
-    poster: 'flow-builder',
-    video: FEATURE_VIDEOS.shopifyTools,
-    tone: 'sky',
-  },
-  {
-    id: 'optin',
-    label: 'Opt-in tools',
-    headline: 'Grow your list',
-    poster: 'optin-popup',
-    video: FEATURE_VIDEOS.optin,
-    tone: 'amber',
-  },
-  {
-    id: 'intent',
-    label: 'Intent detection',
-    headline: 'Catch buying intent',
-    poster: 'intent',
-    video: FEATURE_VIDEOS.intent,
-    endAt: INTENT_END,
-    tone: 'indigo',
-  },
-  {
-    id: 'segments',
-    label: 'Segments',
-    headline: 'Reach the right buyers',
-    poster: 'segment',
-    video: FEATURE_VIDEOS.segmentation,
-    tone: 'rose',
-  },
-];
+import { Gift, Megaphone, Package, Radar, ShoppingCart, Workflow, type LucideIcon } from 'lucide-react';
+import type { DitherTone } from '../components/effects/DitherCanvas';
+import { HOME_FILMS, PAGE_FILMS, type DemoVideo } from './homeFeatureMedia';
 
 export type HomeFeature = {
   id: string;
   title: string;
   body: string;
   href: string;
-  linkLabel: string;
-  tone: ShowcaseTone;
-} & (
-  | { kind: 'video'; poster: string; video: DemoVideo; endAt?: number }
-  | { kind: 'image'; src: string }
-  | { kind: 'pixel' }
-);
+  cta: string;
+  film: DemoVideo;
+  /** Matches the film's own background, so the frame reads as part of it. */
+  tone: DitherTone;
+};
 
-export const HOME_FEATURES: HomeFeature[] = [
+/** The six jobs in the tabbed player. The rest of the suite is in HOME_FEATURES. */
+export const SHOWCASE_TABS: (HomeFeature & { tab: string; icon: LucideIcon })[] = [
   {
     id: 'abandoned-cart',
-    title: 'Abandoned cart workflow',
-    body: 'Recover checkouts with timed WhatsApp nudges, sent when a shopper leaves items behind.',
-    href: '/features/journeys#abandoned-cart',
-    linkLabel: 'Explore cart recovery',
-    tone: 'violet',
-    kind: 'video',
-    poster: 'cart-recovery',
-    video: FEATURE_VIDEOS.cart,
+    tab: 'Cart recovery',
+    icon: ShoppingCart,
+    title: 'Abandoned Cart Recovery',
+    body: 'Three timed WhatsApp reminders bring shoppers back to the same checkout.',
+    href: '/features/journeys',
+    cta: 'See cart recovery',
+    film: HOME_FILMS.cart,
+    tone: 'coral',
   },
   {
     id: 'cod-prepaid',
-    title: 'COD to prepaid',
-    body: 'Move cash on delivery orders to prepaid before they ship, on a canvas you can see.',
-    href: '/features/journeys',
-    linkLabel: 'Explore journeys',
-    tone: 'emerald',
-    kind: 'video',
-    poster: 'cod-prepaid',
-    video: FEATURE_VIDEOS.cod,
-  },
-  {
-    id: 'shopify-tools',
-    title: 'Flow builder and Shopify tools',
-    body: 'Flows that fetch orders, update addresses, cancel shipments and hand off to your team.',
-    href: '/features/flow-builder',
-    linkLabel: 'Explore flow builder',
-    tone: 'sky',
-    kind: 'video',
-    poster: 'flow-builder',
-    video: FEATURE_VIDEOS.shopifyTools,
+    tab: 'COD to prepaid',
+    icon: Package,
+    title: 'COD Confirmation and Prepaid',
+    body: 'Confirm every COD order before it ships, because a returned parcel costs ₹180 to ₹240.',
+    href: '/features/cod-confirmation',
+    cta: 'See COD confirmation',
+    film: HOME_FILMS.cod,
+    tone: 'sand',
   },
   {
     id: 'optin-popup',
-    title: 'Website opt-in tools',
-    body: 'Popups, spin wheel, mystery discount and a WhatsApp widget that build a consented list.',
+    tab: 'Opt-in tools',
+    icon: Gift,
+    title: 'Website Opt-in Tools',
+    body: 'Popup, spin wheel and chat widget turn visitors into a consented WhatsApp list.',
     href: '/features/opt-in-tools',
-    linkLabel: 'Explore opt-in tools',
+    cta: 'See opt-in tools',
+    film: HOME_FILMS.optin,
     tone: 'amber',
-    kind: 'video',
-    poster: 'optin-popup',
-    video: FEATURE_VIDEOS.optin,
-  },
-  {
-    id: 'intent-detection',
-    title: 'Real-time intent detection',
-    body: 'Read purchase, size and COD signals in chat, then start the right journey.',
-    href: '/features/intent-detection',
-    linkLabel: 'Explore intent detection',
-    tone: 'indigo',
-    kind: 'video',
-    poster: 'intent',
-    video: FEATURE_VIDEOS.intent,
-    endAt: INTENT_END,
-  },
-  {
-    id: 'segmentation',
-    title: 'Smart audience segments',
-    body: 'Build cohorts from carts, COD risk and purchase history, then track attributed revenue.',
-    href: '/features/audience-crm',
-    linkLabel: 'Explore audience CRM',
-    tone: 'rose',
-    kind: 'video',
-    poster: 'segment',
-    video: FEATURE_VIDEOS.segmentation,
   },
   {
     id: 'audience-campaigns',
-    title: 'Custom audience campaigns',
-    body: 'Pick an audience, choose an approved Meta template, and measure what each send earns.',
+    tab: 'Campaigns',
+    icon: Megaphone,
+    title: 'Broadcast Campaigns',
+    body: 'Send a Meta-approved template to a segment and track the revenue it earns.',
     href: '/features/campaigns',
-    linkLabel: 'Explore campaigns',
-    tone: 'rose',
-    kind: 'image',
-    src: FEATURE_IMAGES.campaigns.src,
-  },
-  {
-    id: 'unified-identity',
-    title: 'Unified customer identity',
-    body: 'Several numbers and emails become one lead, so every chat and order stays together.',
-    href: '/features/audience-crm',
-    linkLabel: 'Explore customer profiles',
-    tone: 'violet',
-    kind: 'image',
-    src: FEATURE_IMAGES.unifiedIdentity.src,
+    cta: 'See campaigns',
+    film: HOME_FILMS.campaigns,
+    tone: 'coral',
   },
   {
     id: 'website-pixel',
-    title: 'Website tracking pixel',
-    body: 'Watch live product views, scroll depth and carts, matched to WhatsApp numbers you can message.',
+    tab: 'Tracking pixel',
+    icon: Radar,
+    title: 'Website Tracking Pixel',
+    body: 'See who is browsing now, matched to a WhatsApp number you can message.',
     href: '/features/analytics',
-    linkLabel: 'Explore the pixel',
+    cta: 'See the pixel',
+    film: HOME_FILMS.pixel,
+    tone: 'teal',
+  },
+  {
+    id: 'shopify-tools',
+    tab: 'Flow builder',
+    icon: Workflow,
+    title: 'Flow Builder + Shopify Tools',
+    body: 'Fetch an order, fix an address or cancel a shipment without leaving the chat.',
+    href: '/features/flow-builder',
+    cta: 'See Flow Builder',
+    film: HOME_FILMS.flow,
+    tone: 'emerald',
+  },
+];
+
+/** The last one spans both columns. */
+export const HOME_FEATURES: HomeFeature[] = [
+  {
+    id: 'intent-detection',
+    title: 'Real-time Intent Detection',
+    body: 'Spot shipping, returns and COD questions in the chat and route each to the right flow.',
+    href: '/features/intent-detection',
+    cta: 'See intent routing',
+    film: HOME_FILMS.intent,
+    tone: 'rose',
+  },
+  {
+    id: 'unified-identity',
+    title: 'Unified Customer Identity',
+    body: 'Every chat carries the shopper’s full order history, across every number and email they use.',
+    href: '/features/audience-crm',
+    cta: 'See profiles',
+    film: HOME_FILMS.identity,
+    tone: 'sky',
+  },
+  {
+    id: 'segmentation',
+    title: 'Smart Audience Segmentation',
+    body: 'Group customers by carts, COD risk and orders, then see what each group earned.',
+    href: '/features/audience-crm',
+    cta: 'See audiences',
+    film: HOME_FILMS.segments,
     tone: 'violet',
-    kind: 'pixel',
+  },
+  {
+    id: 'ai-brain',
+    title: 'WhatsApp AI on your own API keys',
+    body: 'Connect OpenAI, Claude or Gemini and answer from your catalog and policies.',
+    href: '/features/ai-brain',
+    cta: 'See AI Brain',
+    film: PAGE_FILMS.brain,
+    tone: 'stone',
+  },
+  {
+    id: 'chat-rules',
+    title: 'Chat Assignment Rules',
+    body: 'Assign chats by keyword, COD intent or VIP status, so each one reaches the right person.',
+    href: '/features/chat-rules',
+    cta: 'See chat rules',
+    film: PAGE_FILMS.rules,
+    tone: 'lime',
+  },
+  {
+    id: 'warranty',
+    title: 'Warranty registration and claims',
+    body: 'Buyers register with a WhatsApp OTP, and every claim is assigned against the Shopify order.',
+    href: '/features/warranty',
+    cta: 'See warranty',
+    film: PAGE_FILMS.warranty,
+    tone: 'navy',
+  },
+  {
+    id: 'net-profit',
+    title: 'Net Profit After RTO',
+    body: 'See what you kept after COGS, COD fees, RTO, gateway charges and ad spend.',
+    href: '/features/profit-loss',
+    cta: 'See profit and costs',
+    film: HOME_FILMS.profit,
+    tone: 'forest',
   },
 ];
 
@@ -216,11 +184,4 @@ export const YOUTUBE_VIDEOS: YoutubeVideo[] = [
     duration: '3:09',
     topic: 'Campaigns',
   },
-];
-
-/** Each figure restates an answer in the homepage FAQ. Keep the two in step. */
-export const HOME_FACTS = [
-  { value: '~15 min', label: 'To connect Shopify and WhatsApp' },
-  { value: '14 days', label: 'Free trial' },
-  { value: '0%', label: 'Markup on Meta message rates' },
 ];

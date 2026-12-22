@@ -1,0 +1,9 @@
+== https://topedgeai.com/blog/interakt-alternative-shopify-india
+    "h3_count": 5,
+    "schema_count": 5,
+    "og_tag_count": 8,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "f9e73748d0b6..."
+  }
+}

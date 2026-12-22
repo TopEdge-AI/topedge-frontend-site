@@ -1,0 +1,787 @@
+On-page audit: https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify?v=28b
+Keyword: whatsapp business app vs api
+Competitors: none
+Run: 2026-12-15T05:31:07.472Z
+
+
+===== Overview =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+On-page score
+
+Weighted share of checks passed. Warnings count half, info items do not count. It measures on-page setup, not backlinks or authority.
+
+95
+YOU
+topedgeai.com
+53 pass · 5 warn · 0 fail
+Page at a glance
+2,122
+Content words
+2
+Exact keyword uses
+68
+Internal pages linked
+18
+Images
+0
+Broken links
+1,044 ms
+HTML download time
+161 KB
+HTML size
+17
+Schema types
+Fix these first
+
+Your biggest issues, ordered by the weight each check carries in this audit.
+
+Page in XML sitemap: Not listed in 1 sitemap file(s), 178 URLs
+Important pages belong in the sitemap you submit to Search Console.
+Medium impact
+Canonical tag: https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+Medium impact
+Page download time: 1,044 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+Medium impact
+Keyword in an H2: None
+Use the keyword or a variant in at least one H2.
+Low impact
+Text to HTML ratio: 9.6% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+Low impact
+Your Google result
+
+An estimate of how your title and description may look. Widths are measured in Arial on your device; Google’s real cut-off varies by device and query.
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-business-app-vs-api-shopify
+WhatsApp Business App vs API for Shopify | TopEdge AI
+WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees.
+Title: 504 px of about 600 px
+Description: 914 px of about 920 px
+
+Google may rewrite titles and descriptions. A clear, matching title and H1 lowers that chance.
+
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Keyword =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Keyword placement map
+
+Exact matches of “whatsapp business app vs api” in every spot Google reads. Red cells are spots where the keyword is missing.
+
+PAGE	TITLE	META DESC	URL	H1	H2-H6	FIRST 100 WORDS	BODY	IMAGE ALT	LINK ANCHORS
+You: topedgeai.com	1	1	yes	1	0	1	2	1	0
+missing
+low
+medium
+highest
+Keyword numbers
+Exact
+2 uses in 2,122 words (0.47%)
+Word
+“whatsapp” appears 43 times
+Word
+“business” appears 33 times
+Word
+“app” appears 40 times
+Word
+“vs” appears 2 times
+Word
+“api” appears 32 times
+Anchors
+0 links use the keyword
+What your page talks about
+
+Most used phrases and words. If your topic is not near the top, Google may see the page as being about something else.
+
+whatsapp business
+21×
+business app
+15×
+business api
+7×
+shopify store
+7×
+shopify app
+4×
+quick replies
+4×
+shopify order
+4×
+broadcast lists
+4×
+order updates
+3×
+one-to-one chats
+3×
+group chats
+3×
+cloud api
+2×
+whatsapp
+42×
+app
+39×
+business
+32×
+api
+31×
+shopify
+31×
+order
+23×
+number
+20×
+meta
+18×
+orders
+15×
+message
+14×
+chats
+13×
+store
+12×
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Competitors =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Add competitors to unlock this section
+
+Search your keyword on Google, copy the top 3 ranking pages and paste them in the competitor fields. You will see a side-by-side table, missing topics and missing sections.
+
+Add competitors
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Full audit =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Full audit of your page
+
+64 checks on topedgeai.com
+
+All
+Fails (0)
+Warnings (5)
+Passed (53)
+Info (6)
+Meta & URL
+6/6 passed
+✓
+Title tag
+"WhatsApp Business App vs API for Shopify | TopEdge AI" (53 chars, 504 px)
+Likely fits in Google results.
+✓
+Keyword in title
+Exact match at the start
+Good placement.
+✓
+Meta description
+"WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees." (141 chars, 914 px)
+Good length.
+✓
+Keyword in meta description
+Found
+Google bolds matching words in the snippet. Use the keyword once.
+✓
+Keyword in URL
+Exact slug match
+Use short keyword slugs for new pages. Do not change live URLs without a 301 redirect.
+✓
+URL length
+69 chars
+Keep URLs short and readable.
+Headings
+4/5 passed
+✓
+H1 tag
+1 H1: "WhatsApp Business App vs API for Shopify"
+One clear H1.
+✓
+Keyword in H1
+Found
+Put the keyword, or a close variant, in the H1.
+✓
+Subheadings (H2)
+12 H2, 10 H3, 0 H4-H6
+Split content into sections with H2s that match sub-topics people search.
+!
+Keyword in an H2
+None
+Use the keyword or a variant in at least one H2.
+✓
+Heading order
+No skipped levels
+Go H1 > H2 > H3 in order. Style with CSS, not heading tags.
+Content & keyword
+5/7 passed
+✓
+Content length
+2,122 words in main content (2,786 incl. header/footer), about 10 min read
+No magic number. Compare with pages that rank and cover every sub-topic they cover.
+✓
+Keyword in first 100 words
+Found
+Say what the page is about early.
+✓
+Keyword usage
+2 exact uses, 0.47% density
+Natural usage. Write for readers, not a density target.
+i
+Keyword words used separately
+"whatsapp" 43x, "business" 33x, "app" 40x, "vs" 2x, "api" 32x
+Shows partial matches and variations Google also understands.
+✓
+Readability (Flesch, English)
+78 / 100, average 15 words per sentence
+Short sentences and simple words help. Estimate for English text.
+!
+Text to HTML ratio
+9.6% of the HTML is visible text
+Low ratio means heavy code. Page builders and inline scripts add bulk.
+✓
+Content freshness
+Last date found: 2026-12-15 (-0 days ago)
+Review key pages at least once a year and update the modified date honestly.
+Links
+6/6 passed
+✓
+Internal links
+94 links, 68 unique pages
+Link to related service, case study and blog pages with descriptive anchors.
+✓
+External links
+26 links, 26 unique, 5 nofollow/sponsored/ugc
+Cite trusted sources where it helps the reader.
+✓
+Links without anchor text
+0 found
+Give every link visible text or an aria-label.
+✓
+Generic anchors
+0 like "click here" or "read more"
+Describe the destination: "see SEO case studies", not "click here".
+✓
+Broken links
+None in 40 checked links (of 94)
+Fix or remove broken links. They waste crawl budget and hurt users.
+✓
+Internal links that redirect
+None
+Point internal links straight to the final URL.
+Images
+5/6 passed
+✓
+Images missing alt
+0 of 18 have no alt (1 empty alt="")
+Describe meaningful images. Empty alt is fine only for decoration.
+✓
+Keyword in an image alt
+1 image(s)
+Describe one relevant image using the keyword naturally.
+✓
+Modern formats (WebP/AVIF)
+9 of 18
+WebP or AVIF files are smaller and load faster.
+✓
+Width and height set
+0 image(s) without both
+Set width and height to stop layout shift (CLS).
+i
+First image in HTML lazy loaded
+No
+If this is your main above-the-fold image, remove lazy loading. It delays LCP. If it is a logo or icon, ignore this.
+✓
+Heavy images (over 200 KB)
+None in 18 measured
+Compress and resize. Aim for under 200 KB for most content images.
+Technical & indexing
+12/15 passed
+✓
+HTTP status
+200
+Page loads.
+✓
+Indexable
+robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+Search engines can index this page.
+✓
+robots.txt (Googlebot)
+Allowed, sitemap declared
+Good.
+!
+Page in XML sitemap
+Not listed in 1 sitemap file(s), 178 URLs
+Important pages belong in the sitemap you submit to Search Console.
+!
+Canonical tag
+https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify (points to another URL)
+This page tells Google another URL is the main version. Confirm it is intended.
+✓
+HTTPS
+Secure
+Serve every page on HTTPS.
+✓
+Mixed content
+None
+Load every file over https:// or browsers block it.
+✓
+Mobile viewport
+width=device-width, initial-scale=1.0
+Add <meta name="viewport" content="width=device-width, initial-scale=1">.
+✓
+Language attribute
+en-IN
+Set <html lang="en-IN"> or your language.
+✓
+Doctype and charset
+Doctype ok, charset ok
+Start with <!DOCTYPE html> and <meta charset="utf-8">.
+✓
+HTML size and DOM
+161 KB HTML, 975 elements
+Heavy HTML and big DOMs slow rendering. Page builders add extra wrappers.
+!
+Page download time
+1,044 ms to download the full HTML from the audit server
+Includes connection and full HTML download, not just TTFB. Use page caching and good hosting.
+✓
+Render-blocking scripts in head
+0 blocking, 1 external scripts, 9 stylesheets
+Add defer or async to scripts that do not need to run first.
+✓
+Compression
+br
+Enable gzip or brotli on the server.
+✓
+HSTS security header
+Enabled
+Strict-Transport-Security forces HTTPS for returning visitors.
+AI search readiness
+5/6 passed
+✓
+AI search crawlers allowed
+ChatGPT search, Perplexity, Bing/Copilot and Claude search can crawl
+Blocking AI search bots removes you from their answers and citations.
+i
+AI training crawlers
+Not blocked (GPTBot, ClaudeBot, Google-Extended, CCBot)
+Your choice. Blocking training bots does not affect Google rankings.
+✓
+llms.txt file
+Found at /llms.txt (42 KB)
+An optional summary file for AI tools. Low effort, low impact today.
+✓
+Question-style headings
+17 found
+Headings phrased as real questions, answered right below, are easy for AI Overviews and ChatGPT to quote.
+✓
+Lists and tables
+21 lists, 2 tables
+Lists and tables are easy to scan and easy for AI answers to quote.
+✓
+FAQ structured data
+FAQPage found
+FAQ rich results are limited now, but the markup still helps machines read Q&A.
+Schema & trust
+4/4 passed
+✓
+Structured data
+FAQPage, Question, Answer, BreadcrumbList, ListItem, Organization, ImageObject, Person, PostalAddress, Country, Offer, PriceSpecification
+Add JSON-LD that matches the page: LocalBusiness, Service, Article, FAQPage, BreadcrumbList.
+✓
+Breadcrumbs markup
+BreadcrumbList found
+Breadcrumbs show your site path in Google results.
+✓
+Author and dates
+Author: Moksh Patel | Published: 2026-12-15 | Updated: 2026-12-15
+Show who wrote it and when it was updated. Supports E-E-A-T.
+✓
+Trust page links
+About yes, Contact yes, Privacy yes
+Link to About, Contact and Privacy pages from every page.
+Local SEO
+3/6 passed
+✓
+Click-to-call phone
++919429784875
+Local visitors call from mobile. Add a tel: link.
+i
+LocalBusiness schema
+Not found
+For local services add LocalBusiness with name, address, phone, hours and geo.
+✓
+Address on page
+Found (schema or <address>)
+Show the same name, address and phone as your Google Business Profile.
+i
+Map link or embed
+Not found
+Link or embed your Google Maps location.
+i
+Reviews markup
+Not found
+Only mark up genuine reviews shown on the page.
+✓
+WhatsApp contact
+Found
+Useful if customers contact you on WhatsApp.
+Social sharing
+3/3 passed
+✓
+Open Graph tags
+og:title yes, og:description yes, og:image yes
+Controls the preview on WhatsApp, LinkedIn and Facebook.
+✓
+Twitter/X card
+summary_large_image
+Add twitter:card = summary_large_image.
+✓
+Favicon
+Found
+Google shows your favicon next to your results.
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Links & images =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Link health
+
+Live status of 40 unique links (first 40 of 94, internal first). 0 broken, 0 redirecting.
+
+STATUS	TYPE	ANCHOR	URL	NOTE
+200	internal	Signup 14-days trial	https://topedgeai.com/pricing	
+200	internal	TopEdge AI	https://topedgeai.com/	
+200	internal	JourneyAutomate WhatsApp from any Shopify event	https://topedgeai.com/features/journeys	
+200	internal	COD → PrepaidConfirm COD and nudge to prepaid	https://topedgeai.com/features/cod-confirmation	
+200	internal	Flow + Shopify ToolsBots that read live orders	https://topedgeai.com/features/flow-builder	
+200	internal	Opt-in toolsSpin, scratch and popups that grow a list	https://topedgeai.com/features/opt-in-tools	
+200	internal	Audience CampaignsBroadcasts with net-of-Meta revenue	https://topedgeai.com/features/campaigns	
+200	internal	Audience CRMOne profile for every shopper	https://topedgeai.com/features/audience-crm	
+200	internal	WarrantyQR registration and claims on WhatsApp	https://topedgeai.com/features/warranty	
+200	internal	Tracking PixelLive shopper intent from your store	https://topedgeai.com/features/analytics	
+200	internal	Intent detectionRoute Hinglish without AI spend	https://topedgeai.com/features/intent-detection	
+200	internal	AI BrainAnswers grounded in your policies	https://topedgeai.com/features/ai-brain	
+200	internal	Profit & costsTrue profit on every order	https://topedgeai.com/features/profit-loss	
+200	internal	Best Shopify App for Abandoned CartThe 2026 India shortlist, comparedRead the co	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india	
+200	internal	Docs	https://topedgeai.com/docs	
+200	internal	Customers	https://topedgeai.com/customers	
+200	internal	Partners	https://topedgeai.com/partners	
+200	internal	Log in	https://topedgeai.com/login	
+200	internal	Start free	https://topedgeai.com/signup	
+200	internal	Blog	https://topedgeai.com/blog	
+200	internal	Growth	https://topedgeai.com/blog/category/growth	
+200	internal	Moksh Patel	https://topedgeai.com/about	
+200	internal	WhatsApp automation for Shopify	https://topedgeai.com/blog/whatsapp-automation-for-shopify	
+200	internal	the shared inbox guide	https://topedgeai.com/blog/whatsapp-shared-inbox-shopify-order-context	
+200	internal	opt-in guide	https://topedgeai.com/blog/whatsapp-opt-in-shopify-india	
+200	internal	WhatsApp Business API pricing in India	https://topedgeai.com/blog/whatsapp-business-api-pricing-india	
+200	internal	The setup steps are in our docs	https://topedgeai.com/docs/connect-whatsapp	
+200	internal	Shopify WhatsApp integration	https://topedgeai.com/shopify-whatsapp-integration	
+200	internal	Our list of WhatsApp apps for Shopify	https://topedgeai.com/blog/best-whatsapp-apps-for-shopify	
+200	internal	how to add a WhatsApp chat button to Shopify	https://topedgeai.com/blog/add-whatsapp-chat-button-shopify	
+200	internal	COD confirmation on WhatsApp	https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation	
+200	internal	GuidesHow to Choose a WhatsApp App on Shopify20 Sept 2026 · 12 min	https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store	
+200	internal	GuidesTop 10 Shopify SEO Experts & Resources for 20273 Nov 2026 · 16 min	https://topedgeai.com/blog/shopify-seo-experts	
+200	internal	GuidesShopify Development Companies in India (2027)22 Nov 2026 · 13 min	https://topedgeai.com/blog/best-shopify-development-companies-india	
+200	internal	Services	https://topedgeai.com/services	
+200	internal	Demo video	https://topedgeai.com/watch/topedge-ai-demo	
+200	internal	Compare	https://topedgeai.com/compare	
+200	internal	Contact	https://topedgeai.com/contact	
+200	internal	Journey examples	https://topedgeai.com/whatsapp-journey-examples	
+200	internal	WhatsApp templates	https://topedgeai.com/whatsapp-templates	
+
+Some sites block automated checks (403/999). Open those links by hand before removing them.
+
+Image weight
+
+File size of the first 18 images. Over 200 KB is heavy for most web images.
+
+SIZE	STATUS	ALT	IMAGE
+94 KB	200	Shopify SEO experts: a crawl, index and rank flow beside a technical audit panel for index coverage and Core Web Vitals	https://topedgeai.com/blog/shopify-seo-experts.jpg
+89 KB	200	TopEdge AI Journeys screen listing COD confirmation, order shipped, order delivered and cart recovery journeys, each with its channel, status and an on or off switch	https://topedgeai.com/blog/app-vs-api-journeys.jpg
+84 KB	200	TopEdge AI inbox with a customer asking to switch COD order UT1901 to prepaid, and the reply giving the new total of ₹1,449 and a payment link	https://topedgeai.com/blog/app-vs-api-inbox.jpg
+84 KB	200	TopEdge AI workspace settings showing a WhatsApp number connected on the WhatsApp Cloud API, with the business profile and a phone preview	https://topedgeai.com/blog/app-vs-api-connection.jpg
+80 KB	200	Shopify development companies in India: a founder, a store build, a Partner Directory verified badge and 10 agencies audited	https://topedgeai.com/blog/best-shopify-development-companies-india-cover.jpg
+65 KB	200	Choosing a WhatsApp app on the Shopify App Store, weighing 0% Meta markup and review ratings against a feature checklist	https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store.jpg
+60 KB	200	WhatsApp Business app vs API cover by TopEdge AI: an inbox chat where a customer asks if an order has shipped and changes the delivery pincode	https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify.jpg
+39 KB	200	Best Shopify app for abandoned cart recovery in India, the TopEdge AI 2026 shortlist	https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india.webp
+15 KB	200	TopEdge AI logo	https://topedgeai.com/logo.png
+12 KB	200	(empty)	https://topedgeai.com/brand-mark-56.png
+9 KB	200	Meta Business Partner	https://topedgeai.com/badges/meta-business-partner.webp?v=5
+9 KB	200	Shopify Available on App Store	https://topedgeai.com/badges/shopify-app-store.webp?v=5
+9 KB	200	ChatGPT logo	https://topedgeai.com/ai/chatgpt.webp
+9 KB	200	WhatsApp Business Partner	https://topedgeai.com/badges/whatsapp-cloud-api.webp?v=6
+7 KB	200	Gemini logo	https://topedgeai.com/ai/gemini.webp
+5 KB	200	Claude logo	https://topedgeai.com/ai/claude.webp
+4 KB	200	Grok logo	https://topedgeai.com/ai/grok.webp
+4 KB	200	Perplexity logo	https://topedgeai.com/ai/perplexity.webp
+All links and images on the page
+Links122 total, 68 internal pages, 26 external
+Images18 total, 0 missing alt
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Structure =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Heading outline
+
+The structure Google sees. Switch pages to compare how competitors split the topic.
+
+You: topedgeai.com (23)
+H1
+WhatsApp Business App vs API for Shopify
+H2
+Read this first
+H2
+What is the difference between the WhatsApp Business app and the API?
+H2
+What the free WhatsApp Business app does well
+H3
+The limits that catch Shopify stores
+H2
+What the WhatsApp Business API adds for a Shopify store
+H3
+What the API asks of you in return
+H2
+What the API costs a Shopify store in India each month
+H2
+When should you move from the app to the API?
+H3
+When to stay on the WhatsApp Business app
+H2
+Can you keep the app and the API on one number?
+H2
+How to move a Shopify store to the WhatsApp Business API
+H2
+Where TopEdge AI fits, and where it does not
+H2
+Frequently asked questions about the WhatsApp Business app and API
+H3
+Can I use the WhatsApp Business app and API on the same number?
+H3
+When should a Shopify store move from the WhatsApp Business app to the API?
+H3
+Can the WhatsApp Business app send Shopify order updates automatically?
+H3
+Do I lose my WhatsApp chats when I move to the API?
+H3
+What are the disadvantages of the WhatsApp Business app?
+H3
+Can a WhatsApp API number get banned?
+H3
+Do I need a developer to use the WhatsApp Business API with Shopify?
+H2
+Run cart recovery on your Shopify store
+H2
+Related playbooks
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== Previews =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+Google preview
+
+Desktop and mobile estimates, truncated by measured pixel width. Google may also rewrite titles and descriptions.
+
+Desktop
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-business-app-vs-api-shopify
+WhatsApp Business App vs API for Shopify | TopEdge AI
+WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees.
+
+Mobile
+
+TopEdge AI
+https://topedgeai.com › blog › whatsapp-business-app-vs-api-shopify
+WhatsApp Business App vs API for Shopify | TopEdge AI
+WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both ...
+Social share preview
+
+How a shared link looks on WhatsApp, Facebook and LinkedIn, built from your Open Graph tags.
+
+TOPEDGEAI.COM
+WhatsApp Business App vs API for Shopify | TopEdge AI
+WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees.
+og:title
+WhatsApp Business App vs API for Shopify | TopEdge AI
+og:description
+WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees.
+og:image
+https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify.jpg
+og:type
+article
+twitter:card
+summary_large_image
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.
+
+===== AI & tech =====
+Download CSV
+Save as PDF
+New audit
+Overview
+Keyword
+Competitors
+Full audit
+Links & images
+Structure
+Previews
+AI & tech
+AI crawler access
+
+What your robots.txt allows for this URL. Search bots decide if AI assistants can cite you. Training bots only collect data.
+
+BOT	USED FOR	TYPE	THIS PAGE	RULE
+OAI-SearchBot	ChatGPT search results	Search / answers	Allowed	Allow: /
+PerplexityBot	Perplexity answers	Search / answers	Allowed	Allow: /
+Bingbot	Bing and Copilot	Search / answers	Allowed	Allow: /
+Claude-SearchBot	Claude search	Search / answers	Allowed	Allow: /
+GPTBot	OpenAI model training	Training	Allowed	Allow: /
+ClaudeBot	Anthropic model training	Training	Allowed	Allow: /
+Google-Extended	Gemini training	Training	Allowed	Allow: /
+CCBot	Common Crawl dataset	Training	Allowed	Allow: /
+Applebot-Extended	Apple AI training	Training	Allowed	Allow: /
+Detected technology
+Nothing detected from the HTML.
+Head and server data
+Canonical
+https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify
+Meta robots
+index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+X-Robots-Tag
+not found
+Lang
+en-IN
+hreflang
+en-IN, x-default
+AMP
+not found
+Cache-Control
+public,max-age=0,must-revalidate
+Compression
+br
+Preconnect / preload
+3 / 1
+Sitemaps
+https://topedgeai.com/sitemap.xml
+Social profiles linked
+developers.facebook.com, twitter.com, linkedin.com, facebook.com, instagram.com, youtube.com
+Want these fixed and ranking?
+
+I turn audits like this into a clear plan and do the work: on-page, technical, content and links.
+
+Get a free SEO consultation
+
+How it works: the tool downloads the HTML your server sends, the same first copy Googlebot gets, and checks it in your browser. Content added later by JavaScript is not counted. Link and image checks use live HTTP requests. Scores cover on-page setup only; rankings also depend on backlinks, authority and search intent.

@@ -1,3 +1,14 @@
+/* Plus Jakarta Sans, the face the landing pages already set.
+   Same two self-hosted files (public/fonts), so the React site costs nothing
+   extra to serve them — they were simply never declared outside the static
+   LP CSS, which is why topedgeai.com rendered in the system stack while
+   /lp/* rendered in Jakarta. One site, one face.
+
+   Declared 400-600 because that is the range the subset carries; anything
+   heavier is synthesised, exactly as it already is on the landing pages. */
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/pjs-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2212,U+FEFF,U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/pjs-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+20A0-20CF}
+
 /* TopEdge marketing — Apple-like Inter / system UI (no Outfit) */
 
 /* Hide scrollbar sitewide (scroll still works) — same as homepage */
@@ -16,11 +27,34 @@ body::-webkit-scrollbar {
 }
 
 :root {
+  /* Title highlights (owner, 29 Nov 2026): no more lilac. Section titles take
+     slate mist; any highlight inside an H1 takes champagne (set on h1 below),
+     so every page gets two calm tones without per-page rules. Ink text on both. */
+  --hl-bg: #0c1222;
+  --hl-fg: #ffffff;
+  --hl-fg-hero: #0c1222;
+  --hl-bg-hero: #f2e8d5;
   --mkt-violet: #7c3aed;
   --mkt-violet-hover: #6d28d9;
   --mkt-violet-light: #f5f3ff;
   --mkt-ink: #0c1222;
-  --mkt-muted: #64748b;
+
+  /*
+   * Text ramp. Five steps, each one a job rather than a shade, so a rule says
+   * what the text IS instead of picking a slate off the Tailwind wall.
+   *
+   * The pages used #64748b and #94a3b8 straight from that wall for meta,
+   * notes, captions and legal links. On white #94a3b8 measures 2.6:1, which
+   * fails WCAG AA for normal text outright, and #64748b lands at 4.8:1, which
+   * passes on paper and still reads faint at the 12-13px those rules use it
+   * at. That is most of why the pages looked washed out next to competitors,
+   * who set long-form copy at 15:1 or better. Contrast on white is noted per
+   * step; do not lighten one without re-checking it.
+   */
+  --mkt-body: #262f3d;      /* long-form article prose — 13.5:1 */
+  --mkt-body-2: #3f4b5e;    /* secondary paragraphs, card copy — 8.8:1 */
+  --mkt-muted: #5a6474;     /* supporting copy, sub-headings — 6.0:1 */
+  --mkt-faint: #69727f;     /* meta, captions, legal, labels — 4.9:1 */
   --mkt-border: #efeaf8;
   --mkt-success: #10b981;
   --mkt-shell: #ffffff;
@@ -29,7 +63,7 @@ body::-webkit-scrollbar {
   --mkt-max-text: 1120px;
   --mkt-max-wide: 1280px;
   --marketing-nav-h: 76px;
-  --mkt-font: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Inter', system-ui, sans-serif;
+  --mkt-font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
 }
 
 .mkt-display {
@@ -39,7 +73,7 @@ body::-webkit-scrollbar {
 }
 
 .mkt-kpi {
-  font-family: 'Inter Tight', var(--mkt-font);
+  font-family: var(--mkt-font);
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
@@ -114,7 +148,7 @@ body::-webkit-scrollbar {
   border-radius: 9999px;
   font-size: 0.6875rem;
   font-weight: 500;
-  color: #6b7280;
+  color: var(--mkt-muted);
   background: #f8fafc;
   border: 1px solid #e2e8f0;
 }
@@ -135,67 +169,130 @@ body::-webkit-scrollbar {
   padding-right: 1.25rem;
 }
 
+/*
+ * The section-heading highlight: the same lilac pill the homepage h2s and the
+ * page heroes use, so a heading reads the same wherever it appears. One
+ * phrase per heading — a highlight on every other word is a highlight on
+ * nothing.
+ */
+.mkt-hl {
+  color: var(--hl-fg);
+  background: var(--hl-bg);
+  font-weight: 400;
+  border-radius: 0.35em;
+  padding: 0.04em 0.28em 0.1em;
+  margin: 0 0.04em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+@media (min-width: 640px) {
+  .mkt-hl {
+    white-space: nowrap;
+  }
+}
+
 .marketing-btn-gradient {
   background: linear-gradient(135deg, var(--mkt-violet) 0%, var(--mkt-violet-hover) 100%);
 }
 
-/* Soft violet → white section washes */
+/*
+ * Section surfaces.
+ *
+ * These were violet radial glows layered over a gradient. Stacked down a page
+ * they read as blotches of purple fog behind the content rather than as
+ * sections, and every card sitting on them picked up a tint along one edge.
+ * A section is separated by a flat tone now: one step off white, no radial,
+ * no gradient ramp. The structure comes from the content and the hairline,
+ * which is how the reference sites do it.
+ */
 .mkt-wash {
-  background:
-    radial-gradient(ellipse 80% 60% at 50% -10%, rgba(124, 58, 237, 0.14), transparent 55%),
-    linear-gradient(180deg, #f5f3ff 0%, #faf9ff 42%, #ffffff 100%);
+  background: #faf9fc;
 }
 
 .mkt-wash-soft {
-  background: linear-gradient(180deg, #faf9ff 0%, #ffffff 70%);
+  background: #fbfafd;
 }
 
 .mkt-wash-deep {
-  background:
-    radial-gradient(ellipse 70% 50% at 80% 20%, rgba(124, 58, 237, 0.12), transparent 50%),
-    radial-gradient(ellipse 50% 40% at 10% 80%, rgba(167, 139, 250, 0.1), transparent 45%),
-    linear-gradient(180deg, #efeaf8 0%, #f8f7fc 45%, #ffffff 100%);
+  background: #f6f5fa;
 }
 
 .mkt-wash-cta {
-  background:
-    radial-gradient(ellipse 90% 80% at 50% 100%, rgba(124, 58, 237, 0.18), transparent 55%),
-    linear-gradient(180deg, #ffffff 0%, #f5f3ff 100%);
+  background: #faf9fc;
 }
 
-/* Closing CTA band — theme-aligned with homepage sections */
+/* Closing call to action: one card on every page (owner, 23 Nov 2026, after the
+   /partners card). Dithered violet at both edges fading to the middle, a centred
+   two-line title with the second line highlighted, one grey line, two pill
+   buttons. The buttons do not move on hover. */
 .mkt-cta {
+  --cta-dither: url('/marketing/partners/partner-dither.webp');
+  position: relative;
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(0.75rem, 2vw, 1.5rem);
+  background: #fff;
+}
+
+.mkt-cta__card {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  padding: clamp(4.5rem, 9vw, 7rem) 1.25rem;
-  background:
-    radial-gradient(70% 55% at 50% 100%, rgba(124, 58, 237, 0.14), transparent 58%),
-    radial-gradient(40% 35% at 12% 20%, rgba(167, 139, 250, 0.08), transparent 55%),
-    linear-gradient(180deg, #ffffff 0%, #faf8ff 55%, #f5f3ff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 76rem);
+  margin: 0 auto;
+  padding: clamp(3.5rem, 7vw, 5.5rem) 1.5rem;
+  border-radius: 28px;
+  border: 1px solid #ececf2;
+  background: #fff;
+  text-align: center;
 }
 
-.mkt-cta__glow {
-  pointer-events: none;
+.mkt-cta__card::before,
+.mkt-cta__card::after {
+  content: '';
   position: absolute;
-  inset: auto 10% -40% 10%;
-  height: 70%;
-  background: radial-gradient(ellipse at center, rgba(196, 181, 253, 0.28), transparent 68%);
-  filter: blur(36px);
-  z-index: 0;
+  top: 0;
+  bottom: 0;
+  z-index: -1;
+  width: 34%;
+  background: var(--cta-dither) 100% 50% / cover no-repeat;
+  image-rendering: pixelated;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, #000 100%);
+}
+
+.mkt-cta__card::before {
+  left: 0;
+  transform: scaleX(-1);
+}
+
+.mkt-cta__card::after {
+  right: 0;
+}
+
+/* Narrower screens: the two dither bands were 34% of the card each, so on a
+   tablet they ran under the sub-line. The bands thin out and the copy column
+   narrows so the text sits on the clear centre. Phones are handled in the
+   720px block further down. */
+@media (max-width: 899px) {
+  .mkt-cta__card::before,
+  .mkt-cta__card::after {
+    width: 21%;
+  }
+
+  .mkt-cta__card .mkt-cta__sub {
+    max-width: 25rem;
+  }
 }
 
 .mkt-cta__inner {
   position: relative;
   z-index: 1;
-  width: min(100%, 40rem);
+  width: min(100%, 46rem);
   margin: 0 auto;
-  text-align: center;
-}
-
-.mkt-cta--oneline .mkt-cta__inner {
-  width: min(100%, 54rem);
-  padding-inline: 0.25rem;
 }
 
 .mkt-cta__eyebrow {
@@ -209,49 +306,31 @@ body::-webkit-scrollbar {
 
 .mkt-cta__title {
   margin: 0;
-  font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+  font-family: var(--mkt-font);
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
   font-weight: 400;
-  letter-spacing: -0.03em;
-  line-height: 1.28;
+  line-height: 1.3;
+  letter-spacing: -0.038em;
   color: #0c1222;
+  text-wrap: balance;
 }
 
-.mkt-cta--oneline .mkt-cta__title {
-  /* Scale with viewport so the line stays one row */
-  font-size: clamp(0.95rem, 0.55rem + 2.1vw, 2.15rem);
-  line-height: 1.25;
-  white-space: nowrap;
-}
-
-.mkt-cta__hl {
+/* Inline, so a long phrase that wraps is highlighted line by line rather than as one block. */
+.mkt-cta__title .mkt-hl {
   display: inline;
-  padding: 0.08em 0.28em 0.12em;
-  border-radius: 0.45em;
-  background: #ede9fe;
-  color: #0c1222;
-  font-weight: 450;
-  white-space: nowrap;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
-.mkt-cta__hl span {
-  color: #6d28d9;
-  font-weight: 450;
-}
-
-/* Soft break for oneline titles — shown only on small screens */
-.mkt-cta__br {
-  display: none;
+  margin: 0;
+  padding: 0.1em 0.28em 0.15em;
+  color: var(--hl-fg);
+  white-space: normal;
 }
 
 .mkt-cta__sub {
-  margin: 0.9rem auto 0;
+  margin: 1rem auto 0;
   max-width: 32rem;
-  font-size: 1rem;
+  font-size: 1.05rem;
   font-weight: 400;
   line-height: 1.55;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .mkt-cta__actions {
@@ -259,40 +338,102 @@ body::-webkit-scrollbar {
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0.75rem 0.85rem;
-  margin-top: 1.75rem;
+  gap: 0.75rem;
+  margin-top: 2rem;
 }
 
-.mkt-cta__primary {
-  display: inline-flex !important;
-  align-items: center;
-  gap: 0.4rem;
+.mkt-cta__meta {
+  margin: 1.5rem 0 0;
+  font-size: 0.9rem;
+  color: var(--mkt-muted);
 }
 
-.mkt-cta__secondary {
-  background: rgba(255, 255, 255, 0.85) !important;
+.mkt-cta__meta a {
+  color: #0c1222;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #d4d4de;
+  text-underline-offset: 3px;
+}
+
+.mkt-cta .mkt-btn-primary,
+.mkt-cta .mkt-btn-ghost {
+  min-height: 3rem;
+  height: auto;
+  padding: 0 1.6rem;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.mkt-cta .mkt-btn-ghost {
+  font-weight: 500;
+  background: #fff;
+}
+
+.mkt-cta .mkt-btn-ghost img {
+  flex: none;
+  display: block;
+}
+
+/* No hover motion on the buttons here: no lift, no sliding arrow, no new shadow. */
+html .mkt-cta .mkt-btn-primary:hover,
+html .mkt-cta .mkt-btn-primary:focus-visible {
+  transform: none;
+  box-shadow: 0 10px 26px -12px rgba(124, 58, 237, 0.7);
+}
+
+html .mkt-cta .mkt-btn-primary:hover svg,
+html .mkt-cta .mkt-btn-primary:focus-visible svg {
+  transform: none;
+}
+
+html .mkt-cta .mkt-btn-ghost:hover {
+  border-color: rgba(124, 58, 237, 0.18);
+  color: var(--mkt-ink);
+  background: #fff;
+}
+
+/* Inline: the same card inside a content column. */
+.mkt-cta--inline {
+  margin: clamp(2.5rem, 5vw, 3.25rem) 0 0;
+  padding: 0;
+  background: transparent;
+}
+
+.mkt-cta--inline .mkt-cta__card {
+  width: 100%;
+  padding: clamp(2.75rem, 5vw, 3.75rem) 1.5rem;
+}
+
+.mkt-cta--inline .mkt-cta__card::before,
+.mkt-cta--inline .mkt-cta__card::after {
+  width: 22%;
+}
+
+.mkt-cta--inline .mkt-cta__title {
+  font-size: clamp(1.7rem, 3.2vw, 2.3rem);
 }
 
 @media (max-width: 720px) {
   .mkt-cta {
-    padding: 3.5rem 1rem 3.75rem;
+    padding: 1.75rem 0.75rem 2.25rem;
   }
 
-  /* Allow the oneline CTA to wrap on phone; desktop stays one row */
-  .mkt-cta--oneline .mkt-cta__title {
-    white-space: normal;
-    font-size: clamp(1.2rem, 4.8vw, 1.55rem);
-    line-height: 1.35;
-    text-wrap: balance;
+  .mkt-cta--inline {
+    padding: 0;
   }
 
-  .mkt-cta--oneline .mkt-cta__hl {
-    white-space: nowrap;
-    padding: 0.06em 0.22em 0.1em;
+  .mkt-cta__card {
+    padding: 3rem 1.25rem;
+    border-radius: 22px;
   }
 
-  .mkt-cta__br {
-    display: block;
+  .mkt-cta__card::before,
+  .mkt-cta__card::after,
+  .mkt-cta--inline .mkt-cta__card::before,
+  .mkt-cta--inline .mkt-cta__card::after {
+    width: 14%;
+    opacity: 0.55;
   }
 
   .mkt-cta__actions {
@@ -300,16 +441,11 @@ body::-webkit-scrollbar {
     width: 100%;
   }
 
-  .mkt-cta__primary,
-  .mkt-cta__secondary {
+  .mkt-cta .mkt-btn-primary,
+  .mkt-cta .mkt-btn-ghost {
     width: 100%;
+    max-width: none;
     justify-content: center;
-  }
-}
-
-@media (min-width: 721px) {
-  .mkt-cta__br {
-    display: none;
   }
 }
 
@@ -328,6 +464,162 @@ body::-webkit-scrollbar {
   min-height: 100svh;
   min-height: 100dvh;
   box-sizing: border-box;
+}
+
+/* ---- the announcement strip -------------------------------------------
+   A full-width band at the very top of the fixed header, on every marketing
+   page. Violet rather than the reference's saturated blue, but the same idea:
+   a band that is unmistakably not the page. Three weights of white on it do
+   the sorting that bold would do on a white ground.
+
+   The strip publishes its own height to --mkt-ann-h and marks the document
+   with .mkt-has-ann. Every page already clears the header with
+   calc(var(--marketing-nav-h) + ...), so adding the strip's height to that
+   one variable moves all of them at once, rather than each page needing to
+   know the strip exists. */
+.mkt-ann {
+  pointer-events: auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.85rem 2.75rem;
+  /* Owner, 29 Nov 2026: deep navy instead of the violet gradient. */
+  background: #0f1629;
+}
+
+/* The hierarchy is three weights of white against one violet, which on a
+   saturated ground is separation enough. */
+.mkt-ann__text {
+  margin: 0;
+  font-family: var(--mkt-font);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.45;
+  letter-spacing: -0.004em;
+  color: rgba(255, 255, 255, 0.86);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.mkt-ann__text s {
+  color: rgba(255, 255, 255, 0.52);
+  text-decoration-thickness: 1px;
+}
+
+.mkt-ann__text strong {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.mkt-ann__arrow {
+  margin: 0 0.1rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.mkt-ann__link {
+  color: #ecdcb8;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: rgba(236, 220, 184, 0.55);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: text-decoration-color 0.18s ease;
+}
+
+.mkt-ann__link:hover {
+  text-decoration-color: #ecdcb8;
+}
+
+.mkt-ann__close {
+  position: absolute;
+  top: 50%;
+  right: 0.75rem;
+  translate: 0 -50%;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.mkt-ann__close:hover {
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+}
+
+.mkt-ann__close:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 1px;
+}
+
+.mkt-ann__link:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.mkt-ann__close svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+/* Set by the pre-paint script in index.html for a reader who already closed
+   the strip: the prerendered HTML still contains it, and this keeps it from
+   painting for the moment before React takes it out of the DOM. */
+html.mkt-ann-off .mkt-ann {
+  display: none;
+}
+
+html.mkt-has-ann {
+  --marketing-nav-h: calc(76px + var(--mkt-ann-h, 0px));
+}
+
+/*
+ * The navbar capsule on its own, never the strip above it.
+ *
+ * --marketing-nav-h grows by the strip height so that sticky offsets and
+ * scroll-margins clear the whole fixed header, which is right for anything
+ * measured against the viewport. It is wrong for a page's own top padding:
+ * `html.mkt-has-ann body` below already moves the document down by exactly
+ * the strip height, so a hero that pads by --marketing-nav-h reserves the
+ * strip twice and opens on ~50px of dead white. Page heroes read this.
+ */
+:root {
+  --mkt-bar-h: 76px;
+}
+
+/* The header is fixed, so the strip sits over the page rather than above it.
+   Most pages clear the navbar with their own hardcoded top padding and only a
+   few read --marketing-nav-h, so rather than find and change every one of
+   them, the document itself moves down by exactly the strip's height. Every
+   page's existing clearance then stays correct relative to the capsule. */
+html.mkt-has-ann body {
+  padding-top: var(--mkt-ann-h, 0px);
+}
+
+/* The scroll lock pins the body with a negative top offset while the mobile
+   sheet is open; the strip's offset has to survive that. */
+html.mkt-has-ann.mkt-nav-locked body {
+  padding-top: var(--mkt-ann-h, 0px);
+}
+
+@media (max-width: 640px) {
+  .mkt-ann {
+    padding: 0.72rem 2.4rem;
+  }
+
+  .mkt-ann__text {
+    font-size: 0.8125rem;
+    line-height: 1.42;
+  }
 }
 
 .mkt-nav {
@@ -488,7 +780,7 @@ body::-webkit-scrollbar {
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1;
-  color: #475569;
+  color: var(--mkt-body-2);
   text-decoration: none;
   background: transparent;
   outline: none;
@@ -526,7 +818,7 @@ body::-webkit-scrollbar {
 }
 
 .mkt-nav__link--btn.is-active .mkt-nav__chev {
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .mkt-nav__chev {
@@ -613,10 +905,13 @@ body::-webkit-scrollbar {
   right: 0;
   top: calc(100% + 0.7rem);
   z-index: 60;
-  width: min(calc(100vw - 2rem), 42rem);
-  max-width: 42rem;
-  margin-left: auto;
-  margin-right: auto;
+  /* The full width of the capsule, not a 42rem card under the trigger. The
+     reference runs its panel the whole width of the page; a floating capsule
+     cannot do that without detaching from the nav, so the capsule's own width
+     is the honest equivalent. Positioned against the capsule, which is why
+     .mkt-nav__product is static. */
+  width: auto;
+  max-width: none;
   padding-top: 0;
   transform-origin: top center;
   visibility: hidden;
@@ -697,8 +992,55 @@ body::-webkit-scrollbar {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.35rem 0.35rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 15.5rem);
+  gap: 0.35rem 0.5rem;
+}
+
+/* The panel's last cell. The reference closes its menu with a card rather
+   than a fourth list, which is the only thing in the panel asking for a
+   click rather than offering a direction. */
+.mkt-nav__mega-promo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.3rem;
+  padding: 1.1rem 1.15rem;
+  border-radius: 20px;
+  background: linear-gradient(165deg, #f6f1ff 0%, #ede4ff 55%, #e2d4fd 100%);
+  text-decoration: none;
+  transition: box-shadow 0.22s ease, translate 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mkt-nav__mega-promo:hover {
+  translate: 0 -2px;
+  box-shadow: 0 16px 32px -20px rgba(76, 29, 149, 0.5);
+}
+
+.mkt-nav__mega-promo-k {
+  margin: 0;
+  font-family: var(--mkt-font);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: #8b7bb8;
+}
+
+.mkt-nav__mega-promo-h {
+  margin: 0;
+  font-family: var(--mkt-font);
+  font-size: 0.98rem;
+  font-weight: 500;
+  letter-spacing: -0.022em;
+  line-height: 1.3;
+  color: #2e1065;
+}
+
+.mkt-nav__mega-promo-p {
+  margin: 0.1rem 0 0;
+  font-family: var(--mkt-font);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #6b5b92;
 }
 
 .mkt-nav__mega-col {
@@ -729,6 +1071,19 @@ body::-webkit-scrollbar {
 
 .mkt-nav__mega-col-title {
   display: none;
+}
+
+/* Heads each column of the mega panel. Small, quiet and not uppercase: the
+   reference sets these in sentence case at caption size, and they are a map
+   legend rather than a heading anyone reads on purpose. */
+.mkt-nav__mega-title {
+  margin: 0 0 0.6rem;
+  padding: 0 0.55rem;
+  font-family: var(--mkt-font);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: #9098a8;
 }
 
 .mkt-nav__mega-links {
@@ -794,7 +1149,7 @@ body::-webkit-scrollbar {
 .mkt-nav__mega-link-text,
 .mkt-nav__mega-link-label {
   min-width: 0;
-  font-size: 0.875rem;
+  font-size: 1rem;
   font-weight: 500;
   letter-spacing: -0.022em;
   line-height: 1.25;
@@ -907,20 +1262,25 @@ body::-webkit-scrollbar {
 .mkt-nav__mobile-section {
   margin: 0.2rem 0 0.45rem;
   padding: 0.35rem;
-  border-radius: 22px;
-  background: linear-gradient(180deg, #f7f4ff 0%, #faf9ff 55%, #ffffff 100%);
-  border: 1px solid rgba(124, 58, 237, 0.1);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  border-radius: 18px;
+  /* Flat surface, not a three-stop lilac gradient. Inside a drawer that is
+     already a light panel, a gradient plus an inset highlight reads as a
+     raised plastic card; a single near-white fill and a hairline border let
+     the items be the thing you look at. */
+  background: #fbfbfe;
+  border: 1px solid rgba(15, 23, 42, 0.07);
+  box-shadow: none;
   transition:
     border-color 0.25s ease,
-    box-shadow 0.25s ease;
+    background 0.25s ease;
 }
 
 .mkt-nav__mobile-section.is-open {
-  border-color: rgba(124, 58, 237, 0.16);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 10px 28px -18px rgba(76, 29, 149, 0.28);
+  /* Expanded state is marked by the border warming up, not by lifting the
+     panel off the page — the drawer has no depth for it to lift into. */
+  background: #faf9ff;
+  border-color: rgba(124, 58, 237, 0.14);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
 }
 
 .mkt-nav__mobile-trigger {
@@ -935,8 +1295,8 @@ body::-webkit-scrollbar {
   background: transparent;
   cursor: pointer;
   font-family: var(--mkt-font);
-  font-size: 0.98rem;
-  font-weight: 500;
+  font-size: 1.35rem;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: #0c1222;
   line-height: 1.2;
@@ -990,12 +1350,29 @@ body::-webkit-scrollbar {
   margin: 0.7rem 0 0.25rem;
   padding: 0 0.75rem;
   font-family: var(--mkt-font);
-  font-size: 0.6875rem;
+  font-size: 0.82rem;
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   line-height: 1;
+}
+
+/* Heads each group inside the open mobile sheet, matching the mega panel's
+   column headings. Not .mkt-nav__mobile-group, which is already a flex
+   container for the items themselves. */
+.mkt-nav__mobile-grouphead {
+  margin: 0.9rem 0 0.3rem;
+  padding: 0 0.8rem;
+  font-family: var(--mkt-font);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: #9098a8;
+}
+
+.mkt-nav__mobile-grouphead:first-child {
+  margin-top: 0.2rem;
 }
 
 .mkt-nav__mobile-group {
@@ -1017,7 +1394,7 @@ body::-webkit-scrollbar {
   font-weight: 500;
   letter-spacing: -0.015em;
   line-height: 1.35;
-  color: #334155;
+  color: var(--mkt-body);
   text-decoration: none;
   transition:
     background 0.2s cubic-bezier(0.16, 1, 0.3, 1),
@@ -1035,7 +1412,7 @@ body::-webkit-scrollbar {
   width: 1.85rem;
   height: 1.85rem;
   border-radius: 999px;
-  background: rgba(124, 58, 237, 0.09);
+  background: rgba(124, 58, 237, 0.06);
   color: #6d28d9;
 }
 
@@ -1045,6 +1422,8 @@ body::-webkit-scrollbar {
 }
 
 .mkt-nav__mobile-item-label {
+  font-size: 1.05rem;
+  font-weight: 500;
   min-width: 0;
 }
 
@@ -1070,8 +1449,8 @@ body::-webkit-scrollbar {
   padding: 0.8rem 0.95rem;
   border-radius: 999px;
   font-family: var(--mkt-font);
-  font-size: 0.98rem;
-  font-weight: 500;
+  font-size: 1.35rem;
+  font-weight: 700;
   letter-spacing: -0.02em;
   color: #0c1222;
   text-decoration: none;
@@ -1202,6 +1581,76 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
   }
 }
 
+/* ---- mobile: a full-screen sheet, and the CTA stays reachable -----------
+   The open menu was a rounded card inset from the edges with a short scroll
+   window inside it, so the product list was a 14rem porthole onto twenty
+   links. The reference opens the whole screen, and it is right: on a phone
+   the menu is the page while it is open, and anything less makes the list
+   feel like a drawer that will not open all the way.
+
+   The primary CTA also moves into the top bar beside the burger. It used to
+   live only at the bottom of the open sheet, which means a reader who never
+   opens the menu never sees it. */
+@media (max-width: 1023px) {
+  /* The bar is space-between over brand / nav / actions / burger. With the
+     desktop nav hidden that left the CTA floating in the middle of the
+     capsule with a gap on each side; margin-left:auto takes the free space
+     so the CTA and the burger sit together at the right, as the reference
+     has them. */
+  .mkt-nav__actions {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .mkt-nav__actions .mkt-nav__link {
+    display: none;
+  }
+
+  .mkt-nav__actions .mkt-nav__cta {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+  }
+
+  .mkt-nav__capsule--open {
+    position: fixed;
+    inset: 0;
+    max-width: none;
+    max-height: none;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0 !important;
+    box-shadow: none;
+    background: #ffffff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  .mkt-nav__capsule--open .mkt-nav__bar {
+    padding-inline: 1.1rem;
+    border-bottom: 1px solid #f1eefb;
+  }
+
+  .mkt-nav__capsule--open .mkt-nav__mobile,
+  .mkt-nav__capsule--open .mkt-nav__mobile-scroll,
+  .mkt-nav__mobile.is-product-open .mkt-nav__mobile-scroll {
+    max-height: none;
+    flex: 1 1 auto;
+  }
+
+  .mkt-nav__capsule--open .mkt-nav__mobile-scroll {
+    padding: 0.5rem 0.9rem 1.25rem;
+  }
+
+  .mkt-nav__capsule--open .mkt-nav__mobile {
+    border-top: 0;
+  }
+
+  .mkt-nav__capsule--open .mkt-nav__mobile-cta {
+    padding-bottom: max(0.9rem, env(safe-area-inset-bottom));
+    border-top: 1px solid #f1eefb;
+  }
+}
+
 /* Desktop: show links/actions, hide burger + mobile panel */
 @media (min-width: 1024px) {
   .mkt-nav__desktop,
@@ -1248,46 +1697,37 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
   content: none;
 }
 
-/* Soft violet wash on mobile only */
+/* The footer carried the same violet cloud on mobile, which on a phone filled
+   most of the last screen of every page. Flat tone, same as the CTA above it. */
 @media (max-width: 768px) {
   .mkt-foot {
-    background:
-      radial-gradient(70% 55% at 50% 100%, rgba(124, 58, 237, 0.14), transparent 58%),
-      radial-gradient(40% 35% at 12% 20%, rgba(167, 139, 250, 0.08), transparent 55%),
-      linear-gradient(180deg, #ffffff 0%, #faf8ff 55%, #f5f3ff 100%);
-  }
-
-  .mkt-foot::before {
-    content: '';
-    pointer-events: none;
-    position: absolute;
-    inset: auto 8% -42% 8%;
-    height: 72%;
-    background: radial-gradient(ellipse at center, rgba(196, 181, 253, 0.28), transparent 68%);
-    filter: blur(36px);
-    z-index: 0;
+    background: #faf9fc;
   }
 }
 
+/* Full bleed on the nav band's own gutter. This was a 1180px column with a
+   ~1rem inset, which on a wide screen left the footer floating in the middle
+   with far more air at the edges than the navbar above it. The clamp here is
+   the one in .mkt-nav__bar; change them together. */
 .mkt-foot__shell {
   position: relative;
   z-index: 2;
-  width: min(100%, 1180px);
-  margin: 0 auto;
-  padding: clamp(2.25rem, 3.5vw, 2.85rem) clamp(0.85rem, 2vw, 1.35rem) 1.25rem;
+  width: 100%;
+  margin: 0;
+  padding: clamp(2.25rem, 3.5vw, 2.85rem) clamp(1rem, 4vw, 2rem) 1.25rem;
 }
 
-.mkt-foot__top {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(16.5rem, 18.75rem);
-  gap: clamp(1.25rem, 2.2vw, 1.75rem);
-  align-items: start;
+@media (min-width: 1024px) {
+  .mkt-foot__shell {
+    padding-left: clamp(2rem, 8vw, 10rem);
+    padding-right: clamp(2rem, 8vw, 10rem);
+  }
 }
 
 .mkt-foot__main {
   display: grid;
-  grid-template-columns: minmax(11.75rem, 13.25rem) minmax(0, 1fr);
-  gap: clamp(1.25rem, 2.2vw, 1.85rem);
+  grid-template-columns: minmax(13rem, 17rem) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
   align-items: start;
   min-width: 0;
 }
@@ -1333,9 +1773,21 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
 
 .mkt-foot__sitemap {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1.15rem 0.85rem;
   min-width: 0;
+}
+
+/* Five columns need the full width; between the single-column breakpoint and
+   1280px the newsletter aside leaves too little room, so drop to three. */
+@media (min-width: 1025px) and (max-width: 1279px) {
+  .mkt-foot__sitemap {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.mkt-foot__group + .mkt-foot__group {
+  margin-top: 1.35rem;
 }
 
 .mkt-foot__capsule {
@@ -1348,7 +1800,7 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
   font-weight: 500;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   background: transparent;
 }
 
@@ -1367,7 +1819,7 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
   gap: 0.35rem;
   font-size: 0.875rem;
   font-weight: 400;
-  color: #475569;
+  color: var(--mkt-body-2);
   text-decoration: none;
   line-height: 1.35;
   transition: color 0.15s ease;
@@ -1391,148 +1843,20 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
   border: none;
 }
 
-.mkt-foot__aside {
-  display: flex;
-  flex-direction: column;
-}
-
-.mkt-foot__news {
-  display: flex;
-  flex-direction: column;
-  padding: 0.9rem 0.95rem 0.85rem;
-  border-radius: 0.85rem;
-  overflow: hidden;
-  background: #fafafa;
-  border: 1px solid #e8edf3;
-  box-shadow: none;
-}
-
-.mkt-foot__news-head {
-  display: none;
-}
-
-.mkt-foot__news-art {
-  display: none;
-}
-
-.mkt-foot__news-art img {
-  display: none;
-}
-
-.mkt-foot__news-eyebrow {
-  margin: 0;
-  padding: 0;
-  border: none;
-  border-radius: 0;
-  font-size: 0.625rem;
-  font-weight: 500;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: #94a3b8;
-  background: transparent;
-}
-
-.mkt-foot__news-title {
-  margin: 0.4rem 0 0;
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: -0.025em;
-  line-height: 1.3;
-  color: #0c1222;
-  white-space: normal;
-}
-
-.mkt-foot__news-sub {
-  margin: 0.28rem 0 0;
-  font-size: 0.75rem;
-  line-height: 1.4;
-  color: #64748b;
-}
-
-.mkt-foot__news-ok {
-  margin: 0.7rem 0 0;
-  font-size: 0.78rem;
-  line-height: 1.4;
-  color: #475569;
-}
-
-.mkt-foot__news-ok a {
-  color: #7c3aed;
-  font-weight: 450;
-  text-decoration: none;
-}
-
-.mkt-foot__form {
-  margin: 0.75rem 0 0;
-}
-
-.mkt-foot__field {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-  min-height: 2.35rem;
-  padding: 0.2rem 0.2rem 0.2rem 0.7rem;
-  border-radius: 999px;
-  background: #fff;
-  border: 1px solid #e8edf3;
-  box-shadow: none;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.mkt-foot__field:focus-within {
-  border-color: #c4b5fd;
-  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.1);
-}
-
-.mkt-foot__input {
-  flex: 1;
-  min-width: 0;
-  min-height: 1.9rem;
-  padding: 0;
-  border: none;
-  background: transparent;
-  font-size: 0.78rem;
-  color: #0c1222;
-  outline: none;
-}
-
-.mkt-foot__input::placeholder {
-  color: #94a3b8;
-}
-
-.mkt-foot__input:focus {
-  border: none;
-  box-shadow: none;
-}
-
-.mkt-foot__subscribe {
-  flex-shrink: 0;
-  min-height: 1.9rem;
-  padding: 0 0.8rem;
-  border-radius: 999px;
-  border: none;
-  background: #7c3aed;
-  color: #fff;
-  font-size: 0.75rem;
-  font-weight: 450;
-  cursor: pointer;
-  transition: background 0.15s ease;
-}
-
-.mkt-foot__subscribe:hover {
-  background: #6d28d9;
-}
-
+/* Under the WhatsApp line in the brand column: the two are the same thing —
+   ways to reach us — so they read as one block with a rule between them
+   rather than as a card off to the side. */
 .mkt-foot__social {
   display: flex;
   align-items: center;
-  gap: 0.55rem;
-  margin-top: 0.75rem;
+  gap: 0.6rem;
+  margin-top: 0.25rem;
   min-height: 0;
-  padding: 0.7rem 0 0;
+  padding: 0.85rem 0 0;
   background: transparent;
-  color: #64748b;
+  color: var(--mkt-muted);
   border-top: 1px solid #f1f5f9;
+  align-self: stretch;
 }
 
 .mkt-foot__social-label {
@@ -1541,7 +1865,7 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
   font-weight: 500;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   white-space: nowrap;
 }
 
@@ -1595,7 +1919,7 @@ html.mkt-nav-locked .mkt-nav__mobile-scroll {
   font-size: 0.72rem;
   font-weight: 550;
   letter-spacing: 0.02em;
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .mkt-foot__trust-list {
@@ -1630,6 +1954,29 @@ a.mkt-foot__partner:hover {
   object-fit: contain;
 }
 
+/* The Trustpilot and Product Hunt scores sit with the partner badges, as
+   cards the same height as they are, so the row reads as one line of proof. */
+.mkt-foot__rating .mkt-tp__score,
+.mkt-foot__rating .mkt-ph__badge {
+  box-sizing: border-box;
+  height: 3.15rem;
+  padding: 0 1rem;
+  border: 1px solid #eef0f4;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(12, 18, 34, 0.04);
+  transition: border-color 0.15s ease;
+}
+
+.mkt-foot__rating .mkt-tp__score:hover {
+  border-color: #c7e9da;
+}
+
+/* Product Hunt's own orange, so the hover matches the mark inside it. */
+.mkt-foot__rating .mkt-ph__badge:hover {
+  border-color: #f3c4b4;
+}
+
 .mkt-foot__company-rows {
   margin: 0;
   display: flex;
@@ -1646,14 +1993,14 @@ a.mkt-foot__partner:hover {
   align-items: start;
   font-size: 0.72rem;
   line-height: 1.45;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .mkt-foot__company-row > svg {
   width: 0.875rem;
   height: 0.875rem;
   margin-top: 0.22rem;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   justify-self: center;
 }
 
@@ -1663,7 +2010,7 @@ a.mkt-foot__partner:hover {
 }
 
 .mkt-foot__company-row a {
-  color: #475569;
+  color: var(--mkt-body-2);
   text-decoration: none;
   font-weight: 500;
 }
@@ -1688,7 +2035,7 @@ a.mkt-foot__partner:hover {
   padding-top: 0.75rem;
   border-top: 1px solid #f1f5f9;
   font-size: 0.72rem;
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .mkt-foot__legal p {
@@ -1702,7 +2049,7 @@ a.mkt-foot__partner:hover {
 }
 
 .mkt-foot__legal-links a {
-  color: #94a3b8;
+  color: var(--mkt-faint);
   text-decoration: none;
 }
 
@@ -1719,58 +2066,16 @@ a.mkt-foot__partner:hover {
 }
 
 @media (max-width: 980px) {
-  .mkt-foot__top {
-    grid-template-columns: 1fr;
-  }
-
   .mkt-foot__main {
     grid-template-columns: 1fr;
     gap: 1.5rem;
   }
-
-  .mkt-foot__aside {
-    max-width: 28rem;
-  }
-
-  .mkt-foot__news-title {
-    white-space: normal;
-  }
 }
 
 @media (max-width: 720px) {
-  .mkt-foot__shell {
-    padding-left: 0.85rem;
-    padding-right: 0.85rem;
-  }
-
   .mkt-foot__sitemap {
     grid-template-columns: 1fr;
     gap: 1.35rem;
-  }
-
-  .mkt-foot__aside {
-    max-width: none;
-  }
-
-  .mkt-foot__news-title {
-    white-space: normal;
-  }
-
-  .mkt-foot__field {
-    flex-wrap: wrap;
-    border-radius: 1rem;
-    padding: 0.4rem;
-  }
-
-  .mkt-foot__input {
-    width: 100%;
-    min-height: 2.35rem;
-    padding: 0 0.5rem;
-  }
-
-  .mkt-foot__subscribe {
-    width: 100%;
-    min-height: 2.35rem;
   }
 
   .mkt-foot__trust {
@@ -1788,6 +2093,17 @@ a.mkt-foot__partner:hover {
     height: 2.65rem;
     max-width: 8.75rem;
   }
+
+  .mkt-foot__rating {
+    flex: 1 1 100%;
+  }
+
+  .mkt-foot__rating .mkt-tp__score,
+  .mkt-foot__rating .mkt-ph__badge {
+    height: 2.75rem;
+    width: 100%;
+    justify-content: center;
+  }
 }
 
 @media (max-width: 420px) {
@@ -1795,12 +2111,817 @@ a.mkt-foot__partner:hover {
     grid-template-columns: 1fr;
     gap: 1.25rem;
   }
+}
 
-  .mkt-foot__social {
-    flex-direction: row;
-    align-items: center;
-    border-radius: 0;
-    padding: 0.85rem 0 0;
-    gap: 0.55rem;
+/* ------------------------------------------------------------------ *
+   Nav menu, matched to the reference: no icons, one continuous white
+   surface from the capsule through the open panel, and a promo cell
+   that leads with a picture.
+ * ------------------------------------------------------------------ */
+
+/* Row icons are back (Nov 2026), as soft grey tiles with a line of
+   description beside each name: see styles/nav-mega.css. */
+
+.mkt-nav__mega-link {
+  padding-left: 0.65rem;
+  padding-right: 0.65rem;
+}
+
+.mkt-nav__mobile-item {
+  padding-left: 0.25rem;
+}
+
+/* --- One surface ---------------------------------------------------- *
+   The panel used to float 0.7rem clear of the capsule, so the menu read as
+   a second object hanging under the navbar. The reference keeps nav and
+   panel on one sheet, which a floating capsule can do by squaring the join:
+   the capsule rounds its top corners only while open, the panel rounds its
+   bottom ones, and the seam between them disappears. */
+@media (min-width: 1024px) {
+  .mkt-nav__capsule--mega {
+    background: #ffffff;
+    border-color: rgba(232, 228, 245, 0.98);
+    border-bottom-color: transparent;
+    border-radius: 28px 28px 0 0;
+    box-shadow: 0 -1px 0 0 rgba(15, 23, 42, 0.02);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
+
+  .mkt-nav__capsule--mega .mkt-nav__mega {
+    top: 100%;
+  }
+
+  .mkt-nav__capsule--mega .mkt-nav__mega-card {
+    border-radius: 0 0 28px 28px;
+    border-top-color: transparent;
+    background: #ffffff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow:
+      0 24px 48px -24px rgba(76, 29, 149, 0.26),
+      0 12px 28px -18px rgba(15, 23, 42, 0.12);
+  }
+}
+
+/* --- Promo cell ----------------------------------------------------- *
+   Picture first, then the line. A card that is only small type next to
+   three columns of small type is just a fourth column. */
+.mkt-nav__mega-promo {
+  justify-content: flex-start;
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+  background: linear-gradient(165deg, #efe7ff 0%, #e4d7ff 55%, #d8c6fb 100%);
+}
+
+.mkt-nav__mega-promo-media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: linear-gradient(165deg, #ddd0ff 0%, #c9b4f7 100%);
+}
+
+/* The panel is the full width of the capsule, so this cell crops tall and
+   narrow. Anchoring the crop to the top keeps the dashboard's header row —
+   the part with the numbers on it — rather than centring on empty chart. */
+.mkt-nav__mega-promo-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+  display: block;
+}
+
+.mkt-nav__mega-promo-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.85rem 1rem 1rem;
+}
+
+.mkt-nav__mega-promo-k,
+.mkt-nav__mega-promo-h,
+.mkt-nav__mega-promo-p {
+  display: block;
+}
+
+.mkt-nav__mega-promo-h {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* The sheet's own "Explore" label stays hidden — it names the sheet rather
+   than a group inside it. The column headings are back; see the block at
+   the end of the file. */
+.mkt-nav__mobile-label {
+  display: none;
+}
+
+/* ==================================================================== *
+   Full-width navbar
+   --------------------------------------------------------------------
+   The capsule was a pill floating clear of the page edges with the links
+   centred inside it. The reference runs a flat band the whole width of
+   the viewport, logo and links together on the left, actions on the
+   right, and hangs the panel off the bottom of that band edge to edge.
+
+   Written as an override block rather than edits to the rules above, so
+   the capsule is one `display` away from coming back if it is wanted.
+ * ==================================================================== */
+
+.mkt-nav__shell {
+  padding: 0 !important;
+}
+
+.mkt-nav__capsule,
+.mkt-nav__capsule--ghost,
+.mkt-nav__capsule--solid,
+.mkt-nav__capsule--open,
+.mkt-nav__capsule--mega {
+  max-width: 100%;
+  margin: 0;
+  border-radius: 0;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+/* The band is full width; its contents are not. This is the gutter the
+   logo, the links and the panel's first column all line up against. */
+.mkt-nav__bar {
+  height: 4rem;
+  min-height: 4rem;
+  padding: 0 1.5rem;
+  gap: 0;
+}
+
+@media (min-width: 1024px) {
+  .mkt-nav__bar {
+    padding: 0 2.25rem;
+  }
+
+  /* Links sit beside the logo rather than centred in the bar, and the
+     auto margin is what pushes the actions to the far right. */
+  .mkt-nav__desktop {
+    margin-left: 1.75rem;
+    margin-right: auto;
+    gap: 0.35rem;
+  }
+
+  .mkt-nav__actions {
+    gap: 0.6rem;
+  }
+}
+
+/* Panel: flat, full width, flush under the band. No seam to hide now
+   that the band has square corners of its own. */
+@media (min-width: 1024px) {
+  .mkt-nav__mega {
+    top: 100%;
+  }
+
+  .mkt-nav__capsule--mega {
+    border-bottom-color: transparent;
+  }
+
+  .mkt-nav__mega-card,
+  .mkt-nav__capsule--mega .mkt-nav__mega-card {
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+    border-top: 0;
+    border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+    background: #ffffff;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: 0 18px 32px -24px rgba(15, 23, 42, 0.26);
+    padding: 1.6rem 2.25rem 1.9rem;
+  }
+
+  /* First column aligns with the logo above it. */
+  .mkt-nav__mega-cols {
+    gap: 0.35rem 2rem;
+  }
+}
+
+/* Actions, in our violet rather than the reference's black. */
+.mkt-nav__cta {
+  height: 2.4rem !important;
+  min-height: 2.4rem !important;
+  padding: 0 1.15rem !important;
+  font-size: 0.9375rem !important;
+}
+
+@media (min-width: 1024px) {
+  .mkt-nav__actions .mkt-nav__link {
+    font-size: 0.9375rem;
+  }
+}
+
+/* Mobile: the band is already full width, so the sheet is too.
+ *
+ * This rule used to read `max-height: calc(100dvh - var(--mkt-ann-h))`, which
+ * was the bug behind "the menu does not open all the way". The sheet is
+ * `position: fixed; inset: 0`, so it starts at the top of the VIEWPORT, not
+ * below the announcement strip. Subtracting the strip's height from the height
+ * without also offsetting `top` left the sheet 60px short at the BOTTOM, with
+ * the page showing through under the Log in / Start free row, and the strip
+ * still covered at the top. Shortening the wrong end.
+ *
+ * The sheet carries its own bar with the wordmark and a close button, and the
+ * comment above is right that on a phone the menu is the page while it is
+ * open, so it covers the strip and runs the full height. `100dvh` rather than
+ * `100vh` so it tracks the mobile URL bar collapsing.
+ */
+@media (max-width: 1023px) {
+  .mkt-nav__capsule--open {
+    top: 0;
+    height: 100dvh;
+    max-height: 100dvh;
+  }
+
+  .mkt-nav__bar {
+    padding: 0 1rem;
+  }
+}
+
+/* No rules between the columns. The reference separates its lists with
+   space alone, and with the headings gone the dividers were drawing lines
+   around groups that are no longer labelled. */
+.mkt-nav__mega-col + .mkt-nav__mega-col::before {
+  display: none;
+}
+
+/* --- Nav, a size up -------------------------------------------------- *
+   Links at 14px looked small against a band this wide. 15px, a taller
+   band, and a chevron big enough to read as a control rather than a
+   speck. */
+@media (min-width: 1024px) {
+  .mkt-nav__bar {
+    height: 4.5rem;
+    min-height: 4.5rem;
+  }
+
+  .mkt-nav__desktop .mkt-nav__link {
+    font-size: 0.9375rem;
+    min-height: 2.35rem;
+    padding: 0.45rem 0.8rem;
+  }
+
+  /* Log in gets a border rather than being a third weight of plain text
+     next to two other plain words. The reference does the same with its
+     secondary action; the outline is ours rather than its black. */
+  .mkt-nav__actions .mkt-nav__link {
+    height: 2.4rem;
+    min-height: 2.4rem;
+    padding: 0 1.15rem;
+    border: 1px solid rgba(124, 58, 237, 0.28);
+    border-radius: 999px;
+    color: #4c1d95;
+    background: #ffffff;
+  }
+
+  .mkt-nav__actions .mkt-nav__link:hover,
+  .mkt-nav__actions .mkt-nav__link:focus-visible {
+    background: rgba(124, 58, 237, 0.06);
+    border-color: rgba(124, 58, 237, 0.45);
+    color: #4c1d95;
+  }
+}
+
+.mkt-nav__chev {
+  width: 0.95rem;
+  height: 0.95rem;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==================================================================== *
+   Nav gutter, brand size, and a published band height
+   --------------------------------------------------------------------
+   Three things the reference does that the band above did not:
+
+   1. The gutter. 2.25rem put the logo almost against the window edge on
+      a wide screen. The reference keeps its content well inside the
+      band — roughly a twelfth of the viewport each side — so the links
+      read as a group on a white field rather than as something pinned
+      to the corner. It scales with the window instead of being a fixed
+      inset, and stops growing past 10rem so an ultrawide does not end
+      up with a nav squeezed into the middle third.
+
+   2. The wordmark. 15px next to a 42px mark read as a caption under a
+      logo rather than as the company name. The reference sets its name
+      at about 22px; ours is a longer word, so 21px.
+
+   3. --mkt-nav-h. The band is fixed, so anything that wants to start
+      *below* it (the hero board, below) has to know how tall it is.
+      Declaring it here keeps the number in the same place as the rule
+      that sets the height.
+ * ==================================================================== */
+
+:root {
+  --mkt-nav-h: 4rem;
+}
+
+.mkt-nav__bar {
+  padding: 0 clamp(1rem, 4vw, 2rem);
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --mkt-nav-h: 4.5rem;
+  }
+
+  .mkt-nav__bar {
+    padding: 0 clamp(2rem, 8vw, 10rem);
+  }
+
+  /* The panel's first column lines up with the logo above it, so it takes
+     the same gutter. */
+  .mkt-nav__mega-card,
+  .mkt-nav__capsule--mega .mkt-nav__mega-card {
+    padding-left: clamp(2rem, 8vw, 10rem);
+    padding-right: clamp(2rem, 8vw, 10rem);
+  }
+}
+
+@media (max-width: 1023px) {
+  .mkt-nav__bar {
+    padding: 0 clamp(1rem, 4vw, 2rem);
+  }
+}
+
+/* Brand lockup — the name carries the weight, the mark sits beside it. */
+.mkt-nav__brand {
+  gap: 0.55rem;
+}
+
+.mkt-nav__brand-text {
+  font-size: 1.0625rem;
+  letter-spacing: -0.028em;
+}
+
+@media (min-width: 768px) {
+  .mkt-nav__brand-text {
+    font-size: 1.1875rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mkt-nav__brand-text {
+    font-size: 1.3125rem;
+  }
+}
+
+/* ==================================================================== *
+   Nav type and hover
+   --------------------------------------------------------------------
+   The links were slate (#475569) against a black wordmark, so the nav
+   read as one black thing and four grey ones. The reference sets its
+   links in the same black as its logo and lets hover do the work. Ours
+   now does too — black text, and the grey is kept for the hover state
+   rather than the resting one.
+
+   Hover was a filled pill as wide as whatever it sat on. In the bar
+   that is a word-sized lozenge; in the panel, where a row is as wide as
+   its column, it was a 290px capsule drawn around two words. Nothing is
+   drawn behind the words now — hover is the text turning violet, and
+   only the text. One state, one colour, everywhere in the nav.
+
+   Log in loses its outline for the same reason — it was a third shape
+   in a row of two, and a bordered pill next to a filled one reads as a
+   second call to action rather than as a way back in.
+ * ==================================================================== */
+
+.mkt-nav__link {
+  color: #0c1222;
+}
+
+.mkt-nav__link:hover,
+.mkt-nav__link:focus-visible,
+.mkt-nav__link.is-active,
+.mkt-nav__link--btn.is-active {
+  color: #0c1222;
+  background: transparent;
+  border-color: transparent;
+}
+
+.mkt-nav__link:hover,
+.mkt-nav__link:focus-visible,
+.mkt-nav__link--btn:hover,
+.mkt-nav__link--btn:focus-visible {
+  color: #7c3aed;
+}
+
+/* The chevron follows the word it belongs to. */
+.mkt-nav__link:hover .mkt-nav__chev,
+.mkt-nav__link:focus-visible .mkt-nav__chev,
+.mkt-nav__link--btn.is-active .mkt-nav__chev {
+  color: #7c3aed;
+}
+
+@media (min-width: 1024px) {
+  .mkt-nav__desktop .mkt-nav__link {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  /* Log in: text, the same as the links beside it. */
+  .mkt-nav__actions .mkt-nav__link {
+    height: auto;
+    min-height: 2.1rem;
+    padding: 0.4rem 0.7rem;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    color: #0c1222;
+    background: transparent;
+  }
+
+  .mkt-nav__actions .mkt-nav__link:hover,
+  .mkt-nav__actions .mkt-nav__link:focus-visible {
+    color: #7c3aed;
+    background: transparent;
+    border-color: transparent;
+    text-decoration: none;
+  }
+}
+
+/* ---- the panel's rows: words, not capsules ------------------------- */
+.mkt-nav__mega-link {
+  border-radius: 6px;
+}
+
+.mkt-nav__mega-link:hover,
+.mkt-nav__mega-link:focus-visible {
+  background: transparent;
+  border-color: transparent;
+  transform: none;
+  box-shadow: none;
+  color: #7c3aed;
+}
+
+.mkt-nav__mega-link:hover .mkt-nav__mega-link-label,
+.mkt-nav__mega-link:focus-visible .mkt-nav__mega-link-label {
+  color: #7c3aed;
+  text-decoration: none;
+}
+
+/* ---- the panel's column headings ----------------------------------- *
+   Back, and doing the job they did not do before: with the icons gone
+   there is nothing else telling a reader that these are three groups
+   rather than one list of fifteen. Small, uppercase and grey, so they
+   label the column without competing with the links under them. */
+.mkt-nav__mega-title {
+  display: block;
+  margin: 0 0 0.75rem;
+  padding: 0 0.65rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #8b93a5;
+}
+
+.mkt-nav__mobile-grouphead {
+  display: block;
+  margin: 1rem 0 0.4rem;
+  padding: 0 0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #8b93a5;
+}
+
+.mkt-nav__mobile-grouphead:first-child {
+  margin-top: 0.25rem;
+}
+
+/* ---- the panel's promo cell: picture first ------------------------- *
+   The cell was a strip of cropped artwork over a kicker, a two-line
+   heading, a three-line blurb and a call to action — five things, four
+   of them type, in a space the width of one nav column. The reference
+   gives roughly two thirds of its cell to the picture and keeps a title
+   and one short line under it, and at this size that is the only split
+   that works: the picture is what carries at a glance, and anything
+   longer than a line is read after the click, not before it.
+
+   The art sits inset with a radius of its own rather than bleeding to
+   the cell's edges, so the card reads as a card holding a picture. */
+.mkt-nav__mega-promo {
+  padding: 0.7rem 0.7rem 0.95rem;
+  gap: 0.75rem;
+}
+
+.mkt-nav__mega-promo-media {
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  background: linear-gradient(165deg, #ffffff 0%, #ece3ff 100%);
+  box-shadow: 0 10px 24px -16px rgba(76, 29, 149, 0.45);
+}
+
+.mkt-nav__mega-promo-media img {
+  object-position: 50% 50%;
+}
+
+.mkt-nav__mega-promo-body {
+  gap: 0.25rem;
+  padding: 0 0.35rem;
+}
+
+/* Two lines at this measure, and the second one should not be a single
+   orphaned word. */
+.mkt-nav__mega-promo-h {
+  font-size: 0.9375rem;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+  color: #1c1c1e;
+}
+
+.mkt-nav__mega-promo-p {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: #5c5f6b;
+}
+
+.mkt-nav__mega-promo:hover .mkt-nav__mega-promo-h,
+.mkt-nav__mega-promo:focus-visible .mkt-nav__mega-promo-h {
+  color: #7c3aed;
+}
+
+/* The wordmark was set at the same size as the nav links, so the company
+   name read as one more item in the row. */
+.mkt-nav__brand-text {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.mkt-nav__brand-text span {
+  font-weight: 600;
+}
+
+@media (min-width: 1024px) {
+  .mkt-nav__brand-text {
+    font-size: 1.3rem;
+  }
+}
+
+/* ---- One primary button, everywhere ------------------------------------
+   Same pill as the /lp/shopify-whatsapp ".btn" (scripts/lp/base.css): violet
+   gradient, soft lift shadow, a glint that crosses at rest (phones have no
+   hover). Every .mkt-btn-primary on the site (home hero, feature pages, CTA
+   bands, navbar) picks it up from here. The `html` prefix beats the
+   per-section size overrides in home.css.
+
+   Buttons carry their label only. The trailing arrow icon was removed from
+   every button on 2026-10-25 (owner's call): on a pill that already reads as
+   a button the chevron is decoration, and it was pushing the label off-centre
+   on narrow phones. Arrows stay on card and list affordances, where they are
+   the only signal the row is clickable. The svg rules below remain for the
+   buttons that carry a real mark, such as the Shopify logo in the hero. */
+html .mkt-btn-primary {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  width: auto;
+  height: auto;
+  min-height: 3rem;
+  padding: 0 1.6rem;
+  border: 0;
+  border-radius: 9999px;
+  background: linear-gradient(180deg, #8b5cf6, #7c3aed);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  text-decoration: none;
+  box-shadow: 0 10px 26px -12px rgba(124, 58, 237, 0.7);
+  transition: background 0.2s, box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+}
+html .mkt-btn-primary:hover,
+html .mkt-btn-primary:focus-visible {
+  background: linear-gradient(180deg, #7c3aed, #6d28d9);
+  box-shadow: 0 18px 38px -14px rgba(109, 40, 217, 0.8);
+  transform: translateY(-2px);
+}
+html .mkt-btn-primary:active {
+  transform: translateY(0) scale(0.985);
+  box-shadow: 0 6px 16px -10px rgba(109, 40, 217, 0.7);
+  transition-duration: 0.06s;
+}
+html .mkt-btn-primary:focus-visible {
+  outline: 3px solid #c4b5fd;
+  outline-offset: 2px;
+}
+html .mkt-btn-primary svg {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+html .mkt-btn-primary:hover svg,
+html .mkt-btn-primary:focus-visible svg {
+  transform: translateX(3px);
+}
+
+/*
+ * Phones get a smaller pill. 3rem tall with 1.6rem of side padding is a
+ * desktop button; on a 375px screen two of them in a row crowd the gutter and
+ * the hero CTA reads as oversized. 2.6rem is 41.6px, still above the 40px
+ * comfortable tap target, and the label is what shrinks least.
+ * Same `html` prefix, or the desktop rule above wins.
+ */
+@media (max-width: 640px) {
+  html .mkt-btn-primary {
+    min-height: 2.6rem;
+    padding: 0 1.25rem;
+    font-size: 0.875rem;
+    gap: 0.4rem;
+    box-shadow: 0 8px 20px -12px rgba(124, 58, 237, 0.65);
+  }
+
+  html .mkt-btn-ghost {
+    min-height: 2.6rem;
+    height: auto;
+    padding: 0 1.25rem;
+    font-size: 0.875rem;
+  }
+
+  html .mkt-btn-primary svg {
+    width: 0.9rem;
+    height: 0.9rem;
+  }
+}
+html .mkt-btn-primary::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(104deg, transparent 43%, rgba(255, 255, 255, 0.58) 50%, transparent 57%);
+  transform: translateX(-130%);
+  animation: mkt-btn-shine 6s linear 1.4s infinite;
+  pointer-events: none;
+}
+@keyframes mkt-btn-shine {
+  0% { transform: translateX(-130%); }
+  14%, 100% { transform: translateX(130%); }
+}
+
+/* Navbar: same button, a size that fits the bar. */
+html .mkt-nav__actions .mkt-nav__cta {
+  height: auto !important;
+  min-height: 2.5rem !important;
+  padding: 0 1.2rem !important;
+  gap: 0.4rem;
+  font-size: 0.88rem !important;
+  font-weight: 500 !important;
+  letter-spacing: normal !important;
+  background: linear-gradient(180deg, #8b5cf6, #7c3aed) !important;
+  box-shadow: 0 10px 26px -12px rgba(124, 58, 237, 0.7) !important;
+}
+html .mkt-nav__actions .mkt-nav__cta:hover,
+html .mkt-nav__actions .mkt-nav__cta:focus-visible {
+  background: linear-gradient(180deg, #7c3aed, #6d28d9) !important;
+  box-shadow: 0 18px 38px -14px rgba(109, 40, 217, 0.8) !important;
+}
+html a.mkt-nav__mobile-signup.mkt-btn-primary {
+  min-height: 2.85rem !important;
+  height: auto !important;
+  font-size: 0.95rem !important;
+  font-weight: 500 !important;
+  background: linear-gradient(180deg, #8b5cf6, #7c3aed) !important;
+  box-shadow: 0 10px 26px -12px rgba(124, 58, 237, 0.7) !important;
+}
+html a.mkt-nav__mobile-signup.mkt-btn-primary:active {
+  background: linear-gradient(180deg, #7c3aed, #6d28d9) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html .mkt-btn-primary::after {
+    display: none;
+  }
+  html .mkt-btn-primary:hover,
+  html .mkt-btn-primary:focus-visible {
+    transform: none;
+  }
+}
+
+/* ──────────────────────────────────────────────────────────────
+   Inline brand marks in headings
+   ──────────────────────────────────────────────────────────────
+   A platform logo set immediately before its own name, so "WhatsApp" and
+   "Shopify" are recognised before they are read. Sized in `em` so it tracks
+   whatever type it sits in, from a 3rem hero down to a feature-page h2, and
+   aligned off the baseline rather than the line box so it never pushes the
+   line height around.
+
+   Both marks are self-hosted in /platforms. They are not hotlinked: the
+   sources that were suggested were a Google image-cache thumbnail and a
+   third-party logo-scraper CDN, neither of which is a stable origin to ship
+   a homepage against. */
+.mkt-brandmark {
+  display: inline-block;
+  width: 0.82em;
+  height: 0.82em;
+  margin-right: 0.17em;
+  vertical-align: -0.1em;
+  flex: none;
+}
+
+/* Trailing variant, for a mark that follows its word rather than leads it. */
+.mkt-brandmark--after {
+  margin-right: 0;
+  margin-left: 0.17em;
+}
+
+.mkt-brandmark--sm {
+  width: 0.78em;
+  height: 0.78em;
+  vertical-align: -0.08em;
+}
+
+/* ──────────────────────────────────────────────────────────────
+   Highlighter
+   ──────────────────────────────────────────────────────────────
+   One pill, used by the home hero and the About h1.
+
+   The padding is deliberately lopsided. An inline box is padded from the
+   font's em box, not from the cap height, and this typeface carries a tall
+   ascent, so symmetric padding floated the pill well above the letters while
+   it sat tight under them. Taking the top padding most of the way out and
+   giving it to the bottom lands the pill on the text. */
+.mkt-highlight {
+  display: inline;
+  padding: 0.015em 0.3em 0.2em;
+  border-radius: 0.3em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+  font-weight: 500;
+  letter-spacing: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+
+/* Highlights inside a page title read the champagne tone (see --hl-bg). */
+h1 {
+  --hl-bg: var(--hl-bg-hero);
+  --hl-fg: var(--hl-fg-hero);
+}
+
+/* ===================================================================
+   Skip link (L8)
+   ===================================================================
+   Off-screen until focused, then it lands as a normal control at the
+   top left. Not display:none and not aria-hidden: both would take it
+   out of the tab order, which is the one thing it exists for.
+   =================================================================== */
+.mkt-skip-link {
+  position: absolute;
+  left: 12px;
+  top: -999px;
+  z-index: 100;
+  pointer-events: auto;
+  padding: 10px 16px;
+  border: 1px solid var(--mkt-violet);
+  border-radius: var(--mkt-radius-control, 12px);
+  background: #ffffff;
+  color: var(--mkt-violet);
+  font-family: var(--mkt-font);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(12, 18, 34, 0.18);
+}
+
+.mkt-skip-link:focus-visible,
+.mkt-skip-link:focus {
+  top: 12px;
+  outline: 3px solid var(--mkt-violet);
+  outline-offset: 2px;
+}
+
+/* The fixed navbar would otherwise cover the heading the skip link jumps to. */
+#main-content {
+  scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 16px);
+}
+
+/* Native anchor jumps clear the fixed nav. Zero specificity, so any page's own
+   scroll-margin wins. */
+:where(.fx [id]) {
+  scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 1rem);
 }

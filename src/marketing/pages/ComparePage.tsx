@@ -1,5 +1,4 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
@@ -11,11 +10,19 @@ import {
   type CompareScoreRow,
 } from '../data/compareCompetitors';
 import { planDuelFeatures, type MatrixCompetitor } from '../data/compareFeatureMatrix';
-import { breadcrumbJsonLd, organizationJsonLd, webPageJsonLd } from '../data/pageSeo';
+import { FALLBACK_CATALOG, GST_FOOTNOTE, TRIAL } from '../lib/billingCatalog';
+import { articleJsonLd, breadcrumbJsonLd, organizationJsonLd, webPageJsonLd } from '../data/pageSeo';
 import {
   compareTwoWayModifiedIso,
   updatedKicker,
 } from '../data/contentDates';
+import ProofBadges from '../components/ProofBadges';
+import ReviewPlatforms from '../components/ReviewPlatforms';
+import { COMPARE_REFRESH } from '../data/compareRefresh';
+import CompareRefreshed, { CompareRefreshedClose } from '../components/compare/CompareRefreshed';
+import { PrimaryButton, GhostButton } from '../components/ui';
+import { COMPANY_SHOPIFY_APP_URL, COMPANY_WHATSAPP_URL } from '../legal/companyIdentity';
+import { isStaticLandingPath } from '../routes';
 import '../styles/compare.css';
 
 type Props = { competitor?: string };
@@ -32,7 +39,79 @@ const VERBATIM_ONLY = new Set([
   'kanal',
   'dondy',
   'gupshup',
+  'shopify-messaging',
 ]);
+
+/**
+ * The ten pairwise boards are VERBATIM_ONLY: no verdict, no scorecard, no
+ * paraphrased competitor copy. That left them with no FAQ at all, so ten
+ * commercial pages shipped without FAQPage markup and had nothing an AI answer
+ * could quote.
+ *
+ * These five questions are about our own product only, and every number is read
+ * from the billing catalog that /pricing renders, so nothing here is a claim
+ * about a competitor and nothing can drift from the price page. Template
+ * portability is a property of the WhatsApp Business Account, documented by
+ * Meta, not a claim about any one platform.
+ */
+function ownProductFaqs() {
+  const plan = (slug: string) => FALLBACK_CATALOG.plans.find((p) => p.slug === slug);
+  const launch = plan('launch');
+  const growth = plan('growth');
+  const scale = plan('scale');
+  const price = (slug: string) => plan(slug)?.monthlyPriceLabel ?? '';
+  const yearly = (slug: string) => plan(slug)?.pricing?.yearly?.effectiveMonthlyLabel ?? '';
+  const gated = FALLBACK_CATALOG.plans
+    .filter((p) => p.features.journeyCodPrepaid)
+    .map((p) => p.displayName)
+    .join(' and ');
+
+  return [
+    {
+      question: 'What does TopEdge AI cost for a Shopify store in India?',
+      answer:
+        `On topedgeai.com, billed in INR: Launch ${price('launch')}/mo, Growth ${price('growth')}/mo and ` +
+        `Scale ${price('scale')}/mo, ${GST_FOOTNOTE} Billed yearly it is ` +
+        `${yearly('launch')}, ${yearly('growth')} and ${yearly('scale')} a month. ` +
+        `The plan is sized by Shopify orders a month: ` +
+        `${launch?.ordersPerCycle.toLocaleString('en-IN')}, ` +
+        `${growth?.ordersPerCycle.toLocaleString('en-IN')} and ` +
+        `${scale?.ordersPerCycle.toLocaleString('en-IN')}.`,
+    },
+    {
+      question: 'Does TopEdge AI add a markup on WhatsApp message rates?',
+      answer:
+        'No. Meta bills WhatsApp conversations to your own Meta Business Account at its ' +
+        'published India rate card, and TopEdge AI adds 0% on top. The platform plan and the ' +
+        'messaging cost are two separate invoices, so you can read Meta\u2019s number yourself ' +
+        'in Business Manager rather than taking ours.',
+    },
+    {
+      question: 'Which plans include automated COD to prepaid conversion?',
+      answer:
+        `COD confirmation before dispatch is on every plan. Automated COD to prepaid ` +
+        `conversion and Journey Branch are on ${gated}, not on Launch. If converting COD to ` +
+        `prepaid is the reason you are switching, size the plan on that, not on order count ` +
+        `alone.`,
+    },
+    {
+      question: 'Do my approved WhatsApp templates move if I switch platform?',
+      answer:
+        'Your approved templates belong to your WhatsApp Business Account, not to the ' +
+        'platform that submitted them. If the new tool connects to the same WABA, the ' +
+        'templates come with it. Check which WABA a new tool has bound before assuming ' +
+        'anything was lost, and keep the Meta Business Account in your own name.',
+    },
+    {
+      question: 'Can I test it before paying?',
+      answer:
+        `Yes. The trial is ${TRIAL.days} days with ${TRIAL.orders} orders and ` +
+        `${TRIAL.sends} campaign plus email sends, and no card on this site. That is enough ` +
+        `to connect Shopify, get one utility template approved and watch a real cart recovery ` +
+        `and COD confirmation fire on your own orders.`,
+    },
+  ];
+}
 
 function brandLabel(text: string) {
   return text.replace(/\bTopEdge\b(?! AI)/g, 'TopEdge AI');
@@ -45,9 +124,9 @@ function pickBestPlan<T extends { popular?: boolean; name: string; price: string
 }
 
 function ScoreEdge({ edge, competitorName }: { edge: CompareScoreRow['edge']; competitorName: string }) {
-  const label = edge === 'TopEdge' ? 'TopEdge AI' : edge === 'Competitor' ? competitorName : edge;
+  const label = edge === 'TopEdge AI' ? 'TopEdge AI' : edge === 'Competitor' ? competitorName : edge;
   const mod =
-    edge === 'TopEdge' ? 'is-te' : edge === 'Competitor' ? 'is-comp' : edge === 'Even' ? 'is-even' : 'is-trade';
+    edge === 'TopEdge AI' ? 'is-te' : edge === 'Competitor' ? 'is-comp' : edge === 'Even' ? 'is-even' : 'is-trade';
   return <span className={`mkt-cmp__edge ${mod}`}>{label}</span>;
 }
 
@@ -62,9 +141,15 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
   }
 
   const path = `/compare/${data.slug}`;
+  // Refreshed boards (24 Nov 2026 on) carry their own sections, FAQ and date.
+  const refresh = COMPARE_REFRESH[data.slug];
   const lean = VERBATIM_ONLY.has(data.slug);
-  const faqSchema =
-    lean || !data.faqs?.length
+  const leanFaqs = lean ? ownProductFaqs() : [];
+  const faqSchema = refresh
+    ? refresh.faqs
+    : lean
+      ? leanFaqs
+      : !data.faqs?.length
       ? undefined
       : data.faqs.map((f) => ({ question: f.question, answer: f.answer }));
   const hasScorecard = !lean && Boolean(data.scorecard?.length);
@@ -77,7 +162,8 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
   const teBest = !lean && data.competitorPlans?.length ? pickBestPlan(TOPEDGE_PLANS_SUMMARY) : null;
   const compBest = !lean && data.competitorPlans?.length ? pickBestPlan(data.competitorPlans) : null;
   const duelFeatures = lean ? [] : planDuelFeatures(data.slug as MatrixCompetitor);
-  const modifiedIso = compareTwoWayModifiedIso();
+  const modifiedIso = refresh?.updated ?? compareTwoWayModifiedIso();
+  const faqCount = lean ? leanFaqs.length : (data.faqs?.length ?? 0);
 
   return (
     <>
@@ -101,13 +187,36 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
             { name: 'Compare', path: '/compare' },
             { name: data.name, path },
           ]),
+          // The board is a dated, bylined editorial comparison, so it carries
+          // Article alongside WebPage. Without it every AI-discoverability
+          // pass reads these as article pages with no Article schema.
+          articleJsonLd({
+            headline: data.h1,
+            description: data.description,
+            path,
+            dateModified: modifiedIso,
+            section: 'Comparison',
+            keywords: data.keywords,
+          }),
           // No Product / SoftwareApplication+offers here — compare URLs are not
           // purchase pages; priced Offers trigger Google Merchant listings and
           // previously failed URL Inspection with Missing field "image".
         ]}
       />
-      <MarketingPage className="mkt-cmp">
+      <MarketingPage className="mkt-cmp fx">
+        <div className="fx-shell">
         <header className="mkt-cmp__arena">
+          <nav aria-label="Breadcrumb">
+            <ol className="fx-crumbs">
+              <li>
+                <Link to="/">Home</Link>
+              </li>
+              <li>
+                <Link to="/compare">Compare</Link>
+              </li>
+              <li aria-current="page">{data.name}</li>
+            </ol>
+          </nav>
           <p className="mkt-cmp__kicker">
             Comparison
             <span className="mkt-cmp__asof">
@@ -119,7 +228,8 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
             <span className="mkt-cmp__h1-brand">
               <img
                 src="/brand-mark.png"
-                alt="TopEdge AI"
+                alt=""
+                aria-hidden
                 width={28}
                 height={28}
                 className="mkt-cmp__h1-mark"
@@ -135,10 +245,40 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
               <span className="mkt-cmp__h1-peer-name">{data.name}</span>
             </span>
           </h1>
+          {refresh ? (
+            <>
+              <p className="mkt-cmp__sub">{refresh.heroSub}</p>
+              <div className="mkt-cmp__hero-cta">
+                <PrimaryButton to="/signup">Start free, 14 days</PrimaryButton>
+                <GhostButton href={COMPANY_WHATSAPP_URL}>Chat with us on WhatsApp</GhostButton>
+              </div>
+              <p className="mkt-cmp__hero-note">
+                No card on this site. Or{' '}
+                <a href={COMPANY_SHOPIFY_APP_URL} target="_blank" rel="noopener noreferrer">
+                  install from the Shopify App Store
+                </a>{' '}
+                from $19 a month.
+              </p>
+            </>
+          ) : null}
+          <div className="mkt-cmp__proof">
+            <ProofBadges compact />
+          </div>
         </header>
 
+        {refresh ? <CompareRefreshed refresh={refresh} name={data.name} logo={data.logo} logoAlt={data.logoAlt} part="top" /> : null}
+
+        {lean && data.answerFirst ? (
+          <section className="mkt-cmp__block mkt-cmp__block--answer fx-sec fx-sec--tight" aria-label="Quick verdict" data-section="compare-verdict">
+            <details className="mkt-cmp__verdict" open>
+              <summary>Quick verdict</summary>
+              <p>{data.answerFirst}</p>
+            </details>
+          </section>
+        ) : null}
+
         {!lean && data.whoForTopEdge && data.whoForCompetitor ? (
-          <section className="mkt-cmp__block" aria-label="Who it's for">
+          <section className="mkt-cmp__block fx-sec" aria-label="Who it's for" data-section="compare-fit">
             <div className="mkt-cmp__pick">
               <article className="mkt-cmp__pick-col is-te">
                 <div className="mkt-cmp__pick-top">
@@ -168,9 +308,9 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
           </section>
         ) : null}
 
-        <section className="mkt-cmp__block" aria-labelledby="cmp-board">
-          <div className="mkt-cmp__block-head">
-            <h2 id="cmp-board">
+        <section className="mkt-cmp__block mkt-cmp__block--board fx-sec" aria-labelledby="cmp-board">
+          <div className="mkt-cmp__block-head fx-head">
+            <h2 id="cmp-board" className="fx-head__title">
               Capability <span className="mkt-cmp__hl">board</span>
             </h2>
           </div>
@@ -183,11 +323,11 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
                     Capability
                   </th>
                   <th scope="col" className="mkt-cmp__board-col is-te">
-                    <img src="/logo.png" alt="" width={18} height={18} aria-hidden />
+                    <img src="/logo.png" alt="TopEdge AI logo" width={18} height={18} />
                     TopEdge AI
                   </th>
                   <th scope="col" className="mkt-cmp__board-col">
-                    <img src={data.logo} alt="" width={18} height={18} aria-hidden />
+                    <img src={data.logo} alt={`${data.name} logo`} width={18} height={18} />
                     {data.name}
                   </th>
                 </tr>
@@ -223,10 +363,12 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
           {data.matrixNote ? <p className="mkt-cmp__fine">{data.matrixNote}</p> : null}
         </section>
 
+        {refresh ? <CompareRefreshed refresh={refresh} name={data.name} logo={data.logo} logoAlt={data.logoAlt} part="bottom" /> : null}
+
         {hasScorecard ? (
-          <section className="mkt-cmp__block" aria-labelledby="cmp-score">
-            <div className="mkt-cmp__block-head">
-              <h2 id="cmp-score">
+          <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-score">
+            <div className="mkt-cmp__block-head fx-head">
+              <h2 id="cmp-score" className="fx-head__title">
                 Honest <span className="mkt-cmp__hl">scorecard</span>
               </h2>
             </div>
@@ -262,9 +404,9 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
         ) : null}
 
         {hasDeepDives ? (
-          <section className="mkt-cmp__block" aria-labelledby="cmp-deep">
-            <div className="mkt-cmp__block-head">
-              <h2 id="cmp-deep">
+          <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-deep">
+            <div className="mkt-cmp__block-head fx-head">
+              <h2 id="cmp-deep" className="fx-head__title">
                 Where they <span className="mkt-cmp__hl">differ</span>
               </h2>
             </div>
@@ -284,9 +426,9 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
         ) : null}
 
         {!lean && teBest && compBest ? (
-          <section className="mkt-cmp__block" aria-labelledby="cmp-price">
-            <div className="mkt-cmp__block-head">
-              <h2 id="cmp-price">
+          <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-price">
+            <div className="mkt-cmp__block-head fx-head">
+              <h2 id="cmp-price" className="fx-head__title">
                 Best plan <span className="mkt-cmp__hl">comparison</span>
               </h2>
             </div>
@@ -319,7 +461,7 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
                     Plan fit
                   </th>
                   <td className="mkt-cmp__duel-cell is-te">{teBest.note}</td>
-                  <td className="mkt-cmp__duel-cell">{compBest.note || '—'}</td>
+                  <td className="mkt-cmp__duel-cell">{compBest.note || 'n/a'}</td>
                 </tr>
 
                 {duelFeatures.map((row) => (
@@ -359,7 +501,6 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
             <div className="mkt-cmp__duel-foot">
               <Link to="/signup" className="mkt-cmp__duel-cta is-solid">
                 Start free
-                <ArrowRight className="h-3.5 w-3.5" aria-hidden />
               </Link>
               <Link to="/pricing" className="mkt-cmp__duel-cta">
                 All TopEdge AI plans
@@ -378,21 +519,21 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
         ) : null}
 
         {!lean && data.differentiators?.length ? (
-          <section className="mkt-cmp__block" aria-labelledby="cmp-why">
-            <div className="mkt-cmp__block-head">
-              <h2 id="cmp-why">
+          <section className="mkt-cmp__block fx-sec" aria-labelledby="cmp-why">
+            <div className="mkt-cmp__block-head fx-head">
+              <h2 id="cmp-why" className="fx-head__title">
                 Why TopEdge <span className="mkt-cmp__hl">AI</span>
               </h2>
             </div>
-            <div className="mkt-cmp__why">
+            <div className="mkt-cmp__why fx-cells fx-cells--bleed">
               {data.differentiators.map((d, i) => (
-                <article key={d.title} className="mkt-cmp__why-row">
-                  <span className="mkt-cmp__why-num" aria-hidden>
+                <article key={d.title} className="mkt-cmp__why-row fx-step">
+                  <span className="mkt-cmp__why-num fx-step__num" aria-hidden>
                     {String(i + 1).padStart(2, '0')}
                   </span>
                   <div className="mkt-cmp__why-copy">
-                    <h3>{brandLabel(d.title)}</h3>
-                    <p>{brandLabel(d.body)}</p>
+                    <h3 className="fx-step__title">{brandLabel(d.title)}</h3>
+                    <p className="fx-step__copy">{brandLabel(d.body)}</p>
                   </div>
                 </article>
               ))}
@@ -400,42 +541,87 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
           </section>
         ) : null}
 
-        <section className="mkt-cmp__block mkt-cmp__block--faq" aria-labelledby="cmp-faq">
-          {!lean && data.faqs?.length ? (
-            <>
-              <div className="mkt-cmp__block-head">
-                <h2 id="cmp-faq">
-                  Common <span className="mkt-cmp__hl">questions</span>
-                </h2>
-              </div>
-              <CompareFaq
-                items={data.faqs.map((f) => ({
-                  question: brandLabel(f.question),
-                  answer: brandLabel(f.answer),
-                }))}
-              />
-            </>
-          ) : (
+        {refresh ? <CompareRefreshedClose refresh={refresh} name={data.name} /> : null}
+
+        {!refresh && faqCount ? (
+          <section className="mkt-cmp__block mkt-cmp__block--faq fx-sec" aria-labelledby="cmp-faq">
+            <div className="mkt-cmp__block-head fx-head">
+              <h2 id="cmp-faq" className="fx-head__title">
+                Common <span className="mkt-cmp__hl">questions</span>
+              </h2>
+            </div>
+            <CompareFaq
+              items={(lean ? leanFaqs : data.faqs!).map((f) => ({
+                question: brandLabel(f.question),
+                answer: brandLabel(f.answer),
+              }))}
+            />
+          </section>
+        ) : null}
+
+        {/* Related boards: link cells in their own row. The heading stays
+            screen-reader only wherever the FAQ above already carries cmp-faq. */}
+        <section
+          className="mkt-cmp__block mkt-cmp__block--related fx-sec fx-sec--flush"
+          aria-labelledby={refresh || !faqCount ? 'cmp-faq' : undefined}
+          data-section="compare-related"
+        >
+          {refresh ? (
+            <h2 id="cmp-faq" className="sr-only">
+              {`More boards next to TopEdge AI vs ${data.name}`}
+            </h2>
+          ) : !faqCount ? (
             <h2 id="cmp-faq" className="sr-only">
               Related
             </h2>
-          )}
-          <nav className="mkt-cmp__more" aria-label="Related">
-            {data.related.map((r) => (
-              <Link key={r.href} to={r.href}>
-                {brandLabel(r.label)}
-              </Link>
-            ))}
+          ) : null}
+          <nav className="mkt-cmp__more fx-cells fx-links" aria-label="Related">
+            {/* The Shopify WhatsApp app landing page is the page a buyer on any
+                board is choosing between; it had one body link on the whole site
+                (28 Nov 2026), so every board links it. Static landing pages are
+                plain links: a router Link to them renders the 404 route. */}
+            {[
+              ...data.related,
+              ...(data.related.some((r) => r.href === '/whatsapp-app-for-shopify')
+                ? []
+                : [{ href: '/whatsapp-app-for-shopify', label: 'WhatsApp app for Shopify' }]),
+            ].map((r) =>
+              isStaticLandingPath(r.href) ? (
+                <a key={r.href} href={r.href} className="fx-link">
+                  {brandLabel(r.label)}
+                </a>
+              ) : (
+                <Link key={r.href} to={r.href} className="fx-link">
+                  {brandLabel(r.label)}
+                </Link>
+              ),
+            )}
           </nav>
         </section>
 
-        <MarketingCtaBand
-          title="Try TopEdge AI on your store"
-          subtitle="14-day free trial. Connect Shopify, approve templates, publish recovery."
-          primaryLabel="Start free"
-          secondaryLabel="See pricing"
-          secondaryTo="/pricing"
-        />
+        <section className="mkt-cmp__block mkt-cmp__block--reviews fx-sec" aria-label="Reviews" data-section="compare-reviews">
+          <ReviewPlatforms />
+        </section>
+
+        {refresh ? (
+          <MarketingCtaBand
+            title={refresh.closeTitle ?? `Leave ${data.name}’s markup behind`}
+            highlight={refresh.closeHighlight ?? 'markup behind'}
+            subtitle="14-day free trial with 20 orders and 200 sends. Connect Shopify, approve one template, watch a COD order confirm."
+            primaryLabel="Start free"
+            secondaryLabel="Chat with us on WhatsApp"
+            secondaryHref={COMPANY_WHATSAPP_URL}
+          />
+        ) : (
+          <MarketingCtaBand
+            title="Try TopEdge AI on your store"
+            subtitle="14-day free trial. Connect Shopify, approve templates, publish recovery."
+            primaryLabel="Start free"
+            secondaryLabel="See pricing"
+            secondaryTo="/pricing"
+          />
+        )}
+        </div>
       </MarketingPage>
     </>
   );

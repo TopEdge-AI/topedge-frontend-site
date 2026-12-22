@@ -1,0 +1,59 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-18",
+ "results": [
+  {
+   "route": "/blog/whatsapp-automation-for-shopify",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/how-to-increase-repeat-customers-shopify"
+   ],
+   "words": [
+    4975,
+    4996
+   ]
+  },
+  {
+   "route": "/blog/best-whatsapp-apps-for-shopify",
+   "hard": [
+    "description: \"The best WhatsApp app for Shopify, by job: 11 apps with every plan price and India message rate read on the date shown, Getgabs re-read 5 Dec 2026.\" → \"The best WhatsApp app for Shopify, by job: 11 apps with plan prices, India message rates and App Store ratings, every listing re-read 18 Dec 2026.\""
+   ],
+   "soft": [
+    "h3 removed (1): 1. TopEdge AI: best for Indian D2C stores that want cart, COD and inbox in one app",
+    "h3 added (1): 1. TopEdge AI: best overall for Indian D2C stores that want cart, COD and inbox in one app",
+    "internal links added (1): /blog/how-to-increase-repeat-customers-shopify"
+   ],
+   "words": [
+    5759,
+    6037
+   ]
+  },
+  {
+   "route": "/blog/ecommerce-automation-whatsapp-vs-email-india",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/how-to-increase-repeat-customers-shopify"
+   ],
+   "words": [
+    1550,
+    1585
+   ]
+  },
+  {
+   "route": "/blog/how-to-increase-repeat-customers-shopify",
+   "hard": [],
+   "soft": [
+    "live returned HTTP 404 (new page, or not deployed yet)"
+   ]
+  },
+  {
+   "route": "/blog/updatrr-alternative-shopify-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2756,
+    2760
+   ]
+  }
+ ]
+}

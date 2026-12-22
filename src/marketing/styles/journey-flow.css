@@ -1,0 +1,2211 @@
+/**
+ * Journey flow diagram.
+ *
+ * One column, always. A journey is a sequence, and a sequence read top to
+ * bottom works identically on a 375px phone and a 1440px desktop, where a
+ * horizontal rail would have to shrink or scroll. The connector is a
+ * pseudo-element on the list, not a drawn line, so nothing has to be
+ * recalculated when a step wraps to three lines.
+ *
+ * Colours come from marketing.css. The one deliberate addition is amber on the
+ * Marketing badge: a marketing-category send costs roughly seven times a
+ * utility one, and the badge should carry that warning without a sentence.
+ */
+
+.mkt-jf {
+  --jf-rail: 2px;
+  --jf-line: #e4ddf7;
+  margin: 1.75rem 0 0;
+}
+
+/* ---------- trigger ---------- */
+
+.mkt-jf__trigger {
+  position: relative;
+  margin-bottom: 1.1rem;
+  padding: 1.1rem 1.35rem;
+  border: 1px solid #e6dffb;
+  border-radius: var(--mkt-radius-card);
+  background: var(--mkt-violet-light);
+}
+
+.mkt-jf__trigger-tag {
+  display: inline-flex;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mkt-violet);
+}
+
+.mkt-jf__trigger-name {
+  margin: 0.35rem 0 0;
+  font-family: var(--mkt-font);
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--mkt-ink);
+}
+
+.mkt-jf__trigger-note {
+  margin: 0.3rem 0 0;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--mkt-muted);
+}
+
+/* ---------- the sequence ---------- */
+
+/*
+ * No connector rail. The first version drew a gradient line down the left with
+ * a notch into each card, which added a second thing to read before the step
+ * itself and looked like a timeline widget bolted onto a list. The order is
+ * already obvious from the numbering and the gap labels, so the line was doing
+ * decoration rather than work.
+ */
+.mkt-jf__steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mkt-jf__step {
+  margin: 0;
+}
+
+/* The wait between two sends, as a labelled divider across the column. */
+.mkt-jf__gap {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0.9rem 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--mkt-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-jf__gap::before,
+.mkt-jf__gap::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--jf-line);
+}
+
+/* ---------- step card ---------- */
+
+.mkt-jf__card {
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: #ffffff;
+  padding: 1.1rem 1.2rem;
+}
+
+.mkt-jf__card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.mkt-jf__n {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  flex: none;
+  border-radius: 999px;
+  background: var(--mkt-violet-light);
+  color: var(--mkt-violet);
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-jf__title {
+  margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--mkt-ink);
+}
+
+.mkt-jf__cat {
+  display: inline-flex;
+  flex: none;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.mkt-jf__cat--utility,
+.mkt-jf__cat--service {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+/* Amber, because this is the category that costs about 7x. */
+.mkt-jf__cat--marketing {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.mkt-jf__detail {
+  margin: 0.65rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: var(--mkt-body-2);
+}
+
+
+/* ---------- reply branches ---------- */
+
+.mkt-jf__branches {
+  margin: 0.85rem 0 0;
+  padding: 0.75rem 0 0;
+  border-top: 1px dashed var(--jf-line);
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.mkt-jf__branches li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.mkt-jf__branch-label {
+  flex: none;
+  padding: 0.12rem 0.55rem;
+  border-radius: 999px;
+  background: var(--mkt-violet-light);
+  color: var(--mkt-violet);
+  font-size: 0.74rem;
+  font-weight: 600;
+}
+
+.mkt-jf__branch-out {
+  flex: 1 1 12rem;
+  min-width: 0;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--mkt-body-2);
+}
+
+.mkt-jf__foot {
+  margin: 1.1rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: var(--mkt-faint);
+}
+
+@media (min-width: 768px) {
+  .mkt-jf__card {
+    padding: 1.35rem 1.5rem;
+  }
+}
+
+/* ===================================================================
+   Journey cards, used on the index and as siblings on a detail page
+   =================================================================== */
+
+.mkt-jx-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: #ffffff;
+  text-decoration: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.mkt-jx-card:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 18px 38px -28px rgba(76, 29, 149, 0.55);
+  transform: translateY(-2px);
+}
+
+.mkt-jx-card.is-lg {
+  padding: 1.6rem 1.7rem;
+}
+
+.mkt-jx-card__badge {
+  align-self: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+/* Goal and metric, the two things a merchant decides on, as a quiet table. */
+.mkt-jx-card__meta {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #f1eef9;
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--mkt-ink);
+}
+
+.mkt-jx-card__meta > span {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.mkt-jx-card__meta em {
+  flex: none;
+  width: 6.5rem;
+  font-style: normal;
+  color: var(--mkt-faint);
+}
+
+.mkt-jx-card__title {
+  font-family: var(--mkt-font);
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  color: var(--mkt-ink);
+}
+
+.mkt-jx-card.is-lg .mkt-jx-card__title {
+  font-size: 1.3rem;
+}
+
+.mkt-jx-card__blurb {
+  margin-top: 0.5rem;
+  flex: 1;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--mkt-body-2);
+}
+
+.mkt-jx-card__cta {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--mkt-violet);
+}
+
+/* ---------- the warranty pointer ---------- */
+
+.mkt-jx-note {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.35rem;
+  border: 1px solid #ebe5fc;
+  border-radius: var(--mkt-radius-card);
+  background: linear-gradient(135deg, #faf9ff 0%, #f4f1ff 100%);
+  text-decoration: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.mkt-jx-note:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 16px 34px -26px rgba(76, 29, 149, 0.45);
+  transform: translateY(-1px);
+}
+
+.mkt-jx-note__icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--mkt-violet);
+  box-shadow: 0 1px 0 rgba(124, 58, 237, 0.08), 0 10px 20px -14px rgba(76, 29, 149, 0.4);
+}
+
+.mkt-jx-note__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.mkt-jx-note__tag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mkt-violet);
+}
+
+.mkt-jx-note__title {
+  margin-top: 0.2rem;
+  font-size: 0.98rem;
+  font-weight: 500;
+  color: var(--mkt-ink);
+}
+
+.mkt-jx-note__desc {
+  margin-top: 0.2rem;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--mkt-muted);
+}
+
+.mkt-jx-note__desc code {
+  padding: 0.1rem 0.4rem;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid #ebe5fc;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78rem;
+  color: #5b21b6;
+}
+
+.mkt-jx-note__cta {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 0.3rem;
+  margin-left: auto;
+  padding-left: 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--mkt-violet);
+  white-space: nowrap;
+}
+
+.mkt-jx-note__cta svg {
+  transition: transform 0.18s ease;
+}
+
+.mkt-jx-note:hover .mkt-jx-note__cta svg {
+  transform: translateX(3px);
+}
+
+@media (max-width: 640px) {
+  .mkt-jx-note {
+    flex-wrap: wrap;
+  }
+
+  .mkt-jx-note__cta {
+    margin-left: 0;
+    padding-left: calc(2.75rem + 1rem);
+  }
+}
+
+/* ===================================================================
+   Centred hero with a real product visual
+   =================================================================== */
+
+/*
+ * Flat. The radial violet glow behind the hero read as a halo sitting on the
+ * page rather than part of it, and it fought with the illustration underneath,
+ * which carries its own lavender field. A plain soft wash to white is enough
+ * separation from the body.
+ */
+/*
+ * Shared hero for the journey, template and free tool pages.
+ *
+ * It opened on a violet-to-white ramp with 3rem of air above the eyebrow on
+ * top of the nav height, so the first screen of a tool page was mostly empty
+ * gradient and the tool itself started below the fold. Flat white, and the
+ * air cut to about half: these pages exist to get the reader to the thing.
+ */
+.mkt-jh {
+  padding: calc(var(--mkt-bar-h, 76px) + 1rem) 1.25rem 0;
+  background: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .mkt-jh {
+    padding-top: calc(var(--mkt-bar-h, 76px) + 1.5rem);
+  }
+}
+
+.mkt-jh__inner {
+  max-width: 48rem;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.mkt-jh__eyebrow {
+  margin: 0;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--mkt-violet);
+}
+
+/* The eyebrow is optional now, so the headline reclaims its top margin when
+   it is the first thing in the hero. */
+.mkt-jh__title:first-child {
+  margin-top: 0;
+}
+
+.mkt-jh__title {
+  margin: 0.7rem 0 0;
+  font-family: var(--mkt-font);
+  font-weight: 400;
+  letter-spacing: -0.032em;
+  line-height: 1.1;
+  color: var(--mkt-ink);
+  font-size: clamp(1.7rem, 4vw, 2.6rem);
+  text-wrap: balance;
+}
+
+.mkt-jh__sub {
+  margin: 0.85rem auto 0;
+  max-width: 38rem;
+  font-size: clamp(0.925rem, 1.3vw, 1.025rem);
+  line-height: 1.6;
+  color: #5b6478;
+  text-wrap: pretty;
+}
+
+.mkt-jh__actions {
+  margin-top: 1.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.mkt-jh__trust {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.15rem;
+}
+
+/* ProofBadges draws its own pill, so the score inside it must not draw a
+   second one. This used to style a bare TrustpilotScore. */
+.mkt-jh__trust .mkt-proof-row {
+  padding: 0.4rem 0.95rem;
+}
+
+/* ---------- the image stage ---------- */
+
+.mkt-jh__stage {
+  margin: 1.9rem auto 0;
+  max-width: 60rem;
+  padding: 0;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--mkt-border);
+  background: #ffffff;
+}
+
+.mkt-jh__stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #ffffff;
+}
+
+/* ---------- index cards: give them a picture ---------- */
+
+.mkt-jx-card__media {
+  display: block;
+  margin: -1.6rem -1.7rem 1.1rem;
+  border-radius: var(--mkt-radius-card) var(--mkt-radius-card) 0 0;
+  overflow: hidden;
+  background: #f6f5fb;
+}
+
+.mkt-jx-card:not(.is-lg) .mkt-jx-card__media {
+  margin: -1.25rem -1.35rem 0.9rem;
+}
+
+.mkt-jx-card__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center 45%;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mkt-jx-card:hover .mkt-jx-card__media img {
+  transform: scale(1.03);
+}
+
+/*
+ * The answer-first paragraph sits directly under a centred hero, so it is
+ * centred too and held to a reading measure. Left-aligned body copy under a
+ * centred title reads as two pages stapled together.
+ */
+.mkt-jh-lead {
+  max-width: 44rem;
+  margin: 0 auto;
+  text-align: center;
+  font-size: clamp(1rem, 1.55vw, 1.12rem);
+  line-height: 1.65;
+  color: var(--mkt-body-2);
+  text-wrap: pretty;
+}
+
+@media (max-width: 640px) {
+  .mkt-jh-lead {
+    text-align: left;
+  }
+}
+
+/*
+ * Violet highlight on one phrase of a title, the same treatment the blog index
+ * and the compare boards use (#5b21b6 on #ede9fe). Carried here so the journey
+ * pages read as part of the same site rather than a section with its own rules.
+ * box-decoration-break keeps the pill intact when the phrase wraps a line.
+ */
+/* Same highlighter as the homepage hero (.home-hero__title-brand). */
+.mkt-jh__hl {
+  color: var(--hl-fg);
+  background: var(--hl-bg);
+  font-weight: 400;
+  border-radius: 0.35em;
+  padding: 0.04em 0.28em 0.1em;
+  margin: 0 0.04em;
+  white-space: nowrap;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/*
+ * Section headings on the journey pages are centred, including the ones the
+ * TopicBlocks render. Body copy, tables and step lists stay left aligned:
+ * centring a heading is a signpost, centring a paragraph is a readability
+ * problem.
+ */
+.mkt-jx-centered .mkt-blk__h2,
+.mkt-jx-centered .mkt-blk__intro {
+  text-align: center;
+}
+
+.mkt-jx-centered .mkt-blk__intro {
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===================================================================
+   WhatsApp message preview
+   ===================================================================
+   Shows what the customer receives at each step. The step card used to carry
+   only the canonical template name, which describes the message to an
+   engineer and to nobody else.
+   =================================================================== */
+
+.mkt-wa {
+  margin: 0.9rem 0 0;
+}
+
+.mkt-wa__label {
+  display: inline-flex;
+  margin-bottom: 0.45rem;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--mkt-muted);
+}
+
+/* The chat field. Warm neutral rather than WhatsApp's own wallpaper. */
+.mkt-wa__screen {
+  padding: 0.85rem;
+  border-radius: 14px;
+  background: #ece5dd;
+  background-image: radial-gradient(rgba(17, 27, 33, 0.035) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.mkt-wa__bubble {
+  position: relative;
+  max-width: 21rem;
+  padding: 0.55rem 0.6rem 0.4rem;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(11, 20, 26, 0.15), 0 6px 16px -12px rgba(11, 20, 26, 0.3);
+}
+
+/* The little tail on an incoming bubble. */
+.mkt-wa__bubble::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -7px;
+  width: 8px;
+  height: 13px;
+  background: #ffffff;
+  clip-path: polygon(100% 0, 100% 100%, 0 0);
+}
+
+.mkt-wa__media {
+  margin: 0 0 0.5rem;
+  border-radius: 7px;
+  overflow: hidden;
+  background: #fcf7f4;
+}
+
+.mkt-wa__media-art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.mkt-wa__body {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: #111b21;
+  white-space: pre-line;
+}
+
+/* Variable slots, as they appear in an approved template. */
+.mkt-wa__var {
+  display: inline-block;
+  padding: 0 0.3rem;
+  border-radius: 4px;
+  background: #ede9fe;
+  color: #5b21b6;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.mkt-wa__time {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.2rem;
+  margin-top: 0.15rem;
+  font-size: 0.62rem;
+  color: #8696a0;
+}
+
+.mkt-wa__ticks {
+  flex: none;
+  margin-top: 1px;
+}
+
+.mkt-wa__buttons {
+  margin: 0.4rem -0.6rem -0.4rem;
+  border-top: 1px solid #e9edef;
+}
+
+.mkt-wa__button {
+  display: block;
+  padding: 0.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #0096de;
+}
+
+.mkt-wa__button + .mkt-wa__button {
+  border-top: 1px solid #e9edef;
+}
+
+
+/* Explains the highlighted chips in the message previews. */
+.mkt-jf__legend {
+  margin: 1.25rem 0 0;
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--mkt-radius-control);
+  background: #faf9ff;
+  border: 1px solid var(--mkt-border);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: var(--mkt-body-2);
+}
+
+/* ===================================================================
+   Simple feature tile: an icon and a line, for a short capability list
+   that does not need a full mkt-jx-card (no link, no picture, no blurb).
+   =================================================================== */
+
+.mkt-feat {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1.05rem 1.2rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: #ffffff;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.mkt-feat:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 14px 30px -26px rgba(76, 29, 149, 0.45);
+}
+
+.mkt-feat__icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 999px;
+  background: var(--mkt-violet-light);
+  color: var(--mkt-violet);
+}
+
+.mkt-feat__text {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--mkt-ink);
+}
+
+/* ===================================================================
+   Trust band: logos, rating and two real customer quotes
+   =================================================================== */
+
+.mkt-trust {
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.mkt-trust__head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9rem;
+  text-align: center;
+}
+
+.mkt-trust__title {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  color: var(--mkt-ink);
+  text-wrap: balance;
+}
+
+.mkt-trust__head .mkt-tp__score {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: 999px;
+  background: #ffffff;
+}
+
+.mkt-trust__logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem 2.75rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mkt-trust__logos img {
+  display: block;
+  height: 22px;
+  width: auto;
+  max-width: 120px;
+  object-fit: contain;
+  filter: brightness(0) opacity(0.45);
+}
+
+.mkt-trust__stories {
+  display: grid;
+  gap: 1rem;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .mkt-trust__stories {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.mkt-trust__story {
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1.6rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(12, 18, 34, 0.04);
+}
+
+.mkt-trust__headline {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--mkt-ink);
+}
+
+.mkt-trust__quote {
+  flex: 1 1 auto;
+  margin: 0.7rem 0 0;
+}
+
+.mkt-trust__quote p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--mkt-body-2);
+}
+
+.mkt-trust__by {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f4f2fa;
+}
+
+.mkt-trust__avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 999px;
+  background: #ede9fe;
+  color: #7c3aed;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.mkt-trust__by > span:last-child {
+  display: grid;
+  line-height: 1.35;
+}
+
+.mkt-trust__by b {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.mkt-trust__by > span:last-child > span {
+  font-size: 0.78rem;
+  color: var(--mkt-faint);
+}
+
+.mkt-trust__more {
+  margin: 1.5rem 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.mkt-trust__more a {
+  font-weight: 500;
+  color: var(--mkt-violet);
+  text-decoration: none;
+}
+
+.mkt-trust__more a:hover {
+  text-decoration: underline;
+}
+
+/* ===================================================================
+   How it works: three numbered steps across
+   =================================================================== */
+
+.mkt-how {
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.mkt-how__title {
+  margin: 0;
+  text-align: center;
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  color: var(--mkt-ink);
+}
+
+.mkt-how__steps {
+  display: grid;
+  gap: 1rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .mkt-how__steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.mkt-how__step {
+  padding: 1.4rem 1.5rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: #ffffff;
+}
+
+.mkt-how__n {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  background: var(--mkt-violet-light);
+  color: var(--mkt-violet);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.mkt-how__step-title {
+  margin: 0.9rem 0 0;
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: var(--mkt-ink);
+}
+
+.mkt-how__step-body {
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--mkt-muted);
+}
+
+/* ===================================================================
+   Template library: filter pills over a grid of preview cards
+   =================================================================== */
+
+.mkt-lib {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.mkt-lib__filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.mkt-lib__filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.95rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: 999px;
+  background: #ffffff;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--mkt-body-2);
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.mkt-lib__filter:hover {
+  border-color: #c4b5fd;
+  color: var(--mkt-ink);
+}
+
+.mkt-lib__filter.is-active {
+  border-color: var(--mkt-violet);
+  background: var(--mkt-violet);
+  color: #ffffff;
+}
+
+.mkt-lib__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: #f1f5f9;
+  font-size: 0.72rem;
+  color: var(--mkt-muted);
+}
+
+.mkt-lib__filter.is-active .mkt-lib__count {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.mkt-lib__grid {
+  display: grid;
+  gap: 1.1rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 640px) {
+  .mkt-lib__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .mkt-lib__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.mkt-lib__grid > li {
+  display: flex;
+}
+
+.mkt-lib-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: #ffffff;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.mkt-lib-card:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 18px 38px -28px rgba(76, 29, 149, 0.5);
+  transform: translateY(-2px);
+}
+
+/* The preview grows to fill the row, so cards in a row share one height and
+   the copy underneath always starts on the same line. */
+.mkt-lib-card__preview {
+  flex: 1 1 auto;
+  display: flex;
+  border-bottom: 1px solid var(--mkt-border);
+}
+
+.mkt-lib-card__preview .mkt-ph {
+  flex: 1 1 auto;
+}
+
+.mkt-lib-card__body {
+  display: flex;
+  flex-direction: column;
+  padding: 1.1rem 1.2rem 1.25rem;
+}
+
+.mkt-lib-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.mkt-lib-card__group {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mkt-violet);
+}
+
+.mkt-lib-card__title {
+  margin: 0.6rem 0 0;
+  font-size: 1.05rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--mkt-ink);
+}
+
+.mkt-lib-card__purpose {
+  margin: 0.4rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  color: var(--mkt-muted);
+}
+
+.mkt-lib-card__cta {
+  align-self: flex-start;
+  margin-top: 0.9rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--mkt-violet);
+  text-decoration: none;
+}
+
+.mkt-lib-card__cta:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 639px) {
+  .mkt-lib__filters {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    margin: 0 -1.25rem;
+    padding: 0 1.25rem 0.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .mkt-lib__filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .mkt-lib__filter {
+    flex: none;
+  }
+}
+
+/* ==================================================================== *
+   Framed layout (24 Nov 2026)
+   --------------------------------------------------------------------
+   The template library, the festival pages and the journey example pages
+   now sit in the same frame as /partners (styles/frame.css): one column
+   between two hairline rails, hairline rows between sections, cells that
+   share their dividers. Card stacks, hover lifts, gradient panels and the
+   green and amber category chips are gone; colour is violet, lilac and
+   ink. The WhatsApp chat colours inside the previews are product visuals
+   and are untouched. Copy, headings, links and schema are unchanged.
+
+   All five pages carry the root `mkt-jx fx`. Every rule is scoped
+   `.mkt-jx.fx` so it wins over the layers above without touching them and
+   cannot reach the other pages that import this stylesheet. Festival-only
+   pieces are in the matching layer at the end of festival-templates.css.
+ * ==================================================================== */
+
+/* --- Hero --- */
+.mkt-jx.fx .mkt-jh {
+  padding: calc(var(--mkt-nav-h, 4.5rem) + clamp(2.25rem, 5vw, 4rem)) var(--fx-gut) 0;
+  border-bottom: 1px solid var(--fx-line);
+  background: none;
+}
+
+.mkt-jx.fx .mkt-jh__inner {
+  max-width: 56rem;
+  padding-bottom: clamp(2.25rem, 4vw, 3.25rem);
+}
+
+.mkt-jx.fx .mkt-jh__eyebrow {
+  margin: 0 0 0.9rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.mkt-jx.fx .mkt-jh__title {
+  margin: 0 auto;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
+  line-height: 1.12;
+  letter-spacing: -0.042em;
+}
+
+.mkt-jx.fx .mkt-jh__hl {
+  margin: 0;
+  padding: 0.04em 0.24em 0.1em;
+  border-radius: 0.3em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+  white-space: nowrap;
+}
+
+.mkt-jx.fx .mkt-jh__sub {
+  max-width: 36rem;
+  margin: 1.35rem auto 0;
+  font-size: clamp(1.02rem, 1.4vw, 1.15rem);
+  line-height: 1.55;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jh__actions {
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.mkt-jx.fx .mkt-jh__actions .mkt-btn-primary,
+.mkt-jx.fx .mkt-jh__actions .mkt-btn-ghost {
+  height: 3rem;
+  padding: 0 1.6rem;
+  font-size: 0.95rem;
+}
+
+.mkt-jx.fx .mkt-jh__trust {
+  margin-top: 2.25rem;
+}
+
+/* The hero picture, reframed on the shared dither stage. */
+.mkt-jx.fx .mkt-jh__stage {
+  max-width: none;
+  margin: 0 calc(var(--fx-gut) * -1);
+  padding: clamp(1.75rem, 4.5vw, 3.75rem) var(--fx-gut);
+  border: 0;
+  border-top: 1px solid var(--fx-line);
+  border-radius: 0;
+  background: #f6f2ff;
+}
+
+.mkt-jx.fx .mkt-jh__stage img {
+  width: min(100%, 920px);
+  margin: 0 auto;
+  border-radius: 18px;
+  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.05), 0 40px 80px -42px rgba(46, 16, 101, 0.55);
+}
+
+.mkt-jx.fx .mkt-jh-lead {
+  max-width: 44rem;
+  font-size: clamp(1.02rem, 1.5vw, 1.14rem);
+  line-height: 1.65;
+  color: var(--fx-body);
+}
+
+/* --- Shared bits --- */
+.mkt-jx.fx .fx-head__sub a {
+  font-weight: 500;
+  color: var(--mkt-violet);
+  text-decoration: none;
+}
+
+.mkt-jx.fx .fx-head__sub a:hover {
+  color: var(--fx-deep);
+  text-decoration: underline;
+}
+
+/* A flush row opens straight on its cells; the row above already drew the line. */
+.mkt-jx.fx .fx-sec--flush > .fx-cells {
+  border-top: 0;
+}
+
+.mkt-jx.fx .fx-links > li > .fx-link {
+  height: 100%;
+}
+
+.mkt-jx.fx .fx-cells + .fx-links {
+  border-top: 0;
+}
+
+@media (min-width: 900px) {
+  .mkt-jx.fx .fx-links--3 {
+    --fx-cols: 3;
+  }
+
+  .mkt-jx.fx .fx-links--5 {
+    --fx-cols: 5;
+  }
+}
+
+.mkt-jx.fx .mkt-faq {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mkt-jx.fx .mkt-faq + .fx-links {
+  margin-top: clamp(3.25rem, 6.5vw, 5.5rem);
+}
+
+/* Meta category and rate: quiet chips, not traffic lights. */
+.mkt-jx.fx .mkt-jf__cat {
+  padding: 0.2rem 0.6rem;
+  border: 1px solid var(--fx-line);
+  background: #fff;
+  color: var(--fx-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+
+.mkt-jx.fx .mkt-jf__cat--marketing {
+  border-color: #e6dcfb;
+  background: var(--fx-tint-2);
+  color: var(--fx-deep);
+}
+
+/* --- Three templates to copy --- */
+.mkt-jx.fx .mkt-wtq__cell {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 2.6vw, 2.1rem) var(--fx-gut) clamp(1.6rem, 2.8vw, 2.25rem);
+}
+
+.mkt-jx.fx .mkt-wtq__top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.mkt-jx.fx .mkt-wtq__title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.018em;
+  color: var(--mkt-ink);
+}
+
+.mkt-jx.fx .mkt-wtq__text {
+  flex: 1 1 auto;
+  margin: 1.1rem 0 0;
+  padding: 1.1rem 1.2rem;
+  border-radius: 14px;
+  background: var(--fx-tint);
+  box-shadow: inset 0 0 0 1px rgba(12, 18, 34, 0.05);
+  font-family: var(--mkt-font);
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--mkt-ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.mkt-jx.fx .mkt-wtq__meta {
+  margin: 1rem 0 0;
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-wtq__meta strong {
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.mkt-jx.fx .mkt-wtq__copy {
+  align-self: flex-start;
+  height: 2.6rem;
+  margin-top: 1.25rem;
+  padding: 0 1.35rem;
+  font-family: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.mkt-jx.fx .mkt-wtq__copy:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 2px;
+}
+
+/* --- Template library: filter bar, then preview cells --- */
+.mkt-jx.fx .mkt-lib {
+  max-width: none;
+  margin: 0;
+}
+
+.mkt-jx.fx .mkt-lib__filters {
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 1.1rem var(--fx-gut);
+  border-bottom: 1px solid var(--fx-line);
+  background: var(--fx-tint);
+}
+
+.mkt-jx.fx .mkt-lib__filter {
+  border-color: var(--fx-line);
+}
+
+.mkt-jx.fx .mkt-lib__filter:hover {
+  border-color: #c4b5fd;
+}
+
+.mkt-jx.fx .mkt-lib__filter.is-active {
+  border-color: var(--mkt-violet);
+}
+
+.mkt-jx.fx .mkt-lib__filter:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 2px;
+}
+
+.mkt-jx.fx .mkt-lib__count {
+  background: var(--fx-tint-2);
+}
+
+.mkt-jx.fx .mkt-lib__filter.is-active .mkt-lib__count {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.mkt-jx.fx .mkt-lib__grid {
+  grid-template-columns: repeat(var(--fx-cols), minmax(0, 1fr));
+  gap: 1px;
+  margin: 0;
+  border-top: 0;
+}
+
+.mkt-jx.fx .mkt-lib-card {
+  padding: clamp(1rem, 1.8vw, 1.5rem);
+  border: 0;
+  border-radius: 0;
+  background: none;
+  overflow: visible;
+  transition: none;
+}
+
+.mkt-jx.fx .mkt-lib-card:hover {
+  box-shadow: none;
+  transform: none;
+}
+
+/* The chat preview on a tint panel. The chat itself is not restyled. */
+.mkt-jx.fx .mkt-lib-card__preview {
+  padding: clamp(0.8rem, 1.3vw, 1.1rem);
+  border: 0;
+  border-radius: 14px;
+  background: var(--fx-tint);
+  box-shadow: inset 0 0 0 1px rgba(12, 18, 34, 0.05);
+}
+
+.mkt-jx.fx .mkt-lib-card__preview .mkt-ph--compact .mkt-ph__screen {
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.06);
+}
+
+.mkt-jx.fx .mkt-lib-card__body {
+  padding: 1.35rem 0.35rem 0.5rem;
+}
+
+.mkt-jx.fx .mkt-lib-card__group {
+  letter-spacing: 0.1em;
+}
+
+.mkt-jx.fx .mkt-lib-card__title {
+  margin: 0.8rem 0 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.018em;
+}
+
+.mkt-jx.fx .mkt-lib-card__purpose {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-lib-card__cta {
+  margin-top: 1rem;
+  font-size: 0.92rem;
+}
+
+.mkt-jx.fx .mkt-lib-card__cta:hover {
+  color: var(--fx-deep);
+}
+
+/* --- The pointer row under a grid (festival library, warranty) --- */
+.mkt-jx.fx .mkt-jx-note {
+  gap: 1.1rem;
+  padding: 1.4rem var(--fx-gut);
+  border: 0;
+  border-radius: 0;
+  background: var(--fx-tint);
+  transition: background 0.15s ease;
+}
+
+.mkt-jx.fx .mkt-jx-note:hover {
+  background: var(--fx-tint-2);
+  box-shadow: none;
+  transform: none;
+}
+
+.mkt-jx.fx .mkt-jx-note:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: -2px;
+}
+
+.mkt-jx.fx .mkt-jx-note__icon {
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.mkt-jx.fx .mkt-jx-note__tag {
+  letter-spacing: 0.1em;
+}
+
+.mkt-jx.fx .mkt-jx-note__title {
+  margin-top: 0.3rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.mkt-jx.fx .mkt-jx-note__desc {
+  max-width: 44rem;
+  font-size: 0.93rem;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jx-note__cta {
+  font-size: 0.92rem;
+}
+
+/* --- Proof band --- */
+.mkt-jx.fx .mkt-trust {
+  max-width: none;
+}
+
+.mkt-jx.fx .mkt-trust__title,
+.mkt-jx.fx .mkt-how__title {
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+}
+
+.mkt-jx.fx .mkt-trust__title .mkt-hl {
+  margin: 0;
+  padding: 0.08em 0.28em 0.14em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+}
+
+.mkt-jx.fx .mkt-trust__head {
+  gap: 1.1rem;
+}
+
+.mkt-jx.fx .mkt-trust__logos {
+  margin-top: 2rem;
+}
+
+.mkt-jx.fx .mkt-trust__stories {
+  gap: 1px;
+  margin: clamp(2rem, 4vw, 3rem) calc(var(--fx-gut) * -1) 0;
+  border-top: 1px solid var(--fx-line);
+  border-bottom: 1px solid var(--fx-line);
+  background: #fff;
+  overflow: hidden;
+}
+
+.mkt-jx.fx .mkt-trust__story {
+  padding: clamp(1.5rem, 2.6vw, 2.25rem) var(--fx-gut);
+  border: 0;
+  border-radius: 0;
+  box-shadow: var(--fx-cell-lines);
+}
+
+.mkt-jx.fx .mkt-trust__headline {
+  font-size: 1.08rem;
+  font-weight: 600;
+  letter-spacing: -0.018em;
+}
+
+.mkt-jx.fx .mkt-trust__quote p {
+  color: var(--fx-body);
+}
+
+.mkt-jx.fx .mkt-trust__by {
+  border-top-color: var(--fx-line);
+}
+
+/* The link out closes the row as a full-width cell. */
+.mkt-jx.fx .mkt-trust__more {
+  margin: 0 calc(var(--fx-gut) * -1) calc(clamp(3.25rem, 6.5vw, 5.5rem) * -1);
+  font-size: 0.95rem;
+}
+
+.mkt-jx.fx .mkt-trust__more a {
+  display: block;
+  padding: 1.15rem var(--fx-gut);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.mkt-jx.fx .mkt-trust__more a:hover {
+  background: var(--fx-tint);
+  color: var(--fx-deep);
+  text-decoration: none;
+}
+
+.mkt-jx.fx .mkt-trust__more a:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: -2px;
+}
+
+/* --- Live in three steps --- */
+.mkt-jx.fx .mkt-how {
+  max-width: none;
+  margin: 0;
+}
+
+.mkt-jx.fx .mkt-how__steps {
+  grid-template-columns: repeat(var(--fx-cols), minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 0;
+}
+
+.mkt-jx.fx .mkt-how__step {
+  padding: clamp(1.5rem, 2.6vw, 2.1rem) var(--fx-gut) clamp(1.75rem, 3vw, 2.5rem);
+  border: 0;
+  border-radius: 0;
+}
+
+.mkt-jx.fx .mkt-how__n {
+  display: block;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.mkt-jx.fx .mkt-how__step-title {
+  margin: 1.1rem 0 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.018em;
+}
+
+.mkt-jx.fx .mkt-how__step-body {
+  margin: 0.55rem 0 0;
+  font-size: 0.95rem;
+  color: var(--fx-muted);
+}
+
+/* --- Journey cards as cells --- */
+.mkt-jx.fx .mkt-jx-cards > li {
+  display: flex;
+}
+
+.mkt-jx.fx .mkt-jx-card,
+.mkt-jx.fx .mkt-jx-card.is-lg {
+  width: 100%;
+  height: auto;
+  padding: clamp(1rem, 1.8vw, 1.5rem) clamp(1rem, 1.8vw, 1.5rem) clamp(1.4rem, 2.2vw, 1.9rem);
+  border: 0;
+  border-radius: 0;
+  background: none;
+  transition: background 0.15s ease;
+}
+
+.mkt-jx.fx .mkt-jx-card:hover {
+  background: var(--fx-tint);
+  box-shadow: none;
+  transform: none;
+}
+
+.mkt-jx.fx .mkt-jx-card:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: -2px;
+}
+
+.mkt-jx.fx .mkt-jx-card .mkt-jx-card__media {
+  margin: 0 0 1.4rem;
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px rgba(12, 18, 34, 0.05);
+}
+
+.mkt-jx.fx .mkt-jx-card:hover .mkt-jx-card__media img {
+  transform: none;
+}
+
+.mkt-jx.fx .mkt-jx-card__badge,
+.mkt-jx.fx .mkt-jx-card__title,
+.mkt-jx.fx .mkt-jx-card__blurb,
+.mkt-jx.fx .mkt-jx-card__meta,
+.mkt-jx.fx .mkt-jx-card__cta {
+  margin-left: 0.35rem;
+  margin-right: 0.35rem;
+}
+
+.mkt-jx.fx .mkt-jx-card__badge {
+  margin-bottom: 0.9rem;
+}
+
+.mkt-jx.fx .mkt-jx-card__title,
+.mkt-jx.fx .mkt-jx-card.is-lg .mkt-jx-card__title {
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.mkt-jx.fx .mkt-jx-card.is-lg .mkt-jx-card__title {
+  font-size: 1.25rem;
+}
+
+.mkt-jx.fx .mkt-jx-card__blurb {
+  margin-top: 0.55rem;
+  font-size: 0.95rem;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jx-card__meta {
+  margin-top: 1.1rem;
+  padding-top: 1rem;
+  border-top-color: var(--fx-line);
+  font-size: 0.9rem;
+}
+
+.mkt-jx.fx .mkt-jx-card__meta em {
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jx-card__cta {
+  margin-top: 1.1rem;
+  font-size: 0.92rem;
+}
+
+/* --- Journey flow: the diagram keeps its nodes, seated on the soft stage --- */
+.mkt-jx.fx .mkt-jx__lead {
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.mkt-jx.fx .mkt-jx__flow {
+  background: linear-gradient(180deg, #f7f3ff 0%, #fbfaff 100%);
+}
+
+.mkt-jx.fx .mkt-jf {
+  --jf-line: #ddd3f5;
+  max-width: 46rem;
+  margin: 0 auto;
+}
+
+.mkt-jx.fx .mkt-jf__trigger {
+  border-color: #e4dcf7;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.mkt-jx.fx .mkt-jf__trigger-tag {
+  letter-spacing: 0.1em;
+}
+
+.mkt-jx.fx .mkt-jf__trigger-name {
+  font-weight: 600;
+}
+
+.mkt-jx.fx .mkt-jf__gap {
+  color: var(--fx-deep);
+}
+
+.mkt-jx.fx .mkt-jf__card {
+  border-color: #e9e3f6;
+  border-radius: 16px;
+}
+
+.mkt-jx.fx .mkt-jf__n {
+  background: #ede9fe;
+}
+
+.mkt-jx.fx .mkt-jf__title {
+  font-size: 1.04rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+}
+
+.mkt-jx.fx .mkt-jf__detail {
+  font-size: 0.93rem;
+  color: var(--fx-body);
+}
+
+.mkt-jx.fx .mkt-wa__label {
+  background: var(--fx-tint-2);
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jf__branch-label {
+  background: #ede9fe;
+  color: var(--fx-deep);
+}
+
+.mkt-jx.fx .mkt-jf__legend {
+  border-color: #e9e3f6;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--fx-body);
+}
+
+.mkt-jx.fx .mkt-jf__foot {
+  text-align: center;
+  color: var(--fx-muted);
+}
+
+/* --- On this page: one row of link cells --- */
+.mkt-jx.fx .mkt-jx__toc:empty {
+  display: none;
+}
+
+.mkt-jx.fx .mkt-jx__toc .mkt-toc {
+  display: flex;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+
+.mkt-jx.fx .mkt-jx__toc .mkt-toc__label {
+  display: flex;
+  flex: none;
+  align-items: center;
+  margin: 0;
+  padding: 1.15rem var(--fx-gut);
+  border-right: 1px solid var(--fx-line);
+  background: var(--fx-tint);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+.mkt-jx.fx .mkt-jx__toc .mkt-toc__list {
+  flex: 1 1 auto;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1px;
+  overflow: hidden;
+}
+
+.mkt-jx.fx .mkt-jx__toc .mkt-toc__list > li {
+  display: flex;
+  box-shadow: var(--fx-cell-lines);
+}
+
+.mkt-jx.fx .mkt-jx__toc .mkt-toc__list a {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem var(--fx-gut);
+  border-bottom: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.35;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.mkt-jx.fx .mkt-jx__toc .mkt-toc__list a::after {
+  content: '';
+  flex: none;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-top: 1.5px solid #b6b9c6;
+  border-right: 1.5px solid #b6b9c6;
+  transform: rotate(135deg);
+}
+
+.mkt-jx.fx .mkt-jx__toc .mkt-toc__list a:hover {
+  background: var(--fx-tint);
+  color: var(--fx-deep);
+}
+
+.mkt-jx.fx .mkt-jx__toc .mkt-toc__list a:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: -2px;
+}
+
+/* --- Topic blocks as rows --- */
+.mkt-jx.fx .mkt-jx__blk .mkt-blk__h2 {
+  max-width: 42rem;
+  margin: 0 auto;
+  text-align: center;
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+  text-wrap: balance;
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-blk__h2 .mkt-hl {
+  margin: 0;
+  padding: 0.08em 0.28em 0.14em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-blk__intro {
+  max-width: 38rem;
+  margin: 1rem auto 0;
+  text-align: center;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-blk__body {
+  max-width: 44rem;
+  margin: 1.1rem auto 0;
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: var(--fx-body);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-blk__h2 + .mkt-blk__body {
+  margin-top: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-blk__body a {
+  font-weight: 500;
+  color: var(--mkt-violet);
+}
+
+/* Tables: one framed block, tinted head. */
+.mkt-jx.fx .mkt-jx__blk .mkt-spec {
+  max-width: 60rem;
+  margin: clamp(2rem, 4vw, 3rem) auto 0;
+  border: 1px solid var(--fx-line);
+  border-radius: var(--fx-radius);
+  background: #fff;
+  overflow: hidden;
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-spec__row {
+  border-bottom-color: var(--fx-line);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-spec__row--head {
+  background: var(--fx-tint);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-spec__cell {
+  padding: 1rem 1.4rem;
+  font-size: 0.95rem;
+  color: var(--fx-body);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-spec__cell--label {
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-spec__row--head .mkt-spec__cell {
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-spec__note {
+  font-weight: 400;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-spec__footnote {
+  max-width: 46rem;
+  margin: 1.1rem auto 0;
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--fx-muted);
+}
+
+/* Figures and do / avoid lists run to the rails as cells. */
+.mkt-jx.fx .mkt-jx__blk .mkt-figs,
+.mkt-jx.fx .mkt-jx__blk .mkt-check {
+  gap: 1px;
+  margin: clamp(2rem, 4vw, 3rem) calc(var(--fx-gut) * -1) calc(clamp(3.25rem, 6.5vw, 5.5rem) * -1);
+  border-top: 1px solid var(--fx-line);
+  background: #fff;
+  overflow: hidden;
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-figs__item,
+.mkt-jx.fx .mkt-jx__blk .mkt-check__col {
+  padding: clamp(1.5rem, 2.8vw, 2.25rem) var(--fx-gut);
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: var(--fx-cell-lines);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-figs__value {
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-figs__label {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-figs__cite {
+  color: var(--fx-muted);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-check__head,
+.mkt-jx.fx .mkt-jx__blk .mkt-check__col--do .mkt-check__head,
+.mkt-jx.fx .mkt-jx__blk .mkt-check__col--dont .mkt-check__head {
+  margin-bottom: 1.1rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: var(--mkt-ink);
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-check__list {
+  gap: 0.75rem;
+}
+
+.mkt-jx.fx .mkt-jx__blk .mkt-check__list li {
+  padding-left: 1.6rem;
+  font-size: 0.95rem;
+  color: var(--fx-body);
+}
+
+/* Callouts: flat tinted cells. */
+.mkt-jx.fx .mkt-jx__notes {
+  border-top: 0;
+}
+
+.mkt-jx.fx .mkt-jx__notes .mkt-callout {
+  gap: 1rem;
+  margin: 0;
+  padding: clamp(1.5rem, 2.8vw, 2.25rem) var(--fx-gut);
+  border: 0;
+  border-radius: 0;
+  background: var(--fx-tint);
+}
+
+.mkt-jx.fx .mkt-jx__notes--one {
+  --fx-cols: 1;
+}
+
+.mkt-jx.fx .mkt-jx__notes--one .mkt-callout {
+  justify-content: center;
+}
+
+.mkt-jx.fx .mkt-jx__notes--one .mkt-callout__content {
+  flex: 0 1 46rem;
+}
+
+.mkt-jx.fx .mkt-jx__notes .mkt-callout__icon,
+.mkt-jx.fx .mkt-jx__notes .mkt-callout--warn .mkt-callout__icon {
+  width: auto;
+  height: auto;
+  margin-top: 0.15rem;
+  align-items: flex-start;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--mkt-violet);
+}
+
+.mkt-jx.fx .mkt-jx__notes .mkt-callout__title {
+  font-size: 1.08rem;
+  line-height: 1.35;
+  letter-spacing: -0.018em;
+}
+
+.mkt-jx.fx .mkt-jx__notes .mkt-callout__body {
+  margin-top: 0.55rem;
+  font-size: 0.95rem;
+  color: var(--fx-body);
+}
+
+.mkt-jx.fx .mkt-jx__notes .mkt-callout__link,
+.mkt-jx.fx .mkt-jx__notes .mkt-callout--warn .mkt-callout__link {
+  margin-top: 0.9rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 0.92rem;
+  color: var(--mkt-violet);
+}
+
+.mkt-jx.fx .mkt-jx__notes .mkt-callout__link:hover {
+  color: var(--fx-deep);
+  transform: none;
+}
+
+@media (max-width: 767px) {
+  /* Tables restack inside their own block: rows, not loose cards. */
+  .mkt-jx.fx .mkt-jx__blk .mkt-spec {
+    border: 1px solid var(--fx-line);
+    border-radius: 16px;
+    background: #fff;
+    overflow: hidden;
+  }
+
+  .mkt-jx.fx .mkt-jx__blk .mkt-spec__row {
+    margin: 0;
+    padding: 0.45rem 0 0.7rem;
+    border: 0;
+    border-bottom: 1px solid var(--fx-line);
+    border-radius: 0;
+    background: none;
+  }
+
+  .mkt-jx.fx .mkt-jx__blk .mkt-spec__row:last-child {
+    border-bottom: 0;
+  }
+
+  .mkt-jx.fx .mkt-jx__blk .mkt-spec__cell {
+    padding: 0.45rem 1.15rem;
+  }
+
+  .mkt-jx.fx .mkt-jx__blk .mkt-spec__cell--label {
+    padding-top: 0.75rem;
+  }
+
+  .mkt-jx.fx .mkt-jx__toc .mkt-toc {
+    flex-direction: column;
+  }
+
+  .mkt-jx.fx .mkt-jx__toc .mkt-toc__label {
+    border-right: 0;
+    border-bottom: 1px solid var(--fx-line);
+  }
+
+  .mkt-jx.fx .mkt-jx__toc .mkt-toc__list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 639px) {
+  .mkt-jx.fx .mkt-lib__filters {
+    justify-content: flex-start;
+    margin: 0;
+    padding: 1rem var(--fx-gut);
+  }
+
+  .mkt-jx.fx .mkt-jx-note__cta {
+    padding-left: calc(22px + 1.1rem);
+  }
+}
+
+@media (max-width: 599px) {
+  .mkt-jx.fx .mkt-jh__title {
+    font-size: clamp(1.9rem, 8.4vw, 2.35rem);
+  }
+
+  .mkt-jx.fx .mkt-jh__hl {
+    white-space: normal;
+  }
+
+  .mkt-jx.fx .mkt-jh__actions .mkt-btn-primary,
+  .mkt-jx.fx .mkt-jh__actions .mkt-btn-ghost {
+    flex: 1 1 auto;
+  }
+
+  .mkt-jx.fx .mkt-jh__stage {
+    padding: 1.25rem 0.9rem;
+  }
+
+  .mkt-jx.fx .mkt-jx__flow {
+    padding-left: 0.9rem;
+    padding-right: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkt-jx.fx .mkt-jx-note,
+  .mkt-jx.fx .mkt-jx-card,
+  .mkt-jx.fx .mkt-trust__more a,
+  .mkt-jx.fx .mkt-jx__toc .mkt-toc__list a {
+    transition: none;
+  }
+}

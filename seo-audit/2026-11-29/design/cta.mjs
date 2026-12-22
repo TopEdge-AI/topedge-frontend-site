@@ -1,0 +1,11 @@
+import { chromium } from 'playwright';
+import { chromeLaunchOptions } from '../../../scripts/lib/local-chrome.mjs';
+const b = await chromium.launch(chromeLaunchOptions());
+const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+await p.goto(process.argv[2] + '/whatsapp-journey-examples/abandoned-cart-recovery', { waitUntil: 'load' });
+await p.waitForTimeout(1500);
+const el = await p.$('.mkt-cta__card') || await p.$('.mkt-cta');
+await el.scrollIntoViewIfNeeded(); await p.waitForTimeout(800);
+await p.evaluate(() => document.querySelectorAll('[role=dialog]').forEach((d) => d.remove()));
+await el.screenshot({ path: 'seo-audit/2026-11-29/design/10-cta-band.png' });
+await b.close();

@@ -58,8 +58,9 @@ function maxIso(...dates) {
 
 /** Per-blog-post lastmod from `updated` (preferred) or `date` next to each slug. */
 function blogDatesBySlug() {
-  const abs = path.join(root, 'src/data/blogPosts.ts');
-  const src = fs.readFileSync(abs, 'utf8');
+  const src = ['src/data/blogPosts.ts', 'src/data/blogPostsQ4.ts', 'src/data/blogPostsRoundups.ts']
+    .map((f) => fs.readFileSync(path.join(root, f), 'utf8'))
+    .join('\n');
   const bySlug = {};
   // Match each post object roughly: slug + nearby date/updated fields
   const blocks = src.split(/\n  \{\n    id:\s*\d+/).slice(1);
@@ -76,12 +77,26 @@ function blogDatesBySlug() {
 const compareCompetitors = isoDateFromMtime('src/marketing/data/compareCompetitors.ts');
 const compareFeatureMatrix = isoDateFromMtime('src/marketing/data/compareFeatureMatrix.ts');
 const compareThreeWayPage = isoDateFromMtime('src/marketing/pages/CompareThreeWayPage.tsx');
-const blogPosts = isoDateFromMtime('src/data/blogPosts.ts');
+const blogPosts = maxIso(
+  isoDateFromMtime('src/data/blogPosts.ts'),
+  isoDateFromMtime('src/data/blogPostsQ4.ts'),
+);
 const features = isoDateFromMtime('src/marketing/data/features.ts');
 const productPages = isoDateFromMtime('src/marketing/data/productPages.ts');
 const billingCatalog = isoDateFromMtime('src/marketing/lib/billingCatalog.ts');
+// The published Offers and the page that presents them change independently.
+// lastmod is about the page a crawler fetches, so it follows the later of the two.
+const pricingPage = maxIso(
+  billingCatalog,
+  isoDateFromMtime('src/marketing/pages/PricingPage.tsx'),
+  isoDateFromMtime('src/marketing/styles/pricing.css'),
+);
 
 const compareTwoWay = maxIso(compareCompetitors, compareFeatureMatrix);
+const compareAlternatives = maxIso(
+  isoDateFromMtime('src/marketing/data/compareAlternatives.ts'),
+  isoDateFromMtime('src/marketing/pages/CompareAlternativesPage.tsx'),
+);
 const compareThreeWay = maxIso(compareThreeWayPage, compareFeatureMatrix);
 const featurePages = maxIso(features, productPages);
 const home = maxIso(
@@ -93,13 +108,69 @@ for (const [slug, d] of Object.entries(blogBySlug)) {
   if (!d) blogBySlug[slug] = blogPosts;
 }
 
+/**
+ * Standalone pages, each tracking its own source.
+ *
+ * These used to fall through to `featurePages`, which is the mtime of
+ * features.ts / productPages.ts. So editing a product page moved the lastmod
+ * on /privacy and /terms, whose text had not changed at all. Repeatedly
+ * moving lastmod without changing content teaches Google to ignore the field,
+ * which costs us the only thing it is good for (audit TE-022).
+ */
+const legal = maxIso(
+  isoDateFromMtime('src/pages/PrivacyPolicy.tsx'),
+  isoDateFromMtime('src/marketing/pages/TermsPage.tsx'),
+);
+const customers = maxIso(
+  isoDateFromMtime('src/marketing/pages/CustomersPage.tsx'),
+  isoDateFromMtime('src/marketing/data/socialProof.json'),
+  isoDateFromMtime('src/marketing/styles/customers.css'),
+);
+const contact = maxIso(
+  isoDateFromMtime('src/pages/Contact.tsx'),
+  isoDateFromMtime('src/marketing/styles/contact.css'),
+);
+/**
+ * /partners fell through to `featurePages` too, so editing a product page moved
+ * the partner page's lastmod and editing the partner page moved nothing. Same
+ * bug as /privacy and /terms above (audit TE-022). The terms page is tracked
+ * apart from the program page: they change for different reasons.
+ */
+const partners = maxIso(
+  isoDateFromMtime('src/marketing/pages/PartnersPage.tsx'),
+  isoDateFromMtime('src/marketing/data/partners.ts'),
+  isoDateFromMtime('src/marketing/data/decks.ts'),
+  isoDateFromMtime('src/marketing/styles/partners.css'),
+);
+const partnersTerms = isoDateFromMtime('src/marketing/pages/PartnersTermsPage.tsx');
+const about = isoDateFromMtime('src/pages/About.tsx');
+/**
+ * /pricing/meta-rates followed `featurePages` in the sitemap and `pricing` in its
+ * schema, so neither moved when the page itself changed, and both moved when an
+ * unrelated product or plan file did. It tracks its own page now (12 Dec 2026).
+ */
+const metaRates = maxIso(
+  isoDateFromMtime('src/marketing/pages/MetaRatesPage.tsx'),
+  isoDateFromMtime('src/marketing/styles/meta-rates.css'),
+);
+const integrations = isoDateFromMtime('src/marketing/pages/IntegrationsPage.tsx');
+
 const payload = {
   compareTwoWay,
+  compareAlternatives,
   compareThreeWay,
   blogPosts,
   featurePages,
-  pricing: billingCatalog,
+  pricing: pricingPage,
+  metaRates,
   home,
+  legal,
+  customers,
+  contact,
+  about,
+  integrations,
+  partners,
+  partnersTerms,
   blogBySlug,
 };
 
@@ -117,7 +188,9 @@ export const CONTENT_DATES = {
   /** Last edit of feature / product page content. */
   featurePages: '${featurePages}',
   /** Last edit of published plan catalog (pricing Offers). */
-  pricing: '${billingCatalog}',
+  pricing: '${pricingPage}',
+  /** Last edit of the /pricing/meta-rates page. */
+  metaRates: '${metaRates}',
 } as const;
 
 export const BLOG_DATES_BY_SLUG = ${JSON.stringify(blogBySlug, null, 2)} as const;
@@ -131,5 +204,5 @@ fs.writeFileSync(outJson, JSON.stringify(payload, null, 2) + '\n', 'utf8');
 console.log(`✅ Wrote ${outFile}`);
 console.log(`✅ Wrote ${outJson} (${Object.keys(blogBySlug).length} blog lastmods)`);
 console.log(
-  `   compareTwoWay=${compareTwoWay}  compareThreeWay=${compareThreeWay}  blogPosts=${blogPosts}  featurePages=${featurePages}  pricing=${billingCatalog}`,
+  `   compareTwoWay=${compareTwoWay}  compareThreeWay=${compareThreeWay}  blogPosts=${blogPosts}  featurePages=${featurePages}  pricing=${pricingPage}`,
 );

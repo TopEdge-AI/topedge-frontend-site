@@ -18,18 +18,21 @@ export const COMPANY_ADDRESS_LINES = [
 export const COMPANY_ADDRESS_ONE_LINE = COMPANY_ADDRESS_LINES.join(' ');
 
 export const COMPANY_EMAIL = 'team@topedgeai.com';
-export const COMPANY_PHONE = '+91 93130 45439';
+export const COMPANY_PHONE = '+91 94297 84875';
 /** Digits only for wa.me / tel links */
-export const COMPANY_PHONE_E164 = '919313045439';
+export const COMPANY_PHONE_E164 = '919429784875';
 
 export const COMPANY_WHATSAPP_URL =
-  `https://wa.me/${COMPANY_PHONE_E164}?text=${encodeURIComponent(
-    'Hi TopEdge, I want to talk about WhatsApp automation for my Shopify store.',
+  `https://api.whatsapp.com/send?phone=${COMPANY_PHONE_E164}&text=${encodeURIComponent(
+    'Hi TopEdge AI, I want to talk about WhatsApp automation for my Shopify store.',
   )}`;
+
+/** Live Shopify App Store listing for TopEdge Ai. */
+export const COMPANY_SHOPIFY_APP_URL = 'https://apps.shopify.com/topedge-ai';
 
 export const COMPANY_SOCIAL = {
   linkedin: 'https://www.linkedin.com/company/topedgeai',
-  instagram: 'https://www.instagram.com/topedge_ai/',
+  instagram: 'https://www.instagram.com/topedgeai_com/',
   youtube: 'https://www.youtube.com/@topedge_ai',
 } as const;
 

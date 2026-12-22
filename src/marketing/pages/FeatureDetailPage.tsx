@@ -1,21 +1,19 @@
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
-import ProductDemoVideo from '../components/home/ProductDemoVideo';
 import { PageHero, Section, MarketingCard, PrimaryButton, GhostButton } from '../components/ui';
 import { getFeatureBySlug, MARKETING_FEATURES, resolveFeatureSlug } from '../data/features';
 import {
   FEATURE_SEO,
+  featureSoftwareJsonLd,
   organizationJsonLd,
   breadcrumbJsonLd,
   webPageJsonLd,
 } from '../data/pageSeo';
 import { featurePagesModifiedIso } from '../data/contentDates';
-import { demoAssetFor } from '../data/productDemoVideos';
 import { getProductPageByFeatureSlug } from '../data/productPages';
 import ProductFeaturePage from './ProductFeaturePage';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 
 export default function FeatureDetailPage() {
   const { slug = '' } = useParams();
@@ -42,13 +40,12 @@ export default function FeatureDetailPage() {
 
   const others = MARKETING_FEATURES.filter((f) => f.slug !== feature.slug).slice(0, 3);
   const featureSeo = FEATURE_SEO[feature.slug];
-  const demo = demoAssetFor(feature.scene || feature.slug);
   const modifiedIso = featurePagesModifiedIso();
 
   return (
     <>
       <MarketingSEO
-        title={featureSeo?.title ?? `${feature.title} | TopEdge`}
+        title={featureSeo?.title ?? feature.title}
         description={featureSeo?.description ?? feature.body}
         keywords={featureSeo?.keywords}
         path={`/features/${feature.slug}`}
@@ -66,6 +63,11 @@ export default function FeatureDetailPage() {
             { name: 'Features', path: '/features' },
             { name: feature.title, path: `/features/${feature.slug}` },
           ]),
+          featureSoftwareJsonLd({
+            name: feature.title,
+            description: featureSeo?.description ?? feature.body,
+            path: `/features/${feature.slug}`,
+          }),
         ]}
       />
       <MarketingPage>
@@ -75,17 +77,7 @@ export default function FeatureDetailPage() {
           atmosphere="mesh"
         />
 
-        <Section className="!pt-0 !pb-8">
-          <div className="mx-auto w-full max-w-5xl px-1">
-            <ProductDemoVideo
-              src={demo.src}
-              poster={demo.poster}
-              label={`${feature.title} product demo`}
-            />
-          </div>
-        </Section>
-
-        <Section className="!py-16">
+        <Section className="!py-16" section="feature-detail">
           <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
             <div>
               <h2 className="mkt-eyebrow !normal-case !tracking-normal text-xl font-medium text-[#0c1222]">
@@ -102,11 +94,10 @@ export default function FeatureDetailPage() {
               <div className="mt-8 flex flex-wrap gap-3">
                 <PrimaryButton to="/signup">
                   Start free
-                  <ArrowRight className="h-4 w-4" />
                 </PrimaryButton>
                 <GhostButton to="/pricing">See pricing</GhostButton>
               </div>
-              <p className="mt-6 text-sm text-slate-500">
+              <p className="mt-6 text-sm text-[#5a6474]">
                 Also see{' '}
                 <Link to="/shopify-whatsapp-integration" className="font-medium text-[#7C3AED]">
                   Shopify WhatsApp integration
@@ -127,7 +118,7 @@ export default function FeatureDetailPage() {
                   <p className="text-sm leading-relaxed text-slate-600">{o}</p>
                 </MarketingCard>
               ))}
-              <p className="pt-2 text-xs text-slate-400">
+              <p className="pt-2 text-xs text-[#69727f]">
                 Live data and settings are managed in your dashboard after you connect Shopify &
                 WhatsApp.
               </p>
@@ -135,7 +126,7 @@ export default function FeatureDetailPage() {
           </div>
         </Section>
 
-        <Section wash="soft" className="!py-16">
+        <Section wash="soft" className="!py-16" section="feature-more">
           <h2 className="mkt-eyebrow mb-6 !normal-case !tracking-normal text-xl font-medium text-[#0c1222]">
             More of the workspace
           </h2>
@@ -147,7 +138,7 @@ export default function FeatureDetailPage() {
                 className="rounded-[20px] border border-[#efeaf8] bg-white/90 p-5 transition hover:border-[#c4b5fd]"
               >
                 <p className="text-sm font-medium text-[#0c1222]">{f.title}</p>
-                <p className="mt-2 line-clamp-2 text-sm text-slate-500">{f.body}</p>
+                <p className="mt-2 line-clamp-2 text-sm text-[#5a6474]">{f.body}</p>
               </Link>
             ))}
           </div>
@@ -158,7 +149,7 @@ export default function FeatureDetailPage() {
 
         <MarketingCtaBand
           title={`Put ${feature.title} to work on your store`}
-          subtitle="Connect Shopify, approve templates, and go live, usually in about fifteen minutes plus Meta review."
+          subtitle="Connect Shopify, approve templates and go live. About 30 minutes of setup. Meta verification and template review are the wait."
           primaryLabel="Start free"
           secondaryLabel="Talk to us"
           secondaryTo="/contact"

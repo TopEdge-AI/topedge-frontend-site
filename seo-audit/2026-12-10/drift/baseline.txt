@@ -1,0 +1,25 @@
+== https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation
+    "status_code": 200,
+    "html_hash": "b0fac86ea4ac..."
+  }
+}
+== https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india
+    "status_code": 200,
+    "html_hash": "afe57d3526c9..."
+  }
+}
+== https://topedgeai.com/blog/cod-rto-benchmark-india-2026
+    "status_code": 200,
+    "html_hash": "d20f3560761a..."
+  }
+}
+== https://topedgeai.com/whatsapp-festival-templates/new-year
+    "status_code": 200,
+    "html_hash": "bad46a103925..."
+  }
+}
+== https://topedgeai.com/blog/fake-cod-orders-shopify-india
+    "status_code": 404,
+    "html_hash": "930e022f1309..."
+  }
+}

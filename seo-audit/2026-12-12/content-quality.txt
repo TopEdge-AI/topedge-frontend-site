@@ -1,0 +1,16 @@
+== before (live)
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          36/100 (higher = worse)
+  Tokens:              15296 (1496 unique)
+  Flags:               repetitive
+== after (dist)
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          35/100 (higher = worse)
+  Tokens:              15911 (1533 unique)
+  Flags:               repetitive

@@ -1,10 +1,16 @@
 import { SITE_URL } from './marketingSeo';
+import { TRUSTPILOT, PRODUCT_HUNT } from './socialProof';
+import {
+  COMPANY_GSTIN,
+  COMPANY_LEGAL_NAME,
+  COMPANY_SHOPIFY_APP_URL,
+} from '../legal/companyIdentity';
 import {
   catalogDefaultCycleOffersJsonLd,
   offerPriceValidUntil,
+  offerValidFrom,
   TRIAL,
 } from '../lib/billingCatalog';
-import { testimonials } from './home';
 
 /** Core commercial keywords TopEdge should compete for (natural use in titles/descriptions). */
 export const CORE_KEYWORDS = [
@@ -30,78 +36,123 @@ export type PageSeoEntry = {
   noSuffix?: boolean;
 };
 
+/*
+ * NOTE (2026-11-02): the per-feature entries below are NOT what renders.
+ * /features/* pages take their title and description from `seoTitle` /
+ * `seoDescription` in productPages.ts; these keys are dead config kept in
+ * sync by hand. Verified by loading /features/chat-rules, which served
+ * productPages.ts's title while this file said something else. Edit
+ * productPages.ts for those pages. `home`, `pricing` and the standalone
+ * pages in this file are live (src/pages/Home.tsx reads PAGE_SEO.home).
+ */
 export const PAGE_SEO = {
   home: {
-    title: 'WhatsApp Automation for Shopify India | TopEdge',
+    // 15 Nov 2026: the home page owns the commercial cluster "whatsapp app for
+    // shopify / shopify whatsapp app" (GSC: best whatsapp app for shopify 17,
+    // whatsapp for shopify 21, shopify whatsapp app 58). The previous title,
+    // "Shopify Cart Recovery & COD App for India", drew about 1 impression in
+    // 28 days. Do NOT put the exact phrase "shopify whatsapp automation" in this
+    // title: /blog/whatsapp-automation-for-shopify owns it (one keyword, one
+    // page; see seo-audit/2026-11-10).
+    title: 'WhatsApp App for Shopify India: Cart, COD & RTO | TopEdge AI',
     description:
-      'WhatsApp automation for Shopify: abandoned cart recovery, COD confirmations, Live Chat with order context, and ecommerce journeys. Built for Indian D2C brands.',
+      'TopEdge AI is all-in-one D2C software for Shopify stores: WhatsApp, cart recovery, COD, CRM and profit in one suite. From ₹1,999/mo, 14-day trial.',
     keywords:
-      'WhatsApp automation, Shopify automation, ecommerce automation, cart recovery, abandoned cart WhatsApp, WhatsApp for Shopify India, COD WhatsApp, D2C automation',
+      'whatsapp app for shopify india, shopify whatsapp app, whatsapp for shopify, whatsapp marketing app shopify india, cod confirmation app shopify, abandoned cart recovery whatsapp shopify, cod to prepaid shopify',
     path: '/',
     noSuffix: true,
   },
   pricing: {
-    title: 'WhatsApp Automation Pricing | Shopify Plans',
+    title: 'TopEdge AI Pricing: Plans from ₹1,999/mo, 0% Meta Markup',
     description:
-      'Transparent pricing for Shopify WhatsApp automation, cart recovery, journeys, Live Chat, and Meta Cloud API pass-through. 14-day free trial. GST invoices included.',
+      'TopEdge AI pricing: ₹1,999 to ₹6,499/mo incl. GST by order volume, or from $19 on Shopify. 0% markup on Meta rates of ₹0.8631 and ₹0.115. 14-day free trial.',
     keywords:
-      'WhatsApp automation pricing, Shopify WhatsApp pricing, ecommerce automation cost India, cart recovery software pricing',
+      'topedge ai pricing, shopify whatsapp pricing india, whatsapp automation price india, whatsapp business api 0% markup, whatsapp api rates india 2026, meta whatsapp india rate card inr, cod confirmation app pricing shopify, whatsapp cart recovery cost india, flat inr whatsapp plans',
     path: '/pricing',
   },
-  features: {
-    title: 'Shopify WhatsApp Features | Journeys, AI & Pixel',
+  metaRates: {
+    title: 'Meta WhatsApp Rates India & API Cost Calculator',
     description:
-      'Shopify WhatsApp features: journeys, Live Chat, AI Brain, Flow Builder, pixel, opt-in, campaigns, Instagram, and Meta templates.',
+      'WhatsApp API cost calculator on Meta’s India rate card: ₹0.8631 a marketing and ₹0.115 a utility message, unchanged on 1 Jan 2027. See what a markup adds.',
     keywords:
-      'Shopify WhatsApp features, WhatsApp journeys India, AI Brain BYOK Shopify, tracking pixel WhatsApp, WhatsApp opt-in Shopify, Profit and costs ecommerce, Live Chat Shopify WhatsApp',
+      'whatsapp api cost calculator india, meta whatsapp rate card india, whatsapp api cost per message india, whatsapp business api 0% markup india, meta india inr rate card, whatsapp marketing template rate india',
+    path: '/pricing/meta-rates',
+  },
+  features: {
+    title: 'TopEdge AI Features: Carts, COD, Support & Profit',
+    description:
+      'TopEdge AI features for Shopify stores in India, grouped by job: recover carts, confirm COD orders, support customers and track net profit. From ₹1,999/mo.',
+    keywords:
+      'TopEdge AI features, Shopify WhatsApp features, WhatsApp journeys India, AI Brain BYOK Shopify, tracking pixel WhatsApp, WhatsApp opt-in Shopify, Profit and costs ecommerce, Live Chat Shopify WhatsApp',
     path: '/features',
   },
-  integrations: {
-    title: 'Shopify & Meta WhatsApp Integrations | Store Sync',
+  /**
+   * /services targets the "whatsapp automation service / service provider india"
+   * query family, which /features does not answer: /features is organised by
+   * capability, /services by outcome. Kept deliberately distinct so the two do
+   * not cannibalise each other (see src/marketing/data/services.ts).
+   */
+  services: {
+    title: 'WhatsApp Automation Services for Shopify India',
     description:
-      'Connect Shopify OAuth and Meta WhatsApp Cloud API in one workspace. Sync carts, orders, and catalogs for WhatsApp automation.',
+      'WhatsApp automation services for Shopify stores in India: cart and COD recovery, Meta template approval, opt-in, campaigns and migration. 0% Meta markup.',
     keywords:
-      'Shopify WhatsApp integration, Meta Cloud API Shopify, ecommerce automation integrations, WhatsApp Business API Shopify',
+      'whatsapp automation services india, whatsapp api service provider india, whatsapp automation service for shopify, whatsapp business api services india, shopify whatsapp setup service, whatsapp marketing services india',
+    path: '/services',
+  },
+  integrations: {
+    title: 'TopEdge AI Integrations: Shopify & Meta WhatsApp API',
+    description:
+      'TopEdge AI integrations: Shopify by OAuth and the Meta WhatsApp Cloud API on your own account. Carts, orders and catalog sync in about 30 minutes of setup.',
+    keywords:
+      'TopEdge AI integrations, Meta Cloud API Shopify, ecommerce automation integrations, WhatsApp Business API Shopify',
     path: '/integrations',
   },
-  customers: {
-    title: 'Shopify Brands on WhatsApp Automation | Stories',
+  watch: {
+    title: 'TopEdge AI Demo Video: Shopify Cart to Repeat Order',
     description:
-      'See how Indian D2C brands use TopEdge for WhatsApp cart recovery, COD flows, shared inbox, and Meta-safe ecommerce campaigns on Shopify.',
+      'Watch the 99-second TopEdge AI demo: a Shopify shopper leaves her cart, comes back on WhatsApp, pays before dispatch and orders again.',
+    keywords: 'TopEdge AI demo, TopEdge AI video, Shopify WhatsApp automation demo',
+    path: '/watch/topedge-ai-demo',
+  },
+  customers: {
+    title: 'TopEdge AI Reviews & Shopify WhatsApp Case Studies',
+    description:
+      'TopEdge AI reviews and case studies: how Indian Shopify brands like Delitech and Apex Light run WhatsApp cart recovery, COD confirmation and one inbox.',
     keywords:
-      'WhatsApp marketing Shopify case study, cart recovery results India, D2C WhatsApp automation',
+      'Shopify WhatsApp case study India, WhatsApp cart recovery results, D2C WhatsApp automation customers, TopEdge AI reviews, WhatsApp Business API reviews India, Shopify COD confirmation case study',
     path: '/customers',
   },
   compare: {
-    title: 'TopEdge vs WATI, AiSensy, Zoko & More | WhatsApp',
+    title: 'WhatsApp Tools for Shopify Compared: WATI, AiSensy & More',
     description:
-      'Compare TopEdge with WATI, AiSensy, Interakt, Bitespeed, Zoko, Getgabs, Kanal, Dondy, Updatrr, and Gupshup for Shopify WhatsApp India brands.',
+      'WhatsApp tools for Shopify compared for India: TopEdge AI vs WATI, Interakt, AiSensy, Bitespeed, Zoko, Gupshup, Dondy, Kanal, Getgabs and Updatrr.',
     keywords:
-      'TopEdge vs WATI, TopEdge vs AiSensy, TopEdge vs Zoko, TopEdge vs Dondy, TopEdge vs Updatrr, TopEdge vs Gupshup, TopEdge vs Interakt, TopEdge vs Bitespeed, WhatsApp template markup, COD prepaid WhatsApp comparison, WATI alternative India',
+      'TopEdge AI vs WATI, TopEdge AI vs AiSensy, TopEdge AI vs Zoko, TopEdge AI vs Dondy, TopEdge AI vs Updatrr, TopEdge AI vs Gupshup, TopEdge AI vs Interakt, TopEdge AI vs Bitespeed, WhatsApp template markup, COD prepaid WhatsApp comparison, WATI alternative India',
     path: '/compare',
   },
   blog: {
-    title: 'WhatsApp Shopify Playbooks | Cart, COD & Meta',
+    title: 'TopEdge AI Blog: Shopify WhatsApp, COD & RTO Playbooks',
     description:
-      'Playbooks for WhatsApp on Shopify India: cart recovery, COD to cut RTO, Meta templates, shared inbox, and catalog-grounded AI.',
+      'The TopEdge AI blog: operator guides for Indian Shopify brands on WhatsApp cart recovery, COD confirmation to cut RTO, Meta templates and P&L math.',
     keywords:
       'WhatsApp Shopify playbooks, abandoned cart recovery WhatsApp India, COD confirmation WhatsApp, Meta WhatsApp templates Shopify, ecommerce automation blog India, WhatsApp shared inbox Shopify',
     path: '/blog',
   },
   about: {
-    title: 'About TopEdge AI | Moksh Patel & Smit Tilva',
+    title: 'About TopEdge AI: Founders Moksh Patel & Smit Tilva',
     description:
-      'TopEdge AI is the WhatsApp growth OS for Shopify India, founded by Moksh Patel and Smit Tilva. Cart recovery, COD, and Meta templates.',
+      'TopEdge AI founders Moksh Patel and Smit Tilva built all-in-one D2C software for Shopify stores, one suite for growing a brand, in Ahmedabad in 2024.',
     keywords:
-      'About TopEdge AI, Moksh Patel TopEdge, Smit Tilva TopEdge, WhatsApp Shopify platform India, ecommerce automation company Ahmedabad, Delitech Smart Home WhatsApp, Apex Light Shopify WhatsApp',
+      'About TopEdge AI, Moksh Patel TopEdge AI, Smit Tilva TopEdge AI, WhatsApp Shopify platform India, ecommerce automation company Ahmedabad, Delitech Smart Home WhatsApp, Apex Light Shopify WhatsApp',
     path: '/about',
   },
   contact: {
-    title: 'Contact TopEdge | Shopify WhatsApp Automation & Cart Recovery',
+    title: 'Contact TopEdge AI: Shopify WhatsApp Onboarding, India',
     description:
-      'Talk to us about WhatsApp automation, abandoned cart recovery, COD flows, or fully managed setup for your Shopify store in India.',
+      'Message us on WhatsApp or Instagram about Shopify WhatsApp automation, cart recovery and COD confirmation. No form, Ahmedabad team, same-day replies.',
     keywords:
-      'WhatsApp automation demo, Shopify WhatsApp consultation, cart recovery setup India',
+      'contact TopEdge AI, WhatsApp automation support India, Shopify WhatsApp consultation, cart recovery setup India',
     path: '/contact',
   },
 } as const satisfies Record<string, PageSeoEntry>;
@@ -121,6 +172,9 @@ export const FEATURE_SEO: Record<string, { title: string; description: string; k
       'WhatsApp journey builder Shopify, abandoned cart recovery WhatsApp India, COD confirmation journey, Meta template approval automation, Shopify order WhatsApp flows',
   },
   'live-chat': {
+    // Dead config: /features/live-chat 301s to /features (public/_redirects:73)
+    // and is not in the sitemap. Left as-is rather than re-framed, because
+    // re-titling a retired route would imply it still exists.
     title: 'WhatsApp Live Chat for Shopify | Shared Inbox & Orders',
     description:
       'Unified WhatsApp and Instagram Live Chat for Shopify: Customer 360 shows order #, COD status, LTV, and cart history so agents recover without leaving the thread.',
@@ -128,7 +182,7 @@ export const FEATURE_SEO: Record<string, { title: string; description: string; k
       'WhatsApp Live Chat Shopify, shared inbox WhatsApp Instagram, ecommerce customer support WhatsApp India, order context inbox Shopify',
   },
   'flow-builder': {
-    title: 'WhatsApp Flow Builder for Shopify | AI Chatbot Drafts',
+    title: 'Shopify Automation Flow Builder on WhatsApp | TopEdge AI',
     description:
       'Describe your niche and goals; TopEdge AI drafts a WhatsApp flow you edit node-by-node: menus, catalog sends, COD FAQs, conditions, and Live Chat handoff.',
     keywords:
@@ -158,7 +212,7 @@ export const FEATURE_SEO: Record<string, { title: string; description: string; k
   analytics: {
     title: 'Shopify WhatsApp Tracking Pixel | Website Intent',
     description:
-      'TopEdge Tracking Pixel: install via Shopify theme app embed, match product and cart intent to WhatsApp outreach, and monitor consent-aware pixel health.',
+      'TopEdge AI Tracking Pixel: install via Shopify theme app embed, match product and cart intent to WhatsApp outreach, and monitor consent-aware pixel health.',
     keywords:
       'Shopify tracking pixel WhatsApp, website intent WhatsApp automation India, theme app embed tracking pixel, product view cart intent WhatsApp',
   },
@@ -200,7 +254,7 @@ export const FEATURE_SEO: Record<string, { title: string; description: string; k
   'profit-loss': {
     title: 'Profit & Costs for Shopify India | COGS, COD & RTO',
     description:
-      'TopEdge Profit & costs: India-aware COGS, packaging, payment fees, COD, RTO, and ads, true net profit with a cost waterfall and product margins, not vanity revenue.',
+      'TopEdge AI Profit & costs: India-aware COGS, packaging, payment fees, COD, RTO, and ads, true net profit with a cost waterfall and product margins, not vanity revenue.',
     keywords:
       'Shopify Profit and costs India, ecommerce COGS RTO analytics, COD net profit Shopify, D2C true margin WhatsApp, Shopify cost waterfall',
   },
@@ -209,7 +263,7 @@ export const FEATURE_SEO: Record<string, { title: string; description: string; k
     description:
       'Bring-your-own-key WhatsApp AI in TopEdge AI Brain: connect OpenAI or Claude, ground replies in store knowledge, and pay your provider directly.',
     keywords:
-      'BYOK WhatsApp AI Shopify, bring your own OpenAI key ecommerce, AI Brain TopEdge, Gemini Claude WhatsApp chatbot India',
+      'BYOK WhatsApp AI Shopify, bring your own OpenAI key ecommerce, AI Brain TopEdge AI, Gemini Claude WhatsApp chatbot India',
   },
   'intent-detection': {
     title: 'Intent Detection for Shopify WhatsApp | Save AI Tokens',
@@ -227,7 +281,7 @@ export const SOLUTION_SEO: Record<
   fashion: {
     title: 'Fashion Shopify WhatsApp Automation | Cart & COD',
     description:
-      'TopEdge helps fashion brands on Shopify India recover abandoned carts with size context, confirm COD to cut RTO, and run Meta-safe drop campaigns on WhatsApp.',
+      'TopEdge AI helps fashion brands on Shopify India recover abandoned carts with size context, confirm COD to cut RTO, and run Meta-safe drop campaigns on WhatsApp.',
     keywords:
       'fashion WhatsApp automation Shopify, apparel cart recovery India, size exchange WhatsApp, COD confirmation fashion D2C',
     body: 'Size-aware cart recovery, COD confirmation, and order-aware support on WhatsApp for fashion Shopify brands.',
@@ -241,7 +295,7 @@ export const SOLUTION_SEO: Record<
   beauty: {
     title: 'Beauty & Skincare WhatsApp Automation | Shopify India',
     description:
-      'TopEdge helps beauty Shopify brands recover abandoned carts, answer with live catalog SKUs, capture opt-ins, and confirm COD on WhatsApp for India D2C.',
+      'TopEdge AI helps beauty Shopify brands recover abandoned carts, answer with live catalog SKUs, capture opt-ins, and confirm COD on WhatsApp for India D2C.',
     keywords:
       'beauty WhatsApp automation Shopify, skincare cart recovery India, WhatsApp for beauty D2C, serum abandoned cart WhatsApp',
     body: 'Product-card recovery, catalog-grounded answers, and clean WhatsApp opt-in for beauty D2C on Shopify.',
@@ -255,7 +309,7 @@ export const SOLUTION_SEO: Record<
   cod: {
     title: 'COD Confirmation on WhatsApp | Cut RTO for Shopify',
     description:
-      'TopEdge helps COD-first Shopify brands confirm orders on WhatsApp, convert COD to prepaid, and cut RTO with Meta utility templates and operator takeover.',
+      'TopEdge AI helps COD-first Shopify brands confirm orders on WhatsApp, convert COD to prepaid, and cut RTO with Meta utility templates and operator takeover.',
     keywords:
       'COD confirmation WhatsApp, reduce RTO Shopify India, COD to prepaid WhatsApp, cash on delivery automation',
     body: 'Confirm COD, nudge prepaid, and keep RTO risk out of the courier bag, with journeys and Live Chat.',
@@ -269,7 +323,7 @@ export const SOLUTION_SEO: Record<
   electronics: {
     title: 'WhatsApp for Electronics Shopify | Warranty & Support',
     description:
-      'TopEdge helps electronics Shopify brands in India assign warranties on WhatsApp, support with order and SKU context, and recover high-AOV abandoned carts.',
+      'TopEdge AI helps electronics Shopify brands in India assign warranties on WhatsApp, support with order and SKU context, and recover high-AOV abandoned carts.',
     keywords:
       'electronics WhatsApp automation Shopify, warranty assign WhatsApp, gadget cart recovery India, DOA support WhatsApp',
     body: 'Warranty assign, order-aware support, and high-AOV cart recovery on WhatsApp for electronics Shopify brands.',
@@ -282,91 +336,190 @@ export const SOLUTION_SEO: Record<
   },
 };
 
+/**
+ * One Organization entity for the whole site. Every page that needs the
+ * publisher (blog, docs, WebPage.about, WebSite.publisher) points here by @id
+ * instead of restating a thinner copy, so crawlers and LLMs resolve a single
+ * "TopEdge AI" node. See seo-audit/ TE-004.
+ */
+export const ORG_ID = `${SITE_URL}/#organization`;
+export const SOFTWARE_ID = `${SITE_URL}/#software`;
+export const WEBSITE_ID = `${SITE_URL}/#website`;
+export const ORG_LOGO_URL = `${SITE_URL}/og-image.png`;
+
+export const ORG_REF = { '@id': ORG_ID } as const;
+
+/** The two named people behind the product; used as real bylines on articles. */
+export const TEAM = {
+  'Moksh Patel': {
+    id: `${SITE_URL}/about#moksh-patel`,
+    jobTitle: 'Co-founder',
+    image: `${SITE_URL}/marketing/team/moksh-patel.jpg`,
+    sameAs: [] as string[],
+  },
+  'Smit Tilva': {
+    id: `${SITE_URL}/about#smit-tilva`,
+    jobTitle: 'Co-founder',
+    image: `${SITE_URL}/marketing/team/smit-tilva.jpg`,
+    sameAs: [] as string[],
+  },
+} as const;
+
+export const DEFAULT_AUTHOR = 'Moksh Patel';
+
+/** Person node for a byline; unknown names fall back to the organization. */
+export function authorJsonLd(name?: string) {
+  const person = TEAM[(name ?? DEFAULT_AUTHOR) as keyof typeof TEAM];
+  if (!person) return ORG_REF;
+  return {
+    '@type': 'Person',
+    '@id': person.id,
+    name: name ?? DEFAULT_AUTHOR,
+    jobTitle: person.jobTitle,
+    url: `${SITE_URL}/about`,
+    image: person.image,
+    worksFor: ORG_REF,
+  };
+}
+
 export function organizationJsonLd() {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'TopEdge',
-    alternateName: 'TopEdge AI',
+    '@id': ORG_ID,
+    name: 'TopEdge AI',
+    // The short brand and the legal entity name used on the Shopify listing.
+    alternateName: ['TopEdge', COMPANY_LEGAL_NAME],
+    legalName: COMPANY_LEGAL_NAME,
+    // The registration number on our own invoices. It is the strongest
+    // identifier an Indian entity can give a knowledge graph, and it is the one
+    // thing no similarly named company can also claim.
+    taxID: COMPANY_GSTIN,
     url: SITE_URL,
-    logo: `${SITE_URL}/og-image.png`,
+    logo: {
+      '@type': 'ImageObject',
+      url: ORG_LOGO_URL,
+      width: 1024,
+      height: 1024,
+    },
+    image: ORG_LOGO_URL,
+    // The canonical brand sentence, word for word. Keep it identical everywhere
+    // (listings, About, llms.txt) so third parties and AI engines repeat one fact.
     description:
-      'WhatsApp automation and cart recovery platform for Shopify ecommerce brands in India.',
+      'TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. It brings cart recovery, COD confirmation and COD to prepaid, WhatsApp and email journeys, campaigns, a shopper CRM, live chat, opt-in tools, a tracking pixel and profit reporting into one platform. 0% markup on Meta rates.',
+    // Separates this entity from the edge-AI hardware companies that share the name.
+    disambiguatingDescription:
+      'TopEdge AI is all-in-one D2C software for Shopify stores, built in Ahmedabad, Gujarat. It is not related to edge-AI hardware or other products with a similar name.',
     foundingDate: '2024',
-    founder: [
-      {
-        '@type': 'Person',
-        name: 'Moksh Patel',
-        jobTitle: 'Co-founder',
-        image: `${SITE_URL}/marketing/team/moksh-patel.jpg`,
+    founder: [authorJsonLd('Moksh Patel'), authorJsonLd('Smit Tilva')],
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: 'Block-A, 606, Prahladnagar, Trade Center',
+      addressLocality: 'Ahmedabad',
+      addressRegion: 'Gujarat',
+      postalCode: '380051',
+      addressCountry: 'IN',
+    },
+    areaServed: { '@type': 'Country', name: 'India' },
+    // Entry price for the cheapest paid plan through the top of Scale, so an
+    // answer engine quoting a price range quotes ours instead of guessing.
+    //
+    // This used to be a bare `priceRange` beside an `openingHoursSpecification`.
+    // Both are LocalBusiness/Place properties: schema.org rejected them on a
+    // plain Organization, which failed validation on every page the node is on
+    // (all 68). The same two facts live here in shapes Organization accepts —
+    // `makesOffer` for the price band, `contactPoint.hoursAvailable` for the
+    // desk hours — rather than retyping the company as a LocalBusiness, which
+    // it is not.
+    makesOffer: {
+      '@type': 'Offer',
+      name: 'TopEdge AI subscription plans',
+      url: `${SITE_URL}/pricing`,
+      availability: 'https://schema.org/InStock',
+      priceSpecification: {
+        '@type': 'PriceSpecification',
+        minPrice: 1599,
+        maxPrice: 6499,
+        priceCurrency: 'INR',
+        valueAddedTaxIncluded: true,
       },
-      {
-        '@type': 'Person',
-        name: 'Smit Tilva',
-        jobTitle: 'Co-founder',
-        image: `${SITE_URL}/marketing/team/smit-tilva.png`,
-      },
+    },
+    knowsAbout: [
+      'WhatsApp Business API',
+      'Shopify abandoned cart recovery',
+      'COD order confirmation',
+      'RTO reduction for Indian D2C',
+      'Meta WhatsApp Cloud API',
     ],
     sameAs: [
       'https://www.linkedin.com/company/topedgeai',
-      'https://www.instagram.com/topedge_ai/',
+      'https://www.instagram.com/topedgeai_com/',
       'https://www.youtube.com/@topedge_ai',
+      COMPANY_SHOPIFY_APP_URL,
+      // Listed because it exists and the site links to it from /pricing and
+      // /customers. Gemini and Perplexity both surfaced the Trustpilot profile
+      // while sameAs did not name it, which is how an entity gets split.
+      TRUSTPILOT.profileUrl,
+      // Same reason: the listing exists and /customers quotes its rating.
+      PRODUCT_HUNT.productUrl,
     ],
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'sales',
       email: 'team@topedgeai.com',
-      telephone: '+91-93130-45439',
+      telephone: '+91-94297-84875',
       availableLanguage: ['English', 'Hindi'],
       areaServed: 'IN',
+      hoursAvailable: {
+        '@type': 'OpeningHoursSpecification',
+        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        opens: '10:00',
+        closes: '19:00',
+      },
     },
   };
 }
 
-/** Visible customer quotes on home/customers — no invented star ratings. */
-function softwareApplicationReviewsJsonLd() {
-  return testimonials.map((t) => ({
-    '@type': 'Review' as const,
-    author: {
-      '@type': 'Person' as const,
-      name: t.name,
-      jobTitle: t.role,
-    },
-    reviewBody: t.quote,
-    itemReviewed: {
-      '@type': 'SoftwareApplication' as const,
-      name: 'TopEdge',
-    },
-  }));
-}
+/** The one description of the product, shared by every node that carries SOFTWARE_ID. */
+const SOFTWARE_DESCRIPTION =
+  'TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. It brings cart recovery, COD confirmation and COD to prepaid, WhatsApp and email journeys, campaigns, a shopper CRM, live chat, opt-in tools, a tracking pixel and profit reporting into one platform. 0% markup on Meta rates.';
 
 /**
  * Shared commercial schema for home / pricing / SEO topic pages.
- * Google Merchant listings coerce SoftwareApplication+Offer → Product and
- * require a crawlable `image` URL (plain string is the most reliable shape).
- * `withReviews` only on pages that visibly render the testimonials.
+ * Typed as SoftwareApplication only, so Google files it under Software Apps
+ * and not under Merchant listings (verified in the Rich Results Test, 10 Nov 2026).
+ *
+ * No `review` nodes. Google's review-snippet policy makes a page ineligible for
+ * the star feature when "the entity that's being reviewed controls the reviews
+ * about itself", so self-serving Review markup can never earn a rich result —
+ * and the home testimonials rotate through a carousel, so only a subset is ever
+ * in the prerendered HTML, which breaks the requirement that marked-up review
+ * content be readily available on the marked-up page. The testimonials stay as
+ * visible page content; they are simply not marked up. See seo-audit/ TE-001.
  */
-export function softwareApplicationJsonLd(opts?: { withReviews?: boolean }) {
+export function softwareApplicationJsonLd() {
   const imageUrl = `${SITE_URL}/og-image.png`;
   const pricingUrl = `${SITE_URL}/pricing`;
   return {
     '@context': 'https://schema.org',
-    // Dual type: keeps SoftwareApplication semantics while satisfying Product
-    // merchant-listing validators that require `image` on Product.
-    '@type': ['SoftwareApplication', 'Product'],
-    name: 'TopEdge',
-    alternateName: 'TopEdge AI',
+    // SoftwareApplication only. Until 10 Nov 2026 this was dual-typed with
+    // Product, and that second type (not the offers) is what put every page
+    // carrying this node into GSC's Merchant listings and Product snippets
+    // reports with shipping, return-policy and review warnings. Checked in
+    // Google's Rich Results Test on 10 Nov 2026: a plain SoftwareApplication
+    // with a priced Offer is detected as "Software Apps" only.
+    '@type': 'SoftwareApplication',
+    '@id': SOFTWARE_ID,
+    name: 'TopEdge AI',
+    alternateName: 'TopEdge',
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web',
     url: SITE_URL,
     image: [imageUrl],
     screenshot: imageUrl,
-    description:
-      'WhatsApp automation for Shopify: abandoned cart recovery, COD confirmations, Live Chat, journeys, and Meta Cloud API campaigns for Indian ecommerce.',
-    brand: {
-      '@type': 'Brand',
-      name: 'TopEdge',
-    },
+    description: SOFTWARE_DESCRIPTION,
+    publisher: ORG_REF,
+    provider: ORG_REF,
     offers: [
       {
         '@type': 'Offer',
@@ -374,14 +527,13 @@ export function softwareApplicationJsonLd(opts?: { withReviews?: boolean }) {
         price: '0',
         priceCurrency: 'INR',
         priceValidUntil: offerPriceValidUntil(),
+        validFrom: offerValidFrom(),
         description: `${TRIAL.days}-day free trial`,
         url: pricingUrl,
         availability: 'https://schema.org/InStock',
-        itemCondition: 'https://schema.org/NewCondition',
       },
       ...catalogDefaultCycleOffersJsonLd(undefined, { url: pricingUrl }),
     ],
-    ...(opts?.withReviews ? { review: softwareApplicationReviewsJsonLd() } : {}),
     featureList: [
       'WhatsApp cart recovery',
       'Shopify integration',
@@ -391,21 +543,113 @@ export function softwareApplicationJsonLd(opts?: { withReviews?: boolean }) {
       'Meta WhatsApp Cloud API',
       'Ecommerce journey builder',
     ],
-    audience: {
-      '@type': 'Audience',
-      audienceType: 'Shopify D2C merchants and ecommerce agencies in India',
-    },
+    // No `audience` node: who the product is for is stated in
+    // Organization.description, disambiguatingDescription and knowsAbout.
   };
 }
 
+/**
+ * VideoObject for an embedded product demo.
+ *
+ * GSC showed 7 pages carrying video and 0 indexed as video: the clips are
+ * self-hosted MP4s with poster frames and no markup, so Google never saw them.
+ *
+ * Only emit this where the clip is genuinely part of the page's main content —
+ * a feature page showing that feature. Marking up a decorative background loop
+ * is a structured-data violation, not a shortcut to a video result.
+ *
+ * `contentUrl` and `thumbnailUrl` must be absolute and crawlable; cache-busting
+ * query strings are stripped so the URL matches the file Googlebot fetches.
+ */
+export function videoObjectJsonLd(demo: {
+  name: string;
+  description: string;
+  uploadDate: string;
+  src: string;
+  poster: string;
+  duration?: string;
+}) {
+  // A film served from the media CDN arrives here already absolute. Prefixing
+  // SITE_URL to it would name a file we do not serve, which is the "Google
+  // fetched the file and found nothing" failure all over again.
+  const abs = (p: string) => (/^https?:\/\//i.test(p) ? p.split('?')[0] : `${SITE_URL}${p.split('?')[0]}`);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: demo.name,
+    description: demo.description,
+    // Google's Video report rejects a bare date ("Invalid datetime value",
+    // "missing a timezone", GSC 10 Nov 2026), so emit midnight IST.
+    uploadDate: /T/.test(demo.uploadDate) ? demo.uploadDate : `${demo.uploadDate}T00:00:00+05:30`,
+    thumbnailUrl: [abs(demo.poster)],
+    contentUrl: abs(demo.src),
+    // Google compares duration against the file it fetches; omitted rather
+    // than guessed when a caller has no measured value.
+    ...(demo.duration ? { duration: demo.duration } : {}),
+    publisher: ORG_REF,
+    isFamilyFriendly: true,
+    inLanguage: 'en-IN',
+  };
+}
+
+export function featureSoftwareJsonLd(opts: { name: string; description: string; path: string }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    '@id': SOFTWARE_ID,
+    name: 'TopEdge AI',
+    alternateName: 'TopEdge',
+    applicationCategory: 'BusinessApplication',
+    // Same operatingSystem and description as softwareApplicationJsonLd():
+    // thirteen feature pages share this @id, and until 24 Nov 2026 each one
+    // redeclared the product with its own description and sub-category, so a
+    // parser merging the graph saw thirteen conflicting values for one entity
+    // (schema audit, seo-audit/2026-11-24/full-audit/03-schema.md). The page's
+    // own subject is carried by its WebPage node and by featureList here.
+    operatingSystem: 'Web',
+    url: SITE_URL,
+    image: [ORG_LOGO_URL],
+    description: SOFTWARE_DESCRIPTION,
+    featureList: [opts.name],
+    publisher: ORG_REF,
+    provider: ORG_REF,
+    // Where the plans and the prices actually live.
+    subjectOf: { '@type': 'WebPage', url: `${SITE_URL}/pricing` },
+    // No `audience` node, for the same reason as the block above.
+  };
+}
+
+/**
+ * Paths that carry the full Organization node (owner fix prompt, 20 Dec 2026;
+ * SEO-AEO-REFERENCE section 15 #2). Every other page carries a slim node with
+ * the same @id, so publisher and about still resolve to a name, URL and logo
+ * without repeating the address, hours and contact block on every page.
+ */
+export const FULL_ORG_PATHS = ['/', '/about'] as const;
+
+export function organizationRefJsonLd() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': ORG_ID,
+    name: 'TopEdge AI',
+    url: SITE_URL,
+    logo: { '@type': 'ImageObject', url: ORG_LOGO_URL, width: 1024, height: 1024 },
+  };
+}
+
+/** WebSite markup belongs on the home page only (Google site names; section 15 #1). */
 export function websiteJsonLd() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'TopEdge',
+    '@id': WEBSITE_ID,
+    name: 'TopEdge AI',
+    alternateName: 'TopEdge',
     url: SITE_URL,
-    description: 'WhatsApp automation and Shopify ecommerce growth platform for Indian D2C.',
-    publisher: { '@type': 'Organization', name: 'TopEdge', url: SITE_URL },
+    inLanguage: 'en-IN',
+    description: 'All-in-one D2C software for Shopify stores, built as one suite.',
+    publisher: ORG_REF,
     potentialAction: {
       '@type': 'SearchAction',
       target: `${SITE_URL}/blog?q={search_term_string}`,
@@ -434,17 +678,59 @@ export function webPageJsonLd(opts: {
           ).toISOString(),
         }
       : {}),
-    isPartOf: { '@type': 'WebSite', name: 'TopEdge', url: SITE_URL },
+    inLanguage: 'en-IN',
+    // A reference only: the WebSite node itself is emitted on the home page alone.
+    isPartOf: { '@id': WEBSITE_ID },
     // Full SoftwareApplication+Product (with image + merchant offer fields) lives
     // on home/pricing/SEO topics via softwareApplicationJsonLd(). Compare pages
     // intentionally omit priced Offers so Merchant listings do not apply.
     // Keep about as Organization so nested schemas never lack required image.
-    about: {
-      '@type': 'Organization',
-      name: 'TopEdge',
-      url: SITE_URL,
-      logo: `${SITE_URL}/og-image.png`,
-    },
+    about: ORG_REF,
+    publisher: ORG_REF,
+  };
+}
+
+/**
+ * Article node for the editorial pages that are not blog posts.
+ *
+ * The compare boards read as articles to a crawler — a dated byline, a
+ * standfirst, 900 to 1,400 words of prose and tables — but carried only
+ * WebPage, so every AI-discoverability pass reported them as an article page
+ * with no Article schema. They are maintained continuously rather than
+ * published once, so `datePublished` and `dateModified` are both the content
+ * date the page already shows in its kicker: it is the only date about the
+ * board that is true.
+ */
+export function articleJsonLd(opts: {
+  headline: string;
+  description: string;
+  path: string;
+  dateModified: string;
+  datePublished?: string;
+  image?: string;
+  author?: string;
+  section?: string;
+  keywords?: string;
+}) {
+  const url = `${SITE_URL}${opts.path === '/' ? '' : opts.path}`;
+  const iso = (d: string) =>
+    new Date(d.includes('T') ? d : `${d}T12:00:00Z`).toISOString();
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    inLanguage: 'en-IN',
+    headline: opts.headline,
+    description: opts.description,
+    image: opts.image ?? ORG_LOGO_URL,
+    datePublished: iso(opts.datePublished ?? opts.dateModified),
+    dateModified: iso(opts.dateModified),
+    author: authorJsonLd(opts.author),
+    publisher: ORG_REF,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    url,
+    ...(opts.section ? { articleSection: opts.section } : {}),
+    ...(opts.keywords ? { keywords: opts.keywords } : {}),
   };
 }
 

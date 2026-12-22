@@ -5,8 +5,24 @@
 
 export const TITLE_MIN = 15;
 export const TITLE_MAX = 65;
-export const DESC_MIN = 70;
-export const DESC_MAX = 165;
+/** Brand suffix only when the rendered title stays at or under 60. */
+export const TITLE_SUFFIX_MAX = 60;
+export const DESC_MIN = 110;
+export const DESC_MAX = 160;
+
+/**
+ * Mirrors withBrandSuffix() in src/marketing/components/MarketingSEO.tsx.
+ * Keep the two in step — these checkers exist to catch exactly the drift
+ * between what the audit assumes and what React actually renders.
+ */
+export const BRAND_SUFFIX = ' | TopEdge AI';
+
+export function withBrandSuffix(title) {
+  const t = String(title || '');
+  if (t.includes('TopEdge')) return t;
+  const full = `${t}${BRAND_SUFFIX}`;
+  return [...full].length <= TITLE_SUFFIX_MAX ? full : t;
+}
 
 export function assertSnippetBudgets(title, description) {
   const titleLen = [...String(title || '')].length;
@@ -28,6 +44,8 @@ export const PAGE_TYPE_SCHEMA = {
   /** Compare = editorial; no Product/offers (Merchant listings). */
   compare: ['WebPage', 'BreadcrumbList'],
   blog: ['BlogPosting'],
+  /** Documentation — TechArticle + breadcrumbs; HowTo/FAQPage are per-page extras. */
+  docs: ['TechArticle', 'BreadcrumbList'],
   legal: [],
   notFound: [],
   /** Marketing hubs — budgets + uniqueness only */
@@ -40,6 +58,7 @@ export function pageTypeForPath(route) {
   if (route === '/') return 'home';
   if (route === '/pricing') return 'pricing';
   if (route === '/privacy' || route === '/terms') return 'legal';
+  if (route === '/docs' || route.startsWith('/docs/')) return 'docs';
   if (route.startsWith('/blog/') && route !== '/blog') return 'blog';
   if (route.startsWith('/features/') || route === '/features') return 'feature';
   if (route.startsWith('/compare')) return 'compare';

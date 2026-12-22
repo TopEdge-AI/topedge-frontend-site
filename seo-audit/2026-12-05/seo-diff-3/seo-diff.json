@@ -1,0 +1,26 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-05",
+ "results": [
+  {
+   "route": "/blog/whatsapp-abandoned-cart-recovery-shopify",
+   "hard": [],
+   "soft": [],
+   "words": [
+    6444,
+    6444
+   ]
+  },
+  {
+   "route": "/blog/best-whatsapp-apps-for-shopify",
+   "hard": [],
+   "soft": [
+    "schema ItemList: 0 → 1"
+   ],
+   "words": [
+    5744,
+    5744
+   ]
+  }
+ ]
+}

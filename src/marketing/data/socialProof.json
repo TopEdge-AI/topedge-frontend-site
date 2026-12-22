@@ -1,0 +1,146 @@
+{
+  "_comment": [
+    "Third-party proof, in one place. Read by the React site (socialProof.ts),",
+    "by scripts/generate-landing-pages.mjs, and asserted by",
+    "scripts/check-landing-pages.mjs.",
+    "",
+    "Nothing in this file may be written from memory. Every field is either read",
+    "off the third-party page by a human on the date in `asOf` / `retrieved`, or",
+    "it does not go in. The review texts are verbatim: they are published on",
+    "Trustpilot and Product Hunt under these authors' names, so a tidy-up here is",
+    "a misquote of a real person. check-landing-pages.mjs keeps its own second",
+    "copy of the three Trustpilot texts on purpose, so an edit here that nobody",
+    "checked against the live page fails the build rather than shipping.",
+    "",
+    "Product Hunt has three states, and the badge picks whichever the data",
+    "supports:",
+    "  1. `embedProductId` set  -> Product Hunt's own review widget, which draws",
+    "     the live star rating and review count from their servers. Nothing is",
+    "     copied here, so nothing can go stale. The id is in the embed code on",
+    "     the product's Promote page. This is the one to use.",
+    "  2. `rating` + `reviews` set -> drawn locally, same shape as Trustpilot,",
+    "     with `asOf` recording the day a human read them.",
+    "  3. neither -> a plain 'Find us on Product Hunt' link, and the review",
+    "     section does not render. An empty block ships a smaller true claim; a",
+    "     filled-in guess ships a false one."
+  ],
+  "trustpilot": {
+    "score": "4.3",
+    "reviews": "8",
+    "asOf": "20 December 2026",
+    "retrieved": "20 December 2026",
+    "reviewUrl": "https://www.trustpilot.com/review/topedgeai.com",
+    "profileUrl": "https://www.trustpilot.com/review/topedgeai.com",
+    "businessUnitId": "",
+    "templateId": "53aa8912dec7e10d38f59f36",
+    "locale": "en-IN",
+    "height": "350px",
+    "quotes": [
+      {
+        "text": "The overall software experience is top-notch, it's Indian software but feels like US Grade software quality.",
+        "author": "Tirth P."
+      },
+      {
+        "text": "Topedge helped me a lot to solve issues with my ecomm business like abandoned cart followups, complete tracing of what a lead did and where it dropped off. Their support team is very helpful.",
+        "author": "Shubham P."
+      },
+      {
+        "text": "In 2 days their team built me everything on the software... I'm on their ₹1,999 base plan, and mostly every feature is unlocked on every plan.",
+        "author": "Robin"
+      }
+    ]
+  },
+  "productHunt": {
+    "rating": "5.0",
+    "reviews": "8",
+    "followers": "8",
+    "embedProductId": "",
+    "asOf": "26 October 2026",
+    "retrieved": "26 October 2026",
+    "productUrl": "https://www.producthunt.com/products/topedge-ai",
+    "reviewUrl": "https://www.producthunt.com/products/topedge-ai/reviews",
+    "quotes": [],
+    "tagline": "Shopify D2C Growth Suite"
+  },
+  "customers": [
+    {
+      "slug": "delitech",
+      "name": "Delitech Smart Home",
+      "logo": "/trust/delitech-white.png",
+      "logoColor": "/trust/delitech-color.png",
+      "href": "https://delitechsmarthome.in/",
+      "category": "Smart home hardware",
+      "person": "Ved Patel",
+      "role": "Founder, Delitech Smart Home",
+      "headline": "Live in the same week they asked",
+      "quote": "Moksh got our Shopify WhatsApp live the same week we asked. Abandoned carts and COD confirms on one stack — for a smart-home catalog with real AOV, that inbox with order context is what we actually needed.",
+      "facts": [
+        "Shopify + WhatsApp Cloud API connected in the first week",
+        "Abandoned cart and COD confirmation running on one stack",
+        "Order context beside every chat in the shared inbox"
+      ],
+      "art": "/marketing/customers/customers-outcome-cart.webp",
+      "tint": "#ebe4ff"
+    },
+    {
+      "slug": "apex-light",
+      "name": "Apex Light",
+      "logo": "/trust/apex-white.png",
+      "href": "https://apexlight.in/",
+      "category": "Lighting",
+      "person": "Shubham",
+      "role": "Apex Light",
+      "headline": "One inbox instead of WhatsApp Web and Shopify admin",
+      "quote": "We were juggling WhatsApp Web and Shopify admin for every order question. TopEdge puts the SKU and COD status beside the chat. Recovery sequences finally feel like Apex, not a generic blast.",
+      "facts": [
+        "SKU and COD status surfaced next to the conversation",
+        "Recovery sequences written in the brand's own voice",
+        "One inbox in place of WhatsApp Web plus the Shopify admin"
+      ],
+      "art": "/marketing/customers/customers-outcome-inbox.webp",
+      "logoColor": "/trust/apex-color.png",
+      "tint": "#f4ecff"
+    }
+  ],
+  "reviews": [
+    {
+      "source": "productHunt",
+      "author": "Devansh Patel",
+      "text": "Honestly, TopEdge AI completely changed how we handle customer support and sales on our Shopify store. The WhatsApp automation is rock solid—it takes care of everything from catching abandoned carts and confirming COD orders to sending out tracking updates and warranty info. The whole setup was super smooth, and I really appreciate the transparent pricing with no hidden surprises. If you're running a D2C brand in India, this tool is honestly a no-brainer."
+    },
+    {
+      "source": "productHunt",
+      "author": "Delitech Smart Home",
+      "text": "TopEdge AI is exactly what our Shopify store needed their automated WhatsApp COD-to-prepaid flows immediately helped us reduce RTOs, and the cart recovery works flawlessly"
+    },
+    {
+      "source": "productHunt",
+      "author": "Dr.himmat Patel",
+      "text": "TopEdge AI has made managing our Shopify store much easier, especially when it comes to customer support and WhatsApp automation. The AI can handle common customer questions, understand what shoppers are looking for, provide product-related information, and help customers with order and support queries."
+    },
+    {
+      "source": "trustpilot",
+      "author": "Consumer",
+      "rating": 5,
+      "text": "We recently switched from Updatrr cuz feature flexibility were not that great, topedge offers very wide ground of work around Abandoned cart, COD to prepaid which works with mostly every checkout, and other 20+ features having unlimited execution made our software understanding and setup guide more easy, their team helps so much man, for first 3-5 days they call you everyday to provide any possible assistance i found this so great, nice work topedge ai, wish you great journey ahead."
+    },
+    {
+      "source": "trustpilot",
+      "author": "Krunal Patel",
+      "rating": 5,
+      "text": "Excellent product has all major features that many flagship providers don't give for 10x the price."
+    },
+    {
+      "source": "trustpilot",
+      "author": "ved Patel",
+      "rating": 5,
+      "text": "I’ve been using TopEdge AI and it has completely streamlined our Shopify store's post-purchase journey Unlike basic broadcast tools like Wati or Interakt it’s built specifically for e-commerce"
+    },
+    {
+      "source": "trustpilot",
+      "author": "Solanki Ira",
+      "rating": 4,
+      "text": "Gold ui ux though, everything is understandable while it offer advance compatibility"
+    }
+  ]
+}

@@ -1,49 +1,57 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { SHOWCASE_TABS } from '../../data/homeShowcase';
+import { COMPANY_SHOPIFY_APP_URL } from '../../legal/companyIdentity';
 import DitherCanvas from '../effects/DitherCanvas';
-import HomeShowcase from './HomeShowcase';
+import ProofBadges from '../ProofBadges';
+import BrandName from './BrandName';
+import HomeHeroVideo from './HomeHeroVideo';
+import HomeTrust from './HomeTrust';
 
-const SHOPIFY_APP_URL = 'https://apps.shopify.com/';
-
-/** Headline and product player share one state: the open tab writes line one of the H1. */
+/**
+ * Headline, then the launch film on its own. The per-feature films live in
+ * HomeShowcase below. The H1 wording is the page's search target: keep it.
+ */
 export default function HomeHero() {
-  const [active, setActive] = useState(0);
-  const tab = SHOWCASE_TABS[active];
-
   return (
-    <section className="hp-hero" data-tone={tab.tone}>
-      <div className="hp-hero__wash" aria-hidden>
-        <DitherCanvas tone={tab.tone} shape="rise" interactive />
-      </div>
-      <div className="hp-hero__copy">
-        <h1 className="hp-hero__title">
-          <span key={tab.id} className="hp-hero__accent">
-            {tab.headline}
-          </span>{' '}
-          <span className="hp-hero__line">on WhatsApp for Shopify</span>
-        </h1>
-        <p className="hp-hero__sub">
-          TopEdge AI recovers carts, confirms COD and answers customers with their Shopify order in
-          view.
-        </p>
-        <div className="hp-hero__actions">
-          <Link to="/signup" className="hp-btn hp-btn--lg">
-            Start free trial
-          </Link>
-          <a
-            className="hp-btn hp-btn--lg hp-btn--light"
-            href={SHOPIFY_APP_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <img src="/platforms/shopify.svg" alt="Shopify" width={18} height={18} decoding="async" />
-            Install on Shopify
-          </a>
+    <section className="hp-hero" data-section="home-hero">
+      <div className="hp-hero__top">
+        <div className="hp-hero__wash" aria-hidden>
+          <DitherCanvas tone="violet" shape="rise" interactive />
+        </div>
+        <div className="hp-hero__copy">
+          <h1 className="hp-hero__title">
+            <span>Recover carts. Confirm COD orders. </span>
+            <span>
+              The <BrandName platform="whatsapp">WhatsApp</BrandName> app for{' '}
+              <BrandName platform="shopify">Shopify</BrandName> India.
+            </span>
+          </h1>
+          <p className="hp-hero__sub">
+            TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Flat INR
+            plans start at ₹1,999/mo with a 14-day free trial.
+          </p>
+          <div className="hp-hero__actions">
+            <Link to="/signup" className="hp-btn hp-btn--lg" data-cta-id="home.hero.start_trial">
+              Start free trial
+            </Link>
+            <a
+              className="hp-btn hp-btn--lg hp-btn--light"
+              data-cta-id="home.hero.shopify_app"
+              href={COMPANY_SHOPIFY_APP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="/platforms/shopify-rich.svg" alt="" width={20} height={20} decoding="async" aria-hidden />
+              Install on Shopify
+            </a>
+          </div>
+          <ProofBadges compact className="hp-hero__ratings" />
+        </div>
+        <div className="hp-hero__film">
+          <HomeHeroVideo />
         </div>
       </div>
-      <div className="hp-hero__stage">
-        <HomeShowcase active={active} onChange={setActive} />
+      <div className="hp-hero__trust">
+        <HomeTrust />
       </div>
     </section>
   );

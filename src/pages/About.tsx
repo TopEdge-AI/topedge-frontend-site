@@ -1,33 +1,19 @@
+import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ExternalLink } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, BadgeCheck, LineChart, Megaphone, MessagesSquare, Workflow, Users } from 'lucide-react';
 import MarketingSEO from '../marketing/components/MarketingSEO';
 import {
   PAGE_SEO,
   organizationJsonLd,
+  ORG_REF,
+  WEBSITE_ID,
   breadcrumbJsonLd,
 } from '../marketing/data/pageSeo';
 import { SITE_URL } from '../marketing/data/marketingSeo';
 import MarketingPage from '../marketing/components/MarketingPage';
 import MarketingCtaBand from '../marketing/components/MarketingCtaBand';
-import { PrimaryButton, GhostButton } from '../marketing/components/ui';
-import { Reveal, Stagger, StaggerItem } from '../marketing/components/motion';
-import { COMPANY_ADDRESS_LINES, COMPANY_EMAIL } from '../marketing/legal/companyIdentity';
+import { highlightTitle } from '../marketing/lib/highlight';
 import '../marketing/styles/about.css';
-
-const beliefs = [
-  {
-    title: 'Built for Indian D2C',
-    desc: 'COD, ₹ pricing, RTO, and Meta template rules, designed for how Indian stores actually sell.',
-  },
-  {
-    title: 'Revenue over vanity metrics',
-    desc: 'We track recovered carts, reply rates, and campaign ROI, not empty send volume.',
-  },
-  {
-    title: 'You stay in control',
-    desc: 'Approve every template before Meta. Pause AI the moment a human takes the thread.',
-  },
-];
 
 const founders = [
   {
@@ -40,7 +26,7 @@ const founders = [
   {
     name: 'Smit Tilva',
     role: 'Co-founder · Growth',
-    image: '/marketing/team/smit-tilva.png',
+    image: '/marketing/team/smit-tilva.jpg',
     imageAlt: 'Smit Tilva, Co-founder of TopEdge AI',
     bio: 'Runs go-to-market with merchants: onboarding, DFY setup, and getting cart recovery and COD flows live without the fluff.',
   },
@@ -52,7 +38,7 @@ const brands = [
     href: 'https://delitechsmarthome.in/',
     logo: '/trust/delitech-white.png',
     tag: 'Smart security · India',
-    copy: 'Video doorbells and home security for Indian families, with Amazon Choice traction and WhatsApp as a primary support channel. TopEdge keeps cart recovery, order updates, and help on the same thread.',
+    copy: 'Video doorbells and home security for Indian families, with Amazon Choice traction and WhatsApp as a primary support channel. TopEdge AI keeps cart recovery, order updates, and help on the same thread.',
     stats: ['2K+ customers', 'Amazon Choice', '24×7 support'],
   },
   {
@@ -60,7 +46,7 @@ const brands = [
     href: 'https://apexlight.in/',
     logo: '/trust/apex-white.png',
     tag: 'Smart lighting · India',
-    copy: 'Shopify-native smart lighting, RGBIC, floor lamps, TV sync, for buyers across India. TopEdge runs WhatsApp carts, prepaid nudges, and post-purchase support without rebuilding flows every drop.',
+    copy: 'Shopify-native smart lighting, RGBIC, floor lamps, TV sync, for buyers across India. TopEdge AI runs WhatsApp carts, prepaid nudges, and post-purchase support without rebuilding flows every drop.',
     stats: ['50K+ customers', 'RGBIC category', 'Ahmedabad D2C'],
   },
 ];
@@ -72,35 +58,24 @@ function aboutPageJsonLd() {
     name: 'About TopEdge AI',
     description: PAGE_SEO.about.description,
     url: `${SITE_URL}/about`,
-    isPartOf: { '@type': 'WebSite', name: 'TopEdge AI', url: SITE_URL },
-    mainEntity: {
-      '@type': 'Organization',
-      name: 'TopEdge AI',
-      url: SITE_URL,
-      email: COMPANY_EMAIL,
-      address: {
-        '@type': 'PostalAddress',
-        streetAddress: COMPANY_ADDRESS_LINES.slice(0, 2).join(' '),
-        addressLocality: 'Ahmedabad',
-        addressRegion: 'Gujarat',
-        postalCode: '380051',
-        addressCountry: 'IN',
-      },
-      founder: founders.map((f) => ({
-        '@type': 'Person',
-        name: f.name,
-        jobTitle: f.role,
-        image: `${SITE_URL}${f.image}`,
-      })),
-      knowsAbout: [
-        'WhatsApp automation for Shopify',
-        'Abandoned cart recovery',
-        'COD confirmation WhatsApp',
-        'Meta WhatsApp Cloud API',
-      ],
-    },
+    // Both by reference. Until 24 Nov 2026 this nested a second, anonymous
+    // Organization with its own founders and a differently split address, so
+    // the page described the company twice with two sets of facts (schema
+    // audit, seo-audit/2026-11-24/full-audit/03-schema.md). The full node,
+    // founders included, is organizationJsonLd() in the same graph.
+    isPartOf: { '@id': WEBSITE_ID },
+    mainEntity: ORG_REF,
   };
 }
+
+const modules = [
+  { name: 'Journeys & cart recovery', desc: 'Win back abandoned checkouts on WhatsApp and email', href: '/features/journeys', icon: Workflow },
+  { name: 'COD confirmation', desc: 'Confirm COD orders and move them to prepaid', href: '/features/cod-confirmation', icon: BadgeCheck },
+  { name: 'Campaigns', desc: 'Broadcasts that report revenue after Meta fees', href: '/features/campaigns', icon: Megaphone },
+  { name: 'Audience CRM', desc: 'One profile for every shopper and order', href: '/features/audience-crm', icon: Users },
+  { name: 'Flow builder & live chat', desc: 'Answer order questions with live Shopify data', href: '/features/flow-builder', icon: MessagesSquare },
+  { name: 'Profit & costs', desc: 'True profit on every order, after RTO', href: '/features/profit-loss', icon: LineChart },
+];
 
 export default function About() {
   return (
@@ -120,162 +95,149 @@ export default function About() {
           ]),
         ]}
       />
-      <MarketingPage className="mkt-about">
-        <header className="mkt-about__hero">
-          <p className="mkt-about__brand">
-            <img src="/brand-mark.png" alt="TopEdge AI" width={26} height={26} decoding="async" />
-            <span>
-              TopEdge <span>AI</span>
-            </span>
-          </p>
-          <h1 className="mkt-about__h1">
-            WhatsApp growth OS for <span className="mkt-about__h1-accent">Shopify India</span>
-          </h1>
-          <p className="mkt-about__lede">
-            Shopify data, Meta-approved templates, and AI in one workspace, so D2C teams sell and
-            support on WhatsApp.
-          </p>
-          <div className="mkt-about__actions">
-            <PrimaryButton to="/signup">
-              Start free
-              <ArrowRight className="h-4 w-4" aria-hidden />
-            </PrimaryButton>
-            <GhostButton to="/contact">Contact</GhostButton>
+      <MarketingPage className="mkt-about2 fx">
+        {/*
+          Layout and motion after kachingappz.com/about (owner, 22 Nov 2026):
+          a letter on notebook paper that settles in and marks that draw
+          themselves. Our font, our words, our facts.
+
+          24 Nov 2026: the page sits in the framed column (styles/frame.css).
+          The letter is the deliberate left-aligned exception; it now lies on
+          the stage row instead of floating on open white.
+        */}
+        <div className="fx-shell">
+        <header className="mkt-about2__stage fx-stage fx-stage--soft">
+          <nav aria-label="Breadcrumb">
+            <ol className="fx-crumbs">
+              <li>
+                <Link to="/">Home</Link>
+              </li>
+              <li aria-current="page">About</li>
+            </ol>
+          </nav>
+          <div className="mkt-about2__sheet">
+          <article className="mkt-about2__letter" aria-labelledby="about-title">
+            <h1 id="about-title" className="mkt-about2__h1">
+              Built in Ahmedabad,
+              <br />
+              <span className="mkt-hl">for Shopify brands.</span>
+            </h1>
+            <div className="mkt-about2__body">
+              <p>
+                TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. We
+                started it in 2024 because Indian brands were stitching five apps together to
+                recover carts, confirm COD orders and answer &ldquo;where is my order?&rdquo; on
+                WhatsApp.
+              </p>
+              <p>
+                So we put it in{' '}
+                <span className="mkt-about2__mark mkt-about2__mark--hl" style={{ '--m': 0 } as CSSProperties}>
+                  one suite
+                </span>
+                : cart recovery, COD confirmation, campaigns, a shopper CRM, live chat and profit
+                reporting, priced in rupees with 0% markup on Meta&rsquo;s rates. Every plan starts
+                with{' '}
+                <span className="mkt-about2__mark mkt-about2__mark--ul" style={{ '--m': 1 } as CSSProperties}>
+                  a 14-day free trial
+                </span>
+                .
+              </p>
+              <p>
+                If something could be better,{' '}
+                <Link to="/contact" className="mkt-about2__mark mkt-about2__mark--ul" style={{ '--m': 2 } as CSSProperties}>
+                  tell us
+                </Link>
+                . It shapes what we build next.
+              </p>
+            </div>
+            <div className="mkt-about2__founders">
+              {founders.map((f, i) => (
+                <figure key={f.name} className="mkt-about2__founder" style={{ '--s': i } as CSSProperties}>
+                  <span className="mkt-about2__photo">
+                    <img src={f.image} alt={f.imageAlt} width={72} height={84} loading="eager" decoding="async" />
+                  </span>
+                  <figcaption>
+                    <span className="mkt-about2__name">{f.name}</span>
+                    <span className="mkt-about2__role">{f.role}</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+          </article>
           </div>
         </header>
 
-        <section className="mkt-about__section" aria-labelledby="about-why">
-          <Reveal>
-            <p className="mkt-about__eyebrow">Why TopEdge</p>
-            <h2 id="about-why" className="mkt-about__heading">
-              Conversations that close revenue
-            </h2>
-            <p className="mkt-about__intro">
-              TopEdge sits between your store, Meta, and WhatsApp, not another chatbot. Carts, COD
-              status, and order context stay live, so journeys and Live Chat match your Shopify
-              admin.
-            </p>
-          </Reveal>
-          <Stagger className="mkt-about__beliefs">
-            {beliefs.map((b) => (
-              <StaggerItem key={b.title}>
-                <article className="mkt-about__belief">
-                  <h3>{b.title}</h3>
-                  <p>{b.desc}</p>
-                </article>
-              </StaggerItem>
-            ))}
-          </Stagger>
-        </section>
-
-        <section className="mkt-about__section mkt-about__section--wash" aria-labelledby="about-founders">
-          <div className="mkt-about__section-inner">
-            <Reveal>
-              <p className="mkt-about__eyebrow">Founders</p>
-              <h2 id="about-founders" className="mkt-about__heading">
-                Founded in Ahmedabad for Shopify India
-              </h2>
-              <p className="mkt-about__intro">
-                Moksh Patel and Smit Tilva run product and growth for brands that want WhatsApp
-                automation without Meta markup games or vanity send counts.
-              </p>
-            </Reveal>
-            <Stagger className="mkt-about__founders">
-              {founders.map((f) => (
-                <StaggerItem key={f.name}>
-                  <article className="mkt-about__founder">
-                    <div className="mkt-about__founder-media">
-                      <img
-                        src={f.image}
-                        alt={f.imageAlt}
-                        width={560}
-                        height={560}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </div>
-                    <div className="mkt-about__founder-body">
-                      <p className="mkt-about__founder-role">{f.role}</p>
-                      <h3 className="mkt-about__founder-name">{f.name}</h3>
-                      <p className="mkt-about__founder-bio">{f.bio}</p>
-                    </div>
-                  </article>
-                </StaggerItem>
-              ))}
-            </Stagger>
-          </div>
-        </section>
-
-        <section className="mkt-about__section" aria-labelledby="about-brands">
-          <Reveal>
-            <p className="mkt-about__eyebrow">Brands we serve</p>
-            <h2 id="about-brands" className="mkt-about__heading">
-              Brands recovering on WhatsApp
-            </h2>
-            <p className="mkt-about__intro">
-              From smart home to lighting, they need cart recovery, COD clarity, and support that
-              already knows the order.
-            </p>
-          </Reveal>
-          <Stagger className="mkt-about__brands">
-            {brands.map((b) => (
-              <StaggerItem key={b.name}>
-                <article className="mkt-about__brand-card">
-                  <div className="mkt-about__brand-top">
-                    <div className="mkt-about__brand-logo">
-                      <img src={b.logo} alt={`${b.name} logo`} width={140} height={36} loading="lazy" />
-                    </div>
-                    <span className="mkt-about__brand-site">
-                      {b.href.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+          <section className="mkt-about2__section fx-sec" aria-labelledby="about-build">
+            <div className="mkt-about2__head">
+              <div>
+                <h2 id="about-build" className="mkt-about2__h2">
+                  {highlightTitle('What we build.', 'build.')}
+                </h2>
+                <p className="mkt-about2__sub">
+                  Six modules, one customer record.
+                  <br />
+                  Start with one and switch on the rest when you need them.
+                </p>
+              </div>
+              <Link to="/features" className="mkt-about2__all">
+                All features <ArrowRight aria-hidden className="h-4 w-4" />
+              </Link>
+            </div>
+            <ul className="mkt-about2__grid fx-cells fx-cells--bleed">
+              {modules.map((m) => (
+                <li key={m.name}>
+                  <Link to={m.href} className="mkt-about2__cell">
+                    <span className="mkt-about2__icon" aria-hidden>
+                      <m.icon className="h-5 w-5" />
                     </span>
-                  </div>
-                  <div className="mkt-about__brand-body">
-                    <h3 className="mkt-about__brand-name">{b.name}</h3>
-                    <p className="mkt-about__brand-tag">{b.tag}</p>
-                    <p className="mkt-about__brand-copy">{b.copy}</p>
-                    <div className="mkt-about__brand-stats">
-                      {b.stats.map((s) => (
-                        <span key={s} className="mkt-about__brand-stat">
-                          {s}
-                        </span>
-                      ))}
-                    </div>
-                    <a
-                      className="mkt-about__brand-link"
-                      href={b.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Visit site
-                      <ExternalLink className="h-3.5 w-3.5" aria-hidden />
-                    </a>
-                  </div>
-                </article>
-              </StaggerItem>
-            ))}
-          </Stagger>
-          <Reveal>
-            <p className="mkt-about__intro" style={{ marginTop: '1.75rem' }}>
-              More outcomes on{' '}
-              <Link to="/customers" className="font-medium text-[#7C3AED] underline underline-offset-2">
-                Customers
+                    <span className="mkt-about2__cell-text">
+                      <span className="mkt-about2__cell-name">{m.name}</span>
+                      <span className="mkt-about2__cell-desc">{m.desc}</span>
+                    </span>
+                    <ArrowUpRight aria-hidden className="mkt-about2__cell-arrow h-4 w-4" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="mkt-about2__section fx-sec" aria-labelledby="about-brands">
+            <div className="mkt-about2__head">
+              <div>
+                <h2 id="about-brands" className="mkt-about2__h2">
+                  {highlightTitle('Brands that run on it.', 'run on it.')}
+                </h2>
+                <p className="mkt-about2__sub">Shopify brands in India using TopEdge AI today.</p>
+              </div>
+              <Link to="/customers" className="mkt-about2__all">
+                Customer stories <ArrowRight aria-hidden className="h-4 w-4" />
               </Link>
-              . Stack comparisons in{' '}
-              <Link to="/compare" className="font-medium text-[#7C3AED] underline underline-offset-2">
-                Compare
-              </Link>
-              .
-            </p>
-          </Reveal>
-        </section>
+            </div>
+            <ul className="mkt-about2__grid mkt-about2__grid--two fx-cells fx-cells--2 fx-cells--bleed">
+              {brands.map((b) => (
+                <li key={b.name}>
+                  <a href={b.href} target="_blank" rel="noopener noreferrer" className="mkt-about2__cell mkt-about2__cell--brand">
+                    <span className="mkt-about2__cell-text">
+                      <span className="mkt-about2__cell-name">{b.name}</span>
+                      <span className="mkt-about2__cell-desc">{b.tag}</span>
+                      <span className="mkt-about2__cell-copy">{b.copy}</span>
+                    </span>
+                    <ArrowUpRight aria-hidden className="mkt-about2__cell-arrow h-4 w-4" />
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
 
         <MarketingCtaBand
-          title="Ready to run it on your store?"
-          subtitle="Connect Shopify, approve templates, publish your first flow, or talk to us about managed setup."
-          primaryLabel="Create free account"
-          secondaryLabel="Contact sales"
+          title="Grow your Shopify brand with one suite."
+          highlight="with one suite."
+          subtitle="Flat INR plans from ₹1,999/mo, or $19 on the Shopify App Store. 14-day free trial."
+          primaryLabel="Start free trial"
+          secondaryLabel="Talk to our team"
           secondaryTo="/contact"
         />
+        </div>
       </MarketingPage>
     </>
   );

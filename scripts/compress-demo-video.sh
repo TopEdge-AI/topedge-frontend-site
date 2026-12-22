@@ -33,4 +33,4 @@ ffmpeg -y -ss 0.8 -i "$IN" -frames:v 1 -update 1 \
   "$OUT/${NAME}-poster.jpg"
 
 ls -lh "$OUT/${NAME}.mp4" "$OUT/${NAME}-poster.jpg"
-echo "Wire in src/marketing/data/productDemoVideos.ts → ${NAME}"
+echo "Wire in src/marketing/data/homeFeatureMedia.ts → ${NAME}"

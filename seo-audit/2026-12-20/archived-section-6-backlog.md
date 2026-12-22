@@ -1,0 +1,154 @@
+# Archived PLAN-AND-LOG section 6 (owner items), moved 20 Dec 2026
+
+Owner, 20 Dec 2026 (fix prompt): keep at most 10 active owner items in section 6 and archive the rest. This file is the full section 6 exactly as it stood before the prune, nothing removed. Items that are still true and still matter were folded into the 10 active items; the rest are done, superseded (for example: indexing requests for the 21 festival URLs that now 301 to the hub, the DAILY-PROMPT v24 corrections, the AI-features setting the owner already confirmed), or waiting on a later decision listed in the plan.
+
+Superseded by the prune, for the record:
+- Every "request indexing" line before Day 33: one request per page per change; repeating them does nothing (DAILY-PROMPT 11b C3). Today's list is in the day report.
+- Day 27c festival indexing requests: those URLs 301 to the hub since 19 Dec.
+- Day 33 decisions on DAILY-PROMPT 11, the build grep and priceValidUntil: done (v24 on 20 Dec; priceValidUntil pinned 20 Dec).
+- The Bitespeed 4.6, Trustpilot 4.2 and Updatrr 7-day items: fixed 20 Dec.
+- Sign-off lines per day: replaced by `SIGN-OFF-QUEUE.md`.
+
+---
+
+## 6. Open items for the owner
+
+- [ ] **Day 33:** request indexing of https://topedgeai.com/blog/bitespeed-alternative-shopify-india; sign off `2026-12-20/review/bitespeed-alternative-shopify-india.md`; post Medium `medium/2026-12-20-two-rto-rates.md`.
+- [ ] **Day 33 decision:** DAILY-PROMPT 11 and MISTAKES E5 say the December core update was not confirmed complete; the dashboard (read 20 Dec) says complete as of 18 Dec. Correct DAILY-PROMPT 11? Also widen the build log grep in DAILY-PROMPT 10 to `✖\|✘\|FAILED\|\[ERROR\]` (MISTAKES A9)?
+- [ ] **Day 33 decision (A11):** Offer `priceValidUntil` is today + 1 year, so 21 untouched pages change every build and go to IndexNow daily. Pin it to a fixed date (for example 2027-12-31) in the shared schema helper? It re-dates nothing visible but changes those pages once.
+- [ ] **Day 33 (Claude, own Fix slots):** stale Bitespeed rating "4.6 from 408/409/405" on /compare/bitespeed (compareRefresh.ts; compareCompetitors.ts is shared-date), /blog/bitespeed-pricing-india and /blog/best-shopify-app-for-abandoned-cart-recovery-india. Live is 4.4 from 410 (20 Dec).
+- [ ] **19 Dec (reference doc):** in Search Console > Settings, check that topedgeai.com is **included** under "Search generative AI features". Read only. If it is excluded, no page can appear in AI Overviews or AI Mode (`SEO-AEO-REFERENCE.md` 15 #8).
+- [ ] **19 Dec (reference doc), decision:** WebSite schema on 143 pages instead of only the home page, and the full Organization node on 194 pages (15 #1 and #2). Fix in one planned schema day, after 25 Dec? Also: author pages for each byline (15 #5)?
+- [ ] **Day 32:** request indexing of https://topedgeai.com/blog/best-shopify-marketing-apps and https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix; sign off both files in `2026-12-19/review/`.
+- [ ] **Day 32:** post the Medium article `medium/2026-12-19-read-the-plan-page-twice.md`.
+- [ ] **Day 32 (Claude, from 25 Dec):** the December core update ended about 18 Dec. From 25 Dec, title tests are allowed again: template-rejected ("WhatsApp Template Rejected? ..."), the chat button title held on Day 29, and the SOP rewrites in `2026-12-16/sop-sweep.md`.
+- [ ] **Day 31:** request indexing of https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify and https://topedgeai.com/blog/best-whatsapp-apps-for-shopify; sign off both files in `2026-12-18/review/`.
+- [ ] **Day 31:** post the Medium article `medium/2026-12-18-three-cart-messages.md` and its LinkedIn post; record YouTube demo 2 (cart recovery) from `2026-12-18/02-off-page.md` and send me the URL to embed on the cart recovery post (Day 38 Fix).
+- [ ] **Day 31 decision:** /blog/updatrr-alternative-shopify-india has a summary bullet "Updatrr Growth is the cheaper bill at 500 and 1,500 orders a month", which may clash with the #1 rule. It is a true price comparison; left for that post's own Fix day unless you want it reworded now.
+- [ ] **Day 30:** request indexing of https://topedgeai.com/blog/best-shopify-order-tracking-app and https://topedgeai.com/blog/interakt-pricing-india; sign off both files in `2026-12-17/review/`.
+- [ ] **Day 30 decision:** the site-wide Trustpilot badge (src/marketing/data/socialProof.json) still says 4.2 from 6 reviews (read 24 Nov). Trustpilot showed 4.3 from 8 on 16 and 17 Dec. Updating it changes every page with the badge and the landing pages, so it waits for your OK.
+- [ ] **Day 30 decision:** /compare/updatrr still says Updatrr's trial is 7 days (switch reason and FAQ in compareRefresh.ts); it is 30 days since at least 17 Dec. Editing that shared file re-dates every two-way compare board. Options: add a per-board date first, or accept the re-date.
+- [ ] **Day 30:** the TopEdge AI App Store listing shows one review text (1 Nov, "Delitech") while its review count reads 0. Check in the Partner Dashboard whether it is a pending or removed review.
+- [x] **Day 30:** decide the Day 31 Fix slot (marked Free). Done Day 31: ran Fix row 32 and the next New row; calendar row 31 failed the gate. Calendar New row 31 is /blog/ecommerce-sale-calendar-india-2027, which is informational, not buyer intent (DAILY-PROMPT 11b): keep it, or take the next buyer-intent row.
+- [ ] **Day 30:** send the CWILL partner ask and post the founder answer in `2026-12-17/02-off-page.md` if you agree.
+- [ ] **Day 29:** request indexing of https://topedgeai.com/blog/best-cod-app-for-shopify-india and https://topedgeai.com/blog/add-whatsapp-chat-button-shopify; sign off both files in `2026-12-16/review/`.
+- [ ] **Day 29:** send the two "include us" emails in `2026-12-16/02-off-page.md` if you agree (re-open each page first). If the Day 22 eChai email went out on 9 Dec with no reply, its one follow-up is due now.
+- [ ] **Day 29:** untracked files from another session are still in the folder and were left alone: launch-v4 and pixel4 / h4-m films and posters under public/marketing, `2026-12-06/07-directory-sheet-triage.md`, `2026-12-11/build-4..6.log`, and three files in `seo-audit/outreach/`. Commit or delete them yourself.
+- [ ] **Day 29, after the core update (Claude):** the SOP rewrites listed in `2026-12-16/sop-sweep.md`, and the chat button title test.
+- [ ] **Day 28b:** Request indexing in the order in `2026-12-15/indexing/REQUEST-INDEXING.md` (10 today, 10 tomorrow). It includes the two Day 28 URLs.
+- [ ] **Day 28b (Claude, 22 Dec):** inspect the seven pages in `2026-12-15/indexing/ROOT-CAUSE.md` section 1; the user canonical must be present.
+- [ ] **Day 28:** request indexing of https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify and https://topedgeai.com/blog/aisensy-pricing-india; sign off both files in `2026-12-15/review/`.
+- [ ] **Day 28, on 1 January 2027 (Claude):** remove the AiSensy year-end sale section, its FAQ sentences and the ₹3,424 line. Judge the new description on 29 December.
+- [ ] **Day 28:** paused ad C5 points to https://topedgeai.com/whatsapp-api/india, which is a 404. Change it before that ad is ever switched on.
+- [x] (owner, 14 Dec: "yes do two a day"; DAILY-PROMPT version 15) **Day 27b decision:** go to two pages a day (one New from the tool-pricing and best-tools pattern, one Fix) with the new-page brake in DAILY-PROMPT section 11? Plan: `2026-12-14/impressions/ROOT-CAUSE-AND-SCALE-PLAN.md`.
+- [ ] **Day 27c:** in Search Console, Request indexing for https://topedgeai.com/whatsapp-festival-templates/vasant-panchami, https://topedgeai.com/whatsapp-festival-templates/maha-shivaratri and https://topedgeai.com/whatsapp-festival-templates/holi (the next festivals). The other 18 wait for the 27 Dec review.
+- [ ] **Day 27d:** (1) ~~top up OpenSEO~~ owner declined 14 Dec; free tools instead (DAILY-PROMPT 5.3). Keep Google Ads (Keyword Planner) and Bing Webmaster signed in to Chrome so the daily run can read volume ranges. (2) Tell me what TopEdge AI does when a brand moves its number from another provider, and whether coexistence works for our customers; rows Day 44 and Day 46 wait on it.
+- [ ] **Day 27:** request indexing of https://topedgeai.com/blog/whatsapp-business-api-pricing-india; sign off `2026-12-14/review/whatsapp-business-api-pricing-india.md`.
+- [ ] **Day 27:** App Store review-ask follow-up is drafted in `2026-12-14/02-off-page.md`; send it yourself if you agree.
+- [ ] **Day 27 decision:** Medium sent 0 tracked visits and 0 signup clicks in 14 days (PostHog). Keep the daily Medium article, cut it to weekly, or stop? Next review Day 34.
+- [ ] **Day 27:** OpenSEO is down to 1 credit; keyword metrics and SERP calls stop until it is topped up. Google (Search Console) is still signed out in the built-in browser.
+- [ ] **Day 26:** request indexing of https://topedgeai.com/blog/shiprocket-engage-alternative and https://topedgeai.com/blog/wati-alternative-shopify-india; sign off `2026-12-13/review/` (2 files).
+- [ ] **Day 26 question:** the WATI post's FAQ 3 says "one WhatsApp number can only be connected to one platform at a time". Not re-verified; under Meta's new account model the account is shared rather than the number moved. Keep, soften, or drop?
+- [ ] **Day 26:** the Day 35 slot (22 Dec) is now free. Claude will propose a New post from the 9.4 reserve that day unless you name one.
+- [ ] **Day 26:** `seo-audit/outreach/directory-submissions.csv` and two other outreach files are untracked from another session; say whether to commit them, so the T1 directory work can go on.
+- [ ] **Day 25:** request indexing of https://topedgeai.com/pricing/meta-rates; sign off `2026-12-12/review/pricing-meta-rates.md`.
+- [x] (owner said yes in chat 12 Dec; shipped c7ea0bb, H1 now "Meta WhatsApp rates for India. We add ₹0.") **Day 25 decision:** the /pricing/meta-rates H1 ("Meta bills you directly. We add ₹0.") sits in the frozen hero and carries none of the searched words. Keep it, or allow one H1 change to "Meta WhatsApp rates for India, and what we add: ₹0"?
+- [ ] **By 1 Jan 2027 (Claude, on 31 Dec; done on the API pricing post 14 Dec):** Meta's USD India marketing rate becomes $0.009. Update the Dondy comparison in `src/marketing/lib/blogCalculators.ts` ("60% above $0.0118"), /pricing and the Dondy post, re-reading Dondy that day.
+- [ ] **Day 25 note:** the 11 Dec share-card commit (another session) moved lastmod and dateModified on /, /pricing and /customers for a metadata-only edit (og:image), which DAILY-PROMPT 4.8 treats as a false fresh date. Left as is today; say if you want those three pinned back.
+- [ ] **Day 25:** reconnect the OpenSEO connector (missing this session) and keep Claude in Chrome signed in, or Search Console stops the day again.
+- [ ] **Day 24:** request indexing of https://topedgeai.com/blog/interakt-alternative-shopify-india and https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation
+- [x] (owner, 19 Dec: "do it festival page"; done in bddb678) **Day 24 decision:** 21 of 25 festival template pages are not indexed (Google discovered and skipped them). Choose: keep and wait, merge into the hub with the 4 that are indexed, or noindex the 21. Claude recommends deciding on the Day 40 review with impressions data; no change without your yes.
+- [ ] **Day 24:** the cover of /blog/interakt-alternative-shopify-india shows a face. Is it a real person or AI-made?
+- [ ] **Day 24:** sign in to Google (Search Console) and Ahrefs in the built-in browser; both were signed out, so the Pages, Video indexing and Ahrefs issue lists could not be read.
+- [x] (Day 23 page indexed, crawled 10 Dec, checked 11 Dec) **Day 23:** request indexing of https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify (renamed from fake-cod-orders-shopify-india) and https://topedgeai.com/whatsapp-festival-templates/new-year; sign off `2026-12-10/review/fake-cod-orders-shopify-india.md`; post the Shopify Community reply in `2026-12-10/02-off-page.md` from your own account; top up OpenSEO (1 credit left), which per-page competitor SERPs need.
+- [ ] **Day 23 notes:** another session is editing /lp/suite (scripts/lp/suite.*, generate-landing-pages.mjs) and its local build stripped the te-track loader from /privacy, /terms and five LPs in the working tree. I left all of it uncommitted. Whoever commits that work must restore the loader first (live /privacy still has it).
+
+- [x] (indexed after the change, checked 10 Dec) **Day 22:** request indexing of https://topedgeai.com/blog/aisensy-alternative-shopify-india and https://topedgeai.com/whatsapp-festival-templates/christmas; sign off `2026-12-09/review/aisensy-alternative-shopify-india.md`; say whether the woman on the AiSensy cover is real or AI-made; send the eChai email in `2026-12-09/02-off-page.md` (to the address eChai publishes in its humans.txt) if you agree; publish the Medium draft `medium/2026-12-09-when-not-to-buy-cart-recovery.md`.
+- [ ] **Day 22 notes:** uncommitted work from another session sits in the tree (landing-page logo strips, HomeTrust, trust brand logos, launch film v4 and pixel clips, `te-track.js`, directory notes). I left it alone. All 25 festival pages share one em dash in the customer quote ("...on one stack — for a smart-home catalog..."); change it only if the quote allows.
+
+- [x] (indexed after the change, checked 10 Dec) **Day 21:** request indexing of https://topedgeai.com/blog/bitespeed-pricing-india and https://topedgeai.com/watch/topedge-ai-demo; sign off `2026-12-08/review/bitespeed-pricing-india.md`; say whether the person on the Bitespeed cover is real or AI.
+- [ ] **Day 21 decisions:** add "How did you hear about us?" at signup (app, not this repo)? Merge or noindex the festival pages Google has never crawled (19 on 8 Dec)?
+- [x] (indexed after the change, checked 10 Dec) **Day 20:** request indexing of https://topedgeai.com/blog/wati-pricing-india; send the two review asks in `2026-12-07/02-off-page.md`.
+- [x] (indexed after the change, checked 10 Dec) **Day 20b:** request indexing of https://topedgeai.com/compare/shopify-messaging.
+- [ ] **Day 16b sign-off (gate step 8):** read `seo-audit/2026-12-03/review/day-16b-four-pages.md` and the four live pages, write “Reviewed <name> <date>” at the top.
+- [x] Gallabox cover (3 Dec, 16c): owner’s image is live with the real logo. **H4 closed 5 Dec: the owner confirms TopEdge AI is a Meta Business Partner, so the badge stays wherever it appears and may be put back on this cover.** Previously the badge was left off; send the Meta partner directory link and it can go back.
+- [ ] Google Business Profile: create it from the draft in `2026-12-03/05-day-16b-owner.md` only if customers can visit the office.
+- [ ] **Day 16 sign-off (gate step 8):** read `seo-audit/2026-12-03/review/whatsapp-automation-for-shopify-merge.md` and the live pillar, write “Reviewed <name> <date>” at the top.
+- [ ] **Google Ads, before resuming campaign C5 Platform:** its ad lands on https://topedgeai.com/whatsapp-api/india, which returns 404 (curl, 3 Dec 2026). Change the final URL to a live page first.
+- [ ] Record YouTube demo 3 (COD to prepaid) from `2026-12-03/03-day-16-off-page.md`.
+- [ ] Request indexing: `2026-12-03/04-gsc-request-indexing.md` (the pillar first).
+- [x] Answered 3 Dec: keep /blog/what-is-ecommerce-automation-shopify-whatsapp separate (no merge into the pillar); revisit after the December core update settles.
+- [ ] **Day 14 sign-off (gate step 8):** read `seo-audit/2026-12-01/review/aisensy-pricing-india.md` and the live page, write “Reviewed <name> <date>” at the top.
+- [ ] **Cover images (H4 and gate step 10):** the AiSensy pricing cover (like several others) shows the unverified “Meta Business Partner” badge, a “Meta Markup +26%” card (the markup is AiSensy’s, not Meta’s) and a man’s photo. Is the photo a real founder? If not, or if the badge cannot be verified, approve new covers without them.
+- [ ] **App Store review (urgent to read):** the built-in browser is signed in to the Delitech Smart Home Shopify store, and our App Store listing shows a Delitech review (“recovering about 35% of our abandoned carts”, “flipping over 40% of our COD orders into prepaid”) with “Edit my review”, while the public rating still shows 0. If anyone at TopEdge AI wrote or prompted it from that store, it breaks Shopify’s review rules and Google’s fake-review guidance: remove it. Its numbers are not used anywhere on the site.
+- [ ] Sign in to Ahrefs again in the built-in browser (signed out 1 Dec). Search Console was readable on 1 Dec after a first sign-in screen.
+- [ ] Next deploy (Claude): `scripts/generate-content-dates.mjs` moves /pricing and /customers lastmod (and the pricing schema dateModified) whenever their page file changes, even for a share-image-only edit like Day 14’s. Pin those dates to content changes so a metadata edit does not look like a fresh page.
+- [ ] Off-page Day 14: AlternativeTo is already submitted (29 Oct, pending review, not editable; add the optional Developer field if the form allows); fix the four SaaSHub errors with the text in `2026-12-01/03-day-14-off-page.md`.
+- [ ] Request indexing: `2026-12-01/04-gsc-request-indexing.md` (the AiSensy pricing post first).
+- [ ] Decide (open since 27 Nov, reconfirmed by the 1 Dec people-first re-run): the three-way and four-way compare boards share 50 to 59% of their passages. Merge the three-way into the four-way with a 301, or keep both.
+
+- [x] M15 home LCP image priority: owner said yes 30 Nov; shipped the same day.
+- [ ] **Sign off today’s pages (new gate step 8):** read each file in `seo-audit/2026-11-30/review/` and the live page, write “Reviewed <name> <date>” at the top.
+- [x] **H4 closed, 5 Dec 2026 (owner, in chat): TopEdge AI is a Meta Business Partner. The badge stays everywhere.** Was: is TopEdge AI listed in Meta’s partner directory? If not, the “Meta Business Partner” and “WhatsApp Business Partner” badges (footer on every page, /customers, proof wall, several blog covers) must come off. An unverified partnership is the misleading-claims risk in Google’s spam policies.
+- [ ] Optional (30 Nov): the “Blocked by robots.txt” email is partners.topedgeai.com/signup, which is meant to stay out of Google. Nothing to fix on topedgeai.com. If you want the bucket empty instead, whoever runs the partner portal’s nginx can let Google fetch /signup (it already says noindex); it would then move to “Excluded by noindex”. Do not click Validate fix.
+- [ ] Connect the OpenSEO connector to Claude again (missing on 30 Nov) and sign in to Ahrefs in the built-in browser (signed out 30 Nov).
+- [ ] **Before 12 May 2027 (DPDP):** add `'IN'` to `CONSENT_REGIONS` in `src/marketing/lib/tracking/classify.ts` and the matching `Asia/(Kolkata|Calcutta)` zone to the time-zone regex in `scripts/lp/attribution.js` (the unit test fails if they disagree). That turns the cookie banner on for India with no other change. Added 29 Nov 2026 with the tracking layer (`docs/tracking-plan.md`).
+- [ ] Tracking setup (29 Nov 2026): in PostHog project settings turn on cookieless server hash mode, heatmaps and exception capture; create a personal API key with Query Read and put it in the API server env (`POSTHOG_PERSONAL_API_KEY`, `POSTHOG_PROJECT_ID`). Mark your own browsers with `?te_internal=1`.
+- [x] Sign in to Ahrefs in the built-in browser (done 19 Nov; health 100, AI Discoverability 87; signed out again by 20 Nov).
+- [ ] Send the 3 emails from Day 3, 18 Nov (`2026-11-18/01-day-3-outreach-drafts.md`).
+- [x] App Store name: verified 19 Nov as "TopEdge AI: WA COD & Cart".
+- [ ] Send the 3 App Store review asks in `2026-11-19/01-day-4-review-asks.md` and mark them sent; follow up once after 7 to 10 days.
+- [ ] Request indexing (Search Console) for the Day 4 URLs listed in the Day 4 report.
+- [ ] Decide: Ahrefs AI Discoverability counts 78 "article" pages without Article schema. Recommendation: leave it (docs already have TechArticle; features are product pages). Say if you want TechArticle also typed as Article for Ahrefs.
+- [ ] Bing Webmaster Tools: import the site from Search Console (IndexNow pings already reach Bing). Steps: `2026-11-20/02-day-5-owner-actions.md`.
+- [x] Sign in to Ahrefs again (done 20 Nov afternoon: health 100, AI Discoverability 98).
+- [x] Festival pages: owner chose to fix all 25 (20 Nov). Website boilerplate cut the same day.
+- [ ] Decide: rewrite the festival template copy in the dashboard catalog first, then re-vendor to the website (`2026-11-20/02-day-5-owner-actions.md` section 4). Without it the 25 pages keep sharing the same four messages.
+- [ ] Decide: an optional "How we write these guides" note on /about, and which blog cover images are AI-generated (`2026-11-20/01-google-ai-content-guidance.md` section 6).
+- [x] Decided 3 Dec: keep /blog/what-is-ecommerce-automation-shopify-whatsapp separate (proposed 10 Nov).
+- [ ] Brand sentence: canonical sentence vs the 15 Nov category line (canonical sentence is in no src file).
+- [ ] Profit calculator: build or not (was old Day 9).
+- [ ] Submit SourceForge, productgrowth.in and CostBench listings with the copy in `2026-11-22/01-day-6-owner-actions.md`.
+- [x] Click400 Technologies Partner Directory link supplied by the owner (22 Nov); entry updated with Select tier, 2021, verified clients.
+- [ ] Request indexing in batches of about 10 a day from `2026-11-22/02-gsc-request-indexing.md` (54 URLs).
+- [ ] Decide: home title and H1 still say "WhatsApp App for Shopify India" while the new positioning is the all-in-one D2C suite, and /whatsapp-app-for-shopify now owns that keyword. Recommendation: move the home title and H1 to the suite, as one change, and watch Search Console for 2 weeks.
+- [ ] Day 7 decisions (`2026-11-24/01-day-7-owner-actions.md` section 2): Getgabs at #11, /compare/getgabs title ("USD Entry" is now false), singular keyword in the locked best-apps title, rahuldsarker.co paused.
+- [ ] Record YouTube demo 1 (COD confirmation) from the outline in `2026-11-24/01-day-7-owner-actions.md`.
+- [ ] Ahrefs project settings: exclude dash.topedgeai.com from the crawl scope (removes about 100 intended noindex/no-H1 rows from the warnings). Settings change, owner only.
+- [ ] Request indexing: `2026-11-24/02-gsc-request-indexing.md` batch 1 today, batch 2 tomorrow.
+- [x] Sign in to Ahrefs again in the built-in browser (done 25 Nov; health 100, 0 errors).
+- [ ] Open the Day 8 pages on your own phone (Track D asks for a real phone): /shopify-whatsapp-order-notifications, /compare/bitespeed, /blog/best-shopify-app-for-abandoned-cart-recovery-india.
+- [ ] Request indexing: `2026-11-25/04-gsc-request-indexing.md` (10 URLs, the new page first).
+- [ ] Decide: claim the free PickYourApp profile (account creation, owner only). Do not take the "backlink exchange" offered on the same page.
+- [ ] Decide: the unsourced BYOK AI estimate (₹0.10 to ₹0.30 per AI reply; ₹6,000 to ₹18,000 a year in the Updatrr post) still on capability boards. Same decision as M8 (which AI providers, and whether we can state a cost).
+- [ ] Decide (open since 24 Nov): keep or revert the framed heroes on pages other than home and the feature pages (features hub, pricing, customers, about, contact, services, compare, tools, templates).
+- [ ] Update the account blog SOP skill text (sections 5 and 7) to match: FAQs always open, Direct answer plain solid yellow, no code font.
+- [ ] Sign in to Ahrefs again in the built-in browser (26 Nov: "signed out because this account is being used on another device").
+- [ ] G2: edit the claimed listing description (unsourced "up to 5x" claim, no canonical sentence); suggested text in `2026-11-26/03-day-9-off-page.md`.
+- [ ] Crunchbase: open crunchbase.com/organization/topedge-ai yourself (bot check blocks Claude) and check description, founders and website.
+- [ ] Request indexing: `2026-11-26/04-gsc-request-indexing.md` (8 URLs, the new RTO page first).
+- [x] Answered 26 Nov: owner says TopEdge AI never bought links. The spam domains are unsolicited; disavow stays on hold unless a manual action appears. Original question: did TopEdge AI ever pay for a backlink, DR or guest-post package (April to September 2026)? Ahrefs shows hundreds of SPAM link-farm domains first seen then. No: keep the disavow on hold. Yes: those domains get disavowed (`2026-11-26/06-referring-domains-plan.md` section 2).
+- [x] Confirmed by the owner on 5 Dec 2026: keep the "Meta Business Partner" badge (H4 closed); it is also printed inside blog cover images, starting with the RTO post cover.
+- [ ] Send the 2 list-inclusion drafts and paste the directory text in `2026-11-26/06-referring-domains-plan.md` section 5; send the 24 Nov correction requests to the spa and salon listings that use topedgeai.com as their website.
+- [ ] Decide on rahuldsarker.co (link-exchange partner): its site returns 402 "Payment required" to readers on 26 Nov; it is linked twice from /blog/shopify-seo-experts.
+- [ ] Day 3 emails (martech.zone, thed2cpulse, lilachbullock): were they ever sent? If yes, give the date and the follow-ups get drafted (7 to 10 days after it); if not, they are first emails and get re-read before sending (`2026-11-27/03-day-10-off-page.md`).
+- [ ] Request indexing: `2026-11-27/04-gsc-request-indexing.md` (7 URLs, the integration page and the COD to prepaid post first).
+- [ ] Decide (M13): replace framer-motion in `App.tsx` (route fade) and `MarketingNavbar.tsx` (menu animations) with CSS or LazyMotion so the 238 KB animations chunk stops loading on every page. The menus would look the same or very close; say yes or no.
+- [ ] Decide: `/compare/topedge-vs-wati-vs-aisensy` and the four-way board both rank for "wati vs aisensy" (12 @ 28.1 and 62 @ 32.5 over 3 months). The 10 Nov plan proposed a 301 from the three-way to the four-way board. Rival-vs-rival query, so low value either way; merge or keep.
+- [ ] Gupshup capability board: the "Flow executions ... billed on a pay-per-use enterprise model" cell (September reading) is not supported by Gupshup's pricing page on 27 Nov, which lists one pay-as-you-go plan billed per message. The board is unchanged by rule; say if that cell should be removed.
+- [ ] Sign in to Ahrefs again in the built-in browser (27 Nov: "sessions exceeded").
+- [ ] Search Console: resubmit https://topedgeai.com/sitemap.xml (Sitemaps report), then request indexing about 10 URLs a day from `2026-11-27/05-gsc-request-indexing-full-site.md` (batch 0 first).
+- [ ] Request indexing: `2026-11-28/04-gsc-request-indexing.md` (5 URLs, the Bitespeed post first).
+- [ ] Record YouTube demo 2 (cart recovery) from the script in `2026-11-28/03-day-11-off-page.md`.
+- [ ] Sign in to Ahrefs again in the built-in browser (28 Nov: "used on another device").
+- [ ] Decide: the Bitespeed post now quotes QuickReply's and ChatMitra's Bitespeed figures (about $250 to $500), labelled as competitor claims Bitespeed does not confirm. The compare board shows none. Keep them, or remove them so the post only says "not published".
+- [x] Bitespeed post cover shows the "Meta Business Partner" badge. Correct: H4 closed 5 Dec 2026, the badge stays.
+- [ ] Request indexing: `2026-11-28/05-gsc-request-indexing-11b.md` (28 URLs in three batches of about 10; it includes the 5 from the first deploy).
+- [ ] Approve or skip: add the landing-page keywords to the weekly OpenSEO rank tracker (whatsapp app for shopify, shopify cod app, rto reduction, shopify whatsapp order notifications, whatsapp abandoned cart recovery app). Adds a recurring credit cost per weekly check; I will show the estimate before adding.
+- [ ] PostHog: create a "Signed up" action (pageview of /signup or the dashboard signup event) so Web analytics shows which search pages lead to signups. Settings change, owner only.
+- [ ] Request indexing: `2026-11-29/04-gsc-request-indexing.md` (8 URLs, the RTO benchmark post first).
+- [ ] Send the 3 list emails in `2026-11-29/03-day-12-off-page.md` (Logbase, Sumtracker, then Presta) and mark them sent. Do not send the 26 Nov OrangeMantra draft as written: Getgabs is back on the App Store.
+- [ ] Decide (M14): the /features templates move after first paint (layout wrapper drops 64 px, then a lazy logo strip grows). Fixing it means reserving that space in the area next to the frozen feature heroes, without changing how they look. Say yes and it goes on a Track D day; until then those pages keep the blocking stylesheet.
+- [ ] Note (no action needed unless you want it): without WebGL the home page falls to the error screen in a browser; visitors still see the prerendered page, so it is masked. A fix touches the home hero, which is frozen.
+- [x] The RTO benchmark cover carries the "Meta Business Partner" badge. Correct: H4 closed 5 Dec 2026, the badge stays.
+

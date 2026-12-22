@@ -1,0 +1,17 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-12",
+ "results": [
+  {
+   "route": "/pricing/meta-rates",
+   "hard": [
+    "h1: \"Meta bills you directly. We add ₹0.\" → \"Meta WhatsApp rates for India. We add ₹0.\""
+   ],
+   "soft": [],
+   "words": [
+    1188,
+    1189
+   ]
+  }
+ ]
+}

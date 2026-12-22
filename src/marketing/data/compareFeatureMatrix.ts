@@ -50,17 +50,18 @@ export const LEGACY_COMPARE_FEATURE_MATRIX: CompareFeatureRow[] = [
     name: 'WhatsApp Template Message Markup %',
     description: 'What you pay above Meta’s base WhatsApp conversation rates.',
     topedge: '0% markup, billing direct on Meta',
-    wati: 'Platform usage charges applied above Meta base rates',
-    aisensy: 'Platform usage charges applied above Meta base rates',
-    interakt: 'Shopify App sub + Meta conversation charges (FB actuals)',
+    wati: 'Own India rate card, dated 1 Oct 2026: Growth ₹1.0357 per marketing and ₹0.1495 per utility message, 20% and 30% above Meta’s ₹0.8631 and ₹0.1150. Pro and Business cards are lower. Marketing rate re-read 24 Nov 2026',
+    aisensy: 'Published India rates: ₹1.09 marketing, ₹0.145 utility, authentication and service (after 1,000 free service), about 26% above Meta’s ₹0.8631 and ₹0.1150. Read 24 Nov 2026',
+    interakt: 'Published India rates on Growth: ₹0.958 marketing, ₹0.150 utility, about 11% and 30% above Meta’s ₹0.8631 and ₹0.1150. Advanced ₹0.949 and ₹0.140. Only Enterprise lists no markup. Read 24 Nov 2026',
     bitespeed: 'Meta conversation fees on top of USD plan, verify live',
   },
   {
     id: 'ai-llm',
     name: 'AI LLM Integration / AI Messages',
     description: 'How AI replies are powered and what they cost per conversation.',
-    topedge: 'BYOK & built-in RAG pipeline, optimised token usage est. ₹0.2-₹0.3 / message',
-    wati: 'Requires Astra / higher-tier plan',
+    topedge:
+      'BYOK & built-in RAG pipeline, optimised token usage est. ~₹0.10-₹0.30 per AI message',
+    wati: '1 Astra AI agent and 2,000 Wati AI credits a month on Growth, 2 agents and 5,000 credits on Pro; more credits are a paid add-on. Read 24 Nov 2026',
     aisensy: 'Per-message AI add-on fee structure',
     interakt: 'AI Agents on Enterprise App (~$99) or ~$74.99 add-on on Growth/Advanced',
     bitespeed: 'AI chatbot & AI marketing agent ~$100/mo add-ons each (1k then ~$0.05)',
@@ -112,7 +113,7 @@ export const LEGACY_COMPARE_FEATURE_MATRIX: CompareFeatureRow[] = [
     id: 'cod-prepaid',
     name: 'Cash On Delivery → Prepaid Funnel Builder',
     description: 'Convert COD risk into prepaid checkouts from WhatsApp.',
-    topedge: 'Shopify-native checkout (GoKwik & other checkout partners compatible)',
+    topedge: 'Shopify-native checkout (GoKwik & other checkout partners compatible). COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     wati: 'Requires manual developer API setup',
     aisensy: 'Requires API setup to map payment links to WhatsApp templates',
     interakt: 'WhatsApp Pay COD → prepaid (Razorpay / PayU), documented',
@@ -177,7 +178,7 @@ export const LEGACY_COMPARE_FEATURE_MATRIX: CompareFeatureRow[] = [
     name: 'Chatflow Execution Cap',
     description: 'How many chatbot / flow runs you get before hitting plan limits.',
     topedge: 'Unlimited flow execution on all plans',
-    wati: 'Capped by monthly plan trigger limits',
+    wati: '1,000, 2,000 or 5,000 free automation triggers a month on Growth, Pro and Business, then a paid add-on. Read 24 Nov 2026',
     aisensy: 'Capped by purchased credit / subscription tiers',
     interakt: 'Plan / API rate limits (e.g. ~600 msg/min on Advanced App)',
     bitespeed: 'Conversation & AI conversation meters on plans / add-ons',
@@ -193,15 +194,15 @@ export const THREE_WAY_FEATURE_MATRIX: ThreeWayFeatureRow[] = [
     id: 'template-markup',
     name: 'WhatsApp API Template Message Markup %',
     topedge: '0% WhatsApp markup (Direct Meta API Billing)',
-    wati: 'Platform usage charges applied above Meta base rates',
-    aisensy: 'Platform usage charges applied above Meta base rates',
+    wati: 'Own India rate card, dated 1 Oct 2026: Growth ₹1.0357 per marketing and ₹0.1495 per utility message, 20% and 30% above Meta’s ₹0.8631 and ₹0.1150. Pro and Business cards are lower. Read 7 Nov 2026',
+    aisensy: 'Published India rates: ₹1.09 marketing, ₹0.145 utility, authentication and service (after 1,000 free service), about 26% above Meta’s ₹0.8631 and ₹0.1150. Read 7 Nov 2026',
   },
   {
     id: 'ai-llm',
     name: 'Generative AI Chat messages',
     topedge:
-      'Bring Your Own Key (BYOK) & Built-in RAG Pipeline (Optimized token usage est. ₹0.1-₹0.3 per AI response, depends on selected AI Model)',
-    wati: 'Requires Astra / Higher Tier Plan for AI capabilities',
+      'Bring Your Own Key (BYOK) & Built-in RAG Pipeline (Optimized token usage est. ~₹0.10-₹0.30 per AI response, depends on selected AI Model)',
+    wati: '1 Astra AI agent and 2,000 Wati AI credits a month on Growth, 2 agents and 5,000 credits on Pro; more credits are a paid add-on. Read 7 Nov 2026',
     aisensy: 'Per-message AI add-on fee structure',
   },
   {
@@ -244,7 +245,7 @@ export const THREE_WAY_FEATURE_MATRIX: ThreeWayFeatureRow[] = [
     id: 'cod-prepaid',
     name: 'COD to Prepaid Conversion Funnel',
     topedge:
-      'Shopify-native checkout integration (Compatible with 3rd-party checkouts like GoKwik)',
+      'Shopify-native checkout integration (Compatible with 3rd-party checkouts like GoKwik). COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     wati: 'Requires manual developer APIs setup',
     aisensy: 'Requires API setup to map payment links to WhatsApp templates.',
   },
@@ -296,7 +297,7 @@ export const THREE_WAY_FEATURE_MATRIX: ThreeWayFeatureRow[] = [
     id: 'flow-cap',
     name: 'Chatbot Session / Flow Execution Cap',
     topedge: 'Unlimited flow execution on all plans',
-    wati: 'Capped by monthly plan trigger limits',
+    wati: '1,000, 2,000 or 5,000 free automation triggers a month on Growth, Pro and Business, then a paid add-on. Read 7 Nov 2026',
     aisensy: 'Capped by purchased credit / subscription tiers',
   },
 ];
@@ -304,17 +305,27 @@ export const THREE_WAY_FEATURE_MATRIX: ThreeWayFeatureRow[] = [
 /** TopEdge Ai vs WATI — verbatim board. */
 export const WATI_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
+    id: 'subscription',
+    label: 'Subscription Model',
+    description:
+      'Entry cost and trial, as published. The row every buyer opens first, and the one most boards leave out.',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
+    competitor:
+      '7-day free trial, then ₹2,699, ₹5,799 or ₹16,799 a month billed quarterly (₹2,999, ₹6,499, ₹18,499 billed monthly). Pro and Business include 5 users, then ₹1,299 or ₹2,199 per extra user. Read 7 Nov 2026',
+  },
+  {
     id: 'template-markup',
     label: 'WhatsApp API Template Message Markup %',
     topedge: '0% WhatsApp API markup (Direct Meta API Billing on your own Meta Business Account)',
-    competitor: 'Platform usage charges applied above Meta base rates',
+    competitor: 'Own India rate card, dated 1 Oct 2026: Growth ₹1.0357 per marketing and ₹0.1495 per utility message, 20% and 30% above Meta’s ₹0.8631 and ₹0.1150. Pro and Business cards are lower. Read 7 Nov 2026',
   },
   {
     id: 'ai-llm',
     label: 'AI messages cost',
     topedge:
       'Bring Your Own Key (BYOK) with native RAG pipeline (Lower token cost est.~₹0.10-₹0.30 per AI message, depends on AI model)',
-    competitor: 'Requires Astra / Higher Tier Plan for AI capabilities',
+    competitor: '1 Astra AI agent and 2,000 Wati AI credits a month on Growth, 2 agents and 5,000 credits on Pro; more credits are a paid add-on. Read 7 Nov 2026',
   },
   {
     id: 'store-pixel',
@@ -351,7 +362,7 @@ export const WATI_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
     id: 'cod-prepaid',
     label: 'Automated COD-to-Prepaid Funnel',
-    topedge: 'Shopify-native checkout compatibility (Supports GoKwik & other checkouts)',
+    topedge: 'Shopify-native checkout compatibility (Supports GoKwik & other checkouts). COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     competitor: 'Requires custom developer API setup and webhook mapping',
   },
   {
@@ -397,12 +408,22 @@ export const WATI_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     id: 'flow-cap',
     label: 'Automation Session Execution Limits',
     topedge: 'Unlimited workflow execution across all plans',
-    competitor: 'Capped by monthly trigger.',
+    competitor: '1,000, 2,000 or 5,000 free automation triggers a month on Growth, Pro and Business, then a paid add-on. Read 7 Nov 2026',
   },
 ];
 
 /** TopEdge Ai vs AiSensy — verbatim board. */
 export const AISENSY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
+  {
+    id: 'subscription',
+    label: 'Subscription Model',
+    description:
+      'Entry cost and trial, as published. The row every buyer opens first, and the one most boards leave out.',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
+    competitor:
+      'Platform plan plus Meta conversation charges and metered AI credits; confirm the current India tier on aisensy.com, which is not fixed per order volume',
+  },
   {
     id: 'template-markup',
     label: 'WhatsApp API Message Markup',
@@ -410,7 +431,7 @@ export const AISENSY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
       'Direct Meta conversation rate card vs. platform per-message delivery markups for WhatsApp marketing campaigns.',
     topedge:
       '0% WhatsApp API platform markup (Direct Meta API Billing on your Meta Business Account)',
-    competitor: 'Platform usage charges applied on top of base Meta conversation rates',
+    competitor: 'Published India rates: ₹1.09 marketing, ₹0.145 utility, authentication and service (after 1,000 free service), about 26% above Meta’s ₹0.8631 and ₹0.1150. Read 7 Nov 2026',
   },
   {
     id: 'ai-llm',
@@ -458,7 +479,7 @@ export const AISENSY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description:
       'Automated post-checkout messaging sequences designed to convert cash-on-delivery orders to prepaid status across custom checkout stacks.',
     topedge:
-      'Shopify-native checkout integration (Fully compatible with 3rd-party checkout stacks like GoKwik)',
+      'Shopify-native checkout integration (Fully compatible with 3rd-party checkout stacks like GoKwik). COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     competitor:
       'Requires API integration and manual mapping of payment links to WhatsApp templates',
   },
@@ -517,9 +538,10 @@ export const BITESPEED_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
     id: 'subscription',
     label: 'Subscription Model',
-    topedge: '14 Days free trial, then starts from ~₹1,800',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
     competitor:
-      'Requires stores to generate a minimum of ₹5,00,000 MRR to qualify for onboarding, with baseline plans starting at ~₹15,000/month',
+      'No plan prices published: bitespeed.co/pricing redirects to a demo request, and the Shopify listing reads “Free to install. Additional charges may apply.” (read 25 Nov 2026)',
   },
   {
     id: 'template-markup',
@@ -529,7 +551,7 @@ export const BITESPEED_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       '0% WhatsApp API platform markup (Direct Meta API Billing on your Meta Business Account)',
     competitor:
-      'Platform usage charges and conversation markup fees applied on top of base Meta conversation rates',
+      'No per-message rate published on bitespeed.co or its Shopify listing (read 25 Nov 2026); ask for it in writing',
   },
   {
     id: 'ai-llm',
@@ -592,7 +614,7 @@ export const BITESPEED_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description:
       'Automated post-checkout messaging sequences designed to convert cash-on-delivery (COD) orders to prepaid status.',
     topedge:
-      'Flexible Native integration for Shopify and 3rd-party checkout stacks (GoKwik, Razorpay, etc.)',
+      'Flexible Native integration for Shopify and 3rd-party checkout stacks (GoKwik, Razorpay, etc.). COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     competitor: 'Native',
   },
   {
@@ -634,40 +656,50 @@ export const BITESPEED_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
 /** TopEdge vs Zoko — verified against zoko.io/pricing (Sep 2026). */
 export const ZOKO_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
+    id: 'subscription',
+    label: 'Subscription Model',
+    description:
+      'Entry cost and trial, as published. The row every buyer opens first, and the one most boards leave out.',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
+    competitor:
+      'Starter $49.99 · Plus $79.99 · Elite $139.99 a month in USD (zoko.io, 25 Nov 2026), shown as about ₹4,645 · ₹7,432 · ₹13,007 on its Shopify listing. 7-day trial',
+  },
+  {
     id: 'template-markup',
     label: 'WhatsApp conversation economics',
     description: 'How platform fees sit on top of Meta rates.',
-    topedge: '0% markup; Meta pass-through; flat INR plan by Shopify orders',
+    topedge: '0% markup; Meta pass-through; flat plan by Shopify orders',
     competitor:
-      'Starter: ~$0.015/conversation markup (zoko.io). Plus/Elite/Max: included conversation buckets then overage rates',
+      'Meta’s rate card, paid to Meta. Starter adds $0.015 per conversation; Plus includes 5,000 and Elite 100,000 conversations, then overage',
   },
   {
     id: 'ai-llm',
     label: 'AI / auto order agents',
     description: 'How AI replies and order collection are priced.',
-    topedge: 'BYOK + RAG on core plans (~₹0.2–₹0.3 / message)',
-    competitor: 'AI agents billed per resolution (e.g. ~$0.09/resolution on Guru/WISMO; Sello % of order value) — verify live',
+    topedge: 'BYOK + RAG on core plans (est. ~₹0.10-₹0.30 per AI message)',
+    competitor: 'AI agents are add-ons: $24.99/month plus $0.09 per resolution, or $24.99/month plus 3% of order value for the order-taking agent (25 Nov 2026)',
   },
   {
     id: 'intent-routing',
     label: 'Intent routing',
     description: 'Route chats without burning LLM tokens on every message.',
     topedge: 'Native algorithmic intent detection',
-    competitor: 'Flows + AI agents; intent engine depth verify live',
+    competitor: 'Flows and AI agents; no separate intent engine listed on zoko.io/pricing',
   },
   {
     id: 'unified-identity',
     label: 'Unified customer identity',
     description: 'Merge phones, emails, and orders into one profile.',
     topedge: 'Native built-in',
-    competitor: 'Shopify sync + inbox contacts; multi-number merge depth verify live',
+    competitor: 'Customer tags and segments on every plan; no identity merge listed on zoko.io/pricing',
   },
   {
     id: 'cod-prepaid',
     label: 'COD confirm & COD → prepaid',
     description: 'India COD risk tools on WhatsApp.',
-    topedge: 'Native journeys + Shopify checkout partners',
-    competitor: 'Essential free flows include double-confirm COD and convert COD → prepaid (zoko.io)',
+    topedge: 'Native journeys + Shopify checkout partners. COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
+    competitor: 'Free essential flows on every plan include double-confirm COD and convert COD to prepaid. Reconfirmation with auto-cancel is a $5.99 premium flow',
   },
   {
     id: 'warranty',
@@ -682,46 +714,56 @@ export const ZOKO_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description: 'Visual automation for recovery and support.',
     topedge: 'Visual journeys + Flow Builder, unlimited runs on all plans',
     competitor:
-      '11 essential ecommerce flows free; custom/premium flows ~$5.99/mo each + step fair-use overage',
+      '11 essential ecommerce flows free; premium and custom flows $5.99 a month each',
   },
   {
     id: 'flow-cap',
     label: 'Execution / conversation meters',
     description: 'What spikes during festival or sale traffic.',
     topedge: 'Plan priced on Shopify order volume; Meta fees separate',
-    competitor: 'Conversation buckets/markup + FlowHippo step fair use (500K steps then overage)',
+    competitor: 'Conversation fee on Starter, buckets on Plus and Elite; 500K flow steps a month included, then $0.0002 a step',
   },
   {
     id: 'ecommerce-analytics',
     label: 'Ecommerce analytics',
     description: 'Recovery ₹ and store metrics operators actually use.',
     topedge: 'Native ecommerce / P&L style analytics',
-    competitor: 'Detailed analytics listed; depth vs TopEdge P&L verify live',
+    competitor: 'Detailed analytics listed on every plan; no profit and loss view listed',
   },
   {
     id: 'india-payments',
     label: 'India payment / commerce hooks',
     description: 'UPI / Razorpay / in-chat commerce patterns.',
     topedge: 'Shopify checkout partners + WhatsApp journeys',
-    competitor: 'Strong India commerce positioning (UPI/Razorpay, catalog, CTWA) — verify live',
+    competitor: 'WhatsApp Catalog and Click-to-WhatsApp ads on every plan; an AI agent takes orders and collects payment in chat',
   },
 ];
 
 /** TopEdge vs Getgabs — verified against getgabs.com/pricing + Shopify App Store listing. */
 export const GETGABS_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
+    id: 'subscription',
+    label: 'Subscription Model',
+    description:
+      'Entry cost and trial, as published. The row every buyer opens first, and the one most boards leave out.',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
+    competitor:
+      'Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month on getgabs.com; its Shopify App Store listing is free to install with Plus about ₹1,018 and Pro about ₹5,462 a month (both read 3 Dec 2026)',
+  },
+  {
     id: 'template-markup',
     label: 'Meta markup',
     description: 'Platform fee above Meta conversation rates.',
     topedge: '0% markup; Meta pass-through',
-    competitor: 'Claims 0% Meta markup on getgabs.com; platform subscription billed separately (USD)',
+    competitor: '0% Meta markup on every plan, with Meta’s ₹0.8631 / ₹0.115 India rates listed on getgabs.com (3 Dec 2026); subscription billed separately',
   },
   {
     id: 'ai-llm',
     label: 'AI chatbot',
     description: 'AI replies included vs metered.',
     topedge: 'BYOK + RAG on core plans',
-    competitor: 'AI AnswerNode included on website plans with crawl limits / add-ons — verify live',
+    competitor: 'AI AnswerNode included on website plans with crawl limits / add-ons (verify live)',
   },
   {
     id: 'unified-identity',
@@ -734,7 +776,7 @@ export const GETGABS_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     id: 'cod-prepaid',
     label: 'COD → prepaid conversion',
     description: 'Distinct COD risk conversion, not only COD confirm texts.',
-    topedge: 'Native COD → prepaid journeys with checkout partners',
+    topedge: 'Native COD → prepaid journeys with checkout partners. COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     competitor: 'COD verification / confirmations listed; COD→prepaid builder depth verify live',
   },
   {
@@ -762,7 +804,7 @@ export const GETGABS_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     id: 'flow-cap',
     label: 'Plan meters',
     description: 'What you hit as volume grows.',
-    topedge: 'Order-volume INR plans',
+    topedge: 'Order-volume plans: INR on topedgeai.com, USD on the Shopify App Store',
     competitor: 'Broadcast / widget / agent / crawl limits by USD tier',
   },
   {
@@ -770,17 +812,27 @@ export const GETGABS_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     label: 'Entry pricing',
     description: 'Cost to start.',
     topedge: 'Launch ₹1,999/mo (published INR)',
-    competitor: 'Free to install on Shopify; paid from ~$11–$15/mo (App Store / getgabs.com — verify live)',
+    competitor: 'From ₹699/mo on getgabs.com, or Plus about ₹1,018/mo through its Shopify App Store listing (3 Dec 2026)',
   },
 ];
 
 /** TopEdge vs Kanal — verified against getkanal.com/pricing (EUR). */
 export const KANAL_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
+    id: 'subscription',
+    label: 'Subscription Model',
+    description:
+      'Entry cost and trial, as published. The row every buyer opens first, and the one most boards leave out.',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
+    competitor:
+      'Pro €89 · Scale €149 · Business €350 · Agency €1,900 per month (26 Nov 2026), billed in EUR on its site or $89 / $149 in USD through Shopify, so the India cost moves with the exchange rate',
+  },
+  {
     id: 'template-markup',
     label: 'Pricing currency / model',
     description: 'How the platform fee is published.',
-    topedge: 'Flat INR Launch / Growth / Scale by Shopify orders',
+    topedge: 'Launch / Growth / Scale by Shopify orders: INR from ₹1,999 on topedgeai.com, USD from $19 on the Shopify App Store',
     competitor: 'EUR plans from Pro €89/mo (getkanal.com/pricing); Meta fees separate',
   },
   {
@@ -788,7 +840,7 @@ export const KANAL_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     label: 'AI agent',
     description: 'Where AI unlocks.',
     topedge: 'BYOK + RAG on core plans',
-    competitor: 'AI Agent on Scale+ (€149+) — verify live',
+    competitor: 'AI agent on Scale (€149) and above (read 26 Nov 2026)',
   },
   {
     id: 'klaviyo',
@@ -801,8 +853,8 @@ export const KANAL_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     id: 'cod-prepaid',
     label: 'India COD workflows',
     description: 'COD confirm and COD → prepaid for Indian D2C.',
-    topedge: 'Native COD journeys for India checkout patterns',
-    competitor: 'No India-specific COD positioning found on public marketing',
+    topedge: 'Native COD journeys for India checkout patterns. COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
+    competitor: 'Its Shopify listing names order confirmation on WhatsApp and COD verification (26 Nov 2026); no COD to prepaid flow named on its pricing page or listing',
   },
   {
     id: 'unified-identity',
@@ -836,7 +888,7 @@ export const KANAL_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     id: 'india-focus',
     label: 'India / INR positioning',
     description: 'Built for Indian D2C operators.',
-    topedge: 'India-first: INR pricing, COD, Meta gating',
+    topedge: 'India-first: INR pricing on topedgeai.com, COD, Meta gating',
     competitor: 'Global / multi-market WhatsApp marketing (EUR)',
   },
 ];
@@ -844,25 +896,35 @@ export const KANAL_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
 /** TopEdge vs Dondy — verified Sep 21 2026 against apps.shopify.com/dondy-marketing-ai and dondy.net/dondy-pricing. */
 export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
+    id: 'subscription',
+    label: 'Subscription Model',
+    description:
+      'Entry cost and trial, as published. The row every buyer opens first, and the one most boards leave out.',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
+    competitor:
+      'Free widget, Pro $6.99, Power Automation $79.99, Elite $159.99 per month (25 Nov 2026), in USD, on top of a per-message India rate of $0.01888',
+  },
+  {
     id: 'template-markup',
     label: 'Meta messaging markup',
     description: 'What you pay versus Meta’s own marketing rate.',
-    topedge: '0% markup; Meta pass-through on flat INR plans',
+    topedge: '0% markup; Meta pass-through on flat order-based plans',
     competitor:
-      'Published rate table is ~60% above Meta marketing rates (India $0.01888/msg on dondy.net — verify Meta’s card live)',
+      'Published rate table is 60% above Meta marketing rates (India $0.01888/msg on dondy.net, read 25 Nov 2026, against $0.0118 on Meta’s USD card, read 8 Nov 2026)',
   },
   {
     id: 'ai-llm',
     label: 'AI sales / support agent',
     description: 'Where AI unlocks.',
     topedge: 'Intelligence / BYOK on core plans',
-    competitor: 'AI chatbot for sales & support on Elite ($159.99/mo) — Shopify listing',
+    competitor: 'AI chatbot for sales & support on Elite ($159.99/mo, per the Shopify listing)',
   },
   {
     id: 'cod-prepaid',
     label: 'COD → prepaid',
     description: 'India COD risk conversion, not only a verification tag.',
-    topedge: 'Native COD → prepaid journeys',
+    topedge: 'Native COD → prepaid journeys. COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     competitor: 'COD verification is a listed Shopify feature; COD→prepaid builder depth not shown as India-native',
   },
   {
@@ -898,8 +960,8 @@ export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     id: 'india-focus',
     label: 'India / INR positioning',
     description: 'Built for Indian D2C operators.',
-    topedge: 'India-first: INR pricing, COD, Meta gating',
-    competitor: 'USD plans; public languages are EN/ES/IT/PT-BR/FR — not India-specific',
+    topedge: 'India-first: INR pricing on topedgeai.com, COD, Meta gating',
+    competitor: 'USD plans; public languages are EN/ES/IT/PT-BR/FR/TR, not India-specific (25 Nov 2026)',
   },
   {
     id: 'flow-cap',
@@ -907,7 +969,7 @@ export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description: 'Concrete message-line math, before subscription.',
     topedge: '1,000 India marketing messages ≈ Meta’s own rate (0% platform markup)',
     competitor:
-      '1,000 × India table rate $0.01888 ≈ $18.88 vs ~$11.80 at Meta $0.0118 — about $7.08 / 60% more on the message line',
+      '1,000 × India table rate $0.01888 ≈ $18.88 vs ~$11.80 at Meta $0.0118, about $7.08 / 60% more on the message line',
   },
 ];
 
@@ -916,16 +978,10 @@ export const UPDATRR_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
     id: 'subscription',
     label: 'Subscription Model',
-    topedge: '14 Days free trial, then starts from ~₹1,800',
-    competitor: '7 Days free trial, then starts from ~$19.99 (₹1,900)',
-  },
-  {
-    id: 'website-platform',
-    label: 'Website Platform',
-    description:
-      'Shows whether the software works on website or is dependent on platform like Shopify.',
-    topedge: 'Web-based Software',
-    competitor: 'Works only on Shopify',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
+    competitor:
+      '7-day free trial with no card, then $29.99, $49.99 or $99.99 a month (updatrr.com/pricing, read 26 Nov 2026; country-wise prices show inside its dashboard, and its Shopify listing shows a 15-day trial on ProAI)',
   },
   {
     id: 'template-markup',
@@ -945,7 +1001,7 @@ export const UPDATRR_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       'Bring Your Own Key (BYOK) architecture with built-in RAG pipeline (est. ~₹0.10-₹0.30 per AI response depending on selected AI model)',
     competitor:
-      'Per-conversation pricing model (est. ~₹4.50 per AI conversation / plan-based usage fees)',
+      'AI chatbot with human handover and AI voice calling on the $99.99 Pro AI tier; Pro lists a no-code chatbot; no per-message AI fee published (read 26 Nov 2026)',
   },
   {
     id: 'store-pixel',
@@ -988,7 +1044,7 @@ export const UPDATRR_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description:
       'Post-checkout automated messaging sequences designed to verify Cash-on-Delivery (COD) orders and convert them to prepaid status.',
     topedge:
-      'Native integration for Shopify and 3rd-party checkout compatible (e.g. GoKwik, Razorpay, etc.)',
+      'Native integration for Shopify and 3rd-party checkout compatible (e.g. GoKwik, Razorpay, etc.). COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     competitor: 'Native.',
   },
   {
@@ -1053,9 +1109,10 @@ export const GUPSHUP_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     label: 'Subscription Model',
     description:
       'Baseline platform entry cost, billing structure, and trial availability for e-commerce businesses looking to adopt the software.',
-    topedge: '14-day free trial, with accessible SaaS plans starting from ~₹1,800/month',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
     competitor:
-      'Pay-as-you-go model with no fixed entry-level SaaS tiers or public free trial (verify live / sales quote)',
+      '₹0 monthly platform fee: pay per message from a prepaid wallet, plus 18% GST. Shopify app free to install, charges billed in USD. Read 27 Nov 2026',
   },
   {
     id: 'template-markup',
@@ -1065,7 +1122,7 @@ export const GUPSHUP_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       '0% WhatsApp API platform markup (Direct Meta API Billing on your Meta Business Account)',
     competitor:
-      'Applies a platform processing markup (Gupshup Fee) on every single template message sent — confirm current fee card live',
+      'All-in India rates: ₹1.15 marketing, ₹0.145 utility, about 33% and 26% above Meta’s ₹0.8631 and ₹0.1150. Read 27 Nov 2026',
   },
   {
     id: 'opt-in-widgets',
@@ -1084,7 +1141,7 @@ export const GUPSHUP_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       'Bring Your Own Key (BYOK) architecture with built-in RAG pipeline (est. ~₹0.10-₹0.30 per AI response, depending on selected AI model), available on all plans',
     competitor:
-      'Requires premium Auto Bot Builder modules, with AI usage costs bundled into enterprise contracts rather than transparent API key passthroughs (verify live)',
+      'AI Agents in the plan: 1,000 AI messages free a month, then ₹1.00 each. Read 27 Nov 2026',
   },
   {
     id: 'unified-identity',
@@ -1109,9 +1166,9 @@ export const GUPSHUP_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description:
       'Automated post-checkout messaging sequences designed to convert cash-on-delivery (COD) orders to prepaid which decrease the RTO.',
     topedge:
-      'Native integration for Shopify, compatible with 3rd-party checkout stacks (GoKwik, Razorpay, etc.)',
+      'Native integration for Shopify, compatible with 3rd-party checkout stacks (GoKwik, Razorpay, etc.). COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     competitor:
-      'Requires custom developer integration or 3rd-party middleware (like n8n) to map payment links',
+      'Shopify app lists COD verification; no COD to prepaid flow named on its listing or pricing page. Read 27 Nov 2026',
   },
   {
     id: 'lead-dedupe',
@@ -1136,7 +1193,7 @@ export const GUPSHUP_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
       'Node-by-node No-code Chatbot builder equipped with advanced developer canvas controls for building customer support and marketing logic.',
     topedge: 'Advanced, all drag-and-drop nodes unlocked on all subscription plans',
     competitor:
-      'Basic chatbot configurations; advanced branching logic and custom flows require upgrading to their premium Conversation Studio module (verify live)',
+      'No-code bot builder and automated campaign journeys in the pay-as-you-go plan. Read 27 Nov 2026',
   },
   {
     id: 'flow-cap',
@@ -1154,9 +1211,10 @@ export const INTERAKT_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
   {
     id: 'subscription',
     label: 'Subscription Model',
-    topedge: '14 Days free trial, then starts from ~₹1,800',
+    topedge:
+      '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
     competitor:
-      '14 Days free trial, then starts from ~₹2,799 (plan which includes WhatsApp channel)',
+      '14-day free trial. Its Shopify integration is only on its Shopify App Store plans, from ₹1,973.48 a month as Shopify’s INR estimate. Web plans: Growth ₹2,799 a month; ₹999 Starter is Instagram only on monthly billing, WhatsApp or Instagram on quarterly (₹3,499) or yearly (₹11,999) billing. Read 9 Nov 2026',
   },
   {
     id: 'template-markup',
@@ -1165,7 +1223,7 @@ export const INTERAKT_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
       'Direct Meta conversation rate card vs. platform per-message delivery markups for WhatsApp marketing campaigns.',
     topedge:
       '0% WhatsApp API platform markup (Direct Meta API Billing on your Meta Business Account)',
-    competitor: 'Platform usage charges applied on top of base Meta conversation rates',
+    competitor: 'Published India rates on Growth: ₹0.958 marketing, ₹0.150 utility, about 11% and 30% above Meta’s ₹0.8631 and ₹0.1150. Advanced ₹0.949 and ₹0.140. Only Enterprise lists no markup. Read 7 Nov 2026',
   },
   {
     id: 'ai-llm',
@@ -1173,7 +1231,7 @@ export const INTERAKT_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       'Bring Your Own Key (BYOK) architecture with built-in RAG pipeline (est. ~₹0.10-₹0.30 per AI response, depending on selected AI model)',
     competitor:
-      'Paid add-on module for WhatsApp AI Agents , per-message AI usage cost ₹0.50/ message applied after a small allowance of 100 free messages',
+      'WhatsApp AI Agents is a ₹3,000 a month add-on on Growth and Advanced (read 7 Nov 2026), with 100 free AI messages, then ₹0.50 per AI message (read 21 Oct 2026)',
   },
   {
     id: 'store-pixel',
@@ -1214,7 +1272,7 @@ export const INTERAKT_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description:
       'Automated post-checkout messaging sequences designed to convert cash-on-delivery orders to prepaid status across custom checkout stacks.',
     topedge:
-      'Shopify-native checkout integration (compatible with 3rd-party checkout stacks like GoKwik, Razorpay, etc...)',
+      'Shopify-native checkout integration (compatible with 3rd-party checkout stacks like GoKwik, Razorpay, etc...). COD confirmation is on every plan; automated COD to prepaid is on Growth and Scale.',
     competitor:
       'Supported natively but locked behind the Advanced Shopify integration on higher-tier plans',
   },
@@ -1271,6 +1329,33 @@ export const INTERAKT_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
       'Account limits for custom fields, custom events, and tags are capped based on your specific pricing tier',
   },
 ];
+
+export type FourWayFeatureRow = ThreeWayFeatureRow & { interakt: string };
+
+/**
+ * TopEdge Ai vs WATI vs Interakt vs AiSensy.
+ *
+ * Built by joining the approved three-way board to the Interakt column that
+ * /compare/interakt already publishes, matched on row id. Nothing here is
+ * written by hand, so this board cannot say anything about Interakt that the
+ * pairwise board does not already say, and editing the pairwise cell edits this
+ * one. That is what keeps a four-way board inside VERBATIM_ONLY.
+ *
+ * "wati vs aisensy vs interakt" is the query; the three-way board omitted
+ * Interakt and could never answer it.
+ */
+export const FOUR_WAY_FEATURE_MATRIX: FourWayFeatureRow[] = THREE_WAY_FEATURE_MATRIX.map(
+  (row) => {
+    const interakt = INTERAKT_PAIRWISE_MATRIX.find((r) => r.id === row.id)?.competitor;
+    if (!interakt) {
+      throw new Error(
+        `FOUR_WAY_FEATURE_MATRIX: no approved Interakt cell for row "${row.id}". ` +
+          'Add it to INTERAKT_PAIRWISE_MATRIX rather than writing one here.',
+      );
+    }
+    return { ...row, interakt };
+  },
+);
 
 export function pairwiseMatrix(
   competitor: MatrixCompetitor,

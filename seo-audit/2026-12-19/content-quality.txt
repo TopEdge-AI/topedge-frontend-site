@@ -1,0 +1,10 @@
+== best-shopify-marketing-apps
+Overall quality:       94/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+== whatsapp-template-rejected-meta-shopify-fix
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00

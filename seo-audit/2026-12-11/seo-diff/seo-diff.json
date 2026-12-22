@@ -1,0 +1,22 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-11",
+ "results": [
+  {
+   "route": "/blog/interakt-alternative-shopify-india",
+   "hard": [
+    "description: \"Best Interakt alternative for Shopify India: TopEdge AI, Updatrr, WATI and AiSensy with prices read 18 Nov 2026, AI reply costs and when to stay.\" → \"Best Interakt alternative for Shopify India: TopEdge AI, Updatrr, WATI and AiSensy with prices read 11 Dec 2026, AI reply costs and when to stay.\""
+   ],
+   "soft": [
+    "ogImage: \"https://topedgeai.com/blog/interakt-alternative-shopify-india.jpg\" → \"https://topedgeai.com/blog/interakt-alternative-shopify-india-v2.jpg\"",
+    "h2 removed (1): AI cost at 5,000 monthly replies: ₹0.50 a message against bring-your-own-key",
+    "h2 added (1): Interakt alternative for a Shopify store that has proper AI replies",
+    "h3 removed (1): Which Interakt alternative has proper AI replies for a Shopify store?"
+   ],
+   "words": [
+    2301,
+    2380
+   ]
+  }
+ ]
+}

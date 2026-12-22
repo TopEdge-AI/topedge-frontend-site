@@ -1,0 +1,6 @@
+https://topedgeai.com/blog/aisensy-pricing-india critical 0 warning 3 info 2 | [('WARNING', 'title_changed'), ('WARNING', 'meta_description_changed'), ('WARNING', 'schema_modified'), ('INFO', 'h2_structure_changed'), ('INFO', 'content_hash_changed')]
+https://topedgeai.com/pricing critical 0 warning 1 info 1 | [('WARNING', 'schema_modified'), ('INFO', 'content_hash_changed')]
+https://topedgeai.com/features critical 0 warning 0 info 1 | [('INFO', 'content_hash_changed')]
+https://topedgeai.com/customers critical 0 warning 0 info 1 | [('INFO', 'content_hash_changed')]
+https://topedgeai.com/compare critical 0 warning 0 info 1 | [('INFO', 'content_hash_changed')]
+https://topedgeai.com/tools critical 0 warning 0 info 1 | [('INFO', 'content_hash_changed')]

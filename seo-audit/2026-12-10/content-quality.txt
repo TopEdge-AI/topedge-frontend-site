@@ -1,0 +1,18 @@
+== fake-cod-orders-shopify-india
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Repetition:          36/100 (higher = worse)
+  Flags:               repetitive
+== bitespeed-pricing-india
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Repetition:          35/100 (higher = worse)
+  Flags:               repetitive
+== how-to-reduce-rto-with-whatsapp-cod-confirmation
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Repetition:          33/100 (higher = worse)
+  Flags:               repetitive

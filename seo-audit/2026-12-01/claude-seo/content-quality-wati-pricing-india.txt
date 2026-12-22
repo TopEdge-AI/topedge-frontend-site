@@ -1,0 +1,7 @@
+Overall quality:       94/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          38/100 (higher = worse)
+  Tokens:              18722 (1694 unique)
+  Flags:               repetitive

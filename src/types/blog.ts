@@ -18,4 +18,110 @@ export interface BlogPost {
   keywords?: string[];
   /** Visible FAQ answers + FAQPage schema (pillar / GEO pages). */
   faqs?: { question: string; answer: string }[];
+  /** Topic-specific FAQ heading, e.g. "Frequently asked questions about WhatsApp apps for Shopify". Defaults to "Common questions". */
+  faqHeading?: string;
+  /**
+   * Three or four lines answering the question in the title before the reader
+   * scrolls. Rendered as the "Read this first" card above the contents list.
+   *
+   * This is the single highest-value block on a long post: it is what a reader
+   * in a hurry takes away, and it is the passage an answer engine is most
+   * likely to lift, because it states the conclusion in plain sentences
+   * instead of building to it. Keep each line a complete claim with its own
+   * figure where one exists. No summary renders no card, so a post without
+   * one still looks finished.
+   */
+  summary?: string[];
+  /**
+   * Ranked picks on a listicle post, in the order they are argued on the page.
+   *
+   * This exists for the schema, not the layout: the body already renders the
+   * list as H2 sections, and repeating it in a second component would give a
+   * reader the same ranking twice. What the page could not say before is that
+   * the H2s *are* a ranking. Competing "best X apps" pages carry ItemList and
+   * win the list treatments in AI answers and rich results with it; a post
+   * that only carries BlogPosting reads to a machine as prose that happens to
+   * mention products.
+   *
+   * `url` is the thing being ranked, not the section: an app's Shopify App
+   * Store listing or its own site, so the entry resolves to an entity outside
+   * this page. Leave it off rather than pointing at an anchor.
+   */
+  itemList?: {
+    name: string;
+    url?: string;
+    description?: string;
+    /**
+     * Present when the ranked thing is a product rather than a topic, which
+     * on this blog means every comparison and "best app" post. The entry is
+     * then emitted as a SoftwareApplication inside the ListItem.
+     *
+     * The audit for "bitespeed alternative" found the competitor ranking
+     * above us carrying SoftwareApplication and AggregateOffer while our
+     * software comparison pages carried neither: 13 feature pages had it,
+     * 0 of 35 blog posts did. `offerFrom` is only for a price we publish
+     * ourselves. A rival's price that our own copy calls indicative is not
+     * a number to hand a search engine as structured data.
+     */
+    software?: {
+      category?: string;
+      operatingSystem?: string;
+      offerFrom?: number;
+      currency?: string;
+    };
+  }[];
+
+  /**
+   * Images placed between sections, keyed by the heading they follow.
+   *
+   * `afterHeading` is matched against the slug of an H2 (see slugifyHeading),
+   * or its visible text, whichever is easier to keep stable. Posts shipped
+   * with zero body images, which is the main reason a 3,500-word post read as
+   * a wall; an image every few sections gives the eye somewhere to rest and
+   * breaks the scroll into chapters.
+   *
+   * Only real assets. Never a mocked screenshot, an invented dashboard or a
+   * chart built from numbers nobody measured.
+   */
+  /**
+   * A YouTube video that is genuinely part of this post's main content.
+   *
+   * The India SERP for "how to convert cod orders to prepaid" (read 4 Dec
+   * 2026) carries a video block, a short-video block and a YouTube watch page
+   * at organic 5, so a post on that query that ships no video is competing
+   * without one of the result types the query returns.
+   *
+   * Rendered as a click-to-play facade: a local poster and a real link to the
+   * watch page, with the iframe swapped in on click. A cold YouTube iframe
+   * costs roughly half a megabyte of third-party script on a page whose
+   * JavaScript budget was cut deliberately (H7), and it would load for every
+   * reader including the ones who never press play.
+   *
+   * Only a video that is ours and that shows the thing the section describes.
+   * `poster` is a file on our own domain, not an i.ytimg.com URL, so schema's
+   * thumbnailUrl stays crawlable and the LCP candidate stays first-party.
+   */
+  video?: {
+    /** YouTube video id, e.g. "bqZop0NUxU4". */
+    youtubeId: string;
+    name: string;
+    description: string;
+    /** ISO date the video was published on YouTube. */
+    uploadDate: string;
+    /** ISO 8601 duration, measured from the player, e.g. "PT2M40S". */
+    duration: string;
+    poster: string;
+    posterWebp?: string;
+    posterAlt: string;
+    /** Visible caption under the player. */
+    caption?: string;
+  };
+
+  inlineImages?: {
+    afterHeading: string;
+    src: string;
+    webp?: string;
+    alt: string;
+    caption?: string;
+  }[];
 }

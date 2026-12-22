@@ -1,0 +1,11 @@
+# Fact-check, 2026-12-16
+
+## /blog/best-cod-app-for-shopify-india
+
+Numbers found: 133 traced to sources.ts, 0 to our catalog, **3 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **₹7.01**: [alt] Shiprocket Engage alternative cover: a TopEdge AI COD confirmation at ₹7.01 an order on WhatsApp, with order placed, out for delivery and delivered steps.
+- **₹6,500**: From free to about ₹6,500 a month.
+- **₹6,500**: From free to about ₹6,500 a month, checked 16 December 2026.

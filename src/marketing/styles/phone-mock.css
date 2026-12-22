@@ -1,0 +1,381 @@
+/**
+ * Phone mock for the template library.
+ *
+ * On the journey pages a message preview sits beside a step, so a bare bubble
+ * is enough context. Here the message is the subject of the page, so it gets
+ * the whole device: status bar, business header, chat field, composer. A
+ * merchant judging whether a template is worth submitting wants to see it the
+ * way the customer will, at the size the customer will.
+ *
+ * Sized in rem so the whole device scales with one value, and capped so it
+ * never dominates a column. Everything is drawn in CSS; there is no image.
+ */
+
+.mkt-ph {
+  --ph-w: 17rem;
+  display: flex;
+  justify-content: center;
+}
+
+.mkt-ph__frame {
+  position: relative;
+  width: var(--ph-w);
+  max-width: 100%;
+  padding: 0.5rem;
+  border-radius: 2.4rem;
+  background: linear-gradient(160deg, #332c4d 0%, #141022 55%, #241d3c 100%);
+  box-shadow:
+    0 36px 70px -30px rgba(32, 18, 72, 0.65),
+    0 3px 8px rgba(32, 18, 72, 0.3),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* A thin highlight tracing the bezel edge, so the frame reads as glass and
+   metal rather than a flat rounded rectangle. */
+.mkt-ph__frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(195deg, rgba(255, 255, 255, 0.14), transparent 30%);
+  pointer-events: none;
+}
+
+/* The volume rocker and power button, as two notches on the case. */
+.mkt-ph__frame::after {
+  content: '';
+  position: absolute;
+  top: 5.5rem;
+  right: -2px;
+  width: 2px;
+  height: 2.75rem;
+  border-radius: 2px 0 0 2px;
+  background: linear-gradient(180deg, #3a3254, #1a1530);
+}
+
+.mkt-ph__screen {
+  position: relative;
+  border-radius: 2rem;
+  overflow: hidden;
+  background: #ece5dd;
+  display: flex;
+  flex-direction: column;
+  min-height: 22rem;
+}
+
+/* ---------- status bar ---------- */
+
+.mkt-ph__status {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem 0.3rem;
+  background: #0f6d60;
+  color: #ffffff;
+  font-size: 0.64rem;
+  font-weight: 600;
+}
+
+.mkt-ph__island {
+  position: absolute;
+  left: 50%;
+  top: 0.35rem;
+  transform: translateX(-50%);
+  width: 3.6rem;
+  height: 0.95rem;
+  border-radius: 999px;
+  background: #0b0b10;
+}
+
+.mkt-ph__icons {
+  display: inline-flex;
+  color: #ffffff;
+}
+
+/* ---------- business header ---------- */
+
+.mkt-ph__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.7rem 0.55rem;
+  background: #0f6d60;
+  color: #ffffff;
+}
+
+.mkt-ph__back {
+  display: inline-flex;
+  flex: none;
+  opacity: 0.9;
+}
+
+.mkt-ph__avatar {
+  width: 1.6rem;
+  height: 1.6rem;
+  flex: none;
+  border-radius: 999px;
+  background: linear-gradient(145deg, #c4b5fd, #7c3aed);
+}
+
+.mkt-ph__who {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.2;
+}
+
+.mkt-ph__name {
+  font-size: 0.76rem;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mkt-ph__sub {
+  font-size: 0.6rem;
+  opacity: 0.8;
+}
+
+/* ---------- chat ---------- */
+
+/*
+ * Centred, not top-anchored: a short message left a dead void at the bottom
+ * of a 22rem screen. Centring makes it read as a deliberate single-message
+ * screenshot instead of a half-empty mock.
+ */
+.mkt-ph__chat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0.85rem 0.7rem;
+  background: #ece5dd;
+  background-image: radial-gradient(rgba(17, 27, 33, 0.035) 1px, transparent 1px);
+  background-size: 14px 14px;
+}
+
+.mkt-ph__bubble {
+  position: relative;
+  max-width: 90%;
+  padding: 0.45rem 0.5rem 0.35rem;
+  border-radius: 9px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(11, 20, 26, 0.15), 0 6px 16px -12px rgba(11, 20, 26, 0.3);
+}
+
+.mkt-ph__bubble::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -6px;
+  width: 7px;
+  height: 12px;
+  background: #ffffff;
+  clip-path: polygon(100% 0, 100% 100%, 0 0);
+}
+
+.mkt-ph__media {
+  margin: 0 0 0.4rem;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fcf7f4;
+}
+
+.mkt-ph__media-art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.mkt-ph__body {
+  margin: 0;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: #111b21;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+/* The fields filled from the Shopify order. */
+.mkt-ph__var {
+  display: inline;
+  padding: 0 0.22rem;
+  border-radius: 4px;
+  background: #ede9fe;
+  color: #5b21b6;
+  font-weight: 600;
+}
+
+.mkt-ph__stamp {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.18rem;
+  margin-top: 0.1rem;
+  font-size: 0.56rem;
+  color: #8696a0;
+}
+
+.mkt-ph__ticks {
+  flex: none;
+  margin-top: 1px;
+}
+
+.mkt-ph__buttons {
+  margin: 0.35rem -0.5rem -0.35rem;
+  border-top: 1px solid #e9edef;
+}
+
+.mkt-ph__button {
+  display: block;
+  padding: 0.42rem;
+  text-align: center;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #0096de;
+}
+
+.mkt-ph__button + .mkt-ph__button {
+  border-top: 1px solid #e9edef;
+}
+
+/* ---------- composer ---------- */
+
+.mkt-ph__composer {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.55rem 0.7rem;
+  background: #ece5dd;
+}
+
+.mkt-ph__input {
+  flex: 1;
+  padding: 0.4rem 0.65rem;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 0.68rem;
+  color: #9aa6ad;
+}
+
+.mkt-ph__send {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.65rem;
+  height: 1.65rem;
+  flex: none;
+  border-radius: 999px;
+  background: #0f6d60;
+  color: #ffffff;
+}
+
+@media (min-width: 1024px) {
+  .mkt-ph {
+    --ph-w: 18rem;
+  }
+}
+
+/* A full-height phone silhouette above the copy, repeated eleven times down
+   the page, is the single biggest contributor to scroll length on a phone.
+   Shrink the device itself rather than the type inside it. */
+@media (max-width: 640px) {
+  .mkt-ph {
+    --ph-w: 14.5rem;
+  }
+
+  .mkt-ph__screen {
+    min-height: 18rem;
+  }
+}
+
+/* ---------- compact: chat header and message, no device ---------- */
+
+.mkt-ph--compact {
+  --ph-w: 100%;
+  height: 100%;
+}
+
+.mkt-ph--compact .mkt-ph__frame {
+  height: 100%;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.mkt-ph--compact .mkt-ph__frame::before,
+.mkt-ph--compact .mkt-ph__frame::after {
+  content: none;
+}
+
+.mkt-ph--compact .mkt-ph__screen {
+  height: 100%;
+  min-height: 0;
+  border-radius: 0;
+}
+
+.mkt-ph--compact .mkt-ph__bar {
+  padding: 0.6rem 0.85rem;
+}
+
+.mkt-ph--compact .mkt-ph__chat {
+  justify-content: center;
+  padding: 1rem 0.9rem 1.15rem;
+}
+
+.mkt-ph--compact .mkt-ph__bubble {
+  max-width: 94%;
+}
+
+.mkt-ph--compact .mkt-ph__body {
+  font-size: 0.78rem;
+}
+
+.mkt-ph--compact .mkt-ph__button {
+  font-size: 0.74rem;
+}
+
+/* Merchant-filled slots, which the festive catalog writes as [Store Name]
+   rather than {{order_field}}. Tinted differently from the order variables
+   above because the distinction is the point: one is filled automatically from
+   Shopify, the other is a blank the merchant types into once. */
+.mkt-ph__var--merchant {
+  padding: 0 0.18rem;
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* The footer line Meta renders under the body. Every festive marketing
+   template carries one, and leaving it out of the preview hid the single
+   component most likely to be the reason a template is approved. */
+.mkt-ph__footer {
+  margin: 0.3rem 0 0;
+  font-size: 0.64rem;
+  line-height: 1.4;
+  color: #8696a0;
+}
+
+/* A drawn festival mark in the header slot, rather than a product photo. */
+/* A banner, not a hero. At 16/9 the drawn mark took more of the bubble than
+   the message did, which inverts what the card is for. The artwork is cropped
+   to this ratio rather than redrawn, and the centred glyph stays inside it. */
+.mkt-ph__media--art {
+  display: block;
+  aspect-ratio: 2.4 / 1;
+  background: #f8f5ff;
+}
+
+.mkt-ph__media--art > * {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.mkt-ph--compact .mkt-ph__footer {
+  font-size: 0.66rem;
+}

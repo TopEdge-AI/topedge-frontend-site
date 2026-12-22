@@ -10,17 +10,16 @@ export type ProductPageId =
   | 'audience-crm'
   | 'journeys'
   | 'tracking-pixel'
-  | 'live-chat'
   | 'ai-brain'
   | 'meta-manager'
   | 'chat-rules'
-  | 'instagram'
   | 'warranty'
   | 'profit-loss'
-  | 'intent-detection';
+  | 'intent-detection'
+  | 'cod-confirmation';
 
 export type ProductHeroMedia =
-  | { kind: 'video'; src: string; poster: string; mobileSrc?: string; label: string; glow?: ProductGlow }
+  | { kind: 'video'; src: string; poster: string; mobileSrc?: string; mobilePoster?: string; label: string; glow?: ProductGlow }
   | { kind: 'image'; src: string; alt: string; glow?: ProductGlow };
 
 export type ProductGlow = 'violet' | 'emerald' | 'sky' | 'amber' | 'rose' | 'indigo';
@@ -46,6 +45,31 @@ export type ProductShowcase = {
   reverse?: boolean;
   /** In-page anchor id (e.g. abandoned-cart) for deep links */
   anchor?: string;
+};
+
+/**
+ * A sourced data table rendered under the showcases.
+ *
+ * Added for /features/profit-loss, where the 2026-10-21 research pass found the
+ * page asserting that COD and RTO eat margin without ever showing the rupee
+ * lines. An AI engine will not repeat a claim it cannot read a number off, and
+ * a worked table is also the thing an operator links to. `note` carries the
+ * citation, so no figure here is published without the page it was read from.
+ */
+export type ProductProofTable = {
+  title: string;
+  titleAccent?: string;
+  /** Short lead-in above the table. */
+  intro?: string;
+  columns: string[];
+  /** First cell of each row renders as a row header. */
+  rows: string[][];
+  /** Rows to render emphasised (0-indexed into `rows`). */
+  emphasise?: number[];
+  /** Sourcing footnote. Required in practice: cite or do not publish. */
+  note: string;
+  /** Optional closing paragraphs under the note. */
+  takeaways?: string[];
 };
 
 export type ProductPage = {
@@ -81,6 +105,8 @@ export type ProductPage = {
   showcasesAccent: string;
   showcasesSub?: string;
   showcases: ProductShowcase[];
+  /** Sourced worked example, rendered after the showcases. */
+  proofTable?: ProductProofTable;
   stepsTitle: string;
   stepsAccent: string;
   steps: { title: string; body: string }[];
@@ -90,12 +116,6 @@ export type ProductPage = {
   ctaTitle: string;
   ctaSub: string;
 };
-
-const CART_VIDEO = {
-  src: '/marketing/demos/cart-recovery.mp4',
-  poster: '/marketing/demos/cart-recovery-poster.jpg',
-  mobileSrc: '/marketing/demos/cart-recovery-mobile.mp4',
-} as const;
 
 const COD_VIDEO = {
   src: '/marketing/demos/cod-prepaid11.mp4?v=20260918a',
@@ -121,27 +141,37 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/flow-builder',
     featureSlug: 'flow-builder',
     eyebrow: 'Flow Builder',
-    title: 'WhatsApp flows that',
-    titleAccent: 'know Shopify',
+    title: 'WhatsApp flow builder for Shopify',
+    titleAccent: 'that reads every order',
     subtitle:
-      'Look up orders, update addresses, and hand off to Live Chat.\nShopify sync built for India D2C WhatsApp support.',
+      'Look up an order, fix an address or hand off to a human, without anyone leaving the chat.',
     answerFirst:
-      'TopEdge Flow Builder is a Shopify-aware WhatsApp chatbot canvas for India D2C. Look up orders, update addresses, and hand off to Live Chat with order context—OAuth sync and webhooks, not a generic script bot.',
+      'TopEdge AI Flow Builder is a no-code WhatsApp flow builder for Shopify brands in India. It builds button and list menus that look up an order, change a shipping address or hand the chat to an agent, all from live Shopify data. Flow Builder is on every plan, from ₹1,999/mo.',
     faqs: [
       {
         question: 'How is Flow Builder different from Journeys?',
         answer:
-          'Journeys run event-driven sequences (cart, COD, shipping). Flow Builder handles conversational trees—order lookup, address updates, and Live Chat handoff—while still reading live Shopify data.',
+          'Flow Builder answers chats; Journeys send messages on Shopify events. Journeys run cart, COD and shipping sequences, while Flow Builder runs the menus a shopper taps through when they message you.',
       },
       {
         question: 'Can flows hand off to a human with order context?',
         answer:
           'Yes. Escalate into Live Chat so agents see the same Shopify order beside the thread, and takeover pauses automation on that chat.',
       },
+      {
+        question: 'Do I need to write code to build a flow?',
+        answer:
+          'No. Flows are built on a canvas with Shopify tools as nodes, so order lookup, address capture and Live Chat handoff are drag and drop. Developers are not in the loop for a normal flow change.',
+      },
+      {
+        question: 'Should I use a flow or AI to answer customers?',
+        answer:
+          'Use a flow wherever a wrong answer costs money: exchanges, address changes and refunds. Open-ended catalog questions are where AI earns its place.',
+      },
     ],
-    seoTitle: 'WhatsApp Flow Builder for Shopify India | TopEdge',
+    seoTitle: 'WhatsApp Flow Builder for Shopify: No-Code Chat Menus',
     seoDescription:
-      'Shopify WhatsApp flow builder: OAuth, order webhooks, Shopify tools on the canvas, and Live Chat handoff with order context.',
+      'A no-code WhatsApp flow builder for Shopify: menus that look up orders, fix addresses and hand off to an agent with the order attached. On every plan.',
     keywords:
       'WhatsApp flow builder Shopify, WhatsApp chatbot India D2C, Shopify WhatsApp OAuth, ecommerce WhatsApp automation India',
     hero: {
@@ -175,24 +205,24 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Shopify',
         titleAccent: 'tools',
-        body: 'Fetch orders, change shipping address, cancel fulfillments, and send catalog cards from the canvas, the bot answers from live Shopify data.',
-        image: '/flow-sub-feature/7.png',
+        body: 'Fetch orders, change addresses and cancel fulfillments from the canvas, using live Shopify data.',
+        image: '/flow-sub-feature/7.webp',
         imageAlt: 'Flow Builder Shopify tools, order lookup, address update, and catalog send nodes',
         span: 'third',
       },
       {
         titleLead: 'Live Chat',
         titleAccent: 'handoff',
-        body: 'When a shopper needs a human, pause the bot and open the thread in Live Chat. Shopify order context stays on the conversation.',
-        image: '/flow-sub-feature/9.png',
+        body: 'When a shopper needs a human, the bot pauses and the chat opens in Live Chat with the order attached.',
+        image: '/flow-sub-feature/9.webp',
         imageAlt: 'WhatsApp Live Chat handoff from Flow Builder with Shopify order context',
         span: 'third',
       },
       {
         titleLead: 'Webhook',
         titleAccent: 'sync',
-        body: 'Orders, checkouts, and fulfillments update in real time, so bots answer from store truth, not yesterday’s export.',
-        image: '/flow-sub-feature/8.png',
+        body: 'Orders, checkouts and fulfillments update in real time, so the bot answers from current store data.',
+        image: '/flow-sub-feature/8.webp',
         imageAlt: 'Shopify webhook sync status for WhatsApp flow automation',
         span: 'third',
       },
@@ -204,22 +234,22 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         title: 'Flow list &',
         titleAccent: 'folders',
-        body: 'Open your welcome flow or create a new automation. Publish replaces the live graph for the next inbound WhatsApp message.',
-        image: '/flow-sub-feature/14.png',
-        imageLabel: 'TopEdge Flow Builder home, WhatsApp flows and folders for Shopify',
+        body: 'Open your welcome flow or start a new one. Publishing replaces the live flow for the next inbound message.',
+        image: '/flow-sub-feature/14.webp',
+        imageLabel: 'TopEdge AI Flow Builder home, WhatsApp flows and folders for Shopify',
       },
       {
         title: 'Buttons, lists',
         titleAccent: '& branches',
-        body: 'Welcome menus, FAQ paths, and reply-driven branches, each tap moves the shopper to the next node without a free-text maze.',
-        image: '/flow-sub-feature/15.png',
+        body: 'Welcome menus and FAQ paths where each tap moves the shopper to the next step.',
+        image: '/flow-sub-feature/15.webp',
         imageLabel: 'WhatsApp interactive buttons, lists, and conditional branches on Flow Builder canvas',
       },
       {
         title: 'Simulator',
         titleAccent: 'before publish',
-        body: 'Test Flow walks buttons and lists without messaging real customers. Fix validation items, then publish when Meta-safe paths look right.',
-        image: '/flow-sub-feature/13.png',
+        body: 'Test Flow walks every button and list without messaging real customers. Fix what it flags, then publish.',
+        image: '/flow-sub-feature/13.webp',
         imageLabel: 'Test Flow simulator phone preview for WhatsApp chatbot before publish',
       },
     ],
@@ -247,8 +277,13 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'recovery + CRM',
     related: [
+      { label: 'Flow Builder reference', href: '/docs/reference/flow-builder' },
+      { label: 'Guide: build your first flow', href: '/docs/guides/build-your-first-flow' },
       { label: 'Cart recovery journeys', href: '/features/journeys#abandoned-cart' },
-      { label: 'Live Chat handoff', href: '/features/live-chat' },
+      // A flow sends templates, so the library belongs in this cluster. Also
+      // helps "whatsapp flows shopify" reach the page that answers it.
+      { label: 'WhatsApp template library', href: '/whatsapp-templates' },
+      { label: 'Live Chat handoff', href: '/features' },
       { label: 'Intent detection', href: '/features/intent-detection' },
       { label: 'Chat rules', href: '/features/chat-rules' },
       { label: 'What to automate first', href: '/blog/shopify-whatsapp-automation-what-to-automate-first' },
@@ -262,27 +297,37 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/opt-in-tools',
     featureSlug: 'opt-in-tools',
     eyebrow: 'Opt-in tools',
-    title: 'Capture WhatsApp numbers',
-    titleAccent: 'on your storefront',
+    title: 'WhatsApp opt-in popups for Shopify',
+    titleAccent: 'that build a consented list',
     subtitle:
-      'Capture consented WhatsApp numbers on your storefront.\nThen run campaigns and journeys from one list.',
+      'Popup, spin wheel and chat widget, with every consent timestamped.',
     answerFirst:
-      'TopEdge Opt-in Tools capture consented WhatsApp numbers on your Shopify storefront—popup, spin wheel, and chat widget—so campaigns and journeys message only subscribers who opted in, with consent timestamps in Audience CRM.',
+      'TopEdge AI Opt-in Tools are WhatsApp opt-in popups for Shopify stores in India: a welcome popup, spin wheel, mystery discount, Pulse Drop and chat widget. Each one saves the number with a consent timestamp, so campaigns only reach people who agreed. All five are on every plan, including Launch.',
     faqs: [
       {
         question: 'Where do opted-in numbers go?',
         answer:
-          'Into a WhatsApp-ready subscriber list with name, phone, consent, source tool, and timestamp—filterable and openable in Customer 360 / Audience CRM.',
+          'Into one subscriber list in Audience CRM, with name, phone, consent, source tool and timestamp. You can filter it and open any shopper in Customer 360.',
       },
       {
         question: 'Can I run journeys only to consented shoppers?',
         answer:
           'Yes. Use the consented list as the audience for campaigns and journey eligibility so Meta marketing sends stay tied to real opt-in.',
       },
+      {
+        question: 'Which opt-in tools are included, and on which plan?',
+        answer:
+          'Pulse Drop, the welcome popup, spin the wheel, the mystery discount and the chat widget are on every plan, including Launch. There is no separate opt-in add-on.',
+      },
+      {
+        question: 'Does a spin wheel or popup count as valid WhatsApp consent?',
+        answer:
+          'Only if the shopper actively opts in and you log it. Keep the box unticked by default, record what was agreed and when, and keep that record, because Meta judges your quality rating on who complains.',
+      },
     ],
-    seoTitle: 'WhatsApp Opt-in Tools for Shopify India | TopEdge',
+    seoTitle: 'WhatsApp Opt-in Popup for Shopify: Spin Wheel & Widget',
     seoDescription:
-      'Capture WhatsApp numbers on Shopify with popup, spin wheel, and chat widget, then message only consented subscribers.',
+      'WhatsApp opt-in popup, spin wheel and chat widget for Shopify: capture consented numbers with a timestamp, then message only subscribers. On every plan.',
     keywords:
       'WhatsApp opt-in Shopify India, WhatsApp popup Shopify, spin to win WhatsApp, WhatsApp widget Shopify, WhatsApp subscriber list D2C',
     hero: {
@@ -297,24 +342,24 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Subscriber',
         titleAccent: 'list',
-        body: 'Name, phone, email, DOB, marketing consent, source tool, and timestamp, filter and open Customer 360 from one WhatsApp-ready list.',
-        image: '/opt-in-sub-feature/10.png',
+        body: 'Name, phone, consent, source tool and timestamp in one WhatsApp-ready list.',
+        image: '/opt-in-sub-feature/10.webp',
         imageAlt: 'WhatsApp subscriber list with marketing consent and opt-in source for Shopify',
         span: 'third',
       },
       {
         titleLead: 'Triggers &',
         titleAccent: 'design',
-        body: 'When (delay, exit intent, scroll %, ATC), where (home, PDP, cart), who (new / returning / not subscribed), frequency, and Kolkata schedule.',
-        image: '/opt-in-sub-feature/11.png',
+        body: 'Choose when it shows (delay, exit intent, scroll, add to cart), on which pages, and to whom.',
+        image: '/opt-in-sub-feature/11.webp',
         imageAlt: 'Opt-in trigger settings, delay, exit intent, scroll, and Shopify page rules',
         span: 'third',
       },
       {
         titleLead: 'WhatsApp',
         titleAccent: 'widget',
-        body: 'Floating chat launcher with optional phone capture → wa.me handoff. Only one live widget per Shopify store.',
-        image: '/opt-in-sub-feature/12.png',
+        body: 'A floating chat button that can capture a phone number, then opens WhatsApp. One live widget per store.',
+        image: '/opt-in-sub-feature/12.webp',
         imageAlt: 'Shopify storefront WhatsApp chat widget with phone capture',
         span: 'third',
       },
@@ -327,29 +372,29 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         title: 'Pulse',
         titleAccent: 'Drop',
-        body: 'VIP drop, pulsing orb reveal, always-win prize feel, soft sounds, and a coupon claim that opens WhatsApp. Every claim lands on the subscriber list with source = Pulse Drop.',
-        image: '/opt-in-sub-feature/16.png',
+        body: 'A VIP drop reveal with a coupon that opens WhatsApp. Every claim lands on the subscriber list.',
+        image: '/opt-in-sub-feature/16.webp',
         imageLabel: 'Pulse Drop VIP WhatsApp opt-in on Shopify storefront',
       },
       {
         title: 'Welcome',
         titleAccent: 'popup',
-        body: 'Discount + phone capture. Standard, image-side, or image-background layouts, brand colors and live preview. Consented numbers join the same Audience list as your other tools.',
-        image: '/opt-in-sub-feature/17.png',
+        body: 'A discount and phone capture in three layouts, with your brand colours and a live preview.',
+        image: '/opt-in-sub-feature/17.webp',
         imageLabel: 'Shopify welcome popup capturing WhatsApp number with discount offer',
       },
       {
         title: 'Spin to',
         titleAccent: 'win',
-        body: 'Gamified prizes with weighted slices, unique Shopify codes, fixed codes, or lose. Spins and wins still write marketing consent into your opt-in audience.',
-        image: '/opt-in-sub-feature/18.png',
+        body: 'Weighted prize slices with unique Shopify codes. Every spin records marketing consent.',
+        image: '/opt-in-sub-feature/18.webp',
         imageLabel: 'Spin-to-win WhatsApp opt-in wheel on Shopify India storefront',
       },
       {
         title: 'Mystery',
         titleAccent: 'discount',
-        body: 'Scratch card or tap-and-hold reveal, surprise offer that still captures phone and marketing consent for Audience segments and campaigns.',
-        image: '/opt-in-sub-feature/19.png',
+        body: 'A scratch card or tap-and-hold reveal that still captures the number and consent.',
+        image: '/opt-in-sub-feature/19.webp',
         imageLabel: 'Mystery discount scratch reveal WhatsApp opt-in for Shopify',
       },
     ],
@@ -376,6 +421,8 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'growth',
     related: [
+      { label: 'Opt-in tools reference', href: '/docs/reference/opt-in-tools' },
+      { label: 'Guide: collect WhatsApp opt-in', href: '/docs/guides/website-opt-in' },
       { label: 'Audience campaigns', href: '/features/campaigns' },
       { label: 'Audience CRM', href: '/features/audience-crm' },
       { label: 'WhatsApp journeys', href: '/features/journeys' },
@@ -390,12 +437,12 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/campaigns',
     featureSlug: 'campaigns',
     eyebrow: 'Campaigns',
-    title: 'Audience campaigns',
-    titleAccent: 'that attribute revenue',
+    title: 'WhatsApp broadcast campaigns for Shopify,',
+    titleAccent: 'measured in ₹',
     subtitle:
-      'Segment shoppers, send Meta-approved templates, and measure revenue.\nProfit after fees, not vanity send counts.',
+      'Send a Meta-approved template to a segment and read the revenue it earned, not the sends.',
     answerFirst:
-      'TopEdge Campaigns send Meta-approved WhatsApp templates to Shopify behavior segments for India D2C. Frequency caps protect quality rating, and reporting focuses on revenue after Meta fees—not vanity send counts.',
+      'TopEdge AI Campaigns sends WhatsApp broadcast campaigns from Shopify to segments built on purchase and browsing behaviour, for D2C brands in India. Only Meta-approved templates go out, and reports show attributed orders after Meta fees. Launch includes 3,000 campaign and email sends a month, Growth 15,000 and Scale 30,000.',
     faqs: [
       {
         question: 'Do campaigns require approved Meta templates?',
@@ -403,20 +450,30 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
           'Yes. Marketing and utility templates must be APPROVED in Meta Manager before a campaign can send, matching Cloud API rules.',
       },
       {
-        question: 'How do you measure campaign success?',
+        question: 'How do I measure WhatsApp campaign revenue?',
         answer:
-          'Attribute clicks and orders back to the send, then read net-of-Meta ₹ where available—so finance sees profit, not only delivery counts.',
+          'By attributed Shopify orders, net of Meta fees. Clicks and orders are tied back to the send, so finance sees profit, not only delivery counts.',
+      },
+      {
+        question: 'How many campaign sends does each plan include?',
+        answer:
+          'Launch includes 3,000 campaign plus email sends a month, Growth 15,000 and Scale 30,000. The trial includes 200. Meta charges its own per-message rate on top, billed to your Business Account.',
+      },
+      {
+        question: 'Can a campaign send to a template Meta has not approved yet?',
+        answer:
+          'No. Anything not APPROVED is blocked from sending rather than queued, because a rejected template that goes out anyway is how a WhatsApp number loses its quality rating.',
       },
     ],
-    seoTitle: 'WhatsApp Campaigns for Shopify India | Meta-Safe Sends',
+    seoTitle: 'WhatsApp Broadcast Campaigns for Shopify India',
     seoDescription:
-      'WhatsApp audience campaigns for Shopify India D2C: behavior segments, Meta-approved templates, frequency capping, and net-of-Meta ₹ reporting.',
+      'WhatsApp broadcast campaigns for Shopify India: Meta-approved templates to behaviour segments, with orders after Meta fees. 3,000 to 30,000 sends a month.',
     keywords:
       'WhatsApp marketing Shopify India, WhatsApp broadcast ecommerce, Meta template campaigns India, WhatsApp campaign ROI Shopify',
     hero: {
       kind: 'image',
-      src: '/campaignn.png',
-      alt: 'TopEdge WhatsApp marketing campaign templates for Shopify India on mobile',
+      src: '/campaignn.webp',
+      alt: 'TopEdge AI WhatsApp marketing campaign templates for Shopify India on mobile',
       glow: 'rose',
     },
     outcomesTitle: 'What growth',
@@ -445,24 +502,24 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Behavior',
         titleAccent: 'segments',
-        body: 'Build audiences from Shopify purchase history and on-site intent, not a flat tag dump from last year’s CSV.',
-        image: '/campaign-sub-feature/13.png',
+        body: 'Build audiences from Shopify purchase history and on-site intent, not an old CSV.',
+        image: '/campaign-sub-feature/13.webp',
         imageAlt: 'WhatsApp campaign behavior segments from Shopify purchase and intent data',
         span: 'third',
       },
       {
         titleLead: 'Lead',
         titleAccent: 'scoring',
-        body: 'Rank who earned a send from cart, browse, and purchase signals, so broadcasts hit intent, not a cold list.',
-        image: '/campaign-sub-feature/14.png',
+        body: 'Rank shoppers by cart, browse and purchase signals, so broadcasts reach intent first.',
+        image: '/campaign-sub-feature/14.webp',
         imageAlt: 'Lead scoring for WhatsApp marketing campaigns on Shopify',
         span: 'third',
       },
       {
         titleLead: 'Net-of-Meta',
         titleAccent: 'reporting',
-        body: 'See actual profit per campaign after messaging fees, the ₹ number finance can use, not just delivery receipts.',
-        image: '/campaign-sub-feature/15.png',
+        body: 'See profit per campaign after messaging fees, the ₹ number finance can use.',
+        image: '/campaign-sub-feature/15.webp',
         imageAlt: 'WhatsApp campaign performance reporting net of Meta fees in ₹',
         span: 'third',
       },
@@ -474,22 +531,22 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         title: 'Audience',
         titleAccent: 'builder',
-        body: 'Pixel, recharge, or CRM segments with lead scoring in the audience view, message people who already earned a send.',
-        image: '/campaign-sub-feature/21.png',
+        body: 'Pick a pixel or CRM segment with lead scores in view, and message people who earned a send.',
+        image: '/campaign-sub-feature/21.webp',
         imageLabel: 'WhatsApp campaign audience builder with lead scoring for Shopify',
       },
       {
         title: 'Template',
         titleAccent: 'lock',
-        body: 'Only APPROVED Meta templates go out, drafts never blast past quality rating on your WhatsApp number.',
-        image: '/campaign-sub-feature/22.png',
+        body: 'Only APPROVED Meta templates go out, so drafts never hurt your quality rating.',
+        image: '/campaign-sub-feature/22.webp',
         imageLabel: 'Meta-approved WhatsApp marketing template gallery for campaigns',
       },
       {
         title: 'Performance',
         titleAccent: 'card',
-        body: 'Campaign readout with attributed Shopify orders and cost after Meta fees, double down on what paid in ₹.',
-        image: '/campaign-sub-feature/20.png',
+        body: 'Attributed Shopify orders and cost after Meta fees for every campaign.',
+        image: '/campaign-sub-feature/20.webp',
         imageLabel: 'WhatsApp campaign performance card, Shopify orders net of Meta cost',
       },
     ],
@@ -517,11 +574,13 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'CRM + pixel',
     related: [
+      { label: 'Campaigns reference', href: '/docs/reference/campaigns' },
+      { label: 'Guide: segment customers', href: '/docs/guides/segment-your-customers' },
       { label: 'Audience CRM', href: '/features/audience-crm' },
       { label: 'Meta Manager', href: '/features/meta-manager' },
       { label: 'Opt-in tools', href: '/features/opt-in-tools' },
       { label: 'API pricing India', href: '/blog/whatsapp-business-api-pricing-india' },
-      { label: 'TopEdge vs WATI vs AiSensy', href: '/compare/topedge-vs-wati-vs-aisensy' },
+      { label: 'TopEdge AI vs WATI vs AiSensy', href: '/compare/topedge-vs-wati-vs-aisensy' },
     ],
     ctaTitle: 'Launch a Meta-safe WhatsApp campaign',
     ctaSub: 'Segment, approve, send, and measure revenue against Shopify orders, after Meta fees.',
@@ -532,32 +591,42 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/audience-crm',
     featureSlug: 'audience-crm',
     eyebrow: 'Audience CRM',
-    title: 'One shopper across',
-    titleAccent: 'chats, orders & care',
+    title: 'The WhatsApp CRM for Shopify:',
+    titleAccent: 'one shopper, every order',
     subtitle:
-      'One timeline for WhatsApp chats, Shopify orders, and care.\nScore leads and build segments in-product.',
+      'Chats, orders and support on one timeline, however many numbers a shopper uses.',
     answerFirst:
-      'TopEdge Audience CRM unifies WhatsApp chats, Shopify orders, and care on one shopper timeline for India D2C. Score leads, build in-product segments, and keep unlimited profiles available for campaigns and journeys.',
+      'TopEdge AI Audience CRM is a WhatsApp CRM for Shopify brands in India. It merges WhatsApp chats, Shopify orders and support history into one profile per shopper, scores leads and builds segments for campaigns and journeys. Profiles are unlimited on every plan, and plans are sized by orders, from 100 a month on Launch.',
     faqs: [
       {
         question: 'What shows on a contact timeline?',
         answer:
-          'Orders, WhatsApp threads, campaign touches, tags, and opt-in state—so growth and support share one customer record.',
+          'Orders, WhatsApp threads, campaign touches, tags and opt-in state. Growth and support work from the same customer record.',
       },
       {
         question: 'Can segments feed campaigns and journeys?',
         answer:
           'Yes. Build segments from purchase and engagement signals, then use them in Campaigns or journey eligibility without exporting CSVs.',
       },
+      {
+        question: 'How many customer profiles can I keep?',
+        answer:
+          'Profiles are not metered on any plan. The plan is sized by Shopify orders a month, 100 on Launch, 800 on Growth and 1,500 on Scale, so growing your list does not change the bill.',
+      },
+      {
+        question: 'What happens when the same buyer has two phone numbers?',
+        answer:
+          'They merge into one profile, with both numbers, past orders and conversation history on a single timeline. That is what stops the same person getting the same campaign twice.',
+      },
     ],
-    seoTitle: 'WhatsApp Audience CRM for Shopify India | Segments',
+    seoTitle: 'WhatsApp CRM for Shopify India: Segments & Profiles',
     seoDescription:
-      'WhatsApp Audience CRM for Shopify India D2C: unified contact timeline, purchase-based lead scoring, in-product segments, and unlimited profiles on every plan.',
+      'A WhatsApp CRM for Shopify India: one timeline per shopper with orders and chats, lead scores and segments for campaigns. Unlimited profiles on every plan.',
     keywords:
       'WhatsApp CRM Shopify India, ecommerce audience segmentation, WhatsApp lead scoring, Shopify customer timeline WhatsApp',
     hero: {
       kind: 'image',
-      src: '/audience-crm-hero.png',
+      src: '/audience-crm-hero.webp',
       alt: 'Unified Shopify customer identity, one lead across WhatsApp numbers and emails',
       glow: 'violet',
     },
@@ -587,24 +656,24 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Unified',
         titleAccent: 'timeline',
-        body: 'Shopify orders, WhatsApp conversations, and campaigns on one contact, so ops never reconstruct the story across tabs.',
-        image: '/audience-crm-sub-feature/16.png',
+        body: 'Shopify orders, WhatsApp chats and campaigns on one contact.',
+        image: '/audience-crm-sub-feature/16.webp',
         imageAlt: 'Audience CRM unified timeline, Shopify orders and WhatsApp chats on one contact',
         span: 'third',
       },
       {
         titleLead: 'Segments',
         titleAccent: 'in-product',
-        body: 'Build audiences without exporting to another tool. Feed WhatsApp journeys and campaigns from the same CRM.',
-        image: '/audience-crm-sub-feature/18.png',
+        body: 'Build audiences here and feed journeys and campaigns without exporting.',
+        image: '/audience-crm-sub-feature/18.webp',
         imageAlt: 'In-product WhatsApp audience segment builder for Shopify CRM',
         span: 'third',
       },
       {
         titleLead: 'Lead',
         titleAccent: 'scoring',
-        body: 'Scores tied to purchase and engagement signals. Chase carts and VIPs that actually move ₹ revenue.',
-        image: '/audience-crm-sub-feature/17.png',
+        body: 'Scores from purchase and engagement signals, so you chase the carts and VIPs that pay.',
+        image: '/audience-crm-sub-feature/17.webp',
         imageAlt: 'Lead scoring from Shopify purchase and WhatsApp engagement signals',
         span: 'third',
       },
@@ -616,23 +685,23 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         title: 'Unified',
         titleAccent: 'profiles',
-        body: 'Primary + secondary numbers and emails collapse into one lead so threads and orders stay on the same customer.',
-        image: '/leaadd.png?v=20260917c',
+        body: 'Extra numbers and emails merge into one profile, so threads and orders stay together.',
+        image: '/leaadd.webp?v=20260917c',
         imageLabel: 'Audience CRM unified identity, primary and secondary WhatsApp numbers',
       },
       {
         title: 'Customer',
         titleAccent: '360',
-        body: 'Open any lead and see Shopify orders, WhatsApp threads, and campaign history on one record, support and growth stop reconstructing the story.',
-        image: '/audience-crm-sub-feature/360.png',
+        body: 'Open any shopper and see orders, WhatsApp threads and campaign history on one record.',
+        image: '/audience-crm-sub-feature/360.webp',
         imageLabel: 'Customer 360, Shopify orders, WhatsApp chats, and campaign history',
       },
       {
         title: 'Segment',
         titleAccent: 'builder',
-        body: 'Build cohorts for campaigns and journeys without a separate CDP, unlimited profiles on every plan.',
-        image: '/audience-crm-sub-feature/crm-segement.png',
-        imageLabel: 'Segment builder in TopEdge Audience CRM for WhatsApp campaigns',
+        body: 'Build cohorts for campaigns and journeys without a separate CDP.',
+        image: '/audience-crm-sub-feature/crm-segement.webp',
+        imageLabel: 'Segment builder in TopEdge AI Audience CRM for WhatsApp campaigns',
       },
     ],
 
@@ -644,7 +713,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         body: 'Chats, checkouts, and emails come in with different numbers or aliases.',
       },
       {
-        title: 'TopEdge stitches the lead',
+        title: 'TopEdge AI stitches the lead',
         body: 'Primary/secondary phones and emails collapse into one master profile with a shared timeline.',
       },
       {
@@ -659,6 +728,8 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'growth tools',
     related: [
+      { label: 'Audience reference', href: '/docs/reference/audience-crm' },
+      { label: 'Orders reference', href: '/docs/reference/orders' },
       { label: 'Audience campaigns', href: '/features/campaigns' },
       { label: 'Cart recovery', href: '/features/journeys#abandoned-cart' },
       { label: 'COD journeys', href: '/features/journeys' },
@@ -674,37 +745,37 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/journeys',
     featureSlug: 'journeys',
     eyebrow: 'Journey',
-    title: 'Visual journeys that',
-    titleAccent: 'sell & support',
+    title: 'Shopify WhatsApp journey builder',
+    titleAccent: 'for carts and COD',
     subtitle:
-      'Abandoned cart, COD confirm, and shipping on a visual canvas.\nMeta-approved templates, recovered ₹, not vanity sends.',
+      'Cart, COD and shipping journeys on one canvas, measured in recovered rupees.',
     answerFirst:
-      'TopEdge Journeys is a visual WhatsApp automation builder for Shopify India D2C. Trigger abandoned checkout, COD confirmation, and shipping updates with Meta-approved templates, branch by payment method, and attribute recovered revenue in ₹—without engineering tickets.',
+      'TopEdge AI Journeys is a Shopify WhatsApp journey builder for D2C brands in India. It sends abandoned cart, COD confirmation and shipping messages on Shopify events, using Meta-approved templates, and reports recovered revenue in ₹. A 3-step cart recovery journey comes pre-built, and Journey Branch is on Growth and Scale.',
     faqs: [
       {
         question: 'What is a WhatsApp journey for Shopify?',
         answer:
-          'A journey is an event-driven WhatsApp sequence tied to Shopify data—abandoned checkout, order created, COD pending, or fulfillment—so each shopper gets the next message based on real store state, not a static broadcast list.',
+          'A WhatsApp journey is an event-driven sequence tied to Shopify data: abandoned checkout, order created, COD pending or fulfilment. Each shopper gets the next message based on real store state, not a static list.',
       },
       {
-        question: 'How does TopEdge recover abandoned carts on WhatsApp?',
+        question: 'How does TopEdge AI recover abandoned carts on WhatsApp?',
         answer:
-          'Checkout-abandoned events start a Meta-gated sequence (typically 2–3 steps) with live line items and a checkout link. You can prioritize high-AOV carts and measure recovered ₹ per journey, not only sends.',
+          'With a pre-built 3-step journey that starts when Shopify marks a checkout abandoned, carrying live line items and a checkout link. Each reminder is a marketing template at ₹0.8631 per delivered message in India, so all three steps cost ₹2.59 in Meta fees.',
       },
       {
         question: 'Can Journeys run COD confirmation before warehouse release?',
         answer:
-          'Yes. Condition on payment method = COD, send a confirm / reschedule / cancel utility template, and only release pick/pack after a clear confirm—or follow your hold/cancel SOP on silence.',
+          'Yes. A COD journey sends a confirm, reschedule or cancel utility template at ₹0.1150 and holds dispatch until the buyer confirms. Splitting COD and prepaid in one journey needs Journey Branch on Growth and Scale; on Launch, run a linear journey on the COD pending trigger.',
       },
       {
         question: 'Do journeys send before Meta templates are approved?',
         answer:
-          'No. TopEdge gates live sends on APPROVED templates so drafts and rejected copy cannot go out and damage quality rating.',
+          'No. TopEdge AI gates live sends on APPROVED templates so drafts and rejected copy cannot go out and damage quality rating.',
       },
     ],
-    seoTitle: 'WhatsApp Cart Recovery & COD Journeys for Shopify India | TopEdge',
+    seoTitle: 'Shopify WhatsApp Journey Builder for Cart & COD',
     seoDescription:
-      'Visual WhatsApp journey builder for Shopify India D2C: abandoned cart recovery, COD confirmation, Meta approval gating, and recovered-revenue attribution in ₹.',
+      'A Shopify WhatsApp journey builder for India: pre-built cart recovery, COD confirmation and shipping journeys on Meta-approved templates. From ₹1,999/mo.',
     keywords:
       'WhatsApp cart recovery Shopify India, abandoned cart WhatsApp, COD confirmation WhatsApp, Shopify journey automation, Meta template approval journeys',
     hero: {
@@ -733,29 +804,29 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     ],
     bentoTitle: 'What powers the',
     bentoAccent: 'journey engine?',
-    bentoSub: 'A real builder with Meta gates and Shopify triggers—cart, COD, and shipping without custom code.',
+    bentoSub: 'A real builder with Meta gates and Shopify triggers: cart, COD, and shipping without custom code.',
     bentos: [
       {
         titleLead: 'Drag-and-drop',
         titleAccent: 'builder',
-        body: 'Connect Shopify triggers, waits, conditions, and WhatsApp sends on a canvas. Ship sequences without engineering tickets.',
-        image: '/journey-sub-feature/4.png',
+        body: 'Connect Shopify triggers, waits, conditions and WhatsApp sends on a canvas, with no engineering tickets.',
+        image: '/journey-sub-feature/4.webp?v=20261115a',
         imageAlt: 'Drag-and-drop WhatsApp journey builder canvas for Shopify ecommerce',
         span: 'third',
       },
       {
         titleLead: 'Pre-built',
         titleAccent: 'templates',
-        body: 'Cart recovery (3-step), order confirm, COD confirm, and shipping updates arrive seeded, minutes to live for India D2C, not a blank canvas.',
-        image: '/journey-sub-feature/5.png',
+        body: 'Cart recovery (3-step), order confirmation, COD confirmation and shipping updates come pre-built.',
+        image: '/journey-sub-feature/5.webp?v=20261115a',
         imageAlt: 'Pre-built WhatsApp journey templates, cart recovery, COD, and shipping',
         span: 'third',
       },
       {
         titleLead: 'Meta approval',
         titleAccent: 'gating',
-        body: 'A journey cannot go live sending a non-approved WhatsApp template. Status stays visible in the builder, Approved or still in review.',
-        image: '/journey-sub-feature/6.png',
+        body: 'A journey cannot go live with an unapproved template, and the status shows in the builder.',
+        image: '/journey-sub-feature/6.webp?v=20261115a',
         imageAlt: 'Meta WhatsApp template approval status gating on journey canvas',
         span: 'third',
       },
@@ -763,30 +834,30 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     showcasesTitle: 'Which journeys',
     showcasesAccent: 'ship first?',
     showcasesSub:
-      'Abandoned cart, conditional COD/prepaid routes, and return-visit retargeting—one canvas, Meta-safe by default.',
+      'Abandoned cart, conditional COD/prepaid routes, and return-visit retargeting on one canvas, Meta-safe by default.',
     showcases: [
       {
         anchor: 'abandoned-cart',
         title: 'Abandoned',
         titleAccent: 'Cart',
-        body: 'A pre-built 3-step WhatsApp recovery sequence with Meta-approved templates. Capture carts in real time, chase high-AOV leads first, and read recovered ₹, pairs with Tracking Pixel when you want browse intent too.',
-        image: '/journey-sub-feature/10.webp',
+        body: 'A pre-built 3-step WhatsApp recovery sequence on Meta-approved templates. Chase high-value carts first and read recovered ₹.',
+        image: '/journey-sub-feature/10.webp?v=20261115a',
         imageLabel: 'Abandoned cart recovery journey, 3-step WhatsApp sequence for Shopify India',
       },
       {
         anchor: 'conditional-routes',
         title: 'Conditional',
         titleAccent: 'routes',
-        body: 'One trigger, multiple paths. Branch when payment method, order state, or shopper response differs, so COD, prepaid, and quiet leads each get a different next step.',
-        image: '/journey-sub-feature/11.webp',
+        body: 'Branch on payment method, order state or reply, so COD, prepaid and quiet buyers get different next steps. Journey Branch is on Growth and Scale.',
+        image: '/journey-sub-feature/11.webp?v=20261115a',
         imageLabel: 'Conditional WhatsApp journey routes for COD vs prepaid on Shopify',
       },
       {
         anchor: 'return-retarget',
         title: 'Return &',
         titleAccent: 'retarget',
-        body: 'Already have their WhatsApp number? When they come back, browse or scroll, then leave, pixel intent can fire a journey while interest is still warm. Cross-link, don’t duplicate: see Tracking Pixel for install and health.',
-        image: '/journey-sub-feature/12.png',
+        body: 'When a known shopper comes back and leaves again, pixel intent can start a journey while interest is warm.',
+        image: '/journey-sub-feature/12.webp?v=20261115a',
         imageLabel: 'Return-visit website intent matched to WhatsApp retargeting journeys',
       },
     ],
@@ -796,7 +867,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     steps: [
       {
         title: 'Start from a Shopify event',
-        body: 'Checkout abandoned, order created, fulfillment, or COD pending—triggered off store webhooks, not a delayed batch.',
+        body: 'Checkout abandoned, order created, fulfillment, or COD pending, triggered off store webhooks rather than a delayed batch.',
       },
       {
         title: 'Use a template or branch paths',
@@ -814,8 +885,12 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Related in this',
     relatedAccent: 'cluster',
     related: [
+      { label: 'WhatsApp journey examples with costs', href: '/whatsapp-journey-examples' },
+      { label: 'Journeys reference', href: '/docs/reference/journeys' },
+      { label: 'Guide: order status updates', href: '/docs/guides/order-status-updates' },
       { label: 'Cart recovery playbook', href: '/blog/whatsapp-abandoned-cart-recovery-shopify' },
-      { label: 'COD confirmation & RTO', href: '/blog/cod-confirmation-whatsapp-reduce-rto-shopify' },
+      { label: 'COD confirmation on WhatsApp', href: '/features/cod-confirmation' },
+      { label: 'COD confirmation & RTO', href: '/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation' },
       { label: 'Meta templates', href: '/features/meta-manager' },
       { label: 'Pricing', href: '/pricing' },
     ],
@@ -828,32 +903,42 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/analytics',
     featureSlug: 'analytics',
     eyebrow: 'Tracking Pixel',
-    title: 'Website intent,',
-    titleAccent: 'matched to WhatsApp',
+    title: 'Shopify visitor tracking pixel:',
+    titleAccent: 'see who browses, then message them',
     subtitle:
-      'One-click Shopify embed for views, carts, and checkout.\nFeed journeys with consent-aware site intent.',
+      'One Shopify embed matches views, carts and checkouts to a WhatsApp number that opted in.',
     answerFirst:
-      'TopEdge Tracking Pixel is a one-click Shopify theme embed that captures product views, carts, and checkout intent, then matches events to WhatsApp numbers so Journeys and campaigns can fire while interest is still warm.',
+      'TopEdge AI Tracking Pixel is a Shopify visitor tracking pixel for WhatsApp, installed as a one-click theme app embed. It records product views, carts and checkouts, then matches them to opted-in WhatsApp numbers so journeys and campaigns fire while interest is warm. It is on every plan, including Launch at ₹1,999/mo.',
     faqs: [
       {
         question: 'Do I need a developer to install the pixel?',
         answer:
-          'No. Enable the theme app embed from Shopify settings—no manual snippet paste for the standard install.',
+          'No. Enable the theme app embed from Shopify settings. No manual snippet paste for the standard install.',
       },
       {
         question: 'How does the pixel help cart recovery?',
         answer:
-          'Browse and cart events feed journey triggers and audiences (for example viewed 3×, never bought) when a WhatsApp number is already known or later attached at checkout.',
+          'It turns browsing into journey triggers. Browse and cart events start journeys and build audiences (for example, viewed three times and never bought) once a WhatsApp number is known.',
+      },
+      {
+        question: 'Is the pixel on every plan?',
+        answer:
+          'Yes, including Launch. It installs as a Shopify theme app embed, so it is a settings toggle rather than a code change, and it is not a paid add-on.',
+      },
+      {
+        question: 'What happens if a visitor has not given a WhatsApp number yet?',
+        answer:
+          'The browse and cart events are held against the anonymous visitor and attach to the profile later, at checkout or at opt-in. Nothing is messaged to someone who has not consented.',
       },
     ],
-    seoTitle: 'Shopify WhatsApp Tracking Pixel | TopEdge',
+    seoTitle: 'Shopify WhatsApp Visitor Identity Tracking Pixel',
     seoDescription:
-      'Shopify tracking pixel: theme embed, product and cart intent matched to WhatsApp, consent-aware events, and pixel health.',
+      'One-click Shopify theme app embed that matches live product views, add-to-cart and browse drop-offs to consented WhatsApp numbers for retargeting journeys.',
     keywords:
       'WhatsApp tracking pixel Shopify, website intent WhatsApp India, Shopify theme app embed tracking, cart recovery analytics WhatsApp',
     hero: {
       kind: 'image',
-      src: '/website-pixel.png',
+      src: '/website-pixel.webp',
       alt: 'Website tracking pixel events matched to WhatsApp numbers for Shopify',
       glow: 'amber',
     },
@@ -883,24 +968,24 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Theme app',
         titleAccent: 'embed',
-        body: 'Enable tracking from Shopify theme settings. No manual snippet, no agency ticket to “just add a pixel.”',
-        image: '/website-track/20.png',
-        imageAlt: 'Shopify theme app embed toggle for TopEdge WhatsApp tracking pixel',
+        body: 'Turn tracking on from Shopify theme settings, with no code snippet.',
+        image: '/website-track/20.webp',
+        imageAlt: 'Shopify theme app embed toggle for TopEdge AI WhatsApp tracking pixel',
         span: 'third',
       },
       {
         titleLead: 'View, cart,',
         titleAccent: 'checkout',
-        body: 'Product views, add-to-cart, and checkout events stream in, then feed WhatsApp journeys when you already have a number.',
-        image: '/website-track/21.png',
+        body: 'Product views, add-to-cart and checkout events stream in and feed WhatsApp journeys.',
+        image: '/website-track/21.webp',
         imageAlt: 'Live product view, add-to-cart, and checkout events for WhatsApp journeys',
         span: 'third',
       },
       {
         titleLead: 'Shopper',
         titleAccent: 'journey',
-        body: 'See where the path leaks, visitors → product view → add to cart → checkout, plus Buy Now / skip-cart. Page-by-page drop-offs so you know which step to recover.',
-        image: '/website-track/22.png',
+        body: 'See where visitors drop off between product view, cart and checkout, page by page.',
+        image: '/website-track/22.webp',
         imageAlt: 'Shopify shopper journey funnel, view to cart to checkout drop-offs',
         span: 'third',
       },
@@ -913,21 +998,21 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         title: 'Live',
         titleAccent: 'intent feed',
         body: 'Product views, scroll, and carts stream in while intent is still warm, ready for recovery or broadcast.',
-        image: '/website-track/31.png',
+        image: '/website-track/31.webp',
         imageLabel: 'Tracking pixel live feed, Shopify product and cart events for WhatsApp',
       },
       {
         title: 'Number',
         titleAccent: 'matching',
-        body: 'Tie browsing to WhatsApp identities when opt-in or checkout reveals the number, then a journey or campaign can message them.',
-        image: '/website-track/32.png',
+        body: 'Browsing ties to a WhatsApp number once opt-in or checkout reveals it.',
+        image: '/website-track/32.webp',
         imageLabel: 'Website browse intent matched to WhatsApp numbers for Shopify D2C',
       },
       {
         title: 'Pixel',
         titleAccent: 'health',
-        body: 'See whether tracking is healthy in-dashboard. Fix a dead pixel before you notice it in recovered ₹.',
-        image: '/website-track/33.png',
+        body: 'See in the dashboard whether tracking is healthy, before a dead pixel costs you recovered ₹.',
+        image: '/website-track/33.webp',
         imageLabel: 'WhatsApp tracking pixel health dashboard and audience handoff',
       },
     ],
@@ -955,6 +1040,8 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'campaigns + recovery',
     related: [
+      { label: 'Analytics reference', href: '/docs/reference/analytics' },
+      { label: 'Store growth reference', href: '/docs/reference/store-growth' },
       { label: 'Cart recovery', href: '/features/journeys#abandoned-cart' },
       { label: 'Return & retarget', href: '/features/journeys#return-retarget' },
       { label: 'Audience campaigns', href: '/features/campaigns' },
@@ -964,216 +1051,75 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     ctaSub: 'Theme embed, consent-aware events, and journeys that fire on real browse behavior.',
   },
 
-  'live-chat': {
-    id: 'live-chat',
-    path: '/features/live-chat',
-    featureSlug: 'live-chat',
-    eyebrow: 'Live Chat',
-    title: 'WhatsApp inbox with',
-    titleAccent: 'order context',
-    subtitle:
-      'Reply with Shopify order context in one WhatsApp inbox.\nTake over from AI anytime, release when you are done.',
-    answerFirst:
-      'TopEdge Live Chat is a shared WhatsApp (and Instagram) inbox for Shopify India teams. Agents see order, COD, and cart context beside the thread, take over to pause automation, and reply free-text inside the 24h window or with Meta-approved templates outside it.',
-    faqs: [
-      {
-        question: 'Can agents see Shopify orders inside WhatsApp?',
-        answer:
-          'Yes. The contact panel shows order context next to the thread so agents do not ask for an order ID the system already knows—critical for COD disputes and WISMO.',
-      },
-      {
-        question: 'What happens when an agent takes over from AI?',
-        answer:
-          'Take control pauses Flow Builder and AI on that thread until the agent releases. Automation resumes on the next inbound after release.',
-      },
-      {
-        question: 'When can agents free-text vs use templates?',
-        answer:
-          'Inside 24 hours of the customer’s last message, free text is allowed. Outside that window, use a Meta-approved utility or marketing template.',
-      },
-    ],
-    seoTitle: 'WhatsApp Shared Inbox for Shopify India | TopEdge',
-    seoDescription:
-      'WhatsApp and Instagram inbox for Shopify. Agents see the order, confirm COD, recover carts, and pause AI on takeover.',
-    keywords:
-      'WhatsApp shared inbox Shopify India, ecommerce live chat WhatsApp, WhatsApp customer support Shopify, Live Chat takeover pauses AI',
-    hero: {
-      kind: 'image',
-      src: '/marketing/customers/customers-outcome-inbox.png',
-      alt: 'TopEdge WhatsApp Live Chat inbox with conversation list and open thread',
-      glow: 'sky',
-    },
-    outcomesTitle: 'What support',
-    outcomesAccent: 'teams feel',
-    outcomes: [
-      {
-        metric: '24h',
-        label: 'Session aware',
-        detail: 'Free text inside window, templates outside',
-      },
-      {
-        metric: 'Takeover',
-        label: 'Bot pauses',
-        detail: 'Take control stops automation until Release',
-      },
-      {
-        metric: '360°',
-        label: 'Beside the thread',
-        detail: 'Orders, tags, opt-in, jump to Audience',
-      },
-    ],
-    bentoTitle: 'Who is Live Chat',
-    bentoAccent: 'for?',
-    bentoSub: 'List left, thread center, contact panel right—agents answer with cart, COD, and order context.',
-    bentos: [
-      {
-        titleLead: 'Thread +',
-        titleAccent: 'composer',
-        body: 'Open unread first, check the 24h window, then free-text or pick a Meta-approved template when the session expired.',
-        image: '/marketing/customers/customers-outcome-inbox.png',
-        imageAlt: 'WhatsApp Live Chat inbox with thread list and message composer for Shopify',
-        span: 'third',
-      },
-      {
-        titleLead: 'Take',
-        titleAccent: 'control',
-        body: 'Pause Flow Builder and AI on the thread so only your team replies. Release to bot resumes automation on the next inbound.',
-        image: '/marketing/solutions/sol-fashion-inbox.png',
-        imageAlt: 'Live Chat takeover control that pauses WhatsApp AI and Flow Builder',
-        span: 'third',
-      },
-      {
-        titleLead: 'Customer',
-        titleAccent: '360',
-        body: 'Orders, tags, and opt-in live in the contact panel, assign or resolve without tab-switching to Shopify admin.',
-        image: '/marketing/solutions/sol-electronics-inbox-saas.png',
-        imageAlt: 'WhatsApp Live Chat inbox with Shopify order context panel Customer 360',
-        span: 'third',
-      },
-    ],
-    showcasesTitle: 'Inside',
-    showcasesAccent: 'Live Chat',
-    showcasesSub: 'Reply, takeover, Meta templates, and filters, same names as the dashboard.',
-    showcases: [
-      {
-        title: 'Inbox',
-        titleAccent: 'layout',
-        body: 'Conversation list on the left, open thread in the center, contact panel on the right. Unread bubbles rise to the top.',
-        image: '/marketing/customers/customers-outcome-inbox.png',
-        imageLabel: 'WhatsApp Live Chat inbox, list, thread, and Shopify contact panel',
-      },
-      {
-        title: 'Composer &',
-        titleAccent: '24h window',
-        body: 'Inside 24h of the customer’s last message → free text. Outside → pick a Meta-approved utility or marketing template.',
-        image: '/marketing/solutions/sol-fashion-inbox-saas.png',
-        imageLabel: 'WhatsApp composer with 24h session state and approved template picker',
-      },
-      {
-        title: 'Search &',
-        titleAccent: 'filters',
-        body: 'Filter by status, assignee, or date. Search name, phone, or message snippet, then assign or resolve.',
-        image: '',
-        imageLabel: 'Live Chat filters, assigned, open, needs help for Shopify support teams',
-      },
-    ],
-    stepsTitle: 'How does a reply',
-    stepsAccent: 'get done?',
-    steps: [
-      {
-        title: 'Open the thread',
-        body: 'Click a row in the inbox, unread WhatsApp threads bubble to the top.',
-      },
-      {
-        title: 'Check the session',
-        body: 'Inside 24h send free text; outside pick a Meta-approved template in the composer.',
-      },
-      {
-        title: 'Take control if needed',
-        body: 'Pause AI and Flow Builder so only your team replies, Release when you’re done.',
-      },
-      {
-        title: 'Resolve or assign',
-        body: 'Use Customer 360 for orders and tags, then resolve the ticket or route to a teammate.',
-      },
-    ],
-    relatedTitle: 'Related in this',
-    relatedAccent: 'cluster',
-    related: [
-      { label: 'Shared inbox playbook', href: '/blog/whatsapp-shared-inbox-shopify-order-context' },
-      { label: 'AI Brain (BYOK)', href: '/features/ai-brain' },
-      { label: 'Chat rules', href: '/features/chat-rules' },
-      { label: 'Journeys', href: '/features/journeys' },
-      { label: 'TopEdge vs WATI', href: '/compare/wati' },
-    ],
-    ctaTitle: 'Put support next to the Shopify order',
-    ctaSub: 'Connect WhatsApp, publish a flow, and answer with order context. Takeover pauses AI instantly.',
-  },
-
   'ai-brain': {
     id: 'ai-brain',
     path: '/features/ai-brain',
     featureSlug: 'ai-brain',
     eyebrow: 'AI Brain',
-    title: 'WhatsApp AI on your',
-    titleAccent: 'own API keys',
+    title: 'A WhatsApp AI agent for Shopify',
+    titleAccent: 'on your own keys',
     subtitle:
-      'Bring your own OpenAI or Claude keys.\nGround replies in catalog and policies, takeover pauses AI.',
+      'Bring your own OpenAI, Claude or Gemini key, answer from your catalog, and step back when an agent joins.',
     answerFirst:
-      'TopEdge AI Brain is bring-your-own-key WhatsApp AI for Shopify India. Connect OpenAI, Claude, or Gemini, ground replies in store knowledge and policies, route with Intent Detect, and pause AI instantly when Live Chat takes over—so spend stays on your provider bill.',
+      'TopEdge AI Brain is a WhatsApp AI agent for Shopify brands in India that runs on your own OpenAI, Claude or Gemini key. It answers from your catalog and policies, and pauses when an agent takes over. TopEdge AI adds no per-message AI charge; a reply costs roughly ₹0.10 to ₹0.30 on your provider bill.',
     faqs: [
       {
-        question: 'What is BYOK AI Brain on WhatsApp for Shopify?',
+        question: 'What does bring-your-own-key AI mean?',
         answer:
-          'BYOK means you bring your own OpenAI, Claude, or Gemini API key. TopEdge grounds replies in catalog and policy knowledge, while tokens and model spend stay on your provider account.',
+          'BYOK means you bring your own OpenAI, Claude, or Gemini API key. TopEdge AI grounds replies in catalog and policy knowledge, while tokens and model spend stay on your provider account.',
       },
       {
         question: 'Does Live Chat takeover stop the AI?',
         answer:
-          'Yes. When an agent takes control, AI and Flow Builder pause on that thread until release—so humans and bots never talk over each other.',
+          'Yes. When an agent takes control, AI and Flow Builder pause on that thread until release, so humans and bots never talk over each other.',
       },
       {
-        question: 'Can AI invent prices or stock?',
+        question: 'Will the AI make up prices or stock levels?',
         answer:
-          'It should not. Load store knowledge and policies first, keep Quick FAQs for rigid answers, and escalate disputes to Live Chat with order context.',
+          'Not if you ground it. Load store knowledge and policies first, keep Quick FAQs for fixed answers, and send disputes to Live Chat with the order attached.',
+      },
+      {
+        question: 'Who pays for the AI tokens?',
+        answer:
+          'You do, directly to OpenAI, Anthropic or Google, because you connect your own key. There is no per-message AI charge from us on any plan, and the estimated cost is roughly ₹0.10 to ₹0.30 per AI reply depending on the model.',
       },
     ],
-    seoTitle: 'WhatsApp AI for Shopify India | BYOK | TopEdge',
+    seoTitle: 'WhatsApp AI Agent for Shopify: Bring Your Own Key',
     seoDescription:
-      'Bring your own OpenAI or Claude key. Ground WhatsApp replies in store knowledge, route with Intent Detect, and pause AI on takeover.',
+      'A WhatsApp AI agent for Shopify India on your own OpenAI, Claude or Gemini key: answers from your catalog, hands off to agents, no per-message AI fee.',
     keywords:
       'WhatsApp AI Shopify India, BYOK OpenAI Claude ecommerce, store knowledge WhatsApp bot, WhatsApp AI own API keys D2C',
     hero: {
       kind: 'image',
-      src: '/aiii/ai-brain-hero.png?v=2',
+      src: '/aiii/ai-brain-hero.webp?v=2',
       alt: 'TopEdge AI Brain, WhatsApp AI on your own OpenAI or Claude API keys for Shopify',
       glow: 'violet',
     },
     bentoTitle: 'What does AI Brain',
     bentoAccent: 'control?',
-    bentoSub: 'Knowledge grounds answers. Persona sets voice. Bring your own key (OpenAI, Claude, or Gemini)—spend stays on your provider bill.',
+    bentoSub: 'Knowledge grounds answers. Persona sets voice. Bring your own key (OpenAI, Claude, or Gemini), so spend stays on your provider bill.',
     bentos: [
       {
         titleLead: 'Store',
         titleAccent: 'knowledge',
-        body: 'Import store pages, upload docs, embed for RAG, and keep return, refund, and shipping policies cited before freeform AI invents an answer.',
-        image: '/aiii/25.png',
-        imageAlt: 'TopEdge store knowledge documents and Shopify store policies for WhatsApp AI',
+        body: 'Import store pages and docs, and keep return, refund and shipping policies as the source for answers.',
+        image: '/aiii/25.webp',
+        imageAlt: 'TopEdge AI store knowledge documents and Shopify store policies for WhatsApp AI',
         span: 'third',
       },
       {
         titleLead: 'BYOK',
         titleAccent: 'your keys',
-        body: 'Bring your own key, OpenAI, Claude, or Gemini. Activate AI for inquiries, pick the chat model, cap max reply words, tokens and cost on your provider.',
-        image: '/aiii/27.png',
+        body: 'Connect OpenAI, Claude or Gemini, pick the model and cap reply length. Tokens bill to your provider.',
+        image: '/aiii/27.webp',
         imageAlt: 'AI Brain BYOK settings, connect OpenAI, Claude, or Gemini API key for WhatsApp',
         span: 'third',
       },
       {
         titleLead: 'Bot',
         titleAccent: 'persona',
-        body: 'Bot name, tone / system personality, and Quick FAQs, brand voice stays consistent in Live Chat and Flow Builder AI nodes.',
-        image: '/aiii/26.png',
+        body: 'Set the bot name, tone and Quick FAQs so replies stay on brand.',
+        image: '/aiii/26.webp',
         imageAlt: 'WhatsApp bot persona settings, name, tone, and Quick FAQs for Shopify brands',
         span: 'third',
       },
@@ -1185,22 +1131,22 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         title: 'BYOK',
         titleAccent: 'settings',
-        body: 'Connect your provider key (OpenAI, Claude, or Gemini), activate AI for inquiries, choose model, set max reply words, usage KPIs for tokens and cost on your bill.',
-        image: '/aiii/36.png',
+        body: 'Connect your key, choose the model, and track token use and cost.',
+        image: '/aiii/36.webp',
         imageLabel: 'AI Brain BYOK settings, OpenAI, Claude, or Gemini key for WhatsApp AI',
       },
       {
         title: 'Knowledge',
         titleAccent: '+ persona',
-        body: 'RAG over imported Shopify pages and docs. Personality and Quick FAQs keep replies on-brand when AI answers in Live Chat or Flow nodes.',
-        image: '/aiii/37.png',
+        body: 'Answers draw on your imported pages and docs, in your brand voice.',
+        image: '/aiii/37.webp',
         imageLabel: 'Store knowledge base and bot persona for catalog-grounded WhatsApp AI',
       },
       {
         title: 'Live',
         titleAccent: 'routing',
         body: 'Inbound WhatsApp hits Intent Detect before or beside Flow Builder, Live Chat takeover still wins and pauses AI.',
-        image: '/intent-sub-feature/live-routing.png?v=8',
+        image: '/intent-sub-feature/live-routing.webp?v=8',
         imageLabel: 'Intent Detect live routing into Flow Builder or Live Chat for WhatsApp',
       },
     ],
@@ -1209,7 +1155,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     steps: [
       {
         title: 'Add your key',
-        body: 'Intelligence → AI, bring OpenAI or Claude (Gemini supported too). Keyword FAQs still work without a key.',
+        body: 'Intelligence → AI, bring OpenAI, Claude or Gemini. Keyword FAQs still work without a key.',
       },
       {
         title: 'Load knowledge + persona',
@@ -1227,14 +1173,16 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Related in this',
     relatedAccent: 'cluster',
     related: [
-      { label: 'AI chatbot for Shopify', href: '/blog/ai-chatbot-for-shopify' },
+      { label: 'AI brain reference', href: '/docs/reference/ai-brain' },
+      { label: 'Guide: train the AI brain', href: '/docs/guides/train-your-ai-brain' },
+      { label: 'AI WhatsApp chatbot for Shopify India', href: '/blog/ai-whatsapp-chatbot-for-shopify-india' },
       { label: 'AI chatbot playbook (India WhatsApp)', href: '/blog/ai-whatsapp-chatbot-for-shopify-india' },
       { label: 'Intent detection', href: '/features/intent-detection' },
-      { label: 'Live Chat', href: '/features/live-chat' },
+      { label: 'Live Chat', href: '/features' },
       { label: 'Flow Builder', href: '/features/flow-builder' },
     ],
     ctaTitle: 'Run WhatsApp AI on your own keys',
-    ctaSub: 'OpenAI or Claude, catalog + policies + persona, your model, your spend ceiling.',
+    ctaSub: 'OpenAI, Claude or Gemini, catalog + policies + persona, your model, your spend ceiling.',
   },
 
   'meta-manager': {
@@ -1242,38 +1190,48 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/meta-manager',
     featureSlug: 'meta-manager',
     eyebrow: 'Meta Manager',
-    title: 'Approve templates',
-    titleAccent: 'before anything sends',
+    title: 'WhatsApp template approval for Shopify:',
+    titleAccent: 'nothing sends until Meta approves',
     subtitle:
-      'Templates, Blueprints, catalog, and QR in one place.\nOnly APPROVED copy ever reaches Journeys and campaigns.',
+      'Templates, catalog and QR codes in one place, and only approved copy reaches a journey or campaign.',
     answerFirst:
-      'TopEdge Meta Manager is where Shopify India teams submit, track, and approve WhatsApp Cloud API templates. Only APPROVED utility and marketing copy reaches Journeys and campaigns—plus blueprints for cart/COD, catalog sync, and wa.me QR.',
+      'TopEdge AI Meta Manager handles WhatsApp template approval for Shopify brands in India: write a template, submit it to Meta, track its status and fix rejections. Only approved templates reach journeys and campaigns. Utility templates cost ₹0.1150 per delivered message in India and marketing templates ₹0.8631, at 0% markup.',
     faqs: [
       {
-        question: 'Why gate WhatsApp journeys on Meta approval?',
+        question: 'Why do WhatsApp templates need Meta approval before sending?',
         answer:
-          'Sending unapproved templates risks rejects and quality rating damage. Meta Manager keeps draft/pending/approved status visible and blocks live sends until Meta greens the template.',
+          'Because Meta only delivers approved templates outside the 24-hour service window, and rejected sends hurt your quality rating. Meta Manager shows draft, pending and approved status and blocks live sends until Meta approves.',
       },
       {
         question: 'What template categories matter for Shopify India?',
         answer:
-          'Utility covers transactional COD, order, and shipping messages. Marketing covers promos and cart recovery offers. Keep categories honest—Meta reviews content against the chosen category.',
+          'Utility covers transactional COD, order, and shipping messages, at ₹0.1150 per delivered message in India. Marketing covers promos and cart recovery offers, at ₹0.8631. Keep categories honest. Meta reviews content against the chosen category, and a utility template rejected as marketing costs 7.5 times as much per send.',
       },
       {
         question: 'Where do approved templates get used?',
         answer:
-          'Pick APPROVED templates in Journeys, Flow Builder, Campaigns, and Live Chat composer when outside the 24h customer care window.',
+          'In Journeys, Flow Builder, Campaigns and the Live Chat composer when a chat is outside the 24-hour customer service window.',
+      },
+      {
+        question: 'Do my approved templates survive a platform change?',
+        answer:
+          'Yes. Templates belong to your WhatsApp Business Account, not to the platform that submitted them. Keep the Meta Business Account in your own name and the library follows you.',
+      },
+      {
+        question: 'Does TopEdge AI build Meta WhatsApp Flows?',
+        answer:
+          'No. TopEdge AI does not build Meta WhatsApp Flows, the in-chat form screens Meta offers. Flow Builder makes button and list conversations, and Journeys send approved templates on Shopify events.',
       },
     ],
-    seoTitle: 'Meta WhatsApp Templates for Shopify India | Approvals',
+    seoTitle: 'Shopify WhatsApp Template Approvals | Meta Manager',
     seoDescription:
-      'Submit, track, and approve Meta WhatsApp templates for Shopify India, utility and marketing categories, Journey blueprints for cart and COD, catalog and wa.me QR.',
+      'Submit, track and approve Meta WhatsApp templates for Shopify India: utility and marketing categories, cart and COD blueprints, catalog and wa.me QR codes.',
     keywords:
       'Meta WhatsApp template manager, WhatsApp Cloud API Shopify India, Meta template approval, WhatsApp utility marketing templates',
     hero: {
       kind: 'image',
       src: '/marketing/customers/customers-outcome-template.png',
-      alt: 'TopEdge Meta Manager WhatsApp template library with approval status',
+      alt: 'TopEdge AI Meta Manager WhatsApp template library with approval status',
       glow: 'indigo',
     },
     outcomesTitle: 'What Meta',
@@ -1302,7 +1260,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Template',
         titleAccent: 'library',
-        body: 'Draft, pending, approved, rejected in one list. Read Meta’s rejection reason on the row, fix copy, resubmit.',
+        body: 'Draft, pending, approved and rejected in one list, with Meta’s rejection reason on the row.',
         image: '/marketing/customers/customers-outcome-template.png',
         imageAlt: 'Meta WhatsApp template library showing draft, pending, approved, and rejected status',
         span: 'third',
@@ -1310,8 +1268,8 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Blueprints',
         titleAccent: 'for Journeys',
-        body: 'Cart recovery (3 WA + email), COD → prepaid, and order confirmed, create rows with live product headers prefilled for India D2C.',
-        image: '/campaignn.png',
+        body: 'Cart recovery, order confirmation and COD to prepaid (Growth and Scale) templates, prefilled with product headers.',
+        image: '/campaignn.webp',
         imageAlt: 'WhatsApp Journey blueprints for cart recovery and COD confirmation templates',
         span: 'third',
       },
@@ -1331,7 +1289,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         title: 'Library',
         titleAccent: 'statuses',
-        body: 'See draft, pending, approved, and rejected at a glance. Sync from Meta when templates were created outside TopEdge.',
+        body: 'See draft, pending, approved, and rejected at a glance. Sync from Meta when templates were created outside TopEdge AI.',
         image: '/marketing/customers/customers-outcome-template.png',
         imageLabel: 'Meta Manager library, WhatsApp template draft, pending, and approved statuses',
       },
@@ -1345,7 +1303,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         title: 'Catalog',
         titleAccent: '& QR codes',
-        body: 'Product catalog for WhatsApp commerce cards; QR tab downloads PNG links that open a flow or catalog on scan.',
+        body: 'Product catalog for WhatsApp commerce cards; QR tab downloads PNG links that open a chat or catalog on scan.',
         image: '',
         imageLabel: 'WhatsApp catalog import and wa.me QR code download for Shopify',
       },
@@ -1373,11 +1331,18 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Related in this',
     relatedAccent: 'cluster',
     related: [
+      { label: 'Meta Manager reference', href: '/docs/reference/meta-manager' },
+      { label: 'Template categories and rules', href: '/docs/platform/message-templates' },
+      // First, deliberately. GSC showed this page absorbing "whatsapp flow
+      // template" (106 impressions, 0 clicks) because it out-matched the
+      // actual library on the word "template". Someone who lands here wanting
+      // example copy should reach /whatsapp-templates in one click.
+      { label: 'WhatsApp template library', href: '/whatsapp-templates' },
       { label: 'Meta templates guide', href: '/blog/meta-whatsapp-cloud-api-shopify-templates' },
       { label: 'API pricing India', href: '/blog/whatsapp-business-api-pricing-india' },
       { label: 'WhatsApp journeys', href: '/features/journeys' },
       { label: 'Campaigns', href: '/features/campaigns' },
-      { label: 'TopEdge vs Gupshup', href: '/compare/gupshup' },
+      { label: 'TopEdge AI vs Gupshup', href: '/compare/gupshup' },
     ],
     ctaTitle: 'Own every Meta approval',
     ctaSub: 'Submit templates, sync status, and only blast what Meta already greenlit.',
@@ -1388,33 +1353,43 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/chat-rules',
     featureSlug: 'chat-rules',
     eyebrow: 'Chat rules',
-    title: 'Route the right chats',
-    titleAccent: 'to the right people',
+    title: 'WhatsApp chat routing rules',
+    titleAccent: 'for Shopify support teams',
     subtitle:
-      'Route COD, refunds, and VIP chats to the right people.\nKeep Live Chat calm when volume spikes.',
+      'Route COD, refund and VIP chats by rule, so the inbox stays calm when volume triples.',
     answerFirst:
-      'TopEdge Chat Rules auto-route WhatsApp conversations for Shopify India teams—COD, refunds, and VIP queues—so the right people own the thread while Live Chat stays calm when volume spikes.',
+      'TopEdge AI Chat Rules are WhatsApp chat routing rules for Shopify support teams in India. They match keywords and intents such as COD, refund or VIP, then assign the chat to the right teammate or escalate it. Routing, assignment and escalation are on every plan, from ₹1,999/mo on Launch.',
     faqs: [
       {
         question: 'What can chat rules match on?',
         answer:
-          'Keywords and intent signals (for example COD, refund, VIP). Matched chats assign to the right queue or teammate before a human digs through the full inbox.',
+          'Keywords and intents, such as COD, refund or VIP. A matched chat goes to the right queue or teammate before anyone digs through the inbox.',
       },
       {
         question: 'Do rules work with AI takeover?',
         answer:
           'Yes. Routing lands the chat correctly; Live Chat takeover still pauses AI/flows when an agent takes control.',
       },
+      {
+        question: 'Are chat rules available on Launch?',
+        answer:
+          'Yes. Keyword and intent routing, assignment and escalation are on every plan. What Growth and Scale add is Journey Branch and automated COD to prepaid, not inbox routing.',
+      },
+      {
+        question: 'Does a rule keep firing after an agent takes the chat?',
+        answer:
+          'No. Takeover pauses automation and AI on that thread until it is released, so a customer never gets a bot reply in the middle of a human conversation.',
+      },
     ],
-    seoTitle: 'WhatsApp Chat Rules for Shopify India | Auto-Route',
+    seoTitle: 'WhatsApp Chat Routing Rules for Shopify Teams',
     seoDescription:
-      'Route WhatsApp conversations for Shopify India teams, keyword and intent rules for COD, refunds, and VIP assignment. Works with Live Chat takeover that pauses AI.',
+      'WhatsApp chat routing rules for Shopify: match COD, refund and VIP keywords or intents, then assign or escalate to the right agent. On every plan.',
     keywords:
       'WhatsApp chat rules Shopify, ecommerce inbox routing India, COD WhatsApp assignment, WhatsApp support routing D2C',
     hero: {
       kind: 'image',
-      src: '/marketing/solutions/sol-fashion-inbox.png',
-      alt: 'TopEdge chat rules routing WhatsApp conversations to the right Shopify team',
+      src: '/marketing/solutions/sol-fashion-inbox.webp',
+      alt: 'TopEdge AI chat rules routing WhatsApp conversations to the right Shopify team',
       glow: 'amber',
     },
     outcomesTitle: 'What routing',
@@ -1444,7 +1419,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         titleLead: 'Keyword',
         titleAccent: 'routing',
         body: 'Match COD, refund, or “talk to human” phrases and assign to ops or sales before the queue piles up.',
-        image: '/marketing/solutions/sol-fashion-inbox.png',
+        image: '/marketing/solutions/sol-fashion-inbox.webp',
         imageAlt: 'WhatsApp keyword routing rules assigning COD and support chats in Live Chat',
         span: 'third',
       },
@@ -1452,7 +1427,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         titleLead: 'Intent',
         titleAccent: 'handoff',
         body: 'Pair with AI Brain handoff intents so escalation opens the right agent queue with thread history intact.',
-        image: '/marketing/features/intent-detection-lead.png',
+        image: '/marketing/features/intent-detection-lead.webp',
         imageAlt: 'Intent detection handoff routing WhatsApp chats to agent queues',
         span: 'third',
       },
@@ -1460,7 +1435,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         titleLead: 'Assign',
         titleAccent: '& filters',
         body: 'Live Chat status filters (assigned to me, open, needs help) stay aligned with the rules you publish.',
-        image: '/marketing/customers/customers-outcome-inbox.png',
+        image: '/marketing/customers/customers-outcome-inbox.webp',
         imageAlt: 'Live Chat assign filters aligned with WhatsApp chat routing rules',
         span: 'third',
       },
@@ -1480,14 +1455,14 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         title: 'Queue',
         titleAccent: 'assignment',
         body: 'COD confirms and VIP threads land with the right teammate, filters show assigned to me / needs help.',
-        image: '/marketing/solutions/sol-fashion-inbox-saas.png',
+        image: '/marketing/solutions/sol-fashion-inbox-saas.jpg',
         imageLabel: 'Live Chat queue filters aligned with COD and VIP routing rules',
       },
       {
         title: 'AI +',
         titleAccent: 'takeover',
         body: 'When an agent Takes control, automation and AI pause until Release, rules never fight human replies.',
-        image: '/marketing/customers/customers-outcome-inbox.png',
+        image: '/marketing/customers/customers-outcome-inbox.webp',
         imageLabel: 'Live Chat takeover pauses WhatsApp AI while chat rules stay active',
       },
     ],
@@ -1514,154 +1489,15 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'inbox + AI',
     related: [
-      { label: 'Live Chat', href: '/features/live-chat' },
+      { label: 'Chat rules reference', href: '/docs/reference/chat-rules' },
+      { label: 'The 24-hour service window', href: '/docs/platform/whatsapp-service-window' },
+      { label: 'Live Chat', href: '/features' },
       { label: 'Intent detection', href: '/features/intent-detection' },
-      { label: 'COD confirmation', href: '/blog/cod-confirmation-whatsapp-reduce-rto-shopify' },
+      { label: 'COD confirmation', href: '/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation' },
       { label: 'Shared inbox playbook', href: '/blog/whatsapp-shared-inbox-shopify-order-context' },
     ],
     ctaTitle: 'Keep Live Chat calm at peak',
     ctaSub: 'Route COD and VIP correctly, then let agents finish with Shopify order context.',
-  },
-
-  instagram: {
-    id: 'instagram',
-    path: '/features/instagram',
-    featureSlug: 'instagram',
-    eyebrow: 'IG Automation',
-    title: 'Comment or story',
-    titleAccent: '→ DM',
-    subtitle:
-      'Turn comments and story mentions into Instagram or WhatsApp DMs.\nContinue in Live Chat with Shopify context.',
-    answerFirst:
-      'TopEdge Instagram automation turns comments and story mentions into Instagram or WhatsApp DMs for Shopify brands, then continues the conversation in Live Chat with order context—built for drops and price questions while interest is hot.',
-    faqs: [
-      {
-        question: 'Can Instagram chats continue on WhatsApp?',
-        answer:
-          'Yes. Comment-to-DM can land on Instagram or WhatsApp depending on your setup, then agents continue in the shared Live Chat inbox.',
-      },
-      {
-        question: 'Who is IG automation for?',
-        answer:
-          'Shopify D2C teams running drop launches, price Q&A in comments, and story mentions that should become sales or support threads fast.',
-      },
-    ],
-    seoTitle: 'Instagram to WhatsApp Automation for Shopify | Comment-to-DM',
-    seoDescription:
-      'Turn Instagram comments and stories into WhatsApp DMs for Shopify India, comment-to-DM automation for drops, price questions, and Live Chat handoff.',
-    keywords:
-      'Instagram WhatsApp automation Shopify, comment to DM India, IG automation ecommerce D2C, Instagram Live Chat Shopify',
-    hero: {
-      kind: 'image',
-      src: '/marketing/features/optin-popup.png',
-      alt: 'Instagram comment-to-DM automation connected to TopEdge Live Chat for Shopify',
-      glow: 'rose',
-    },
-    outcomesTitle: 'What IG',
-    outcomesAccent: 'traffic needs',
-    outcomes: [
-      {
-        metric: 'Comment',
-        label: '→ DM',
-        detail: 'Capture price questions while interest is hot',
-      },
-      {
-        metric: 'Story',
-        label: 'triggers',
-        detail: 'Mentions and replies open a conversation',
-      },
-      {
-        metric: 'Inbox',
-        label: 'handoff',
-        detail: 'IG + WhatsApp follow-ups in Live Chat',
-      },
-    ],
-    bentoTitle: 'Social entry,',
-    bentoAccent: 'commerce follow-through',
-    bentoSub: 'Automate the first DM, keep brand voice consistent, then finish sales in the shared WhatsApp inbox.',
-    bentos: [
-      {
-        titleLead: 'Comment',
-        titleAccent: 'rules',
-        body: 'Auto-reply to comment keywords with a DM, turn drop comments into conversations without leaving Instagram.',
-        image: '/marketing/features/optin-popup.png',
-        imageAlt: 'Instagram comment-to-DM rules for Shopify drop and price questions',
-        span: 'third',
-      },
-      {
-        titleLead: 'Story',
-        titleAccent: 'replies',
-        body: 'Story mention and reply triggers open a DM while the viewer is still mid-scroll.',
-        image: '/marketing/features/unified-identity.png',
-        imageAlt: 'Instagram story reply and mention triggers opening a DM conversation',
-        span: 'third',
-      },
-      {
-        titleLead: 'Live Chat',
-        titleAccent: 'continue',
-        body: 'Handoff into the same inbox as WhatsApp so agents see IG context beside Shopify orders.',
-        image: '/marketing/customers/customers-outcome-inbox.png',
-        imageAlt: 'Live Chat inbox continuing Instagram DM beside WhatsApp with Shopify orders',
-        span: 'third',
-      },
-    ],
-    showcasesTitle: 'Inside',
-    showcasesAccent: 'IG automation',
-    showcasesSub: 'Comment and story rules, then one inbox for WhatsApp and Instagram follow-ups.',
-    showcases: [
-      {
-        title: 'Comment-to',
-        titleAccent: '-DM rules',
-        body: 'Match keywords like “price” or “link” and send a branded DM with catalog or WhatsApp deep link.',
-        image: '',
-        imageLabel: 'Instagram comment-to-DM rule builder for Shopify ecommerce',
-      },
-      {
-        title: 'Story',
-        titleAccent: 'triggers',
-        body: 'Story reply and mention automations capture interest before the viewer scrolls away.',
-        image: '',
-        imageLabel: 'Instagram story reply automation settings for D2C brands',
-      },
-      {
-        title: 'Inbox',
-        titleAccent: 'handoff',
-        body: 'Continue the thread in Live Chat, WA + IG list with channel filters and Customer 360.',
-        image: '/marketing/customers/customers-outcome-inbox.png',
-        imageLabel: 'Live Chat with Instagram thread beside WhatsApp and Shopify order context',
-      },
-    ],
-    stepsTitle: 'How IG',
-    stepsAccent: 'becomes revenue',
-    steps: [
-      {
-        title: 'Connect Instagram',
-        body: 'Link the business account in Settings → Connections alongside WhatsApp.',
-      },
-      {
-        title: 'Publish comment rules',
-        body: 'Define keywords and the first DM copy, keep brand voice consistent.',
-      },
-      {
-        title: 'Add story triggers',
-        body: 'Turn mentions and replies into conversations while attention is warm.',
-      },
-      {
-        title: 'Finish in Live Chat',
-        body: 'Agents pick up IG threads next to WhatsApp with Shopify order context when the shopper is ready to buy.',
-      },
-    ],
-    relatedTitle: 'Works with',
-    relatedAccent: 'inbox + Meta',
-    related: [
-      { label: 'Live Chat', href: '/features/live-chat' },
-      { label: 'Opt-in tools', href: '/features/opt-in-tools' },
-      { label: 'Campaigns', href: '/features/campaigns' },
-      { label: 'Chat rules', href: '/features/chat-rules' },
-      { label: 'Shared inbox playbook', href: '/blog/whatsapp-shared-inbox-shopify-order-context' },
-    ],
-    ctaTitle: 'Turn IG comments into conversations',
-    ctaSub: 'Automate the first DM, then close in Live Chat with Shopify context.',
   },
 
   warranty: {
@@ -1669,12 +1505,12 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/warranty',
     featureSlug: 'warranty',
     eyebrow: 'Warranty',
-    title: 'Digital warranty',
-    titleAccent: 'workspace',
+    title: 'Shopify warranty registration',
+    titleAccent: 'on WhatsApp, without the spreadsheet',
     subtitle:
-      'Warranty records tied to Shopify orders in one hub.\nAssign, track, and close, no spreadsheet chase.',
+      'Registration, claims and status tied to the Shopify order, from one hub.',
     answerFirst:
-      'TopEdge Warranty is a digital warranty workspace for Shopify India brands. Tie claims to orders, assign teammates, and track status in one hub—beside WhatsApp Live Chat—instead of chasing spreadsheets.',
+      'TopEdge AI Warranty runs Shopify warranty registration on WhatsApp for brands in India. Buyers register and track claims on a mobile page with a WhatsApp OTP, and your team assigns and closes each claim against the Shopify order. It is on every plan, and 1,000 registrations cost about ₹115 in Meta fees.',
     faqs: [
       {
         question: 'Can warranty tickets sit next to WhatsApp?',
@@ -1682,20 +1518,45 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
           'Yes. Ops assign and close warranty work in-product while continuing customer care in Live Chat with the same order context.',
       },
       {
-        question: 'Who is warranty for?',
+        question: 'Who is the warranty hub for?',
         answer:
-          'India D2C brands that sell products needing post-purchase warranty tracking without a separate spreadsheet workflow.',
+          'Indian D2C brands that track warranties after purchase and want to stop doing it in a spreadsheet.',
+      },
+      {
+        question: 'Does the customer need an app or a login to register a warranty?',
+        answer:
+          'No. Registration and claim status run through a mobile page with a WhatsApp OTP, so the buyer uses the number they already ordered with.',
+      },
+      {
+        question: 'Is the warranty hub on every plan?',
+        answer:
+          'Yes, on Launch, Growth and Scale. It is part of the workspace rather than a paid module.',
+      },
+      {
+        question: 'What does WhatsApp OTP warranty registration cost per customer?',
+        answer:
+          'One Meta authentication template, which is ₹0.1150 per delivered message on Meta’s published India rate card before 18% GST, billed by Meta directly to your own account at 0% TopEdge AI markup. Claim status updates sent as utility templates cost the same ₹0.1150. Registering 1,000 warranties therefore costs about ₹115 in Meta fees.',
+      },
+      {
+        question: 'Which kinds of brands get the most out of a warranty hub?',
+        answer:
+          'High-ticket categories where the product outlives the order: electronics, appliances, smart home and lighting. These buyers expect a warranty record, and WhatsApp is where they will ask for it.',
+      },
+      {
+        question: 'Do competing WhatsApp platforms include warranty management?',
+        answer:
+          'Not natively, on our reading of their public product pages as of 21 October 2026. WATI, AiSensy, Interakt, Bitespeed, Zoko and Updatrr route warranty work to an external CRM, a spreadsheet or custom webhooks. Check each vendor’s live documentation before you rely on it.',
       },
     ],
-    seoTitle: 'Digital Warranty for Shopify India | Assign & Track',
+    seoTitle: 'Shopify Warranty Registration on WhatsApp with OTP',
     seoDescription:
-      'Warranty workspace for Shopify India brands: hub list with status badges, unassigned queue, and assign to orders or teammates beside WhatsApp Live Chat.',
+      'Shopify warranty registration on WhatsApp: buyers register with an OTP, claims tie to the order and your team assigns each one. On every plan.',
     keywords:
-      'digital warranty Shopify India, product warranty ecommerce, warranty assignment Shopify, WhatsApp warranty aftercare D2C',
+      'shopify digital warranty registration whatsapp otp india, digital warranty Shopify India, product warranty ecommerce, warranty assignment Shopify, WhatsApp warranty aftercare D2C, warranty OTP WhatsApp India',
     hero: {
       kind: 'image',
-      src: '/warranty-sub-feature/manual-assign.png',
-      alt: 'TopEdge digital warranty hub and manual assign workspace for Shopify',
+      src: '/warranty-sub-feature/manual-assign.webp',
+      alt: 'TopEdge AI digital warranty hub and manual assign workspace for Shopify',
       glow: 'emerald',
     },
     bentoTitle: 'Assign without',
@@ -1710,21 +1571,21 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         title: 'Warranty',
         titleAccent: 'hub',
         body: 'List view with status badges, create records, set support contacts, and keep every warranty visible in one workspace.',
-        image: '/warranty-sub-feature/27.png',
+        image: '/warranty-sub-feature/27.webp',
         imageLabel: 'Digital warranty hub list, batches and status badges for Shopify orders',
       },
       {
         title: 'Unassigned',
         titleAccent: 'list',
         body: 'Warranties that still need an owner sit in an unassigned queue, nothing disappears until someone takes it.',
-        image: '/warranty-sub-feature/unassigned.png',
+        image: '/warranty-sub-feature/unassigned.webp',
         imageLabel: 'Unassigned warranty queue waiting for Shopify order or teammate assign',
       },
       {
         title: 'Manual',
         titleAccent: 'assign',
-        body: 'Assign to the right Shopify order or teammate yourself, expand the row, match products, and set the owner without a bot guess.',
-        image: '/warranty-sub-feature/2212.png',
+        body: 'Match the claim to the right Shopify order and teammate yourself, without a bot guess.',
+        image: '/warranty-sub-feature/2212.webp',
         imageLabel: 'Manual warranty assign to Shopify order or support teammate',
       },
     ],
@@ -1751,7 +1612,9 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'CRM + Meta',
     related: [
-      { label: 'Live Chat', href: '/features/live-chat' },
+      { label: 'Warranty hub reference', href: '/docs/reference/warranty-hub' },
+      { label: 'Guide: warranty registration', href: '/docs/guides/warranty-registration' },
+      { label: 'Live Chat', href: '/features' },
       { label: 'Audience CRM', href: '/features/audience-crm' },
       { label: 'Profit & costs', href: '/features/profit-loss' },
       { label: 'Customers', href: '/customers' },
@@ -1766,33 +1629,58 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/profit-loss',
     featureSlug: 'profit-loss',
     eyebrow: 'Profit & costs',
-    title: 'After Indian D2C costs,',
-    titleAccent: 'what did I keep?',
+    title: 'Shopify profit and loss for India:',
+    titleAccent: 'what did you actually keep?',
     subtitle:
-      'India-aware P&L with COGS, COD, RTO, fees, and ads.\nSee net profit, not vanity revenue.',
+      'Net profit after COGS, COD fees, RTO, gateway charges and ad spend, the lines Shopify admin leaves out.',
     answerFirst:
-      'TopEdge Profit & costs is India-aware Shopify P&L for D2C: COGS, packaging, payment fees, COD/RTO, and ads in a cost waterfall so you see net profit in ₹—not vanity revenue.',
+      'TopEdge AI Profit & costs is a Shopify profit and loss app for D2C brands in India. It subtracts COGS, packaging, gateway fees, COD fees, RTO losses and ad spend from your Shopify sales and shows net profit in ₹ as a cost waterfall. A returned COD parcel alone costs ₹180 to ₹240.',
     faqs: [
       {
         question: 'What costs does the P&L include?',
         answer:
-          'Product COGS, packaging, payment fees, COD/RTO leakage, and marketing—assembled into net profit after Indian D2C realities.',
+          'Product COGS, packaging, payment fees, COD and RTO losses, and marketing. Together they give net profit for an Indian D2C store.',
       },
       {
-        question: 'Is this WhatsApp messaging?',
+        question: 'Does Profit & costs send WhatsApp messages?',
         answer:
-          'No. It is unit-economics analytics that sits beside WhatsApp growth so teams do not optimize send volume while losing money on COD returns.',
+          'No. It is unit-economics reporting that sits beside your WhatsApp tools, so you do not grow send volume while losing money on COD returns.',
+      },
+      {
+        question: 'Which costs does it subtract before showing net profit?',
+        answer:
+          'Cost of goods, packaging, payment gateway fees, shipping, COD RTO losses and ad spend. That is the gap between revenue and what finance actually banks, which is why ROAS can look healthy while margin is gone.',
+      },
+      {
+        question: 'Can I see margin per product rather than per store?',
+        answer:
+          'Yes. The product table shows margin percentage per SKU, which is usually where a single loss-making variant is hiding behind a profitable average.',
+      },
+      {
+        question: 'How do you calculate true net profit per order for an Indian D2C brand?',
+        answer:
+          'Subtract India-specific costs from net sales: COGS, packaging at about ₹12 to ₹24 a box, freight on volumetric weight, a COD fee of about ₹30 a parcel, amortised RTO loss, gateway fees and acquisition cost. On Amazon Shipping India’s worked ₹799 kurta example, those lines turn ₹85 of visible freight into ₹179 of true cost. Profit & costs builds that waterfall from your own Shopify data.',
+      },
+      {
+        question: 'How much does one RTO order actually cost?',
+        answer:
+          '₹180 to ₹240 in direct logistics per returned parcel, per Amazon Shipping India: forward and reverse shipping, repackaging and inventory holding. ClickPost puts the fully loaded loss at ₹450 to ₹900 once written-off acquisition spend is counted.',
+      },
+      {
+        question: 'Why is Shopify admin revenue misleading for a COD brand?',
+        answer:
+          'Because it reports the order, not the outcome. A COD order refused at the door still counts as revenue until it is cancelled, while its freight and ad spend are already gone. Unicommerce recorded festive-quarter COD return rates near 58% against under 15% for prepaid.',
       },
     ],
-    seoTitle: 'Shopify P&L Analytics India | COGS, COD & Net Profit',
+    seoTitle: 'Shopify Profit and Loss App India: Net Profit After RTO',
     seoDescription:
-      'TopEdge Profit & costs for Shopify India D2C: COGS, packaging, payment fees, COD RTO, marketing, true net profit with a cost waterfall and product margins in ₹.',
+      'A Shopify profit and loss app for India: net profit after COGS, ₹12 to ₹24 packaging, ₹30 COD fees, ₹180 to ₹240 RTO losses and ad spend, in one waterfall.',
     keywords:
-      'Shopify P&L India, ecommerce COGS RTO analytics, COD profit calculator Shopify, Indian D2C net profit, WhatsApp D2C unit economics',
+      'Shopify P&L India, shopify india p&l analytics cogs cod rto net profit, ecommerce COGS RTO analytics, COD profit calculator Shopify, true cost per order india, Indian D2C net profit, WhatsApp D2C unit economics',
     hero: {
       kind: 'image',
-      src: '/pnl/39.png',
-      alt: 'TopEdge Profit & costs net profit dashboard with Indian D2C cost waterfall',
+      src: '/pnl/39.webp',
+      alt: 'TopEdge AI Profit & costs net profit dashboard with Indian D2C cost waterfall',
       glow: 'amber',
     },
     bentoTitle: 'Setup once,',
@@ -1802,24 +1690,24 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Products',
         titleAccent: '+ COGS',
-        body: 'Confirm Shopify volume, then enter COGS and packaging, uniform or per product, so margin starts from real unit economics.',
-        image: '/pnl/28.png',
+        body: 'Enter COGS and packaging, uniform or per product, so margin starts from real unit costs.',
+        image: '/pnl/28.webp',
         imageAlt: 'Profit & costs setup, Shopify products with COGS and packaging costs in ₹',
         span: 'third',
       },
       {
         titleLead: 'Fees &',
         titleAccent: 'overhead',
-        body: 'Marketing/CAC, payment gateway %, Shopify fees, and optional fixed overheads per order, India checkout reality, not US SaaS defaults.',
-        image: '/pnl/29.png',
+        body: 'Ad spend, gateway %, Shopify fees and optional fixed overhead per order.',
+        image: '/pnl/29.webp',
         imageAlt: 'India D2C fee setup, payment gateway, Shopify, and marketing overhead costs',
         span: 'third',
       },
       {
         titleLead: 'COD &',
         titleAccent: 'returns',
-        body: 'COD preference, delivery cost, COD RTO %, prepaid RTO, and loss per refused COD, the costs that actually eat D2C margin.',
-        image: '/pnl/30.png',
+        body: 'COD share, delivery cost, RTO rates and the loss on each refused COD order.',
+        image: '/pnl/30.webp',
         imageAlt: 'COD and RTO return cost settings for Indian D2C Shopify profit calculation',
         span: 'third',
       },
@@ -1831,25 +1719,57 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         title: 'Net profit',
         titleAccent: 'hero',
-        body: 'Status (profitable / setup needed), true net profit ₹ vs prior period, plus revenue, orders, margin %, and AOV, no fake “always up” claims.',
-        image: '/pnl/40.png',
+        body: 'True net profit in ₹ against the prior period, with revenue, orders, margin and AOV.',
+        image: '/pnl/40.webp',
         imageLabel: 'Profit & costs net profit hero KPIs for Shopify India D2C',
       },
       {
         title: 'Cost',
         titleAccent: 'waterfall',
-        body: 'Revenue → COGS → payment fees → RTO → marketing → net profit, with plain-language findings on top cost and COD/RTO drivers.',
-        image: '/pnl/41.png',
+        body: 'Revenue to net profit step by step, with the biggest cost and the COD and RTO drivers called out.',
+        image: '/pnl/41.webp',
         imageLabel: 'Profit & costs net profit dashboard with Indian D2C cost waterfall',
       },
       {
         title: 'Product',
         titleAccent: 'table',
-        body: 'Revenue · cost · profit · margin % per SKU. Missing COGS sink to the bottom so you know what still needs setup.',
-        image: '/pnl/42.png',
+        body: 'Revenue, cost, profit and margin per SKU. Products missing COGS sink to the bottom.',
+        image: '/pnl/42.webp',
         imageLabel: 'Product profit table with margin % per SKU for Shopify India',
       },
     ],
+    proofTable: {
+      title: 'The ₹799 kurta:',
+      titleAccent: 'what one order really costs',
+      intro:
+        'Five cost lines separate the freight number you see from the one you pay. Amazon Shipping India works it through on a ₹799 women’s cotton kurta weighing 300g, and this is the waterfall Profit & costs builds from your own Shopify data.',
+      columns: ['Cost line', 'Amount', 'How it is arrived at'],
+      rows: [
+        ['Packaging materials', '₹13', '₹10 poly mailer, ₹2 tape, ₹1 label'],
+        [
+          'National freight',
+          '₹85',
+          'Volumetric weight (32 x 25 x 5) / 5,000 = 0.80 kg, billed at the 1 kg slab on a 300g product',
+        ],
+        ['COD remittance fee', '₹30', 'Standard charge on a cash on delivery order'],
+        ['Visible cost', '₹128', 'The three lines above, the ones that appear on an invoice'],
+        ['Amortised RTO cost', '₹38', '30% RTO rate x ₹125 incremental reverse cost per return'],
+        [
+          'Customer support time',
+          '₹13',
+          '40% touch rate x ₹32 per interaction (20 minutes at ₹96/hr)',
+        ],
+        ['True total', '₹179', 'More than double the ₹85 the seller thinks they are paying'],
+      ],
+      emphasise: [3, 6],
+      note:
+        'Every line read off Amazon Shipping India’s true cost per order breakdown (shipping.amazon.in/blog/true-cost-of-shipping-per-order-india, published 15 July 2026, read 21 October 2026). The 30% RTO assumption sits inside the fashion and apparel band of 25% to 40% published by ClickPost. These are national indicative figures, not your rate card: your courier contract, category and parcel dimensions move every line, which is the reason to compute it from your own data rather than ours.',
+      takeaways: [
+        'A 300g product gets billed at 1 kg. Volumetric weight did that, not an unfair courier. Rightsizing the mailer is the cheapest margin win available to most apparel brands, and it needs no negotiation with anyone.',
+        'RTO is a cost on every order you ship, not only the ones that come back. At a 30% RTO rate each parcel carries ₹38 of amortised return cost, so cutting RTO improves margin on all of your orders at once.',
+        'Support time is a real line. ₹32 per WISMO interaction at a 40% touch rate adds ₹13 to every order, which is a margin argument for proactive shipping updates rather than a convenience one.',
+      ],
+    },
     stepsTitle: 'How Profit & costs',
     stepsAccent: 'gets honest',
     steps: [
@@ -1873,7 +1793,10 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'growth',
     related: [
-      { label: 'COD confirmation', href: '/blog/cod-confirmation-whatsapp-reduce-rto-shopify' },
+      { label: 'Commerce reference: margins', href: '/docs/reference/commerce' },
+      { label: 'Settings and billing reference', href: '/docs/reference/settings-billing' },
+      { label: 'COD confirmation', href: '/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation' },
+      { label: '2026 RTO benchmark', href: '/blog/cod-rto-benchmark-india-2026' },
       { label: 'Cart recovery', href: '/features/journeys#abandoned-cart' },
       { label: 'Audience CRM', href: '/features/audience-crm' },
       { label: 'Pricing', href: '/pricing' },
@@ -1887,12 +1810,12 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     path: '/features/intent-detection',
     featureSlug: 'intent-detection',
     eyebrow: 'Intent detection',
-    title: 'Route chats by',
-    titleAccent: 'what they mean',
+    title: 'WhatsApp intent detection',
+    titleAccent: 'that routes chats before AI spends tokens',
     subtitle:
-      'Detect shipping, returns, COD, and human handoff intent.\nRoute flows before you spend AI tokens.',
+      'Read the intent first, then spend AI tokens only where they are needed.',
     answerFirst:
-      'TopEdge Intent Detection routes WhatsApp chats by meaning—shipping, returns, COD, handoff—before you spend AI tokens. Train real phrases (including Hinglish), then start a Flow, reply, assign, or escalate with confidence.',
+      'TopEdge AI Intent Detection is WhatsApp intent detection for Shopify support teams in India. It matches trained phrases, Hinglish included, to intents such as shipping, returns, COD and handoff, then starts a flow, replies, assigns or escalates. You train 5 to 10 phrases per intent, and the AI model is called only when nothing matches.',
     faqs: [
       {
         question: 'Does intent detection replace AI Brain?',
@@ -1904,10 +1827,20 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         answer:
           'Yes. Configure handoff intents to assign humans, and Live Chat takeover still pauses bots on that thread.',
       },
+      {
+        question: 'How does this reduce AI cost?',
+        answer:
+          'By answering routine questions without the model. Shipping, returns and COD questions are matched by intent and answered by a flow, so the model is only called when a question needs it.',
+      },
+      {
+        question: 'What happens when no intent matches?',
+        answer:
+          'It falls through to AI Brain if AI is on, or to Live Chat if it is not. Nothing is answered by guessing, and nothing is left unanswered.',
+      },
     ],
-    seoTitle: 'WhatsApp Intent Detection for Shopify India | TopEdge',
+    seoTitle: 'WhatsApp Intent Detection for Shopify Support',
     seoDescription:
-      'Route shipping, returns, COD, and handoff on WhatsApp before you spend AI tokens. Works with AI Brain and Live Chat.',
+      'WhatsApp intent detection for Shopify: route shipping, returns, COD and handoff chats to the right flow or agent before you spend any AI tokens.',
     keywords:
       'WhatsApp intent detection Shopify, chatbot intent routing India, COD WhatsApp intent, ecommerce chat intent D2C, save AI tokens WhatsApp',
     hero: {
@@ -1925,16 +1858,16 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       {
         titleLead: 'Phrase',
         titleAccent: 'matching',
-        body: 'Train 5-10 real customer phrases per intent, Hinglish and slang welcome. Inactive intents never match live traffic.',
-        image: '/intent-sub-feature/23.png',
+        body: 'Train 5 to 10 real customer phrases per intent, Hinglish and slang included.',
+        image: '/intent-sub-feature/23.webp',
         imageAlt: 'WhatsApp intent phrase matching list with Hinglish training examples',
         span: 'third',
       },
       {
         titleLead: 'Route without',
         titleAccent: 'AI spend',
-        body: 'Algorithmic detection routes support flows before open AI generate, save OpenAI/Claude tokens for catalog questions and edge cases.',
-        image: '/intent-sub-feature/route-without-ai-spend.png?v=8',
+        body: 'Matched intents start support flows, saving model tokens for catalog questions.',
+        image: '/intent-sub-feature/route-without-ai-spend.webp?v=8',
         imageAlt: 'Intent routing that saves WhatsApp AI tokens by matching phrases first',
         span: 'third',
       },
@@ -1942,7 +1875,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         titleLead: 'Test',
         titleAccent: 'confidence',
         body: 'Hub Test modal shows matched intent and score, fix weak phrases before production WhatsApp traffic.',
-        image: '/intent-sub-feature/24.png',
+        image: '/intent-sub-feature/24.webp',
         imageAlt: 'Intent detection test modal showing confidence score before publish',
         span: 'third',
       },
@@ -1955,21 +1888,21 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         title: 'Intent',
         titleAccent: 'list',
         body: 'Shipping, Returns, COD confirm, handoff, each with phrases, action, and Active toggle for India D2C support.',
-        image: '/intent-sub-feature/34.png',
+        image: '/intent-sub-feature/34.webp',
         imageLabel: 'WhatsApp intent list, shipping, returns, COD, and handoff for Shopify',
       },
       {
         title: 'Editor',
         titleAccent: '& actions',
         body: 'Reply text, start a Flow, assign agent, or escalate. Set once, match forever while Active.',
-        image: '/intent-sub-feature/35.png',
+        image: '/intent-sub-feature/35.webp',
         imageLabel: 'Intent editor, phrases and routing action for WhatsApp chatbot flows',
       },
       {
         title: 'Live',
         titleAccent: 'routing',
         body: 'Inbound WhatsApp hits the intent engine before or beside Flow Builder, Live Chat takeover still pauses AI and wins.',
-        image: '/intent-sub-feature/live-routing.png?v=8',
+        image: '/intent-sub-feature/live-routing.webp?v=8',
         imageLabel: 'Live intent match routing into Flow Builder or Live Chat for WhatsApp',
       },
     ],
@@ -1996,9 +1929,11 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     relatedTitle: 'Works with',
     relatedAccent: 'AI + flows',
     related: [
+      { label: 'Go-live checklist', href: '/docs/go-live-checklist' },
+      { label: 'Troubleshooting', href: '/docs/troubleshooting' },
       { label: 'AI Brain', href: '/features/ai-brain' },
       { label: 'Flow Builder', href: '/features/flow-builder' },
-      { label: 'Live Chat', href: '/features/live-chat' },
+      { label: 'Live Chat', href: '/features' },
       { label: 'Chat rules', href: '/features/chat-rules' },
       { label: 'AI chatbot playbook (India WhatsApp)', href: '/blog/ai-whatsapp-chatbot-for-shopify-india' },
     ],
@@ -2006,6 +1941,101 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
     ctaSub: 'Match shipping, returns, and COD phrases first. Pair with AI Brain when shoppers need catalog answers.',
   },
 
+
+  'cod-confirmation': {
+    id: 'cod-confirmation',
+    path: '/features/cod-confirmation',
+    eyebrow: 'COD confirmation',
+    // Owns "shopify cod app" (PLAN-AND-LOG 3b, row 2): exact keyword leads the title and H1.
+    title: 'Shopify COD app',
+    titleAccent: 'that confirms orders on WhatsApp',
+    subtitle:
+      'Every cash on delivery buyer confirms on WhatsApp before you ship, so RTO falls and COD can turn into prepaid.',
+    answerFirst:
+      'COD confirmation is the Shopify COD app module of TopEdge AI, all-in-one D2C software for Shopify stores. It messages every cash on delivery buyer on WhatsApp the moment the order lands, so you ship only confirmed orders. It is on every plan.',
+    faqs: [
+      {
+        question: 'How do I confirm COD orders on WhatsApp in Shopify?',
+        answer:
+          'Connect Shopify and your WhatsApp Business account, then publish the COD confirmation journey. It triggers on every new cash on delivery order and sends a Meta-approved template with Confirm and Cancel buttons. The step-by-step setup is in the COD confirmation guide in our docs.',
+      },
+      {
+        question: 'Does COD confirmation reduce RTO?',
+        answer:
+          'It stops you shipping orders that were never going to be accepted, such as impulse, duplicate or mistaken orders. It cannot fix RTO caused by failed deliveries or wrong addresses, so measure your own RTO before and after rather than trusting a headline number.',
+      },
+      {
+        question: 'What happens if the customer does not reply?',
+        answer:
+          'You decide. Send one follow-up, then hold the order, call the buyer or dispatch anyway, according to the rule you set in the journey.',
+      },
+      {
+        question: 'Can I convert COD orders to prepaid on WhatsApp?',
+        answer:
+          'Yes, on the Growth and Scale plans. TopEdge AI sends a WhatsApp payment link created from a Shopify draft invoice, so the buyer can pay now instead of in cash. The Launch plan includes COD confirmation only.',
+      },
+      {
+        question: 'How much does WhatsApp COD confirmation cost?',
+        answer:
+          'COD confirmation is on every TopEdge AI plan, from ₹1,999 a month including GST on the website or $19 a month on the Shopify App Store. Meta bills its own message fee on your Meta account at 0% TopEdge AI markup: a confirmation is a utility template at ₹0.1150 per delivered message in India, so confirming 500 COD orders costs ₹57.50.',
+      },
+    ],
+    seoTitle: 'Shopify COD App: Confirm COD Orders on WhatsApp | TopEdge AI',
+    seoDescription:
+      'Shopify COD app that confirms every cash on delivery order on WhatsApp before dispatch, at ₹0.115 a message against ₹180 to ₹240 lost per RTO.',
+    keywords:
+      'Shopify COD app, COD app Shopify, COD verification Shopify, WhatsApp COD confirmation Shopify, COD confirmation WhatsApp India, reduce RTO Shopify, COD to prepaid WhatsApp',
+    hero: {
+      kind: 'video',
+      src: '/marketing/feature-clips/home/cod4.mp4',
+      poster: '/marketing/feature-clips/home/cod4-poster.jpg',
+      // Phones play the same 16:9 film (the portrait home cut crops badly in
+      // this frame); setting mobileSrc is what lets phones autoplay it.
+      mobileSrc: '/marketing/feature-clips/home/cod4.mp4',
+      label: 'A Shopify cash on delivery order confirmed on WhatsApp in TopEdge AI',
+      glow: 'emerald',
+    },
+    bentoTitle: 'Confirm, convert,',
+    bentoAccent: 'then ship',
+    bentoSub: 'Three jobs on every COD order, before it reaches the courier.',
+    // Video only (owner, 22 Nov 2026): no image tiles; the hero film shows the product.
+    bentos: [],
+    showcasesTitle: 'Built in',
+    showcasesAccent: 'Journeys',
+    showcases: [],
+    proofTable: {
+      title: 'What one confirmation',
+      titleAccent: 'costs',
+      columns: ['Line', 'Cost'],
+      rows: [
+        ['WhatsApp utility confirmation, Meta India rate', '₹0.1150 per delivered message'],
+        ['Confirming 500 COD orders', '₹57.50'],
+        ['One returned COD parcel: forward, reverse, repack and holding', '₹180 to ₹240'],
+        ['TopEdge AI plan with COD confirmation', 'From ₹1,999/mo incl. GST, or $19/mo on the App Store'],
+      ],
+      emphasise: [1, 2],
+      note: 'Meta’s India utility rate from its WhatsApp pricing documentation, re-read 16 November 2026. Parcel cost lines from Amazon Shipping India and ClickPost, read 21 October 2026: national indicative ranges, not customer results. Website plans are billed in INR; App Store plans are billed by Shopify in USD.',
+    },
+    stepsTitle: 'How it',
+    stepsAccent: 'goes live',
+    steps: [
+      { title: 'Connect Shopify and WhatsApp', body: 'Shopify by OAuth, and your own WhatsApp Business account through Meta.' },
+      { title: 'Get the template approved', body: 'Meta approves the confirmation template; journeys cannot send it before that.' },
+      { title: 'Publish the COD journey', body: 'Every new COD order is asked to confirm, and you ship what is confirmed.' },
+    ],
+    relatedTitle: 'Read',
+    relatedAccent: 'next',
+    related: [
+      { label: 'COD confirmation setup guide', href: '/docs/guides/cod-confirmation' },
+      { label: 'Journeys', href: '/features/journeys' },
+      { label: 'Profit & costs', href: '/features/profit-loss' },
+      { label: 'How to reduce RTO with COD confirmation', href: '/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation' },
+      { label: 'COD to prepaid on WhatsApp', href: '/blog/cod-to-prepaid-whatsapp-shopify-india' },
+      { label: 'Pricing', href: '/pricing' },
+    ],
+    ctaTitle: 'Ship only the COD orders buyers confirm',
+    ctaSub: '14 days, 20 orders, no card. Connect Shopify and WhatsApp, approve one template, go live.',
+  },
 };
 
 export function getProductPage(id: ProductPageId): ProductPage {

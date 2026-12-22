@@ -1,0 +1,35 @@
+# Fact-check, 2026-12-11
+
+## /blog/interakt-alternative-shopify-india
+
+Numbers found: 87 traced to sources.ts, 0 to our catalog, **26 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **₹1,972.79**: Interakt’s Shopify integration is on its Shopify App Store plans, from ₹1,972.79 a month as Shopify’s rupee estimate (read 18 November 2026), plus its own per-message rates..
+- **₹9,300.32**: On the Shopify plans, AI agents come with Premier at ₹9,300.32 a month..
+- **₹12,699**: For timed cart recovery at 500 orders a month, TopEdge AI (our own app) comes to about ₹12,699 against about ₹13,914 on Interakt’s Shopify Growth plan, with no ₹3,000 AI add-on.
+- **₹13,914**: For timed cart recovery at 500 orders a month, TopEdge AI (our own app) comes to about ₹12,699 against about ₹13,914 on Interakt’s Shopify Growth plan, with no ₹3,000 AI add-on.
+- **₹1,972.79**: Shopify Starter ₹1,972.79/mo (Shopify’s estimate).
+- **4,900**: 4,900 billable AI messages.
+- **₹0.10**: ₹500 to ₹1,500 at roughly ₹0.10 to ₹0.30 a reply, paid to OpenAI or Gemini.
+- **₹2,450**: ₹2,450 at ₹0.50 each. .
+- **₹5,499**: ₹4,499 to ₹5,499 .
+- **₹8,249**: ₹8,249 . .
+- **₹53,988**: ₹53,988 to ₹65,988 .
+- **₹65,988**: ₹53,988 to ₹65,988 .
+- **₹98,988**: ₹98,988 . . . .
+- **₹9,300.32**: Interakt’s web plans do not include its Shopify integration, which is only on its Shopify plans; there, AI agents come with Premier at ₹9,300.32 a month (Shopify’s estimate, read 18 November 2026), and the listing doe...
+- **₹0.10**: And the ₹0.10 to ₹0.30 range is an estimate of model token cost per reply, not a published price: short catalogue answers land near the bottom, long multi-turn conversations near the top..
+- **₹1,972.79**: ₹1,972.79/mo on its Shopify App Store plan (Shopify’s estimate, 18 Nov 2026); web Growth ₹2,799/mo. .
+- **₹0.10**: Included, bring your own key (~₹0.10 to ₹0.30/reply).
+- **235**: 4.3 from 235 (18 Nov 2026). .
+- **₹13,914,**: At 500 orders a month that bill is about ₹13,914, against about ₹12,699 for TopEdge AI Growth from the App Store.
+- **₹12,699**: At 500 orders a month that bill is about ₹13,914, against about ₹12,699 for TopEdge AI Growth from the App Store.
+- **₹1,215**: TopEdge AI is cheaper by roughly ₹1,215 a month..
+- **₹12,171**: If instant order and COD messages are enough, Interakt’s Shopify Starter plan comes to about ₹12,171.
+- **₹9,300.32**: If you want AI replies, Interakt charges ₹3,000 a month as an add-on, or puts AI agents on its Shopify Premier plan at ₹9,300.32 a month (read 18 November 2026).
+- **235**: Interakt includes Instagram, unlimited agents and a 4.3 rating from 235 Shopify reviews (read 18 November 2026)..
+- **₹1,972.79**: Interakt’s Shopify App Store plans start at ₹1,972.79 a month as Shopify’s rupee estimate, and its web Growth plan is ₹2,799 a month, both read 18 November 2026.
+- **₹9,300.32**: Interakt sells AI as a ₹3,000 add-on on its web plans or with its ₹9,300.32 Shopify Premier plan.
+

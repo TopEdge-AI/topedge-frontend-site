@@ -1,0 +1,16 @@
+# Fact-check, 2026-12-18
+
+## /blog/how-to-increase-repeat-customers-shopify
+
+Numbers found: 58 traced to sources.ts, 0 to our catalog, **8 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **1,240**: [alt] How to increase repeat customers on Shopify cover by TopEdge AI: a WhatsApp campaign review for 1,240 past buyers of running shoes, template approved.
+- **₹863.10**: Budget it: 1,000 WhatsApp marketing messages cost ₹863.10 in Meta fees in India..
+- **₹863.10**: A WhatsApp marketing message costs ₹0.8631 in India (Meta’s rate, checked 15 December 2026 ), so reminding 1,000 buyers costs ₹863.10 .
+- **₹863.10**: ₹0.8631 per delivered marketing message, so ₹863.10 for 1,000 buyers..
+- **₹431.55**: ₹431.55.
+- **₹863.10**: ₹863.10.
+- **₹4,315.50**: ₹4,315.50. .
+- **₹863.10**: Meta charges ₹0.8631 per delivered marketing message to an Indian number, checked 15 December 2026, so 1,000 win-back messages cost ₹863.10.

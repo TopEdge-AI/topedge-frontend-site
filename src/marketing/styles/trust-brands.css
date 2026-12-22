@@ -1,0 +1,55 @@
+/* Customer logos in their own colours, always moving (owner, 7 Dec 2026). The
+   strip is shared by five pages that each restyle the old black marks, so this
+   wins by importance rather than by five longer selectors. */
+.home-trust-logos--brands .home-trust-logos__viewport {
+  overflow: hidden !important;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent) !important;
+  mask-image: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent) !important;
+}
+.home-trust-logos--brands .home-trust-logos__track {
+  flex-wrap: nowrap !important;
+  justify-content: flex-start !important;
+  width: max-content !important;
+  gap: 0 !important;
+  animation: trust-brands-loop 52s linear infinite !important;
+}
+.home-trust-logos--brands .home-trust-logos__item {
+  display: inline-flex !important;
+  padding: 0 1.6rem !important;
+  opacity: 1 !important;
+}
+.home-trust-logos--brands .home-trust-logos__item img {
+  height: 50px !important;
+  width: auto !important;
+  max-width: none !important;
+  filter: none !important;
+}
+@media (max-width: 767px) {
+  .home-trust-logos--brands .home-trust-logos__item { padding: 0 1rem !important; }
+  .home-trust-logos--brands .home-trust-logos__item img { height: 40px !important; }
+  .home-trust-logos--brands .home-trust-logos__track { animation-duration: 39s !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-trust-logos--brands .home-trust-logos__track {
+    width: 100% !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    animation: none !important;
+  }
+  .home-trust-logos--brands .home-trust-logos__item[aria-hidden='true'] { display: none !important; }
+}
+
+/* Owner, 8 Dec 2026: the hero strips were 28 to 36rem wide, so only three or four logos
+   showed at a time. Every hero placement now gets the same wider band. */
+.home-hero__trust,
+.mkt-fx.fx .mkt-fx__trust,
+.mkt-pricing__proof-logos,
+.mkt-pricing.fx .mkt-pricing__proof-logos,
+.mkt-pf__trust {
+  width: min(100%, 58rem) !important;
+  max-width: 58rem !important;
+}
+
+@keyframes trust-brands-loop {
+  to { transform: translateX(-50%); }
+}

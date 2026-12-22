@@ -22,13 +22,17 @@ function Cell({ value }: { value: CellValue }) {
   if (value.kind === 'text') {
     return <span className="mkt-compare__text">{value.text}</span>;
   }
+  // The visible mark is an icon; the word sits in a visually hidden span so
+  // text readers get "Included" / "Not included" instead of an empty cell.
   return value.on ? (
-    <span className="mkt-compare__icon mkt-compare__icon--yes" aria-label="Included">
+    <span className="mkt-compare__icon mkt-compare__icon--yes">
       <Check size={16} strokeWidth={2.25} aria-hidden />
+      <span className="mkt-sr-only">Included</span>
     </span>
   ) : (
-    <span className="mkt-compare__icon mkt-compare__icon--no" aria-label="Not included">
+    <span className="mkt-compare__icon mkt-compare__icon--no">
       <X size={16} strokeWidth={2.25} aria-hidden />
+      <span className="mkt-sr-only">Not included</span>
     </span>
   );
 }
@@ -54,7 +58,7 @@ function buildRows(plans: CatalogPlan[]): CompareRow[] {
       cells: plans.map((p) => ({ kind: 'bool' as const, on: !!p.features.journeyBranch })),
     },
     {
-      label: 'COD → prepaid',
+      label: 'COD to prepaid',
       cells: plans.map((p) => ({ kind: 'bool' as const, on: !!p.features.journeyCodPrepaid })),
     },
     {
@@ -98,7 +102,7 @@ export default function FeatureMatrix({
         };
 
   return (
-    <section className="mkt-compare" aria-labelledby="mkt-compare-title">
+    <section className="mkt-compare fx-sec" aria-labelledby="mkt-compare-title" data-section="pricing-matrix">
       <motion.div {...rise(0)}>
         <PricingSectionHead
           id="mkt-compare-title"
@@ -166,7 +170,9 @@ export default function FeatureMatrix({
                     ) : null}
                     <p className="mkt-compare__plan-name">{plan.displayName} Plan</p>
                     <Link
-                      className={`mkt-compare__cta${plan.emphasis ? ' mkt-compare__cta--solid' : ''}`}
+                      className={`mkt-compare__cta${
+                        plan.emphasis ? ' mkt-compare__cta--solid mkt-btn-primary' : ' mkt-btn-ghost'
+                      }`}
                       to={signupTo}
                     >
                       {`Choose ${plan.displayName}`}

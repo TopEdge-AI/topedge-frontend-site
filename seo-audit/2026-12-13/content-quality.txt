@@ -1,0 +1,23 @@
+== shiprocket-engage-alternative (dist/blog/shiprocket-engage-alternative.html)
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          36/100 (higher = worse)
+  Tokens:              17767 (1690 unique)
+  Flags:               repetitive
+== wati-alternative-shopify-india (dist/blog/wati-alternative-shopify-india.html)
+Overall quality:       95/100
+  Filler score:        0/100 (higher = worse)
+  AI-pattern score:    0/100 (higher = worse)
+  Information density: 1.00
+  Repetition:          35/100 (higher = worse)
+  Tokens:              19046 (1858 unique)
+  Flags:               repetitive
+Overall quality:       0/100
+  Repetition:          0/100 (higher = worse)
+  Tokens:              0 (0 unique)
+  Flags:               empty-input
+main body only: Overall quality:       93/100
+main body only:   Repetition:          15/100 (higher = worse)
+main body only:   Tokens:              1291 (370 unique)

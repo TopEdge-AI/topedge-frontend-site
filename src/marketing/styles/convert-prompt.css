@@ -32,11 +32,23 @@
   animation: mkt-convert-fade 0.22s ease;
 }
 
+/*
+ * One narrow centred column of stacked blocks became a tall stack on a laptop:
+ * title, three stat tiles, a logo marquee and two buttons, all centre-set, so
+ * the eye had no line to follow and the card ran most of the viewport height.
+ *
+ * It is two columns now, the shape the reference modals use: the argument and
+ * the buttons on the left, reading left-aligned down one edge, and the proof
+ * on the right — a real product shot, the two numbers worth stating, and the
+ * merchant marquee. Below 760px it collapses back to one column with the
+ * image first, because at phone width two columns are four cramped ones.
+ */
 .mkt-convert__card {
   position: relative;
   z-index: 1;
   width: min(100%, 26rem);
   pointer-events: auto;
+  overflow: hidden;
   border-radius: 1.35rem;
   border: 1px solid #efeaf8;
   background: #fff;
@@ -46,6 +58,148 @@
   padding: 1.45rem 1.4rem 1.2rem;
   text-align: center;
   animation: mkt-convert-up 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (min-width: 760px) {
+  /* Two columns, the left one left-aligned, so the scores line up with the
+     bullets above them rather than floating in the middle of the column. */
+  .mkt-proof-row.mkt-convert__proof {
+    justify-content: flex-start;
+  }
+
+  .mkt-convert__card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
+    align-items: stretch;
+    gap: 0;
+    width: min(100%, 52rem);
+    padding: 0;
+    text-align: left;
+  }
+
+  .mkt-convert__col {
+    padding: 2rem 1.9rem 1.5rem;
+  }
+
+  /*
+   * The art and marquee as one block, centred in the column's height.
+   *
+   * The image keeps its own ~4:3 ratio rather than stretching to the column's
+   * full height, so the block (image + marquee) is usually shorter than the
+   * left column. Centring it, instead of pinning it to the top with the
+   * marquee stretched to eat the leftover space, reads as a deliberate panel
+   * rather than a stretched one.
+   */
+  .mkt-convert__aside {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0;
+    padding: 0;
+    border-left: 1px solid #f1eefb;
+    background: #faf9fd;
+    overflow: hidden;
+  }
+}
+
+/* On a phone this column is the cropped art plus the marquee, stacked under
+   the CTAs rather than beside them. */
+.mkt-convert__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/*
+ * The artwork: the composition supplied for this modal, placed as given. It
+ * already carries its own feature cards and figures, so nothing is drawn over
+ * it.
+ *
+ * Its own ratio (1100x821, ~4:3) rather than a banner crop.
+ *
+ * The box used to be forced to whatever height the layout gave it (a 16:7
+ * strip on a phone, the full left column's height on desktop) and object-fit:
+ * cover then had to crop away a third or more of the width to fill it,
+ * clipping the feature cards and figures drawn near the image's edges. Close
+ * to the source ratio, cover barely has to crop at all.
+ */
+.mkt-convert__art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+}
+
+@media (min-width: 760px) {
+  .mkt-convert__art {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    flex: none;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 0;
+  }
+
+}
+
+/* ---------- what it does, as a list rather than three tiles ---------- */
+
+.mkt-convert__points {
+  display: none;
+}
+
+@media (min-width: 760px) {
+  .mkt-convert__points {
+    display: grid;
+    gap: 0.5rem;
+    margin: 1.1rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .mkt-convert__points li {
+    position: relative;
+    padding-left: 1.45rem;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: var(--mkt-body-2);
+  }
+
+  .mkt-convert__points li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.22em;
+    width: 0.95rem;
+    height: 0.95rem;
+    background: no-repeat center / 0.95rem 0.95rem
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%237c3aed' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10.5l4 4 8-9'/%3E%3C/svg%3E");
+  }
+}
+
+/* ---------- the proof badges ---------- */
+
+/*
+ * Sits above the CTAs on desktop, above the merchant marquee on a phone.
+ *
+ * This used to rely on the row being inline-flex so the card's own
+ * `text-align: center` would place it. It is not: `.mkt-proof-row` resolves to
+ * `display: flex` at full width, so `text-align` did nothing and the two
+ * scores sat hard left under a centred title on every phone. The row is a flex
+ * container, so it takes `justify-content`, and the selector carries both
+ * classes to outrank `.mkt-proof-row--brief`'s own `flex-start` whichever
+ * order the two stylesheets land in.
+ */
+.mkt-convert__proof {
+  margin-top: 1rem;
+}
+
+.mkt-proof-row.mkt-convert__proof {
+  justify-content: center;
 }
 
 .mkt-convert__close {
@@ -60,7 +214,7 @@
   border: 0;
   border-radius: 999px;
   background: transparent;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   cursor: pointer;
 }
 
@@ -114,10 +268,27 @@
   color: #0c1222;
 }
 
+@media (min-width: 760px) {
+  .mkt-convert__title {
+    margin-left: 0;
+    max-width: 18ch;
+    font-size: 1.75rem;
+    line-height: 1.22;
+  }
+
+  .mkt-convert__sub {
+    max-width: 26rem;
+  }
+
+  .mkt-convert__brand {
+    justify-content: flex-start;
+  }
+}
+
 .mkt-convert__title-accent {
   display: inline-block;
-  color: #5b21b6;
-  background: #e4d4ff;
+  color: var(--hl-fg);
+  background: var(--hl-bg);
   border-radius: 0.4em;
   padding: 0.06em 0.28em 0.08em;
   font-weight: 500;
@@ -130,52 +301,35 @@
   margin: 0.65rem 0 0;
   font-size: 0.875rem;
   line-height: 1.45;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .mkt-convert__trial {
   display: none;
 }
 
-.mkt-convert__stats {
-  margin-top: 1.15rem;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.35rem;
-}
 
-.mkt-convert__stat {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.2rem;
-  min-height: 0;
-  padding: 0.35rem 0.25rem;
-  text-align: center;
-}
 
-.mkt-convert__stat strong {
-  font-size: 1.05rem;
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  line-height: 1;
-  color: #7c3aed;
-  font-variant-numeric: tabular-nums;
-}
 
-.mkt-convert__stat span {
-  font-size: 0.68rem;
-  font-weight: 500;
-  line-height: 1.25;
-  color: #64748b;
-  max-width: 4.8rem;
-}
+
 
 .mkt-convert__brands {
   margin-top: 0.85rem;
+  margin-bottom: 0;
   padding: 0.35rem 0;
   overflow: hidden;
+}
+
+@media (min-width: 760px) {
+  .mkt-convert__brands {
+    /* Sized to its own content — the aside centres the image+marquee block
+       as a unit, so this does not need to stretch to fill the column. */
+    flex: none;
+    margin-top: 0;
+    padding: 0.9rem 1.4rem 1.1rem;
+    border-top: 1px solid #f1eefb;
+    background: #faf9fd;
+  }
 }
 
 .mkt-convert__brands-label {
@@ -282,12 +436,12 @@
   padding: 0.25rem 0.5rem;
   font-size: 0.75rem;
   font-weight: 500;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   cursor: pointer;
 }
 
 .mkt-convert__dismiss:hover {
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 @keyframes mkt-convert-fade {
@@ -334,6 +488,56 @@
   }
 }
 
+/*
+ * Mobile reading order: image, then the pitch, then the review scores, then
+ * the merchant marquee, then the buttons at the very bottom.
+ *
+ * `.mkt-convert__col` and `.mkt-convert__aside` only exist to be the two grid
+ * columns on desktop; below that they are set to `display: contents` so
+ * their children become direct flex items of the card and can be reordered
+ * freely without touching the JSX (which still needs the desktop grid to
+ * find its two columns there).
+ */
+@media (max-width: 759px) {
+  .mkt-convert__card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mkt-convert__col,
+  .mkt-convert__aside {
+    display: contents;
+  }
+
+  .mkt-convert__art {
+    order: 1;
+    margin-bottom: 1rem;
+  }
+
+  .mkt-convert__brand,
+  .mkt-convert__title,
+  .mkt-convert__sub,
+  .mkt-convert__points {
+    order: 2;
+  }
+
+  .mkt-convert__proof {
+    order: 3;
+  }
+
+  .mkt-convert__brands {
+    order: 4;
+  }
+
+  .mkt-convert__actions {
+    order: 5;
+  }
+
+  .mkt-convert__dismiss {
+    order: 6;
+  }
+}
+
 @media (max-width: 639px) {
   .mkt-convert {
     padding: 0.85rem;
@@ -362,13 +566,7 @@
     -webkit-box-decoration-break: clone;
   }
 
-  .mkt-convert__stats {
-    gap: 0.25rem;
-  }
 
-  .mkt-convert__stat strong {
-    font-size: 0.98rem;
-  }
 
   .mkt-convert__brands-track {
     gap: 1.75rem;

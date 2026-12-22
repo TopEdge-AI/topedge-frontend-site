@@ -1,0 +1,56 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-10",
+ "results": [
+  {
+   "route": "/whatsapp-festival-templates/new-year",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1356,
+    1347
+   ]
+  },
+  {
+   "route": "/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/fake-cod-orders-shopify-india"
+   ],
+   "words": [
+    4997,
+    5018
+   ]
+  },
+  {
+   "route": "/blog/cod-rto-benchmark-india-2026",
+   "hard": [],
+   "soft": [
+    "internal links added (1): /blog/fake-cod-orders-shopify-india"
+   ],
+   "words": [
+    2772,
+    2800
+   ]
+  },
+  {
+   "route": "/blog/fake-cod-orders-shopify-india",
+   "hard": [],
+   "soft": [
+    "live returned HTTP 404 (new page, or not deployed yet)"
+   ]
+  },
+  {
+   "route": "/blog/cod-to-prepaid-whatsapp-shopify-india",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /blog/best-shipping-aggregators-logistics-tools-india",
+    "internal links added (1): /blog/fake-cod-orders-shopify-india"
+   ],
+   "words": [
+    5383,
+    5403
+   ]
+  }
+ ]
+}

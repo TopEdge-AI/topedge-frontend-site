@@ -1,0 +1,20 @@
+=== https://topedgeai.com/blog/profitable-ecommerce-business-india
+baseline 110 captured 2026-12-06T04:08:15.838283+00:00
+summary: {"total_rules": 17, "triggered": 5, "critical": 0, "warning": 3, "info": 2}
+  [WARNING] title_changed
+      Title tag text has changed. Monitor CTR in Search Console over 2 weeks.
+  [WARNING] meta_description_changed
+      Meta description has changed. Verify it includes target keywords and CTA.
+  [WARNING] schema_modified
+      Schema/JSON-LD content has been modified. Validate with /seo schema.
+  [INFO] h2_structure_changed
+      H2 heading structure changed (15 -> 16 headings).
+  [INFO] content_hash_changed
+      Page content has changed (HTML body hash differs from baseline).
+=== https://topedgeai.com/whatsapp-app-for-shopify
+baseline 111 captured 2026-12-06T04:08:17.181938+00:00
+summary: {"total_rules": 17, "triggered": 2, "critical": 0, "warning": 0, "info": 2}
+  [INFO] h2_structure_changed
+      H2 heading structure changed (13 -> 14 headings).
+  [INFO] content_hash_changed
+      Page content has changed (HTML body hash differs from baseline).

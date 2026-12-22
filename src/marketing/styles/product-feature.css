@@ -2,8 +2,8 @@
 
 .mkt-pf {
   --pf-ink: #0c1222;
-  --pf-muted: #64748b;
-  --pf-soft: #94a3b8;
+  --pf-muted: var(--mkt-muted);
+  --pf-soft: var(--mkt-faint);
   --pf-line: #eef0f4;
   --pf-violet: #7c3aed;
   --pf-wash: #f8f6ff;
@@ -65,8 +65,8 @@
 }
 
 .mkt-pf__title-accent {
-  color: #5b21b6;
-  background: #e4d4ff;
+  color: var(--hl-fg);
+  background: var(--hl-bg);
   border-radius: 0.45em;
   padding: 0.04em 0.24em 0.08em;
 }
@@ -185,7 +185,7 @@
     transform: translateX(0);
   }
   to {
-    transform: translateX(-25%);
+    transform: translateX(-50%);
   }
 }
 
@@ -279,8 +279,8 @@
 }
 
 .mkt-pf__head-title span {
-  color: #5b21b6;
-  background: #e4d4ff;
+  color: var(--hl-fg);
+  background: var(--hl-bg);
   border-radius: 0.4em;
   padding: 0.04em 0.22em 0.06em;
 }
@@ -415,8 +415,8 @@
 }
 
 .mkt-pf__tile-accent {
-  color: #5b21b6;
-  background: #e4d4ff;
+  color: var(--hl-fg);
+  background: var(--hl-bg);
   border-radius: 0.4em;
   padding: 0.04em 0.24em 0.06em;
   font-weight: 450;
@@ -469,12 +469,6 @@
   font-weight: 500;
   letter-spacing: -0.015em;
   color: #4c1d95;
-  text-align: center;
-}
-
-.mkt-pf__shot-hint {
-  font-size: 0.75rem;
-  color: var(--pf-soft);
   text-align: center;
 }
 
@@ -689,7 +683,7 @@
   font-weight: 500;
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.06em;
-  color: #64748b;
+  color: var(--mkt-muted);
   line-height: 1;
 }
 
@@ -1036,3 +1030,705 @@
     aspect-ratio: 16 / 9;
   }
 }
+
+/* ——— Proof table: a sourced worked example (see ProductProofTable) ———
+   Matches the FAQ card treatment rather than inventing a new surface, and
+   stacks to label/value pairs on phones so no cost line is cut off. */
+.mkt-pf__proof {
+  width: min(100%, 60rem);
+  margin: 0 auto;
+}
+
+.mkt-pf__proof-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--pf-line);
+  border-radius: 0.9rem;
+  background: #fff;
+}
+
+.mkt-pf__proof-table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--pf-muted);
+}
+
+.mkt-pf__proof-table th,
+.mkt-pf__proof-table td {
+  padding: 0.6rem 0.8rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--pf-line);
+}
+
+.mkt-pf__proof-table thead th {
+  font-weight: 600;
+  color: var(--pf-ink);
+  background: var(--pf-wash);
+  white-space: nowrap;
+}
+
+.mkt-pf__proof-table tbody th {
+  font-weight: 600;
+  color: var(--pf-ink);
+}
+
+.mkt-pf__proof-table tbody tr:last-child th,
+.mkt-pf__proof-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.mkt-pf__proof-row--strong th,
+.mkt-pf__proof-row--strong td {
+  background: var(--pf-wash);
+  color: var(--pf-ink);
+  font-weight: 600;
+}
+
+.mkt-pf__proof-list {
+  margin: 1.15rem 0 0;
+  padding: 0 0 0 1.1rem;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--pf-muted);
+}
+
+.mkt-pf__proof-list li + li {
+  margin-top: 0.5rem;
+}
+
+.mkt-pf__proof-note {
+  margin: 1.15rem 0 0;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--pf-soft);
+}
+
+@media (max-width: 600px) {
+  .mkt-pf__proof-table {
+    min-width: 0;
+  }
+
+  .mkt-pf__proof-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .mkt-pf__proof-table tbody tr {
+    display: block;
+    border-bottom: 1px solid var(--pf-line);
+  }
+
+  .mkt-pf__proof-table tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .mkt-pf__proof-table tbody th {
+    display: block;
+    border-bottom: 0;
+    background: var(--pf-wash);
+  }
+
+  .mkt-pf__proof-table tbody td {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    border-bottom: 0;
+    text-align: right;
+  }
+
+  .mkt-pf__proof-table tbody td::before {
+    content: attr(data-label);
+    flex: 0 0 auto;
+    font-weight: 600;
+    color: var(--pf-ink);
+    text-align: left;
+  }
+}
+
+/* ==================================================================== *
+   The stage, set the way the homepage sets its board
+   --------------------------------------------------------------------
+   The mesh ran full bleed from the top of the document, so it passed
+   under the fixed nav and its top corners were never seen: the first
+   thing on a feature page was a seam where the homepage shows an edge.
+   The film then started wherever the copy left off and was cut by the
+   fold rather than sized to fit above it.
+
+   Same three rules as the home board, so the two pages read as one
+   product: start below the band, inset from the page edge with a
+   radius, and give the film the height the copy did not use.
+ * ==================================================================== */
+.mkt-pf {
+  /* The window, less the announcement strip, less the fixed band. Both
+     publish their own height; the fallbacks are the CSS defaults. */
+  --pf-stage-h: calc(100svh - var(--mkt-ann-h, 0px) - var(--mkt-nav-h, 4rem));
+}
+
+.mkt-pf .mkt-pf__stage {
+  display: flex;
+  flex-direction: column;
+  margin: var(--mkt-nav-h, 4rem) 0.75rem 0;
+  min-height: var(--pf-stage-h);
+  border-radius: 22px;
+}
+
+.mkt-pf .mkt-pf__stage--compact {
+  min-height: 0;
+}
+
+.mkt-pf .mkt-pf__stage-content {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* No longer clearing a navbar: this is air above the headline. */
+.mkt-pf .mkt-pf__hero {
+  flex: 0 0 auto;
+  padding-top: clamp(2rem, 4.5vw, 3rem);
+  padding-bottom: 0;
+}
+
+.mkt-pf__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-top: 1.5rem;
+}
+
+.mkt-pf .mkt-pf__trust {
+  margin-top: 1.5rem;
+}
+
+/* The homepage shot is drawn to be cut by the fold: square bottom corners
+   and no bottom border. This frame is rounded on all four sides, so the
+   same clip reads as broken. The board grows past one viewport instead and
+   the film sits whole inside it, with air under it. */
+.mkt-pf .mkt-pf__media {
+  flex: 0 0 auto;
+  margin-top: auto;
+  padding-top: clamp(1.25rem, 2.5vw, 2rem);
+  padding-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+@media (min-width: 768px) {
+  .mkt-pf .mkt-pf__stage {
+    margin-inline: 1.15rem;
+    border-radius: 30px;
+  }
+}
+
+/* Phones: the stage is a band rather than a full screen, so it ends under
+   the film instead of stretching empty mesh below it. */
+@media (max-width: 899px) {
+  .mkt-pf .mkt-pf__stage {
+    min-height: 0;
+    padding-bottom: 1.15rem;
+  }
+
+  .mkt-pf .mkt-pf__hero {
+    padding-top: clamp(1.75rem, 6vw, 2.5rem);
+  }
+
+  .mkt-pf .mkt-pf__actions {
+    margin-top: 1.15rem;
+  }
+
+  .mkt-pf .mkt-pf__trust {
+    margin-top: 1.1rem;
+  }
+
+  .mkt-pf .mkt-pf__media {
+    margin-top: 1.15rem;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+}
+
+/* The five marks, static on a phone.
+   The marquee slices the first and last logo mid-letter inside a 360px
+   window, and a mask that narrow reads as a broken image rather than as
+   motion. Same rule lives in home.css and pricing.css: the component's
+   styles are duplicated per page sheet, so a fix in one does not reach
+   the others. */
+@media (max-width: 767px) {
+  .mkt-pf__trust {
+    width: 100%;
+    max-width: none;
+  }
+
+  .mkt-pf__trust .home-trust-logos__viewport {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .mkt-pf__trust .home-trust-logos__track {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem 0.95rem;
+    animation: none;
+  }
+
+  .mkt-pf__trust .home-trust-logos__item[aria-hidden='true'] {
+    display: none;
+  }
+
+  .mkt-pf__trust .home-trust-logos__item {
+    padding: 0.3rem 0.2rem;
+    min-width: 0;
+  }
+
+  .mkt-pf__trust .home-trust-logos__item img,
+  .mkt-pf__trust .home-trust-logos--on-stage .home-trust-logos__item img {
+    height: 15px;
+    max-width: 68px;
+  }
+}
+
+/* ==================================================================== *
+   Type scale and section rhythm
+   --------------------------------------------------------------------
+   Two complaints, one cause. Section heads capped at 1.5rem and showcase
+   heads at 1.35rem, which is a body-copy size doing a heading's job: on
+   a 1440px screen "Automation with store context" was barely larger than
+   the sentence under it, and the page read as one long column with no
+   hierarchy. Sections then sat 2.75rem apart, which is close enough that
+   a heading looks attached to the block above it rather than the one it
+   introduces.
+
+   Scale and spacing move together, because a bigger heading in the same
+   gap is just a bigger crowd.
+ * ==================================================================== */
+.mkt-pf .mkt-pf__head-title {
+  font-size: clamp(1.6rem, 3.1vw, 2.25rem);
+  letter-spacing: -0.03em;
+  line-height: 1.18;
+  text-wrap: balance;
+}
+
+.mkt-pf .mkt-pf__head-sub {
+  margin-top: 0.85rem;
+  font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+.mkt-pf .mkt-pf__head {
+  max-width: 40rem;
+  margin-bottom: clamp(2rem, 3.5vw, 2.75rem);
+}
+
+.mkt-pf .mkt-pf__showcase-title {
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+  font-weight: 400;
+  letter-spacing: -0.028em;
+  line-height: 1.2;
+}
+
+.mkt-pf .mkt-pf__showcase-body {
+  margin-top: 0.75rem;
+  font-size: clamp(0.95rem, 1.15vw, 1.0625rem);
+  line-height: 1.6;
+}
+
+.mkt-pf .mkt-pf__tile-title {
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.mkt-pf .mkt-pf__tile-copy {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.mkt-pf .mkt-pf__step-title {
+  font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+}
+
+/* Air between sections. The old 2.75rem is a paragraph break, not a
+   section break. */
+.mkt-pf .mkt-pf__section {
+  padding-top: clamp(3.75rem, 7vw, 6rem);
+  padding-bottom: 0;
+}
+
+.mkt-pf .mkt-pf__section--last {
+  padding-bottom: clamp(3.75rem, 7vw, 6rem);
+}
+
+@media (max-width: 899px) {
+  .mkt-pf .mkt-pf__section {
+    padding-top: clamp(3rem, 9vw, 4rem);
+  }
+
+  .mkt-pf .mkt-pf__head {
+    margin-bottom: 1.75rem;
+  }
+
+  .mkt-pf .mkt-pf__head-title {
+    font-size: clamp(1.55rem, 6.6vw, 2rem);
+  }
+
+  .mkt-pf .mkt-pf__showcase-title {
+    font-size: clamp(1.35rem, 6vw, 1.7rem);
+  }
+}
+
+/* ==================================================================== *
+   Framed layout (24 Nov 2026)
+   --------------------------------------------------------------------
+   Feature pages now sit in the same frame as /partners (styles/frame.css):
+   one column between two hairline rails, hairline rows between sections,
+   cells that share their dividers. The full-bleed pastel aurora behind the
+   hero is gone; the film plays on the violet dither stage instead, the
+   one backdrop every product visual on the site uses. Films, copy,
+   headings and schema are unchanged.
+
+   Every rule is scoped `.mkt-pf.fx` so it wins over the layers above
+   without touching them.
+ * ==================================================================== */
+
+/* Hero and film stage: not part of this layer. The owner asked on 24 Nov
+   2026 for every hero to stay exactly as it was (aurora stage included). */
+
+/* ——— Sections ——— */
+.mkt-pf.fx .mkt-pf__section {
+  width: auto;
+  margin: 0;
+  padding: var(--fx-sec-y) var(--fx-gut);
+}
+
+.mkt-pf.fx .mkt-pf__section.fx-sec--flush {
+  padding: 0;
+}
+
+.mkt-pf.fx .mkt-pf__head {
+  max-width: 42rem;
+  margin: 0 auto clamp(2rem, 4vw, 3rem);
+}
+
+.mkt-pf.fx .mkt-pf__head-title {
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+}
+
+.mkt-pf.fx .mkt-pf__head-title span {
+  padding: 0.08em 0.28em 0.14em;
+  border-radius: 0.35em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+}
+
+.mkt-pf.fx .mkt-pf__head-sub {
+  max-width: 34rem;
+  margin: 1rem auto 0;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+/* ——— Capability cells (was the shadowed bento) ——— */
+.mkt-pf.fx .mkt-pf__bento {
+  gap: 1px;
+  align-items: stretch;
+}
+
+.mkt-pf.fx .mkt-pf__bento--five {
+  --fx-cols: 3;
+}
+
+.mkt-pf.fx .mkt-pf__tile {
+  height: auto;
+  padding: clamp(1rem, 1.8vw, 1.5rem);
+  border-radius: 0;
+  background: #fff;
+  box-shadow: var(--fx-cell-lines);
+  overflow: visible;
+}
+
+.mkt-pf.fx .mkt-pf__theme .mkt-pf__tile-visual {
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--fx-tint);
+  box-shadow: inset 0 0 0 1px rgba(12, 18, 34, 0.05);
+}
+
+.mkt-pf.fx .mkt-pf__tile-body {
+  padding: 1.35rem 0.35rem 0.6rem;
+  text-align: left;
+}
+
+.mkt-pf.fx .mkt-pf__tile-title {
+  margin: 0;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--mkt-ink);
+}
+
+.mkt-pf.fx .mkt-pf__tile-accent {
+  padding: 0.04em 0.22em 0.08em;
+  border-radius: 0.35em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+  font-weight: inherit;
+}
+
+.mkt-pf.fx .mkt-pf__tile-copy {
+  margin: 0.6rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+/* ——— Showcase rows: film on a tinted half, copy on the white half ——— */
+.mkt-pf.fx .mkt-pf__showcases {
+  display: block;
+  counter-reset: pf-show;
+}
+
+.mkt-pf.fx .mkt-pf__showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: 'media' 'copy';
+  gap: 0;
+  align-items: stretch;
+  counter-increment: pf-show;
+}
+
+.mkt-pf.fx .mkt-pf__showcase + .mkt-pf__showcase {
+  border-top: 1px solid var(--fx-line);
+}
+
+.mkt-pf.fx .mkt-pf__showcase-media {
+  grid-area: media;
+  display: flex;
+  align-items: center;
+  padding: clamp(1rem, 2.6vw, 2.25rem);
+  background: var(--fx-tint);
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.mkt-pf.fx .mkt-pf__showcase-media .mkt-pf__shot {
+  width: 100%;
+}
+
+.mkt-pf.fx .mkt-pf__theme .mkt-pf__showcase-media .mkt-pf__shot.is-scene,
+.mkt-pf.fx .mkt-pf__showcase-media .mkt-pf__shot {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.05), 0 28px 56px -40px rgba(46, 16, 101, 0.4);
+}
+
+.mkt-pf.fx .mkt-pf__showcase-copy {
+  grid-area: copy;
+  align-self: center;
+  justify-self: start;
+  max-width: 34rem;
+  padding: clamp(1.75rem, 4vw, 3.5rem) var(--fx-gut);
+  text-align: left;
+}
+
+.mkt-pf.fx .mkt-pf__showcase-copy::before {
+  content: counter(pf-show, decimal-leading-zero);
+  display: block;
+  margin-bottom: 1.1rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--mkt-violet);
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-pf.fx .mkt-pf__showcase-title {
+  margin: 0;
+  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--mkt-ink);
+  text-wrap: balance;
+}
+
+.mkt-pf.fx .mkt-pf__showcase-body {
+  margin: 0.95rem 0 0;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--fx-body);
+}
+
+@media (min-width: 860px) {
+  .mkt-pf.fx .mkt-pf__showcase {
+    grid-template-columns: minmax(0, 1.18fr) minmax(0, 0.82fr);
+    grid-template-areas: 'media copy';
+  }
+
+  .mkt-pf.fx .mkt-pf__showcase.is-reverse {
+    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    grid-template-areas: 'copy media';
+  }
+
+  .mkt-pf.fx .mkt-pf__showcase-media {
+    border-bottom: 0;
+    border-right: 1px solid var(--fx-line);
+  }
+
+  .mkt-pf.fx .mkt-pf__showcase.is-reverse .mkt-pf__showcase-media {
+    border-right: 0;
+    border-left: 1px solid var(--fx-line);
+  }
+
+  .mkt-pf.fx .mkt-pf__showcase.is-reverse .mkt-pf__showcase-copy {
+    justify-self: start;
+  }
+}
+
+/* ——— Proof table ——— */
+.mkt-pf.fx .mkt-pf__proof {
+  max-width: 60rem;
+  margin: 0 auto;
+}
+
+.mkt-pf.fx .mkt-pf__proof-scroll {
+  border: 1px solid var(--fx-line);
+  border-radius: var(--fx-radius);
+  background: #fff;
+  box-shadow: none;
+}
+
+.mkt-pf.fx .mkt-pf__proof-table thead th {
+  background: var(--fx-tint);
+}
+
+/* ——— Steps ——— */
+.mkt-pf.fx .mkt-pf__steps {
+  display: grid;
+  gap: 1px;
+  border-top: 1px solid var(--fx-line);
+}
+
+.mkt-pf.fx .mkt-pf__steps::before {
+  content: none;
+}
+
+.mkt-pf.fx .mkt-pf__step {
+  display: block;
+  min-height: 0;
+  padding: clamp(1.5rem, 2.6vw, 2.1rem) var(--fx-gut) clamp(1.75rem, 3vw, 2.5rem);
+  border-bottom: 0;
+  background: #fff;
+}
+
+.mkt-pf.fx .mkt-pf__step-index {
+  display: block;
+  height: auto;
+}
+
+.mkt-pf.fx .mkt-pf__step-num {
+  display: block;
+  min-width: 0;
+  height: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--mkt-violet);
+  line-height: 1.2;
+}
+
+.mkt-pf.fx .mkt-pf__step-body {
+  padding: 0;
+}
+
+.mkt-pf.fx .mkt-pf__step-title {
+  margin: 1.1rem 0 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.018em;
+}
+
+.mkt-pf.fx .mkt-pf__step-copy {
+  max-width: none;
+  margin: 0.55rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+/* ——— Related links ——— */
+.mkt-pf.fx .mkt-pf__related {
+  display: grid;
+  gap: 1px;
+  margin-top: 0;
+}
+
+.mkt-pf.fx .mkt-pf__related-link {
+  padding: 1.15rem var(--fx-gut);
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: var(--fx-cell-lines);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--mkt-ink);
+}
+
+.mkt-pf.fx .mkt-pf__related-link:hover {
+  background: var(--fx-tint);
+  color: var(--fx-deep);
+  transform: none;
+}
+
+@media (max-width: 899px) {
+  .mkt-pf.fx .mkt-pf__section {
+    --fx-sec-y: clamp(2.75rem, 9vw, 3.75rem);
+  }
+
+  .mkt-pf.fx .mkt-pf__section.fx-sec--flush {
+    padding: 0;
+  }
+
+  .mkt-pf.fx .mkt-pf__bento {
+    --fx-cols: 1;
+  }
+
+  .mkt-pf.fx .mkt-pf__tile-visual {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 899px) {
+  .mkt-pf.fx .mkt-pf__bento {
+    --fx-cols: 2;
+  }
+
+  .mkt-pf.fx .mkt-pf__bento > :last-child:nth-child(odd) {
+    grid-column: span 2;
+  }
+
+  .mkt-pf.fx .mkt-pf__bento > :last-child:nth-child(odd) .mkt-pf__tile-visual {
+    aspect-ratio: 16 / 9;
+  }
+}
+

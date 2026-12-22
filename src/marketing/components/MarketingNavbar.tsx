@@ -1,40 +1,44 @@
-import { useState, useEffect, useRef, type ComponentType, type CSSProperties } from 'react';
+import { useState, useEffect, useRef, type CSSProperties, type PointerEvent as ReactPointerEvent } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { ChevronDown, Menu, X } from 'lucide-react';
+import { HugeiconsIcon, type IconSvgElement } from '@hugeicons/react';
 import {
-  Bot,
-  ChevronDown,
-  Crosshair,
-  MapPin,
-  Megaphone,
-  Menu,
-  PackageCheck,
-  Radio,
-  ShieldCheck,
-  ShoppingBag,
-  Split,
-  TrendingUp,
-  Undo2,
-  UserCircle2,
-  Wand2,
-  Workflow,
-  X,
-  type LucideProps,
-} from 'lucide-react';
+  AiBrain01Icon,
+  AiSearchIcon,
+  AnalyticsUpIcon,
+  ArrowReloadHorizontalIcon,
+  ArrowUpRight01Icon,
+  ContactBookIcon,
+  FlowConnectionIcon,
+  GitForkIcon,
+  MagicWand01Icon,
+  Megaphone01Icon,
+  MoneyExchange01Icon,
+  Radar01Icon,
+  Route01Icon,
+  SecurityCheckIcon,
+  ShoppingCartRemove01Icon,
+} from '@hugeicons/core-free-icons';
 import { cn } from '@/lib/utils';
-import { useLenis } from 'lenis/react';
 import BrandMark from './BrandMark';
-
-type NavIcon = ComponentType<LucideProps>;
+import MarketingAnnouncement from './MarketingAnnouncement';
+import { track } from '../lib/tracking';
+import '../styles/nav-mega.css';
 
 type NavLink = {
   label: string;
+  /** One line under the label: what it does for the store, not what it is. */
+  desc: string;
   href: string;
-  icon: NavIcon;
+  icon: IconSvgElement;
 };
 
 type NavColumn = {
   id: string;
+  /** Heads the column. The reference labels every group and it is the thing
+   *  that turns four lists of links into one map of the product. */
+  title: string;
   items: NavLink[];
 };
 
@@ -42,38 +46,60 @@ type NavColumn = {
 const productColumns: NavColumn[] = [
   {
     id: 'journey',
+    title: 'Journeys & COD',
     items: [
-      { label: 'Journey', href: '/features/journeys', icon: MapPin },
-      { label: 'Abandoned Cart', href: '/features/journeys#abandoned-cart', icon: ShoppingBag },
-      { label: 'Conditional routes', href: '/features/journeys#conditional-routes', icon: Split },
-      { label: 'Return & retarget', href: '/features/journeys#return-retarget', icon: Undo2 },
-      { label: 'COD → Prepaid', href: '/features/journeys', icon: PackageCheck },
+      { label: 'Journey', desc: 'Automate WhatsApp from any Shopify event', href: '/features/journeys', icon: Route01Icon },
+      { label: 'Abandoned Cart', desc: 'Win carts back in three reminders', href: '/features/journeys#abandoned-cart', icon: ShoppingCartRemove01Icon },
+      { label: 'Conditional routes', desc: 'Branch on COD, prepaid or a reply', href: '/features/journeys#conditional-routes', icon: GitForkIcon },
+      { label: 'Return & retarget', desc: 'Reach shoppers who came back', href: '/features/journeys#return-retarget', icon: ArrowReloadHorizontalIcon },
+      { label: 'COD → Prepaid', desc: 'Confirm COD and nudge to prepaid', href: '/features/cod-confirmation', icon: MoneyExchange01Icon },
     ],
   },
   {
     id: 'engage',
+    title: 'Outreach & audience',
     items: [
-      { label: 'Flow + Shopify Tools', href: '/features/flow-builder', icon: Workflow },
-      { label: 'Opt-in tools', href: '/features/opt-in-tools', icon: Wand2 },
-      { label: 'Audience Campaigns', href: '/features/campaigns', icon: Megaphone },
-      { label: 'Audience CRM', href: '/features/audience-crm', icon: UserCircle2 },
-      { label: 'Warranty', href: '/features/warranty', icon: ShieldCheck },
+      { label: 'Flow + Shopify Tools', desc: 'Bots that read live orders', href: '/features/flow-builder', icon: FlowConnectionIcon },
+      { label: 'Opt-in tools', desc: 'Spin, scratch and popups that grow a list', href: '/features/opt-in-tools', icon: MagicWand01Icon },
+      { label: 'Audience Campaigns', desc: 'Broadcasts with net-of-Meta revenue', href: '/features/campaigns', icon: Megaphone01Icon },
+      { label: 'Audience CRM', desc: 'One profile for every shopper', href: '/features/audience-crm', icon: ContactBookIcon },
+      { label: 'Warranty', desc: 'QR registration and claims on WhatsApp', href: '/features/warranty', icon: SecurityCheckIcon },
     ],
   },
   {
     id: 'intelligence',
+    title: 'Data & intelligence',
     items: [
-      { label: 'Tracking Pixel', href: '/features/analytics', icon: Crosshair },
-      { label: 'Intent detection', href: '/features/intent-detection', icon: Radio },
-      { label: 'AI Brain', href: '/features/ai-brain', icon: Bot },
-      { label: 'Profit & costs', href: '/features/profit-loss', icon: TrendingUp },
+      { label: 'Tracking Pixel', desc: 'Live shopper intent from your store', href: '/features/analytics', icon: Radar01Icon },
+      { label: 'Intent detection', desc: 'Route Hinglish without AI spend', href: '/features/intent-detection', icon: AiSearchIcon },
+      { label: 'AI Brain', desc: 'Answers grounded in your policies', href: '/features/ai-brain', icon: AiBrain01Icon },
+      { label: 'Profit & costs', desc: 'True profit on every order', href: '/features/profit-loss', icon: AnalyticsUpIcon },
     ],
   },
 ];
 
+/**
+ * The fourth cell of the product panel. One post, named here rather than
+ * pulled from the blog index, because this is an editorial pick — the
+ * newest post is not automatically the one worth a permanent slot in the
+ * navigation.
+ */
+const NAV_PROMO = {
+  href: '/blog/best-shopify-app-for-abandoned-cart-recovery-india',
+  title: 'Best Shopify App for Abandoned Cart',
+  blurb: 'The 2026 India shortlist, compared',
+  image: '/blog/best-shopify-app-for-abandoned-cart-recovery-india.webp',
+  imageAlt: 'Best Shopify app for abandoned cart recovery in India, the TopEdge AI 2026 shortlist',
+} as const;
+
 const primaryLinks = [
   { label: 'Pricing', href: '/pricing' },
+  // Docs live on this domain (topedgeai.com/docs) since 31 Oct 2026, so this is
+  // an internal Link, slashless like every other route here.
+  { label: 'Docs', href: '/docs' },
   { label: 'Customers', href: '/customers' },
+  // Partner program (agencies, creators, consultants). Not a merchant page, so it sits last.
+  { label: 'Partners', href: '/partners' },
 ] as const;
 
 const easeSoft = [0.16, 1, 0.3, 1] as const;
@@ -83,11 +109,21 @@ export default function MarketingNavbar() {
   const [productOpen, setProductOpen] = useState(false);
   const [mobileProductOpen, setMobileProductOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const closeTimer = useRef<number | null>(null);
+  const productRef = useRef<HTMLDivElement>(null);
   const lockY = useRef(0);
   const location = useLocation();
-  const lenis = useLenis();
   const reduceMotion = useReducedMotion();
+
+  // nav_menu_open (lib/tracking): once per opening, not per re-render.
+  useEffect(() => {
+    if (productOpen) track('nav_menu_open', { menu: 'products' });
+  }, [productOpen]);
+  useEffect(() => {
+    if (open) track('nav_menu_open', { menu: 'mobile' });
+  }, [open]);
+  useEffect(() => {
+    if (mobileProductOpen) track('nav_menu_open', { menu: 'mobile_products' });
+  }, [mobileProductOpen]);
 
   useEffect(() => {
     setOpen(false);
@@ -96,27 +132,19 @@ export default function MarketingNavbar() {
   }, [location.pathname]);
 
   useEffect(() => {
-    const readY = () =>
-      lenis?.scroll ?? window.scrollY ?? document.documentElement.scrollTop ?? 0;
-    const sync = () => setScrolled(readY() > 40);
+    const sync = () => setScrolled(window.scrollY > 40);
     sync();
     window.addEventListener('scroll', sync, { passive: true });
-    const unsub = lenis?.on('scroll', sync);
-    return () => {
-      window.removeEventListener('scroll', sync);
-      unsub?.();
-    };
-  }, [lenis]);
+    return () => window.removeEventListener('scroll', sync);
+  }, []);
 
   useEffect(() => {
     if (!open) {
-      lenis?.start();
       setMobileProductOpen(false);
       return;
     }
 
     lockY.current = window.scrollY || document.documentElement.scrollTop || 0;
-    lenis?.stop();
     document.documentElement.classList.add('mkt-nav-locked');
     document.body.style.top = `-${lockY.current}px`;
 
@@ -124,9 +152,18 @@ export default function MarketingNavbar() {
       document.documentElement.classList.remove('mkt-nav-locked');
       document.body.style.top = '';
       window.scrollTo(0, lockY.current);
-      lenis?.start();
     };
-  }, [open, lenis]);
+  }, [open]);
+
+  // A click anywhere outside the menu closes it.
+  useEffect(() => {
+    if (!productOpen) return;
+    const onDown = (e: PointerEvent) => {
+      if (!productRef.current?.contains(e.target as Node)) setProductOpen(false);
+    };
+    document.addEventListener('pointerdown', onDown);
+    return () => document.removeEventListener('pointerdown', onDown);
+  }, [productOpen]);
 
   useEffect(() => {
     if (!productOpen && !open) return;
@@ -151,14 +188,34 @@ export default function MarketingNavbar() {
   // Transparent (ghost) until scroll, solid capsule after scroll / mobile menu open
   const capsule = scrolled || open;
 
-  const openProduct = () => {
-    if (closeTimer.current) window.clearTimeout(closeTimer.current);
+  // Products menu (owner, 27 Nov 2026): opens on mouse hover as well as click.
+  // It closes 200 ms after the pointer leaves, so crossing the gap between the
+  // button and the panel does not shut it. Touch and keyboard still toggle on
+  // click; a mouse click only ever opens it, so hovering then clicking does
+  // not close the menu the hover just opened.
+  const hoverCloseTimer = useRef<number | null>(null);
+  const lastPointerType = useRef<string>('');
+  const cancelHoverClose = () => {
+    if (hoverCloseTimer.current !== null) {
+      window.clearTimeout(hoverCloseTimer.current);
+      hoverCloseTimer.current = null;
+    }
+  };
+  useEffect(() => cancelHoverClose, []);
+  const onProductPointerEnter = (e: ReactPointerEvent) => {
+    if (e.pointerType !== 'mouse') return;
+    cancelHoverClose();
     setProductOpen(true);
   };
-
-  const scheduleCloseProduct = () => {
-    if (closeTimer.current) window.clearTimeout(closeTimer.current);
-    closeTimer.current = window.setTimeout(() => setProductOpen(false), 140);
+  const onProductPointerLeave = (e: ReactPointerEvent) => {
+    if (e.pointerType !== 'mouse') return;
+    cancelHoverClose();
+    hoverCloseTimer.current = window.setTimeout(() => setProductOpen(false), 200);
+  };
+  const toggleProduct = () => {
+    if (lastPointerType.current === 'mouse') setProductOpen(true);
+    else setProductOpen((v) => !v);
+    lastPointerType.current = '';
   };
 
   const toggleMobileProduct = () => {
@@ -167,22 +224,30 @@ export default function MarketingNavbar() {
 
   return (
     <header className="mkt-nav pointer-events-none fixed inset-x-0 top-0 z-50">
+      {/*
+        First thing in the tab order, visible only on focus (L8). Without it a
+        keyboard user tabbed through the announcement bar, the wordmark, six
+        nav items and two buttons on every page before reaching the content.
+      */}
+      <a className="mkt-skip-link" href="#main-content">
+        Skip to main content
+      </a>
+      <MarketingAnnouncement />
       <div className="mkt-nav__shell pointer-events-none">
         <div
           className={cn(
             'pointer-events-auto relative mx-auto w-full',
             capsule ? 'mkt-nav__capsule mkt-nav__capsule--solid' : 'mkt-nav__capsule mkt-nav__capsule--ghost',
             open && 'mkt-nav__capsule--open',
+            productOpen && 'mkt-nav__capsule--mega',
           )}
         >
           <div className="mkt-nav__bar">
             <Link to="/" className="mkt-nav__brand" onClick={() => setOpen(false)}>
-              <BrandMark
-                className="mkt-nav__brand-mark"
-                width={40}
-                height={40}
-                size="md"
-              />
+              {/* alt="" on purpose: the wordmark beside it already says the name,
+                  so a described mark made every page's text start
+                  "TopEdge AI TopEdge AI". */}
+              <BrandMark className="mkt-nav__brand-mark" width={40} height={40} alt="" />
               <span className="mkt-nav__brand-text">
                 TopEdge <span>AI</span>
               </span>
@@ -191,9 +256,9 @@ export default function MarketingNavbar() {
             <nav className="mkt-nav__desktop" aria-label="Primary">
               <div
                 className="mkt-nav__product"
-                onMouseEnter={openProduct}
-                onMouseLeave={scheduleCloseProduct}
-                onFocus={openProduct}
+                ref={productRef}
+                onPointerEnter={onProductPointerEnter}
+                onPointerLeave={onProductPointerLeave}
                 onBlur={(e) => {
                   if (!e.currentTarget.contains(e.relatedTarget as Node)) {
                     setProductOpen(false);
@@ -205,24 +270,24 @@ export default function MarketingNavbar() {
                   className={cn('mkt-nav__link mkt-nav__link--btn', productOpen && 'is-active')}
                   aria-expanded={productOpen}
                   aria-haspopup="true"
+                  onPointerDown={(e) => {
+                    lastPointerType.current = e.pointerType;
+                  }}
+                  onClick={toggleProduct}
                 >
-                  Product
+                  Products
                   <ChevronDown className={cn('mkt-nav__chev', productOpen && 'is-open')} aria-hidden />
                 </button>
 
                 {/* Always mounted so every feature link is in the prerendered HTML; visibility is CSS-only. */}
-                <div
-                  className={cn('mkt-nav__mega', productOpen && 'is-open')}
-                  onMouseEnter={openProduct}
-                  onMouseLeave={scheduleCloseProduct}
-                >
+                <div className={cn('mkt-nav__mega', productOpen && 'is-open')}>
                   <div className="mkt-nav__mega-card">
                     <div className="mkt-nav__mega-cols">
                       {productColumns.map((col) => (
                         <div key={col.id} className="mkt-nav__mega-col">
+                          <p className="mkt-nav__mega-title">{col.title}</p>
                           <ul className="mkt-nav__mega-links">
                             {col.items.map((item, itemIndex) => {
-                              const Icon = item.icon;
                               return (
                                 <li
                                   key={item.label}
@@ -230,9 +295,12 @@ export default function MarketingNavbar() {
                                 >
                                   <Link to={item.href} className="mkt-nav__mega-link">
                                     <span className="mkt-nav__mega-link-icon" aria-hidden>
-                                      <Icon strokeWidth={1.6} absoluteStrokeWidth={false} />
+                                      <HugeiconsIcon icon={item.icon} size={26} strokeWidth={1.4} />
                                     </span>
-                                    <span className="mkt-nav__mega-link-label">{item.label}</span>
+                                    <span className="mkt-nav__mega-link-text">
+                                      <span className="mkt-nav__mega-link-label">{item.label}</span>
+                                      <span className="mkt-nav__mega-link-desc">{item.desc}</span>
+                                    </span>
                                   </Link>
                                 </li>
                               );
@@ -240,27 +308,77 @@ export default function MarketingNavbar() {
                           </ul>
                         </div>
                       ))}
+                      {/*
+                        The fourth cell used to point at /pricing, which is
+                        already a link in the bar two inches above it. A menu
+                        of features is a poor place to ask for the sale and a
+                        good place to hand over the numbers the features are
+                        argued from — so it carries the RTO benchmark instead.
+
+                        Picture, a title, one line. The reference's cell is
+                        two thirds picture, and it is right: four columns of
+                        small type with a fifth block of small type in the
+                        corner is not a promo, it is a footnote. The kicker
+                        and the "Read the report →" line are gone — the title
+                        starts with "Read the" and the cursor is already a
+                        pointer, so both were saying what the link says.
+                      */}
+                      <Link to={NAV_PROMO.href} className="mkt-nav__mega-promo">
+                        <span className="mkt-nav__mega-promo-media">
+                          <img
+                            src={NAV_PROMO.image}
+                            alt={NAV_PROMO.imageAlt}
+                            loading="lazy"
+                            decoding="async"
+                            width={400}
+                            height={225}
+                          />
+                        </span>
+                        <span className="mkt-nav__mega-promo-go" aria-hidden>
+                          <HugeiconsIcon icon={ArrowUpRight01Icon} size={16} strokeWidth={1.8} />
+                        </span>
+                        <span className="mkt-nav__mega-promo-body">
+                          <span className="mkt-nav__mega-promo-h">{NAV_PROMO.title}</span>
+                          <span className="mkt-nav__mega-promo-p">{NAV_PROMO.blurb}</span>
+                        </span>
+                        <span className="mkt-nav__mega-promo-cta">
+                          Read the comparison
+                          <HugeiconsIcon icon={ArrowUpRight01Icon} size={14} strokeWidth={2} />
+                        </span>
+                      </Link>
                     </div>
                   </div>
                 </div>
               </div>
 
-              {primaryLinks.map((l) => (
-                <Link
-                  key={l.href}
-                  to={l.href}
-                  className={cn('mkt-nav__link', location.pathname === l.href && 'is-active')}
-                >
-                  {l.label}
-                </Link>
-              ))}
+              {primaryLinks.map((l) =>
+                l.href.startsWith('http') ? (
+                  <a
+                    key={l.href}
+                    href={l.href}
+                    className="mkt-nav__link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {l.label}
+                  </a>
+                ) : (
+                  <Link
+                    key={l.href}
+                    to={l.href}
+                    className={cn('mkt-nav__link', location.pathname === l.href && 'is-active')}
+                  >
+                    {l.label}
+                  </Link>
+                ),
+              )}
             </nav>
 
             <div className="mkt-nav__actions">
               <Link to="/login" className="mkt-nav__link">
                 Log in
               </Link>
-              <Link to="/signup" className="mkt-btn-primary mkt-nav__cta">
+              <Link to="/signup" className="mkt-btn-primary mkt-nav__cta" data-cta-id="nav.start_free">
                 Start free
               </Link>
             </div>
@@ -301,8 +419,6 @@ export default function MarketingNavbar() {
               >
                 <div
                   className="mkt-nav__mobile-scroll"
-                  data-lenis-prevent
-                  data-lenis-prevent-touch
                 >
                   <div className={cn('mkt-nav__mobile-section', mobileProductOpen && 'is-open')}>
                     <button
@@ -314,7 +430,7 @@ export default function MarketingNavbar() {
                       aria-expanded={mobileProductOpen}
                       onClick={toggleMobileProduct}
                     >
-                      Product
+                      Products
                       <ChevronDown
                         className={cn('mkt-nav__chev', mobileProductOpen && 'is-open')}
                         aria-hidden
@@ -331,9 +447,11 @@ export default function MarketingNavbar() {
                           transition={{ duration: 0.36, ease: easeSoft }}
                         >
                           <div className="mkt-nav__mobile-products">
-                            {productColumns.flatMap((col) =>
-                              col.items.map((item, itemIndex) => {
-                                const Icon = item.icon;
+                            {productColumns.flatMap((col) => [
+                              <p className="mkt-nav__mobile-grouphead" key={`${col.id}-title`}>
+                                {col.title}
+                              </p>,
+                              ...col.items.map((item, itemIndex) => {
                                 return (
                                   <motion.div
                                     key={item.label}
@@ -351,14 +469,17 @@ export default function MarketingNavbar() {
                                       onClick={() => setOpen(false)}
                                     >
                                       <span className="mkt-nav__mobile-item-icon" aria-hidden>
-                                        <Icon strokeWidth={1.7} absoluteStrokeWidth={false} />
+                                        <HugeiconsIcon icon={item.icon} size={26} strokeWidth={1.4} />
                                       </span>
-                                      <span className="mkt-nav__mobile-item-label">{item.label}</span>
+                                      <span className="mkt-nav__mobile-item-text">
+                                        <span className="mkt-nav__mobile-item-label">{item.label}</span>
+                                        <span className="mkt-nav__mobile-item-desc">{item.desc}</span>
+                                      </span>
                                     </Link>
                                   </motion.div>
                                 );
                               }),
-                            )}
+                            ])}
                           </div>
                         </motion.div>
                       ) : null}
@@ -367,19 +488,32 @@ export default function MarketingNavbar() {
 
                   <p className="mkt-nav__mobile-label">Explore</p>
                   <div className="mkt-nav__mobile-list">
-                    {primaryLinks.map((l) => (
-                      <Link
-                        key={l.href}
-                        to={l.href}
-                        className={cn(
-                          'mkt-nav__mobile-link',
-                          location.pathname === l.href && 'is-active',
-                        )}
-                        onClick={() => setOpen(false)}
-                      >
-                        {l.label}
-                      </Link>
-                    ))}
+                    {primaryLinks.map((l) =>
+                      l.href.startsWith('http') ? (
+                        <a
+                          key={l.href}
+                          href={l.href}
+                          className="mkt-nav__mobile-link"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={() => setOpen(false)}
+                        >
+                          {l.label}
+                        </a>
+                      ) : (
+                        <Link
+                          key={l.href}
+                          to={l.href}
+                          className={cn(
+                            'mkt-nav__mobile-link',
+                            location.pathname === l.href && 'is-active',
+                          )}
+                          onClick={() => setOpen(false)}
+                        >
+                          {l.label}
+                        </Link>
+                      ),
+                    )}
                   </div>
                 </div>
 
@@ -390,6 +524,7 @@ export default function MarketingNavbar() {
                   <Link
                     to="/signup"
                     className="mkt-btn-primary mkt-nav__mobile-signup"
+                    data-cta-id="nav.mobile.start_free"
                     onClick={() => setOpen(false)}
                   >
                     Start free

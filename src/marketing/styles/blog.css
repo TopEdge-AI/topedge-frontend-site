@@ -1,16 +1,35 @@
 /* Blog index + article — theme-aligned long-form */
 
+/*
+ * Text colour on the blog runs near-black, not slate.
+ *
+ * The site-wide greys (#262f3d body, #3f4b5e, #5a6474, #69727f) are tuned for
+ * marketing sections, where most copy is a line or two under a headline. On a
+ * 3,000-word article the same greys made the page read washed out: the lede,
+ * the summary, FAQ answers, captions and table cells each landed on a
+ * different grey, so the column looked unevenly inked. Wati and Getgabs both
+ * set running text at #18181b to #202123. Re-pointing the tokens here, rather
+ * than editing each rule, keeps every component on the blog (calculators, the
+ * end CTA, related cards) on the same two values: black for anything a reader
+ * reads, and one dark grey for meta that is genuinely secondary.
+ */
+.mkt-blog-index,
+.mkt-blog-article {
+  --mkt-body: #1b2232;
+  --mkt-body-2: #1b2232;
+  --mkt-muted: #1f2937;
+  --mkt-faint: #374151;
+}
+
 .mkt-blog-index {
-  background:
-    radial-gradient(ellipse 80% 40% at 50% -8%, rgba(124, 58, 237, 0.09), transparent 55%),
-    linear-gradient(180deg, #faf9ff 0%, #ffffff 32%, #ffffff 100%);
+  background: #ffffff;
   color: var(--mkt-ink, #0c1222);
 }
 
 .mkt-blog-index__hero {
   max-width: min(100%, 52rem);
   margin: 0 auto;
-  padding: clamp(5.5rem, 10vw, 7.25rem) 1.25rem 2rem;
+  padding: clamp(4.75rem, 8.5vw, 6.25rem) 1.25rem 2rem;
   text-align: center;
 }
 
@@ -38,7 +57,7 @@
 .mkt-blog-index__title {
   margin: 0 auto;
   font-family: var(--mkt-font);
-  font-size: clamp(1.85rem, 4.2vw, 2.75rem);
+  font-size: clamp(1.7rem, 3.8vw, 2.4rem);
   font-weight: 400;
   letter-spacing: -0.032em;
   line-height: 1.12;
@@ -59,14 +78,14 @@
 .mkt-blog-index__sub {
   margin: 1rem auto 0;
   max-width: 36rem;
-  font-size: clamp(0.95rem, 1.5vw, 1.0625rem);
+  font-size: clamp(0.9rem, 1.3vw, 1rem);
   line-height: 1.6;
-  color: #64748b;
+  color: var(--mkt-muted);
   text-wrap: pretty;
 }
 
 .mkt-blog-index__grid {
-  max-width: min(100%, 72rem);
+  max-width: min(100%, 84rem);
   margin: 0 auto;
   padding: 0 1.25rem 4rem;
   display: grid;
@@ -119,8 +138,8 @@
   }
 
   .mkt-blog-card.is-featured .mkt-blog-card__title {
-    font-size: clamp(1.4rem, 2.1vw, 1.85rem);
-    line-height: 1.25;
+    font-size: clamp(1.3rem, 1.9vw, 1.6rem);
+    line-height: 1.28;
     max-width: 22ch;
   }
 
@@ -131,7 +150,7 @@
     max-width: 36rem;
   }
 
-  .mkt-blog-card.is-featured .mkt-blog-card__meta {
+  .mkt-blog-card.is-featured .mkt-blog-card__foot {
     padding-top: 1.35rem;
   }
 }
@@ -168,7 +187,10 @@
 
 .mkt-blog-card__media {
   position: relative;
-  aspect-ratio: 16 / 10;
+  /* Matches the source images' native 1200x675 (16:9) ratio, so cover never
+     has to crop anything off the edges — 16:10 was narrower than the art,
+     which clipped the logo/badge in the image's corners. */
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: #0c1222;
 }
@@ -206,11 +228,10 @@
   z-index: 1;
   padding: 0.28rem 0.65rem;
   border-radius: 9999px;
-  font-size: 0.6875rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #fff;
+  letter-spacing: 0.005em;
+    color: #fff;
   background: rgba(15, 23, 42, 0.55);
   backdrop-filter: blur(8px);
   border: 1px solid rgba(255, 255, 255, 0.18);
@@ -226,7 +247,7 @@
 .mkt-blog-card__title {
   margin: 0;
   font-family: var(--mkt-font);
-  font-size: 1.0625rem;
+  font-size: 1rem;
   font-weight: 560;
   letter-spacing: -0.02em;
   line-height: 1.35;
@@ -239,25 +260,35 @@
 }
 
 .mkt-blog-card__excerpt {
-  margin: 0.55rem 0 0;
+  margin: 0.6rem 0 0;
   font-size: 0.875rem;
-  line-height: 1.55;
-  color: #64748b;
+  line-height: 1.6;
+  color: var(--mkt-muted);
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
 
-.mkt-blog-card__meta {
+/* Date, read time and "Read more" share one line: meta left, link right. */
+.mkt-blog-card__foot {
   margin-top: auto;
   padding-top: 1.1rem;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.75rem;
+}
+
+.mkt-blog-card__meta {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 0.4rem 0.65rem;
   font-size: 0.75rem;
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .mkt-blog-card__dot {
@@ -268,21 +299,27 @@
 }
 
 /* Article */
+/*
+ * Flat. The violet radial behind every article was decoration the reader had
+ * to look past, and it made a 3,000-word post read as a landing page. The
+ * colour now lives only inside the hero card, where it frames the title
+ * instead of tinting the whole page.
+ */
 .mkt-blog-article {
-  background:
-    radial-gradient(ellipse 70% 45% at 50% -5%, rgba(124, 58, 237, 0.1), transparent 55%),
-    linear-gradient(180deg, #faf9ff 0%, #ffffff 28%, #ffffff 100%);
+  background: #ffffff;
 }
 
 .mkt-blog-hero {
-  padding-top: calc(var(--marketing-nav-h) + 2.5rem);
+  /* --mkt-bar-h, not --marketing-nav-h: see the note beside it in
+     marketing.css. The full value reserves the announcement strip twice. */
+  padding-top: calc(var(--mkt-bar-h, 76px) + 1.25rem);
   padding-bottom: 0;
   border-bottom: none;
 }
 
 @media (min-width: 768px) {
   .mkt-blog-hero {
-    padding-top: calc(var(--marketing-nav-h) + 3.25rem);
+    padding-top: calc(var(--mkt-bar-h, 76px) + 1.6rem);
   }
 }
 
@@ -311,41 +348,101 @@
   align-items: center;
   padding: 0.3rem 0.7rem;
   border-radius: 9999px;
-  font-size: 0.6875rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--mkt-violet);
+  letter-spacing: 0.005em;
+    color: var(--mkt-violet);
   background: var(--mkt-violet-light);
   border: 1px solid rgba(124, 58, 237, 0.12);
 }
 
+/*
+ * The title and lede sit above the article's own type, not below it.
+ *
+ * The lede was 15px and the title 32px over an 18px body, so the paragraph
+ * that introduces the post was set smaller than every paragraph after it and
+ * the h1 was barely a step above the article's h2s. Both now clear the body.
+ */
 .mkt-blog-title {
-  margin-top: 1rem;
+  /* SOP 4B: breadcrumb, 12px, H1. SOP 2A: 26 to 30px phone, up to 38px desktop, 700. */
+  margin-top: 0;
   font-family: var(--mkt-font);
-  font-size: clamp(1.85rem, 4vw, 2.65rem);
-  font-weight: 560;
-  line-height: 1.14;
-  letter-spacing: -0.03em;
+  font-size: clamp(1.625rem, 2.6vw, 2.375rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
   color: var(--mkt-ink);
   text-wrap: balance;
 }
 
 .mkt-blog-lede {
-  margin-top: 1.15rem;
-  font-size: 1.0625rem;
-  line-height: 1.65;
-  color: #475569;
+  margin-top: 12px;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--mkt-body-2);
+  text-wrap: pretty;
+}
+
+@media (min-width: 900px) {
+  .mkt-blog-lede {
+    font-size: 1.0625rem;
+  }
 }
 
 .mkt-blog-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem 1rem;
-  margin-top: 1.35rem;
-  font-size: 0.8125rem;
-  color: #94a3b8;
+  gap: 0.5rem 0.85rem;
+  margin-top: 1rem;
+  /* This line carries the byline, the date, the reading time and the
+     revision date — the things a reader checks before deciding whether a
+     post is worth their time — so it is set at a size those can actually be
+     read at. */
+  font-size: 0.875rem;
+  color: var(--mkt-faint);
+}
+
+.mkt-blog-meta a {
+  color: var(--mkt-ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mkt-blog-meta a:hover {
+  color: var(--mkt-violet);
+}
+
+.mkt-blog-meta__read {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.mkt-blog-meta__read svg {
+  display: block;
+  flex: none;
+  opacity: 0.8;
+}
+
+/*
+ * The revision date, as a chip rather than another item in the dotted run.
+ *
+ * It answers a different question from the rest of the line — "is this still
+ * current?" rather than "who wrote it and when?" — and on a long-lived
+ * reference post it is the single most load-bearing fact in the header. Read
+ * as a fourth dotted item it disappeared into the byline.
+ */
+.mkt-blog-meta__updated {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.18rem 0.5rem;
+  border: 1px solid #e3f0e6;
+  border-radius: 999px;
+  background: #f3faf4;
+  font-weight: 550;
+  color: #3f7a52;
 }
 
 .mkt-blog-meta__dot {
@@ -353,6 +450,21 @@
   height: 3px;
   border-radius: 50%;
   background: #cbd5e1;
+}
+
+/*
+ * On a phone this line wraps, and a separator that lands at the end of a line
+ * is a dot hanging in space with nothing after it. Below the wrap point the
+ * dots go and the gap does the separating instead.
+ */
+@media (max-width: 560px) {
+  .mkt-blog-meta {
+    gap: 0.45rem 0.75rem;
+  }
+
+  .mkt-blog-meta__dot {
+    display: none;
+  }
 }
 
 .mkt-blog-cover-img {
@@ -374,94 +486,202 @@
   display: block;
 }
 
-.mkt-blog-body-wrap {
+/*
+ * Article measure and scale.
+ *
+ * Measured on the long-form pages readers compare us to (October 2026):
+ * wati.io sets 18px on a 1.63 line in a 672px column, getgabs.com 16px on a
+ * 2.0 line in 690px. Both columns hold roughly 70-80 characters a line.
+ *
+ * Ours had grown to 960px at 18px, about 110 characters, on the theory that
+ * a wider column filled the row. It did fill the row, but past ~85
+ * characters the eye loses its place on the return sweep to the next line,
+ * which is exactly what made the article feel odd to read even with good
+ * type and good spacing. The column is back to 42-44rem (672-704px), the
+ * same measure as the references, and the layout below centres the column
+ * and the contents rail as a pair instead of stretching the text.
+ *
+ * --mkt-blog-measure lives on .mkt-blog-layout so the summary card, the
+ * assistant row and the body all share one width and one left edge.
+ *
+ * --mkt-blog-rhythm is the one number the whole vertical scale derives from.
+ * Paragraph gaps are a fraction of it and the space above a heading is a
+ * multiple, so the gap that separates sections always beats the gap that
+ * separates paragraphs by about two to one. That ratio is what the eye reads
+ * as structure; when it collapses, a page looks cluttered however big the
+ * type is.
+ */
+.mkt-blog-layout {
+  --mkt-blog-measure: 100%;
   --mkt-blog-body-size: 1rem;
+  /* Blog SOP 2A (22 Nov 2026): 1.5 to 1.62 at every width. 1.8 to 1.9 broke
+     each paragraph into floating lines and showed eight lines a phone screen. */
   --mkt-blog-body-lh: 1.6;
-  max-width: 42rem;
-  margin: 0 auto;
-  padding: 2.5rem 0 1rem;
 }
 
-/* Width caps hold body text at 65-75 chars/line for each body size. */
+@media (min-width: 640px) {
+  .mkt-blog-layout {
+    --mkt-blog-measure: 42rem;
+    --mkt-blog-body-size: 1rem;
+    --mkt-blog-body-lh: 1.6;
+  }
+}
+
+@media (min-width: 1100px) {
+  .mkt-blog-layout {
+    /* Fill the column up to the contents rail: a fixed 50rem left a wide
+       empty gutter beside the rail on desktop. */
+    --mkt-blog-measure: 100%;
+    /* 16px, matching Getgabs (Wati runs 18px). At 18px across this wide a
+       column the page read as oversized; the extra leading keeps it airy. */
+    --mkt-blog-body-size: 1.0625rem;
+    --mkt-blog-body-lh: 1.58;
+  }
+}
+
+.mkt-blog-body-wrap {
+  --mkt-blog-rhythm: 1.05em;
+  /*
+   * The type scale, and the whole of it. Four steps: two heading sizes, body,
+   * and one small tier for what is genuinely secondary (captions, footnotes,
+   * table cells, meta labels).
+   *
+   * Before this the prose column carried nine sizes: 0.8, 0.8125, 0.875, 0.9,
+   * 0.95, 1, 1.05, 1.25 and 1.6em, several of them within half a pixel of
+   * each other at every breakpoint. A reader cannot see a 0.05em step as a
+   * deliberate level, so the page did not read as a hierarchy; it read as
+   * text that kept changing size for no reason. Everything that used to sit
+   * between 0.8 and 1.05em is now either body or small, and nothing new is
+   * allowed in between.
+   */
+  /* h2 steps down on a phone: 1.6x a 16px body is 25.6px, which in a 335px
+     column broke most section titles over three short lines. */
+  --mkt-blog-h2: 1.375em;
+  --mkt-blog-h3: 1.125em;
+  --mkt-blog-small: 0.875em;
+  max-width: var(--mkt-blog-measure);
+  margin: 0 auto 0 0;
+  padding: 2rem 0 1rem;
+}
+
 @media (min-width: 640px) {
   .mkt-blog-body-wrap {
-    --mkt-blog-body-size: 1.0625rem;
-    --mkt-blog-body-lh: 1.7;
-    max-width: 35.75rem;
+    /* 26px and 20px on a 16px body: between Getgabs (32 / 20) and Wati
+       (30 / 24), so sections still read as steps without shouting. */
+    --mkt-blog-h2: 1.625em;
+    --mkt-blog-h3: 1.25em;
   }
 }
 
 @media (min-width: 768px) {
   .mkt-blog-body-wrap {
-    padding: 3.25rem 0 1.5rem;
-  }
-}
-
-@media (min-width: 1100px) {
-  .mkt-blog-body-wrap {
-    --mkt-blog-body-size: 1.125rem;
-    max-width: 38.25rem;
+    padding: 2.5rem 0 1.5rem;
   }
 }
 
 .mkt-blog-prose {
   font-size: var(--mkt-blog-body-size);
   line-height: var(--mkt-blog-body-lh);
-  color: #334155;
+  color: var(--mkt-body);
+  text-wrap: pretty;
+  overflow-wrap: break-word;
 }
 
 .mkt-blog-prose > *:first-child {
   margin-top: 0;
 }
 
-.mkt-blog-prose p {
-  margin: 0 0 1.25em;
+.mkt-blog-prose > *:last-child {
+  margin-bottom: 0;
 }
+
+/* SOP 2B: 14px on a phone, 16px on desktop. Never a double gap. */
+.mkt-blog-prose p {
+  margin: 0 0 0.875rem;
+}
+
+@media (min-width: 768px) {
+  .mkt-blog-prose p {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Owner, 22 Nov 2026: prose fills the column up to the contents rail; no capped measure that leaves an empty band beside the text. */
 
 .mkt-nowrap {
   white-space: nowrap;
 }
 
+/*
+ * Heading ramp. h2 was 1.4x body and h3 1.12x, which on a 16px body put a
+ * subhead within 2px of the paragraph under it — the reader could not find
+ * the structure by scanning, so the page read as one undifferentiated block.
+ * The pages we are measured against run h2 at 1.67x to 2x body. These sit at
+ * 1.6x and 1.25x, with the step between them wide enough to be read as a step
+ * rather than a rounding error.
+ *
+ * Sizes are in em so they track whatever body size the breakpoint set.
+ */
 .mkt-blog-prose h2 {
-  margin: 2.25em 0 0.75em;
+  /* SOP 2C: 32px above, 12px below on a phone; 40px above on desktop. */
+  margin: 2rem 0 0.75rem;
   font-family: var(--mkt-font);
-  font-size: 1.5em;
+  font-size: var(--mkt-blog-h2);
   font-weight: 700;
-  line-height: 1.25;
-  letter-spacing: -0.02em;
+  line-height: 1.22;
+  letter-spacing: -0.022em;
   color: var(--mkt-ink);
+  text-wrap: balance;
 }
 
 .mkt-blog-prose h3 {
-  margin: 1.75em 0 0.6em;
+  margin: 1.375rem 0 0.5rem;
   font-family: var(--mkt-font);
-  font-size: 1.2em;
-  font-weight: 600;
-  line-height: 1.35;
+  font-size: var(--mkt-blog-h3);
+  font-weight: 650;
+  line-height: 1.32;
   letter-spacing: -0.015em;
   color: var(--mkt-ink);
+  text-wrap: balance;
 }
 
-.mkt-blog-prose h2 + h3 {
-  margin-top: 1em;
-}
-
-/* Lenis (desktop) applies its own anchor offset and also reads scroll-margin, so only set it where Lenis is off. */
-@media (max-width: 900px) {
-  .mkt-blog-prose [id] {
-    scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 0.75rem);
+@media (min-width: 768px) {
+  .mkt-blog-prose h2 {
+    margin-top: 2.5rem;
   }
+
+  .mkt-blog-prose h3 {
+    margin-top: 1.75rem;
+  }
+}
+
+/* A subhead straight under its section head needs the gap closed, not opened. */
+.mkt-blog-prose h2 + h3 {
+  margin-top: 1rem;
+}
+
+.mkt-blog-prose [id] {
+  scroll-margin-top: calc(var(--marketing-nav-h, 76px) + 1.5rem);
 }
 
 .mkt-blog-prose ul,
 .mkt-blog-prose ol {
-  margin: 0 0 1.5rem;
-  padding-left: 1.35rem;
+  margin: 1rem 0;
+  padding-left: 1.25rem;
 }
 
+/*
+ * List items need more air between them than lines inside one item, or a
+ * three-line bullet reads as three bullets.
+ */
 .mkt-blog-prose li {
-  margin: 0.5rem 0;
-  padding-left: 0.35rem;
+  margin: 0.45rem 0;
+  padding-left: 0.2em;
+}
+
+.mkt-blog-prose li > ul,
+.mkt-blog-prose li > ol {
+  margin: 0.5em 0 0;
 }
 
 .mkt-blog-prose li::marker {
@@ -477,29 +697,37 @@
 }
 
 .mkt-blog-prose strong {
-  font-weight: 600;
-  color: #0f172a;
+  font-weight: 650;
+  color: var(--mkt-ink);
 }
 
 .mkt-blog-prose a {
   color: var(--mkt-violet);
   font-weight: 500;
-  text-decoration: underline;
+  /*
+   * No rule at rest. A paragraph carrying six inline links was more underline
+   * than sentence, and the stripes broke up the line far more than the colour
+   * change does. The underline comes back on hover and on keyboard focus, so
+   * the affordance is still there for anyone who needs it.
+   */
+  text-decoration: none;
   text-underline-offset: 3px;
   text-decoration-thickness: 1px;
 }
 
-.mkt-blog-prose a:hover {
+.mkt-blog-prose a:hover,
+.mkt-blog-prose a:focus-visible {
   color: var(--mkt-violet-hover);
+  text-decoration: underline;
 }
 
 .mkt-blog-prose blockquote {
-  margin: 1.75rem 0;
-  padding: 1rem 1.25rem;
+  margin: calc(var(--mkt-blog-rhythm) * 1.6) 0;
+  padding: 1.1rem 1.35rem;
   border-left: 3px solid var(--mkt-violet);
   border-radius: 0 12px 12px 0;
   background: var(--mkt-violet-light);
-  color: #475569;
+  color: var(--mkt-body-2);
   font-style: normal;
 }
 
@@ -511,39 +739,93 @@
 }
 
 .mkt-blog-prose figure {
-  margin: 1.75rem 0;
+  margin: 1.375rem 0;
 }
 
 .mkt-blog-prose figcaption {
   margin-top: 0.5rem;
-  font-size: 0.8125em;
-  color: #64748b;
+  font-size: var(--mkt-blog-small);
+  color: var(--mkt-muted);
 }
 
+/*
+ * Note box.
+ *
+ * The previous version was a violet left rail over a gradient wrap holding one
+ * long paragraph, which is the house style of every AI-written page on the
+ * internet and the owner called it out as such on 3 Nov 2026. Three things
+ * changed: the accent rail is gone, the gradient is a flat neutral tint, and
+ * the box now expects a short label plus either two short paragraphs or a
+ * list. If what you are about to put in here is one dense paragraph, it is not
+ * a note, it is prose, so leave it in the body.
+ */
 .mkt-blog-prose .mkt-blog-callout {
-  margin: 1.75rem 0;
-  padding: 1.15rem 1.25rem;
+  margin: 1.375rem 0;
+  padding: 1.2rem 1.35rem 1.25rem;
   border: 1px solid var(--mkt-border);
   border-radius: 14px;
-  background: #faf9ff;
+  background: #fafafc;
+}
+
+.mkt-blog-prose .mkt-blog-callout__label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 0.7rem;
+  font-family: var(--mkt-font);
+  font-size: var(--mkt-blog-small);
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  color: var(--mkt-ink);
+}
+
+.mkt-blog-prose .mkt-blog-callout__label::before {
+  content: '';
+  flex: none;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 999px;
+  background: var(--mkt-violet);
 }
 
 .mkt-blog-prose .mkt-blog-callout p {
-  margin: 0;
-  font-size: 0.95em;
+  margin: 0 0 0.7em;
+  font-size: 1em;
+  line-height: 1.58;
 }
 
+.mkt-blog-prose .mkt-blog-callout > *:last-child {
+  margin-bottom: 0;
+}
+
+.mkt-blog-prose .mkt-blog-callout :is(ul, ol) {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.mkt-blog-prose .mkt-blog-callout li {
+  margin: 0.45em 0;
+  padding-left: 0.2em;
+  line-height: 1.65;
+}
+
+/*
+ * Direct answer / quick verdict: solid light yellow, never the purple of the
+ * page chrome, so the eye finds the answer in a second.
+ */
 .mkt-blog-prose .mkt-blog-verdict {
-  margin: 0 0 2rem;
-  padding: 1.25rem 1.25rem 1.35rem;
-  border: 1px solid #e6e0f8;
-  border-radius: 16px;
-  background: #fbfaff;
+  /* Owner, 22 Nov 2026: plain solid yellow, thin border, no gradient, no left bar. */
+  margin: 0 0 1.5rem;
+  padding: 1rem 1rem 1.05rem;
+  border: 1px solid #fde68a;
+  border-radius: 12px;
+  background: #fef9c3;
 }
 
 @media (min-width: 640px) {
   .mkt-blog-prose .mkt-blog-verdict {
-    padding: 1.5rem 1.75rem 1.6rem;
+    padding: 1.2rem 1.35rem 1.3rem;
   }
 }
 
@@ -551,12 +833,12 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  margin: 0;
-  font-size: 0.8em;
+  margin: 0 0 0.5rem;
+  font-size: 0.875rem;
   font-weight: 600;
-  letter-spacing: 0.01em;
+  letter-spacing: 0;
   line-height: 1.4;
-  color: var(--mkt-violet);
+  color: #92400e;
   list-style: none;
   pointer-events: none;
 }
@@ -564,11 +846,11 @@
 .mkt-blog-prose .mkt-blog-verdict :is(summary, .mkt-blog-verdict__label)::before {
   content: '';
   flex: none;
-  width: 0.45rem;
-  height: 0.45rem;
+  width: 8px;
+  height: 8px;
   border-radius: 999px;
-  background: var(--mkt-violet);
-  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.14);
+  background: #d97706;
+  box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.2);
 }
 
 .mkt-blog-prose .mkt-blog-verdict summary::-webkit-details-marker {
@@ -576,19 +858,23 @@
 }
 
 .mkt-blog-prose .mkt-blog-verdict p:not(.mkt-blog-verdict__label) {
-  margin: 0.75rem 0 0;
+  margin: 0.5rem 0 0;
   font-size: 1em;
-  line-height: 1.65;
-  color: #475569;
+  line-height: 1.58;
+  color: #1e293b;
+}
+
+.mkt-blog-prose .mkt-blog-verdict p:not(.mkt-blog-verdict__label):first-of-type {
+  margin-top: 0;
 }
 
 .mkt-blog-prose .mkt-blog-verdict p:not(.mkt-blog-verdict__label) strong {
-  font-weight: 650;
-  color: var(--mkt-ink);
+  font-weight: 600;
+  color: #111827;
 }
 
 .mkt-blog-prose .mkt-blog-verdict .mkt-blog-verdict__lead {
-  font-size: 1.05em;
+  font-size: 1em;
   line-height: 1.5;
   color: var(--mkt-ink);
 }
@@ -596,7 +882,11 @@
 .mkt-blog-prose .mkt-blog-verdict ul {
   margin: 0.5rem 0 0;
   padding-left: 1.2rem;
-  color: #475569;
+  color: #1e293b;
+}
+
+.mkt-blog-prose .mkt-blog-verdict li::marker {
+  color: #b45309;
 }
 
 .mkt-blog-prose .mkt-blog-verdict li {
@@ -615,7 +905,7 @@
 
 .mkt-blog-prose .mkt-blog-toc p {
   margin: 0 0 0.5rem;
-  font-size: 0.9em;
+  font-size: var(--mkt-blog-small);
   color: #0c1222;
 }
 
@@ -627,7 +917,7 @@
 .mkt-blog-prose .mkt-blog-toc li {
   margin: 0;
   padding-left: 0.25rem;
-  font-size: 0.95em;
+  font-size: 1em;
   line-height: 1.4;
 }
 
@@ -648,249 +938,371 @@
   text-decoration: underline;
 }
 
+/*
+ * Tables.
+ *
+ * On phones they used to restack into one card per row, which kept them on
+ * screen but broke the one thing a table is for: reading down a column to
+ * compare. They now stay tables at every width and scroll sideways inside
+ * their frame. The first column is pinned, so a row never loses its label
+ * while you swipe, and a hint line appears only when there is something off
+ * screen to swipe to.
+ */
 .mkt-blog-prose .mkt-blog-table-wrap {
-  margin: 1.25rem 0 0.75rem;
+  --mkt-table-head: #f8fafc;
+  --mkt-table-stripe: #ffffff;
+  --mkt-table-line: #e5e7eb;
+  position: relative;
+  margin: 1.375rem 0;
+  border: 1px solid var(--mkt-table-line);
+  border-radius: 12px;
+  background: #fff;
   overflow: hidden;
-  border: 1px solid var(--mkt-border);
-  border-radius: 14px;
+}
+
+.mkt-blog-prose .mkt-blog-table-hint {
+  display: none;
+  margin: 0;
+  padding: 0.55rem 1rem;
+  border-bottom: 1px solid var(--mkt-table-line);
+  background: var(--mkt-table-head);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #64748b;
+}
+
+.mkt-blog-prose .mkt-blog-table-wrap.is-scrollable::before {
+  content: 'Swipe sideways to see every column';
+  display: block;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid var(--mkt-table-line);
+  background: var(--mkt-table-head);
+  font-size: 0.78rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #64748b;
 }
 
 .mkt-blog-prose .mkt-blog-table-scroll {
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #d9d2ef transparent;
 }
 
-.mkt-blog-prose .mkt-blog-table-scroll[data-fade='right'] {
-  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
-  mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+.mkt-blog-prose .mkt-blog-table-scroll:focus-visible {
+  outline: 2px solid var(--mkt-violet);
+  outline-offset: -2px;
 }
 
-.mkt-blog-prose .mkt-blog-table-scroll[data-fade='left'] {
-  -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent);
-  mask-image: linear-gradient(to left, #000 calc(100% - 2.5rem), transparent);
+.mkt-blog-prose .mkt-blog-table-scroll::-webkit-scrollbar {
+  height: 6px;
 }
 
-.mkt-blog-prose .mkt-blog-table-scroll[data-fade='left right'] {
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent);
-  mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent);
+.mkt-blog-prose .mkt-blog-table-scroll::-webkit-scrollbar-thumb {
+  border-radius: 9999px;
+  background: #d9d2ef;
+}
+
+/* Only the right edge fades: the left edge is the pinned column, which carries its own shadow. */
+.mkt-blog-prose .mkt-blog-table-scroll:is([data-fade='right'], [data-fade='left right']) {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.25rem), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 2.25rem), transparent);
 }
 
 .mkt-blog-prose table {
   width: 100%;
-  border-collapse: collapse;
-  font-size: 0.875em;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.875rem;
   line-height: 1.5;
+  font-variant-numeric: tabular-nums;
 }
 
 .mkt-blog-prose th,
 .mkt-blog-prose td {
-  padding: 0.7rem 0.85rem;
+  padding: 14px 16px;
   text-align: left;
   vertical-align: top;
-  border-bottom: 1px solid var(--mkt-border);
+  border-bottom: 1px solid #eef2f6;
+  color: #334155;
 }
 
 .mkt-blog-prose th {
-  background: #f8f7fc;
+  background: var(--mkt-table-head);
+  border-bottom-color: #e2e8f0;
   font-weight: 600;
-  color: #0c1222;
+  text-transform: none;
+  letter-spacing: 0;
+  color: #0f172a;
   white-space: nowrap;
 }
 
-.mkt-blog-prose tr:last-child td {
+/* SOP 1A: the entity column is the anchor of every row. */
+.mkt-blog-prose td:first-child {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+/* SOP 9A: matrix tables (numbers, plans, tiers) get vertical dividers. */
+.mkt-blog-prose .mkt-blog-table--matrix :is(th, td) + :is(th, td) {
+  border-left: 1px solid #e5e7eb;
+}
+
+.mkt-blog-prose .mkt-blog-table--matrix td:not(:first-child) {
+  font-variant-numeric: tabular-nums;
+}
+
+/* SOP 9C: the punchline row of a cost or volume matrix (mark it with class="mkt-blog-row-key"). */
+.mkt-blog-prose tr.mkt-blog-row-key td {
+  background: #f5f3ff;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+/* SOP 1A: a rank column never absorbs width; the name beside it is the anchor. */
+.mkt-blog-prose .mkt-blog-table--ranked :is(th, td):first-child {
+  width: 40px;
+  max-width: 44px;
+  padding-left: 10px;
+  padding-right: 8px;
+  white-space: nowrap;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.mkt-blog-prose .mkt-blog-table--ranked td:nth-child(2) {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.mkt-blog-prose tbody tr:nth-child(even) td {
+  background: var(--mkt-table-stripe);
+}
+
+.mkt-blog-prose tbody tr:last-child td {
   border-bottom: none;
 }
 
-/* Card layout for dense (4+ col) tables, or narrower ones that overflow; labels come from data-label. */
-@media (max-width: 639px) {
-  .mkt-blog-prose .mkt-blog-table-wrap:is(.is-dense, .is-stacked) {
-    overflow: visible;
-    border: none;
-    border-radius: 0;
+@media (hover: hover) {
+  .mkt-blog-prose tbody tr:hover td {
+    background: #f8fafc;
+  }
+}
+
+/*
+ * Small screens: keep the table, give each column room to breathe, and pin
+ * the first column. Cells wrap inside a sensible width instead of crushing
+ * every column into the phone, which is what made the old tables unreadable.
+ */
+@media (max-width: 767px) {
+  .mkt-blog-prose table {
+    width: max-content;
+    min-width: 100%;
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) .mkt-blog-table-scroll {
-    overflow: visible;
-    -webkit-mask-image: none;
-    mask-image: none;
+  .mkt-blog-prose table {
+    font-size: 0.8125rem;
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) :is(table, tbody, tr, td) {
-    display: block;
-    width: 100%;
+  .mkt-blog-prose th,
+  .mkt-blog-prose td {
+    min-width: 6.5rem;
+    max-width: 15rem;
+    padding: 10px 11px;
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) thead {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0 0 0 0);
-    white-space: nowrap;
+  .mkt-blog-prose th {
+    white-space: normal;
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) tr {
-    margin: 0 0 0.625rem;
-    padding: 0.25rem 1rem 0.5rem;
-    border: 1px solid var(--mkt-border);
-    border-radius: 12px;
+  /* SOP 1B option A: one compact, opaque pinned column, capped at 145px. */
+  .mkt-blog-prose :is(th, td):first-child {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    min-width: 7rem;
+    max-width: 9rem;
     background: #fff;
+    box-shadow: inset -1px 0 0 #e2e8f0;
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) tr:last-child {
-    margin-bottom: 0;
+  /* SOP 1B option B: ranked tables scroll as one unit, rank column 32 to 36px. */
+  .mkt-blog-prose .mkt-blog-table--ranked :is(th, td):first-child {
+    position: static;
+    min-width: 32px;
+    width: 34px;
+    max-width: 36px;
+    box-shadow: none;
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) td {
-    padding: 0.45rem 0;
-    border-bottom: none;
+  .mkt-blog-prose th:first-child {
+    z-index: 2;
+    background: var(--mkt-table-head);
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) td::before {
-    content: attr(data-label);
-    display: block;
-    margin-bottom: 0.1rem;
-    font-size: 0.72rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
-    color: #64748b;
+  .mkt-blog-prose tbody tr:nth-child(even) td:first-child {
+    background: var(--mkt-table-stripe);
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) td:first-child {
-    margin-bottom: 0.2rem;
-    padding: 0.6rem 0;
-    border-bottom: 1px solid var(--mkt-border);
-    font-size: 1.05em;
-    font-weight: 600;
-    color: var(--mkt-ink);
+  .mkt-blog-prose .mkt-blog-table--ranked .mkt-blog-table-scroll :is(th, td):first-child {
+    box-shadow: none !important;
   }
 
-  .mkt-blog-prose :is(.is-dense, .is-stacked) td:first-child::before {
-    content: none;
+  /* Once the reader has scrolled, a soft shadow shows the pinned column is floating over the rest. */
+  .mkt-blog-prose .mkt-blog-table-scroll:is([data-fade='left'], [data-fade='left right']) :is(th, td):first-child {
+    box-shadow:
+      inset -1px 0 0 var(--mkt-table-line),
+      6px 0 12px -6px rgba(15, 23, 42, 0.14);
   }
 }
 
+/*
+ * The sources note that closes most posts.
+ *
+ * It sits at the small tier because it is a citation, not part of the
+ * argument. What made it read as a mistake rather than a footnote was that
+ * nothing marked it as one: it was simply the paragraph after the last
+ * paragraph, in a slightly different size. The rule above it does that job,
+ * so the size change is read as deliberate.
+ */
 .mkt-blog-prose .mkt-blog-footnote {
-  font-size: 0.8125em;
-  color: #64748b;
-  margin: 0.5rem 0 1.5rem;
+  margin: calc(var(--mkt-blog-rhythm) * 1.6) 0 0;
+  padding-top: calc(var(--mkt-blog-rhythm) * 0.9);
+  border-top: 1px solid var(--mkt-border);
+  font-size: var(--mkt-blog-small);
+  line-height: 1.6;
+  color: var(--mkt-muted);
 }
 
-/* Shared by inline FAQs in post content and the template's fallback FAQ block; always expanded. */
+.mkt-blog-prose .mkt-blog-footnote + .mkt-blog-footnote {
+  margin-top: calc(var(--mkt-blog-rhythm) * 0.6);
+  padding-top: 0;
+  border-top: 0;
+}
+
+/*
+ * FAQ cards, always open (owner, 22 Nov 2026). Every question and answer is
+ * visible: no accordion, no click, nothing for a crawler to expand. The card
+ * styling from the blog SOP stays (rounded white card, hairline under the
+ * question), only the collapse is gone.
+ */
 .mkt-blog-faq {
+  counter-reset: mkt-faq;
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-  margin: 1rem 0 1.75rem;
+  gap: 10px;
+  margin: 1rem 0 1.5rem;
   font-size: var(--mkt-blog-body-size, 1rem);
-  line-height: var(--mkt-blog-body-lh, 1.6);
+  line-height: 1.58;
 }
 
-.mkt-blog-faq :is(.mkt-blog-faq__item, details) {
-  padding: 1rem 1.1rem 1.05rem;
-  border: 1px solid #ece7fa;
-  border-radius: 14px;
-  background: linear-gradient(180deg, #fcfbff 0%, #ffffff 100%);
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+.mkt-blog-faq .mkt-blog-faq__item {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.mkt-blog-prose .mkt-blog-faq .mkt-blog-faq__q,
+.mkt-blog-faq .mkt-blog-faq__q {
+  margin: 0;
+  padding: 15px 16px 12px;
+  font-family: var(--mkt-font);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.005em;
+  color: #0f172a;
+  text-wrap: pretty;
+}
+
+/* Numbered questions (owner, 24 Nov 2026): "1. Which ... ?" like a printed
+ * FAQ. The number is CSS only, so the H3 text and FAQPage schema stay identical. */
+.mkt-blog-faq .mkt-blog-faq__q::before {
+  counter-increment: mkt-faq;
+  content: counter(mkt-faq) '. ';
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-blog-faq .mkt-blog-faq__a {
+  margin: 0 16px;
+  padding: 12px 0 15px;
+  border-top: 1px solid #eef2f6;
+  font-size: 0.9375rem;
+  line-height: 1.58;
+  color: #334155;
+}
+
+.mkt-blog-faq .mkt-blog-faq__a > * {
+  margin: 0;
+  font-size: 1em;
+  line-height: 1.58;
+  color: #334155;
+}
+
+.mkt-blog-faq .mkt-blog-faq__a > * + * {
+  margin-top: 0.7em;
+}
+
+.mkt-blog-faq .mkt-blog-faq__a :is(ul, ol) {
+  padding-left: 1.2rem;
+}
+
+.mkt-blog-faq .mkt-blog-faq__a li {
+  margin: 0.35em 0;
+  line-height: 1.55;
 }
 
 @media (min-width: 640px) {
-  .mkt-blog-faq :is(.mkt-blog-faq__item, details) {
-    padding: 1.15rem 1.35rem 1.2rem;
+  .mkt-blog-prose .mkt-blog-faq .mkt-blog-faq__q,
+  .mkt-blog-faq .mkt-blog-faq__q {
+    padding: 17px 20px 13px;
+    font-size: 1rem;
+  }
+
+  .mkt-blog-faq .mkt-blog-faq__a {
+    margin: 0 20px;
+    padding: 13px 0 16px;
   }
 }
 
-.mkt-blog-faq :is(.mkt-blog-faq__q, summary) {
-  margin: 0;
-  font-family: var(--mkt-font);
-  font-size: 1.05em;
-  font-weight: 650;
-  line-height: 1.4;
-  letter-spacing: -0.01em;
-  color: var(--mkt-ink);
-  list-style: none;
-  pointer-events: none;
-}
-
-.mkt-blog-faq summary::-webkit-details-marker {
-  display: none;
-}
-
-.mkt-blog-faq :is(.mkt-blog-faq__item, details) > :not(.mkt-blog-faq__q, summary) {
-  margin: 0.45rem 0 0;
-  font-size: 0.95em;
-  line-height: 1.65;
-  color: #475569;
-}
-
+/* Same space above as a prose h2 gets, because it opens a section like one. */
 .mkt-blog-faq-block {
   margin: 2.5rem 0 0;
 }
 
 .mkt-blog-faq-block__title {
-  margin: 0 0 1rem;
+  margin: 0 0 0.75rem;
   font-family: var(--mkt-font);
+  /* Same step as a prose h2, because that is what it is. */
   font-size: calc(var(--mkt-blog-body-size) * 1.5);
   font-weight: 700;
   line-height: 1.25;
   letter-spacing: -0.02em;
-  color: #0c1222;
+  color: #0f172a;
 }
 
 .mkt-blog-faq-block .mkt-blog-faq {
   margin: 0;
 }
 
-.mkt-blog-cta {
-  margin: 3rem 0 0;
-  padding: 1.75rem 1.5rem;
-  border: 1px solid var(--mkt-border);
-  border-radius: 20px;
-  background:
-    linear-gradient(135deg, rgba(124, 58, 237, 0.06), rgba(255, 255, 255, 0.9)),
-    #fff;
-}
-
-@media (min-width: 640px) {
-  .mkt-blog-cta {
-    padding: 2rem 2.25rem;
-  }
-}
-
-.mkt-blog-cta__title {
-  font-family: var(--mkt-font);
-  font-size: 1.125rem;
-  font-weight: 560;
-  letter-spacing: -0.02em;
-  color: var(--mkt-ink);
-}
-
-.mkt-blog-cta__sub {
-  margin-top: 0.5rem;
-  font-size: 0.9375rem;
-  line-height: 1.55;
-  color: #64748b;
-}
-
-.mkt-blog-cta__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.25rem;
-}
-
 .mkt-blog-related {
-  padding: 3rem 0 4.5rem;
-  background: #f8f7fc;
-  border-top: 1px solid var(--mkt-border);
+  padding: 2.5rem 0 3.5rem;
+  background: #fbfafd;
+  border-top: 1px solid #eceaf4;
 }
 
 .mkt-blog-related__title {
+  margin-bottom: 1.5rem;
   font-family: var(--mkt-font);
-  font-size: 1.25rem;
-  font-weight: 560;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.034em;
+  text-align: center;
   color: var(--mkt-ink);
 }
 
@@ -945,11 +1357,10 @@
 }
 
 .mkt-blog-related__card-cat {
-  font-size: 0.6875rem;
+  font-size: 0.8rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--mkt-violet);
+  letter-spacing: 0.005em;
+    color: var(--mkt-violet);
 }
 
 .mkt-blog-related__card-title {
@@ -969,7 +1380,7 @@
   margin-top: auto;
   padding-top: 0.85rem;
   font-size: 0.75rem;
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 /* Legacy cover class kept for safety */
@@ -987,9 +1398,1810 @@
   left: 1rem;
   bottom: 1rem;
   right: 1rem;
-  font-size: 0.75rem;
+  font-size: 0.8125rem;
   font-weight: 550;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.88);
+  letter-spacing: 0.005em;
+    color: rgba(255, 255, 255, 0.88);
+}
+
+/* ===================================================================
+   Article layout: contents beside the body, summary above it
+   ===================================================================
+
+   The post was a single centred column of prose inside a 1120px container,
+   so roughly 500px of the row sat empty on desktop while an eleven-section
+   article gave the reader no way to see its own structure. The reference
+   (wati.io/en/blog) puts a short summary and a contents list at the top and
+   images between sections; all three are what makes a long post feel
+   navigable rather than endless.
+
+   The body column keeps its existing measure, which was already right at
+   roughly 68 characters a line. Nothing here widens the text.
+   =================================================================== */
+
+.mkt-blog-layout {
+  display: block;
+}
+
+/*
+ * The article shell runs wider than the rest of the marketing site.
+ *
+ * The shared container caps at 1120px, and once the 15rem contents rail and
+ * its gutter come out of that, the prose column was left centring inside what
+ * remained — so the page carried roughly 230px of dead margin to the left of
+ * the first word while the text itself ran narrow. Competitors give running
+ * text 888px (wati) to 960px (getgabs). A wider shell buys the measure back
+ * without pushing the contents rail off the grid.
+ */
+/*
+ * The shell is sized to the column pair, not the other way round: a 44rem
+ * text column, a 15rem contents rail and a generous gutter between them. The
+ * hero card above spans the same width, so the body starts on the card's left
+ * edge and the rail ends on its right edge.
+ */
+.mkt-blog-shell {
+  max-width: 1400px;
+}
+
+@media (min-width: 1024px) {
+  .mkt-blog-layout {
+    display: grid;
+    grid-template-columns: minmax(0, var(--mkt-blog-measure)) 17rem;
+    justify-content: space-between;
+    /* Rows: assistant row, summary, article. The contents spans all three. */
+    grid-template-rows: auto auto 1fr;
+    column-gap: 3rem;
+    align-items: start;
+  }
+
+  /*
+   * Every block in column 1 starts at the column's own left edge. They used
+   * to be centred inside it, which both opened a gap on the left and — once
+   * the summary and the body carried different max-widths — left the article
+   * starting 48px right of the summary card above it.
+   */
+  .mkt-blog-layout > .mkt-blog-ai {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 2rem auto 0 0;
+  }
+
+  .mkt-blog-layout > .mkt-blog-summary {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 1.1rem auto 0 0;
+  }
+
+  .mkt-blog-layout > .mkt-blog-toc {
+    grid-column: 2;
+    grid-row: 1 / span 3;
+  }
+
+  .mkt-blog-layout > .mkt-blog-body-wrap {
+    grid-column: 1;
+    grid-row: 3;
+    margin-left: 0;
+    margin-right: auto;
+  }
+
+  /* The blocks above already carry the top space in this layout. */
+  .mkt-blog-layout > .mkt-blog-toc + .mkt-blog-body-wrap {
+    padding-top: 1.25rem;
+  }
+}
+
+/*
+ * Mobile order is DOM order: summary, contents, article.
+ *
+ * The summary has to sit on exactly the same measure as the prose under it, or
+ * the two left edges disagree by a few pixels and the page looks assembled
+ * rather than designed. Both read --mkt-blog-measure, so they cannot drift.
+ */
+.mkt-blog-layout > .mkt-blog-summary,
+.mkt-blog-layout > .mkt-blog-ai {
+  margin: 1.25rem auto 0 0;
+  max-width: var(--mkt-blog-measure);
+}
+
+/* ---------- contents ---------- */
+
+/*
+ * Scoped to the rail itself. Two posts once carried their own in-article
+ * contents box with this same class, and the bare selector made that box
+ * sticky over the text as the reader scrolled.
+ */
+.mkt-blog-layout > .mkt-blog-toc {
+  display: none;
+}
+
+/* Below 1024px the contents is one collapsed bar (SOP 8C), not a long list. */
+.mkt-blog-toc-bar {
+  margin: 1rem 0 0;
+  max-width: var(--mkt-blog-measure);
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.mkt-blog-toc-bar > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-height: 44px;
+  padding: 10px 14px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.mkt-blog-toc-bar > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mkt-blog-toc-bar > summary svg {
+  color: #64748b;
+  transition: transform 0.2s ease;
+}
+
+.mkt-blog-toc-bar[open] > summary svg {
+  transform: rotate(180deg);
+}
+
+.mkt-blog-toc-bar nav {
+  padding: 4px 14px 12px;
+  border-top: 1px solid #eef2f6;
+}
+
+.mkt-blog-toc-bar .mkt-blog-toc__list {
+  gap: 0;
+}
+
+.mkt-blog-toc-bar .mkt-blog-toc__list a {
+  padding: 8px 0;
+  border-left: 0;
+  margin-left: 0;
+}
+
+@media (min-width: 1024px) {
+  .mkt-blog-toc-bar {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mkt-blog-layout > .mkt-blog-toc {
+    display: block;
+    position: sticky;
+    /* Clears the fixed navbar and the announcement strip above it. */
+    top: calc(var(--marketing-nav-h, 76px) + 1.25rem);
+    margin-top: 2rem;
+    max-height: calc(100dvh - var(--marketing-nav-h, 76px) - 3rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0.1rem 12px 0.1rem 0;
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+  }
+
+  .mkt-blog-layout > .mkt-blog-toc::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .mkt-blog-layout > .mkt-blog-toc::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: #cbd5e1;
+  }
+}
+
+.mkt-blog-toc__label {
+  margin: 0 0 0.7rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: #0f172a;
+}
+
+/* SOP 8B: a 1px rail; the active entry lights its segment purple. */
+.mkt-blog-toc__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: toc;
+  display: grid;
+  gap: 2px;
+  border-left: 1px solid #e2e8f0;
+}
+
+.mkt-blog-toc__list a {
+  display: block;
+  margin-left: -1px;
+  padding: 6px 10px 6px 14px;
+  border-left: 2px solid transparent;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.84rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #64748b;
+  text-decoration: none;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.mkt-blog-toc__list a:hover {
+  color: #0f172a;
+}
+
+.mkt-blog-toc__list a.is-active {
+  border-left-color: #7c3aed;
+  background: rgba(124, 58, 237, 0.06);
+  font-weight: 600;
+  color: #5b21b6;
+}
+
+/* ---------- read this first ---------- */
+
+/*
+ * The summary card: the three lines a reader skims before deciding to read on,
+ * and the part an answer engine is most likely to lift.
+ *
+ * It is a quiet panel rather than a coloured callout. A warm fill and a 1.85rem
+ * heading made it shout louder than the article's own h2s, which pushed the
+ * first paragraph of the post below the fold on a phone. Now it sits at list
+ * size with a small label, so the eye lands on the ticks, not on the box.
+ */
+.mkt-blog-summary {
+  margin: 0 0 1.75rem;
+  padding: 1.35rem 1.25rem 1.5rem;
+  border: 1px solid #e9e4f5;
+  border-radius: 14px;
+  background: #faf9fd;
+}
+
+@media (min-width: 768px) {
+  .mkt-blog-summary {
+    padding: 2rem 2.25rem 2.25rem;
+  }
+}
+
+/*
+ * The card's heading.
+ *
+ * It was an 11.5px uppercase label the colour of a form hint, which is the
+ * typography of a legal footnote sitting on top of the three lines most
+ * readers will actually read. Set as a heading it earns the box it is in —
+ * the restraint that matters is in the card's flat fill and quiet border, not
+ * in shrinking its title until nobody notices it.
+ */
+.mkt-blog-summary__label {
+  margin: 0 0 0.9rem;
+  font-family: var(--mkt-font);
+  font-size: 1.0625rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  text-transform: none;
+  color: var(--mkt-ink);
+}
+
+@media (min-width: 768px) {
+  .mkt-blog-summary__label {
+    font-size: 1.25rem;
+  }
+}
+
+/*
+ * Takeaways, spaced the way Getgabs spaces theirs: a filled tick that reads
+ * at a glance, a clear gutter between tick and text, and a full line of air
+ * between points so each one is its own thing to scan, not a wrapped run.
+ */
+.mkt-blog-summary__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.mkt-blog-summary__list li {
+  position: relative;
+  padding-left: 2.25rem;
+  /* Takeaways are read as text, so they sit at body size, not a step under. */
+  font-size: var(--mkt-blog-body-size, 1rem);
+  line-height: 1.58;
+  color: var(--mkt-body);
+}
+
+.mkt-blog-summary__list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  /* Centred on the first line: (line-height - icon) / 2. */
+  top: calc((1.58em - 1.375rem) / 2);
+  width: 1.375rem;
+  height: 1.375rem;
+  border-radius: 999px;
+  background: #14532d no-repeat center / 0.8rem 0.8rem
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 10.5l4 4 8-9'/%3E%3C/svg%3E");
+}
+
+/* ---------- summarize this post with ---------- */
+
+/*
+ * A row of assistant links above the article (SummarizeWithAI.tsx). Readers
+ * increasingly hand a long buyer's guide to an assistant instead of reading
+ * it; this lets them do that with the URL and a prompt already filled in.
+ *
+ * It is deliberately the smallest thing on the page: a label and five icons,
+ * wrapping to a second line on narrow phones rather than scrolling sideways.
+ */
+.mkt-blog-ai {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  /* Auto margins stop a grid item from stretching, and this row's content is
+     short enough to shrink to a third of the column without this. */
+  width: 100%;
+  gap: 0.6rem 0.9rem;
+  margin: 0 0 1.25rem;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ece9f6;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.mkt-blog-ai__label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--mkt-muted);
+}
+
+.mkt-blog-ai__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/*
+ * Each assistant is an app icon on a tile of its own.
+ *
+ * Two of the supplied marks (Claude, Perplexity, Grok) already carry their own
+ * background, so they fill the button edge to edge and the button's border
+ * becomes their outline. The bare glyphs (ChatGPT, Gemini) sit inset on the
+ * button's white surface at the same optical size. Both end up the same
+ * square, which is what makes the row scan as one set rather than five
+ * unrelated logos.
+ */
+.mkt-blog-ai__btn {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.35rem;
+  height: 2.35rem;
+  overflow: hidden;
+  border: 1px solid #e7e3f3;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mkt-blog-ai__btn img {
+  width: 1.4rem;
+  height: 1.4rem;
+  object-fit: contain;
+  display: block;
+}
+
+/*
+ * Optical sizing, not nominal sizing.
+ *
+ * The supplied files do not agree on how much of their canvas the mark
+ * actually fills: the ChatGPT knot covers about 90% of its square, the Gemini
+ * star about 66%. Rendered at one box size the Gemini star came out visibly
+ * smaller than everything beside it, so it gets a bigger box to land on the
+ * same optical size.
+ */
+.mkt-blog-ai__btn[data-ai='gemini'] img {
+  width: 1.85rem;
+  height: 1.85rem;
+}
+
+/* A finished app icon has no padding to give, so it runs to the edges. */
+.mkt-blog-ai__btn--tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mkt-blog-ai__btn:hover,
+.mkt-blog-ai__btn:focus-visible {
+  border-color: #c9b8f6;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px -4px rgba(15, 23, 42, 0.22);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkt-blog-ai__btn:hover,
+  .mkt-blog-ai__btn:focus-visible {
+    transform: none;
+  }
+}
+
+/* ---------- figures between sections ---------- */
+
+.mkt-blog-figure {
+  margin: calc(var(--mkt-blog-rhythm, 1.05em) * 1.8) 0;
+}
+
+.mkt-blog-figure picture,
+.mkt-blog-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mkt-blog-figure img {
+  border: 1px solid var(--mkt-border);
+  border-radius: 14px;
+  background: #faf9ff;
+}
+
+.mkt-blog-figure figcaption {
+  margin-top: 0.75rem;
+  font-size: var(--mkt-blog-small, 0.875em);
+  line-height: 1.6;
+  color: var(--mkt-muted);
+}
+
+/* ===================================================================
+   Hero card, categories strip, archive pagination
+   ===================================================================
+   The post hero was a full-bleed violet wash with the cover stacked
+   underneath it, so the title and the image never sat in one glance and the
+   page opened on a gradient. It is a contained card now: text left, cover
+   right, flat tint, with the category strip directly beneath it.
+   =================================================================== */
+
+.mkt-blog-hero__card {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.25rem;
+  border: 1px solid #ece9f6;
+  border-radius: 18px;
+  background: #fbfaff;
+}
+
+@media (min-width: 900px) {
+  .mkt-blog-hero__card {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
+    gap: 2rem;
+    padding: 1.75rem 2rem;
+  }
+}
+
+.mkt-blog-hero__text {
+  min-width: 0;
+}
+
+.mkt-blog-hero__media {
+  min-width: 0;
+}
+
+.mkt-blog-hero__media picture,
+.mkt-blog-hero__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mkt-blog-hero__media img {
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 26px -20px rgba(49, 28, 94, 0.4);
+}
+
+/* ---------- breadcrumb ---------- */
+
+/* SOP 4A: Home > Blog > Category as plain text with chevrons, no capsules. */
+.mkt-blog-crumbs {
+  margin-bottom: 12px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.mkt-blog-crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mkt-blog-crumbs li {
+  display: inline-flex;
+  align-items: center;
+}
+
+.mkt-blog-crumbs a {
+  color: #64748b;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+
+.mkt-blog-crumbs a:hover {
+  color: #0f172a;
+  text-decoration: underline;
+}
+
+.mkt-blog-crumbs a.mkt-blog-crumbs__current {
+  color: #334155;
+}
+
+.mkt-blog-crumbs__sep {
+  flex: none;
+  margin: 0 7px;
+  color: #94a3b8;
+}
+
+/* ---------- categories bar on the archives ---------- */
+
+.mkt-blog-cats {
+  /* Matches .mkt-blog-index__grid so the category pills line up with the
+     card grid's edges instead of sitting narrower than the content below. */
+  max-width: 84rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.mkt-blog-cats__label {
+  margin: 0 0 0.9rem;
+  font-family: var(--mkt-font);
+  font-size: 1.5rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--mkt-ink);
+}
+
+.mkt-blog-cats__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0 0 2.25rem;
+  padding: 0;
+  list-style: none;
+}
+
+.mkt-blog-cats__item {
+  display: inline-flex;
+  padding: 0.45rem 0.95rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 450;
+  color: var(--mkt-body-2);
+  text-decoration: none;
+  background: #ffffff;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.mkt-blog-cats__item:hover {
+  border-color: #c4b5fd;
+  color: var(--mkt-ink);
+}
+
+.mkt-blog-cats__item.is-active {
+  background: var(--mkt-violet);
+  border-color: var(--mkt-violet);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* ---------- pagination ---------- */
+
+.mkt-blog-pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+  max-width: 84rem;
+  margin: 2.5rem auto 0;
+  padding: 0 1.25rem 1rem;
+}
+
+.mkt-blog-pager__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.75rem 0.5rem 0.6rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--mkt-ink);
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.mkt-blog-pager__btn:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 10px 24px -18px rgba(76, 29, 149, 0.5);
+}
+
+.mkt-blog-pager__btn.is-disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+/* The arrow sits last on Next and first on Prev; flex order handles both. */
+.mkt-blog-pager__btn > .mkt-blog-pager__arrow:last-child {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Numbered page links. Same pill as __btn, sized for a single digit. */
+.mkt-blog-pager__pages {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mkt-blog-pager__page {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--mkt-ink);
+  text-decoration: none;
+}
+
+.mkt-blog-pager__page:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 10px 24px -18px rgba(76, 29, 149, 0.5);
+}
+
+.mkt-blog-pager__page.is-current {
+  border-color: #7c3aed;
+  color: #7c3aed;
+  font-weight: 600;
+}
+
+.mkt-blog-pager__arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 999px;
+  background: var(--mkt-ink);
+  color: #ffffff;
+  flex: none;
+}
+
+.mkt-blog-pager__count {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--mkt-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- "Read more" on a card ---------- */
+
+.mkt-blog-card__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--mkt-ink);
+}
+
+.mkt-blog-card__more-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 999px;
+  background: var(--mkt-ink);
+  color: #ffffff;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.mkt-blog-card:hover .mkt-blog-card__more-arrow {
+  transform: translateX(3px);
+}
+
+/* ---------- Section breaks (every post) ----------
+ * A hairline above each top-level H2 tells a scanning reader where a new
+ * section starts. Before it, long posts read as one unbroken column, which
+ * the owner called boring on 17 Nov 2026. The first heading under the summary
+ * card keeps no rule, since the card already closes the section above it.
+ */
+.mkt-blog-prose > h2 {
+  padding-top: calc(var(--mkt-blog-rhythm) * 1.6);
+  border-top: 1px solid #ece8f4;
+}
+
+.mkt-blog-prose > h2:first-child,
+.mkt-blog-prose > .mkt-blog-verdict + h2,
+.mkt-blog-prose > .mkt-blog-verdict + p + h2 {
+  padding-top: 0;
+  border-top: 0;
+}
+
+/* ---------- List-post entries (see upgradeListEntries in blogHtml.ts) ----------
+ * One card per ranked tool: heading, a spec sheet of key facts, pros and cons
+ * side by side, a verdict line and the link out. Modelled on Digismoothie's
+ * app lists, which the owner pointed at as the standard to match.
+ */
+.mkt-blog-prose .mkt-blog-pick {
+  position: relative;
+  margin: calc(var(--mkt-blog-rhythm) * 2.2) 0;
+  padding: 1.6rem 1.6rem 1.45rem;
+  border: 1px solid #e9e4f3;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 12px 32px -18px rgba(16, 24, 40, 0.14);
+}
+
+.mkt-blog-prose .mkt-blog-pick > h2:first-child,
+.mkt-blog-prose .mkt-blog-pick > h3:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  padding-right: 3.25rem;
+}
+
+.mkt-blog-prose .mkt-blog-pick::before {
+  content: '#' attr(data-rank);
+  position: absolute;
+  top: 1.35rem;
+  right: 1.35rem;
+  min-width: 2.4rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--mkt-violet-light);
+  color: var(--mkt-violet);
+  font-family: var(--mkt-font);
+  font-size: var(--mkt-blog-small);
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-blog-prose .mkt-blog-pick > *:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 639px) {
+  .mkt-blog-prose .mkt-blog-pick {
+    margin: calc(var(--mkt-blog-rhythm) * 1.8) 0;
+    padding: 1.2rem 1.05rem 1.1rem;
+    border-radius: 14px;
+  }
+
+  .mkt-blog-prose .mkt-blog-pick::before {
+    top: 1.05rem;
+    right: 1rem;
+  }
+}
+
+/*
+ * Spec box (blog SOP section 3B): label and value on one precision grid, a
+ * 1px vertical divider between them that matches the row rules, a tinted
+ * label rail, natural casing. Two columns stay side by side on a phone.
+ */
+.mkt-blog-prose .mkt-blog-facts {
+  margin: 1rem 0 1.25rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.mkt-blog-prose .mkt-blog-facts__row {
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  margin: 0;
+}
+
+.mkt-blog-prose .mkt-blog-facts__row + .mkt-blog-facts__row {
+  border-top: 1px solid #e5e7eb;
+}
+
+.mkt-blog-prose .mkt-blog-facts dt {
+  padding: 12px 15px;
+  border-right: 1px solid #e5e7eb;
+  background: #f8fafc;
+  font-family: var(--mkt-font);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.5;
+  text-transform: none;
+  color: #334155;
+}
+
+.mkt-blog-prose .mkt-blog-facts dd {
+  margin: 0;
+  padding: 12px 15px;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: #1f2937;
+}
+
+@media (max-width: 639px) {
+  .mkt-blog-prose .mkt-blog-facts__row {
+    grid-template-columns: 6.25rem minmax(0, 1fr);
+  }
+
+  .mkt-blog-prose .mkt-blog-facts dt {
+    padding: 10px 11px;
+    font-size: 0.84rem;
+  }
+
+  .mkt-blog-prose .mkt-blog-facts dd {
+    padding: 10px 11px;
+    font-size: 0.875rem;
+  }
+}
+
+/* A single labelled line ("Best for: ...") outside a full spec sheet. */
+.mkt-blog-prose .mkt-blog-fact-line > strong:first-child {
+  margin-right: 0.35rem;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+/* Pros and cons: two columns under a green and a red bar. */
+.mkt-blog-prose .mkt-blog-proscons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.125rem 1.75rem;
+  margin: 1.25rem 0;
+}
+
+@media (max-width: 639px) {
+  .mkt-blog-prose .mkt-blog-proscons {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* SOP 3C: "Pros" and "Cons" in natural case, forest green and crimson. */
+.mkt-blog-prose .mkt-blog-proscons__label {
+  margin: 0 0 0.5rem;
+  font-family: var(--mkt-font);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.4;
+  text-transform: none;
+}
+
+.mkt-blog-prose .mkt-blog-proscons__col--pros {
+  --mkt-proscons-tone: #15803d;
+}
+
+.mkt-blog-prose .mkt-blog-proscons__col--cons {
+  --mkt-proscons-tone: #b91c1c;
+}
+
+.mkt-blog-prose .mkt-blog-proscons__col--pros .mkt-blog-proscons__label,
+.mkt-blog-prose .mkt-blog-proscons__col--cons .mkt-blog-proscons__label {
+  color: var(--mkt-proscons-tone);
+}
+
+.mkt-blog-prose .mkt-blog-proscons__body {
+  padding-left: 0.9rem;
+  border-left: 3px solid var(--mkt-proscons-tone);
+  border-radius: 2px;
+}
+
+.mkt-blog-prose .mkt-blog-proscons__body ul,
+.mkt-blog-prose .mkt-blog-proscons__body ol {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.mkt-blog-prose .mkt-blog-proscons__body li {
+  margin: 0 0 0.55rem;
+  padding-left: 0;
+  line-height: 1.55;
+}
+
+.mkt-blog-prose .mkt-blog-proscons__body > *:last-child,
+.mkt-blog-prose .mkt-blog-proscons__body li:last-child {
+  margin-bottom: 0;
+}
+
+/* Watch-outs on the older list posts are cautions, not faults: amber, not red. */
+.mkt-blog-prose .mkt-blog-proscons--fit .mkt-blog-proscons__col--cons {
+  --mkt-proscons-tone: #d97706;
+}
+
+/* The verdict closes the card: one tinted line, no rail. */
+.mkt-blog-prose .mkt-blog-pick-verdict {
+  margin-top: 1.2rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: 12px;
+  background: #f6f4fb;
+}
+
+/*
+ * The links out, as tactile buttons with one icon each (blog SOP section 6,
+ * 22 Nov 2026). The icon comes from the link itself, so stored posts need no
+ * markup change: an App Store link gets a bag, a pricing link a tag, a docs
+ * link a page, an internal TopEdge AI link an arrow, any other site an
+ * external arrow. The first button carries the stronger border.
+ */
+.mkt-blog-prose .mkt-blog-pick-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 1.1rem 0 0;
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a {
+  --cta-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E");
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 9px 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none;
+  transition: border-color 0.18s ease, background-color 0.18s ease, color 0.18s ease;
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a:first-child {
+  border-color: #94a3b8;
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a::after {
+  content: '';
+  flex: none;
+  width: 15px;
+  height: 15px;
+  background: currentColor;
+  -webkit-mask: var(--cta-icon) center / contain no-repeat;
+  mask: var(--cta-icon) center / contain no-repeat;
+  transition: transform 0.18s ease;
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a[href*="apps.shopify.com"] {
+  --cta-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z'/%3E%3Cpath d='M3 6h18M16 10a4 4 0 0 1-8 0'/%3E%3C/svg%3E");
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a:is([href*="pricing"], [href*="/plans"], [href*="rate-card"]) {
+  --cta-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z'/%3E%3Ccircle cx='7' cy='7' r='1.5'/%3E%3C/svg%3E");
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a:is([href*="/docs"], [href*="help."], [href*="/partners/directory"]) {
+  --cta-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6M16 13H8M16 17H8'/%3E%3C/svg%3E");
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a[href^="/"] {
+  --cta-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E");
+}
+
+/* Store, plan and document icons read before the label; arrows follow it. */
+.mkt-blog-prose .mkt-blog-pick-cta a:is([href*="apps.shopify.com"], [href*="pricing"], [href*="/plans"], [href*="rate-card"], [href*="/docs"], [href*="help."], [href*="/partners/directory"])::after {
+  order: -1;
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a:hover,
+.mkt-blog-prose .mkt-blog-pick-cta a:focus-visible {
+  border-color: #64748b;
+  background: #f8fafc;
+  color: #0f172a;
+  text-decoration: none;
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a:not([href^="/"]):hover::after {
+  transform: translate(1px, -1px);
+}
+
+.mkt-blog-prose .mkt-blog-pick-cta a[href^="/"]:hover::after {
+  transform: translateX(2px);
+}
+
+/*
+ * No code font in articles (owner, 22 Nov 2026). Paths and file names such as
+ * /collections/all or robots.txt read as part of the sentence, in the body
+ * font, not as a monospace chip.
+ */
+.mkt-blog-prose code,
+.mkt-blog-summary code,
+.mkt-blog-faq code {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  color: inherit;
+}
+
+/* ====================================================================
+   Framed layout (24 Nov 2026)
+   --------------------------------------------------------------------
+   The blog index and the outer chrome of a post now sit in the same frame
+   as /partners (styles/frame.css): one column between two hairline rails,
+   hairline rows between sections, cells that share their dividers.
+
+   Index: centred hero row, a quiet category row, the featured post as a
+   split row (cover on a tint half, title on the white half), the list as
+   a cell grid, pagination as a hairline row, closing CTA inside the frame.
+
+   Post: the header block is a split row (title left, cover on a tint
+   half), the article sits between the rails, and the related posts are
+   cells that match the index. Nothing inside the article body is touched:
+   its type, spacing, summary card, Direct answer box, tables, FAQs and the
+   contents rail are the 22 Nov blog SOP and keep their own rules above.
+
+   Every rule is scoped `.mkt-blog-index.fx` or `.mkt-blog-article.fx` so
+   it wins over the layers above without editing them.
+ * ==================================================================== */
+
+/* --- Index: hero row --- */
+.mkt-blog-index.fx .mkt-blog-index__hero {
+  max-width: none;
+  margin: 0;
+  padding: calc(var(--mkt-nav-h, 4.5rem) + clamp(2.25rem, 5vw, 3.75rem)) var(--fx-gut)
+    clamp(2.25rem, 4vw, 3.25rem);
+  border-bottom: 1px solid var(--fx-line);
+  text-align: center;
+}
+
+.mkt-blog-index.fx .mkt-blog-index__brand {
+  gap: 0.5rem;
+  margin: 0 auto 1.4rem;
+  padding: 0.32rem 0.9rem 0.32rem 0.4rem;
+  border: 1px solid #e7e5ee;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--fx-body);
+}
+
+.mkt-blog-index.fx .mkt-blog-index__title {
+  max-width: 24ch;
+  font-size: clamp(2rem, 4.4vw, 3.1rem);
+  line-height: 1.14;
+  letter-spacing: -0.042em;
+}
+
+.mkt-blog-index.fx .mkt-blog-index__title-accent {
+  padding: 0.04em 0.24em 0.1em;
+  border-radius: 0.3em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+}
+
+.mkt-blog-index.fx .mkt-blog-index__sub {
+  max-width: 38rem;
+  margin-top: 1.25rem;
+  font-size: clamp(1rem, 1.35vw, 1.1rem);
+  line-height: 1.55;
+  color: var(--fx-muted);
+}
+
+/* --- Index: category row --- */
+.mkt-blog-index.fx .mkt-blog-cats {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  max-width: none;
+  margin: 0;
+  padding: 0.85rem var(--fx-gut);
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.mkt-blog-index.fx .mkt-blog-cats__label {
+  margin: 0;
+  font-size: 0.84rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--fx-muted);
+}
+
+.mkt-blog-index.fx .mkt-blog-cats__list {
+  gap: 0.25rem;
+  margin: 0;
+}
+
+.mkt-blog-index.fx .mkt-blog-cats__item {
+  padding: 0.42rem 0.9rem;
+  border-color: transparent;
+  background: transparent;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--fx-body);
+}
+
+.mkt-blog-index.fx .mkt-blog-cats__item:hover {
+  border-color: transparent;
+  background: var(--fx-tint-2);
+  color: var(--fx-deep);
+}
+
+.mkt-blog-index.fx .mkt-blog-cats__item.is-active {
+  border-color: #e4d4ff;
+  background: #f3ecff;
+  color: var(--fx-deep);
+  font-weight: 600;
+}
+
+.mkt-blog-index.fx .mkt-blog-cats__item:focus-visible,
+.mkt-blog-index.fx .mkt-blog-pager__btn:focus-visible,
+.mkt-blog-index.fx .mkt-blog-pager__page:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 2px;
+}
+
+@media (min-width: 900px) {
+  /* The label is its own cell: a hairline separates it from the filters. */
+  .mkt-blog-index.fx .mkt-blog-cats {
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .mkt-blog-index.fx .mkt-blog-cats__label {
+    display: flex;
+    align-items: center;
+    padding-right: 1.25rem;
+    border-right: 1px solid var(--fx-line);
+  }
+
+  .mkt-blog-index.fx .mkt-blog-cats__list {
+    padding: 0.8rem 0 0.8rem 1rem;
+  }
+}
+
+/* --- Index: post cells (shared by the featured row and the grid) --- */
+.mkt-blog-index.fx .mkt-blog-card,
+.mkt-blog-index.fx .mkt-blog-card:hover {
+  height: 100%;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  transform: none;
+  overflow: visible;
+}
+
+.mkt-blog-index.fx .mkt-blog-card__link {
+  padding: clamp(1.25rem, 1.8vw, 1.5rem);
+  transition: background 0.15s ease;
+}
+
+.mkt-blog-index.fx .mkt-blog-card__link:hover {
+  background: var(--fx-tint);
+}
+
+.mkt-blog-index.fx .mkt-blog-card__link:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: -2px;
+}
+
+.mkt-blog-index.fx .mkt-blog-card__media {
+  border-radius: 12px;
+  background: var(--fx-tint-2);
+  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.06);
+}
+
+/* The cover is shown as it is: no dark wash over it, no zoom on hover. */
+.mkt-blog-index.fx .mkt-blog-card__media::after {
+  content: none;
+}
+
+.mkt-blog-index.fx .mkt-blog-card__media img,
+.mkt-blog-index.fx .mkt-blog-card:hover .mkt-blog-card__media img {
+  transform: none;
+  transition: none;
+}
+
+.mkt-blog-index.fx .mkt-blog-card__body {
+  padding: 1.2rem 0.3rem 0.35rem;
+}
+
+/* The category is a label above the title, not a chip over the cover. */
+.mkt-blog-index.fx .mkt-blog-card__cat {
+  position: static;
+  align-self: flex-start;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--mkt-violet);
+}
+
+.mkt-blog-index.fx .mkt-blog-card__title {
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  text-wrap: pretty;
+}
+
+.mkt-blog-index.fx .mkt-blog-card:hover .mkt-blog-card__title {
+  color: var(--fx-deep);
+}
+
+.mkt-blog-index.fx .mkt-blog-card__excerpt {
+  margin-top: 0.55rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--fx-body);
+  -webkit-line-clamp: 2;
+}
+
+.mkt-blog-index.fx .mkt-blog-card__foot {
+  padding-top: 1.15rem;
+}
+
+.mkt-blog-index.fx .mkt-blog-card__meta {
+  font-size: 0.8rem;
+  color: var(--fx-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-blog-index.fx .mkt-blog-card__more {
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--mkt-violet);
+}
+
+.mkt-blog-index.fx .mkt-blog-card__more-arrow,
+.mkt-blog-index.fx .mkt-blog-card:hover .mkt-blog-card__more-arrow {
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  transform: none;
+}
+
+/* --- Index: featured split row --- */
+.mkt-blog-index.fx .mkt-blog-index__featured {
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__link {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+  padding: 0;
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__link:hover {
+  background: transparent;
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__media {
+  display: flex;
+  align-items: center;
+  aspect-ratio: auto;
+  height: auto;
+  min-height: 0;
+  padding: var(--fx-gut);
+  border-radius: 0;
+  border-bottom: 1px solid var(--fx-line);
+  background: var(--fx-tint);
+  box-shadow: none;
+  overflow: visible;
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__media img {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.06);
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__body {
+  justify-content: center;
+  gap: 0;
+  padding: clamp(1.5rem, 4vw, 3rem) var(--fx-gut);
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__cat {
+  margin-bottom: 0.8rem;
+  font-size: 0.82rem;
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__title {
+  max-width: 22ch;
+  font-size: clamp(1.4rem, 2.5vw, 1.95rem);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__excerpt {
+  max-width: 34rem;
+  margin-top: 0.95rem;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  -webkit-line-clamp: 3;
+}
+
+.mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__foot {
+  margin-top: 0;
+  padding-top: 1.6rem;
+}
+
+@media (min-width: 860px) {
+  .mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__link {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+    align-items: stretch;
+  }
+
+  .mkt-blog-index.fx .mkt-blog-card.is-featured .mkt-blog-card__media {
+    border-bottom: 0;
+    border-right: 1px solid var(--fx-line);
+  }
+}
+
+/* --- Index: the list as cells --- */
+.mkt-blog-index.fx .mkt-blog-index__grid {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  /* Column count comes from .fx-cells: 3, then 2 under 900px, 1 under 600px. */
+  grid-template-columns: repeat(var(--fx-cols), minmax(0, 1fr));
+  gap: 1px;
+  /* The row above (category row or featured row) already draws this line. */
+  border-top: 0;
+}
+
+.mkt-blog-index.fx .mkt-blog-index__cell > .mkt-animate {
+  height: 100%;
+}
+
+/* --- Index: pagination row --- */
+.mkt-blog-index.fx .mkt-blog-pager {
+  display: grid;
+  grid-template-columns: 1fr auto auto 1fr;
+  align-items: center;
+  gap: 0.75rem 1.1rem;
+  max-width: none;
+  margin: 0;
+  padding: 1.1rem var(--fx-gut);
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.mkt-blog-index.fx .mkt-blog-pager > .mkt-blog-pager__btn:first-child {
+  justify-self: start;
+}
+
+.mkt-blog-index.fx .mkt-blog-pager > .mkt-blog-pager__btn:last-child {
+  justify-self: end;
+}
+
+.mkt-blog-index.fx .mkt-blog-pager--back {
+  display: flex;
+  justify-content: space-between;
+}
+
+.mkt-blog-index.fx .mkt-blog-pager__btn {
+  gap: 0.4rem;
+  min-height: 2.5rem;
+  padding: 0 1.05rem;
+  border-color: #e7e5ee;
+  font-size: 0.9rem;
+  color: var(--mkt-ink);
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.mkt-blog-index.fx .mkt-blog-pager__btn:hover,
+.mkt-blog-index.fx .mkt-blog-pager__page:hover {
+  border-color: #d9c8ff;
+  background: var(--fx-tint);
+  color: var(--fx-deep);
+  box-shadow: none;
+}
+
+.mkt-blog-index.fx .mkt-blog-pager__arrow {
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: none;
+  color: var(--fx-muted);
+}
+
+.mkt-blog-index.fx .mkt-blog-pager__pages {
+  gap: 0.35rem;
+}
+
+.mkt-blog-index.fx .mkt-blog-pager__page {
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  padding: 0 0.6rem;
+  border-color: #e7e5ee;
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.mkt-blog-index.fx .mkt-blog-pager__page.is-current {
+  border-color: #e4d4ff;
+  background: #f3ecff;
+  color: var(--fx-deep);
+}
+
+.mkt-blog-index.fx .mkt-blog-pager__count {
+  color: var(--fx-muted);
+}
+
+@media (max-width: 639px) {
+  .mkt-blog-index.fx .mkt-blog-pager {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .mkt-blog-index.fx .mkt-blog-pager__pages {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    justify-content: center;
+  }
+
+  .mkt-blog-index.fx .mkt-blog-pager__count {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    text-align: center;
+  }
+
+  .mkt-blog-index.fx .mkt-blog-pager > .mkt-blog-pager__btn {
+    grid-row: 2;
+  }
+
+  .mkt-blog-index.fx .mkt-blog-pager--back {
+    flex-wrap: wrap;
+  }
+}
+
+/* --- Post: the frame ---
+   The article keeps the wider shell it was given on 22 Nov (1400px, see
+   ".mkt-blog-shell" above), because the body column and its tables were set
+   against that width: seated in the standard 1240px frame the column drops
+   from 1040px to 838px and five-column tables start to scroll sideways on a
+   desktop. So the post's frame is that same shell plus a 20px gutter each
+   side, and the article container inside it is left exactly as it was. The
+   body is the same width at every viewport as before this layer.
+
+   --mkt-blog-gut is the distance from a rail to the article's left edge. */
+.mkt-blog-article.fx {
+  --fx-max: 1440px;
+  --mkt-blog-gut: calc(1.25rem + clamp(0px, (100vw - 1400px) / 2, 1.25rem));
+}
+
+/* --- Post: header block as a split row --- */
+.mkt-blog-article.fx .mkt-blog-hero {
+  padding: var(--mkt-nav-h, 4.5rem) 0 0;
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.mkt-blog-article.fx .mkt-blog-hero > .mkt-blog-shell {
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.mkt-blog-article.fx .mkt-blog-hero__card {
+  gap: 0;
+  align-items: stretch;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.mkt-blog-article.fx .mkt-blog-hero__text {
+  align-self: center;
+  padding: clamp(1.5rem, 3.6vw, 3rem) var(--mkt-blog-gut) clamp(1.6rem, 3.6vw, 3rem);
+}
+
+@media (min-width: 900px) {
+  .mkt-blog-article.fx .mkt-blog-hero__text {
+    padding-right: clamp(1.5rem, 3vw, 2.75rem);
+  }
+}
+
+.mkt-blog-article.fx .mkt-blog-hero__media {
+  display: flex;
+  align-items: center;
+  padding: clamp(1.25rem, 2.6vw, 2.25rem);
+  border-top: 1px solid var(--fx-line);
+  background: var(--fx-tint);
+}
+
+.mkt-blog-article.fx .mkt-blog-hero__media picture {
+  width: 100%;
+}
+
+.mkt-blog-article.fx .mkt-blog-hero__media img {
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.06);
+}
+
+@media (min-width: 900px) {
+  .mkt-blog-article.fx .mkt-blog-hero__card {
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  }
+
+  .mkt-blog-article.fx .mkt-blog-hero__media {
+    border-top: 0;
+    border-left: 1px solid var(--fx-line);
+  }
+}
+
+/* --- Post: the article row --- */
+.mkt-blog-article.fx .fx-shell > .mkt-blog-shell {
+  padding-bottom: clamp(2.25rem, 4.5vw, 3.5rem);
+}
+
+/* The end CTA closes the column under its own hairline, like a section. */
+.mkt-blog-article.fx .mkt-blog-body-wrap > .mkt-cta--inline {
+  margin-top: clamp(2.5rem, 5vw, 3.25rem);
+  padding: clamp(2.5rem, 5vw, 3.25rem) 0 0;
+  border-top: 1px solid var(--fx-line);
+}
+
+/* --- Post: related posts as cells matching the index --- */
+.mkt-blog-article.fx .mkt-blog-related {
+  padding: clamp(3rem, 6vw, 4.75rem) 0 0;
+  border-top: 1px solid var(--fx-line);
+  background: #fff;
+}
+
+.mkt-blog-article.fx .mkt-blog-related > .mkt-blog-shell {
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.mkt-blog-article.fx .mkt-blog-related__title {
+  margin: 0 auto clamp(2rem, 4vw, 3rem);
+  padding: 0 var(--mkt-blog-gut);
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  line-height: 1.22;
+}
+
+.mkt-blog-article.fx .mkt-blog-related__grid {
+  --fx-cols: 1;
+  gap: 1px;
+  margin-top: 0;
+  border-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .mkt-blog-article.fx .mkt-blog-related__grid {
+    --fx-cols: 3;
+  }
+}
+
+.mkt-blog-article.fx .mkt-blog-related__card,
+.mkt-blog-article.fx .mkt-blog-related__card:hover {
+  height: auto;
+  padding: clamp(1.25rem, 1.8vw, 1.5rem);
+  border: 0;
+  border-radius: 0;
+  box-shadow: var(--fx-cell-lines);
+  transform: none;
+  overflow: visible;
+  transition: background 0.15s ease;
+}
+
+.mkt-blog-article.fx .mkt-blog-related__card:hover {
+  background: var(--fx-tint);
+}
+
+.mkt-blog-article.fx .mkt-blog-related__card:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: -2px;
+}
+
+.mkt-blog-article.fx .mkt-blog-related__thumb {
+  border-radius: 12px;
+  background: var(--fx-tint-2);
+  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.06);
+}
+
+.mkt-blog-article.fx .mkt-blog-related__card-body {
+  padding: 1.2rem 0.3rem 0.35rem;
+}
+
+.mkt-blog-article.fx .mkt-blog-related__card-cat {
+  font-size: 0.78rem;
+  letter-spacing: 0;
+}
+
+.mkt-blog-article.fx .mkt-blog-related__card-title {
+  margin-top: 0.5rem;
+  font-size: 1.06rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.mkt-blog-article.fx .mkt-blog-related__card:hover .mkt-blog-related__card-title {
+  color: var(--fx-deep);
+}
+
+.mkt-blog-article.fx .mkt-blog-related__card-meta {
+  padding-top: 1.15rem;
+  font-size: 0.8rem;
+  color: var(--fx-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkt-blog-index.fx .mkt-blog-card__link,
+  .mkt-blog-index.fx .mkt-blog-cats__item,
+  .mkt-blog-index.fx .mkt-blog-pager__btn,
+  .mkt-blog-index.fx .mkt-blog-pager__page,
+  .mkt-blog-article.fx .mkt-blog-related__card {
+    transition: none;
+  }
+}
+
+/* ===================================================================
+   Embedded video (click-to-play facade)
+   ===================================================================
+   Added 4 Dec 2026 for the COD-to-prepaid post. The stored HTML holds an
+   anchor to the watch page over a local poster; bindBlogVideo swaps in the
+   iframe on click, so nothing from youtube.com loads until a reader asks
+   for it. The 16:9 box is reserved up front, so the swap shifts no layout.
+   =================================================================== */
+
+.mkt-blog-prose .mkt-blog-video {
+  display: block;
+  margin: calc(var(--mkt-blog-rhythm, 1.05em) * 1.8) 0;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--mkt-border);
+  border-radius: 14px;
+  background: #0c1222;
+  text-decoration: none;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell picture,
+.mkt-blog-prose .mkt-blog-video__shell img,
+.mkt-blog-prose .mkt-blog-video__frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell img {
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+  transition: transform 220ms ease, opacity 220ms ease;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell:hover img {
+  transform: scale(1.015);
+  opacity: 0.92;
+}
+
+/* Play affordance: a solid disc, not a translucent wash, so it stays legible
+   over the light frames of the poster. */
+.mkt-blog-prose .mkt-blog-video__play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.mkt-blog-prose .mkt-blog-video__play span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  background: var(--mkt-violet);
+  box-shadow: 0 10px 30px rgba(12, 18, 34, 0.35);
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.mkt-blog-prose .mkt-blog-video__shell:hover .mkt-blog-video__play span {
+  transform: scale(1.06);
+  background: var(--mkt-violet-hover);
+}
+
+.mkt-blog-prose .mkt-blog-video__shell:focus-visible {
+  outline: 3px solid var(--mkt-violet);
+  outline-offset: 3px;
+}
+
+.mkt-blog-prose .mkt-blog-video__play svg {
+  width: 24px;
+  height: 24px;
+  margin-left: 3px;
+  fill: #ffffff;
+}
+
+.mkt-blog-prose .mkt-blog-video__cap {
+  margin-top: 0.75rem;
+  font-size: var(--mkt-blog-small, 0.875em);
+  line-height: 1.6;
+  color: var(--mkt-faint);
+}
+
+@media (max-width: 640px) {
+  .mkt-blog-prose .mkt-blog-video__play span {
+    width: 54px;
+    height: 54px;
+  }
+
+  .mkt-blog-prose .mkt-blog-video__play svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mkt-blog-prose .mkt-blog-video__shell img,
+  .mkt-blog-prose .mkt-blog-video__play span {
+    transition: none;
+  }
+
+  .mkt-blog-prose .mkt-blog-video__shell:hover img {
+    transform: none;
+  }
 }

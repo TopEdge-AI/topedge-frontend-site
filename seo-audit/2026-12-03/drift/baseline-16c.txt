@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "baseline_id": 99,
+  "url": "https://topedgeai.com/blog/gallabox-pricing-india",
+  "timestamp": "2026-12-03T06:52:06.340626+00:00",
+  "summary": {
+    "title": "Gallabox Pricing in India (2027): Plans, Rates | TopEdge AI",
+    "meta_description": "Gallabox pricing read 3 Dec 2026: quarterly and yearly plans, a 15% message mark...",
+    "canonical": "https://topedgeai.com/blog/gallabox-pricing-india",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1": "Gallabox Pricing in India (2027): Plans, Rates",
+    "h2_count": 12,
+    "h3_count": 7,
+    "schema_count": 4,
+    "og_tag_count": 8,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "108779370a1c..."
+  }
+}

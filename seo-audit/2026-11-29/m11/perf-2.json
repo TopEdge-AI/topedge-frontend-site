@@ -1,0 +1,83 @@
+[
+ {
+  "route": "/customers",
+  "old_fcp": 1648,
+  "old_lcp": 2448,
+  "old_cls": 0.077,
+  "new_fcp": 316,
+  "new_lcp": 2228,
+  "new_cls": 0.074
+ },
+ {
+  "route": "/partners",
+  "old_fcp": 1744,
+  "old_lcp": 2400,
+  "old_cls": 0.013,
+  "new_fcp": 316,
+  "new_lcp": 1960,
+  "new_cls": 0.013
+ },
+ {
+  "route": "/docs",
+  "old_fcp": 1824,
+  "old_lcp": 2660,
+  "old_cls": 0.114,
+  "new_fcp": 328,
+  "new_lcp": 2332,
+  "new_cls": 0.114
+ },
+ {
+  "route": "/tools",
+  "old_fcp": 1640,
+  "old_lcp": 2616,
+  "old_cls": 0.055,
+  "new_fcp": 300,
+  "new_lcp": 2160,
+  "new_cls": 0.013
+ },
+ {
+  "route": "/about",
+  "old_fcp": 1692,
+  "old_lcp": 5008,
+  "old_cls": 0.023,
+  "new_fcp": 304,
+  "new_lcp": 3220,
+  "new_cls": 0.023
+ },
+ {
+  "route": "/blog",
+  "old_fcp": 1676,
+  "old_lcp": 2388,
+  "old_cls": 0.093,
+  "new_fcp": 304,
+  "new_lcp": 1976,
+  "new_cls": 0.093
+ },
+ {
+  "route": "/compare",
+  "old_fcp": 1776,
+  "old_lcp": 2660,
+  "old_cls": 0.016,
+  "new_fcp": 312,
+  "new_lcp": 2420,
+  "new_cls": 0.016
+ },
+ {
+  "route": "/compare/getgabs",
+  "old_fcp": 1812,
+  "old_lcp": 2628,
+  "old_cls": 0.013,
+  "new_fcp": 344,
+  "new_lcp": 2240,
+  "new_cls": 0.014
+ },
+ {
+  "route": "/blog/best-whatsapp-apps-for-shopify",
+  "old_fcp": 1780,
+  "old_lcp": 2796,
+  "old_cls": 0.013,
+  "new_fcp": 324,
+  "new_lcp": 2424,
+  "new_cls": 0.013
+ }
+]

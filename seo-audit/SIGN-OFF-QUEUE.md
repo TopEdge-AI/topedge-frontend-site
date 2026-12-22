@@ -1,0 +1,63 @@
+# Sign-off queue (owner reads, signs, commits)
+
+Rule (owner, 19 Dec 2026; replaces the old "revert after 48 hours" rule, which was never applied):
+- Claude adds a row the day a page ships and never signs for the owner.
+- The owner opens the live page and its review file, then writes `Reviewed <name> <date>` at the top of the review file and in the Signed column here.
+- Every agenda and end-of-day report lists rows unsigned for more than 24 hours.
+- **While more than 3 rows wait, no New page ships** (DAILY-PROMPT section 0). Fix rows still run.
+- If a page is wrong, the owner writes what to change in the Notes column; the next session fixes it first.
+
+Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row per review file (34). Where a page has two reviews, read the newer one; signing it covers the older row too. Start with Tier 1.
+
+**Tiers (owner, 20 Dec 2026).** Tier 1 rows are buyer pages or pages that state prices and rank rivals: the owner must read and sign each one, highest impressions first. Tier 2 rows are smaller technical, factual or non-buyer changes: the owner can clear them as a batch after a quick look. Claude never signs either tier. Impressions are Search Console, 17 Sep to 17 Dec 2026 (3 months, final data, top 50 pages by clicks); "not in the top-50 export" means the page was outside that export, not that it has none. The home page leads Tier 1 because it carries prices and the suite claims.
+
+### Tier 1: buyer pages and price claims (sign one by one)
+
+| # | Page (live) | Shipped | Review file | Impressions, 3 months | Signed | Notes |
+|---|---|---|---|---|---|---|
+| 33 | https://topedgeai.com/ | 2026-11-30 | `2026-11-30/review/home.md` | 12446 |  |  |
+| 27 | https://topedgeai.com/blog/gokwik-pricing-india | 2026-12-02 | `2026-12-02/review/gokwik-pricing-india.md` | 1605 |  |  |
+| 10 | https://topedgeai.com/blog/aisensy-pricing-india | 2026-12-15 | `2026-12-15/review/aisensy-pricing-india.md` | 1257 |  |  |
+| 30 | https://topedgeai.com/blog/aisensy-pricing-india | 2026-12-01 | `2026-12-01/review/aisensy-pricing-india.md` | 1257 |  |  |
+| 25 | https://topedgeai.com/blog/whatsapp-automation-for-shopify | 2026-12-03 | `2026-12-03/review/whatsapp-automation-for-shopify-merge.md` | 871 |  |  |
+| 5 | https://topedgeai.com/blog/interakt-pricing-india | 2026-12-17 | `2026-12-17/review/interakt-pricing-india.md` | 702 |  |  |
+| 17 | https://topedgeai.com/blog/aisensy-alternative-shopify-india | 2026-12-09 | `2026-12-09/review/aisensy-alternative-shopify-india.md` | 677 |  |  |
+| 4 | https://topedgeai.com/blog/best-whatsapp-apps-for-shopify | 2026-12-18 | `2026-12-18/review/best-whatsapp-apps-for-shopify.md` | 616 |  |  |
+| 29 | https://topedgeai.com/blog/best-whatsapp-apps-for-shopify<br>https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india | 2026-12-02 | `2026-12-02/review/best-whatsapp-apps-and-cart-app.md` | 616 |  |  |
+| 14 | https://topedgeai.com/pricing/meta-rates | 2026-12-12 | `2026-12-12/review/pricing-meta-rates.md` | 580 |  |  |
+| 32 | https://topedgeai.com/pricing/meta-rates | 2026-11-30 | `2026-11-30/review/meta-rates.md` | 580 |  |  |
+| 19 | https://topedgeai.com/blog/wati-pricing-india | 2026-12-07 | `2026-12-07/review/wati-pricing-india.md` | 393 |  |  |
+| 24 | https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india | 2026-12-04 | `2026-12-04/review/cod-to-prepaid-rewrite.md` | 314 |  |  |
+| 15 | https://topedgeai.com/blog/interakt-alternative-shopify-india | 2026-12-11 | `2026-12-11/review/interakt-alternative-shopify-india.md` | 247 |  |  |
+| 18 | https://topedgeai.com/blog/bitespeed-pricing-india | 2026-12-08 | `2026-12-08/review/bitespeed-pricing-india.md` | 97 |  |  |
+| 13 | https://topedgeai.com/blog/shiprocket-engage-alternative | 2026-12-13 | `2026-12-13/review/shiprocket-engage-alternative.md` | 38 |  |  |
+| 2 | https://topedgeai.com/blog/best-shopify-marketing-apps | 2026-12-19 | `2026-12-19/review/best-shopify-marketing-apps.md` | not in the top-50 export |  |  |
+| 6 | https://topedgeai.com/blog/best-shopify-order-tracking-app | 2026-12-17 | `2026-12-17/review/best-shopify-order-tracking-app.md` | not in the top-50 export |  |  |
+| 7 | https://topedgeai.com/blog/best-cod-app-for-shopify-india | 2026-12-16 | `2026-12-16/review/best-cod-app-for-shopify-india.md` | not in the top-50 export |  |  |
+| 11 | https://topedgeai.com/blog/whatsapp-business-api-pricing-india | 2026-12-14 | `2026-12-14/review/whatsapp-business-api-pricing-india.md` | not in the top-50 export |  |  |
+| 12 | https://topedgeai.com/blog/wati-alternative-shopify-india | 2026-12-13 | `2026-12-13/review/wati-alternative-shopify-india.md` | not in the top-50 export |  |  |
+| 20 | (listed in the file) | 2026-12-07 | `2026-12-07/review/compare-shopify-messaging.md` | not in the top-50 export |  |  |
+| 31 | https://topedgeai.com/blog/whatsapp-business-api-pricing-india | 2026-11-30 | `2026-11-30/review/whatsapp-business-api-pricing-india.md` | not in the top-50 export |  |  |
+| 35 | https://topedgeai.com/blog/bitespeed-alternative-shopify-india | 2026-12-20 | `2026-12-20/review/bitespeed-alternative-shopify-india.md` | not in the top-50 export |  | Day 33 Fix: small factual fix (dates, Bitespeed rating 4.4 from 410, demo page wording) plus gate 5 "Not ideal for" and "Pair it with" lines |
+| 36 | https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india | 2026-12-21 | `2026-12-21/review/cod-to-prepaid-whatsapp-shopify-india.md` | 206 (28 days to 18 Dec) |  | Day 34 Fix. Replaces row 24: signing this clears both. The Shopify Flow steps are from Shopify's help pages and were not run in a store |
+| 38 | https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india | 2026-12-22 | `2026-12-22/review/best-shopify-app-for-abandoned-cart-recovery-india.md` | 312 in 28 days |  | Day 35 facts: Wiz AI free plan gone, Updatrr trial 30 days; one heading changed |
+| 39 | https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify | 2026-12-22 | `2026-12-22/review/kanal-whatsapp-alternative-shopify.md` | 43 in 28 days |  | Day 35 facts: extra-market fee gone, COD verification listed |
+| 40 | https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp | 2026-12-22 | `2026-12-22/review/getgabs-alternative-shopify-whatsapp.md` | 36 in 28 days |  | Day 35 facts: App Store listing live, COD to prepaid listed |
+| 41 | https://topedgeai.com/blog/updatrr-alternative-shopify-india | 2026-12-22 | `2026-12-22/review/updatrr-alternative-shopify-india.md` | not in the 28-day export |  | Day 35: one Getgabs price |
+
+### Tier 2: quick batch clear
+
+| # | Page (live) | Shipped | Review file | Impressions, 3 months | Signed | Notes |
+|---|---|---|---|---|---|---|
+| 1 | https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix | 2026-12-19 | `2026-12-19/review/whatsapp-template-rejected-meta-shopify-fix.md` | not in the top-50 export |  |  |
+| 3 | https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify | 2026-12-18 | `2026-12-18/review/how-to-increase-repeat-customers-shopify.md` | not in the top-50 export |  |  |
+| 8 | https://topedgeai.com/blog/add-whatsapp-chat-button-shopify | 2026-12-16 | `2026-12-16/review/add-whatsapp-chat-button-shopify.md` | 296 |  |  |
+| 9 | https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify | 2026-12-15 | `2026-12-15/review/whatsapp-business-app-vs-api-shopify.md` | not in the top-50 export |  |  |
+| 16 | (listed in the file) | 2026-12-10 | `2026-12-10/review/fake-cod-orders-shopify-india.md` | not in the top-50 export |  |  |
+| 21 | (listed in the file) | 2026-12-06 | `2026-12-06/review/day-19-whatsapp-app-for-shopify.md` | not in the top-50 export |  |  |
+| 22 | (listed in the file) | 2026-12-06 | `2026-12-06/review/day-19-profitable-ecommerce.md` | not in the top-50 export |  |  |
+| 23 | (listed in the file) | 2026-12-05 | `2026-12-05/review/day-18-five-pages.md` | not in the top-50 export |  |  |
+| 26 | (listed in the file) | 2026-12-03 | `2026-12-03/review/day-16b-four-pages.md` | not in the top-50 export |  |  |
+| 28 | https://topedgeai.com/blog/facebook-ads-cost-india-by-category | 2026-12-02 | `2026-12-02/review/facebook-ads-cost-india-by-category.md` | not in the top-50 export |  |  |
+| 34 | https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india | 2026-11-30 | `2026-11-30/review/ai-whatsapp-chatbot-for-shopify-india.md` | not in the top-50 export |  |  |
+| 37 | https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify | 2026-12-21 | `2026-12-21/review/cart-recovery-messaging-limit.md` | one sentence |  | Day 34: Meta changed its messaging limit page on 17 Dec |

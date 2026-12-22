@@ -1,0 +1,121 @@
+{
+  "films": {
+    "flow-builder": {
+      "page": "/features/flow-builder",
+      "src": "/marketing/feature-clips/home/flow4.mp4",
+      "poster": "/marketing/feature-clips/home/flow4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "The TopEdge AI WhatsApp flow builder for Shopify",
+      "description": "A silent film of TopEdge AI flow builder: the same order question asked again and again, one reply flow drawn once, and the WhatsApp answer it sends with the real order."
+    },
+    "opt-in-tools": {
+      "page": "/features/opt-in-tools",
+      "src": "/marketing/feature-clips/home/optin4.mp4",
+      "poster": "/marketing/feature-clips/home/optin4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "WhatsApp opt-in popups for a Shopify store",
+      "description": "A silent film of TopEdge AI opt-in tools: a shopper spins a wheel and scratches a card on a Shopify store, leaves a WhatsApp number with consent, and becomes a named contact."
+    },
+    "campaigns": {
+      "page": "/features/campaigns",
+      "src": "/marketing/feature-clips/home/campaigns4.mp4",
+      "poster": "/marketing/feature-clips/home/campaigns4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "WhatsApp broadcast campaigns for Shopify, measured in rupees",
+      "description": "A silent film of TopEdge AI campaigns: a segment picked, the Meta cost shown before sending, the message landing on WhatsApp, and the orders that come back."
+    },
+    "audience-crm": {
+      "page": "/features/audience-crm",
+      "src": "/marketing/feature-clips/home/identity4.mp4",
+      "poster": "/marketing/feature-clips/home/identity4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "The WhatsApp CRM for Shopify: one shopper, every order",
+      "description": "A silent film of TopEdge AI audience CRM: a Shopify order, a WhatsApp chat, an email and a store visit joining into one shopper profile."
+    },
+    "journeys": {
+      "page": "/features/journeys",
+      "src": "/marketing/feature-clips/journeys/h4.mp4",
+      "poster": "/marketing/feature-clips/journeys/h4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "Shopify WhatsApp journeys for carts and COD",
+      "description": "A silent film of TopEdge AI journeys: an abandoned cart taking its timed WhatsApp reminders, and the journey stopping once the order is paid."
+    },
+    "tracking-pixel": {
+      "page": "/features/analytics",
+      "src": "/marketing/feature-clips/home/pixel5.mp4",
+      "poster": "/marketing/feature-clips/home/pixel5-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "The Shopify visitor tracking pixel in TopEdge AI",
+      "description": "A silent film of TopEdge AI tracking pixel: live visitors on a map of India, state by state, then one shopper followed from product view to checkout and messaged on WhatsApp."
+    },
+    "ai-brain": {
+      "page": "/features/ai-brain",
+      "src": "/marketing/feature-clips/brain/h4.mp4",
+      "poster": "/marketing/feature-clips/brain/h4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "A WhatsApp AI agent for Shopify, on your own keys",
+      "description": "A silent film of TopEdge AI agent: a shopper question answered from the store documents, then handed to a person when a teammate steps in."
+    },
+    "meta-manager": {
+      "page": "/features/meta-manager",
+      "src": "/marketing/feature-clips/meta/h4.mp4",
+      "poster": "/marketing/feature-clips/meta/h4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "WhatsApp template approval inside TopEdge AI",
+      "description": "A silent film of TopEdge AI Meta manager: a WhatsApp template written, reviewed by Meta, approved, and sent on real orders."
+    },
+    "chat-rules": {
+      "page": "/features/chat-rules",
+      "src": "/marketing/feature-clips/rules/h4.mp4",
+      "poster": "/marketing/feature-clips/rules/h4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "WhatsApp chat routing rules for a Shopify support team",
+      "description": "A silent film of TopEdge AI chat rules: incoming WhatsApp chats sent by rule to the right teammate, with the bot going quiet when a person joins."
+    },
+    "warranty": {
+      "page": "/features/warranty",
+      "src": "/marketing/feature-clips/warranty/h4.mp4",
+      "poster": "/marketing/feature-clips/warranty/h4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "Shopify warranty registration on WhatsApp",
+      "description": "A silent film of TopEdge AI warranty registration: a buyer registering a product with a WhatsApp code, and the warranty records the store sees."
+    },
+    "profit-loss": {
+      "page": "/features/profit-loss",
+      "src": "/marketing/feature-clips/home/profit4.mp4",
+      "poster": "/marketing/feature-clips/home/profit4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "Shopify profit and loss for India in TopEdge AI",
+      "description": "A silent film of TopEdge AI profit and costs: Shopify sales with product, shipping, return, fee and ad costs taken off, down to the profit kept."
+    },
+    "intent-detection": {
+      "page": "/features/intent-detection",
+      "src": "/marketing/feature-clips/home/intent4.mp4",
+      "poster": "/marketing/feature-clips/home/intent4-poster.jpg",
+      "duration": "PT16S",
+      "uploadDate": "2026-12-07",
+      "name": "WhatsApp intent detection before the AI spends tokens",
+      "description": "A silent film of TopEdge AI intent detection: six ways of asking for an order read as one intent, and answered on WhatsApp in Hindi and English."
+    },
+    "launch": {
+      "page": "/watch/topedge-ai-demo",
+      "src": "/marketing/demos/topedge-launch-v6.mp4",
+      "poster": "/marketing/demos/topedge-launch-poster-v6.webp",
+      "duration": "PT1M39S",
+      "uploadDate": "2026-12-07",
+      "name": "TopEdge AI demo: from a lost Shopify cart to a repeat order",
+      "description": "A 99-second film of TopEdge AI: one Shopify shopper leaves her cart, comes back on WhatsApp, pays before dispatch and buys again, and the store sees the profit it keeps."
+    }
+  }
+}

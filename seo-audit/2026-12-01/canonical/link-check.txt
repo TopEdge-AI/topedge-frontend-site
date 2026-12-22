@@ -1,0 +1,18 @@
+pages 177 external unique 187
+INTERNAL links to redirect/410 sources: 0
+EXTERNAL 4xx/5xx/timeout: 10
+   0 https://techseoboost.com/ on ['/blog/shopify-seo-experts']
+   400 https://www.facebook.com/business/marketing-partners on ['/', '/404', '/about']
+   400 https://faq.whatsapp.com/5913398998672934 on ['/blog/add-whatsapp-chat-button-shopify']
+   403 https://www.producthunt.com/products/topedge-ai/reviews on ['/', '/404', '/about']
+   403 https://www.producthunt.com/products/topedge-ai on ['/rto-reduction-shopify/', '/shopify-whatsapp-integration/', '/shopify-whatsapp-order-notifications/']
+   403 https://www.aleydasolis.com/en/ on ['/blog/shopify-seo-experts']
+   403 https://www.screamingfrog.co.uk/seo-spider/ on ['/blog/shopify-seo-experts']
+   403 https://www.g2.com/products/clickpost/reviews on ['/blog/best-shipping-aggregators-logistics-tools-india']
+   502 https://learningseo.io/ on ['/blog/shopify-seo-experts']
+   999 https://www.linkedin.com/company/topedgeai on ['/', '/404', '/about']
+EXTERNAL redirects: 4
+   302 https://help.shopify.com/manual/orders/abandoned-checkouts -> https://help.shopify.com/en/manual/orders/abandoned-checkouts on ['/blog/best-shopify-app-for-abandoned-cart-recovery-india', '/blog/how-to-automate-ecommerce-store-india']
+   301 https://www.bitespeed.co/pricing -> https://www.bitespeed.co/request-demo on ['/blog/best-shopify-app-for-abandoned-cart-recovery-india', '/blog/bitespeed-alternative-shopify-india']
+   307 https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce -> https://www.gokwik.co/blog/what-is-return-to-origin-rto-in-ecommerce?_gc=1 on ['/blog/cod-rto-benchmark-india-2026']
+   307 https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade/thank-you-order-status-upgrade -> https://help.shopify.com/en/manual/checkout-settings/checkout-extensibility/checkout-upgrade on ['/blog/best-shopify-upsell-apps']

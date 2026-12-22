@@ -4,21 +4,32 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy | TopEdge AI</title>
-  <meta name="description" content="How TopEdge AI collects, uses, and protects data for Shopify and Meta WhatsApp, including deletion requests." />
+  <meta name="description" content="How TopEdge AI collects, uses and protects your data across the Shopify and Meta WhatsApp integrations, including retention and deletion requests." />
   <link rel="canonical" href="https://topedgeai.com/privacy" />
+  <link rel="alternate" hreflang="en-IN" href="https://topedgeai.com/privacy" />
+  <link rel="alternate" hreflang="x-default" href="https://topedgeai.com/privacy" />
   <meta name="robots" content="index, follow" />
   <meta property="fb:app_id" content="2889112208140957" />
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TopEdge AI" />
   <meta property="og:url" content="https://topedgeai.com/privacy" />
   <meta property="og:title" content="Privacy Policy | TopEdge AI" />
-  <meta property="og:description" content="How TopEdge AI collects, uses, and protects data for Shopify and Meta WhatsApp, including deletion requests." />
-  <meta property="og:image" content="https://topedgeai.com/og-share.jpg" />
+  <meta property="og:description" content="How TopEdge AI collects, uses and protects your data across the Shopify and Meta WhatsApp integrations, including retention and deletion requests." />
+  <meta property="og:image" content="https://topedgeai.com/share/legal.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="TopEdge AI privacy policy and terms of service" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://topedgeai.com/privacy" />
   <meta name="twitter:title" content="Privacy Policy | TopEdge AI" />
-  <meta name="twitter:description" content="How TopEdge AI collects, uses, and protects data for Shopify and Meta WhatsApp, including deletion requests." />
-  <meta name="twitter:image" content="https://topedgeai.com/og-share.jpg" />
+  <meta name="twitter:description" content="How TopEdge AI collects, uses and protects your data across the Shopify and Meta WhatsApp integrations, including retention and deletion requests." />
+  <meta name="twitter:image" content="https://topedgeai.com/share/legal.jpg" />
+  <meta name="twitter:image:alt" content="TopEdge AI privacy policy and terms of service" />
   <meta name="theme-color" content="#7C3AED" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://topedgeai.com/#organization","name":"TopEdge AI","url":"https://topedgeai.com","logo":"https://topedgeai.com/og-image.png"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://topedgeai.com/privacy#webpage","name":"Privacy Policy","description":"How TopEdge AI collects, uses and protects your data across the Shopify and Meta WhatsApp integrations, including retention and deletion requests.","url":"https://topedgeai.com/privacy","inLanguage":"en-IN","dateModified":"2026-11-22T12:00:00.000Z","isPartOf":{"@id":"https://topedgeai.com/#website"},"about":{"@id":"https://topedgeai.com/#organization"},"publisher":{"@id":"https://topedgeai.com/#organization"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://topedgeai.com"},{"@type":"ListItem","position":2,"name":"Privacy Policy","item":"https://topedgeai.com/privacy"}]}</script>
   <style>
 /* Public Privacy / Terms, compact premium legal chrome (TopEdge violet) */
 
@@ -27,9 +38,9 @@
   --legal-accent-soft: #f5f3ff;
   --legal-border: #efeaf8;
   --legal-border-strong: #e8ecf4;
-  --legal-text: #475569;
+  --legal-text: var(--mkt-body-2, #3f4b5e);
   --legal-heading: #0f172a;
-  --legal-muted: #94a3b8;
+  --legal-muted: var(--mkt-faint, #69727f);
   min-height: 100vh;
   min-height: 100dvh;
   overflow-x: hidden;
@@ -290,10 +301,11 @@
 }
 
 .legal-page__intro {
-  margin: 0 0 0.75rem;
-  font-size: 0.875rem;
-  line-height: 1.55;
+  margin: 0 0 0.9rem;
+  font-size: 1rem;
+  line-height: 1.65;
   color: var(--legal-text);
+  max-width: 56ch;
 }
 
 .legal-page__intro a {
@@ -305,9 +317,10 @@
 
 .legal-page__intro-note {
   margin: 0 0 1.25rem;
-  font-size: 0.75rem;
-  line-height: 1.5;
+  font-size: 0.8125rem;
+  line-height: 1.6;
   color: var(--legal-muted);
+  max-width: 56ch;
 }
 
 .legal-page__intro-note a {
@@ -319,7 +332,7 @@
 .legal-page__sections {
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 2.25rem;
 }
 
 .legal-page__section {
@@ -348,21 +361,45 @@
 
 .legal-page__section-title {
   margin: 0;
-  font-size: 0.9375rem;
-  font-weight: 600;
+  /* A section head has to beat the 16px body it sits over, or the policy
+     reads as one unbroken block. */
+  font-size: 1.1875rem;
+  font-weight: 650;
   letter-spacing: -0.015em;
   color: var(--legal-heading);
   line-height: 1.3;
 }
 
+/*
+ * Legal copy is still copy. This was set at 13px on a 1.55 line with a 10px
+ * paragraph gap, over a measure that runs past 100 characters on a wide
+ * screen, and h3/h4 were set at exactly the body size — so a policy had no
+ * visible structure and no comfortable line to follow. Same treatment as the
+ * article body: a readable size, a line that opens up, and headings that are
+ * actually a step above the text.
+ *
+ * 56ch, not 68ch: `ch` is the width of the zero glyph, which is wider than
+ * average lowercase, so 68ch measured out at 85 real characters.
+ */
 .legal-page__body {
-  font-size: 0.8125rem;
-  line-height: 1.55;
+  font-size: 0.9375rem;
+  line-height: 1.7;
   color: var(--legal-text);
+  max-width: 56ch;
+}
+
+@media (min-width: 768px) {
+  .legal-page__body {
+    font-size: 1rem;
+  }
+}
+
+.legal-page__body > *:first-child {
+  margin-top: 0;
 }
 
 .legal-page__body p {
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.9em;
 }
 
 .legal-page__body p:last-child {
@@ -370,13 +407,13 @@
 }
 
 .legal-page__body ul {
-  margin: 0 0 0.65rem;
-  padding-left: 1.1rem;
+  margin: 0 0 0.9em;
+  padding-left: 1.25em;
   list-style: disc;
 }
 
 .legal-page__body li {
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.45em;
 }
 
 .legal-page__body li:last-child {
@@ -395,10 +432,12 @@
   text-underline-offset: 2px;
 }
 
+.legal-page__body h3,
 .legal-page__body h4 {
-  margin: 0.85rem 0 0.4rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
+  margin: 1.8em 0 0.5em;
+  font-size: 1.0625em;
+  line-height: 1.35;
+  font-weight: 650;
   color: var(--legal-heading);
 }
 
@@ -578,14 +617,15 @@ body { margin: 0; }
           <a href="#meta-platform-data" class="legal-page__toc-link"><span>6. Meta platform data</span></a>
           <a href="#shopify-service-availability" class="legal-page__toc-link"><span>7. Shopify &amp; service availability</span></a>
           <a href="#data-deletion" class="legal-page__toc-link"><span>8. Account deletion</span></a>
-          <a href="#contact" class="legal-page__toc-link"><span>9. Contact us</span></a>
+          <a href="#cookies" class="legal-page__toc-link"><span>9. Cookies and website analytics</span></a>
+          <a href="#contact" class="legal-page__toc-link"><span>10. Contact us</span></a>
         </div>
       </aside>
 
       <article class="legal-page__article">
         <div class="legal-page__doc-badge">Official document · v2026-08-02</div>
         <h1 class="legal-page__doc-title">Privacy Policy</h1>
-        <p class="legal-page__doc-meta">Last updated: 2 August 2026</p>
+        <p class="legal-page__doc-meta">Last updated: 29 November 2026</p>
 
         <div class="legal-page__intro">
           TopEdge AI (legal name <strong>TopEdge Ai</strong>, a partnership registered in India) explains how we collect, use, disclose, and protect information.
@@ -608,6 +648,8 @@ body { margin: 0; }
                 <li><strong>Storefront &amp; pixel data:</strong> Page views, product views, cart and checkout events from our web pixel, theme script, and checkout extensions for cart recovery and insights.</li>
                 <li><strong>End-customer data:</strong> Shopper names, phones, emails, orders, and message content, solely to run automations you configure.</li>
                 <li><strong>Usage data:</strong> IP, browser, OS, and pages visited on our platform.</li>
+                <li><strong>Advertising attribution (website visitors):</strong> When you arrive from a Google ad or another campaign link, we store the click identifier (for example gclid) and campaign tags (utm_source, utm_campaign and similar) in a first-party cookie and in your browser's local storage for up to 90 days, and pass them to our signup page. We use them only to measure which campaigns lead to signups. They do not contain your name or contact details. Website analytics are described in section 9.</li>
+                <li><strong>Partner referral cookie (website visitors):</strong> When you arrive through a TopEdge AI partner's referral link (a link carrying a <code>via</code> code), we store a first-party cookie named <code>te_ref</code>, and the same value in your browser's local storage, for 90 days. It holds the partner's code, the name of their link, the time of the click and the page you landed on. We use it only to credit the partner if you create a TopEdge AI account, and we count the click without storing your IP address or browser details with it. A later partner link replaces it; ad and campaign tags never change it. It does not contain your name or contact details.</li>
                 <li><strong>Communication data:</strong> Support requests and chat logs you send to us or generate through AI chatbots.</li>
               </ul>
             </div>
@@ -666,7 +708,7 @@ body { margin: 0; }
             <div class="legal-page__section-head"><h2 class="legal-page__section-title">6. Meta platform data</h2></div>
             <div class="legal-page__body">
               <p>TopEdge AI integrates with Meta (Facebook, Instagram, WhatsApp) for messaging automation. This section covers data received from Meta ("Platform Data").</p>
-              <h4>What we access</h4>
+              <h3>What we access</h3>
               <ul>
                 <li><strong>Public profile:</strong> Name, picture, user ID, authentication and personalization.</li>
                 <li><strong>Email:</strong> From Facebook Login for account and communication.</li>
@@ -674,21 +716,21 @@ body { margin: 0; }
                 <li><strong>Ads data:</strong> If you connect an Ad Account, performance metrics for analytics (we do not manage ads without your action).</li>
                 <li><strong>Messaging:</strong> WhatsApp (and Instagram DMs when enabled) to power bots and agent handoff.</li>
               </ul>
-              <h4>How we use it</h4>
+              <h3>How we use it</h3>
               <ul>
                 <li>Authenticate users and personalize the dashboard.</li>
                 <li>Send and receive messages on your behalf.</li>
                 <li>Show performance and attribution analytics.</li>
                 <li>Improve the product via aggregated, de-identified analytics.</li>
               </ul>
-              <h4>What we do not do</h4>
+              <h3>What we do not do</h3>
               <ul>
                 <li>We do <strong>not sell</strong> Meta Platform Data.</li>
                 <li>We do <strong>not</strong> use it to discriminate or for surveillance.</li>
                 <li>We do <strong>not</strong> share it except as in Section 3 and Meta's Platform Terms.</li>
                 <li>We do <strong>not</strong> use it for unrelated purposes.</li>
               </ul>
-              <h4>WhatsApp consent &amp; opt-out</h4>
+              <h3>WhatsApp consent &amp; opt-out</h3>
               <p>Merchants must obtain consent before marketing WhatsApp messages. We support checkout consent, opt-in tools, and enrollment flows you configure.</p>
               <ul>
                 <li>Customers opt out by replying <strong>STOP</strong> (or equivalent keywords).</li>
@@ -697,7 +739,7 @@ body { margin: 0; }
                 <li>Utility messages (e.g. order updates) may still send where WhatsApp policy and law allow.</li>
               </ul>
               <p>Instagram messaging may appear in roadmap UI but is <strong>not active in the current public release</strong> unless explicitly enabled. Meta Ads connect and Custom Audience push are available when you opt in under Settings.</p>
-              <h4>Deletion</h4>
+              <h3>Deletion</h3>
               <ul>
                 <li><strong>Settings → Workspace → Delete workspace</strong> at <a href="https://dash.topedgeai.com/settings?tab=workspace&amp;section=delete">https://dash.topedgeai.com/settings?tab=workspace&amp;section=delete</a>.</li>
                 <li>Remove the app in Facebook Apps and Websites, callback <strong>https://api.topedgeai.com/api/meta/data-deletion</strong> returns a confirmation URL.</li>
@@ -711,9 +753,9 @@ body { margin: 0; }
             <div class="legal-page__section-head"><h2 class="legal-page__section-title">7. Shopify &amp; service availability</h2></div>
             <div class="legal-page__body">
               <p>If you connect Shopify, we process order, product, checkout, and customer data as described here to run automations. You remain responsible for your Shopify relationship and your end customers.</p>
-              <h4>Shopify App Store</h4>
-              <p>Our app is <strong>free to install</strong> on the Shopify App Store, no Shopify app billing and no paywall on the connector. Optional TopEdge platform plans on <strong>dash.topedgeai.com</strong> are separate and not required for the Shopify integration.</p>
-              <h4>Processors &amp; merchant obligations</h4>
+              <h3>Shopify App Store</h3>
+              <p>Our app is <strong>free to install</strong> on the Shopify App Store, no Shopify app billing and no paywall on the connector. Optional TopEdge AI platform plans on <strong>dash.topedgeai.com</strong> are separate and not required for the Shopify integration.</p>
+              <h3>Processors &amp; merchant obligations</h3>
               <p>For customer data we process on your behalf, you are typically the <strong>controller</strong> and we act as a <strong>processor</strong>. You must comply with privacy law, notices, consents, and data-subject requests.</p>
               <p>We honor Shopify compliance webhooks at <strong>https://api.topedgeai.com/api/shopify/compliance</strong>:</p>
               <ul>
@@ -738,7 +780,7 @@ body { margin: 0; }
                 <li>Conversations and message history</li>
                 <li>Leads, customers, orders, campaigns, segments, analytics</li>
               </ul>
-              <h4>How to delete</h4>
+              <h3>How to delete</h3>
               <ul>
                 <li><strong>Dashboard:</strong> Settings → Workspace → Delete workspace (<a href="https://dash.topedgeai.com/settings?tab=workspace&amp;section=delete">open</a>).</li>
                 <li><strong>Email:</strong> Write to <strong>team@topedgeai.com</strong> from your registered address (within 7 business days).</li>
@@ -751,8 +793,23 @@ body { margin: 0; }
             </div>
           </section>
 
+          <section id="cookies" class="legal-page__section">
+            <div class="legal-page__section-head"><h2 class="legal-page__section-title">9. Cookies and website analytics</h2></div>
+            <div class="legal-page__body">
+              <p>On topedgeai.com we use the tools below. Visitors in the European Economic Area, the United Kingdom and Switzerland are asked first: until you choose, and if you choose Reject, analytics run without cookies or stored identifiers, with no session recording and no ad measurement. Everyone else can change their choice at any time with <strong>Cookie settings</strong> in the footer of every page.</p>
+              <ul>
+                <li><strong>Google Analytics 4</strong> (Google): Counts page views and button clicks. Cookies <code>_ga</code> and <code>_ga_*</code>, up to 14 months.</li>
+                <li><strong>Google Ads</strong> (Google): Measures which ads lead to signups and builds remarketing lists. Cookies <code>_gcl_*</code> and Google's ad cookies, up to 90 days.</li>
+                <li><strong>PostHog</strong> (PostHog Inc. (US)): Product analytics for this website: pages viewed, buttons clicked, how far you scrolled, page speed, errors, and <strong>session recordings</strong> (a replay of mouse movement, clicks and scrolling; text you type is masked). Cookie <code>ph_*_posthog</code> on topedgeai.com and its subdomains, up to 1 year. Sent through topedgeai.com/t.</li>
+                <li><strong>Meta pixel</strong> (Meta): Only if we run Meta ads, and only after you allow it. Measures page views and signups from Meta ads. Cookie <code>_fbp</code>, 90 days.</li>
+                <li><strong>Our own records</strong> (TopEdge AI): <code>te_attr</code> (ad click id and campaign tags), <code>te_ft</code> (the source of your first visit: channel, source, landing page and time), <code>te_ref</code> (partner referral): 90 days each, used only to measure which channels lead to signups. <code>te_consent</code> stores your cookie choice for 6 months. None contains your name or contact details.</li>
+              </ul>
+              <p>We use this information to see how people find the site and which pages and sections help them, so we can improve it. We do not sell it. Visits by our own staff are marked and excluded.</p>
+            </div>
+          </section>
+
           <section id="contact" class="legal-page__section">
-            <div class="legal-page__section-head"><h2 class="legal-page__section-title">9. Contact us</h2></div>
+            <div class="legal-page__section-head"><h2 class="legal-page__section-title">10. Contact us</h2></div>
             <div class="legal-page__body">
               <p>Questions or data-subject requests for <strong>TopEdge AI</strong> (TopEdge Ai):</p>
               <div class="legal-contact-card">
@@ -766,7 +823,7 @@ body { margin: 0; }
                   </div></div>
                   <div class="legal-contact-card__row"><p>GSTIN: <span class="legal-contact-card__gst">24ABAFT1041M1ZD</span></p></div>
                   <div class="legal-contact-card__row"><p><a href="mailto:team@topedgeai.com">team@topedgeai.com</a></p></div>
-                  <div class="legal-contact-card__row"><p><a href="tel:+919313045439">+91 93130 45439</a></p></div>
+                  <div class="legal-contact-card__row"><p><a href="tel:+919429784875">+91 94297 84875</a></p></div>
                   <div class="legal-contact-card__row"><p><a href="https://dash.topedgeai.com">dash.topedgeai.com</a></p></div>
                 </div>
               </div>
@@ -794,5 +851,10 @@ body { margin: 0; }
       </div>
     </footer>
   </div>
+<!-- te-track -->
+<script>
+addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.src='/te-track.js';document.head.append(s)},1500)});
+</script>
+<!-- /te-track -->
 </body>
 </html>

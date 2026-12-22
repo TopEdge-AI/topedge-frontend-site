@@ -53,10 +53,9 @@ for (const row of FILES) {
   if (!budgets.ok) problems.push(...budgets.errors);
 
   if (!/twitter:url/i.test(html)) problems.push('missing twitter:url');
-  if (!/og:image["'][^>]*content=["']https:\/\/topedgeai\.com\/og-share\.jpg/i.test(html) &&
-      !/content=["']https:\/\/topedgeai\.com\/og-share\.jpg["'][^>]*property=["']og:image/i.test(html)) {
-    // softer check
-    if (!/og-share\.jpg/i.test(html)) problems.push('missing og share image');
+  // Share card (11 Dec 2026): every static page points at its card in public/share/.
+  if (!/property=["']og:image["'][^>]*content=["']https:\/\/topedgeai\.com\/share\/[a-z0-9-]+\.jpg/i.test(html)) {
+    problems.push('missing share card og:image');
   }
 
   if (problems.length) {

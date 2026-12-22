@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "baseline_id": 75,
+  "url": "https://topedgeai.com/blog/whatsapp-business-api-pricing-india",
+  "timestamp": "2026-11-30T06:14:06.985746+00:00",
+  "summary": {
+    "title": "WhatsApp Business API Pricing India 2026: \u20b9 Rates & Fees",
+    "meta_description": "WhatsApp Business API pricing in India, checked 16 Nov 2026: \u20b90.8631 per marketi...",
+    "canonical": "https://topedgeai.com/blog/whatsapp-business-api-pricing-india",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1": "WhatsApp Business API Pricing India 2026: \u20b9 Rates & Fees",
+    "h2_count": 16,
+    "h3_count": 12,
+    "schema_count": 4,
+    "og_tag_count": 8,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "37b3fd572d07..."
+  }
+}

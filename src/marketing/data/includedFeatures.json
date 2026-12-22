@@ -1,0 +1,33 @@
+[
+  {
+    "title": "Sell more",
+    "items": [
+      "Cart Recovery Funnel-builder",
+      "COD Order Confirmation",
+      { "name": "COD to Prepaid Order Conversion", "note": "Growth and Scale" },
+      "Marketing Campaigns",
+      "Marketing Journey Builder",
+      "100 Festive Marketing Template Library"
+    ]
+  },
+  {
+    "title": "Know your customers",
+    "items": [
+      "Website visitor behavior tracking",
+      "Unified Customer Identity",
+      "Advanced Customer CRM",
+      "Custom Customer-Group Segments",
+      "Intent detection",
+      "Website Widget (Opt-in tools) builder"
+    ]
+  },
+  {
+    "title": "Run your store",
+    "items": [
+      "Build Chatbot with AI",
+      "Manage Customer Warranty",
+      "See Revenue breakdown (P&L Analytics)",
+      "Inventory Management"
+    ]
+  }
+]

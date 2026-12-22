@@ -1,0 +1,28 @@
+    1 WARNING finding(s)
+    "critical": 0,
+    "warning": 1,
+      "severity": "WARNING",
+      "severity": "INFO",
+      "severity": "INFO",
+-- https://topedgeai.com/tools/whatsapp-link-generator
+    1 WARNING finding(s)
+    "critical": 0,
+    "warning": 1,
+      "severity": "WARNING",
+      "severity": "INFO",
+      "severity": "CRITICAL",
+-- https://topedgeai.com/blog/best-whatsapp-apps-for-shopify
+    2 WARNING finding(s)
+    "critical": 0,
+    "warning": 2,
+      "severity": "WARNING",
+      "severity": "WARNING",
+      "severity": "INFO",
+-- https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india
+    "critical": 0,
+    "warning": 0,
+      "severity": "INFO",
+      "severity": "INFO",
+      "severity": "CRITICAL",
+      "rule": "canonical_changed",
+-- https://topedgeai.com/blog/best-shipping-aggregators-logistics-tools-india

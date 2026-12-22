@@ -14,30 +14,34 @@ export function PrimaryButton({
   children,
   className,
   onClick,
+  trackId,
 }: {
   to?: string;
   href?: string;
   children: ReactNode;
   className?: string;
   onClick?: () => void;
+  /** Tracking id (lib/tracking), rendered as data-cta-id. Optional: links are classified without it. */
+  trackId?: string;
 }) {
   const cls = cn('mkt-btn-primary', className);
+  const t = trackId ? { 'data-cta-id': trackId } : {};
   if (href) {
     return (
-      <a href={href} className={cls} target="_blank" rel="noopener noreferrer">
+      <a href={href} className={cls} target="_blank" rel="noopener noreferrer" {...t}>
         {children}
       </a>
     );
   }
   if (to) {
     return (
-      <Link to={to} className={cls}>
+      <Link to={to} className={cls} {...t}>
         {children}
       </Link>
     );
   }
   return (
-    <button type="button" className={cls} onClick={onClick}>
+    <button type="button" className={cls} onClick={onClick} {...t}>
       {children}
     </button>
   );
@@ -48,22 +52,26 @@ export function GhostButton({
   href,
   children,
   className,
+  trackId,
 }: {
   to?: string;
   href?: string;
   children: ReactNode;
   className?: string;
+  /** Tracking id (lib/tracking), rendered as data-cta-id. */
+  trackId?: string;
 }) {
   const cls = cn('mkt-btn-ghost', className);
+  const t = trackId ? { 'data-cta-id': trackId } : {};
   if (href) {
     return (
-      <a href={href} className={cls}>
+      <a href={href} className={cls} {...t}>
         {children}
       </a>
     );
   }
   return (
-    <Link to={to ?? '#'} className={cls}>
+    <Link to={to ?? '#'} className={cls} {...t}>
       {children}
     </Link>
   );
@@ -85,18 +93,24 @@ export function Section({
   subtle,
   wash,
   id,
+  section,
 }: {
   children: ReactNode;
   className?: string;
   subtle?: boolean;
   wash?: 'soft' | 'deep' | true;
   id?: string;
+  /** Tracking name for the section (lib/tracking). Defaults to `id`. */
+  section?: string;
 }) {
   return (
     <section
       id={id}
+      data-section={section || id || undefined}
       className={cn(
-        'px-5 py-20 md:px-8 md:py-28',
+        // Was py-20/py-28. At 112px a side, four sections of short copy filled
+        // three screens with mostly air; the reference sites run about 80.
+        'px-5 py-14 md:px-8 md:py-20',
         subtle && 'bg-[#faf9ff]',
         wash === true && 'mkt-wash',
         wash === 'soft' && 'mkt-wash-soft',
@@ -109,27 +123,60 @@ export function Section({
   );
 }
 
+/**
+ * Splits `title` on `accent` so one phrase carries the lilac highlight the
+ * homepage h2s use. Falls back to the plain title when the phrase is not
+ * found, rather than rendering a half-matched span.
+ */
+function withAccent(title: string, accent?: string) {
+  if (!accent) return title;
+  const i = title.indexOf(accent);
+  if (i < 0) return title;
+  return (
+    <>
+      {title.slice(0, i)}
+      <span className="mkt-hl">{accent}</span>
+      {title.slice(i + accent.length)}
+    </>
+  );
+}
+
 export function SectionHeading({
   eyebrow,
   title,
+  accent,
   subtitle,
-  center,
+  center = true,
   className,
 }: {
   eyebrow?: string;
   title: string;
+  /** Phrase inside `title` to highlight, as on the homepage section heads. */
+  accent?: string;
   subtitle?: string;
+  /**
+   * Centred by default. Every section on these pages centres its heading and
+   * the cards below it are centred too, so a left-set h2 over a centred grid
+   * read as a mistake on the pages that forgot to pass it.
+   */
   center?: boolean;
   className?: string;
 }) {
   return (
-    <div className={cn('mb-12 max-w-3xl', center && 'mx-auto text-center', className)}>
+    <div className={cn('mb-8 max-w-3xl', center && 'mx-auto text-center', className)}>
       {eyebrow && <Eyebrow className={center ? 'text-center' : undefined}>{eyebrow}</Eyebrow>}
-      <h2 className="mkt-display mt-3 text-3xl font-medium tracking-tight text-[#0c1222] md:text-4xl">
-        {title}
+      <h2 className="mkt-display mt-2.5 text-[1.6rem] font-normal tracking-tight text-[#0c1222] md:text-[2rem]">
+        {withAccent(title, accent)}
       </h2>
       {subtitle && (
-        <p className="mt-4 max-w-3xl text-base leading-snug text-slate-500 md:text-lg">{subtitle}</p>
+        <p
+          className={cn(
+            'mt-4 max-w-3xl text-base leading-snug text-[#5a6474] md:text-lg',
+            center && 'mx-auto',
+          )}
+        >
+          {subtitle}
+        </p>
       )}
     </div>
   );
@@ -170,7 +217,7 @@ export function PageHero({
           {title}
         </h1>
         {subtitle && (
-          <p className="mt-5 max-w-3xl text-[clamp(0.9rem,1.5vw,1.05rem)] leading-snug text-slate-500 max-[640px]:text-[0.875rem]">
+          <p className="mt-5 max-w-3xl text-[clamp(0.9rem,1.5vw,1.05rem)] leading-snug text-[#5a6474] max-[640px]:text-[0.875rem]">
             {subtitle}
           </p>
         )}
@@ -188,7 +235,7 @@ export function PageHero({
   }
 
   return (
-    <section className={cn('mkt-wash px-5 pt-32 pb-20 md:px-8 md:pt-40 md:pb-24', className)}>
+    <section className={cn('mkt-wash px-5 pt-24 pb-14 md:px-8 md:pt-28 md:pb-16', className)}>
       <div className="mx-auto max-w-[var(--mkt-max-text)]">
         {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
         <h1
@@ -202,7 +249,7 @@ export function PageHero({
           {title}
         </h1>
         {subtitle && (
-          <p className="mt-5 max-w-3xl text-[clamp(0.9rem,1.5vw,1.05rem)] leading-snug text-slate-500 max-[640px]:text-[0.875rem]">
+          <p className="mt-5 max-w-3xl text-[clamp(0.9rem,1.5vw,1.05rem)] leading-snug text-[#5a6474] max-[640px]:text-[0.875rem]">
             {subtitle}
           </p>
         )}

@@ -1,4 +1,3 @@
-import { FormEvent, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, MapPin, Phone } from 'lucide-react';
 import {
@@ -7,20 +6,70 @@ import {
   COMPANY_EMAIL,
   COMPANY_PHONE,
   COMPANY_PHONE_E164,
+  COMPANY_SHOPIFY_APP_URL,
   COMPANY_SOCIAL,
   COMPANY_WHATSAPP_URL,
 } from '../legal/companyIdentity';
+import { FREE_TOOLS, TOOLS_PATH } from '../data/freeTools';
+import { isStaticLandingPath } from '../routes';
+import { TrustpilotScore } from './TrustpilotProof';
+import { ProductHuntBadge } from './ProductHuntProof';
+import { openConsentSettings } from '../lib/tracking/consent';
+import '../styles/consent.css';
+
+/** The Meta and Shopify badges each link to the programme they name; this is
+ *  the equivalent page for the third.
+ *
+ *  Meta retired business.whatsapp.com: that host 301s to whatsappbusiness.com,
+ *  so linking it spent a redirect hop on all 68 crawlable pages (the footer is
+ *  site-wide). Link the destination. */
+const WHATSAPP_PLATFORM_URL = 'https://whatsappbusiness.com/products/business-platform/';
 
 type FootLink = { label: string; href: string; badge?: string };
 
-const columns: { title: string; links: FootLink[] }[] = [
+type FootGroup = { title: string; links: FootLink[] };
+
+/**
+ * Buyer-intent guides, linked from every page.
+ *
+ * Before 15 Dec 2026 the homepage linked to one buyer post, so the pages that
+ * answer "best WhatsApp app" and "<rival> pricing" got their links only from
+ * other posts. Keep this list short and to pages a buyer searches for; it is
+ * not a blogroll.
+ */
+const BUYER_GUIDES: FootGroup = {
+  title: 'Buyer guides',
+  links: [
+    { label: 'Best WhatsApp apps for Shopify', href: '/blog/best-whatsapp-apps-for-shopify' },
+    { label: 'WhatsApp API pricing in India', href: '/blog/whatsapp-business-api-pricing-india' },
+    { label: 'WATI pricing', href: '/blog/wati-pricing-india' },
+    { label: 'AiSensy pricing', href: '/blog/aisensy-pricing-india' },
+    { label: 'Interakt pricing', href: '/blog/interakt-pricing-india' },
+    { label: 'GoKwik pricing', href: '/blog/gokwik-pricing-india' },
+    { label: 'Bitespeed pricing', href: '/blog/bitespeed-pricing-india' },
+    { label: 'Gallabox pricing', href: '/blog/gallabox-pricing-india' },
+  ],
+};
+
+/** `also` is a second short group stacked under the first, in the same column. */
+const columns: (FootGroup & { also?: FootGroup })[] = [
   {
     title: 'Company',
     links: [
       { label: 'About', href: '/about' },
+      // /services was a 301 to /features until 2026-10-29, so GSC had it in
+      // "Page with redirect". It is a real page now; this sitewide link is what
+      // gets it crawled.
+      { label: 'Services', href: '/services' },
       { label: 'Customers', href: '/customers' },
+      { label: 'Demo video', href: '/watch/topedge-ai-demo' },
       { label: 'Compare', href: '/compare' },
+      // Docs moved back onto this domain on 31 Oct 2026 (topedgeai.com/docs, a
+      // subfolder, so they inherit the site's authority). Slashless like every
+      // other route: prerender writes flat docs.html, served with a 200.
+      { label: 'Docs', href: '/docs' },
       { label: 'Blog', href: '/blog' },
+      { label: 'Partner program', href: '/partners' },
       { label: 'Contact', href: '/contact' },
     ],
   },
@@ -29,20 +78,73 @@ const columns: { title: string; links: FootLink[] }[] = [
     links: [
       { label: 'Pricing', href: '/pricing' },
       { label: 'Journey', href: '/features/journeys' },
+      { label: 'COD confirmation', href: '/features/cod-confirmation' },
       { label: 'Opt-in tools', href: '/features/opt-in-tools' },
       { label: 'Audience Campaigns', href: '/features/campaigns' },
       { label: 'Profit & costs', href: '/features/profit-loss' },
       { label: 'AI Brain', href: '/features/ai-brain' },
+      // Also "Discovered – currently not indexed" in GSC for want of a
+      // sitewide link (see the Compare column note).
+      { label: 'Warranty', href: '/features/warranty' },
     ],
+  },
+  {
+    /*
+     * The content surfaces built in Phases 1 and 2. The footer grid was already
+     * repeat(4) with three columns filled, so this slots in without touching
+     * the layout.
+     */
+    title: 'Resources',
+    links: [
+      { label: 'Journey examples', href: '/whatsapp-journey-examples' },
+      { label: 'WhatsApp templates', href: '/whatsapp-templates' },
+      { label: 'Festival templates', href: '/whatsapp-festival-templates', badge: 'New' },
+      { label: 'Shopify WhatsApp integration', href: '/shopify-whatsapp-integration' },
+      { label: 'WhatsApp app for Shopify', href: '/whatsapp-app-for-shopify' },
+      { label: 'WhatsApp cart recovery app', href: '/whatsapp-abandoned-cart-recovery-app' },
+      { label: 'WhatsApp order notifications', href: '/shopify-whatsapp-order-notifications' },
+      { label: 'RTO reduction for Shopify', href: '/rto-reduction-shopify' },
+      { label: 'Integrations', href: '/integrations' },
+      { label: 'Meta India rate card', href: '/pricing/meta-rates' },
+      { label: 'All playbooks', href: '/blog' },
+    ],
+  },
+  {
+    title: 'Free tools',
+    links: [
+      ...FREE_TOOLS.map((t) => ({
+        label: t.short,
+        href: t.href,
+        ...(t.feature ? { badge: 'New' } : {}),
+      })),
+      { label: 'All free tools', href: TOOLS_PATH },
+    ],
+    also: BUYER_GUIDES,
   },
   {
     title: 'Compare',
     links: [
-      { label: 'TopEdge vs WATI', href: '/compare/wati' },
-      { label: 'TopEdge vs AiSensy', href: '/compare/aisensy' },
-      { label: 'TopEdge vs WATI vs AiSensy', href: '/compare/topedge-vs-wati-vs-aisensy' },
-      { label: 'TopEdge vs Interakt', href: '/compare/interakt' },
-      { label: 'TopEdge vs Bitespeed', href: '/compare/bitespeed' },
+      { label: 'TopEdge AI vs WATI', href: '/compare/wati' },
+      { label: 'TopEdge AI vs AiSensy', href: '/compare/aisensy' },
+      { label: 'TopEdge AI vs WATI vs AiSensy', href: '/compare/topedge-vs-wati-vs-aisensy' },
+      {
+        label: 'WATI vs Interakt vs AiSensy',
+        href: '/compare/topedge-vs-wati-vs-interakt-vs-aisensy',
+      },
+      { label: 'TopEdge AI vs Interakt', href: '/compare/interakt' },
+      { label: 'TopEdge AI vs Bitespeed', href: '/compare/bitespeed' },
+      // Zoko, Gupshup, Kanal and Getgabs were "Discovered – currently not
+      // indexed" in GSC: linked only from /compare, so Googlebot queued them
+      // and never spent the crawl. A sitewide footer link is the cheapest way
+      // to raise their crawl priority. Keep every /compare/* slug listed here.
+      { label: 'TopEdge AI vs Zoko', href: '/compare/zoko' },
+      { label: 'TopEdge AI vs Gupshup', href: '/compare/gupshup' },
+      { label: 'TopEdge AI vs Dondy', href: '/compare/dondy' },
+      { label: 'TopEdge AI vs Kanal', href: '/compare/kanal' },
+      { label: 'TopEdge AI vs Getgabs', href: '/compare/getgabs' },
+      { label: 'TopEdge AI vs Updatrr', href: '/compare/updatrr' },
+      { label: 'TopEdge AI vs Shopify Messaging', href: '/compare/shopify-messaging' },
+      { label: 'All alternatives', href: '/compare/alternatives' },
     ],
   },
 ];
@@ -97,150 +199,131 @@ const socials = [
 ];
 
 /**
- * Minimal site footer, brand + contact first, then sitemap + newsletter.
+ * Minimal site footer: brand, contact and the social row on the left, sitemap
+ * on the right. The newsletter form came out at the owner's request — it was
+ * the only thing in the footer asking for something rather than giving a way
+ * through, and the social links now sit under the WhatsApp line where someone
+ * already looking for a way to reach us will find them.
  */
 export default function MarketingFooter() {
-  const [email, setEmail] = useState('');
-  const [sent, setSent] = useState(false);
-
-  const onSubscribe = (e: FormEvent) => {
-    e.preventDefault();
-    if (!email.trim()) return;
-    setSent(true);
-  };
-
   return (
     <footer className="mkt-foot" aria-label="Site footer">
       <div className="mkt-foot__shell">
-        <div className="mkt-foot__top">
-          <div className="mkt-foot__main">
-            <div className="mkt-foot__brand" aria-label="Company details">
-              <Link to="/" className="mkt-foot__logo" aria-label={`${COMPANY_BRAND_NAME} home`}>
-                <img
-                  src="/logo.png"
-                  alt="TopEdge AI"
-                  width={28}
-                  height={28}
-                  className="mkt-foot__logo-mark"
-                  decoding="async"
-                />
-                <span className="mkt-foot__logo-text">
-                  TopEdge <span>AI</span>
-                </span>
-              </Link>
-              <div className="mkt-foot__company-rows">
-                <p className="mkt-foot__company-row">
-                  <MapPin size={14} strokeWidth={1.75} aria-hidden />
-                  <span className="mkt-foot__company-text">
-                    {COMPANY_ADDRESS_LINES.map((line, i) => (
-                      <span key={line}>
-                        {i > 0 ? <br /> : null}
-                        {line}
-                      </span>
-                    ))}
-                  </span>
-                </p>
-                <p className="mkt-foot__company-row">
-                  <Mail size={14} strokeWidth={1.75} aria-hidden />
-                  <span className="mkt-foot__company-text">
-                    <a href={`mailto:${COMPANY_EMAIL}`}>{COMPANY_EMAIL}</a>
-                  </span>
-                </p>
-                <p className="mkt-foot__company-row">
-                  <Phone size={14} strokeWidth={1.75} aria-hidden />
-                  <span className="mkt-foot__company-text">
-                    <a href={`tel:+${COMPANY_PHONE_E164}`}>{COMPANY_PHONE}</a>
-                    <span className="mkt-foot__company-sep" aria-hidden>
-                      ·
+        <div className="mkt-foot__main">
+          <div className="mkt-foot__brand" aria-label="Company details">
+            <Link to="/" className="mkt-foot__logo" aria-label={`${COMPANY_BRAND_NAME} home`}>
+              <img
+                src="/logo.png"
+                alt={`${COMPANY_BRAND_NAME} logo`}
+                width={28}
+                height={28}
+                className="mkt-foot__logo-mark"
+                decoding="async"
+              />
+              <span className="mkt-foot__logo-text">
+                TopEdge <span>AI</span>
+              </span>
+            </Link>
+            <div className="mkt-foot__company-rows">
+              <p className="mkt-foot__company-row">
+                <MapPin size={14} strokeWidth={1.75} aria-hidden />
+                <span className="mkt-foot__company-text">
+                  {COMPANY_ADDRESS_LINES.map((line, i) => (
+                    <span key={line}>
+                      {i > 0 ? <br /> : null}
+                      {line}
                     </span>
-                    <a href={COMPANY_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-                      WhatsApp
-                    </a>
+                  ))}
+                </span>
+              </p>
+              <p className="mkt-foot__company-row">
+                <Mail size={14} strokeWidth={1.75} aria-hidden />
+                <span className="mkt-foot__company-text">
+                  <a href={`mailto:${COMPANY_EMAIL}`}>{COMPANY_EMAIL}</a>
+                </span>
+              </p>
+              <p className="mkt-foot__company-row">
+                <Phone size={14} strokeWidth={1.75} aria-hidden />
+                <span className="mkt-foot__company-text">
+                  <a href={`tel:+${COMPANY_PHONE_E164}`}>{COMPANY_PHONE}</a>
+                  <span className="mkt-foot__company-sep" aria-hidden>
+                    ·
                   </span>
-                </p>
-              </div>
+                  <a href={COMPANY_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+                    WhatsApp
+                  </a>
+                </span>
+              </p>
             </div>
 
-            <nav className="mkt-foot__sitemap" aria-label="Sitemap">
-              {columns.map((col) => (
-                <div key={col.title} className="mkt-foot__col">
-                  <p className="mkt-foot__capsule">{col.title}</p>
-                  <ul className="mkt-foot__list">
-                    {col.links.map((l) => (
-                      <li key={l.href + l.label}>
-                        <Link to={l.href} className="mkt-foot__link">
-                          {l.label}
-                          {l.badge ? <span className="mkt-foot__badge">{l.badge}</span> : null}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
-            </nav>
+            <div className="mkt-foot__social">
+              <p className="mkt-foot__social-label">Follow</p>
+              <ul className="mkt-foot__social-list">
+                {socials.map(({ label, href, Icon }) => (
+                  <li key={label}>
+                    <a
+                      href={href}
+                      className="mkt-foot__social-btn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={label}
+                    >
+                      <Icon />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
-          <aside className="mkt-foot__aside">
-            <div className="mkt-foot__news">
-              <p className="mkt-foot__news-eyebrow">Newsletter</p>
-              <h3 className="mkt-foot__news-title">Recovery playbooks in your inbox</h3>
-              <p className="mkt-foot__news-sub">
-                Short WhatsApp + Shopify tips, no fluff.
-              </p>
-              {sent ? (
-                <p className="mkt-foot__news-ok" role="status">
-                  Thanks, you&apos;re on the list. Meanwhile,{' '}
-                  <Link to="/blog">browse the blog</Link>.
-                </p>
-              ) : (
-                <form className="mkt-foot__form" onSubmit={onSubscribe}>
-                  <label className="sr-only" htmlFor="mkt-foot-email">
-                    Email
-                  </label>
-                  <div className="mkt-foot__field">
-                    <input
-                      id="mkt-foot-email"
-                      type="email"
-                      name="email"
-                      required
-                      autoComplete="email"
-                      placeholder="Enter your email"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      className="mkt-foot__input"
-                    />
-                    <button type="submit" className="mkt-foot__subscribe">
-                      Subscribe
-                    </button>
+          <nav className="mkt-foot__sitemap" aria-label="Sitemap">
+            {columns.map((col) => (
+              <div key={col.title} className="mkt-foot__col">
+                {(col.also ? [col, col.also] : [col]).map((group) => (
+                  <div key={group.title} className="mkt-foot__group">
+                    <p className="mkt-foot__capsule">{group.title}</p>
+                    <ul className="mkt-foot__list">
+                      {group.links.map((l) => (
+                        <li key={l.href + l.label}>
+                          {l.href.startsWith('http') ? (
+                            <a
+                              href={l.href}
+                              className="mkt-foot__link"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                            >
+                              {l.label}
+                            </a>
+                          ) : isStaticLandingPath(l.href) ? (
+                            // Static landing page: no React route, so load it from the server.
+                            <a href={l.href} className="mkt-foot__link">
+                              {l.label}
+                            </a>
+                          ) : (
+                            <Link to={l.href} className="mkt-foot__link">
+                              {l.label}
+                              {l.badge ? <span className="mkt-foot__badge">{l.badge}</span> : null}
+                            </Link>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
                   </div>
-                </form>
-              )}
-
-              <div className="mkt-foot__social">
-                <p className="mkt-foot__social-label">Follow</p>
-                <ul className="mkt-foot__social-list">
-                  {socials.map(({ label, href, Icon }) => (
-                    <li key={label}>
-                      <a
-                        href={href}
-                        className="mkt-foot__social-btn"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label={label}
-                      >
-                        <Icon />
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                ))}
               </div>
-            </div>
-          </aside>
+            ))}
+          </nav>
         </div>
 
-        <div className="mkt-foot__trust" aria-label="Platform partnerships">
-          <p className="mkt-foot__trust-label">Trusted by platforms</p>
+        <div className="mkt-foot__trust" aria-label="Ratings and platform partnerships">
+          <p className="mkt-foot__trust-label">Trusted by merchants and platforms</p>
           <ul className="mkt-foot__trust-list">
+            <li className="mkt-foot__rating">
+              <TrustpilotScore compact />
+            </li>
+            <li className="mkt-foot__rating">
+              <ProductHuntBadge compact />
+            </li>
             <li>
               <a
                 className="mkt-foot__partner"
@@ -250,7 +333,7 @@ export default function MarketingFooter() {
                 aria-label="Meta Business Partner"
               >
                 <img
-                  src="/badges/meta-business-partner.png?v=4"
+                  src="/badges/meta-business-partner.webp?v=5"
                   alt="Meta Business Partner"
                   width={168}
                   height={96}
@@ -262,13 +345,13 @@ export default function MarketingFooter() {
             <li>
               <a
                 className="mkt-foot__partner"
-                href="https://apps.shopify.com/"
+                href={COMPANY_SHOPIFY_APP_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Shopify Available on App Store"
               >
                 <img
-                  src="/badges/shopify-app-store.png?v=4"
+                  src="/badges/shopify-app-store.webp?v=5"
                   alt="Shopify Available on App Store"
                   width={168}
                   height={96}
@@ -278,16 +361,22 @@ export default function MarketingFooter() {
               </a>
             </li>
             <li>
-              <span className="mkt-foot__partner" aria-label="WhatsApp Business Partner">
+              <a
+                className="mkt-foot__partner"
+                href={WHATSAPP_PLATFORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp Business Partner"
+              >
                 <img
-                  src="/badges/whatsapp-cloud-api.png?v=5"
+                  src="/badges/whatsapp-cloud-api.webp?v=6"
                   alt="WhatsApp Business Partner"
                   width={168}
                   height={96}
                   loading="lazy"
                   decoding="async"
                 />
-              </span>
+              </a>
             </li>
           </ul>
         </div>
@@ -297,6 +386,9 @@ export default function MarketingFooter() {
           <div className="mkt-foot__legal-links">
             <Link to="/privacy">Privacy</Link>
             <Link to="/terms">Terms</Link>
+            <button type="button" className="mkt-foot__cookie-btn" onClick={openConsentSettings}>
+              Cookie settings
+            </button>
           </div>
         </div>
       </div>

@@ -1,0 +1,35 @@
+=== https://topedgeai.com/blog/best-whatsapp-apps-for-shopify ===
+    "og_tag_count": 8,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "f7a8713c3a3b..."
+  }
+}
+=== https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify ===
+    "og_tag_count": 8,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "c523e8ef5e80..."
+  }
+}
+=== https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india ===
+    "og_tag_count": 8,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "32a74c5078c7..."
+  }
+}
+=== https://topedgeai.com/shopify-whatsapp-order-notifications ===
+    "og_tag_count": 9,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "a27e9fe6fb76..."
+  }
+}
+=== https://topedgeai.com/blog/whatsapp-automation-for-shopify ===
+    "og_tag_count": 8,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "f0740143c2a5..."
+  }
+}

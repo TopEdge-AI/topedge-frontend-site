@@ -1,0 +1,53 @@
+
+> topedge-frontend@1.0.0 build:netlify
+> npm run check:pricing && npm run check:partner-offer && npm run check:decks && npm run check:blog && npm run check:festivals && npm run check:links && npm run check:crops && node scripts/generate-content-dates.mjs && node scripts/check-tracking.mjs && node scripts/build-static-tracker.mjs && node scripts/generate-landing-pages.mjs && node scripts/generate-sitemap.mjs && node scripts/generate-llms.mjs && node scripts/generate-partner-destinations.mjs && node scripts/generate-redirects.mjs && vite build && node build-static.js && node scripts/prerender-marketing.mjs && node scripts/retain-old-assets.mjs && node scripts/check-dist.mjs && node scripts/check-chunk-failure.mjs && node scripts/check-image-weight.mjs && node scripts/check-structured-data.mjs && node scripts/check-video-markup.mjs && node scripts/check-llms.mjs && node scripts/check-partner-offer.mjs --dist && node scripts/check-decks.mjs --dist
+
+
+> topedge-frontend@1.0.0 check:pricing
+> node scripts/check-catalog-drift.mjs && node scripts/check-llms-pricing.mjs
+
+✓ catalog drift check passed — FALLBACK_CATALOG prices, limits, plan names and feature flags all match https://api.topedgeai.com/api/billing/catalog
+✓ llms.txt pricing check passed — every value matches the billing catalog
+
+> topedge-frontend@1.0.0 check:partner-offer
+> node scripts/check-partner-offer.mjs
+
+✅ partner offer check passed — 20% from 1, 30% from 5, 40% from 10; 7-day check period; paid on day 1; matches live policy v1; 10 file(s) free of refund wording and emoji
+
+> topedge-frontend@1.0.0 check:decks
+> node scripts/check-decks.mjs
+
+  public · partner-program: 16 slides, PDF 4.7 MB
+  public · agency-proposal: 11 slides, PDF 3.3 MB
+✓ decks: 2 decks, slides and PDFs all present and within budget
+
+> topedge-frontend@1.0.0 check:blog
+> node scripts/check-blog-links.mjs && node scripts/check-blog-sources.mjs
+
+✘ [ERROR] Expected identifier but found "{"
+
+    src/data/blogPosts.ts:3578:6:
+      3578 │       {
+           ╵       ^
+
+/Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:1651
+  let error = new Error(text);
+              ^
+
+Error: Build failed with 1 error:
+src/data/blogPosts.ts:3578:6: ERROR: Expected identifier but found "{"
+    at failureErrorWithLog (/Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:1651:15)
+    at /Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:1059:25
+    at /Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:1004:52
+    at buildResponseToResult (/Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:1057:7)
+    at /Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:1086:16
+    at responseCallbacks.<computed> (/Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:704:9)
+    at handleIncomingPacket (/Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:764:9)
+    at Socket.readFromStdout (/Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/node_modules/esbuild/lib/main.js:680:7)
+    at Socket.emit (node:events:519:28)
+    at addChunk (node:internal/streams/readable:561:12) {
+  errors: [Getter/Setter],
+  warnings: [Getter/Setter]
+}
+
+Node.js v22.23.2

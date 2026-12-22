@@ -1,0 +1,70 @@
+# Fact-check, 2026-12-17
+
+## /blog/interakt-pricing-india
+
+Numbers found: 187 traced to sources.ts, 1 to our catalog, **62 untraced**.
+
+Untraced numbers. Each must be our arithmetic shown on the page (check the sum), a count, or a fact that needs a `sources.ts` entry:
+
+- **₹13,834**: At 500 orders a month the bill is about ₹13,834 on Interakt Shopify Growth and ₹12,622 on TopEdge AI Growth, before GST..
+- **₹12,622**: At 500 orders a month the bill is about ₹13,834 on Interakt Shopify Growth and ₹12,622 on TopEdge AI Growth, before GST..
+- **₹13,834**: At 500 orders a month with timed cart recovery , the bill is about ₹13,834 before GST.
+- **₹1,166,**: As a monthly figure, quarterly billing is ₹1,166, ₹2,566 and ₹3,500; yearly is ₹1,000, ₹2,200 and ₹3,000 (our division)..
+- **₹2,566**: As a monthly figure, quarterly billing is ₹1,166, ₹2,566 and ₹3,500; yearly is ₹1,000, ₹2,200 and ₹3,000 (our division)..
+- **₹3,500**: As a monthly figure, quarterly billing is ₹1,166, ₹2,566 and ₹3,500; yearly is ₹1,000, ₹2,200 and ₹3,000 (our division)..
+- **₹2,200**: As a monthly figure, quarterly billing is ₹1,166, ₹2,566 and ₹3,500; yearly is ₹1,000, ₹2,200 and ₹3,000 (our division)..
+- **12.4%**: ₹0.970 (+12.4%).
+- **39.1%**: ₹0.160 (+39.1%).
+- **30.4%**: ₹0.150 (+30.4%).
+- **21.7%**: ₹0.140 (+21.7%). .
+- **12.2%**: ₹0.129 (+12.2%).
+- **11.3%**: ₹0.128 (+11.3%).
+- **10.4%**: ₹0.127 (+10.4%). .
+- **₹94.90**: In rupees, on Growth, every 1,000 marketing messages cost ₹94.90 more than Meta’s rate.
+- **₹3,509**: ₹3,509 (Launch).
+- **₹3,455**: ₹3,455 (Launch).
+- **₹5,734**: ₹5,734.
+- **₹3,920**: ₹3,920.
+- **₹4,520**: ₹4,520. .
+- **₹12,622**: ₹12,622 (Growth).
+- **₹12,422**: ₹12,422 (Growth).
+- **₹13,834**: ₹13,834.
+- **₹12,130**: ₹12,130.
+- **₹11,793**: ₹11,793. .
+- **₹33,311**: ₹33,311 (Scale).
+- **₹32,838**: ₹32,838 (Scale).
+- **₹34,212**: ₹34,212.
+- **₹32,784**: ₹32,784.
+- **₹30,090**: ₹30,090. . . .
+- **₹1,694,**: TopEdge AI on our site is ₹1,694, ₹3,389 and ₹5,508 before GST.
+- **₹3,389**: TopEdge AI on our site is ₹1,694, ₹3,389 and ₹5,508 before GST.
+- **₹5,508**: TopEdge AI on our site is ₹1,694, ₹3,389 and ₹5,508 before GST.
+- **₹1,760.70**: TopEdge AI and Updatrr pass Meta’s rate through, so their message line is ₹1,760.70, ₹9,033.50 and ₹27,330.50.
+- **₹9,033.50**: TopEdge AI and Updatrr pass Meta’s rate through, so their message line is ₹1,760.70, ₹9,033.50 and ₹27,330.50.
+- **₹27,330.50**: TopEdge AI and Updatrr pass Meta’s rate through, so their message line is ₹1,760.70, ₹9,033.50 and ₹27,330.50.
+- **₹1,961,**: Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439; Starter’s is ₹1,988, ₹10,198 and ₹30,852..
+- **₹10,061**: Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439; Starter’s is ₹1,988, ₹10,198 and ₹30,852..
+- **₹30,439**: Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439; Starter’s is ₹1,988, ₹10,198 and ₹30,852..
+- **₹1,988,**: Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439; Starter’s is ₹1,988, ₹10,198 and ₹30,852..
+- **₹10,198**: Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439; Starter’s is ₹1,988, ₹10,198 and ₹30,852..
+- **₹30,852**: Interakt Growth’s message line is ₹1,961, ₹10,061 and ₹30,439; Starter’s is ₹1,988, ₹10,198 and ₹30,852..
+- **₹1,212**: At 500 orders, Interakt Growth costs ₹1,212 a month more than TopEdge AI Growth , both bought on the App Store.
+- **₹1,028**: Message rates add ₹1,028 of that..
+- **₹492**: It is ₹492 below TopEdge AI Growth at 500 orders..
+- **₹3,108**: On Interakt Growth it is ₹200 a month at 100 orders and ₹3,108 at 1,500..
+- **₹2,270**: Interakt’s Shopify Growth is ₹27,235.67 a year, or ₹2,270 a month.
+- **₹12,331**: At 500 orders that is about ₹12,331 a month ..
+- **₹2,868**: TopEdge AI Growth is $374 a year on the App Store, which Shopify estimates at ₹34,412.64, about ₹2,868 a month, so about ₹11,901 ..
+- **₹11,901**: TopEdge AI Growth is $374 a year on the App Store, which Shopify estimates at ₹34,412.64, about ₹2,868 a month, so about ₹11,901 ..
+- **₹2,711**: On our site it is ₹38,388 a year including GST, or ₹2,711 a month before GST, so about ₹11,745 ..
+- **₹11,745**: On our site it is ₹38,388 a year including GST, or ₹2,711 a month before GST, so about ₹11,745 ..
+- **30.4%**: It is a weaker fit when most of your volume is utility messages, where Growth runs 30.4% above Meta..
+- **₹13,834**: About ₹13,834 a month before GST at 500 orders with timed cart recovery on Interakt’s Shopify Growth plan, on our worked bill.
+- **₹10,061**: That is ₹3,772.51 for the plan plus ₹10,061 of messages at Interakt’s Growth rates, checked 17 December 2026.
+- **₹12,130**: Interakt Shopify Starter at the same volume is about ₹12,130.. . .
+- **₹94.90**: On Growth, every 1,000 marketing messages cost ₹94.90 more than Meta’s rate and every 1,000 utility messages ₹35 more.
+- **₹1,166,**: On 17 December 2026, quarterly web billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000.
+- **₹2,566**: On 17 December 2026, quarterly web billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000.
+- **₹3,500**: On 17 December 2026, quarterly web billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000.
+- **₹2,200**: On 17 December 2026, quarterly web billing works out to ₹1,166, ₹2,566 and ₹3,500 a month for Starter, Growth and Advanced, and yearly billing to ₹1,000, ₹2,200 and ₹3,000.
+- **₹2,270**: On the Shopify app, Growth is ₹27,235.67 a year, about ₹2,270 a month, against ₹3,772.51 billed monthly.. . .

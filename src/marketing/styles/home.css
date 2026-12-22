@@ -278,9 +278,7 @@
   background-size: 32px 32px;
 }
 
-.home-hero__board-mesh,
-.home-hero__board-veil,
-.home-hero__board-glow {
+.home-hero__board-mesh, .home-hero__board-veil, .home-hero__board-glow {
   display: none;
 }
 
@@ -289,8 +287,7 @@
   display: none;
 }
 
-.home-hero__board-spot::before,
-.home-hero__board-spot::after {
+.home-hero__board-spot::before, .home-hero__board-spot::after {
   display: none;
 }
 
@@ -349,21 +346,20 @@
   font-weight: 400;
   letter-spacing: -0.034em;
   line-height: 1;
-  color: #0c1222;
+  color: var(--hl-fg);
   /* Figma-style highlighter — soft lilac block, lightly rounded */
   padding: 0.12em 0.28em 0.16em;
   margin: 0 0.06em;
   border-radius: 0.35em;
   border: none;
-  background: #e4d4ff;
+  background: var(--hl-bg);
   box-shadow: none;
   isolation: isolate;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
 }
 
-.home-hero__title-brand::before,
-.home-hero__title-brand::after {
+.home-hero__title-brand::before, .home-hero__title-brand::after {
   content: none;
   display: none;
 }
@@ -401,8 +397,7 @@
   display: inline;
 }
 
-.home-hero__wa,
-.home-hero__shopify {
+.home-hero__wa, .home-hero__shopify {
   display: none;
 }
 
@@ -488,10 +483,7 @@
   box-sizing: border-box;
 }
 
-.home-hero__actions .mkt-btn-primary,
-.home-hero__actions .mkt-btn-ghost,
-.home-hero__actions .home-hero__shopify-btn,
-.home-hero__ghost {
+.home-hero__actions .mkt-btn-primary, .home-hero__actions .mkt-btn-ghost, .home-hero__actions .home-hero__shopify-btn, .home-hero__ghost {
   width: auto;
   min-width: 0;
   flex: 0 0 auto;
@@ -519,27 +511,7 @@
 }
 
 /* Dead hero ask / idle / flow / legacy journey — kept out of paint */
-.home-hero__ask,
-.home-hero__ask-shell,
-.home-hero__ask-field,
-.home-hero__ask-text,
-.home-hero__ask-send,
-.home-hero__ask-hint,
-.home-hero__status,
-.home-hero__menu,
-.home-hero__menu-item,
-.home-hero__connector,
-.home-hero__connector-line,
-.home-hero__connector-dot,
-.home-hero__idle-card,
-.home-hero__flow-card,
-.home-hero__proof,
-.home-hero__wa-card,
-.home-hero__journey-card,
-.home-hero__draft-bubble,
-.home-hero__send-panel,
-.hero-journey,
-.home-hero__board.is-menu-open .home-hero__bottom {
+.home-hero__ask, .home-hero__ask-shell, .home-hero__ask-field, .home-hero__ask-text, .home-hero__ask-send, .home-hero__ask-hint, .home-hero__status, .home-hero__menu, .home-hero__menu-item, .home-hero__connector, .home-hero__connector-line, .home-hero__connector-dot, .home-hero__idle-card, .home-hero__flow-card, .home-hero__proof, .home-hero__wa-card, .home-hero__journey-card, .home-hero__draft-bubble, .home-hero__send-panel, .hero-journey, .home-hero__board.is-menu-open .home-hero__bottom {
   display: none !important;
 }
 
@@ -557,8 +529,7 @@
 }
 
 @keyframes home-hero-ask-pulse {
-  0%,
-  100% {
+  0%, 100% {
     box-shadow:
       0 18px 36px -20px rgba(12, 18, 34, 0.28),
       0 0 0 1px rgba(255, 255, 255, 0.8) inset;
@@ -621,8 +592,7 @@
 }
 
 @keyframes home-hero-connector-dot {
-  0%,
-  100% {
+  0%, 100% {
     transform: translateY(0);
     opacity: 0.55;
   }
@@ -658,8 +628,7 @@
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-.home-hero__ask.is-open .home-hero__ask-field,
-.home-hero__ask-field:hover {
+.home-hero__ask.is-open .home-hero__ask-field, .home-hero__ask-field:hover {
   border-color: rgba(124, 58, 237, 0.28);
   box-shadow:
     0 20px 40px -18px rgba(124, 58, 237, 0.28),
@@ -683,7 +652,7 @@
 }
 
 .home-hero__ask-text.is-placeholder {
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .home-hero__ask-text.is-typing {
@@ -719,8 +688,7 @@
   pointer-events: none;
 }
 
-.home-hero__ask-hint,
-.home-hero__status {
+.home-hero__ask-hint, .home-hero__status {
   margin: 0.45rem 0 0;
   display: inline-flex;
   align-items: center;
@@ -792,14 +760,12 @@
   transition: background 0.12s ease;
 }
 
-.home-hero__menu-item:hover,
-.home-hero__menu-item:focus-visible {
+.home-hero__menu-item:hover, .home-hero__menu-item:focus-visible {
   background: #faf9ff;
   outline: none;
 }
 
-.home-hero__menu-icon,
-.home-hero__menu-copy {
+.home-hero__menu-icon, .home-hero__menu-copy {
   display: none;
 }
 
@@ -814,15 +780,14 @@
 .home-hero__menu-hint {
   font-size: 0.6875rem;
   font-weight: 400;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   line-height: 1.3;
   white-space: normal;
   overflow: visible;
   text-overflow: unset;
 }
 
-.home-hero__pills,
-.home-hero__pill {
+.home-hero__pills, .home-hero__pill {
   display: none;
 }
 
@@ -1032,8 +997,7 @@
   transition: background 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
 }
 
-.hero-journey__rail-node.is-on .hero-journey__rail-dot,
-.hero-journey__rail-node.is-done .hero-journey__rail-dot {
+.hero-journey__rail-node.is-on .hero-journey__rail-dot, .hero-journey__rail-node.is-done .hero-journey__rail-dot {
   background: #c4b5fd;
   box-shadow: 0 0 0 4px rgba(196, 181, 253, 0.28);
 }
@@ -1108,8 +1072,7 @@
 }
 
 @keyframes hero-journey-badge {
-  0%,
-  100% {
+  0%, 100% {
     transform: translateY(0);
   }
   50% {
@@ -1117,9 +1080,7 @@
   }
 }
 
-.hero-journey__cart,
-.hero-journey__ai-card,
-.hero-journey__win {
+.hero-journey__cart, .hero-journey__ai-card, .hero-journey__win {
   border-radius: 18px;
   background: linear-gradient(180deg, #fff 0%, #fbfaff 100%);
   border: 1px solid rgba(255, 255, 255, 0.7);
@@ -1139,7 +1100,7 @@
   gap: 0.45rem;
   font-size: 0.75rem;
   font-weight: 500;
-  color: #334155;
+  color: var(--mkt-body);
   margin-bottom: 0.75rem;
 }
 
@@ -1178,7 +1139,7 @@
 .hero-journey__pmeta {
   margin: 0.15rem 0 0;
   font-size: 0.6875rem;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .hero-journey__price {
@@ -1220,7 +1181,7 @@
   margin: 0.65rem 0 0;
   font-size: 0.75rem;
   font-weight: 500;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   text-decoration: line-through;
 }
 
@@ -1327,7 +1288,7 @@
   margin: 0;
   font-size: 0.8125rem;
   line-height: 1.5;
-  color: #334155;
+  color: var(--mkt-body);
 }
 
 .hero-journey__caret {
@@ -1352,7 +1313,7 @@
   border-radius: 9999px;
   font-size: 0.625rem;
   font-weight: 500;
-  color: #64748b;
+  color: var(--mkt-muted);
   background: #f1f5f9;
 }
 
@@ -1499,8 +1460,7 @@
 }
 
 @keyframes hero-journey-burst {
-  0%,
-  100% {
+  0%, 100% {
     opacity: 0.55;
     transform: scale(1);
   }
@@ -1560,7 +1520,7 @@
   position: relative;
   margin: 0.35rem 0 0;
   font-size: 0.8125rem;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .hero-journey__win-meta {
@@ -1580,28 +1540,16 @@
   gap: 0.3rem;
   font-size: 0.6875rem;
   font-weight: 500;
-  color: #475569;
+  color: var(--mkt-body-2);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .hero-journey__panel,
-  .hero-journey__caption,
-  .hero-journey__badge,
-  .hero-journey__fade-bar > span,
-  .hero-journey__bridge-node.is-pulse,
-  .hero-journey__bridge-path i,
-  .hero-journey__wa-in,
-  .hero-journey__wa-out--late,
-  .hero-journey__win-burst,
-  .hero-journey__win-check,
-  .hero-journey__rail-line.is-on::after,
-  .hero-journey__caret {
+  .hero-journey__panel, .hero-journey__caption, .hero-journey__badge, .hero-journey__fade-bar > span, .hero-journey__bridge-node.is-pulse, .hero-journey__bridge-path i, .hero-journey__wa-in, .hero-journey__wa-out--late, .hero-journey__win-burst, .hero-journey__win-check, .hero-journey__rail-line.is-on::after, .hero-journey__caret {
     animation: none !important;
   }
 }
 
-.home-hero__idle-card,
-.home-hero__flow-card {
+.home-hero__idle-card, .home-hero__flow-card {
   width: 100%;
   max-width: 400px;
   text-align: center;
@@ -1632,8 +1580,7 @@
 }
 
 @keyframes home-hero-card-float {
-  0%,
-  100% {
+  0%, 100% {
     transform: translateY(0);
   }
   50% {
@@ -1669,13 +1616,13 @@
   font-size: 0.75rem;
   font-weight: 500;
   letter-spacing: -0.01em;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .home-hero__idle-preview-sub {
   margin: 0.35rem 0 0;
   font-size: 0.75rem;
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .home-hero__idle-bubble {
@@ -1723,8 +1670,7 @@
   text-align: left;
 }
 
-.home-hero__idle-steps,
-.home-hero__flow-steps {
+.home-hero__idle-steps, .home-hero__flow-steps {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1732,13 +1678,12 @@
   margin-bottom: 0.75rem;
 }
 
-.home-hero__idle-steps > span:not(.home-hero__idle-sep),
-.home-hero__flow-steps > span:not(.home-hero__idle-sep) {
+.home-hero__idle-steps > span:not(.home-hero__idle-sep), .home-hero__flow-steps > span:not(.home-hero__idle-sep) {
   font-size: 0.625rem;
   font-weight: 600;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   padding: 0.22rem 0.55rem;
   border-radius: 9999px;
   background: #f8fafc;
@@ -1746,8 +1691,7 @@
   transition: color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 
-.home-hero__idle-steps > span.is-on,
-.home-hero__flow-steps > span.is-on {
+.home-hero__idle-steps > span.is-on, .home-hero__flow-steps > span.is-on {
   color: #7c3aed;
   background: #f5f3ff;
   box-shadow: 0 0 0 1px rgba(124, 58, 237, 0.2) inset, 0 2px 4px rgba(124, 58, 237, 0.08);
@@ -1784,7 +1728,7 @@
   max-width: 28ch;
   font-size: 0.8125rem;
   line-height: 1.5;
-  color: #64748b;
+  color: var(--mkt-muted);
   font-weight: 400;
   text-align: center;
 }
@@ -1805,7 +1749,7 @@
   gap: 0.35rem;
   font-size: 0.6875rem;
   font-weight: 400;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .home-hero__flow-card {
@@ -1838,13 +1782,13 @@
 .home-hero__flow-line--draft {
   margin: 0;
   min-height: 2.2em;
-  color: #334155;
+  color: var(--mkt-body);
   font-size: 0.8125rem;
   line-height: 1.45;
 }
 
 .home-hero__draft-wait {
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .home-hero__flow-bar {
@@ -1991,9 +1935,7 @@
 }
 
 @keyframes home-hero-dot {
-  0%,
-  80%,
-  100% {
+  0%, 80%, 100% {
     opacity: 0.25;
     transform: translateY(0);
   }
@@ -2014,7 +1956,7 @@
   margin: 0.25rem 0 0;
   font-size: 0.75rem;
   line-height: 1.45;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .home-hero__send-row {
@@ -2036,9 +1978,7 @@
   }
 }
 
-.home-hero__stagger-1,
-.home-hero__stagger-2,
-.home-hero__stagger-3 {
+.home-hero__stagger-1, .home-hero__stagger-2, .home-hero__stagger-3 {
   animation: home-hero-stagger 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
@@ -2108,9 +2048,7 @@
   display: none;
 }
 
-.home-hero__wa-card,
-.home-hero__mini-card,
-.home-hero__journey-card {
+.home-hero__wa-card, .home-hero__mini-card, .home-hero__journey-card {
   width: 100%;
   max-width: 340px;
   text-align: left;
@@ -2190,7 +2128,7 @@
 .home-hero__journey-rail p {
   margin: 0.15rem 0 0;
   font-size: 0.6875rem;
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .home-hero__policy {
@@ -2203,7 +2141,7 @@
   border-radius: 12px;
   background: #f8fafc;
   font-size: 0.6875rem;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .home-hero__policy strong {
@@ -2250,7 +2188,7 @@
   background: #f8fafc;
   font-size: 0.75rem;
   line-height: 1.4;
-  color: #334155;
+  color: var(--mkt-body);
 }
 
 .home-hero__product {
@@ -2295,7 +2233,7 @@
   border-radius: 12px;
   background: #f5f3ff;
   font-size: 0.6875rem;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .home-hero__wa-foot strong {
@@ -2304,8 +2242,7 @@
   color: #7c3aed;
 }
 
-.home-hero__chat-in,
-.home-hero__chat-out {
+.home-hero__chat-in, .home-hero__chat-out {
   margin: 0.45rem 0 0;
   padding: 0.45rem 0.6rem;
   font-size: 0.6875rem;
@@ -2315,7 +2252,7 @@
 .home-hero__chat-in {
   border-radius: 10px 10px 10px 4px;
   background: #f1f5f9;
-  color: #334155;
+  color: var(--mkt-body);
 }
 
 .home-hero__chat-out {
@@ -2339,7 +2276,7 @@
   border-radius: 8px;
   background: #faf9ff;
   font-size: 0.625rem;
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .home-hero__stat-rows strong {
@@ -2366,10 +2303,7 @@
   max-width: 320px;
 }
 
-.home-hero__journey-steps,
-.home-hero__j-step,
-.home-hero__j-line,
-.home-hero__j-clock {
+.home-hero__journey-steps, .home-hero__j-step, .home-hero__j-line, .home-hero__j-clock {
   display: none;
 }
 
@@ -2411,7 +2345,7 @@
 }
 
 .home-trust-logos--on-stage .home-trust-logos__label {
-  color: #475569;
+  color: var(--mkt-body-2);
   margin-bottom: 0.75rem;
   font-weight: 500;
   letter-spacing: 0.14em;
@@ -2490,7 +2424,7 @@
   font-weight: 500;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #94a3b8;
+  color: var(--mkt-faint);
 }
 
 .home-trust-logos__item:hover {
@@ -2532,33 +2466,15 @@
     -webkit-mask-image: none;
   }
 
-  .home-hero__board-glow,
-  .home-hero__board-mesh,
-  .home-hero__board-veil,
-  .home-hero__proof,
-  .home-hero__menu,
-  .home-hero__result-in,
-  .home-hero__idle-card,
-  .home-hero__flow-card,
-  .home-hero__idle-card--live,
-  .home-hero__ask.is-pulse .home-hero__ask-field,
-  .home-hero__connector-line,
-  .home-hero__connector-dot,
-  .home-hero__idle-preview-panel {
+  .home-hero__board-glow, .home-hero__board-mesh, .home-hero__board-veil, .home-hero__proof, .home-hero__menu, .home-hero__result-in, .home-hero__idle-card, .home-hero__flow-card, .home-hero__idle-card--live, .home-hero__ask.is-pulse .home-hero__ask-field, .home-hero__connector-line, .home-hero__connector-dot, .home-hero__idle-preview-panel {
     animation: none;
   }
 
-  .home-hero__caret,
-  .home-hero__send-pulse::after,
-  .home-hero__send-dots i,
-  .home-hero__stagger-1,
-  .home-hero__stagger-2,
-  .home-hero__stagger-3 {
+  .home-hero__caret, .home-hero__send-pulse::after, .home-hero__send-dots i, .home-hero__stagger-1, .home-hero__stagger-2, .home-hero__stagger-3 {
     animation: none;
   }
 
-  .home-hero__board-mesh,
-  .home-hero__board-veil {
+  .home-hero__board-mesh, .home-hero__board-veil {
     display: none;
   }
 
@@ -2708,10 +2624,7 @@
     flex-wrap: nowrap;
   }
 
-  .home-hero__actions .mkt-btn-primary,
-  .home-hero__actions .mkt-btn-ghost,
-  .home-hero__actions .home-hero__shopify-btn,
-  .home-hero__ghost {
+  .home-hero__actions .mkt-btn-primary, .home-hero__actions .mkt-btn-ghost, .home-hero__actions .home-hero__shopify-btn, .home-hero__ghost {
     width: auto;
     min-width: 0;
     min-height: 2.35rem;
@@ -2748,8 +2661,8 @@
     padding: 0;
     /* tight under CTAs — leftover height goes into the shot, not blank margin */
     margin: 0.5rem auto 0;
-    max-width: 100%;
     width: 100%;
+    max-width: 100%;
   }
 
   .home-trust-logos--on-stage .home-trust-logos__label {
@@ -2834,8 +2747,7 @@
     height: 2.1rem;
   }
 
-  .home-hero__ask-hint,
-  .home-hero__status {
+  .home-hero__ask-hint, .home-hero__status {
     margin-top: 0.55rem;
     font-size: 0.6875rem;
     padding: 0 0.25rem;
@@ -2868,21 +2780,18 @@
     margin-top: 1rem;
   }
 
-  .home-hero__idle-card,
-  .home-hero__flow-card {
+  .home-hero__idle-card, .home-hero__flow-card {
     max-width: 100%;
     width: 100%;
     border-radius: 16px;
     padding: 0.95rem 1rem 0.9rem;
   }
 
-  .home-hero__idle-title,
-  .home-hero__flow-title {
+  .home-hero__idle-title, .home-hero__flow-title {
     font-size: 0.875rem;
   }
 
-  .home-hero__idle-body,
-  .home-hero__flow-line {
+  .home-hero__idle-body, .home-hero__flow-line {
     font-size: 0.75rem;
     line-height: 1.45;
   }
@@ -2897,9 +2806,7 @@
     gap: 0.5rem;
   }
 
-  .home-hero__wa-card,
-  .home-hero__mini-card,
-  .home-hero__journey-card {
+  .home-hero__wa-card, .home-hero__mini-card, .home-hero__journey-card {
     max-width: 100%;
   }
 
@@ -2917,22 +2824,43 @@
     letter-spacing: 0.12em;
   }
 
+  /* Five marks fit a phone row. Stop the marquee and centre them: the scroll
+     was slicing the first and last logo mid-letter at every frame, and a 6%
+     mask at 360px is 21px of fade, which reads as a broken image rather than
+     as motion. The clones are hidden so no mark is announced twice. */
+  .home-trust-logos__viewport {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
   .home-trust-logos__track {
-    gap: 2.75rem;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.45rem 0.95rem;
+    animation: none;
+  }
+
+  .home-trust-logos__item[aria-hidden='true'] {
+    display: none;
+  }
+
+  .home-trust-logos--on-stage .home-trust-logos__item {
+    padding: 0.3rem 0.2rem;
+    min-width: 0;
   }
 
   .home-trust-logos--on-stage .home-trust-logos__item img {
-    height: 18px;
+    height: 15px;
     width: auto;
-    max-width: 100px;
+    max-width: 68px;
   }
 
   .home-hero__ask-text {
     white-space: nowrap;
   }
 
-  .home-hero__ask-text.is-typing,
-  .home-hero__ask-text:not(.is-placeholder) {
+  .home-hero__ask-text.is-typing, .home-hero__ask-text:not(.is-placeholder) {
     white-space: normal;
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -2986,10 +2914,7 @@
     gap: 0.4rem;
   }
 
-  .home-hero__actions .mkt-btn-primary,
-  .home-hero__actions .mkt-btn-ghost,
-  .home-hero__actions .home-hero__shopify-btn,
-  .home-hero__ghost {
+  .home-hero__actions .mkt-btn-primary, .home-hero__actions .mkt-btn-ghost, .home-hero__actions .home-hero__shopify-btn, .home-hero__ghost {
     width: auto;
     justify-content: center;
     min-height: 2.25rem;
@@ -3287,7 +3212,7 @@
   font-weight: 500;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   margin-bottom: 1.5rem;
 }
 
@@ -3306,7 +3231,7 @@
   gap: 0.5rem;
   font-size: 0.9375rem;
   font-weight: 500;
-  color: #475569;
+  color: var(--mkt-body-2);
 }
 
 .home-trust-pill__dot {
@@ -3402,7 +3327,7 @@
   max-width: 40rem;
   font-size: 1.0625rem;
   line-height: 1.55;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .home-block__cta {
@@ -3531,7 +3456,7 @@
   margin-top: 1.25rem;
   font-size: 1.0625rem;
   line-height: 1.7;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .home-story__list {
@@ -3544,7 +3469,7 @@
   display: flex;
   gap: 0.75rem;
   font-size: 0.9375rem;
-  color: #475569;
+  color: var(--mkt-body-2);
   line-height: 1.5;
 }
 
@@ -3661,7 +3586,7 @@
   font-weight: 500;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #94a3b8;
+  color: var(--mkt-faint);
   margin-bottom: 4px;
 }
 
@@ -3779,7 +3704,7 @@
   max-width: 26rem;
   font-size: 1.0625rem;
   line-height: 1.55;
-  color: #64748b;
+  color: var(--mkt-muted);
   overflow-wrap: anywhere;
 }
 
@@ -3835,9 +3760,7 @@
 }
 
 /* ——— Sticky moment showcases (tilted raised cards + overhang) ——— */
-.home-sticky__right,
-.home-sticky__scene,
-.home-sticky__scene.is-active {
+.home-sticky__right, .home-sticky__scene, .home-sticky__scene.is-active {
   overflow: visible;
 }
 
@@ -3955,18 +3878,15 @@
   padding: 1.75rem 0 0.5rem;
   overflow: visible;
   /* Brand highlight only — media cards use a shared neutral frame */
-  --moment-highlight-bg: #e4d4ff;
+  --moment-highlight-bg: var(--hl-bg);
   --moment-highlight-fg: #7c3aed;
+  color: var(--hl-fg);
 }
 
-.home-sticky__moment[data-glow='violet'],
-.home-sticky__moment[data-glow='emerald'],
-.home-sticky__moment[data-glow='sky'],
-.home-sticky__moment[data-glow='amber'],
-.home-sticky__moment[data-glow='rose'],
-.home-sticky__moment[data-glow='indigo'] {
-  --moment-highlight-bg: #e4d4ff;
+.home-sticky__moment[data-glow='violet'], .home-sticky__moment[data-glow='emerald'], .home-sticky__moment[data-glow='sky'], .home-sticky__moment[data-glow='amber'], .home-sticky__moment[data-glow='rose'], .home-sticky__moment[data-glow='indigo'] {
+  --moment-highlight-bg: var(--hl-bg);
   --moment-highlight-fg: #7c3aed;
+  color: var(--hl-fg);
 }
 
 .home-sticky__moment-scene {
@@ -3992,8 +3912,7 @@
   display: none;
 }
 
-.home-sticky__moment-scene .demo-video-glow,
-.home-sticky__moment-scene .demo-pixel {
+.home-sticky__moment-scene .demo-video-glow, .home-sticky__moment-scene .demo-pixel {
   position: relative;
   z-index: 1;
   transform: none;
@@ -4007,14 +3926,12 @@
 }
 
 /* Pixel panel — no ambient pink/amber wash under the card */
-.home-sticky__moment[data-story='website-pixel'] .home-sticky__moment-scene::before,
-.home-sticky__moment[data-story='website-pixel'] .home-sticky__moment-scene::after {
+.home-sticky__moment[data-story='website-pixel'] .home-sticky__moment-scene::before, .home-sticky__moment[data-story='website-pixel'] .home-sticky__moment-scene::after {
   content: none;
   display: none;
 }
 
-.home-sticky__moment-scene .demo-video-glow::before,
-.home-sticky__moment-scene .demo-video-glow::after {
+.home-sticky__moment-scene .demo-video-glow::before, .home-sticky__moment-scene .demo-video-glow::after {
   content: none;
   display: none;
 }
@@ -4028,15 +3945,21 @@
   overflow: hidden;
 }
 
-.home-sticky__moment-scene .demo-video-glow__el,
-.home-sticky__moment-scene .demo-video-glow__still,
-.home-sticky__moment-scene .demo-video-glow__poster {
+.home-sticky__moment-scene .demo-video-glow__el, .home-sticky__moment-scene .demo-video-glow__still, .home-sticky__moment-scene .demo-video-glow__poster {
   border-radius: 0;
 }
 
 @media (max-width: 720px) {
   .home-sticky__moment-scene .demo-video-glow__frame {
     border-radius: 18px;
+  }
+}
+
+@media (max-width: 900px) {
+  .home-sticky__moment-scene .demo-video-glow.demo-video-glow--portrait-m {
+    width: min(100%, 520px);
+    max-width: 520px;
+    margin-inline: auto;
   }
 }
 
@@ -4063,18 +3986,14 @@
   pointer-events: auto;
 }
 
-.home-sticky--moments-static .home-sticky__frame-layer,
-.home-sticky--moments-static .home-sticky__copy-layer,
-.home-sticky--moments-static .home-sticky__static-copy,
-.home-sticky--moments-static .home-sticky__moment-scene {
+.home-sticky--moments-static .home-sticky__frame-layer, .home-sticky--moments-static .home-sticky__copy-layer, .home-sticky--moments-static .home-sticky__static-copy, .home-sticky--moments-static .home-sticky__moment-scene {
   filter: none !important;
   transform: none !important;
   opacity: 1 !important;
   will-change: auto !important;
 }
 
-.home-sticky__static-card,
-.home-sticky__static-card-inner {
+.home-sticky__static-card, .home-sticky__static-card-inner {
   display: contents;
 }
 
@@ -4096,14 +4015,64 @@
 
 .home-sticky--moments .home-sticky__static-copy .home-sticky__body {
   margin-top: 0.7rem;
-  color: #475569;
+  color: var(--mkt-body-2);
   font-size: 1.05rem;
   line-height: 1.5;
   max-width: 34rem;
 }
 
+/* A filled pill, the same one the hero uses. A violet text link with an
+   arrow is a "learn more", and these are the page's nine chances to send
+   someone into the product. */
 .home-sticky--moments .home-sticky__static-copy .home-sticky__cta {
-  display: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+  min-height: 3rem;
+  padding: 0 1.5rem;
+  border-radius: 999px;
+  background: var(--mkt-violet, #7c3aed);
+  color: #fff;
+  font-size: 0.975rem;
+  font-weight: 550;
+  letter-spacing: -0.012em;
+  text-decoration: none;
+  box-shadow:
+    0 1px 2px rgba(46, 16, 101, 0.18),
+    0 12px 26px -16px rgba(124, 58, 237, 0.65);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.home-sticky--moments .home-sticky__static-copy .home-sticky__cta svg {
+  flex: none;
+  transition: transform 0.2s ease;
+}
+
+.home-sticky--moments .home-sticky__static-copy .home-sticky__cta:hover {
+  background: #6d28d9;
+  transform: translateY(-1px);
+  box-shadow:
+    0 2px 4px rgba(46, 16, 101, 0.2),
+    0 16px 32px -16px rgba(124, 58, 237, 0.7);
+}
+
+.home-sticky--moments .home-sticky__static-copy .home-sticky__cta:hover svg {
+  transform: translateX(3px);
+}
+
+.home-sticky--moments .home-sticky__static-copy .home-sticky__cta:focus-visible {
+  outline: 2px solid #8b5cf6;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-sticky--moments .home-sticky__static-copy .home-sticky__cta,
+  .home-sticky--moments .home-sticky__static-copy .home-sticky__cta:hover,
+  .home-sticky--moments .home-sticky__static-copy .home-sticky__cta:hover svg {
+    transform: none;
+  }
 }
 
 .home-sticky--static .home-sticky__title {
@@ -4118,9 +4087,9 @@
 }
 
 .home-sticky__title-accent {
-  color: var(--moment-highlight-fg, #7c3aed);
+  color: var(--hl-fg);
   font-weight: 500;
-  background: var(--moment-highlight-bg, #e4d4ff);
+  background: var(--moment-highlight-bg, var(--hl-bg));
   border-radius: 0.4em;
   padding: 0.12em 0.3em 0.16em;
   box-decoration-break: clone;
@@ -4137,13 +4106,25 @@
   display: none;
 }
 
+/* Job eyebrow over each feature moment: Recover revenue, Protect COD orders,
+   Support customers, Know your profit. */
+.home-sticky__job {
+  margin: 0;
+  text-align: center;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--moment-highlight-fg, #7c3aed);
+}
+
 .home-sticky--static .home-sticky__body {
   max-width: 32rem;
   margin: 0.95rem auto 0;
   text-align: center;
   font-size: 1.0625rem;
   line-height: 1.55;
-  color: #64748b;
+  color: var(--mkt-muted);
 }
 
 .home-sticky--static .home-sticky__cta {
@@ -4346,8 +4327,7 @@
     height: auto;
   }
 
-  .home-sticky__pin,
-  .home-sticky--static {
+  .home-sticky__pin, .home-sticky--static {
     border-radius: 20px 20px 0 0;
   }
 
@@ -4424,10 +4404,7 @@
 }
 
 /* ——— Chaos → white wash → ROI bridge ——— */
-/* Center brand — dramatic scale zoom, clipped by pin; wash covers the peak */
-
-/* ——— Homepage recovery compare band (Bento-42 style) ——— */
-.home-roi {
+/* Center brand — dramatic scale zoom {
   position: relative;
   z-index: 3;
   isolation: isolate;
@@ -4438,1154 +4415,8 @@
   background: #ffffff;
 }
 
-.home-roi__inner--bento {
-  position: relative;
-  z-index: 1;
-  width: min(100%, 820px);
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 1.75rem;
-}
-
-.home-roi__intro {
-  text-align: center;
-  max-width: min(100%, 46rem);
-}
-
-.home-roi__eyebrow {
-  margin: 0;
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #8b5cf6;
-}
-
-.home-roi__title {
-  margin: 0.75rem 0 0;
-  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
-  font-weight: 400;
-  letter-spacing: -0.03em;
-  line-height: 1.28;
-  color: #0c1222;
-}
-
-@media (min-width: 900px) {
-  .home-roi__title {
-    white-space: nowrap;
-    font-size: clamp(1.55rem, 2.15vw, 1.85rem);
-  }
-}
-
-.home-roi__title .roi-brand {
-  display: inline;
-  padding: 0.08em 0.28em 0.12em;
-  border-radius: 0.45em;
-  background: #ede9fe;
-  color: #0c1222;
-  font-weight: 450;
-  white-space: nowrap;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
-.home-roi__title .roi-brand span {
-  color: #6d28d9;
-}
-
-.home-roi__sub {
-  margin: 0.85rem 0 0;
-  font-size: 0.95rem;
-  font-weight: 400;
-  line-height: 1.55;
-  color: #64748b;
-}
-
-.home-roi__bento {
-  width: 100%;
-  border-radius: 1.5rem;
-  overflow: hidden;
-  background: #fff;
-  border: 1px solid #e8e8ee;
-  box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.9) inset,
-    0 24px 48px -28px rgba(91, 33, 182, 0.22),
-    0 8px 20px -12px rgba(15, 23, 42, 0.08);
-}
-
-.home-roi__stage {
-  position: relative;
-  height: clamp(18.5rem, 44vw, 22.5rem);
-  user-select: none;
-  touch-action: none;
-  cursor: ew-resize;
-  background:
-    linear-gradient(90deg, rgba(241, 245, 249, 0.95) 0%, rgba(248, 250, 252, 0.7) 46%, rgba(245, 241, 255, 0.95) 100%);
-  overflow: hidden;
-}
-
-/* Blurred peeks under the sharp clipped panes */
-.home-roi__ghost {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  padding: 1.15rem 1.2rem 1.25rem;
-  box-sizing: border-box;
-  pointer-events: none;
-  user-select: none;
-  filter: blur(7px) saturate(0.85);
-  opacity: 0.5;
-  transform: translateZ(0);
-}
-
-.home-roi__ghost--before {
-  background: linear-gradient(165deg, rgba(238, 242, 246, 0.55) 0%, rgba(247, 248, 250, 0.35) 55%, transparent 100%);
-}
-
-.home-roi__ghost--after {
-  background: linear-gradient(205deg, transparent 0%, rgba(245, 241, 255, 0.4) 45%, rgba(235, 228, 255, 0.55) 100%);
-}
-
-.home-roi__pane {
-  position: absolute;
-  inset: 0;
-  padding: 1.15rem 1.2rem 1.25rem;
-  box-sizing: border-box;
-  backface-visibility: hidden;
-  transform: translateZ(0);
-  /* Transparent shell so blurred peeks show on the empty half */
-  background: transparent;
-}
-
-.home-roi__pane--before {
-  z-index: 2;
-  background: linear-gradient(
-    105deg,
-    rgba(247, 248, 250, 0.94) 0%,
-    rgba(247, 248, 250, 0.88) 42%,
-    rgba(247, 248, 250, 0.2) 68%,
-    transparent 100%
-  );
-}
-
-.home-roi__pane--after {
-  z-index: 3;
-  background: linear-gradient(
-    255deg,
-    transparent 0%,
-    rgba(245, 241, 255, 0.2) 32%,
-    rgba(245, 241, 255, 0.9) 58%,
-    rgba(235, 228, 255, 0.96) 100%
-  );
-  will-change: clip-path;
-}
-
-.home-roi__badge {
-  position: absolute;
-  top: 0.95rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.34rem 0.72rem;
-  border-radius: 999px;
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.01em;
-  z-index: 3;
-  backdrop-filter: blur(8px);
-  max-width: calc(50% - 1.5rem);
-}
-
-.home-roi__badge--before {
-  left: 1rem;
-  color: #475569;
-  background: rgba(255, 255, 255, 0.92);
-  border: 1px solid #e2e8f0;
-}
-
-.home-roi__badge--after {
-  left: auto;
-  right: 1rem;
-  color: #5b21b6;
-  background: rgba(255, 255, 255, 0.95);
-  border: 1px solid rgba(167, 139, 250, 0.5);
-  letter-spacing: 0.02em;
-}
-
-.home-roi__badge-logo {
-  width: 1rem;
-  height: 1rem;
-  border-radius: 999px;
-  object-fit: cover;
-  flex-shrink: 0;
-  box-shadow: 0 0 0 1px rgba(124, 58, 237, 0.15);
-}
-
-.home-roi__pane-body {
-  margin-top: 2.45rem;
-  max-width: min(19rem, 48%);
-  padding: 0.85rem 0.9rem 0.9rem;
-  border-radius: 1rem;
-  background: rgba(255, 255, 255, 0.78);
-  border: 1px solid rgba(226, 232, 240, 0.85);
-  box-shadow: 0 10px 28px -22px rgba(15, 23, 42, 0.35);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-.home-roi__pane-body--before {
-  margin-left: 0;
-  margin-right: auto;
-  text-align: left;
-}
-
-.home-roi__pane-body--after {
-  margin-left: auto;
-  margin-right: 0;
-  text-align: left;
-  background: rgba(255, 255, 255, 0.84);
-  border-color: rgba(196, 181, 253, 0.45);
-}
-
-.home-roi__metric-label {
-  margin: 0;
-  font-size: 0.75rem;
-  font-weight: 450;
-  color: #94a3b8;
-}
-
-.home-roi__metric-value {
-  margin: 0.2rem 0 0;
-  font-size: clamp(1.65rem, 3.5vw, 2rem);
-  font-weight: 500;
-  letter-spacing: -0.035em;
-  color: #0c1222;
-  line-height: 1.1;
-  font-variant-numeric: tabular-nums;
-}
-
-.home-roi__metric-value--muted {
-  color: #94a3b8;
-  font-weight: 450;
-}
-
-.home-roi__metric-note {
-  margin: 0.35rem 0 0;
-  font-size: 0.72rem;
-  line-height: 1.4;
-  color: #94a3b8;
-}
-
-.home-roi__metric-row {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.75rem;
-}
-
-.home-roi__lift {
-  flex-shrink: 0;
-  margin-top: 0.15rem;
-  padding: 0.28rem 0.6rem;
-  border-radius: 999px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: #065f46;
-  background: #d1fae5;
-  border: 1px solid #a7f3d0;
-}
-
-.home-roi__mini-chart {
-  margin-top: 0.85rem;
-  padding: 0.7rem 0.7rem 0.55rem;
-  border-radius: 0.8rem;
-  background: rgba(248, 250, 252, 0.9);
-  border: 1px solid rgba(226, 232, 240, 0.95);
-}
-
-.home-roi__mini-chart--wire {
-  background: rgba(248, 250, 252, 0.55);
-  border-style: dashed;
-  border-color: #cbd5e1;
-}
-
-.home-roi__mini-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 0.5rem;
-  font-size: 0.68rem;
-  color: #94a3b8;
-  margin-bottom: 0.55rem;
-}
-
-.home-roi__mini-head-value {
-  font-weight: 600;
-  font-size: 0.78rem;
-  letter-spacing: -0.02em;
-  color: #0c1222;
-  font-variant-numeric: tabular-nums;
-}
-
-.home-roi__mini-chart--wire .home-roi__mini-head-value {
-  color: #64748b;
-  font-weight: 500;
-}
-
-.home-roi__mini-bars {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 0.35rem;
-  align-items: end;
-  height: 4.5rem;
-}
-
-.home-roi__bar {
-  position: relative;
-  display: block;
-  width: 100%;
-  max-width: 0.9rem;
-  margin: 0 auto;
-  padding: 0;
-  border: 0;
-  border-radius: 5px 5px 2px 2px;
-  background: #ddd6fe;
-  min-height: 0.35rem;
-  cursor: pointer;
-  transition:
-    background 0.18s ease,
-    transform 0.18s ease,
-    box-shadow 0.18s ease;
-  -webkit-tap-highlight-color: transparent;
-}
-
-.home-roi__bar:hover,
-.home-roi__bar:focus-visible {
-  transform: translateY(-2px);
-  outline: none;
-  box-shadow: 0 6px 12px -8px rgba(91, 33, 182, 0.55);
-}
-
-.home-roi__bar.is-hot {
-  background: linear-gradient(180deg, #a78bfa, #7c3aed);
-  box-shadow: 0 8px 14px -10px rgba(91, 33, 182, 0.65);
-}
-
-.home-roi__bar.is-wire {
-  background: transparent;
-  border: 1.5px dashed #cbd5e1;
-  border-radius: 5px;
-  box-shadow: none;
-}
-
-.home-roi__bar.is-wire.is-hot,
-.home-roi__bar.is-wire:hover,
-.home-roi__bar.is-wire:focus-visible {
-  background: rgba(148, 163, 184, 0.18);
-  border-color: #94a3b8;
-  box-shadow: none;
-}
-
-.home-roi__mini-axis {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  margin-top: 0.4rem;
-  font-size: 0.6rem;
-  color: #94a3b8;
-  text-align: center;
-}
-
-.home-roi__mini-axis .is-active {
-  color: #7c3aed;
-  font-weight: 600;
-}
-
-.home-roi__divider {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 0;
-  z-index: 5;
-  transform: translateX(-50%);
-  pointer-events: none;
-}
-
-.home-roi__divider::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 50%;
-  width: 2px;
-  margin-left: -1px;
-  background: #7c3aed;
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.85), 0 0 18px rgba(124, 58, 237, 0.28);
-}
-
-.home-roi__handle {
-  pointer-events: auto;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 2.55rem;
-  height: 2.55rem;
-  border-radius: 999px;
-  border: 2.5px solid #fff;
-  background: #7c3aed;
-  color: #fff;
-  box-shadow:
-    0 8px 22px -8px rgba(91, 33, 182, 0.55),
-    0 2px 6px rgba(15, 23, 42, 0.12);
-  cursor: ew-resize;
-  display: grid;
-  place-items: center;
-  padding: 0;
-  transition: background 0.15s ease, box-shadow 0.15s ease;
-}
-
-.home-roi__handle:hover,
-.home-roi__handle:focus-visible {
-  background: #6d28d9;
-  outline: none;
-  box-shadow:
-    0 10px 26px -8px rgba(91, 33, 182, 0.6),
-    0 0 0 3px rgba(124, 58, 237, 0.2);
-}
-
-.home-roi__handle-icon {
-  font-size: 0.85rem;
-  font-weight: 600;
-  letter-spacing: -0.08em;
-  line-height: 1;
-}
-
-.home-roi__foot {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.25rem;
-  flex-wrap: wrap;
-  padding: 1.25rem 1.35rem 1.35rem;
-  background: linear-gradient(180deg, #faf8ff 0%, #ffffff 100%);
-  border-top: 1px solid #f1eef8;
-}
-
-.home-roi__foot-copy {
-  flex: 1 1 14rem;
-  min-width: 0;
-}
-
-.home-roi__foot-title {
-  margin: 0;
-  font-size: 1.05rem;
-  font-weight: 500;
-  letter-spacing: -0.025em;
-  color: #0c1222;
-}
-
-.home-roi__foot-sub {
-  margin: 0.4rem 0 0;
-  font-size: 0.88rem;
-  line-height: 1.5;
-  color: #64748b;
-  max-width: 28rem;
-}
-
-.home-roi__foot-actions {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem 1rem;
-  flex-wrap: wrap;
-}
-
-.home-roi__pct {
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  line-height: 1.15;
-}
-
-.home-roi__pct strong {
-  font-size: 1.15rem;
-  font-weight: 500;
-  letter-spacing: -0.03em;
-  color: #6d28d9;
-  font-variant-numeric: tabular-nums;
-}
-
-.home-roi__pct span {
-  font-size: 0.68rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #94a3b8;
-}
-
-.home-roi__cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  min-height: 2.55rem;
-  padding: 0 1.2rem;
-  border-radius: 999px;
-  background: #7c3aed;
-  color: #fff;
-  font-size: 0.9rem;
-  font-weight: 450;
-  text-decoration: none;
-  box-shadow: none;
-  transition: background 0.18s ease;
-}
-
-.home-roi__cta:hover {
-  background: #6d28d9;
-}
-
-@media (max-width: 640px) {
-  .home-roi {
-    padding: 3.25rem 1rem 3.5rem;
-  }
-
-  .home-roi__inner--bento {
-    gap: 1.35rem;
-  }
-
-  .home-roi__title {
-    font-size: clamp(1.28rem, 5.6vw, 1.55rem);
-  }
-
-  .home-roi__sub {
-    margin-top: 0.7rem;
-    font-size: 0.875rem;
-    padding: 0 0.15rem;
-  }
-
-  .home-roi__bento {
-    border-radius: 1.25rem;
-  }
-
-  .home-roi__stage {
-    height: min(19.5rem, 62vw);
-    min-height: 17.5rem;
-  }
-
-  .home-roi__pane,
-  .home-roi__ghost {
-    padding: 0.95rem 0.85rem 1rem;
-  }
-
-  .home-roi__ghost {
-    filter: blur(5px) saturate(0.9);
-    opacity: 0.45;
-  }
-
-  .home-roi__badge {
-    top: 0.75rem;
-    padding: 0.28rem 0.55rem;
-    font-size: 0.625rem;
-    max-width: calc(50% - 1.1rem);
-  }
-
-  .home-roi__badge--before {
-    left: 0.75rem;
-  }
-
-  .home-roi__badge--after {
-    right: 0.75rem;
-  }
-
-  .home-roi__pane-body {
-    margin-top: 2.1rem;
-    max-width: min(15.5rem, 52%);
-    padding: 0.7rem 0.7rem 0.75rem;
-    border-radius: 0.85rem;
-  }
-
-  .home-roi__pane--after .home-roi__pane-body,
-  .home-roi__pane-body--after {
-    margin-left: auto;
-  }
-
-  .home-roi__metric-value {
-    font-size: clamp(1.35rem, 6.5vw, 1.65rem);
-  }
-
-  .home-roi__metric-note {
-    font-size: 0.68rem;
-  }
-
-  .home-roi__mini-chart {
-    margin-top: 0.75rem;
-    padding: 0.55rem 0.6rem 0.5rem;
-    border-radius: 0.75rem;
-  }
-
-  .home-roi__handle {
-    width: 2.35rem;
-    height: 2.35rem;
-  }
-
-  /* Stack tight — kill the empty band from desktop flex-basis */
-  .home-roi__foot {
-    flex-direction: column;
-    align-items: stretch;
-    justify-content: flex-start;
-    gap: 0.95rem;
-    padding: 1rem 1rem 1.05rem;
-  }
-
-  .home-roi__foot-copy {
-    flex: 0 0 auto;
-    width: 100%;
-  }
-
-  .home-roi__foot-title {
-    font-size: 0.98rem;
-  }
-
-  .home-roi__foot-sub {
-    margin-top: 0.3rem;
-    font-size: 0.8125rem;
-    max-width: none;
-  }
-
-  .home-roi__foot-actions {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.65rem;
-    width: 100%;
-    flex-wrap: nowrap;
-  }
-
-  .home-roi__pct {
-    align-items: flex-start;
-    flex: 0 1 auto;
-    min-width: 0;
-  }
-
-  .home-roi__cta {
-    flex: 0 0 auto;
-    min-height: 2.35rem;
-    padding: 0 0.95rem;
-    font-size: 0.8125rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .home-roi__handle {
-    transition: none;
-  }
-
-  .home-roi__ghost {
-    filter: blur(4px);
-  }
-
-  .home-roi__bar {
-    transition: none;
-  }
-}
-
-/* Legacy hooks kept harmless if referenced elsewhere */
-.home-roi-lab,
-.home-roi-lab__glass {
-  all: unset;
-  display: contents;
-}
-
 /* ——— Sticky scroll pricing stage ——— */
 /* Apple-style frosted glass — light, blurred, luminous (not dark) */
-
-/* ——— Testimonials badge stack ——— */
-.home-voices {
-  position: relative;
-  isolation: isolate;
-  padding: clamp(4.75rem, 9vw, 7.5rem) 1.25rem clamp(5.5rem, 10vw, 8.5rem);
-  overflow: visible;
-  background: transparent;
-}
-
-.home-voices--bare {
-  background: transparent;
-  padding-top: clamp(3.5rem, 6vw, 5rem);
-}
-
-.home-voices__grid-bg {
-  pointer-events: none;
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  background-image:
-    radial-gradient(ellipse 55% 50% at 50% 38%, rgba(237, 233, 254, 0.45), transparent 72%),
-    linear-gradient(rgba(15, 23, 42, 0.028) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(15, 23, 42, 0.028) 1px, transparent 1px);
-  background-size: auto, 72px 72px, 72px 72px;
-  background-position: center, center top, center top;
-  mask-image: radial-gradient(ellipse 68% 62% at 50% 40%, #000 18%, transparent 78%);
-  -webkit-mask-image: radial-gradient(ellipse 68% 62% at 50% 40%, #000 18%, transparent 78%);
-  opacity: 0.85;
-}
-
-.home-voices__inner {
-  position: relative;
-  z-index: 1;
-  width: min(100%, 980px);
-  margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  overflow: visible;
-}
-
-.home-voices__head {
-  max-width: 40rem;
-  margin: 0 0 clamp(2.25rem, 4.5vw, 3.25rem);
-  text-align: center;
-}
-
-.home-voices__eyebrow {
-  margin: 0 0 0.75rem;
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #8b5cf6;
-}
-
-.home-voices__title {
-  margin: 0;
-  font-size: clamp(1.45rem, 2.8vw, 1.95rem);
-  line-height: 1.28;
-  letter-spacing: -0.03em;
-  font-weight: 400;
-  text-transform: none;
-  color: #0c1222;
-}
-
-.home-voices__hl {
-  color: #5b21b6;
-  font-weight: 450;
-  background: #ede9fe;
-  border-radius: 0.45em;
-  padding: 0.08em 0.3em 0.12em;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-  white-space: nowrap;
-}
-
-.home-voices__sub {
-  margin: 0.85rem 0 0;
-  font-size: 0.95rem;
-  font-weight: 400;
-  line-height: 1.55;
-  color: #64748b;
-}
-
-.home-voices__stage {
-  position: relative;
-  width: min(100%, 28.5rem);
-  height: clamp(21.5rem, 46vw, 25rem);
-  margin: 1.5rem auto 0;
-  padding-top: 3.25rem;
-  box-sizing: border-box;
-  perspective: 900px;
-  overflow: visible;
-}
-
-.home-voices__card {
-  position: absolute;
-  top: 3rem;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  height: auto;
-  padding: 1.35rem 1.3rem 1.15rem;
-  border-radius: 1.65rem;
-  border: 1px solid rgba(255, 255, 255, 0.85);
-  box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.95) inset,
-    0 18px 40px -24px rgba(15, 23, 42, 0.16),
-    0 6px 14px -10px rgba(15, 23, 42, 0.08);
-  transform-origin: 50% 12%;
-  will-change: transform, opacity;
-  backface-visibility: hidden;
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  overflow: visible;
-}
-
-.home-voices__card--violet {
-  background: linear-gradient(180deg, #fcfbff 0%, #ffffff 100%);
-}
-
-.home-voices__card--amber {
-  background: linear-gradient(180deg, #fffdf8 0%, #ffffff 100%);
-}
-
-.home-voices__card--emerald {
-  background: linear-gradient(180deg, #fafffb 0%, #ffffff 100%);
-}
-
-.home-voices__card--rose {
-  background: linear-gradient(180deg, #fff8fa 0%, #ffffff 100%);
-}
-
-.home-voices__card.is-front {
-  box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.95) inset,
-    0 24px 48px -22px rgba(15, 23, 42, 0.26),
-    0 8px 18px -12px rgba(15, 23, 42, 0.12);
-}
-
-/* Pill slot — frosted strap passes through the hole */
-.home-voices__slot {
-  position: relative;
-  z-index: 6;
-  width: 2.75rem;
-  height: 0.78rem;
-  margin: 0 auto 1.05rem;
-  border-radius: 999px;
-  background: transparent;
-  overflow: visible;
-}
-
-.home-voices__thread {
-  pointer-events: none;
-  position: absolute;
-  top: -4.85rem;
-  left: 50%;
-  width: 1.65rem;
-  height: 5.35rem;
-  margin-left: -0.825rem;
-  z-index: 0;
-  display: block;
-}
-
-.home-voices__thread-strap {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border-radius: 0.5rem;
-  background: linear-gradient(
-    180deg,
-    rgba(255, 255, 255, 0.22) 0%,
-    rgba(255, 255, 255, 0.48) 32%,
-    rgba(248, 250, 252, 0.58) 100%
-  );
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  box-shadow:
-    0 8px 20px -10px rgba(15, 23, 42, 0.12),
-    inset 0 1px 0 rgba(255, 255, 255, 0.75);
-  backdrop-filter: blur(16px) saturate(1.2);
-  -webkit-backdrop-filter: blur(16px) saturate(1.2);
-}
-
-.home-voices__thread-shine {
-  position: absolute;
-  inset: 0;
-  border-radius: 0.5rem;
-  background: linear-gradient(
-    115deg,
-    transparent 30%,
-    rgba(255, 255, 255, 0.55) 48%,
-    transparent 66%
-  );
-  pointer-events: none;
-}
-
-.home-voices__slot-rim {
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  border-radius: inherit;
-  border: 1px solid rgba(203, 213, 225, 0.65);
-  box-shadow:
-    inset 0 2px 4px rgba(15, 23, 42, 0.12),
-    inset 0 -1px 0 rgba(255, 255, 255, 0.65);
-  pointer-events: none;
-}
-
-.home-voices__card-top {
-  position: relative;
-  z-index: 4;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-height: 1.5rem;
-}
-
-.home-voices__brand-logo {
-  display: block;
-  height: 1.65rem;
-  width: auto;
-  max-width: 8rem;
-  object-fit: contain;
-  object-position: left center;
-  background: transparent;
-  mix-blend-mode: multiply;
-  opacity: 0.94;
-}
-
-.home-voices__brand-logo--violet {
-  height: 1.55rem;
-}
-
-.home-voices__brand-logo--amber {
-  height: 1.45rem;
-  max-width: 6.5rem;
-  mix-blend-mode: normal;
-  filter: brightness(0) saturate(100%);
-  opacity: 0.88;
-}
-
-.home-voices__brand-logo--emerald {
-  height: 1.35rem;
-  max-width: 7rem;
-  mix-blend-mode: normal;
-  filter: brightness(0) saturate(100%);
-  opacity: 0.88;
-}
-
-.home-voices__brand-logo--rose {
-  height: 1.4rem;
-  max-width: 7rem;
-  mix-blend-mode: normal;
-  filter: brightness(0) saturate(100%);
-  opacity: 0.88;
-}
-
-.home-voices__brand {
-  font-size: 0.95rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: #111;
-  line-height: 1;
-}
-
-.home-voices__more {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.28rem;
-  padding: 0.35rem 0.15rem;
-  line-height: 1;
-  user-select: none;
-}
-
-.home-voices__more i {
-  display: block;
-  width: 0.3rem;
-  height: 0.3rem;
-  border-radius: 999px;
-  background: #475569;
-}
-
-.home-voices__quote {
-  position: relative;
-  z-index: 4;
-  margin: 1.35rem 0 0;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-  min-height: 0;
-}
-
-.home-voices__qmark {
-  display: block;
-  font-size: 1.75rem;
-  font-weight: 700;
-  line-height: 0.7;
-  color: #2a2a2a;
-  font-family: Georgia, 'Times New Roman', serif;
-}
-
-.home-voices__quote p {
-  margin: 0;
-  font-size: clamp(0.92rem, 1.5vw, 1.02rem);
-  line-height: 1.55;
-  letter-spacing: -0.01em;
-  color: #5c5c5c;
-  font-weight: 400;
-}
-
-.home-voices__person {
-  position: relative;
-  z-index: 4;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.85rem;
-  margin-top: auto;
-  padding-top: 1.25rem;
-}
-
-.home-voices__who {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  min-width: 0;
-}
-
-.home-voices__avatar {
-  flex-shrink: 0;
-  width: 2.45rem;
-  height: 2.45rem;
-  border-radius: 999px;
-  object-fit: contain;
-  object-position: center;
-  padding: 0.35rem;
-  background: #f4f4f5;
-  border: 1px solid rgba(0, 0, 0, 0.06);
-  filter: brightness(0) saturate(100%);
-  opacity: 0.85;
-}
-
-.home-voices__who strong {
-  display: block;
-  font-size: 0.9rem;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: #111;
-  line-height: 1.2;
-}
-
-.home-voices__who em {
-  display: block;
-  margin-top: 0.15rem;
-  font-style: normal;
-  font-size: 0.78rem;
-  line-height: 1.3;
-  color: #8a8a8a;
-}
-
-.home-voices__biz {
-  flex-shrink: 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  max-width: 7.5rem;
-}
-
-.home-voices__biz img {
-  width: 1.25rem;
-  height: 1.25rem;
-  border-radius: 999px;
-  object-fit: cover;
-  background: #fff;
-  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.08);
-}
-
-.home-voices__biz-name {
-  font-size: 0.82rem;
-  font-weight: 450;
-  letter-spacing: -0.02em;
-  color: #0c1222;
-  line-height: 1.1;
-  white-space: nowrap;
-}
-
-.home-voices__biz-name span {
-  color: #7c3aed;
-  font-weight: 450;
-}
-
-@media (max-width: 640px) {
-  .home-voices {
-    padding-left: 1rem;
-    padding-right: 1rem;
-  }
-
-  .home-voices__title {
-    font-size: clamp(1.3rem, 5.5vw, 1.65rem);
-  }
-
-  .home-voices__hl {
-    white-space: normal;
-  }
-
-  .home-voices__stage {
-    width: min(100%, 17.25rem);
-    height: 19.25rem;
-    padding-top: 2.2rem;
-    margin-top: 1.15rem;
-  }
-
-  .home-voices__card {
-    top: 2.2rem;
-    padding: 0.95rem 0.9rem 0.85rem;
-    border-radius: 1.25rem;
-  }
-
-  .home-voices__slot {
-    width: 2.25rem;
-    height: 0.65rem;
-    margin-bottom: 0.75rem;
-  }
-
-  .home-voices__thread {
-    top: -3.85rem;
-    width: 1.35rem;
-    height: 4.35rem;
-    margin-left: -0.675rem;
-  }
-
-  .home-voices__quote {
-    margin-top: 0.95rem;
-    gap: 0.4rem;
-  }
-
-  .home-voices__qmark {
-    font-size: 1.35rem;
-  }
-
-  .home-voices__quote p {
-    font-size: 0.8125rem;
-    line-height: 1.45;
-  }
-
-  .home-voices__person {
-    gap: 0.55rem;
-    padding-top: 0.85rem;
-  }
-
-  .home-voices__avatar {
-    width: 2.15rem;
-    height: 2.15rem;
-  }
-
-  .home-voices__who strong {
-    font-size: 0.8125rem;
-  }
-
-  .home-voices__who em {
-    font-size: 0.6875rem;
-  }
-
-  .home-voices__biz img {
-    width: 1.15rem;
-    height: 1.15rem;
-  }
-
-  .home-voices__biz-name {
-    font-size: 0.6875rem;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .home-voices__card {
-    transition: none !important;
-  }
-}
 
 /* ——— FAQ ——— */
 .home-faq {
@@ -5755,8 +4586,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .home-faq__a p,
-  .home-faq__icon {
+  .home-faq__a p, .home-faq__icon {
     animation: none;
     transition: none;
   }
@@ -5781,21 +4611,6 @@
     padding: 0 0.85rem 1.1rem;
   }
 }
-
-.home-roi-lab__value .mkt-price {
-  font-size: clamp(2.4rem, 5vw, 3.25rem);
-  font-weight: 500;
-  letter-spacing: -0.04em;
-  color: #0c1222;
-}
-.home-roi-lab__value .mkt-price__ch {
-  font-weight: 500;
-}
-.home-roi-lab__value .mkt-price__ch--inr {
-  font-weight: 500;
-  padding-right: 0.08em;
-}
-
 
 /* ——— Responsive polish (cleanup pass) ——— */
 @media (max-width: 900px) {
@@ -5825,15 +4640,12 @@
   }
 
   /* Phone: almost edge-to-edge product frames for readability */
-  .home-sticky--moments .home-sticky__static,
-  .home-sticky--moments-static .home-sticky__static,
-  .home-sticky__static {
+  .home-sticky--moments .home-sticky__static, .home-sticky--moments-static .home-sticky__static, .home-sticky__static {
     padding-left: 0.35rem;
     padding-right: 0.35rem;
   }
 
-  .home-sticky--moments .home-sticky__static-copy,
-  .home-sticky--moments-static .home-sticky__static-copy {
+  .home-sticky--moments .home-sticky__static-copy, .home-sticky--moments-static .home-sticky__static-copy {
     padding-inline: 0.35rem;
     max-width: none;
   }
@@ -5852,9 +4664,7 @@
 }
 
 /* Skip layout/paint work for offscreen sections (big win on low-end) */
-.home-sticky,
-.home-roi,
-.home-voices {
+.home-sticky {
   content-visibility: auto;
   contain-intrinsic-size: 1px 900px;
 }
@@ -5908,7 +4718,7 @@
   max-width: 30rem;
   font-size: 1.02rem;
   line-height: 1.55;
-  color: #64748b;
+  color: var(--mkt-muted);
   font-weight: 400;
 }
 
@@ -5946,9 +4756,7 @@
   transform: translateY(-1px);
 }
 
-.home-crm__tile--orders,
-.home-crm__tile--profiles,
-.home-crm__tile--stock {
+.home-crm__tile--orders, .home-crm__tile--profiles, .home-crm__tile--stock {
   grid-column: auto;
   grid-row: auto;
 }
@@ -6018,7 +4826,7 @@
   margin: 0.45rem 0 0;
   font-size: 0.92rem;
   line-height: 1.5;
-  color: #64748b;
+  color: var(--mkt-muted);
   font-weight: 400;
 }
 
@@ -6033,14 +4841,11 @@
 }
 
 @media (max-width: 960px) {
-  .home-crm__bento,
-  .home-crm__bento--three {
+  .home-crm__bento, .home-crm__bento--three {
     grid-template-columns: 1fr;
   }
 
-  .home-crm__tile--orders,
-  .home-crm__tile--profiles,
-  .home-crm__tile--stock {
+  .home-crm__tile--orders, .home-crm__tile--profiles, .home-crm__tile--stock {
     grid-column: auto;
     grid-row: auto;
   }
@@ -6075,81 +4880,1332 @@
   }
 }
 
-/* ——— FAQ (always open: answer engines read plain HTML) ——— */
-.home-qa {
-  position: relative;
-  z-index: 2;
-  padding: clamp(3.5rem, 7vh, 5rem) clamp(1.15rem, 3vw, 2rem) clamp(4rem, 8vh, 5.75rem);
-  background: #ffffff;
+/* Hero H1 states the job (COD confirmation + cart recovery): brand pill, then a balanced sentence. */
+.home-hero__title.home-hero__title--job {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: clamp(1.7rem, 6.6vw, 2.4rem);
+  line-height: 1.14;
 }
 
-.home-qa__inner {
-  width: min(100%, 760px);
+.home-hero__title--job .home-hero__title-text--job {
+  display: block;
+  max-width: min(100%, 44rem);
+  text-align: center;
+  text-wrap: balance;
+  line-height: 1.14;
+}
+
+/* ===========================================================================
+   Homepage hero film (HomeHeroVideo)
+   ---------------------------------------------------------------------------
+   Replaces the static product shot inside .home-hero__shot. Appended rather
+   than merged into the blocks above because `.home-hero__shot img` rules do
+   not apply to a <video>, so only the container and the new elements need
+   styling — and source order keeps this self-contained.
+
+   The film is 16:9 (1280x720). The shot it replaces was 1200x606, so the hero
+   gets marginally taller; the frame is left uncropped because cutting the top
+   or bottom off a product film hides the UI it exists to show.
+   =========================================================================== */
+
+.home-hero__shot--film {
+  /* The image used a negative bottom margin to sit flush with the section end;
+     the film fills its own box, so the container owns that offset instead. */
+  line-height: 0;
+  /* The film's UI is near-white; a dark placeholder reads as a broken
+     player in the beat before the first frame paints. */
+  background: #f5f6fa;
+}
+
+.home-hero__film {
+  position: relative;
+  display: block;
+  width: 100%;
+  line-height: 0;
+}
+
+.home-hero__film-el {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  /* `contain`, not `cover`: the still this replaced was cropped to sit flush
+     with the section edge, but a film has to be shown whole — a cropped frame
+     cuts off the product UI the film exists to demonstrate. The box is 16/9,
+     the same ratio as both encodes, so nothing is letterboxed either. */
+  object-fit: contain;
+  object-position: center center;
+  background: #f5f6fa;
+  margin: 0;
+  user-select: none;
+}
+
+/* Sound toggle. Always visible: audio that starts on its own with no way to
+   stop it is the single most complained-about pattern on the web, and the
+   button doubles as the affordance for browsers that refuse to unmute. */
+.home-hero__film-sound {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.9rem;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: rgba(10, 14, 28, 0.58);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    transform 160ms ease;
+}
+
+.home-hero__film-sound:hover {
+  background: rgba(10, 14, 28, 0.76);
+  border-color: rgba(255, 255, 255, 0.44);
+}
+
+.home-hero__film-sound:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 2px;
+}
+
+.home-hero__film-sound:active {
+  transform: translateY(1px);
+}
+
+.home-hero__film-sound svg {
+  flex: 0 0 auto;
+}
+
+/* Tablet and below: the component also swaps to the ~9 MB mobile encode at
+   this exact width (MOBILE_QUERY in HomeHeroVideo.tsx) — keep them in step. */
+@media (max-width: 960px) {
+  .home-hero__film-el {
+    margin: 0;
+  }
+
+  .home-hero__film-sound {
+    right: 0.6rem;
+    bottom: 0.7rem;
+    padding: 0.38rem 0.62rem;
+    font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-hero__shot--film {
+    /* The still used object-fit: contain here so nothing was cropped; the film
+       already fits its own box, so it just needs to stop short of the fold. */
+    max-height: none;
+  }
+
+  .home-hero__film-el {
+    margin: 0;
+    object-fit: contain;
+  }
+}
+
+/* Nothing crops the film any more, so the hero board no longer needs to pull
+   the frame past its own bottom edge. */
+
+@media (max-width: 479px) {
+  .home-hero__film-sound {
+    right: 0.5rem;
+    bottom: 0.55rem;
+    padding: 0.34rem 0.56rem;
+  }
+
+  /* Label is redundant next to the icon once space is this tight. */
+  .home-hero__film-sound-text {
+    display: none;
+  }
+}
+
+/* Short landscape phones: the hero board is height-constrained here, so cap
+   the film instead of letting it push the CTAs off-screen. */
+@media (max-height: 700px) and (max-width: 900px) {
+  .home-hero__film-el {
+    max-height: 46dvh;
+    object-fit: contain;
+    margin: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* HomeHeroVideo does not autoplay under this preference; the poster frame
+     stands in, and the sound control is not rendered. */
+  .home-hero__film-el {
+    aspect-ratio: 16 / 9;
+  }
+}
+
+/* ===========================================================================
+   Hero headline — no brand lockup, highlighter on "On WhatsApp."
+   ---------------------------------------------------------------------------
+   The old title was a flex row/column of two blocks (sentence + brand pill), which is why the breakpoints above set flex-direction and a stack gap. The
+   headline is now one sentence with an inline highlighted phrase, so it goes
+   back to normal inline text flow and the highlight wraps with the words.
+
+   Appended so these win over the flex rules in the breakpoints above; each
+   size below pairs with the media query of the same width up the file.
+   =========================================================================== */
+
+.home-hero__title {
+  display: block;
+  /* Dropping the brand pill freed a whole line, so the type can grow into it. */
+  font-size: clamp(1.75rem, 3.6vw, 3rem);
+  text-wrap: balance;
+}
+
+.home-hero__title-text {
+  display: inline;
+}
+
+/* Same lilac highlighter the brand pill used, as an inline marker.
+   box-decoration-break keeps the rounded ends and padding intact when the
+   phrase wraps to a second line instead of splitting into a square slab. */
+/* WhatsApp mark inside the highlight: the channel is the differentiator, and the
+   logo is recognised faster than the word. Decorative — "WhatsApp" is in the text. */
+.home-hero__title-wa {
+  display: inline-block;
+  width: 0.78em;
+  height: 0.78em;
+  margin-right: 0.2em;
+  vertical-align: -0.06em;
+}
+
+/* The pill itself lives in marketing.css as .mkt-highlight, so the hero and
+   the About h1 cannot drift apart. The padding is lopsided on purpose: an
+   inline box pads from the font's em box rather than the cap height, and this
+   typeface has a tall ascent, so even padding floated the pill above the
+   letters. See the note on .mkt-highlight. */
+.home-hero__title-highlight {
+  display: inline;
+  padding: 0.015em 0.3em 0.2em;
+  border-radius: 0.3em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+  font-weight: 500;
+  letter-spacing: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+@media (max-width: 959px) {
+  .home-hero__title {
+    display: block;
+    font-size: clamp(2.2rem, 9.2vw, 2.7rem);
+  }
+}
+
+@media (max-width: 767px) {
+  .home-hero__title {
+    font-size: clamp(2.1rem, 9vw, 2.55rem);
+  }
+}
+
+@media (max-width: 479px) {
+  .home-hero__title {
+    font-size: clamp(1.95rem, 8.6vw, 2.3rem);
+  }
+
+  .home-hero__title-highlight {
+    padding: 0.015em 0.26em 0.18em;
+  }
+}
+
+/* Short landscape phones: the board is height-constrained, so the headline
+   gives room back to the CTAs and the film rather than the other way round. */
+@media (max-height: 700px) and (max-width: 900px) {
+  .home-hero__title {
+    font-size: clamp(1.45rem, 5.6vw, 1.75rem);
+  }
+
+  .home-hero__title-text {
+    display: inline;
+  }
+}
+
+/* Full-screen control — phones only. On a laptop the film is already 895px
+   wide and the browser's own controls are a right-click away, so the button
+   would just be clutter. */
+.home-hero__film-expand {
+  display: none;
+}
+
+@media (max-width: 960px) {
+  .home-hero__film-el {
+    /* Signals the tap target. */
+    cursor: pointer;
+  }
+
+  .home-hero__film-expand {
+    position: absolute;
+    left: 0.6rem;
+    bottom: 0.7rem;
+    z-index: 3;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+    background: rgba(10, 14, 28, 0.58);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    color: #fff;
+    cursor: pointer;
+    transition:
+      background 160ms ease,
+      border-color 160ms ease;
+  }
+
+  .home-hero__film-expand:hover {
+    background: rgba(10, 14, 28, 0.76);
+    border-color: rgba(255, 255, 255, 0.44);
+  }
+
+  .home-hero__film-expand:focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 2px;
+  }
+}
+
+@media (max-width: 479px) {
+  .home-hero__film-expand {
+    left: 0.5rem;
+    bottom: 0.55rem;
+    width: 1.85rem;
+    height: 1.85rem;
+  }
+}
+
+/* ==================================================================== *
+   Hero inset
+   --------------------------------------------------------------------
+   The mesh used to run to the edges of the window, so the page began
+   with a full-bleed colour field and the white body only started after
+   it. The reference floats its hero on the page instead: a gutter down
+   both sides and rounded corners, which reads as a panel the page is
+   holding rather than as the page itself.
+
+   The board already clips its own overflow, so the mesh follows the
+   radius without any further masking.
+ * ==================================================================== */
+.home-hero {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.home-hero__board {
+  border-radius: 22px;
+}
+
+@media (min-width: 768px) {
+  .home-hero {
+    padding-left: 1.15rem;
+    padding-right: 1.15rem;
+  }
+
+  .home-hero__board {
+    border-radius: 30px;
+  }
+}
+
+/* ==================================================================== *
+   Hero — below the band, one viewport tall, one rhythm
+   --------------------------------------------------------------------
+   Four faults, one cause between them: the board was laid out as if the
+   navbar were not there.
+
+   1. It started at the top of the document and used 6rem of its own top
+      padding to push the copy clear of the fixed band, so the mesh ran
+      *under* the nav. Nothing showed through — the band is opaque white
+      — but the panel's rounded top corners were hidden behind it and
+      the first thing on the page was a seam rather than an edge. The
+      reference starts its panel below the bar, corners and all. So the
+      section pushes the board down by the band's height and the board
+      keeps only the padding it needs as breathing room.
+
+   2. Height. Mobile asked for 80dvh and desktop for 100svh — but 100svh
+      measured from the document top, which the band already ate 72px
+      of, and neither counted the announcement strip. Every size came up
+      short or long. One expression now: the viewport, less the strip,
+      less the band. That is the whole of what is left.
+
+   3. The film then has to fit in what the copy leaves, or the "full
+      height" hero is a full height hero you have to scroll. Its box is
+      driven by the leftover height and takes its width from 16/9, so it
+      grows on a tall window and never letterboxes. A floor keeps it
+      sensible on a short laptop; below that the board runs past the
+      fold, which is the better of two bad options.
+
+   4. The headline wrapped to three lines because the copy column was
+      42rem wide — narrow enough to break "Recover abandoned carts."
+      onto its own line. Widened on desktop so the sentence sets in two:
+      the statement, then the channel.
+ * ==================================================================== */
+
+:root {
+  /* What the hero board has to work with: the window, less the strip,
+     less the band. Both are published by the navbar / the strip itself. */
+  --hero-avail-h: calc(100svh - var(--mkt-ann-h, 0px) - var(--mkt-nav-h, 4rem));
+}
+
+/* The band is fixed and opaque; the board starts under its bottom edge. */
+.home-hero {
+  padding-top: var(--mkt-nav-h, 4rem);
+}
+
+.home-hero__board {
+  min-height: var(--hero-avail-h);
+  /* No longer clearing a navbar — this is just air above the headline. */
+  padding-top: 2.25rem;
+}
+
+@media (min-width: 768px) {
+  .home-hero__board {
+    padding-top: 2rem;
+  }
+}
+
+/* ---- desktop: two lines, and a film sized by what is left ----------- */
+@media (min-width: 960px) {
+  /* 42rem broke the sentence in three. The copy column is wide enough for
+     the statement to set on one line; the sub keeps its own narrower
+     measure so it does not stretch into a single thin line with it. */
+  .home-hero__copy {
+    max-width: 58rem;
+  }
+
+  .home-hero__title--job .home-hero__title-text--job {
+    max-width: min(100%, 56rem);
+  }
+
+  .home-hero__sub {
+    max-width: 40rem;
+    margin-top: 1rem;
+  }
+
+  /* The copy block is the film's budget: every rem it gives back is a rem
+     the picture grows by, and the picture is the thing people came to
+     look at. Tightened to the point where the steps still read as steps. */
+  .home-hero__actions {
+    margin-top: 1.3rem;
+  }
+
+  .home-hero__trust {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  /* The film keeps its own width. Sizing it to whatever the copy left
+     over made the hero fit the fold exactly, but at the price of a
+     636px-wide product film on a laptop — a picture of a dashboard too
+     small to read the dashboard in. The board is still a full viewport
+     at minimum; when the film needs more than that, it takes it and the
+     last inch of the frame sits below the fold, which is what the
+     bottom-clipped frame was drawn for in the first place.
+
+     The auto top margin only does anything when there IS slack — on a
+     tall window the picture still settles on the board's bottom edge
+     rather than leaving a white band under itself. */
+  .home-hero__shot--film {
+    width: min(1040px, 92%);
+    margin: auto auto 0;
+    flex: 0 0 auto;
+  }
+}
+
+/* ---- mobile: one rhythm, not one per handset ------------------------ *
+   The blocks above tune the hero per device — 0.45rem under the buttons
+   at 479px, 3.15rem at 390x844, 1.35rem at 430x932, and three different
+   copy paddings. That is why the spacing jumped between one phone and
+   the next: each was fitted to its own screen rather than to a scale.
+
+   One scale instead, in four steps that hold at every width. The board
+   is a full viewport, the shot still sits on its bottom edge, and the
+   slack between them goes where it always did — into the mesh above the
+   picture, not into a different gap on every phone.
+ * -------------------------------------------------------------------- */
+@media (max-width: 959px) {
+  .home-hero__copy {
+    --hero-step: 0.85rem;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+
+  .home-hero__sub {
+    margin-top: var(--hero-step);
+  }
+
+  .home-hero__actions {
+    margin-top: calc(var(--hero-step) * 1.4);
+  }
+
+  .home-hero__trust {
+    margin-top: calc(var(--hero-step) * 1.7);
+    margin-bottom: calc(var(--hero-step) * 1.4);
+  }
+
+  .home-hero__shot {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 479px) {
+  .home-hero__copy {
+    --hero-step: 0.7rem;
+  }
+}
+
+/* A hero that is exactly one viewport tall has slack left over, and how
+   much depends on the handset — 25px on an SE, 250px on a Pro Max. Pinned
+   to the bottom of the board, all of it landed in one place: the gap
+   between the logos and the picture, which is the gap that looked wrong
+   on a big phone and absent on a small one.
+
+   The copy takes auto margins instead, so the slack splits above and
+   below it. The picture still sits on the board's bottom edge, and what
+   is left reads as air around the copy rather than as one oversized gap
+   in the middle of it. */
+@media (max-width: 959px) {
+  .home-hero__board {
+    padding-top: 1.25rem;
+  }
+
+  .home-hero__copy {
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+
+  .home-hero__shot {
+    margin-top: 0;
+  }
+}
+
+/* The buttons were a row at 375px, a row one size up at 390px, and a
+   stacked column at 430px. Three layouts across a 55px span of phone
+   widths is the spacing complaint in another form — one row, two sizes. */
+@media (max-width: 959px) {
+  .home-hero__actions {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    max-width: none;
+  }
+
+  .home-hero__actions .mkt-btn-primary,
+  .home-hero__actions .mkt-btn-ghost,
+  .home-hero__actions .home-hero__shopify-btn,
+  .home-hero__ghost {
+    width: auto;
+    flex: 0 1 auto;
+    justify-content: center;
+    height: 2.6rem;
+    min-height: 2.6rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    font-size: 0.8125rem;
+  }
+
+  .home-hero__shopify-btn {
+    height: 2.6rem !important;
+    min-height: 2.6rem;
+    padding: 0 1rem;
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 479px) {
+  .home-hero__actions {
+    gap: 0.4rem;
+  }
+
+  .home-hero__actions .mkt-btn-primary,
+  .home-hero__actions .mkt-btn-ghost,
+  .home-hero__actions .home-hero__shopify-btn,
+  .home-hero__ghost {
+    height: 2.4rem;
+    min-height: 2.4rem;
+    padding-left: 0.8rem;
+    padding-right: 0.8rem;
+    font-size: 0.75rem;
+  }
+
+  .home-hero__shopify-btn {
+    height: 2.4rem !important;
+    min-height: 2.4rem;
+    padding: 0 0.8rem;
+    font-size: 0.75rem;
+  }
+}
+
+/* ---- Sub-feature copy: one-line description, crisp button ---------------
+   The copy layer sets a white text-shadow for the title; the button inherited
+   it and its label smeared. The button also sat flush against the body. */
+html body .home-sticky .home-sticky__static-copy .home-sticky__cta-btn {
+  text-shadow: none;
+  margin-top: 1.6rem;
+  align-self: center;
+}
+html body .home-sticky .home-sticky__static-copy {
+  max-width: 64rem;
+}
+html body .home-sticky .home-sticky__static-copy .home-sticky__body {
+  max-width: none;
+  width: auto;
+  margin-top: 0.8rem;
+  text-wrap: balance;
+}
+.home-sticky__br {
+  display: none;
+}
+@media (min-width: 900px) {
+  html body .home-sticky .home-sticky__static-copy .home-sticky__body {
+    white-space: nowrap;
+    font-size: 1.0625rem;
+  }
+}
+/* Phones: break once, at the join between the two halves. */
+@media (max-width: 759px) {
+  .home-sticky__br {
+    display: block;
+  }
+  html body .home-sticky .home-sticky__static-copy .home-sticky__body {
+    max-width: 22rem;
+    margin-inline: auto;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+}
+
+
+/* ---------- hero proof badges ---------- */
+
+/*
+ * Trustpilot + Product Hunt under the trusted-by marquee. The marquee names
+ * the merchants; this is where a reader goes to check them. On the hero's
+ * tinted stage the pill keeps a white surface so both marks stay legible.
+ */
+/* Not `home-hero__proof`: that name belongs to the legacy hero animation,
+   which a display:none !important group higher up this file hides. */
+
+/*
+ * The strip holds two badges plus their review counts, about 595px of
+ * content, inside a .home-hero__trust capped at 36rem (576px). Nineteen
+ * pixels short, so it wrapped and stranded the divider at the end of the
+ * first line. Rather than drop the counts — the numbers are the point — the
+ * row escapes its parent's cap and centres on the viewport instead.
+ */
+/*
+ * Centred with auto margins, not the left:50% / translateX(-50%) trick it
+ * carried before.
+ *
+ * That offset is measured against the hero column while the max-width beside
+ * it was measured against the viewport, so the moment the pill hit that cap
+ * on a phone the two disagreed and the strip sat visibly off-centre under a
+ * centred headline. Keeping both measurements in the same coordinate space
+ * is the whole fix.
+ */
+.home-hero__ratings {
+  display: flex;
+  width: max-content;
+  max-width: 100%;
+  margin: 0 auto 1rem;
+}
+
+/* On a phone the strip stacks into two rows inside the pill, and at full
+   size that block is taller than the logo strip it introduces. */
+@media (max-width: 640px) {
+  .home-hero__ratings {
+    margin-bottom: 0.85rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 14px;
+    gap: 0.3rem;
+  }
+
+  .home-hero__ratings .mkt-tp__score-text,
+  .home-hero__ratings .mkt-ph__text {
+    font-size: 0.75rem;
+  }
+
+
+  .home-hero__ratings .mkt-tp__star {
+    width: 13px;
+    height: 13px;
+  }
+
+  .home-hero__ratings .mkt-ph__star {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+/* ==================================================================== *
+   Framed layout (24 Nov 2026)
+   --------------------------------------------------------------------
+   The home page now sits in the same frame as /partners and the feature
+   pages (styles/frame.css): one 1240px column between two hairline
+   rails, a hairline row per section, cells that share their dividers.
+
+   What changed, top to bottom:
+   - Hero: still the inset rounded board, one viewport tall, film on its
+     bottom edge. The aurora image, the ripple and the blue edge glow
+     are gone; the board carries the site's violet dither instead, the
+     same pattern as the closing card, kept to the lower corners so the
+     copy sits on clean lilac.
+   - Feature moments: each is one row. Copy on white, film on a flat
+     tint band that runs to the rails. No shadows, no coloured glows.
+   - CRM tiles: three cells sharing hairlines, not three shadowed cards.
+     One lilac highlight; the blue and green title chips are gone.
+   - Review wall and closing card: inside the frame, same row padding.
+
+   Films, posters, copy, headings, links and schema are unchanged.
+   Every rule is scoped `.home-page.fx` so it wins over the layers above
+   without editing them.
+ * ==================================================================== */
+
+.home-page.fx {
+  /* The inset the hero board and the closing card share. */
+  --home-pad: clamp(1rem, 2vw, 1.5rem);
+  /* frame.css .fx-sec padding and .fx-head bottom margin, by name. */
+  --home-sec: clamp(3.25rem, 6.5vw, 5.5rem);
+  --home-head-gap: clamp(2rem, 4vw, 3rem);
+}
+
+/* Hero: not part of this layer. The owner asked on 24 Nov 2026 for the hero
+   (aurora image, cursor ripple, board) to stay exactly as it was. */
+
+/* --- Feature moments: one hairline row each --- */
+.home-page.fx .home-sticky {
+  background: transparent;
+}
+
+.home-page.fx .home-sticky .home-sticky__static {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  gap: 0;
+}
+
+.home-page.fx .home-sticky .home-sticky__moment {
+  padding: 0;
+  border-bottom: 1px solid var(--fx-line);
+  --moment-highlight-bg: var(--hl-bg);
+  --moment-highlight-fg: var(--hl-fg);
+  color: var(--hl-fg);
+}
+
+.home-page.fx .home-sticky .home-sticky__stage {
+  width: 100%;
+  max-width: none;
+  gap: 0;
+}
+
+.home-page.fx .home-sticky .home-sticky__static-copy {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: var(--home-sec) var(--fx-gut) var(--home-head-gap);
+  text-shadow: none;
+}
+
+.home-page.fx .home-sticky .home-sticky__static-copy .home-sticky__title {
+  margin: 0;
+  font-family: var(--mkt-font);
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+  color: var(--mkt-ink);
+  text-wrap: balance;
+}
+
+.home-page.fx .home-sticky .home-sticky__title-accent {
+  padding: 0.08em 0.28em 0.14em;
+  border-radius: 0.35em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+  font-weight: 400;
+}
+
+.home-page.fx .home-sticky .home-sticky__static-copy .home-sticky__body {
+  margin-top: 1rem;
+  color: var(--fx-muted);
+}
+
+/* Phones keep the smaller two-line measure set above (max-width: 759px). */
+@media (min-width: 760px) {
+  .home-page.fx .home-sticky .home-sticky__static-copy .home-sticky__body {
+    font-size: 1.02rem;
+    line-height: 1.6;
+  }
+}
+
+.home-page.fx .home-sticky .home-sticky__static-copy .home-sticky__cta-btn {
+  margin-top: 1.6rem;
+}
+
+/* The film's band. */
+.home-page.fx .home-sticky .home-sticky__static-scene {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(1.25rem, 4vw, 3rem) var(--fx-gut);
+  border-top: 1px solid var(--fx-line);
+  /* Owner, 29 Nov 2026: no grey band behind the films. */
+  background: transparent;
+}
+
+.home-page.fx .home-sticky .home-sticky__moment-scene .demo-video-glow__frame {
+  border: 0;
+  border-radius: 18px;
+  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.06);
+}
+
+/* --- Feature bento: one set of tabs, then two equal white cards, each
+   led by its film (owner, 8 Dec 2026). --- */
+.home-page.fx .home-fb {
+  padding: var(--home-sec) var(--fx-gut);
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.home-page.fx .home-fb__head {
+  margin: 0 auto var(--home-head-gap);
+  text-align: center;
+  font-family: var(--mkt-font);
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+  color: var(--mkt-ink);
+  text-wrap: balance;
+}
+
+.home-page.fx .home-fb__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(0.75rem, 1.4vw, 1.25rem);
+  margin-top: clamp(0.75rem, 1.4vw, 1.25rem);
+}
+
+.home-page.fx .home-fb__tile {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  border: 1px solid var(--fx-line);
+  border-radius: 28px;
+  background: #fff;
+  color: var(--mkt-ink);
+}
+
+.home-page.fx .home-fb__film {
+  width: 100%;
+  max-width: none;
+}
+
+.home-page.fx .home-fb__film::before,
+.home-page.fx .home-fb__film::after {
+  display: none;
+}
+
+.home-page.fx .home-fb__film .demo-video-glow__frame {
+  aspect-ratio: 4 / 3;
+  border: 0;
+  border-radius: 18px;
+  box-shadow: none;
+}
+
+.home-page.fx .home-fb__copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.1rem, 1.8vw, 1.5rem) clamp(0.6rem, 1.2vw, 1rem) clamp(0.4rem, 0.8vw, 0.75rem);
+}
+
+.home-page.fx .home-fb__title,
+.home-page.fx .home-ft__title {
+  margin: 0;
+  font-family: var(--mkt-font);
+  font-size: clamp(1.25rem, 1.9vw, 1.6rem);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--mkt-ink);
+}
+
+.home-page.fx .home-fb__body,
+.home-page.fx .home-ft__body {
+  max-width: 26rem;
+  margin: 0.5rem 0 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--fx-body);
+}
+
+.home-page.fx .home-fb__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #6d28d9;
+  text-decoration: none;
+}
+
+/* --- Tabs that play themselves --- */
+.home-page.fx .home-ft {
+  overflow: hidden;
+  border: 1px solid var(--fx-line);
+  border-radius: 28px;
+  background: #fff;
+}
+
+.home-page.fx .home-ft__tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.home-page.fx .home-ft__tab {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 56px;
+  padding: 0.6rem;
+  border: 0;
+  background: #faf9fc;
+  font-family: var(--mkt-font);
+  font-size: 1.02rem;
+  letter-spacing: -0.015em;
+  color: var(--fx-muted);
+  cursor: pointer;
+  transition: background 0.25s, color 0.25s;
+}
+
+.home-page.fx .home-ft__tab + .home-ft__tab {
+  border-left: 1px solid var(--fx-line);
+}
+
+.home-page.fx .home-ft__tab svg {
+  flex: none;
+}
+
+.home-page.fx .home-ft__tab:hover {
+  color: var(--mkt-ink);
+}
+
+.home-page.fx .home-ft__tab[aria-selected='true'] {
+  background: #fff;
+  color: var(--mkt-ink);
+  font-weight: 500;
+}
+
+.home-page.fx .home-ft__tab:focus-visible {
+  outline: 2px solid var(--mkt-ink);
+  outline-offset: -4px;
+}
+
+.home-page.fx .home-ft__bar {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 2px;
+  background: #7c3aed;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+}
+
+/* Every panel shares one cell, so the page never moves when a tab changes. */
+.home-page.fx .home-ft__panels {
+  display: grid;
+}
+
+.home-page.fx .home-ft__panel {
+  display: grid;
+  grid-area: 1 / 1;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+  align-items: center;
+  gap: clamp(1.25rem, 3vw, 2.75rem);
+  padding: clamp(1.25rem, 2.2vw, 2rem);
+  visibility: hidden;
+}
+
+.home-page.fx .home-ft__panel.is-open {
+  visibility: visible;
+  animation: home-ft-in 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes home-ft-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page.fx .home-ft__panel.is-open {
+    animation: none;
+  }
+}
+
+.home-page.fx .home-ft__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.35rem;
+}
+
+.home-page.fx .home-ft__cta {
+  flex: none;
+}
+
+.home-page.fx .home-ft__film {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.home-page.fx .home-ft__film img,
+.home-page.fx .home-ft__film video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Phones (and the portrait cut, which starts at 900px): a pill switch, the film,
+   then the words. The open pill fills as its film plays. */
+@media (max-width: 900px) {
+  .home-page.fx .home-ft {
+    max-width: 544px;
+    margin-inline: auto;
+    padding: 10px;
+    border-radius: 26px;
+  }
+
+  .home-page.fx .home-ft__tabs {
+    padding: 4px;
+    border: 0;
+    border-radius: 999px;
+    background: #f3f1f8;
+  }
+
+  .home-page.fx .home-ft__tab {
+    min-height: 44px;
+    padding: 0 0.4rem;
+    overflow: hidden;
+    border-radius: 999px;
+    background: transparent;
+    font-size: 0.95rem;
+    font-weight: 500;
+    white-space: nowrap;
+    isolation: isolate;
+  }
+
+  .home-page.fx .home-ft__tab + .home-ft__tab {
+    border-left: 0;
+  }
+
+  .home-page.fx .home-ft__tab svg {
+    display: none;
+  }
+
+  .home-page.fx .home-ft__tab[aria-selected='true'] {
+    box-shadow: 0 1px 3px rgba(24, 18, 50, 0.12);
+  }
+
+  .home-page.fx .home-ft__bar {
+    top: 0;
+    bottom: 0;
+    z-index: -1;
+    height: auto;
+    background: #e7dcff;
+  }
+
+  .home-page.fx .home-ft__panel {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 0;
+    padding: 10px 0 0;
+  }
+
+  .home-page.fx .home-ft__copy {
+    align-self: stretch;
+    align-items: center;
+    gap: 0.85rem;
+    padding: 1rem 0.5rem 0.6rem;
+    text-align: center;
+  }
+
+  .home-page.fx .home-fb__copy {
+    align-items: center;
+    padding: 1rem 0.5rem 0.15rem;
+    text-align: center;
+  }
+
+  .home-page.fx .home-ft__body,
+  .home-page.fx .home-fb__body {
+    text-wrap: balance;
+  }
+
+  .home-page.fx .home-fb__cta {
+    padding-top: 0.15rem;
+  }
+
+  /* Feature moments: words and film read as one block, no rule between them. */
+  .home-page.fx .home-sticky .home-sticky__static-copy {
+    padding: 1.9rem 1.25rem 1.35rem;
+  }
+
+  .home-page.fx .home-sticky .home-sticky__static-copy .home-sticky__body {
+    margin-top: 0.7rem;
+  }
+
+  .home-page.fx .home-sticky .home-sticky__static-copy .home-sticky__cta-btn {
+    margin-top: 1rem;
+  }
+
+  .home-page.fx .home-sticky .home-sticky__static-scene {
+    padding-top: 0;
+    border-top: 0;
+  }
+
+  .home-page.fx .home-fb {
+    padding-top: 1.9rem;
+  }
+
+  /* Sized so the longest title stays on one line and every panel is as tall. */
+  .home-page.fx .home-ft__title {
+    font-size: 1.28rem;
+  }
+
+  .home-page.fx .home-ft__film {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: 18px;
+  }
+
+  .home-page.fx .home-fb__tile {
+    padding: 10px;
+    border-radius: 26px;
+  }
+
+  .home-page.fx .home-fb__film .demo-video-glow__frame {
+    aspect-ratio: 4 / 5;
+  }
+}
+
+@media (max-width: 720px) {
+  .home-page.fx .home-fb__grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 544px;
+    margin-inline: auto;
+  }
+
+  .home-page.fx .home-fb__title {
+    font-size: 1.4rem;
+  }
+}
+
+/* --- CRM: three cells that share their hairlines --- */
+.home-page.fx .home-crm {
+  padding: var(--home-sec) var(--fx-gut) 0;
+  border-bottom: 1px solid var(--fx-line);
+  background: transparent;
+}
+
+.home-page.fx .home-crm__inner {
+  width: auto;
+  max-width: none;
+}
+
+.home-page.fx .home-crm__header {
+  max-width: 42rem;
+  margin: 0 auto var(--home-head-gap);
+}
+
+.home-page.fx .home-crm__title {
+  font-family: var(--mkt-font);
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+  color: var(--mkt-ink);
+  text-wrap: balance;
+}
+
+.home-page.fx .home-crm__title-accent {
+  padding: 0.08em 0.28em 0.14em;
+  border-radius: 0.35em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+  font-weight: 400;
+}
+
+/* The highlighted phrase moves as one piece, so the title sets as the
+   statement and then the highlight, never "stock," stranded beside it. */
+.home-page.fx .home-crm__title {
+  text-wrap: wrap;
+}
+
+.home-page.fx .home-crm__title-accent {
+  display: inline-block;
+}
+
+@media (max-width: 479px) {
+  .home-page.fx .home-crm__title {
+    font-size: 1.5rem;
+  }
+}
+
+.home-page.fx .home-crm__sub {
+  max-width: 34rem;
+  margin: 1rem auto 0;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+.home-page.fx .home-crm__bento {
+  gap: 1px;
+  margin: 0 calc(var(--fx-gut) * -1);
+  overflow: hidden;
+  border-top: 1px solid var(--fx-line);
+  background: #fff;
+}
+
+.home-page.fx .home-crm__tile,
+.home-page.fx .home-crm__tile:hover {
+  height: auto;
+  padding: clamp(1rem, 1.8vw, 1.5rem);
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: var(--fx-cell-lines);
+  overflow: visible;
+  transform: none;
+}
+
+.home-page.fx .home-crm__tile-visual {
+  border-radius: 14px;
+  background: var(--fx-tint);
+  box-shadow: inset 0 0 0 1px rgba(12, 18, 34, 0.05);
+}
+
+.home-page.fx .home-crm__tile-body {
+  padding: 1.35rem 0.35rem 0.6rem;
+  border-top: 0;
+  background: transparent;
+}
+
+.home-page.fx .home-crm__tile-title {
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--mkt-ink);
+}
+
+/* One highlight colour: the orders chip was blue, the stock chip green. */
+.home-page.fx .home-crm__tile .home-crm__tile-accent {
+  padding: 0.04em 0.22em 0.08em;
+  border-radius: 0.35em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+  font-weight: inherit;
+}
+
+.home-page.fx .home-crm__tile-copy {
+  margin: 0.6rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+/* Three cells side by side from 700px, not one tall tile per screen. */
+@media (min-width: 700px) and (max-width: 960px) {
+  .home-page.fx .home-crm__bento--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .home-page.fx .home-crm__tile-visual {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* --- Review wall: the shared component as a row in the frame --- */
+.home-page.fx .mkt-pwall-section {
+  width: auto;
+  max-width: none;
+  margin: 0;
+  /* The wall's outer ring of tiles fades to nothing, which already reads
+     as air; the bottom padding gives that much back. */
+  padding: var(--home-sec) var(--fx-gut) calc(var(--home-sec) - 1.75rem);
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.home-page.fx .mkt-pwall-section__title {
+  margin: 0;
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  line-height: 1.22;
+}
+
+.home-page.fx .mkt-pwall-section__sub {
+  max-width: 34rem;
+  margin: 1rem auto 1.5rem;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+.home-page.fx .mkt-pwall-section__extra {
+  margin: 0 0 var(--home-head-gap);
+}
+
+.home-page.fx .mkt-pwall-section > .mkt-pwall {
+  width: min(100%, 40rem);
   margin: 0 auto;
 }
 
-.home-qa__header {
-  max-width: 34rem;
-  margin: 0 auto 2rem;
-  text-align: center;
+/* --- Closing card: same inset as the hero board --- */
+.home-page.fx .mkt-cta {
+  padding: var(--home-pad);
 }
 
-.home-qa__title {
-  margin: 0;
-  font-size: clamp(1.55rem, 2.8vw, 2.1rem);
-  line-height: 1.25;
-  letter-spacing: -0.03em;
-  color: #0c1222;
-  font-weight: 500;
-}
-
-.home-qa__title-accent {
-  color: #5b21b6;
-  font-weight: 500;
-  background: #ede9fe;
-  border-radius: 0.55em;
-  padding: 0.08em 0.32em 0.12em;
-}
-
-.home-qa__sub {
-  margin: 0.75rem auto 0;
-  max-width: 30rem;
-  font-size: 1.02rem;
-  line-height: 1.55;
-  color: #64748b;
-}
-
-.home-qa__list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.home-qa__item {
-  padding: 1.1rem 1.25rem 1.15rem;
-  border: 1px solid #ece7fa;
-  border-radius: 16px;
-  background: #fcfbff;
-}
-
-.home-qa__q {
-  margin: 0;
-  font-size: 1.05rem;
-  line-height: 1.4;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: #0c1222;
-}
-
-.home-qa__a {
-  margin: 0.45rem 0 0;
-  font-size: 0.98rem;
-  line-height: 1.65;
-  color: #475569;
-}
-
-@media (min-width: 640px) {
-  .home-qa__item {
-    padding: 1.2rem 1.5rem 1.25rem;
+/* --- Narrow --- */
+@media (max-width: 899px) {
+  .home-page.fx {
+    --home-sec: clamp(2.75rem, 9vw, 3.75rem);
   }
 }

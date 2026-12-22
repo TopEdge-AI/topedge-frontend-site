@@ -1,0 +1,1069 @@
+/**
+ * Structured content blocks for commercial topic pages.
+ *
+ * Why this file exists: `SeoTopic.sections` could only carry one heading and
+ * one paragraph, so /shopify-whatsapp-integration rendered as paragraph after
+ * paragraph and sat at 474 words, below the site's 991-word median. Adding more
+ * prose to that shape makes a longer wall, not a better page. These blocks give
+ * the model somewhere to put a table, a sequence, a cited figure or a warning.
+ *
+ * Everything here is built from the tokens already in marketing.css. No new
+ * colours, radii or fonts.
+ *
+ * Mobile matters more than usual here: Google Ads is paused and the next
+ * traffic is Meta ads and influencer reels, which is phone traffic. Tables
+ * restack to label/value rows below 768px rather than scrolling off-screen.
+ */
+
+/* ---------- table of contents ---------- */
+
+.mkt-toc {
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: var(--mkt-violet-light);
+  padding: 1.25rem 1.5rem;
+}
+
+.mkt-toc__label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--mkt-violet);
+  margin: 0 0 0.75rem;
+}
+
+.mkt-toc__list {
+  display: grid;
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 768px) {
+  .mkt-toc__list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.mkt-toc__list a {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--mkt-ink);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+}
+
+.mkt-toc__list a:hover {
+  color: var(--mkt-violet);
+  border-bottom-color: currentColor;
+}
+
+/* ---------- shared block heading ---------- */
+
+.mkt-blk {
+  scroll-margin-top: calc(var(--marketing-nav-h, 96px) + 1rem);
+}
+
+.mkt-blk__h2 {
+  font-family: var(--mkt-font);
+  font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--mkt-ink);
+  margin: 0;
+}
+
+.mkt-blk__intro {
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--mkt-body-2);
+}
+
+.mkt-blk__body {
+  margin: 0.8rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.68;
+  color: var(--mkt-body-2);
+}
+
+/* The opening line of a prose block, read slightly louder than the rest. */
+.mkt-blk__body--lede {
+  font-size: 1rem;
+  color: #374151;
+}
+
+.mkt-blk__body strong {
+  color: var(--mkt-ink);
+  font-weight: 600;
+}
+
+.mkt-blk__body mark {
+  padding: 0.02em 0.3em;
+  border-radius: 0.35em;
+  background: #ede9fe;
+  color: #5b21b6;
+  font-weight: 500;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* ---------- spec / comparison table ---------- */
+
+.mkt-spec {
+  margin-top: 1.75rem;
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: var(--mkt-shell);
+  overflow: hidden;
+}
+
+.mkt-spec__row {
+  display: grid;
+  gap: 0;
+  border-bottom: 1px solid var(--mkt-border);
+}
+
+.mkt-spec__row:last-child {
+  border-bottom: 0;
+}
+
+.mkt-spec__row--head {
+  background: #faf9ff;
+}
+
+.mkt-spec__cell {
+  padding: 0.95rem 1.15rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--mkt-body-2);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.mkt-spec__cell--label {
+  font-weight: 500;
+  color: var(--mkt-ink);
+}
+
+.mkt-spec__row--head .mkt-spec__cell {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--mkt-ink);
+}
+
+/* The TopEdge column, when a table has one, reads as ours without shouting. */
+.mkt-spec__cell--mine {
+  background: var(--mkt-violet-light);
+  color: var(--mkt-ink);
+  font-weight: 500;
+}
+
+.mkt-spec__note {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--mkt-faint);
+}
+
+.mkt-spec__footnote {
+  margin: 0.9rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--mkt-faint);
+}
+
+/*
+ * Below 768px a 4-column grid is unreadable, so each row becomes its own
+ * stacked card with the column name printed before each value. The column
+ * labels come from a data attribute, so the head row is simply hidden.
+ */
+@media (max-width: 767px) {
+  .mkt-spec {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    overflow: visible;
+  }
+
+  .mkt-spec__row {
+    display: block;
+    border: 1px solid var(--mkt-border);
+    border-radius: var(--mkt-radius-card);
+    background: var(--mkt-shell);
+    margin-bottom: 0.75rem;
+    padding: 0.35rem 0;
+  }
+
+  /*
+   * After the rule above, not before it. Both selectors are one class, so they
+   * carry equal specificity and source order decides; with `display: none`
+   * first, `display: block` won and the column names rendered as their own
+   * card at the top of every table.
+   */
+  .mkt-spec .mkt-spec__row--head {
+    display: none;
+  }
+
+  .mkt-spec__row:last-child {
+    margin-bottom: 0;
+  }
+
+  .mkt-spec__cell {
+    display: block;
+    padding: 0.5rem 1.1rem;
+  }
+
+  .mkt-spec__cell--label {
+    font-size: 1rem;
+    padding-top: 0.75rem;
+  }
+
+  .mkt-spec__cell[data-col]::before {
+    content: attr(data-col);
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--mkt-faint);
+    margin-bottom: 0.15rem;
+  }
+
+  .mkt-spec__cell--mine {
+    background: var(--mkt-violet-light);
+  }
+}
+
+/* ---------- numbered steps ---------- */
+
+.mkt-steps {
+  margin: 1.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.5rem;
+}
+
+/*
+ * The numbered cards carry the section on their own.
+ *
+ * They were --mkt-shell (pure white) on a white section, so three cards
+ * separated only by a hairline read as one ruled list rather than as cards,
+ * and the section looked like an empty white band with text in it. A tinted
+ * surface gives them an edge without needing the section behind them to be
+ * coloured, which is what used to put a wash on every other band.
+ */
+.mkt-steps__item {
+  display: grid;
+  grid-template-columns: 1.9rem 1fr;
+  gap: 0.85rem;
+  align-items: start;
+  border: 1px solid #ece7fa;
+  border-radius: 14px;
+  background: #faf9fe;
+  padding: 0.9rem 1rem;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.mkt-steps__item:hover {
+  border-color: #ddd3f7;
+  background: #f7f4fd;
+}
+
+.mkt-steps__n {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 999px;
+  /* On the tinted card the old --mkt-violet-light disc was invisible. */
+  background: #ffffff;
+  border: 1px solid #e2d8f8;
+  color: var(--mkt-violet);
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-steps__title {
+  margin: 0.1rem 0 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--mkt-ink);
+  line-height: 1.4;
+}
+
+.mkt-steps__body {
+  margin: 0.3rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--mkt-body-2);
+}
+
+.mkt-steps__meta {
+  display: inline-block;
+  margin-top: 0.55rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid var(--mkt-border);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--mkt-muted);
+}
+
+/* ---------- cited figures ---------- */
+
+.mkt-figs {
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .mkt-figs {
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  }
+}
+
+.mkt-figs__item {
+  border: 1px solid var(--mkt-border);
+  border-radius: var(--mkt-radius-card);
+  background: var(--mkt-shell);
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.mkt-figs__value {
+  font-family: var(--mkt-font);
+  font-size: clamp(1.5rem, 3.2vw, 1.9rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--mkt-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-figs__label {
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--mkt-body-2);
+  flex: 1;
+}
+
+.mkt-figs__cite {
+  margin: 0.85rem 0 0;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  color: var(--mkt-faint);
+}
+
+.mkt-figs__cite a {
+  color: var(--mkt-violet);
+  text-decoration: none;
+  border-bottom: 1px solid #ddd6fe;
+}
+
+.mkt-figs__cite a:hover {
+  border-bottom-color: currentColor;
+}
+
+/* ---------- do / do not checklist ---------- */
+
+.mkt-check {
+  margin-top: 1.75rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .mkt-check {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Same reasoning as the step cards: tinted, so the pair reads as two columns
+   rather than as a single white field with a line down it. The two take their
+   own tints, because "ask" and "watch out for" are opposite advice. */
+.mkt-check__col {
+  border: 1px solid var(--mkt-border);
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.mkt-check__col--do {
+  border-color: #cfece0;
+  background: #f4fbf7;
+}
+
+.mkt-check__col--dont {
+  border-color: #f6d9e0;
+  background: #fef6f8;
+}
+
+.mkt-check__head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin: 0 0 0.85rem;
+}
+
+.mkt-check__col--do .mkt-check__head {
+  color: #059669;
+}
+
+.mkt-check__col--dont .mkt-check__head {
+  color: #e11d48;
+}
+
+.mkt-check__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.mkt-check__list li {
+  position: relative;
+  padding-left: 1.4rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--mkt-body-2);
+}
+
+.mkt-check__list li::before {
+  position: absolute;
+  left: 0;
+  top: 0.05rem;
+  font-weight: 600;
+}
+
+.mkt-check__col--do .mkt-check__list li::before {
+  content: '✓';
+  color: #059669;
+}
+
+.mkt-check__col--dont .mkt-check__list li::before {
+  content: '✕';
+  color: #e11d48;
+}
+
+/* ---------- callout ---------- */
+
+.mkt-callout {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: 1.75rem;
+  border: 1px solid #ebe5fc;
+  border-radius: var(--mkt-radius-card);
+  background: linear-gradient(135deg, #faf9ff 0%, #f4f1ff 100%);
+  padding: 1.15rem 1.3rem;
+}
+
+.mkt-callout--warn {
+  border-color: #fde68a;
+  background: linear-gradient(135deg, #fffbeb 0%, #fff7e0 100%);
+}
+
+.mkt-callout__icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--mkt-violet);
+  box-shadow: 0 1px 0 rgba(124, 58, 237, 0.08), 0 10px 20px -14px rgba(76, 29, 149, 0.35);
+}
+
+.mkt-callout--warn .mkt-callout__icon {
+  color: #b45309;
+  box-shadow: 0 1px 0 rgba(180, 83, 9, 0.08), 0 10px 20px -14px rgba(180, 83, 9, 0.35);
+}
+
+.mkt-callout__content {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.mkt-callout__title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.mkt-callout__body {
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--mkt-body-2);
+}
+
+.mkt-callout__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.7rem;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #ddd6fe;
+  color: var(--mkt-violet);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.mkt-callout__link:hover {
+  border-color: #c4b5fd;
+  transform: translateX(2px);
+}
+
+.mkt-callout--warn .mkt-callout__link {
+  color: #b45309;
+  border-color: #fde68a;
+}
+
+/* ==================================================================== *
+   Framed layout (24 Nov 2026)
+   --------------------------------------------------------------------
+   Two parts.
+
+   1. `.fx …`: surface only, for any framed page that renders these
+      blocks. The do/avoid pair loses its green and pink washes, the warn
+      callout loses its yellow, the callout becomes a flat lilac block
+      with a violet left rule and the table of contents becomes a quiet
+      framed list. No layout changes, so a page's own stylesheet still
+      decides where a block sits.
+
+   2. `.mkt-topic.fx …`: the full restyle on the topic lander
+      (/shopify-whatsapp-integration), where each block is a hairline row
+      of the frame (rows are set in topic-page.css). The spec table is a
+      framed table with a tinted head that still restacks into labelled
+      cards under 768px; steps and cited figures are cells that share
+      their dividers; the checklist is two cells of tick and cross lists;
+      prose holds a 68ch measure.
+
+   Copy, headings and links are unchanged.
+ * ==================================================================== */
+
+/* --- 1. Surface, on any framed page --- */
+
+.fx .mkt-toc {
+  border: 1px solid var(--fx-line);
+  border-radius: var(--fx-radius);
+  background: #fff;
+}
+
+.fx .mkt-toc__label {
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--fx-muted);
+}
+
+.fx .mkt-toc__list a {
+  color: var(--fx-body);
+}
+
+.fx .mkt-toc__list a:hover {
+  color: var(--fx-deep);
+}
+
+.fx .mkt-check__col,
+.fx .mkt-check__col--do,
+.fx .mkt-check__col--dont {
+  border-color: var(--fx-line);
+  background: #fff;
+}
+
+.fx .mkt-check__col--do .mkt-check__head {
+  color: var(--mkt-violet);
+}
+
+.fx .mkt-check__col--dont .mkt-check__head {
+  color: #b42318;
+}
+
+.fx .mkt-check__col--do .mkt-check__list li::before {
+  color: var(--mkt-violet);
+}
+
+.fx .mkt-check__col--dont .mkt-check__list li::before {
+  color: #d92d20;
+}
+
+.fx .mkt-callout,
+.fx .mkt-callout--warn {
+  border: 0;
+  border-left: 3px solid var(--mkt-violet);
+  border-radius: 4px 14px 14px 4px;
+  background: #f6f2ff;
+}
+
+.fx .mkt-callout__icon,
+.fx .mkt-callout--warn .mkt-callout__icon {
+  align-self: flex-start;
+  width: auto;
+  height: auto;
+  margin-top: 0.12rem;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: var(--mkt-violet);
+}
+
+.fx .mkt-callout__link,
+.fx .mkt-callout--warn .mkt-callout__link {
+  border-color: #ddd6fe;
+  color: var(--mkt-violet);
+}
+
+.fx .mkt-callout__link:hover {
+  border-color: #c4b5fd;
+  color: var(--fx-deep);
+  transform: none;
+}
+
+/* --- 2. The topic lander --- */
+
+/* Block head: the same centred head every framed section opens on. */
+.mkt-topic.fx .mkt-blk__h2 {
+  max-width: 42rem;
+  margin: 0 auto;
+  font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+  line-height: 1.22;
+  letter-spacing: -0.034em;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.mkt-topic.fx .mkt-blk__h2 .mkt-hl {
+  margin: 0;
+  padding: 0.08em 0.28em 0.14em;
+  border-radius: 0.35em;
+  background: var(--hl-bg);
+  color: var(--hl-fg);
+}
+
+.mkt-topic.fx .mkt-blk__intro {
+  max-width: 36rem;
+  margin: 1rem auto 0;
+  font-size: 1.02rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--fx-muted);
+}
+
+/* --- Prose: a comfortable reading column, never squeezed into cells --- */
+.mkt-topic.fx .mkt-topic__article > .mkt-blk[data-kind='prose'] .mkt-blk__body {
+  max-width: 68ch;
+  margin: 1.15rem auto 0;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--fx-body);
+}
+
+.mkt-topic.fx .mkt-topic__article > .mkt-blk[data-kind='prose'] .mkt-blk__body--lede {
+  margin-top: var(--topic-gap, 2.5rem);
+  color: #2f3645;
+}
+
+.mkt-topic.fx .mkt-blk__body a {
+  color: var(--mkt-violet);
+  text-decoration: underline;
+  text-decoration-color: #ddd6fe;
+  text-underline-offset: 0.2em;
+}
+
+.mkt-topic.fx .mkt-blk__body a:hover {
+  color: var(--fx-deep);
+  text-decoration-color: currentColor;
+}
+
+/* --- Spec table: framed, tinted head, rows on hairlines --- */
+.mkt-topic.fx .mkt-topic__article .mkt-spec {
+  max-width: 64rem;
+  margin: var(--topic-gap, 2.5rem) auto 0;
+  border: 1px solid var(--fx-line);
+  border-radius: var(--fx-radius);
+  background: #fff;
+}
+
+.mkt-topic.fx .mkt-spec__row {
+  border-bottom-color: var(--fx-line);
+}
+
+.mkt-topic.fx .mkt-spec__row--head {
+  background: var(--fx-tint);
+}
+
+.mkt-topic.fx .mkt-spec__cell {
+  padding: 1.05rem 1.35rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--fx-body);
+}
+
+.mkt-topic.fx .mkt-spec__cell--label {
+  font-weight: 600;
+  color: var(--mkt-ink);
+}
+
+.mkt-topic.fx .mkt-spec__row--head .mkt-spec__cell {
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--fx-muted);
+}
+
+.mkt-topic.fx .mkt-spec__cell--mine {
+  background: #f6f2ff;
+  font-weight: 500;
+  color: var(--mkt-ink);
+}
+
+.mkt-topic.fx .mkt-spec__row--head .mkt-spec__cell--mine {
+  color: var(--fx-deep);
+}
+
+.mkt-topic.fx .mkt-spec__note {
+  font-weight: 400;
+  color: var(--fx-muted);
+}
+
+.mkt-topic.fx .mkt-topic__article .mkt-spec__footnote {
+  max-width: 46rem;
+  margin: 1.1rem auto 0;
+  font-size: 0.84rem;
+  text-align: center;
+  color: var(--fx-muted);
+}
+
+/* Under 768px each row is its own labelled card, as before. */
+@media (max-width: 767px) {
+  .mkt-topic.fx .mkt-topic__article .mkt-spec {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .mkt-topic.fx .mkt-spec__row {
+    margin-bottom: 0.75rem;
+    padding: 0.4rem 0 0.55rem;
+    overflow: hidden;
+    border: 1px solid var(--fx-line);
+    border-radius: 16px;
+    background: #fff;
+  }
+
+  .mkt-topic.fx .mkt-spec__row:last-child {
+    margin-bottom: 0;
+  }
+
+  .mkt-topic.fx .mkt-spec__cell {
+    padding: 0.5rem 1.15rem;
+  }
+
+  .mkt-topic.fx .mkt-spec__cell--label {
+    padding-top: 0.75rem;
+    font-size: 1.02rem;
+  }
+
+  .mkt-topic.fx .mkt-spec__cell[data-col]::before {
+    margin-bottom: 0.2rem;
+    letter-spacing: 0.08em;
+    color: var(--fx-muted);
+  }
+}
+
+/* --- Steps and cited figures: cells that share their dividers ---
+   Twelve tracks. Three across by default; four items go four across; a last
+   row of two or one fills its row, so no count leaves an empty corner. */
+.mkt-topic.fx .mkt-topic__article > .mkt-blk[data-kind='steps'],
+.mkt-topic.fx .mkt-topic__article > .mkt-blk[data-kind='figures'],
+.mkt-topic.fx .mkt-topic__article > .mkt-blk[data-kind='checklist'] {
+  padding-bottom: 0;
+}
+
+.mkt-topic.fx .mkt-topic__article .mkt-steps,
+.mkt-topic.fx .mkt-topic__article .mkt-figs {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1px;
+  max-width: none;
+  margin: var(--topic-gap, 2.5rem) calc(var(--fx-gut) * -1) 0;
+  overflow: hidden;
+  border-top: 1px solid var(--fx-line);
+  background: #fff;
+}
+
+.mkt-topic.fx .mkt-steps__item,
+.mkt-topic.fx .mkt-figs__item {
+  grid-column: span 4;
+  min-width: 0;
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: var(--fx-cell-lines);
+}
+
+.mkt-topic.fx .mkt-steps__item:nth-last-child(2):nth-child(3n + 1),
+.mkt-topic.fx .mkt-steps__item:last-child:nth-child(3n + 2),
+.mkt-topic.fx .mkt-figs__item:nth-last-child(2):nth-child(3n + 1),
+.mkt-topic.fx .mkt-figs__item:last-child:nth-child(3n + 2) {
+  grid-column: span 6;
+}
+
+.mkt-topic.fx .mkt-steps__item:last-child:nth-child(3n + 1),
+.mkt-topic.fx .mkt-figs__item:last-child:nth-child(3n + 1) {
+  grid-column: span 12;
+}
+
+.mkt-topic.fx .mkt-steps__item:first-child:nth-last-child(4),
+.mkt-topic.fx .mkt-steps__item:first-child:nth-last-child(4) ~ .mkt-steps__item,
+.mkt-topic.fx .mkt-figs__item:first-child:nth-last-child(4),
+.mkt-topic.fx .mkt-figs__item:first-child:nth-last-child(4) ~ .mkt-figs__item {
+  grid-column: span 3;
+}
+
+/* Steps */
+.mkt-topic.fx .mkt-topic__article .mkt-steps {
+  counter-reset: topic-step;
+}
+
+.mkt-topic.fx .mkt-steps__item {
+  display: block;
+  padding: clamp(1.5rem, 2.6vw, 2.1rem) var(--fx-gut) clamp(1.75rem, 3vw, 2.5rem);
+  counter-increment: topic-step;
+  transition: none;
+}
+
+.mkt-topic.fx .mkt-steps__item:hover {
+  background: #fff;
+}
+
+/* The disc becomes the frame's step number: 01, 02, 03. */
+.mkt-topic.fx .mkt-steps__n {
+  display: block;
+  width: auto;
+  height: auto;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  font-size: 0;
+  line-height: 1.2;
+}
+
+.mkt-topic.fx .mkt-steps__n::before {
+  content: counter(topic-step, decimal-leading-zero);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--mkt-violet);
+  font-variant-numeric: tabular-nums;
+}
+
+.mkt-topic.fx .mkt-steps__title {
+  margin: 1.1rem 0 0;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.018em;
+}
+
+.mkt-topic.fx .mkt-steps__body {
+  max-width: 34rem;
+  margin: 0.55rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--fx-muted);
+}
+
+.mkt-topic.fx .mkt-steps__meta {
+  margin-top: 1rem;
+  padding: 0.22rem 0.65rem;
+  border: 1px solid var(--fx-line);
+  background: var(--fx-tint);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--fx-muted);
+}
+
+/* Cited figures: the number, what it measures, then who published it and
+   the day it was read, kept in the same cell. */
+.mkt-topic.fx .mkt-figs__item {
+  padding: clamp(1.5rem, 2.8vw, 2.25rem) var(--fx-gut);
+}
+
+.mkt-topic.fx .mkt-figs__value {
+  margin: 0;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.mkt-topic.fx .mkt-figs__label {
+  max-width: 34rem;
+  margin: 0.85rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--fx-body);
+}
+
+.mkt-topic.fx .mkt-figs__cite {
+  margin: 1.1rem 0 0;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--fx-line);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--fx-muted);
+}
+
+/* --- Checklist: two cells, ticks on one side and crosses on the other --- */
+.mkt-topic.fx .mkt-topic__article .mkt-check {
+  gap: 1px;
+  margin: var(--topic-gap, 2.5rem) calc(var(--fx-gut) * -1) 0;
+  overflow: hidden;
+  border-top: 1px solid var(--fx-line);
+}
+
+.mkt-topic.fx .mkt-check__col,
+.mkt-topic.fx .mkt-check__col--do,
+.mkt-topic.fx .mkt-check__col--dont {
+  padding: clamp(1.5rem, 2.6vw, 2.25rem) var(--fx-gut) clamp(1.75rem, 3vw, 2.5rem);
+  border: 0;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: var(--fx-cell-lines);
+}
+
+.mkt-topic.fx .mkt-check__head {
+  margin: 0 0 1.15rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.mkt-topic.fx .mkt-check__list {
+  gap: 0.75rem;
+  max-width: 34rem;
+}
+
+.mkt-topic.fx .mkt-check__list li {
+  padding-left: 1.75rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--fx-body);
+}
+
+.mkt-topic.fx .mkt-check__col .mkt-check__list li::before {
+  content: '';
+  top: 0.18rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+}
+
+.mkt-topic.fx .mkt-check__col--do .mkt-check__list li::before {
+  background: #ede9fe
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%237c3aed' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 8.3l2.2 2.2 4.8-5'/%3E%3C/svg%3E")
+    center / 0.8rem no-repeat;
+}
+
+.mkt-topic.fx .mkt-check__col--dont .mkt-check__list li::before {
+  background: #fee4e2
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23d92d20' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M5.2 5.2l5.6 5.6M10.8 5.2l-5.6 5.6'/%3E%3C/svg%3E")
+    center / 0.8rem no-repeat;
+}
+
+/* --- Callout: a short row of its own between two blocks --- */
+.mkt-topic.fx .mkt-topic__article > .mkt-callout {
+  width: min(var(--topic-measure, 43rem), calc(100% - 2 * var(--fx-gut)));
+  max-width: none;
+  margin: clamp(2rem, 4vw, 3rem) auto;
+  padding: 1.25rem 1.5rem 1.35rem 1.35rem;
+}
+
+.mkt-topic.fx .mkt-topic__article > .mkt-callout + .mkt-blk {
+  border-top: 1px solid var(--fx-line);
+}
+
+.mkt-topic.fx .mkt-topic__article:has(> .mkt-callout:last-child) {
+  border-bottom: 1px solid var(--fx-line);
+}
+
+.mkt-topic.fx .mkt-callout__title {
+  font-size: 1rem;
+}
+
+.mkt-topic.fx .mkt-callout__body {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--fx-body);
+}
+
+@media (max-width: 899px) {
+  .mkt-topic.fx .mkt-steps__item,
+  .mkt-topic.fx .mkt-figs__item,
+  .mkt-topic.fx .mkt-steps__item:nth-last-child(2):nth-child(3n + 1),
+  .mkt-topic.fx .mkt-steps__item:last-child:nth-child(3n + 2),
+  .mkt-topic.fx .mkt-figs__item:nth-last-child(2):nth-child(3n + 1),
+  .mkt-topic.fx .mkt-figs__item:last-child:nth-child(3n + 2),
+  .mkt-topic.fx .mkt-steps__item:first-child:nth-last-child(4),
+  .mkt-topic.fx .mkt-steps__item:first-child:nth-last-child(4) ~ .mkt-steps__item,
+  .mkt-topic.fx .mkt-figs__item:first-child:nth-last-child(4),
+  .mkt-topic.fx .mkt-figs__item:first-child:nth-last-child(4) ~ .mkt-figs__item {
+    grid-column: span 6;
+  }
+
+  /* An odd count closes on one full-width cell. */
+  .mkt-topic.fx .mkt-steps__item:last-child:nth-child(odd),
+  .mkt-topic.fx .mkt-figs__item:last-child:nth-child(odd) {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 599px) {
+  .mkt-topic.fx .mkt-steps__item,
+  .mkt-topic.fx .mkt-figs__item,
+  .mkt-topic.fx .mkt-steps__item:nth-last-child(2):nth-child(3n + 1),
+  .mkt-topic.fx .mkt-steps__item:last-child:nth-child(3n + 2),
+  .mkt-topic.fx .mkt-figs__item:nth-last-child(2):nth-child(3n + 1),
+  .mkt-topic.fx .mkt-figs__item:last-child:nth-child(3n + 2),
+  .mkt-topic.fx .mkt-steps__item:first-child:nth-last-child(4),
+  .mkt-topic.fx .mkt-steps__item:first-child:nth-last-child(4) ~ .mkt-steps__item,
+  .mkt-topic.fx .mkt-figs__item:first-child:nth-last-child(4),
+  .mkt-topic.fx .mkt-figs__item:first-child:nth-last-child(4) ~ .mkt-figs__item {
+    grid-column: span 12;
+  }
+
+  .mkt-topic.fx .mkt-topic__article > .mkt-blk[data-kind='prose'] .mkt-blk__body {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+}

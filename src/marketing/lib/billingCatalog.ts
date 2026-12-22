@@ -16,9 +16,20 @@ export type PlanPricing = {
 
 export type CatalogPlanFeatures = {
   journeyBranch: boolean;
+  /**
+   * Added to the live catalog on 13 Oct 2026, true on every plan. It is a
+   * capability the whole product has, not a gate, so nothing renders it: the
+   * plan cards and the feature matrix name the flags that differ between
+   * plans. It is carried here because check-catalog-drift compares the two
+   * catalogs key by key, and a flag the live API returns and this one does not
+   * fails the build.
+   */
+  journeyCodConfirm: boolean;
   journeyCodPrepaid: boolean;
+  /** COD order confirmation. On every plan since Oct 2026 — the ads promise it. */
   dispatchPriority: string;
   metaAdsAudiencePush: boolean;
+  gstInvoices: boolean;
 };
 
 export type CatalogPlan = {
@@ -93,13 +104,7 @@ export const TRIAL = {
   sends: 200,
 };
 
-export const GST_FOOTNOTE = '+18% GST. SAC 998314.';
-
-export const META_MESSAGE_RATES = [
-  { category: 'Marketing', rate: '~₹0.88', note: 'Promos & cart recovery' },
-  { category: 'Utility', rate: '~₹0.125', note: 'Order updates' },
-  { category: 'Service', rate: 'Free', note: '24h user replies' },
-] as const;
+export const GST_FOOTNOTE = 'Prices include 18% GST. SAC 998314.';
 
 const UNIVERSAL: string[] = [
   'Live Chat',
@@ -132,7 +137,12 @@ function cyclePricing(
   return { effectiveMonthlyLabel, billedLabel, perDayLabel, saveLabel, showPerDay };
 }
 
-/** Used when the catalog API is down. Label as “Prices as of Aug 2026”. */
+/**
+ * Used when the catalog API is down, and as the pre-fetch seed on first render.
+ * Kept price-accurate against the live catalog by scripts/check-catalog-drift.mjs,
+ * which fails the build on price drift. Because it is also the seed, `source:
+ * 'fallback'` alone does NOT mean a fetch failed — see PricingPage.
+ */
 export const FALLBACK_CATALOG: BillingCatalog = {
   currency: 'INR',
   trialDays: 14,
@@ -148,17 +158,19 @@ export const FALLBACK_CATALOG: BillingCatalog = {
       ordersPerCycle: 100,
       campaignEmailSendsPerCycle: 3000,
       monthlyPriceLabel: '₹1,999',
-      quarterlyPriceLabel: '₹5,397',
+      quarterlyPriceLabel: '₹5,399',
       yearlyPriceLabel: '₹19,188',
       features: {
         journeyBranch: false,
-        journeyCodPrepaid: true,
+        journeyCodConfirm: true,
+        journeyCodPrepaid: false,
         dispatchPriority: 'standard',
         metaAdsAudiencePush: false,
+        gstInvoices: true,
       },
       pricing: {
         monthly: cyclePricing('₹1,999', '₹1,999', '₹67', null, false),
-        quarterly: cyclePricing('₹1,799', '₹5,397', '₹60', '₹600', true),
+        quarterly: cyclePricing('₹1,800', '₹5,399', '₹60', '₹598', true),
         yearly: cyclePricing('₹1,599', '₹19,188', '₹53', '₹4,800', true),
       },
     },
@@ -173,9 +185,11 @@ export const FALLBACK_CATALOG: BillingCatalog = {
       yearlyPriceLabel: '₹38,388',
       features: {
         journeyBranch: true,
+        journeyCodConfirm: true,
         journeyCodPrepaid: true,
         dispatchPriority: 'priority',
         metaAdsAudiencePush: false,
+        gstInvoices: true,
       },
       pricing: {
         monthly: cyclePricing('₹3,999', '₹3,999', '₹133', null, false),
@@ -194,9 +208,11 @@ export const FALLBACK_CATALOG: BillingCatalog = {
       yearlyPriceLabel: '₹62,388',
       features: {
         journeyBranch: true,
+        journeyCodConfirm: true,
         journeyCodPrepaid: true,
         dispatchPriority: 'highest',
         metaAdsAudiencePush: false,
+        gstInvoices: true,
       },
       pricing: {
         monthly: cyclePricing('₹6,499', '₹6,499', '₹217', null, false),
@@ -280,9 +296,11 @@ function asPlan(raw: CatalogPlan): CatalogPlan {
     yearlyPriceLabel: raw.yearlyPriceLabel || (raw as { annualPriceLabel?: string }).annualPriceLabel || '',
     features: {
       journeyBranch: !!raw.features?.journeyBranch,
+      journeyCodConfirm: !!raw.features?.journeyCodConfirm,
       journeyCodPrepaid: !!raw.features?.journeyCodPrepaid,
       dispatchPriority: raw.features?.dispatchPriority || 'standard',
       metaAdsAudiencePush: !!raw.features?.metaAdsAudiencePush,
+      gstInvoices: !!raw.features?.gstInvoices,
     },
     pricing: {
       monthly: asPricing(pricingRaw.monthly),
@@ -293,23 +311,64 @@ function asPlan(raw: CatalogPlan): CatalogPlan {
   };
 }
 
-/** Digits-only INR amount from a display label like ₹1,999. */
+/**
+ * Numeric INR amount from a display label like ₹1,999 or ₹1,999.50.
+ * Strips the symbol and thousands separators but keeps a decimal point — a
+ * digits-only strip would turn ₹1,999.50 into the Offer price 199950.
+ */
 export function inrAmountFromLabel(label: string): string {
-  return String(label || '').replace(/[^\d]/g, '');
+  const cleaned = String(label || '').replace(/[^\d.]/g, '');
+  const [whole, ...rest] = cleaned.split('.');
+  return rest.length ? `${whole}.${rest.join('')}` : whole;
 }
 
-/** priceValidUntil ~1 year out (schema freshness); recomputed at call time. */
-export function offerPriceValidUntil(from = new Date()): string {
-  const d = new Date(from);
-  d.setFullYear(d.getFullYear() + 1);
-  return d.toISOString().slice(0, 10);
+/**
+ * Fixed end date for the published prices (owner, 20 Dec 2026). It used to be
+ * build date + 1 year, so every build changed the Offer schema on 21 pages whose
+ * content had not changed and sent them to IndexNow daily (MISTAKES-REGISTER A11).
+ * Move it forward only when prices change or the date comes within 3 months.
+ */
+export const PRICES_VALID_UNTIL = '2027-12-31';
+
+export function offerPriceValidUntil(): string {
+  return PRICES_VALID_UNTIL;
 }
 
 /**
  * Schema.org Offer[] for SoftwareApplication — sourced from the catalog
  * (FALLBACK_CATALOG when called at module load; pass live catalog when available).
- * Prices follow the pricing page's default cycle so markup matches what is visible.
+ *
+ * Two Offers per plan, one per billing period we actually sell. `price` is the
+ * amount charged for ONE period (monthly ₹1,999 → 1999, yearly ₹19,188 → 19188),
+ * never the /mo equivalent, so the UnitPriceSpecification's billingDuration and
+ * unitCode describe the same number. No itemCondition: this is a subscription,
+ * not a physical good.
  */
+/**
+ * No merchant-listing fields (shippingDetails, hasMerchantReturnPolicy) on these
+ * Offers. They were added in Sep 2026 to quiet GSC warnings that only existed
+ * because the parent node was dual-typed SoftwareApplication+Product. The
+ * Product type was dropped on 10 Nov 2026 (see softwareApplicationJsonLd), so a
+ * hosted subscription no longer has to pretend to have shipping or returns.
+ */
+
+/**
+ * The date these prices went live, which is the build date: the catalog is read
+ * at build time and offerPriceValidUntil() stamps a year from the same moment,
+ * so the pair always describes one window.
+ */
+/**
+ * Date the current published prices took effect (plans became GST-inclusive on
+ * 25 Nov 2026, commit 3ca58e6). validFrom used to be the build date, which moved
+ * on every deploy across every page's Offers although no price had changed.
+ * Change this only when a price or plan really changes.
+ */
+export const PRICES_EFFECTIVE_FROM = '2026-11-25';
+
+export function offerValidFrom(): string {
+  return PRICES_EFFECTIVE_FROM;
+}
+
 export function catalogDefaultCycleOffersJsonLd(
   catalog: BillingCatalog = FALLBACK_CATALOG,
   opts?: { url?: string },
@@ -317,27 +376,59 @@ export function catalogDefaultCycleOffersJsonLd(
   const url = opts?.url || 'https://topedgeai.com/pricing';
   const currency = catalog.currency || 'INR';
   const validUntil = offerPriceValidUntil();
-  const cycle = cycleKey(catalog.defaultCycle);
-  return catalog.plans
-    .filter((p) => PUBLIC_PLANS.has(p.slug))
-    .map((p) => {
-      const pricing = planPricing(p, cycle);
-      const billing =
-        cycle === 'monthly'
-          ? 'billed monthly'
-          : `${pricing.effectiveMonthlyLabel}/month, billed ${cycle} (${pricing.billedLabel})`;
-      return {
+  const validFrom = offerValidFrom();
+
+  const periods: Array<{
+    cycle: BillingCycle;
+    billingDuration: 'P1M' | 'P1Y';
+    unitCode: 'MON' | 'ANN';
+    label: (plan: CatalogPlan) => string;
+  }> = [
+    {
+      cycle: 'monthly',
+      billingDuration: 'P1M',
+      unitCode: 'MON',
+      label: () => 'billed monthly',
+    },
+    {
+      cycle: 'yearly',
+      billingDuration: 'P1Y',
+      unitCode: 'ANN',
+      label: (plan) =>
+        `billed yearly (${planPricing(plan, 'yearly').effectiveMonthlyLabel}/mo equivalent)`,
+    },
+  ];
+
+  const offers: object[] = [];
+  for (const plan of catalog.plans.filter((p) => PUBLIC_PLANS.has(p.slug))) {
+    for (const period of periods) {
+      const pricing = planPricing(plan, period.cycle);
+      const price = inrAmountFromLabel(pricing.billedLabel);
+      const billing = period.label(plan);
+      offers.push({
         '@type': 'Offer' as const,
-        name: p.displayName,
-        price: inrAmountFromLabel(pricing.effectiveMonthlyLabel),
+        name: `${plan.displayName}, ${billing}`,
+        price,
         priceCurrency: currency,
         priceValidUntil: validUntil,
+        validFrom,
         url,
         availability: 'https://schema.org/InStock',
-        itemCondition: 'https://schema.org/NewCondition' as const,
-        description: `${p.ordersPerCycle} orders / cycle · ${p.campaignEmailSendsPerCycle.toLocaleString('en-IN')} campaign sends · ${billing}`,
-      };
-    });
+        priceSpecification: {
+          '@type': 'UnitPriceSpecification' as const,
+          price,
+          priceCurrency: currency,
+          // Plan prices include 18% GST everywhere on the site (since 25 November 2026).
+          valueAddedTaxIncluded: true,
+          billingDuration: period.billingDuration,
+          billingIncrement: 1,
+          unitCode: period.unitCode,
+        },
+        description: `${Number(plan.ordersPerCycle).toLocaleString('en-IN')} orders / month · ${Number(plan.campaignEmailSendsPerCycle).toLocaleString('en-IN')} campaign + email sends / month · ${billing}`,
+      });
+    }
+  }
+  return offers;
 }
 
 export async function fetchBillingCatalog(): Promise<BillingCatalog> {

@@ -1,0 +1,27 @@
+shiprocket-engage-alternative
+  title(55): Shiprocket Engage Alternative for Shopify Stores (2027)
+  desc(153) h1=1 canonical=https://topedgeai.com/blog/shiprocket-engage-alternative
+  jsonld_ok=True types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting']
+  imgs=17 noalt=0 emdash=0 bareTopEdge=2 Product=False
+  links in to new post: 15
+wati-alternative-shopify-india
+  title(57): WATI Alternative India (2027): Shopify Cost and Switching
+  desc(153) h1=1 canonical=https://topedgeai.com/blog/wati-alternative-shopify-india
+  jsonld_ok=True types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting', 'ItemList']
+  imgs=15 noalt=0 emdash=0 bareTopEdge=2 Product=False
+  links in to new post: 0
+how-to-reduce-rto-with-whatsapp-cod-confirmation
+  title(59): How to Reduce RTO in Ecommerce (2027): COD SOP | TopEdge AI
+  desc(147) h1=1 canonical=https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation
+  jsonld_ok=True types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting']
+  imgs=16 noalt=0 emdash=0 bareTopEdge=2 Product=False
+how-to-stop-fake-cod-orders-shopify
+  title(58): How to Stop Fake COD Orders on Shopify (2027) | TopEdge AI
+  desc(152) h1=1 canonical=https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify
+  jsonld_ok=True types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting']
+  imgs=17 noalt=0 emdash=0 bareTopEdge=2 Product=False
+cod-to-prepaid-whatsapp-shopify-india
+  title(60): How to Convert COD to Prepaid on Shopify (2027) | TopEdge AI
+  desc(159) h1=1 canonical=https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india
+  jsonld_ok=True types=['FAQPage', 'BreadcrumbList', 'Organization', 'BlogPosting', 'VideoObject']
+  imgs=17 noalt=0 emdash=0 bareTopEdge=2 Product=False

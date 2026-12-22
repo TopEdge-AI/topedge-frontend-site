@@ -4,8 +4,20 @@
 # NEVER add `/*/  /:splat  301!` — with Netlify that rule 301-loops every
 # path onto itself (ERR_TOO_MANY_REDIRECTS), including `/` and static files.
 
-# Apex preferred
+# Apex preferred.
+#
+# Both schemes are listed. With only the https rule, http://www.topedgeai.com/
+# took two hops — Netlify's forced HTTPS sent it to https://www. first, and this
+# rule then sent it to the apex (Ahrefs 29 Oct 2026: "Redirect chain"). A rule
+# whose source names the http scheme is matched before the automatic upgrade, so
+# the www host reaches the apex in one 301 on either scheme.
+http://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
+
+# The ad page moved to its keyword URL on 20 Nov 2026 (static, indexable).
+# Netlify keeps the query string, so running ads keep UTMs and click ids.
+/lp/shopify-whatsapp  /whatsapp-app-for-shopify  301!
+/lp/shopify-whatsapp/  /whatsapp-app-for-shopify  301!
 
 # Legal (static HTML for Meta crawlers)
 /privacy  /privacy.html  200!
@@ -17,10 +29,56 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 /terms-of-service  /terms  301!
 /terms-of-service/  /terms  301!
 
-# Community shell
-/community/*  /community.html  200!
+# Documentation lives here, at topedgeai.com/docs (moved back from
+# dash.topedgeai.com/docs on 31 Oct 2026: a subfolder inherits this domain's
+# authority, a subdomain does not). Every doc page is prerendered to a flat
+# docs/<slug>.html, so the slashless URL serves a 200 with no rule here.
+# dash.topedgeai.com/docs/* 301s to /docs/:splat on this site.
+#
+# Legacy doc paths from before the docs were reorganised into guides and
+# reference. They appear in old support replies and in-app help links, so they
+# resolve in one hop to the page that replaced them. Both spellings are listed
+# because the dashboard used to serve docs with a trailing slash.
+/docs/setup  /docs/connect-whatsapp  301!
+/docs/setup/  /docs/connect-whatsapp  301!
+/docs/flow-builder  /docs/reference/flow-builder  301!
+/docs/flow-builder/  /docs/reference/flow-builder  301!
+/docs/live-chat  /docs/reference/live-chat  301!
+/docs/live-chat/  /docs/reference/live-chat  301!
+/docs/leads-orders  /docs/reference/orders  301!
+/docs/leads-orders/  /docs/reference/orders  301!
+/docs/shopify-automation  /docs/reference/journeys  301!
+/docs/shopify-automation/  /docs/reference/journeys  301!
+/docs/audience-hub  /docs/reference/audience-crm  301!
+/docs/audience-hub/  /docs/reference/audience-crm  301!
+/docs/compliance  /docs/reference/opt-in-tools  301!
+/docs/compliance/  /docs/reference/opt-in-tools  301!
+/docs/templates  /docs/reference/meta-manager  301!
+/docs/templates/  /docs/reference/meta-manager  301!
+/docs/campaigns  /docs/reference/campaigns  301!
+/docs/campaigns/  /docs/reference/campaigns  301!
+/docs/intelligence-hub  /docs/reference/ai-brain  301!
+/docs/intelligence-hub/  /docs/reference/ai-brain  301!
+/docs/ecommerce  /docs/reference/commerce  301!
+/docs/ecommerce/  /docs/reference/commerce  301!
+/docs/analytics  /docs/reference/analytics  301!
+/docs/analytics/  /docs/reference/analytics  301!
+/docs/settings  /docs/reference/settings-billing  301!
+/docs/settings/  /docs/reference/settings-billing  301!
+/docs/cart-leads  /docs/reference/store-growth  301!
+/docs/cart-leads/  /docs/reference/store-growth  301!
+/docs/warranty-hub  /docs/reference/warranty-hub  301!
+/docs/warranty-hub/  /docs/reference/warranty-hub  301!
+/docs/system-admin  /docs  301!
+/docs/system-admin/  /docs  301!
 
 # Feature aliases → canonical hubs
+# Removed 2026-10-09. Live Chat has no replacement page, so it lands on the hub;
+# Instagram is still a supported integration, so it lands on /integrations.
+/features/live-chat  /features  301!
+/features/live-chat/  /features  301!
+/features/instagram  /integrations  301!
+/features/instagram/  /integrations  301!
 /features/shopify  /integrations  301!
 /features/shopify/  /integrations  301!
 /features/store-engine  /integrations  301!
@@ -33,8 +91,8 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 /features/cart-recovery/  /features/journeys  301!
 /features/journey  /features/journeys  301!
 /features/journey/  /features/journeys  301!
-/features/inbox  /features/live-chat  301!
-/features/inbox/  /features/live-chat  301!
+/features/inbox  /features  301!
+/features/inbox/  /features  301!
 /features/audience  /features/audience-crm  301!
 /features/audience/  /features/audience-crm  301!
 /features/segments  /features/audience-crm  301!
@@ -45,23 +103,29 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 /features/rules/  /features/chat-rules  301!
 
 # Retired topic / marketing URLs
-/whatsapp-cart-recovery  /features/journeys  301!
-/whatsapp-cart-recovery/  /features/journeys  301!
-/cod-confirmation-whatsapp  /features/journeys  301!
-/cod-confirmation-whatsapp/  /features/journeys  301!
-/services  /features  301!
+/whatsapp-cart-recovery  /whatsapp-abandoned-cart-recovery-app  301!
+/whatsapp-cart-recovery/  /whatsapp-abandoned-cart-recovery-app  301!
+# The ad page was renamed when it stopped being a COD-only page (11 Oct 2026).
+# Any ad, bookmark or QR still pointing at the old path lands on the new one.
+/lp/cod-confirmation  /features/cod-confirmation  301!
+/lp/cod-confirmation/  /features/cod-confirmation  301!
+/cod-confirmation-whatsapp  /features/cod-confirmation  301!
+/cod-confirmation-whatsapp/  /features/cod-confirmation  301!
 /booking  /contact  301!
 /testimonials  /customers  301!
 /testimonials/  /customers  301!
 /agency  /customers  301!
 /agency/  /customers  301!
 /security  /features  301!
-/roi  /features/journeys  301!
+/roi  /pricing  301!
+/roi/  /pricing  301!
 /solutions  /features  301!
 /solutions/*  /features  301!
 /ecommerce  /  301!
-/ai-caller  /features/ai-brain  301!
-/ai-chatbot  /features/live-chat  301!
+# Voice calling is not a TopEdge AI feature, so no page is an equivalent: 410 (1 Dec 2026,
+# Google crawling-errors guidance: redirect only to an equivalent replacement).
+/ai-caller  /404.html  410!
+/ai-chatbot  /features/ai-brain  301!
 
 # Do not add `/blog/:file.jpg` or `/blog/*.jpg`. Netlify treats the
 # extension as part of the placeholder and 301s every post to /blog-media/.
@@ -70,25 +134,142 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 /blogs/  /blog  301!
 /blogs/*  /blog  301!
 /blog/agencies-whatsapp-automation-multi-brand-shopify  /blog  301!
+# 3 Dec 2026: merged into the pillar (Search Console: it only drew "shopify whatsapp automation", which the pillar owns).
+/blog/shopify-whatsapp-automation-what-to-automate-first  /blog/whatsapp-automation-for-shopify  301!
+/blog/shopify-whatsapp-automation-what-to-automate-first/  /blog/whatsapp-automation-for-shopify  301!
+# 10 Dec 2026: renamed to the searched question on its first day, before Google indexed it.
+/blog/fake-cod-orders-shopify-india  /blog/how-to-stop-fake-cod-orders-shopify  301!
+/blog/fake-cod-orders-shopify-india/  /blog/how-to-stop-fake-cod-orders-shopify  301!
 
 # Retired thin / off-topic posts (GSC: Crawled – currently not indexed → 404)
 # 301 to closest live hub so Google stops treating soft-404 stubs as candidates.
-/blog/topedge-ai-banking-solutions-automation-security-2024  /blog  301!
-/blog/topedge-ai-banking-solutions-automation-security-2024/  /blog  301!
+# 1 Dec 2026: off-topic posts with no equivalent page now return 410 Gone. Google (crawling
+# errors guide, updated 27 Nov 2026): redirecting removed pages to unrelated pages is treated
+# as a soft 404; only redirect to an equivalent replacement.
+/blog/topedge-ai-banking-solutions-automation-security-2024  /404.html  410!
+/blog/topedge-ai-banking-solutions-automation-security-2024/  /404.html  410!
 /blog/evolution-of-ai-business-communication  /blog/ai-whatsapp-chatbot-for-shopify-india  301!
 /blog/evolution-of-ai-business-communication/  /blog/ai-whatsapp-chatbot-for-shopify-india  301!
+/blog/topedge-ai-voice-agents-vs-human-agents-2024  /404.html  410!
+/blog/topedge-ai-voice-agents-vs-human-agents-2024/  /404.html  410!
+# Retired 2024/2025 AI posts that never had a rule, so they fell through to the
+# 404 catch-all (GSC 2026-08-14: "Crawled - currently not indexed"). The voice
+# post returns 410 since 1 Dec 2026 (no equivalent page); the generic
+# automation post maps to the live ecommerce automation guide.
+/blog/ai-voice-agents-vs-human-receptionists-medical-roi-2025  /404.html  410!
+/blog/ai-voice-agents-vs-human-receptionists-medical-roi-2025/  /404.html  410!
+/blog/ai-automation-revolutionizing-business-operations-2025  /blog/how-to-automate-ecommerce-store-india  301!
+/blog/ai-automation-revolutionizing-business-operations-2025/  /blog/how-to-automate-ecommerce-store-india  301!
+# Same retirement, missed when the four above were mapped on 2026-08-14. GSC
+# still reports impressions for it (4 in the 3 months to 30 Oct 2026) against a
+# 404, so the URL is indexed and dead. Same target as the sibling automation
+# post it duplicated.
+/blog/ai-business-automation-trends-2025  /blog/how-to-automate-ecommerce-store-india  301!
+/blog/ai-business-automation-trends-2025/  /blog/how-to-automate-ecommerce-store-india  301!
+
+# Cannibalisation consolidation (21 Oct 2026). Each pair targeted one query with
+# two URLs, so Google indexed neither well. The unique sections of the retired
+# post were merged into the survivor before the slug was redirected, so nothing
+# was thrown away; the equity and the internal links now point at one page.
+#
+# "AI Chatbot for Shopify: Support and Sales Guide" (21 Sep, never indexed)
+#   -> "AI WhatsApp Chatbot for Shopify India" (ranked #3 for the query)
+/blog/ai-chatbot-for-shopify  /blog/ai-whatsapp-chatbot-for-shopify-india  301!
+/blog/ai-chatbot-for-shopify/  /blog/ai-whatsapp-chatbot-for-shopify-india  301!
+#
+# "COD Confirmation on WhatsApp for Shopify" (3 Sep primer)
+#   -> "How to Reduce RTO on Shopify COD Orders" (the step-by-step SOP)
+/blog/cod-confirmation-whatsapp-reduce-rto-shopify  /blog/how-to-reduce-rto-with-whatsapp-cod-confirmation  301!
+/blog/cod-confirmation-whatsapp-reduce-rto-shopify/  /blog/how-to-reduce-rto-with-whatsapp-cod-confirmation  301!
+#
+# 19 Dec 2026 (owner approved in chat): "WhatsApp Automation Tools: Shopify India"
+#   -> "Best WhatsApp Apps for Shopify". Search Console 16 Sep to 16 Dec: three of our
+#   posts split "best whatsapp app for shopify" and all sat on page 2 to 3; this one drew
+#   24 impressions and 0 clicks. Its cost, scoring and red-flag sections were already
+#   covered by the survivor. Retired copy: seo-audit/2026-12-19/retired-*.ts.txt.
+/blog/best-whatsapp-automation-tools-shopify-india  /blog/best-whatsapp-apps-for-shopify  301!
+/blog/best-whatsapp-automation-tools-shopify-india/  /blog/best-whatsapp-apps-for-shopify  301!
+
+# 19 Dec 2026: /whatsapp-cart-recovery, /lp/cod-confirmation, /cod-confirmation-whatsapp and
+#   /ai-chatbot now 301 to their equivalent page (they pointed at a general page, which
+#   Google can read as a soft 404). /security, /solutions and /features/inbox have no
+#   equivalent and stay on /features.
+# 19 Dec 2026, owner said "do it festival page": 21 festival pages folded into the hub.
+#   Evidence: 21 of 25 were "Discovered, currently not indexed" (GSC, 14 Dec); 3-month
+#   impressions 0 to 8 each; the set shared 52% of sentences (71% with the name blanked).
+#   Their four templates stay in the hub library (#templates-<slug>) and their demand
+#   window, what sells and watch-out moved into the hub's brief table. Kept pages:
+#   new-year, makar-sankranti-pongal, diwali, christmas (FESTIVAL_PAGE_SLUGS).
+/whatsapp-festival-templates/vasant-panchami  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/vasant-panchami/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/maha-shivaratri  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/maha-shivaratri/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/holi  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/holi/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/ugadi-gudi-padwa  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/ugadi-gudi-padwa/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/eid-ul-fitr  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/eid-ul-fitr/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/rama-navami  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/rama-navami/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/good-friday  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/good-friday/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/easter  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/easter/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/akshaya-tritiya  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/akshaya-tritiya/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/eid-ul-adha  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/eid-ul-adha/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/onam  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/onam/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/milad-un-nabi  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/milad-un-nabi/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/raksha-bandhan  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/raksha-bandhan/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/krishna-janmashtami  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/krishna-janmashtami/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/ganesh-chaturthi  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/ganesh-chaturthi/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/navratri-durga-puja  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/navratri-durga-puja/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/dussehra  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/dussehra/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/karwa-chauth  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/karwa-chauth/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/dhanteras  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/dhanteras/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/bhai-dooj  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/bhai-dooj/  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/chhath-puja  /whatsapp-festival-templates  301!
+/whatsapp-festival-templates/chhath-puja/  /whatsapp-festival-templates  301!
 
 # BEGIN GENERATED — do not edit (scripts/generate-redirects.mjs)
+# PostHog through our own domain (docs/tracking-plan.md, design 5.6). Ad blockers
+# drop requests to *.posthog.com; a first-party path keeps those visits counted.
+# The path name is neutral on purpose. Must stay above the 404 catch-all.
+/t/static/*  https://us-assets.i.posthog.com/static/:splat  200!
+/t/array/*  https://us-assets.i.posthog.com/array/:splat  200!
+/t/*  https://us.i.posthog.com/:splat  200!
+
 # Client-only SPA shells (must stay above the 404 catch-all)
-# login/signup/docs: noindex shells from build-static.js (never the homepage prerender)
+# login/signup: noindex shells from build-static.js (never the homepage prerender)
+# /docs is not here: every doc page is prerendered (scripts/marketing-urls.mjs).
 /login  /login.html  200
 /login/  /login.html  200
 /signup  /signup.html  200
 /signup/  /signup.html  200
-/docs  /docs.html  200
-/docs/  /docs.html  200
-/admin/*  /admin.html  200
 /dev/*  /dev.html  200
+
+# Retired builder-community and admin areas: tell crawlers they are gone for good.
+/community  /404.html  410!
+/community/*  /404.html  410!
+/admin  /404.html  410!
+/admin/*  /404.html  410!
+
+# Trailing-slash 301s are OFF (ENABLE_SLASH_301 unset). Google indexes both
+# forms and picked the slash one as canonical for at least one blog post.
+# To turn them on: run `node scripts/check-trailing-slash.mjs`, and only if
+# it exits 0, rebuild with ENABLE_SLASH_301=1. Re-run it after deploying.
 
 # Soft-404: unknown paths get noindex 404.html — never homepage SEO
 # (Do not add trailing-slash force 301s — they self-loop with Pretty URLs.)

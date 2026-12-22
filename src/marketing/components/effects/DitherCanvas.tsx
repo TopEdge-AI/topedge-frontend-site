@@ -1,7 +1,4 @@
 import { useEffect, useRef } from 'react';
-import type { ShowcaseTone } from '../../data/homeShowcase';
-
-export type DitherTone = ShowcaseTone | 'ink';
 
 type DitherCanvasProps = {
   tone: DitherTone;
@@ -11,26 +8,35 @@ type DitherCanvasProps = {
   interactive?: boolean;
 };
 
-/** Pale to deep. `ink` runs the other way, black to light. */
-const RAMPS: Record<DitherTone, string[]> = {
-  violet: ['#fbe4ff', '#dcb0ff', '#a855f7', '#6d28d9', '#3c0f9e'],
-  emerald: ['#eafcc4', '#8cf0b0', '#1fc98c', '#04946a', '#045e4c'],
-  sky: ['#dcfaff', '#8be2f8', '#38a5f6', '#2160ea', '#1c379e'],
-  amber: ['#fff2bd', '#ffd24a', '#ff9d1a', '#ec5a0c', '#ad330b'],
-  rose: ['#ffe8d2', '#ffb096', '#fa6b90', '#dd1c66', '#96154a'],
-  indigo: ['#e2efff', '#a2c5ff', '#7789ff', '#4a41e3', '#2c2a98'],
-  ink: ['#0b0910', '#26105c', '#6a26d8', '#cf46ee', '#ffb3dc'],
+/** Pale to deep, one per film colour. `ink` runs the other way, black to light. */
+const RAMPS = {
+  violet: ['#f4ecff', '#d3bcff', '#a07bf8', '#7135e0', '#4519a3'],
+  coral: ['#fff0e6', '#ffc9ab', '#ff9870', '#ee5f3c', '#b3371b'],
+  sand: ['#fdf5e4', '#eed8a9', '#d5ab68', '#ab763a', '#73491c'],
+  emerald: ['#eafbef', '#aeeac2', '#5fcb8f', '#17966a', '#0a6149'],
+  amber: ['#fff8d9', '#ffe588', '#fbc83f', '#e89a12', '#a8650a'],
+  teal: ['#e4faf5', '#a4ebdf', '#51cbbd', '#15948c', '#0b5f5e'],
+  sky: ['#eaf4ff', '#b5d8ff', '#6fb0fb', '#2f72e6', '#1f479f'],
+  rose: ['#fff0f4', '#ffc4d5', '#f98fb0', '#dd4579', '#99264f'],
+  indigo: ['#eef0ff', '#c3caff', '#8f98fb', '#5650e0', '#34309a'],
+  lime: ['#f7fbe0', '#dcecA0', '#b5d355', '#7da324', '#4d6b13'],
+  stone: ['#f8f4ec', '#e2d8c5', '#bfae92', '#8c7857', '#574a36'],
+  navy: ['#e3ecfb', '#8fb0e8', '#3f6cc0', '#1d3f86', '#0e2250'],
+  forest: ['#e2f8ea', '#8bdcab', '#2fa36c', '#0e6643', '#063a27'],
+  ink: ['#0b0910', '#1f1145', '#5626b8', '#9a62f5', '#e3c8ff'],
 };
+
+export type DitherTone = keyof typeof RAMPS;
 
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((n) => (n + 0.5) / 16 - 0.5);
 
 /** One dither square, in CSS pixels. */
-const CELL = 3;
+const CELL = 2;
 /** The colour field is sampled every STEP cells and interpolated between. */
-const STEP = 8;
+const STEP = 16;
 const FRAME_MS = 50;
 /** How far one dither square can move along the ramp. */
-const GRAIN = 0.2;
+const GRAIN = 0.13;
 const LEVELS = 256;
 
 const clamp01 = (n: number) => (n < 0 ? 0 : n > 1 ? 1 : n);
@@ -99,8 +105,8 @@ export default function DitherCanvas({ tone, shape = 'corner', interactive = fal
         for (let i = 0; i < gridW; i += 1, k += 1) {
           const px = i * STEP * CELL;
           const nx = px / (cols * CELL);
-          const x = px / 260;
-          const y = py / 260;
+          const x = px / 420;
+          const y = py / 420;
           const u = x + 0.55 * Math.sin(y * 1.9 + t * 0.5);
           const w = y + 0.55 * Math.sin(x * 1.6 - t * 0.42);
           const swirl =
@@ -133,18 +139,24 @@ export default function DitherCanvas({ tone, shape = 'corner', interactive = fal
         const bayerRow = (y & 3) * 4;
         for (let x = 0; x < cols; x += 1, p += 1) {
           const threshold = BAYER[bayerRow + (x & 3)];
-          const gx = x >> 3;
-          const fx = (x & 7) / STEP;
+          const gx = (x / STEP) | 0;
+          const fx = (x - gx * STEP) / STEP;
           const k = top + gx;
           const a = field[k] + (field[k + 1] - field[k]) * fx;
           const b = field[k + gridW] + (field[k + gridW + 1] - field[k + gridW]) * fx;
           const v = a + (b - a) * fy;
-          // Squares drop out one by one towards a drifting top edge.
-          if (dissolve && height * 2.6 + (v - 0.4) * 1.7 * (1 - height) <= threshold + 0.5) pixels[p] = 0;
-          else pixels[p] = lut[(clamp01(v + threshold * GRAIN) * (LEVELS - 1)) | 0];
+          const colour = lut[(clamp01(v + threshold * GRAIN) * (LEVELS - 1)) | 0];
+          if (!dissolve) {
+            pixels[p] = colour;
+            continue;
+          }
+          // Fades out towards a drifting top edge; the grid gives the fade its grain.
+          const cover = clamp01(height * 2.1 + (v - 0.45) * 0.9 * (1 - height) + threshold * 0.22 * (1 - height));
+          pixels[p] = (colour & 0xffffff) | (((cover * cover * (3 - 2 * cover) * 255) | 0) << 24);
         }
       }
       ctx.putImageData(image, 0, 0);
+      canvas.dataset.ready = '';
     };
 
     const syncTone = () => {

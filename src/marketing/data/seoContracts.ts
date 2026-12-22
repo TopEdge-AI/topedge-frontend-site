@@ -5,13 +5,19 @@
 
 export const TITLE_MIN = 15;
 export const TITLE_MAX = 65;
-export const DESC_MIN = 70;
-export const DESC_MAX = 165;
+/**
+ * The brand suffix is appended only when the whole rendered title still fits
+ * in 60 characters (15 Nov 2026 rule: rendered titles stay at or under 60).
+ */
+export const TITLE_SUFFIX_MAX = 60;
+export const DESC_MIN = 110;
+export const DESC_MAX = 160;
 
-/** Default OG image dimensions for public/og-share.jpg (measured 2026-09-27). */
-export const OG_IMAGE_WIDTH = 1280;
-export const OG_IMAGE_HEIGHT = 720;
-export const OG_IMAGE_ALT_DEFAULT = 'TopEdge — WhatsApp automation for Shopify India';
+/** Share card size: every card in public/share/ (scripts/og/render-og-cards.mjs, 11 Dec 2026). */
+export const OG_IMAGE_WIDTH = 1200;
+export const OG_IMAGE_HEIGHT = 630;
+export const OG_IMAGE_ALT_DEFAULT =
+  'TopEdge AI, all-in-one D2C software for Shopify stores: order and cart recovery updates on WhatsApp';
 
 export type SnippetBudgetResult = {
   ok: boolean;

@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
 import {
   PAGE_SEO,
@@ -7,33 +9,136 @@ import {
 } from '../data/pageSeo';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
-import HomeTestimonials from '../components/home/HomeTestimonials';
 import HomeTrust from '../components/home/HomeTrust';
+import ProofWall from '../components/ProofWall';
+import ProofBadges from '../components/ProofBadges';
+import { PrimaryButton, GhostButton } from '../components/ui';
+import { CUSTOMER_STORIES, TRUSTPILOT, PRODUCT_HUNT } from '../data/socialProof';
 import '../styles/customers.css';
 
-const outcomes = [
+/**
+ * The credentials strip under the hero.
+ *
+ * Every item is something a reader can go and verify in one click, which is
+ * the only kind of trust mark worth printing. No "10,000+ businesses", no
+ * invented uptime figure: two review platforms with their own scores, and the
+ * three programmes whose badges we are actually entitled to show.
+ */
+const CREDENTIALS = [
   {
-    pose: 'left' as const,
-    metric: 'Live',
-    label: 'With real D2C brands',
-    detail: 'Choice Salon, Delitech, Apex Light, and peers run WhatsApp recovery on TopEdge',
-    image: '/marketing/customers/customers-outcome-cart.png',
+    img: '/badges/meta-business-partner.webp',
+    alt: 'Meta Business Partner',
+    label: 'Meta Business Partner',
+    detail: 'WhatsApp Cloud API, direct from Meta',
   },
   {
-    pose: 'center' as const,
-    metric: 'Trusted',
-    label: 'By support + growth',
-    detail: 'One shared inbox so agents and marketers stop fighting over tabs and sheets',
-    image: '/marketing/customers/customers-outcome-inbox.png',
+    img: '/badges/shopify-app-store.webp',
+    alt: 'Available on the Shopify App Store',
+    label: 'On the Shopify App Store',
+    detail: 'One-click OAuth, reviewed by Shopify',
   },
   {
-    pose: 'right' as const,
-    metric: 'Kept',
-    label: 'As the client stack',
-    detail: 'Teams stay after templates clear and the first cart journey goes live',
-    image: '/marketing/customers/customers-outcome-template.png',
+    img: '/badges/whatsapp-cloud-api.webp',
+    alt: 'WhatsApp Business Platform',
+    label: 'WhatsApp Business Platform',
+    detail: 'Official templates, no unofficial bridges',
   },
-];
+] as const;
+
+/**
+ * What every rollout is, stated as the work rather than as a result.
+ *
+ * Each step links to the page that documents it, so the section doubles as
+ * internal linking into the feature hub instead of being a decorative
+ * three-up that goes nowhere.
+ */
+const ROLLOUT = [
+  {
+    step: 'Connect',
+    title: 'Shopify and WhatsApp Cloud API, in one session',
+    detail:
+      'OAuth into Shopify, add your Meta WhatsApp credentials, and carts, orders and COD status start syncing. No developer, no middleware.',
+    to: '/shopify-whatsapp-integration',
+    linkLabel: 'How the integration works',
+  },
+  {
+    step: 'Approve',
+    title: 'Meta templates, cleared before anything sends',
+    detail:
+      'Templates go to Meta for review and nothing reaches a buyer until they come back APPROVED. Many templates clear in minutes and most within a day. Meta guarantees no time.',
+    to: '/features/journeys',
+    linkLabel: 'See the journey builder',
+  },
+  {
+    step: 'Recover',
+    title: 'Carts, COD confirms and replies in one inbox',
+    detail:
+      'Abandoned cart journeys run on their own, COD orders get confirmed before dispatch, and every reply lands in a shared inbox with the order beside it.',
+    to: '/features/cod-confirmation',
+    linkLabel: 'See COD confirmation',
+  },
+] as const;
+
+function CaseStudy({ story }: { story: (typeof CUSTOMER_STORIES)[number] }) {
+  return (
+    <article className="mkt-story" aria-labelledby={`case-${story.slug}`}>
+      <header className="mkt-story__brand">
+        <span className="mkt-story__tile">
+          <img
+            src={story.logoColor ?? story.logo}
+            alt={story.name}
+            width={56}
+            height={56}
+            loading="lazy"
+            decoding="async"
+          />
+        </span>
+        <span className="mkt-story__ident">
+          <b>{story.name}</b>
+          <span>{story.category}</span>
+        </span>
+      </header>
+
+      <h3 className="mkt-story__headline" id={`case-${story.slug}`}>
+        {story.headline}
+      </h3>
+
+      <blockquote className="mkt-story__quote">
+        <p>{story.quote}</p>
+      </blockquote>
+
+      <footer className="mkt-story__attrib">
+        <span className="mkt-story__avatar" aria-hidden>
+          {story.person.trim().charAt(0)}
+        </span>
+        <span className="mkt-story__who">
+          <b>{story.person}</b>
+          <span>{story.role}</span>
+        </span>
+      </footer>
+
+      <ul className="mkt-story__facts fx-checks">
+        {story.facts.map((f) => (
+          <li key={f}>{f}</li>
+        ))}
+      </ul>
+
+      {story.href ? (
+        <p className="mkt-story__foot">
+          <a
+            className="mkt-story__site"
+            href={story.href}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit {story.name}
+            <ArrowUpRight size={14} strokeWidth={2} aria-hidden />
+          </a>
+        </p>
+      ) : null}
+    </article>
+  );
+}
 
 export default function CustomersPage() {
   return (
@@ -57,56 +162,125 @@ export default function CustomersPage() {
           ]),
         ]}
       />
-      <MarketingPage className="mkt-customers">
-        <header className="mkt-customers__hero">
-          <h1 className="mkt-customers__title">
-            Shopify brands recovering carts on{' '}
-            <span className="mkt-customers__title-accent">WhatsApp</span>
-          </h1>
-          <p className="mkt-customers__sub">
-            Indian D2C teams use TopEdge to recover abandoned carts, confirm COD, and answer
-            buyers in one inbox, with Shopify order context.
-          </p>
-          <div className="mkt-customers__trust">
+      <MarketingPage className="mkt-customers fx">
+        <div className="fx-shell">
+          <header className="mkt-customers__hero">
+            <nav aria-label="Breadcrumb">
+              <ol className="fx-crumbs">
+                <li>
+                  <Link to="/">Home</Link>
+                </li>
+                <li aria-current="page">Customers</li>
+              </ol>
+            </nav>
+
+            <h1 className="mkt-customers__title">
+              How Indian Shopify brands recover carts and confirm COD on{' '}
+              <span className="mkt-hl">WhatsApp</span>
+            </h1>
+
+            <div className="mkt-customers__actions">
+              <PrimaryButton to="/signup">Start free</PrimaryButton>
+              <GhostButton to="/pricing">See pricing</GhostButton>
+            </div>
+
+            <div className="mkt-customers__score">
+              <ProofBadges compact />
+            </div>
+
+            <p className="mkt-customers__rating">
+              Rated {TRUSTPILOT.score} out of 5 from {TRUSTPILOT.reviews} Trustpilot reviews, and{' '}
+              {PRODUCT_HUNT.rating} out of 5 from {PRODUCT_HUNT.reviews} on Product Hunt.
+            </p>
+          </header>
+
+          <div className="mkt-customers__trust fx-row">
             <HomeTrust onStage />
           </div>
-        </header>
 
-        <section className="mkt-customers__outcomes" aria-label="Why brands trust TopEdge">
-          <div className="mkt-customers__fan" role="list">
-            {outcomes.map((o) => (
-              <article
-                key={o.label}
-                className={`mkt-customers__card is-${o.pose}`}
-                role="listitem"
-              >
-                <div className="mkt-customers__art">
+          <section className="mkt-customers__creds" aria-label="Platform credentials">
+            <ul className="mkt-creds fx-cells">
+              {CREDENTIALS.map((c) => (
+                <li className="mkt-creds__item" key={c.label}>
                   <img
-                    src={o.image}
-                    alt={`${o.label}: ${o.metric}`}
-                    width={160}
-                    height={160}
+                    className="mkt-creds__badge"
+                    src={c.img}
+                    alt={c.alt}
+                    height={34}
                     loading="lazy"
                     decoding="async"
                   />
-                </div>
-                <p className="mkt-customers__metric">{o.metric}</p>
-                <h3 className="mkt-customers__label">{o.label}</h3>
-                <p className="mkt-customers__detail">{o.detail}</p>
-              </article>
-            ))}
+                  <span className="mkt-creds__text">
+                    <b>{c.label}</b>
+                    <span>{c.detail}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="mkt-customers__cases fx-sec" aria-labelledby="customers-cases-head">
+            <header className="mkt-sec-head fx-head">
+              <h2 className="mkt-sec-head__title fx-head__title" id="customers-cases-head">
+                Shopify stores already <span className="mkt-hl">running this</span>
+              </h2>
+              <p className="mkt-sec-head__sub fx-head__sub">
+                Two D2C catalogs, the same stack: abandoned cart recovery, COD confirmation before
+                dispatch, and one shared inbox carrying Shopify order context.
+              </p>
+            </header>
+
+            <div className="mkt-customers__case-grid fx-cells fx-cells--2 fx-cells--bleed">
+              {CUSTOMER_STORIES.map((story) => (
+                <CaseStudy key={story.slug} story={story} />
+              ))}
+            </div>
+          </section>
+
+          <section className="mkt-customers__rollout fx-sec" aria-labelledby="customers-rollout-head">
+            <header className="mkt-sec-head fx-head">
+              <h2 className="mkt-sec-head__title fx-head__title" id="customers-rollout-head">
+                What a rollout <span className="mkt-hl">actually looks like</span>
+              </h2>
+              <p className="mkt-sec-head__sub fx-head__sub">
+                The same three steps for every brand on this page, whether the catalog is lighting or
+                smart home hardware.
+              </p>
+            </header>
+
+            <ol className="mkt-steps-row fx-cells fx-cells--bleed">
+              {ROLLOUT.map((r, i) => (
+                <li className="mkt-steps-row__item fx-step" key={r.step}>
+                  <p className="mkt-steps-row__n fx-step__num">
+                    <span aria-hidden>{String(i + 1).padStart(2, '0')}</span> {r.step}
+                  </p>
+                  <h3 className="mkt-steps-row__title fx-step__title">{r.title}</h3>
+                  <p className="mkt-steps-row__detail fx-step__copy">{r.detail}</p>
+                  <Link className="mkt-steps-row__link" to={r.to}>
+                    {r.linkLabel}
+                    <ArrowUpRight size={13} strokeWidth={2} aria-hidden />
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </section>
+
+          <div className="mkt-customers__reviews fx-sec">
+            <ProofWall
+              title="More orders from WhatsApp."
+              highlight="Fewer carts left behind."
+              sub="Hover any face or logo to read the published review or the brand behind it."
+            />
           </div>
-        </section>
 
-        <HomeTestimonials hideHeader={false} />
-
-        <MarketingCtaBand
-          title="Get the same cart recovery on your store"
-          subtitle="Start free, connect Shopify + WhatsApp, approve templates, publish your first journey."
-          primaryLabel="Start free"
-          secondaryLabel="See pricing"
-          secondaryTo="/pricing"
-        />
+          <MarketingCtaBand
+            title="Run the same cart recovery on your store"
+            subtitle="Connect Shopify and WhatsApp, approve your templates, publish the first journey. Start free."
+            primaryLabel="Start free"
+            secondaryLabel="See pricing"
+            secondaryTo="/pricing"
+          />
+        </div>
       </MarketingPage>
     </>
   );

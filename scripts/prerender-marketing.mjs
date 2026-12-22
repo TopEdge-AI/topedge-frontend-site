@@ -9,9 +9,12 @@ import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import postcss from 'postcss';
 import { chromium } from 'playwright';
+import { chromeLaunchOptions } from './lib/local-chrome.mjs';
 import { auditPrerenderHead } from './seo-head-audit.mjs';
 import { getMarketingPrerenderPaths, NOT_FOUND_PRERENDER_PATH } from './marketing-urls.mjs';
+import { resolveViteEnv } from './load-billing-catalog.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -19,6 +22,40 @@ const dist = path.join(root, 'dist');
 const PORT = Number(process.env.PRERENDER_PORT || 4179);
 const BASE = `http://127.0.0.1:${PORT}`;
 const viteBin = path.join(root, 'node_modules', 'vite', 'bin', 'vite.js');
+
+/**
+ * Fetch the live billing catalog from Node, with NO Origin header.
+ *
+ * The API 403s browser origins it does not know, and the prerender preview server
+ * runs on http://127.0.0.1:<PORT>, so the page's own fetch can never succeed here
+ * (verified: OPTIONS and GET both return 403 for that Origin, while a no-Origin
+ * server-side GET returns 200). Returns the raw JSON text, or null to leave the
+ * page on its bundled FALLBACK_CATALOG seed.
+ */
+async function fetchLiveCatalog(url) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 20000);
+  try {
+    const res = await fetch(url, { signal: ctrl.signal, headers: { Accept: 'application/json' } });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const text = await res.text();
+    const json = JSON.parse(text);
+    if (!json?.plans?.length) throw new Error('empty catalog');
+    console.log(`   \u21b3 live catalog fetched for prerender (${json.plans.length} plans)`);
+    return text;
+  } catch (err) {
+    console.warn('');
+    console.warn('\u26a0\ufe0f  \u26a0\ufe0f  \u26a0\ufe0f   PRERENDER COULD NOT FETCH THE LIVE CATALOG   \u26a0\ufe0f  \u26a0\ufe0f  \u26a0\ufe0f');
+    console.warn(`   ${url}`);
+    console.warn(`   ${err.message}`);
+    console.warn('   Prerendered pricing HTML will fall back to the bundled FALLBACK_CATALOG.');
+    console.warn('   Run `node scripts/check-catalog-drift.mjs` to confirm those prices are current.');
+    console.warn('');
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
 
 function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
@@ -67,11 +104,14 @@ function installChromium() {
 }
 
 async function launchBrowser() {
+  // An already-present browser beats downloading one mid-build: an env path,
+  // Playwright's own Chromium, or this machine's Chrome (scripts/lib/local-chrome.mjs).
+  const opts = chromeLaunchOptions();
   try {
-    return await chromium.launch({ headless: true });
+    return await chromium.launch(opts);
   } catch (err) {
     const msg = String(err?.message || err);
-    if (!/Executable doesn't exist|browserType\.launch|Failed to launch/i.test(msg)) {
+    if (opts.executablePath || !/Executable doesn't exist|browserType\.launch|Failed to launch/i.test(msg)) {
       throw err;
     }
     await installChromium();
@@ -151,13 +191,69 @@ function sanitizePrerenderHtml(html) {
     out = out.replace(/<\/head>/i, `${nonBlocking}\n</head>`);
   }
 
+  // M14 (29 Nov 2026): the snapshot bakes the desktop banner height
+  // (--mkt-ann-h: 49px) into <html>, but on a phone the banner wraps to 60px,
+  // so every page moved down 11px when the app started, and the /features
+  // stage (sized from the same variable) changed height with it. Measure the
+  // banner on the reader's own screen right after it is parsed, before the
+  // first paint, exactly as MarketingAnnouncement does after hydration.
+  out = out.replace(
+    /(<div class="mkt-ann"[^>]*>[\s\S]*?<\/button><\/div>)/,
+    `$1<script>(function(){var d=document.documentElement,a=document.querySelector('.mkt-ann');if(a&&!d.classList.contains('mkt-ann-off'))d.style.setProperty('--mkt-ann-h',Math.round(a.offsetHeight)+'px')})()</script>`,
+  );
+
+  // Hero film: drop the baked-in src from the saved HTML.
+  //
+  // The prerender runs the real app, so HomeHeroVideo has already picked a file
+  // by the time the snapshot is taken — the DESKTOP encode (~22 MB), because
+  // Playwright renders at a desktop viewport. Leaving that in the HTML means a
+  // phone starts fetching 22 MB straight from the markup and only swaps to the
+  // ~9 MB mobile cut once React hydrates, paying for both.
+  //
+  // Playback is driven entirely by the component, so an src-less <video> costs
+  // nothing: the poster shows until the client picks the right file. With JS
+  // off, the poster is what remains, which is the correct fallback anyway.
+  out = out.replace(
+    /(<video\b[^>]*\bclass="[^"]*home-hero__film-el[^"]*"[^>]*)\ssrc="[^"]*"/i,
+    '$1',
+  );
+
+  // Product demo films (feature pages): NOT stripped, deliberately.
+  //
+  // This used to strip `src` off demo-video-glow__el for the same reason as the
+  // hero above: DemoProductVideoFrame attached a desktop src on scroll, the
+  // snapshot is taken at a desktop viewport, and a baked-in preload="auto"
+  // desktop file made phones fetch the 10 MB cod-prepaid11.mp4 from the markup
+  // and the 1.8 MB mobile cut again after hydration.
+  //
+  // The cost of that fix was the whole of Google's video indexing: a player with
+  // no source is not a watch page, so GSC reported all five demos as "Video
+  // isn't on a watch page" and the 2026-10-06 validation failed on 2026-10-08.
+  //
+  // DemoProductVideoFrame now declares both encodes as <source media> children
+  // under preload="none", so the browser picks the mobile cut itself and fetches
+  // nothing until play(). There is no desktop fetch left to strip, and the
+  // markup Googlebot reads matches the VideoObject contentUrl.
+  // scripts/check-video-markup.mjs fails the build if that stops being true.
+
+  // Feature-film slot clips (components/visuals/clips.tsx): below-the-fold tiles
+  // and showcases load their poster and sources only when scrolled near. The
+  // snapshot browser has already scrolled, so strip both from the markup, or
+  // every visitor fetches every poster on the page at load. The hero clip
+  // (preload="auto", autoplay) is left alone: it is meant to start from HTML.
+  out = out.replace(/<video\b([^>]*\bclass="fclip__media"[^>]*\bpreload="none"[^>]*)>([\s\S]*?)<\/video>/gi, (_m, attrs) =>
+    `<video${attrs.replace(/\sposter="[^"]*"/i, '')}></video>`,
+  );
+
   // Hoist LCP image preload to the top of <head> so it is not stuck behind
   // CSS/modulepreload discovered during the SPA render.
   let lcpPreload = '';
   out = out.replace(/<link\b[^>]*>/gi, (tag) => {
     if (!/rel=["']preload["']/i.test(tag)) return tag;
     if (!/as=["']image["']/i.test(tag)) return tag;
-    if (!/\/marketing\/hero\//i.test(tag)) return tag;
+    // Homepage LCP candidate: the hero product still until Oct 2026, the hero
+    // film's poster frame since. Match either so the hoist keeps working.
+    if (!/herooo-immage|topedge-launch-poster/i.test(tag)) return tag;
     lcpPreload = tag;
     return '';
   });
@@ -194,6 +290,154 @@ function deferLinksAddedAfter(html, baselineHrefs) {
   });
 }
 
+/**
+ * M11 (24 Nov 2026 audit): the ~200 KB global stylesheet blocked first paint on
+ * every page while 75 to 90% of it was unused there. For every same-origin
+ * stylesheet that is still blocking, keep only the rules whose selectors match
+ * an element in the rendered page, and inline them.
+ *
+ * The rules are copied from the CSS file itself (parsed with postcss), never
+ * read back from the browser: Chrome serializes a `background` shorthand that
+ * holds a var() and is followed by a longhand as empty values (seen 29 Nov 2026
+ * on /about's ruled-paper letter). The browser only answers "is this selector
+ * used here?". Media queries, @supports and @container blocks are kept around
+ * their matching rules, so phone and tablet layouts are covered although the
+ * snapshot is taken at one viewport. State selectors (:hover, :focus, ::before)
+ * are matched on their element. A selector the browser cannot test is kept.
+ * The full sheets still load right after, non-blocking.
+ */
+// Not on home or the /features templates (lab, 29 Nov 2026):
+// - /features*: with the full stylesheet blocking, CLS is 0 since the banner
+//   height fix below; with critical CSS the hero's logo strip still paints at
+//   0px and grows to 44px (CLS 0.07 to 0.12). Fix that strip, then drop it here.
+// - /: CLS is fine either way, but LCP was about 200 ms slower with critical CSS.
+// PRERENDER_CRITICAL_ALL=1 ignores this list, for testing.
+const CRITICAL_CSS_SKIP = [/^\/$/, /^\/features(\/|$)/];
+
+const cssRootCache = new Map();
+
+function parsedSheet(href) {
+  if (!cssRootCache.has(href)) {
+    const file = path.join(dist, href.replace(/^\//, ''));
+    cssRootCache.set(href, fs.existsSync(file) ? postcss.parse(fs.readFileSync(file, 'utf8')) : null);
+  }
+  return cssRootCache.get(href);
+}
+
+const insideKeyframes = (node) => {
+  for (let p = node.parent; p; p = p.parent) {
+    if (p.type === 'atrule' && /keyframes$/i.test(p.name)) return true;
+  }
+  return false;
+};
+
+async function extractCriticalCss(page) {
+  const hrefs = await page.evaluate(() =>
+    [...document.styleSheets]
+      .filter((sheet) => {
+        const node = sheet.ownerNode;
+        if (!node || node.tagName !== 'LINK' || !sheet.href) return false;
+        const url = new URL(sheet.href);
+        if (url.origin !== location.origin || !url.pathname.startsWith('/assets/')) return false;
+        const media = (node.getAttribute('media') || '').trim();
+        return !media || media === 'all';
+      })
+      .map((sheet) => sheet.ownerNode.getAttribute('href')),
+  );
+  const unique = [...new Set(hrefs)];
+  const roots = unique.map((href) => [href, parsedSheet(href)]);
+  if (!roots.length || roots.some(([, root]) => !root)) return null;
+
+  const selectors = new Set();
+  for (const [, root] of roots) {
+    root.walkRules((rule) => {
+      if (!insideKeyframes(rule)) rule.selectors.forEach((sel) => selectors.add(sel));
+    });
+  }
+  const used = new Set(
+    await page.evaluate((list) => {
+      const DYNAMIC =
+        /:(?:hover|focus-visible|focus-within|focus|active|visited|target|checked|placeholder-shown|autofill|-webkit-autofill|disabled|enabled|invalid|valid|user-invalid|indeterminate|default|open|popover-open|modal|fullscreen|playing|paused|current|past|future)(?![\w-])/g;
+      const PSEUDO_EL =
+        /::?(?:before|after|placeholder|selection|marker|backdrop|first-line|first-letter|file-selector-button|cue|-webkit-[\w-]+|-moz-[\w-]+)(?![\w-])|::(?:part|slotted)\([^)]*\)/g;
+      return list.filter((sel) => {
+        let probe = sel.replace(PSEUDO_EL, '').replace(DYNAMIC, '').trim();
+        if (!probe || /[>+~]$/.test(probe)) probe = `${probe} *`.trim();
+        if (probe === '*') return true;
+        try {
+          return document.querySelector(probe) !== null;
+        } catch {
+          return true; // untestable: keep
+        }
+      });
+    }, [...selectors]),
+  );
+
+  let css = '';
+  for (const [, root] of roots) {
+    const copy = root.clone();
+    copy.walkRules((rule) => {
+      if (insideKeyframes(rule)) return;
+      if (!rule.selectors.some((sel) => used.has(sel))) rule.remove();
+    });
+    copy.walkAtRules((at) => {
+      if (at.name === 'media' && /^\s*print\s*$/i.test(at.params)) at.remove();
+      if (at.name === 'page') at.remove();
+    });
+    // Drop blocks left empty, innermost first.
+    let removed = true;
+    while (removed) {
+      removed = false;
+      copy.walkAtRules((at) => {
+        if (/^(media|supports|container|layer|document)$/i.test(at.name) && at.nodes && at.nodes.length === 0) {
+          at.remove();
+          removed = true;
+        }
+      });
+    }
+    // Relative url() values were relative to /assets/; make them root-relative.
+    copy.walkDecls((decl) => {
+      if (!/url\(/i.test(decl.value)) return;
+      decl.value = decl.value.replace(/url\(\s*(['"]?)([^'")]+)\1\s*\)/gi, (m, q, u) =>
+        /^(data:|#|\/|https?:)/i.test(u) ? m : `url("${path.posix.join('/assets/', u)}")`,
+      );
+    });
+    css += copy.toString();
+  }
+  return { css, hrefs: unique };
+}
+
+/**
+ * Inline the critical CSS and make the stylesheets it covers non-blocking
+ * (media="print" swapped to "all" on load, the same pattern the font sheet
+ * uses), with a <noscript> copy for visitors without JavaScript.
+ */
+function applyCriticalCss(html, critical) {
+  if (!critical || !critical.css || !critical.hrefs.length) return html;
+  const covered = new Set(critical.hrefs);
+  const noscript = [];
+  let inserted = false;
+  const styleTag = `<style data-critical-css>${critical.css.replace(/<\/style/gi, '<\\/style')}</style>`;
+  const out = html.replace(/<link\b[^>]*>/gi, (tag) => {
+    if (!/\brel=["']stylesheet["']/i.test(tag)) return tag;
+    const href = tag.match(/\bhref=["']([^"']+)["']/i)?.[1];
+    if (!href || !covered.has(href)) return tag;
+    const media = tag.match(/\bmedia=["']([^"']*)["']/i)?.[1];
+    if (media && media !== 'all') return tag;
+    noscript.push(`<link rel="stylesheet" href="${href}">`);
+    // Keep the tag's own attributes (crossorigin) so Vite's loader sees the same link.
+    const deferred = tag
+      .replace(/\smedia=["'][^"']*["']/i, '')
+      .replace(/\sonload=["'][^"']*["']/i, '')
+      .replace(/<link\b/i, `<link media="print" onload="this.media='all'"`);
+    if (inserted) return deferred;
+    inserted = true;
+    return `${styleTag}\n${deferred}`;
+  });
+  if (!inserted) return html;
+  return out.replace(/<\/head>/i, `<noscript>${noscript.join('')}</noscript>\n</head>`);
+}
+
 const HOME_BELOW_FOLD_EVENT = 'topedge:prerender-below-fold';
 
 async function renderHomeBelowFold(page) {
@@ -201,7 +445,7 @@ async function renderHomeBelowFold(page) {
     [...document.head.querySelectorAll('link[href]')].map((l) => l.getAttribute('href')),
   );
   await page.evaluate((evt) => window.dispatchEvent(new Event(evt)), HOME_BELOW_FOLD_EVENT);
-  await page.waitForSelector('.hp-faq', { timeout: 20000 });
+  await page.waitForSelector('.mkt-pwall-section', { timeout: 20000 });
   await page.waitForSelector('.hp-cta', { timeout: 20000 });
   await sleep(150);
   return baselineHrefs;
@@ -255,9 +499,47 @@ async function main() {
       window.__TOPEDGE_PRERENDER__ = true;
     });
 
+    // Serve the live catalog to the page from Node, so prerendered pricing HTML
+    // carries real prices instead of the FALLBACK_CATALOG seed. Mirrors how
+    // billingCatalog.ts resolves CATALOG_URL from the same env vars Vite reads.
+    // Resolved exactly as Vite resolved it for the bundle being prerendered, from
+    // the same .env files — matching on path suffix alone would let a staging
+    // build intercept its staging request and answer it with production data.
+    const viteEnv = resolveViteEnv();
+    const catalogUrl =
+      viteEnv.VITE_BILLING_CATALOG_URL ||
+      viteEnv.NEXT_PUBLIC_BILLING_CATALOG_URL ||
+      'https://api.topedgeai.com/api/billing/catalog';
+    const catalogTarget = new URL(catalogUrl);
+    const liveCatalogBody = await fetchLiveCatalog(catalogUrl);
+    let catalogFulfilled = false;
+    await page.route(
+      (url) => url.origin === catalogTarget.origin && url.pathname === catalogTarget.pathname,
+      async (route) => {
+        if (!liveCatalogBody) return route.continue();
+        await route.fulfill({
+          status: 200,
+          contentType: 'application/json',
+          headers: { 'access-control-allow-origin': '*' },
+          body: liveCatalogBody,
+        });
+        catalogFulfilled = true;
+      },
+    );
+
+    // Warm the preview server and browser cache once: on 29 Nov 2026 the first
+    // route (/) timed out waiting for its h1 on a cold start, losing the home page.
+    try {
+      await page.goto(`${BASE}/`, { waitUntil: 'load', timeout: 60000 });
+      await page.waitForSelector('h1', { timeout: 40000 });
+    } catch {
+      /* the real pass below reports any failure */
+    }
+
     let ok = 0;
     let fail = 0;
     let homeHtml = null;
+    const criticalBytes = [];
 
     for (const route of paths) {
       const url = `${BASE}${route === '/' ? '/' : route}`;
@@ -280,11 +562,32 @@ async function main() {
           () => document.querySelectorAll('meta[name="description"]').length >= 1,
           { timeout: 10000 },
         );
+        // /pricing renders catalog values into the saved HTML. Without this the
+        // snapshot races the intercepted fetch and can bake in the bundled
+        // FALLBACK_CATALOG seed instead, silently and with no warning.
+        // /partners does the same for the earnings calculator's default figures.
+        if ((route === '/pricing' || route === '/partners') && liveCatalogBody) {
+          const deadline = Date.now() + 10000;
+          while (!catalogFulfilled && Date.now() < deadline) await sleep(50);
+          if (!catalogFulfilled) {
+            console.warn(
+              `  ⚠️  ${route}: live catalog was never requested; HTML keeps the bundled fallback`,
+            );
+          } else {
+            await sleep(150); // let React re-render with the live catalog
+          }
+        }
         const homeBaseline = route === '/' ? await renderHomeBelowFold(page) : null;
         await sleep(50);
+        const critical =
+          process.env.PRERENDER_NO_CRITICAL_CSS || (!process.env.PRERENDER_CRITICAL_ALL && CRITICAL_CSS_SKIP.some((re) => re.test(route)))
+            ? null
+            : await extractCriticalCss(page);
         const raw = await page.content();
         let html = sanitizePrerenderHtml(raw);
         if (homeBaseline) html = deferLinksAddedAfter(html, homeBaseline);
+        html = applyCriticalCss(html, critical);
+        if (critical?.css) criticalBytes.push(critical.css.length);
 
         const out = outPathFor(route);
         if (route === '/') {
@@ -315,6 +618,13 @@ async function main() {
 
     await browser.close();
     if (homeHtml) fs.writeFileSync(outPathFor('/'), homeHtml, 'utf8');
+    if (criticalBytes.length) {
+      const sorted = [...criticalBytes].sort((a, b) => a - b);
+      const kb = (n) => `${(n / 1024).toFixed(1)} KB`;
+      console.log(
+        `   Critical CSS inlined on ${sorted.length} pages: median ${kb(sorted[Math.floor(sorted.length / 2)])}, max ${kb(sorted[sorted.length - 1])}`,
+      );
+    }
     console.log(`\n✅ Prerender done: ${ok} ok, ${fail} failed`);
     if (fail > 0) {
       exitCode = 1;

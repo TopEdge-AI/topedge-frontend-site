@@ -16,12 +16,12 @@ export default function HomeVideos() {
   };
 
   return (
-    <section className="hp-section hp-section--ink" aria-labelledby="hp-videos-title">
+    <section className="hp-section hp-section--ink" aria-labelledby="hp-videos-title" data-section="home-videos">
       <div className="hp-frame">
         <header className="hp-head">
           <div>
             <h2 id="hp-videos-title" className="hp-h2">
-              Learn TopEdge in minutes.
+              Learn TopEdge AI in minutes
             </h2>
             <p className="hp-sub">Short videos on carts, COD and WhatsApp for Shopify stores.</p>
           </div>
@@ -33,7 +33,7 @@ export default function HomeVideos() {
         <div className="hp-videos">
           <div className="hp-videos__main">
             <div className="hp-videos__bezel">
-              <DitherCanvas tone="rose" />
+              <DitherCanvas tone="violet" />
               <div className="hp-videos__player">
                 {started ? (
                   <iframe

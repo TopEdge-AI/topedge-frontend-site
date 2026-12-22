@@ -1,0 +1,825 @@
+/* Plus Jakarta Sans, self-hosted. The owner asked for the face humanto.io uses;
+   that site reads as Satoshi (Fontshare) and neither the site nor Fontshare is
+   reachable from the build container, so this is the closest match on a source
+   that is: same geometric grotesque, single-storey g, angled t, large x-height.
+   Swap the two files and this block if the real face is ever supplied.
+
+   Self-hosted on purpose. The page contract bans an external stylesheet or
+   webfont because an ad page that waits on fonts.googleapis is an ad page that
+   paints late; these are two files on our own origin, subset to the printable
+   ASCII range plus the punctuation this page sets, 16 KB for both. The arrow
+   and tick glyphs are not in the family at all and fall back, which is
+   invisible: a geometric arrow is a geometric arrow. */
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/pjs-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2212,U+FEFF,U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/pjs-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+20A0-20CF}
+:root{--violet:#7c3aed;--violet-hover:#6d28d9;--ink:#0c1222;--muted:#5b6677;--line:#eef0f4;--wash:#f8f6ff;--chip-bg:#e4d4ff;--hl-bg:#0c1222;--hl-fg:#fff;--hl-bg-hero:#f2e8d5;--chip-ink:#5b21b6;--ok:#0f9d6a;--font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Inter',system-ui,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--violet)}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+img{max-width:100%}
+.wrap{width:min(100% - 2.5rem,70rem);margin:0 auto}
+.narrow{width:min(100% - 2.5rem,44rem);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* ---- navbar, ported from MarketingNavbar + marketing.css ---- */
+.mkt-nav{position:fixed;inset:0 0 auto;z-index:50;pointer-events:none}
+.mkt-nav__shell{width:100%;padding:.7rem .75rem 0}
+.mkt-nav__capsule{pointer-events:auto;max-width:min(1120px,100%);margin:0 auto;background:rgba(255,255,255,.96);border:1px solid rgba(232,228,245,.98);border-radius:26px;box-shadow:0 12px 36px -18px rgba(76,29,149,.28),0 2px 8px -4px rgba(15,23,42,.06);backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15);transition:background-color .35s cubic-bezier(.22,1,.36,1),border-color .35s cubic-bezier(.22,1,.36,1),box-shadow .35s cubic-bezier(.22,1,.36,1)}
+.mkt-nav__bar{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:3.15rem;height:3.15rem;padding:0 .55rem 0 .45rem}
+.mkt-nav__brand{display:inline-flex;align-items:center;gap:.45rem;margin-left:-.1rem;line-height:1;text-decoration:none;color:var(--ink)}
+.mkt-nav__brand-mark{display:block;width:2.5rem;height:2.5rem;border-radius:10px;object-fit:contain}
+.mkt-nav__brand-text{display:inline-flex;align-items:baseline;gap:.28em;font-size:.9375rem;font-weight:500;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.mkt-nav__brand-text span{color:var(--violet)}
+.mkt-nav__desktop{display:none;align-items:center}
+.mkt-nav__actions{display:flex;align-items:center}
+.mkt-nav__actions .mkt-nav__link{display:none}
+.mkt-nav__desktop{gap:.15rem}
+.mkt-nav__actions{gap:.35rem}
+.mkt-nav__link{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:.4rem .7rem;min-height:2.1rem;font-size:.875rem;font-weight:500;letter-spacing:-.015em;line-height:1;color:#3f4b5e;text-decoration:none;transition:color .2s,background .2s}
+.mkt-nav__link:hover,.mkt-nav__link:focus-visible{color:#0f172a;background:#f1f5f9}
+.mkt-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;height:2.5rem;padding:0 1.1rem;font-size:.875rem;padding:0 1.5rem;border-radius:9999px;font-size:.9375rem;font-weight:450;color:#fff;background:var(--violet);text-decoration:none;transition:background .2s}
+.mkt-btn-primary:hover,.mkt-btn-primary:focus-visible{background:var(--violet-hover)}
+.mkt-btn-primary:focus-visible,.mkt-nav__link:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
+/* ---- 2026-10-09 redesign: tokens, type scale, reveal ----
+   The page sells the platform, not one feature, so the structure is a set of
+   panels a visitor can scan in any order rather than one COD argument told in
+   sequence. Everything that used to be a screenshot of a chart is drawn in CSS
+   here: a gradient panel costs a few hundred bytes and stays sharp on every
+   screen, where a PNG of the same box costs 20 KB and goes stale the next time
+   the product moves. */
+:root{--deep:#2e1065;--panel:linear-gradient(165deg,#fbf8ff 0,#f2eaff 46%,#e7d9ff 100%);--e:cubic-bezier(.22,1,.36,1);--ring:0 0 0 1px rgba(124,58,237,.09);--lift:0 2px 6px rgba(15,23,42,.035),0 14px 34px -18px rgba(76,29,149,.26)}
+/* Scroll reveal. page.js sets .js-rv on <html> only when it will actually run
+   the observer, so with no JS, with reduced motion, or if the script fails the
+   content is simply visible: nothing is hidden by a stylesheet that is waiting
+   on a script to un-hide it. */
+/* The reveal moves the card with `translate`, not `transform`, and declares the
+   hover transitions in the same rule. Both matter: a `.js-rv [data-rv].on` rule
+   outranks `.bx:hover`, so a reveal written with `transform` would silently eat
+   the hover lift, and a `transition` declared only on `.bx` would be replaced
+   wholesale by this one. The stagger rides on --d so it delays the reveal alone
+   and never the hover. */
+.js-rv [data-rv]{opacity:0;translate:0 16px;transition:border-color .35s var(--e),box-shadow .35s var(--e),opacity .62s var(--e) var(--d,0ms),translate .62s var(--e) var(--d,0ms)}
+.js-rv [data-rv].on{opacity:1;translate:none}
+/* hero: no film. The heading is the only thing above the fold besides the two
+   buttons, so it gets the whole viewport width and the biggest step on the
+   scale, and the marked phrase carries the claim. */
+/* One gradient, rising from the bottom only. The three radial washes that used
+   to sit behind the headline made the top of the page as busy as the bottom and
+   gave the hero two focal points; the page now starts white and darkens into
+   the band below it, which is the single thing the gradient is for. */
+/* The hero is taller than one screen now: headline, film and the three
+   anchors all live inside it. It is a column, so the gutter falls on
+   both sides (as a row with no justify-content it put the whole fold against
+   the left edge below 900px, which is the bug this comment is standing on).
+   The gradient still ends on a flat violet and stops at the hero's own edge. */
+.hero{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:5.5rem 0 3.5rem;text-align:center;background:linear-gradient(180deg,#fff 0,#fdfcff 16%,rgba(196,181,253,.34) 44%,rgba(167,139,250,.62) 64%,#a78bfa 82%,#a78bfa 100%)}
+.hero-in{display:flex;flex-direction:column;align-items:center;width:min(100% - 2.5rem,70rem)}
+.chip{color:var(--hl-fg);background:var(--hl-bg);border-radius:.38em;padding:.02em .22em .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+mark.chip{background:var(--hl-bg)}h1{--hl-bg:var(--hl-bg-hero);--hl-fg:var(--ink)}
+/* A heading chip that carries a mark as well as a word. The mark sits on the
+   text baseline rather than in a box of its own, so the pair reads as one
+   phrase: "...say on [star]Trustpilot", "Switch to [TopEdge]". */
+.chip--mark{display:inline-flex;align-items:center;gap:.3em;padding:.08em .4em .14em}
+.chip--mark svg{display:block;flex:none;width:.78em;height:.78em}
+.chip-bm{display:block;flex:none;width:.95em;height:.95em;border-radius:50%}
+/* The brand mark inside the highlight, so the headline is a lockup rather than
+   a product name with our name tacked on. It belongs to the default headline
+   only: every other variant marks a phrase ("ship them", "twice") that a logo
+   would make nonsense of, and data-v is set before the body parses. */
+.hero-bm{display:inline-block;width:.92em;height:.92em;margin:0 .22em -.1em 0;vertical-align:baseline}
+html[data-v]:not([data-v="platform"]) .hero-bm{display:none}
+.hero h1{margin:0;max-width:19ch;font-size:clamp(2rem,5.2vw,3.4rem);font-weight:500;letter-spacing:-.042em;line-height:1.12;text-wrap:balance}
+.sub{margin:.95rem 0 0;max-width:40rem;font-size:clamp(1rem,2.1vw,1.13rem);color:var(--muted);text-wrap:pretty}
+.cta-row{position:relative;margin-top:1.5rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem}
+/* Every button on the page behaves the same way, because a page where one CTA
+   is alive and the next is a flat rectangle teaches the reader that only one
+   of them is real. Three things, and nothing that blinks at rest: it rises a
+   little under the pointer so it reads as pressable, it takes the press (the
+   missing half of a hover state is what makes a button feel like an image),
+   and its arrow moves the way the click is about to. The sheen is the one
+   flourish; it runs once per hover and is a light source crossing a surface,
+   not an animation asking for attention. */
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;padding:0 1.6rem;border-radius:9999px;background:linear-gradient(180deg,#8b5cf6,#7c3aed);color:#fff;font:inherit;font-size:.95rem;font-weight:500;text-decoration:none;box-shadow:0 10px 26px -12px rgba(124,58,237,.7);transition:background .2s,box-shadow .25s var(--e),transform .18s var(--e)}
+.btn:hover,.btn:focus-visible{background:linear-gradient(180deg,#7c3aed,#6d28d9);box-shadow:0 18px 38px -14px rgba(109,40,217,.8);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.985);box-shadow:0 6px 16px -10px rgba(109,40,217,.7);transition-duration:.06s}
+.btn:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
+.btn>span[aria-hidden]{display:inline-block;transition:transform .25s var(--e)}
+.btn:hover>span[aria-hidden],.btn:focus-visible>span[aria-hidden]{transform:translateX(3px)}
+/* The sheen runs at rest, not on hover. On hover it was invisible to every
+   phone on earth, which is most of the traffic this page is bought for: a
+   touch device has no pointer to hover with, so the one thing on the button
+   that catches an eye never fired. It is a glint, not a pulse. The sweep
+   takes under a second and then the button sits still for five, so it reads
+   as light crossing a surface rather than something asking to be looked at,
+   and it starts late enough that it is not competing with first paint.
+   Reduced motion kills it outright, two rules down. */
+.btn:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(104deg,transparent 43%,rgba(255,255,255,.58) 50%,transparent 57%);transform:translateX(-130%);animation:shine 6s linear 1.4s infinite;pointer-events:none}
+@keyframes shine{0%{transform:translateX(-130%)}14%,100%{transform:translateX(130%)}}
+.btn-out{background:rgba(255,255,255,.9);color:var(--chip-ink);box-shadow:inset 0 0 0 1.5px #ded1fb}
+.btn-out:hover,.btn-out:focus-visible{background:#fff;box-shadow:inset 0 0 0 1.5px #c4b5fd,0 14px 30px -16px rgba(76,29,149,.5)}
+.btn-out:after{background:linear-gradient(105deg,transparent 36%,rgba(124,58,237,.12) 50%,transparent 64%);animation:none;transition:transform .62s var(--e)}
+.btn-out:hover:after,.btn-out:focus-visible:after{transform:translateX(130%)}
+/* The hand-drawn aside beside the primary button. It is decoration and it is the
+   first thing to go when the row runs out of room, so it is absolutely positioned
+   out of flow and hidden below 1100px rather than allowed to wrap. */
+.free{display:none}
+@media(min-width:1100px){
+ .free{display:flex;position:absolute;left:calc(100% + .4rem);top:50%;transform:translateY(-52%);align-items:center;gap:.35rem;color:#2e1065;white-space:nowrap}
+ .free img{display:block;flex:none;width:5rem;height:auto}
+ .free b{font-weight:600;font-size:.86rem;transform:rotate(-8deg) translateY(-.32rem);color:#2e1065;letter-spacing:-.015em}
+}
+/* The three anchors that close the hero, set straight on the violet the
+   gradient ends on: a tick in a filled disc, then the claim. No card. The ink
+   is the deep violet rather than white, which is the readable way round on a
+   mid-tone ground, and is how the reference does it on its own tint. */
+.pil{display:grid;gap:1.6rem 2.5rem;width:min(100% - 2.5rem,70rem);margin:2.6rem auto 0;padding:0;list-style:none;text-align:left}
+.pil li{display:grid;gap:.85rem;justify-items:start}
+.pil-t{display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:#2e1065;color:#fff}
+.pil-t svg{display:block;width:.8rem;height:.8rem}
+.pil h3{margin:0;max-width:22ch;font-size:1.08rem;font-weight:500;letter-spacing:-.026em;line-height:1.34;color:#2e1065;text-wrap:pretty}
+/* Company marks on the left, the rating over the line that reads it, on the
+   right: the shape of the proof block the owner sent as the reference.
+
+   These were overlapping round avatars while they held faces. A wordmark is
+   2:1 to 4:1, so it cannot be cropped into a circle without becoming a smear;
+   the chips sit side by side at their own widths instead, which also drops the
+   negative margin and the z-index ladder the overlap needed. */
+.hp{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem 1.25rem;margin-top:1.75rem}
+.hp-col{display:flex;flex-direction:column;align-items:flex-start;gap:.25rem}
+.hp-faces{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+.hp-faces>span{position:relative;display:inline-flex;align-items:center;justify-content:center;height:2.1rem;padding:0 .6rem;border-radius:.65rem;background:#fff;box-shadow:0 0 0 1px rgba(46,16,101,.09),0 6px 14px -10px rgba(46,16,101,.55);transition:transform .25s var(--e)}
+.hp-faces>span:hover{z-index:6;transform:translateY(-3px)}
+.hp-ph{display:block;width:auto;height:1.05rem;max-width:5rem;object-fit:contain;filter:brightness(0);opacity:.72}
+.hp-faces>span:hover .hp-ph{opacity:.95}
+.hp-tip{position:absolute;bottom:calc(100% + .55rem);left:50%;transform:translateX(-50%);display:grid;gap:.1rem;padding:.4rem .7rem;border-radius:10px;background:#2e1065;color:#fff;font-size:.74rem;font-weight:500;line-height:1.3;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.hp-tip em{font-style:normal;font-weight:400;color:#c4b5fd}
+.hp-tip:after{content:'';position:absolute;top:100%;left:50%;margin-left:-5px;border:5px solid transparent;border-top-color:#2e1065}
+.hp-faces>span:hover .hp-tip{opacity:1}
+/* Trustpilot's stars sit in their own boxes in Trustpilot's widget, which is
+   how the mark is recognised; the gap between them is the box edge. */
+.hp-stars{display:inline-flex;align-items:center;gap:.2rem;font-size:.92rem;color:#4b3a6e}
+.hp-stars .st{display:block}
+.hp-stars span{display:inline-flex;align-items:center;gap:.3rem;margin-left:.55rem}
+.hp-stars b{font-weight:600;color:#2e1065}
+/* Trustpilot's mark, not ours: their green star and their ink, set tight so
+   the star and the word read as one lockup rather than an icon beside a link. */
+.tp{display:inline-flex;align-items:center;gap:.22rem;color:#191919;font-weight:600;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
+.tp svg{display:block;flex:none;margin-bottom:.06em}
+.tp:hover{text-decoration:underline;text-underline-offset:2px}
+/* Product Hunt lockup, same rules as .tp: their mark, their ink. */
+.hp-ph2{margin:.2rem 0 0;font-size:.92rem;color:#4b3a6e}
+.hp-ph2 span{display:inline-flex;align-items:center;gap:.3rem}
+.hp-ph2 b{font-weight:600;color:#2e1065}
+.ph{display:inline-flex;align-items:center;gap:.25rem;color:#191919;font-weight:600;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
+.ph svg{display:block;flex:none}
+.ph:hover{text-decoration:underline;text-underline-offset:2px}
+.hp-t{font-size:.88rem;color:#7c6b99}
+/* Said to a screen reader, not drawn: see heroProof on why the count is off
+   the visible line but still in the accessible one. */
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+/* sections */
+section{padding:3.75rem 0}
+/* Two surfaces on the whole page: white, and the one inverted band. Alternating
+   a barely-there lavender under every other section read as three different
+   greys chosen by accident rather than a rhythm, which is exactly how it looks
+   when a page has more surfaces than it has reasons for them. Sections are
+   separated by space and by the cards sitting on them, not by fills. */
+.alt{background:#fff}
+.head{text-align:center;margin-bottom:2.3rem}
+.head h2{max-width:24ch;margin:0 auto;font-size:clamp(1.65rem,4.2vw,2.5rem);font-weight:500;letter-spacing:-.036em;line-height:1.18;text-wrap:balance}
+.head p{margin:.85rem auto 0;max-width:36rem;color:var(--muted);font-size:1.02rem;text-wrap:pretty}
+.card{border-radius:20px;background:#fff;box-shadow:var(--ring),var(--lift)}
+/* ---- the three entry points, the panel this page is built around ----
+   A visitor off a search ad arrives in one of three states: carrying a problem,
+   curious what the thing is, or ready. One hero cannot address all three, so the
+   page forks here and each fork says where it leads. The art under each card is
+   the argument: the chips are the costs, the rows are the product, the thread is
+   the outcome. */
+/* Single column below 900px, capped to a reading width: stretched to a full
+   768px the card's artwork scatters and the copy runs too long a line. */
+.paths{display:grid;gap:1.1rem;width:min(100%,34rem);margin-inline:auto}
+/* The entry-point cards answer to the same hover as the bento panels: the card
+   lifts, and the pieces inside it move a little further than the card does, so
+   the artwork reads as sitting above the surface rather than printed on it. */
+.path{display:flex;flex-direction:column;padding:1.75rem 1.4rem 1.4rem;border-radius:26px;background:#fff;border:1px solid #efe9fb;box-shadow:0 1px 2px rgba(16,24,40,.03),0 18px 44px -22px rgba(76,29,149,.2);text-align:center;transition:border-color .35s var(--e),box-shadow .35s var(--e)}
+.path:hover{border-color:#d9c8fa;box-shadow:0 1px 2px rgba(16,24,40,.04),0 18px 42px -20px rgba(76,29,149,.26)}
+.ch,.rw,.cq span{transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s}
+.path:hover .ch:nth-child(2){transform:rotate(5deg) translate(-.3rem,-.25rem)}
+.path:hover .ch:nth-child(3){transform:rotate(-6deg) translate(.3rem,-.15rem);transition-delay:.05s}
+.path:hover .ch:nth-child(4){transform:rotate(4deg) translate(-.25rem,.15rem);transition-delay:.1s}
+.path:hover .ch:nth-child(5){transform:rotate(-3deg) translate(.3rem,.3rem);transition-delay:.15s}
+.path:hover .rw{transform:translateX(4px)}
+.path:hover .rw:nth-child(2){transition-delay:.05s}
+.path:hover .rw:nth-child(3){transition-delay:.1s}
+.path:hover .rw:nth-child(4){transition-delay:.15s}
+.path:hover .cq span{transform:translateY(-2px);box-shadow:0 4px 12px -5px rgba(11,122,110,.5)}
+.path:hover .cq span:nth-child(2){transition-delay:.06s}
+.path-c{flex:1}
+.path h3{font-size:1.3rem;font-weight:450;letter-spacing:-.028em;line-height:1.26;text-wrap:balance}
+.path p{margin:.6rem auto 0;max-width:24rem;font-size:.96rem;color:var(--muted);text-wrap:pretty}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;align-self:center;margin-top:1.2rem;min-height:2.75rem;padding:0 1.3rem;border-radius:9999px;background:#fff;color:var(--ink);font-size:.9rem;font-weight:500;text-decoration:none;box-shadow:inset 0 0 0 1.5px #e6e1f0,0 2px 8px -4px rgba(15,23,42,.1);transition:box-shadow .2s,background .2s}
+.go:hover,.go:focus-visible{background:#faf7ff;box-shadow:inset 0 0 0 1.5px #c4b5fd,0 2px 8px -4px rgba(76,29,149,.2)}
+.go--solid{background:linear-gradient(180deg,#8b5cf6,#7c3aed);color:#fff;box-shadow:0 10px 26px -12px rgba(124,58,237,.7)}
+.go--solid:hover,.go--solid:focus-visible{background:linear-gradient(180deg,#7c3aed,#6d28d9);color:#fff;box-shadow:0 12px 28px -12px rgba(109,40,217,.75)}
+.go:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
+/* min-height, not height: at 320px and in a cramped three-up the thread inside
+   wraps one line further, and a fixed box clipped it. */
+/* One surface for every illustration on the page, and the colour is all at the
+   bottom. It used to be a diagonal wash with a differently coloured blob in
+   each panel, which read as three unrelated pictures; the reference looks
+   clean because all of its panels are the same panel. Vertical, near-white at
+   the top so the subject has somewhere to sit, rising to violet at the foot.
+   No hairline: the gradient is the edge. */
+.art,.viz{--p1:#fcfbff;--p2:#f6f2ff;--p3:#e9dfff;--p4:#dccdfb;background:linear-gradient(180deg,var(--p1) 0,var(--p2) 34%,var(--p3) 74%,var(--p4) 100%)}
+.art{position:relative;margin-top:1.5rem;min-height:17.75rem;border-radius:20px;overflow:hidden;isolation:isolate}
+/* art 1: what a refused parcel actually costs, as the chips a seller would list */
+.ch{position:absolute;z-index:1;display:inline-flex;align-items:center;padding:.66rem 1.1rem;border-radius:9999px;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 0 0 1px rgba(124,58,237,.06),0 2px 4px rgba(16,24,40,.04),0 16px 30px -14px rgba(46,16,101,.5);font-size:.85rem;color:#3b2d5c;white-space:nowrap}
+.ch i{position:absolute;right:-.45rem;top:-.45rem;display:grid;place-items:center;width:1.35rem;height:1.35rem;border-radius:50%;background:#fecdd3;color:#be123c;font-size:.68rem;font-style:normal;line-height:1}
+/* Indices start at 2: the orb is the first child of the panel. */
+.ch:nth-child(2){top:1.8rem;right:1.1rem;transform:rotate(5deg)}
+.ch:nth-child(3){top:5.2rem;left:.9rem;transform:rotate(-6deg)}
+.ch:nth-child(4){top:8.7rem;right:1.4rem;transform:rotate(4deg)}
+.ch:nth-child(5){top:12.2rem;left:1.6rem;transform:rotate(-3deg)}
+/* art 2: the journeys that ship switched on, as rows of the real list */
+.art-rows{display:grid;align-content:center;gap:.65rem;padding:1.1rem}
+.rw{position:relative;z-index:1;display:grid;grid-template-columns:1.5rem 1fr 2.1rem;align-items:center;gap:.7rem;padding:.7rem .8rem;border-radius:14px;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:0 0 0 1px rgba(124,58,237,.06),0 2px 4px rgba(16,24,40,.04),0 14px 26px -14px rgba(46,16,101,.5)}
+.rw b{display:grid;place-items:center;width:1.5rem;height:1.5rem;border-radius:9px;background:#e6f8ef;color:#0f9d6a;font-size:.78rem;font-weight:600}
+.rw--off b{background:#f2effa;color:#a394c4}
+.rw span{font-size:.84rem;color:#3b2d5c;text-align:left;line-height:1.3}
+/* A switch, not a word: the product shows a toggle and so should the picture. */
+.rw em{position:relative;display:block;width:2.1rem;height:1.15rem;border-radius:999px;background:#0f9d6a;transition:background .3s}
+.rw em:after{content:'';position:absolute;top:.17rem;left:1.12rem;width:.81rem;height:.81rem;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.25);transition:left .3s var(--e)}
+.rw--off em{background:#ded5f0}
+.rw--off em:after{left:.17rem}
+.path:hover .rw--off em{background:#0f9d6a}
+.path:hover .rw--off em:after{left:1.12rem}
+/* art 3: the thread the buyer actually sees */
+.art-chat{position:relative;display:grid;align-content:center;gap:.45rem;padding:1.05rem;text-align:left}
+.cb{padding:.7rem .8rem;border-radius:4px 14px 14px 14px;background:#fff;box-shadow:0 1px 2px rgba(15,23,42,.08);font-size:.84rem;line-height:1.45;color:#1f2937}
+.cq{position:relative;z-index:1;display:grid;gap:.35rem}
+.cq span{padding:.58rem;border-radius:12px;background:rgba(255,255,255,.95);box-shadow:0 0 0 1px rgba(124,58,237,.06),0 2px 4px rgba(16,24,40,.04),0 10px 20px -12px rgba(46,16,101,.5);font-size:.82rem;font-weight:500;text-align:center;color:#0b7a6e}
+.cq .is-on{background:#0b7a6e;color:#fff;box-shadow:0 10px 22px -10px rgba(11,122,110,.8)}
+.ok{position:relative;z-index:1;margin-top:.15rem;padding:.5rem;border-radius:11px;background:#dcf8c6;text-align:center;font-size:.8rem;font-weight:500;color:#0b7a6e}
+/* ---- the platform bento ----
+   Five panels for the five jobs the subscription actually does, because the ad
+   this page is bought for sells the platform and the old page sold one feature.
+   Every illustration is markup and CSS: no screenshot to re-cut when a button
+   moves, and nothing extra to download. The numbers inside them are sample
+   interface values and the grid says so underneath, once, in words. */
+.bento-grid{display:grid;gap:1.1rem}
+/* The panel itself is quiet: a white card with one soft shadow. The depth is in the
+   pieces inside it, which float on their own, the way the reference boards do. */
+.bx{display:flex;flex-direction:column;padding:1.7rem 1.6rem;border-radius:26px;background:#fff;border:1px solid #efe9fb;box-shadow:0 1px 2px rgba(16,24,40,.03),0 18px 44px -22px rgba(76,29,149,.2);transition:border-color .35s var(--e),box-shadow .35s var(--e)}
+.bx h3{font-size:1.14rem;font-weight:450;letter-spacing:-.024em;line-height:1.3}
+.bx p{margin-top:.5rem;font-size:.95rem;color:var(--muted);text-wrap:pretty}
+/* A soft wash that only shows on hover, so the panel warms up rather than jumping. */
+.viz:after{content:'';position:absolute;inset:0;border-radius:inherit;background:radial-gradient(18rem 12rem at 80% 0,rgba(168,85,247,.16),transparent 70%);opacity:0;transition:opacity .4s}
+/* The card itself holds still on hover, as asked. Only its contents move. */
+.bx:hover{border-color:#d9c8fa;box-shadow:0 1px 2px rgba(16,24,40,.04),0 18px 42px -20px rgba(76,29,149,.26)}
+.bx:hover .viz:after{opacity:1}
+/* Every moving piece shares one curve and one duration, so five panels animating at
+   once read as one surface rather than five widgets. Staggers are per child. */
+/* ---- the illustration layer ----
+   What separated these from the references the owner kept sending was never
+   the drawing, it was the staging: too many elements, all the same size, all
+   the same weight of shadow, on a flat ground. So: fewer things, one of them
+   clearly the subject, a coloured orb behind the group, and shadows deep
+   enough that a card looks like it is above the surface rather than printed
+   on it. Nothing here is an image. */
+.viz{position:relative;flex:1;margin-top:1.35rem;min-height:13.25rem;padding:1.25rem;border-radius:20px;overflow:hidden;isolation:isolate}
+.viz--mid{min-height:14rem}
+/* The orb is the whole reason the group reads as lit rather than stuck on. */
+.orb{position:absolute;z-index:0;border-radius:50%;pointer-events:none;transition:transform .7s var(--e),opacity .7s var(--e)}
+/* The orbs are light, not colour. They used to be violet, purple, rose and
+   green, one per panel, which made five panels look like five products. */
+.orb--l{left:-14%;bottom:-34%;width:70%;padding-top:70%;background:radial-gradient(circle,rgba(167,139,250,.3),transparent 68%)}
+.orb--r{right:-12%;top:-28%;width:62%;padding-top:62%;background:radial-gradient(circle,rgba(167,139,250,.26),transparent 68%)}
+.orb--warn{left:-10%;top:-22%;width:76%;padding-top:76%;background:radial-gradient(circle,rgba(167,139,250,.24),transparent 68%)}
+.orb--wa{left:-12%;bottom:-26%;width:76%;padding-top:76%;background:radial-gradient(circle,rgba(167,139,250,.26),transparent 68%)}
+.path:hover .orb{transform:scale(1.12);opacity:.85}
+.path:hover .orb--c{transform:translate(-50%,-50%) scale(1.12)}
+.orb--c{left:50%;top:46%;width:86%;padding-top:86%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(167,139,250,.26),transparent 66%)}
+.bx:hover .orb{transform:scale(1.12);opacity:.85}
+.bx:hover .orb--c{transform:translate(-50%,-50%) scale(1.12)}
+/* Two deep shadows and a hairline: the difference between floating and flat. */
+.pane{position:relative;z-index:1;border-radius:15px;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 0 0 1px rgba(124,58,237,.07),0 2px 4px rgba(16,24,40,.04),0 14px 28px -12px rgba(76,29,149,.3),0 34px 60px -30px rgba(46,16,101,.45);transition:transform .5s var(--e),box-shadow .5s var(--e)}
+.stage{position:relative;z-index:1;height:100%}
+/* the recovered total, which is the subject, and the reminder that earned it */
+.pane--hero{width:61%;padding:.95rem 1.05rem 1.05rem}
+.k{font-size:.7rem;color:#8b7ba8}
+.k i{display:inline-block;margin-left:.3rem;padding:.05rem .3rem;border-radius:4px;background:rgba(124,58,237,.1);font-style:normal;font-size:.6rem;font-weight:600;letter-spacing:.03em;color:#7c3aed;vertical-align:.08em}
+.big{margin-top:.15rem;font-size:1.72rem;font-weight:500;letter-spacing:-.035em;line-height:1.1;color:var(--chip-ink);font-variant-numeric:tabular-nums}
+.spark{display:flex;align-items:flex-end;gap:.28rem;height:1.9rem;margin-top:.7rem}
+.spark i{flex:1;border-radius:3px 3px 1px 1px;background:linear-gradient(180deg,#a78bfa,#7c3aed);opacity:.5;transform-origin:bottom;transform:scaleY(.72);transition:transform .5s var(--e),opacity .5s var(--e)}
+.spark i:last-child{opacity:1}
+.bx:hover .spark i{transform:scaleY(1);opacity:.75}
+.bx:hover .spark i:last-child{opacity:1}
+/* Flush with the stage edge, not past it: .viz clips, so a float with a
+   negative offset loses its corner. It still overlaps the subject's box. */
+.pane--wa{position:absolute;right:0;bottom:0;width:10.1rem;padding:.65rem .75rem}
+.wa-h{display:flex;align-items:center;gap:.33rem;font-size:.64rem;font-weight:600;color:#0b7a6e}
+.wa-dot{width:.44rem;height:.44rem;border-radius:50%;background:#25d366;box-shadow:0 0 0 3px rgba(37,211,102,.18)}
+.wa-b{margin-top:.3rem;font-size:.76rem;line-height:1.4;color:#3b2d5c}
+.wa-cta{margin-top:.5rem;padding:.35rem;border-radius:9px;background:#eefaf4;font-size:.7rem;font-weight:600;text-align:center;color:#0b7a6e}
+.bx:hover .pane--wa{transform:translate(-.2rem,-.2rem);box-shadow:0 0 0 1px rgba(124,58,237,.07),0 2px 4px rgba(16,24,40,.04),0 20px 38px -14px rgba(76,29,149,.38),0 44px 70px -34px rgba(46,16,101,.5)}
+/* the order, with a product block big enough to read as a product */
+.pane--ord{width:70%;padding:.85rem .9rem}
+.ord-h{display:flex;align-items:center;gap:.65rem}
+.thumb{flex:none;width:2.6rem;height:2.6rem;border-radius:11px;background:linear-gradient(145deg,#ddd3c4,#b9ab95);box-shadow:inset 0 -.6rem .8rem -.5rem rgba(0,0,0,.18)}
+.ord-h b{display:block;font-size:.82rem;font-weight:600;color:#3b2d5c}
+.ord-h em{display:block;margin-top:.1rem;font-style:normal;font-size:.7rem;color:#9b8cb8}
+.ord-f{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.7rem}
+.tag{padding:.2rem .5rem;border-radius:999px;font-size:.64rem;font-weight:600;font-style:normal;white-space:nowrap}
+.tag--ok{background:#e6f8ef;color:#0f7a52}
+.pane--ask{position:absolute;right:0;bottom:0;width:10.2rem;padding:.65rem .7rem}
+.ask-btns{display:grid;gap:.28rem;margin-top:.5rem}
+.ask-btns i{padding:.34rem;border-radius:9px;background:#f4f7f6;font-style:normal;font-size:.7rem;font-weight:600;text-align:center;color:#0b7a6e}
+.ask-btns .is-on{background:#0b7a6e;color:#fff}
+.bx:hover .pane--ask{transform:translate(-.2rem,-.2rem)}
+/* the audience, as a signal going out rather than a list */
+.orbit{position:relative;z-index:1;display:grid;place-items:center;height:100%;min-height:10.5rem}
+.ring{position:absolute;border-radius:50%;border:1px solid rgba(124,58,237,.22)}
+.ring--1{width:6.5rem;height:6.5rem}
+.ring--2{width:10rem;height:10rem;border-color:rgba(124,58,237,.14)}
+.core{display:grid;place-items:center;width:3.3rem;height:3.3rem;border-radius:50%;background:linear-gradient(145deg,#34d27b,#0b9e62);box-shadow:0 10px 24px -10px rgba(11,158,98,.85),0 0 0 7px rgba(37,211,102,.1)}
+.sat{position:absolute;padding:.3rem .6rem;border-radius:999px;background:rgba(255,255,255,.95);box-shadow:0 1px 2px rgba(16,24,40,.05),0 10px 22px -12px rgba(46,16,101,.6);font-size:.69rem;color:#4b3a6e;white-space:nowrap;transition:transform .55s var(--e)}
+.sat--1{top:.2rem;left:.1rem}
+.sat--2{right:-.2rem;top:42%}
+.sat--3{bottom:.35rem;left:1.6rem}
+.bx:hover .sat--1{transform:translate(-.2rem,-.2rem)}
+.bx:hover .sat--2{transform:translateX(.25rem)}
+.bx:hover .sat--3{transform:translate(-.2rem,.2rem)}
+.pane--aud{position:absolute;right:.5rem;bottom:.5rem;display:grid;padding:.45rem .7rem;text-align:right}
+.pane--aud b{font-size:1.04rem;font-weight:600;letter-spacing:-.02em;color:var(--chip-ink);font-variant-numeric:tabular-nums}
+.pane--aud span{font-size:.62rem;color:#8b7ba8}
+.bx:hover .pane--aud{transform:translate(-.2rem,-.2rem)}
+/* the visitor trail, inside the browser it happened in */
+.pane--trail{padding:0 0 .55rem;overflow:hidden}
+.brow{display:flex;align-items:center;gap:.28rem;padding:.45rem .6rem;border-bottom:1px solid #f3eefb}
+.brow span{margin-left:.3rem;padding:.12rem .5rem;border-radius:999px;background:#f5f1fd;font-size:.62rem;color:#8b7ba8}
+.trail{position:relative;list-style:none;margin:0;padding:.65rem .7rem .1rem 1.5rem}
+.trail:before{content:'';position:absolute;left:.95rem;top:1rem;bottom:.8rem;width:1.5px;background:linear-gradient(180deg,#c4b5fd,#f0e4ff)}
+.trail:after{content:'';position:absolute;left:.7rem;top:.95rem;width:.52rem;height:.52rem;border-radius:50%;background:#7c3aed;box-shadow:0 0 0 4px rgba(124,58,237,.16);animation:trail 3.6s cubic-bezier(.65,0,.35,1) infinite}
+@keyframes trail{0%,8%{top:1.2rem}42%,50%{top:3.05rem}84%,100%{top:4.9rem}}
+.trail li{position:relative;display:flex}
+.trail li+li{margin-top:.45rem}
+.trail b{position:absolute;left:-.62rem;top:.75rem;width:.38rem;height:.38rem;border-radius:50%;background:#c4b5fd}
+.trail span{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;width:100%;padding:.4rem .55rem;border-radius:10px;background:#faf8ff;box-shadow:inset 0 0 0 1px #f1ebfd;font-size:.75rem;color:#3b2d5c}
+.trail em{font-style:normal;font-size:.64rem;color:#9b8cb8;font-variant-numeric:tabular-nums}
+.trail .is-drop b{background:#f43f5e}
+.trail .is-drop span{color:#be2458;background:#fff5f8;box-shadow:inset 0 0 0 1px #fde0e8}
+/* a flow is built on a canvas, so the panel behind it reads as one */
+.viz--grid{background-image:radial-gradient(rgba(124,58,237,.2) 1px,transparent 1px),linear-gradient(170deg,#fdfcff 0,#f7f3ff 52%,#f0e8ff 100%);background-size:14px 14px,100% 100%}
+.fl{position:relative;z-index:1;display:grid;gap:.42rem;justify-items:center}
+.nd{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem .8rem;border-radius:12px;background:rgba(255,255,255,.95);box-shadow:0 1px 2px rgba(16,24,40,.05),0 12px 24px -12px rgba(46,16,101,.6);font-size:.76rem;color:#3b2d5c;transition:transform .5s var(--e)}
+.nd:before{content:'';width:.45rem;height:.45rem;border-radius:50%;background:#7c3aed}
+.nd--b:before{background:#c026d3}
+.nd--c:before{background:#0f9d6a}
+.nd--d:before{background:#94a3b8}
+.wire{width:1.5px;height:.95rem;background:linear-gradient(180deg,rgba(124,58,237,.2),rgba(124,58,237,.6))}
+.fl-split{display:flex;gap:.5rem}
+.bx:hover .nd--a{transform:translateY(-3px)}
+.bx:hover .nd--b{transform:translateY(-3px);transition-delay:.07s}
+.bx:hover .fl-split .nd{transform:translateY(-3px);transition-delay:.14s}
+/* ---- the film, autoplaying in the hero ---- */
+.film-wrap{width:min(100%,64rem);margin:1.6rem auto 0}
+/* No drop shadow behind the film: the owner wants the frame flat against the
+   gradient. A hairline keeps the dark poster from bleeding into the wash. */
+/* No drop shadow behind the film: the owner wants the frame flat against the
+   gradient. A hairline keeps the dark poster from bleeding into the wash.
+   The width is derived from the height cap rather than set to 100%: with both
+   a full width and a max-height the box goes wider than 16:9 as soon as the
+   height clamps, and a 16:9 file then letterboxes itself inside it, which is
+   the grey bars either side the owner saw. */
+.film{display:block;width:min(100%,calc(min(44svh,29rem) * 16 / 9));height:auto;aspect-ratio:16/9;margin:0 auto;border-radius:20px;background:#ece7fa;border:1px solid rgba(124,58,237,.16);object-fit:cover}
+.trust-l{text-align:center;font-size:.78rem;font-weight:500;letter-spacing:.01em;color:#9b8cb8}
+/* The logo ribbon. The track holds three copies of the four marks and travels
+   exactly one copy, so the frame it lands on is identical to the one it left
+   and the loop has no seam. The mask fades both ends so a mark enters and
+   leaves rather than popping. It pauses on hover, and under reduced motion it
+   becomes a static wrapped row, where an endless scroll is the thing to avoid.
+   Four marks are narrower than a desktop viewport, so one copy has to be
+   longer than the window or the same mark shows twice at once. The window is
+   what gives, not the spacing: a 14rem gap bought the guarantee and left the
+   band looking like four logos lost on a white field. */
+/* Full bleed, the way the reference runs it. The window used to be capped at
+   44rem so one copy always outran it and no mark could appear twice; four
+   logos in a 44rem box on a 1920px screen is a huddle in the middle of an
+   empty band, which is what the owner was looking at. Four copies instead, so
+   the track is long enough to fill any viewport and still travel exactly one
+   copy per lap. A mark does show twice on a wide screen. So does the
+   reference's, twice over, and it reads as a ribbon rather than a list. */
+/* The window is capped at 120rem, not because the band should be narrow but
+   because a marquee needs (copies - 1) x one copy of track to cover the window
+   at every point in the lap. Past about 2500px the four copies run out and a
+   blank opens at the right edge mid-lap. Capping the window fixes it at any
+   viewport, where adding copies only pushes the failure wider. */
+.mq{position:relative;width:calc(100% - 2.5rem);margin:.9rem auto 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.trust-marks{display:flex;width:max-content;align-items:center;list-style:none;margin:0;padding:0;animation:mq 73s linear infinite}
+.trust-marks li{flex:none;margin-right:4.5rem}
+.mq:hover .trust-marks{animation-play-state:paused}
+/* The files are white-on-transparent, made for a dark band. brightness(0) gives
+   the flat dark mark a logo wall on white wants, with the alpha intact. */
+.trust-marks img{display:block;height:54px;width:auto;max-width:none;object-fit:contain}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* The platform marks, under the price. */
+.badges{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1.4rem 3.2rem;list-style:none;margin:2.4rem auto 0;padding:0}
+.badges img{display:block;height:96px;width:auto;object-fit:contain}
+/* ---- the comparison ----
+   Three columns: the topic, what the reader is used to, what happens here. The
+   right column is tinted the whole way down so the eye lands on it without
+   anything shouting, and the rows share one grid so the three lines of each
+   row sit on the same baseline. Below 760px each row becomes its own card,
+   because a three-column table at 390px is unreadable at any type size. */
+.cmp{width:min(100%,70rem);margin:0 auto;display:grid;gap:.6rem}
+.cmp-row{display:grid;gap:.45rem;padding:1.1rem 1.15rem;border-radius:18px;background:#fff;border:1px solid #ece4fb;box-shadow:0 1px 2px rgba(16,24,40,.03),0 12px 30px -20px rgba(76,29,149,.16)}
+.cmp-row--head{display:none}
+.cmp-t{display:flex;align-items:center;gap:.7rem;font-size:1rem;font-weight:500;letter-spacing:-.015em;color:var(--ink);text-wrap:nowrap}
+.cmp-x,.cmp-v{display:flex;align-items:flex-start;gap:.65rem;font-size:.93rem;line-height:1.5;text-wrap:pretty}
+.cmp-x i,.cmp-v i{display:inline-flex;align-items:center;justify-content:center;flex:none;width:1.3rem;height:1.3rem;margin-top:.12rem;border-radius:999px}
+.cmp-x{color:#94a0b0}
+.cmp-x i{background:#f1f3f7;color:#9aa6b4}
+.cmp-v{color:var(--ink)}
+.cmp-v i{background:#e6f8ef;color:#0f9d6a}
+.ic{display:inline-flex;align-items:center;justify-content:center;width:2.1rem;height:2.1rem;border-radius:11px;background:#f4efff;color:var(--violet);box-shadow:inset 0 0 0 1px #e9dffd}
+/* proof: review cards in Trustpilot's visual language */
+.quotes{display:grid;gap:1rem}
+.quote{margin:0;padding:1.3rem 1.3rem 1.2rem;display:flex;flex-direction:column;gap:.75rem}
+/* The mark on a review card is the card's masthead, so it is set at reading
+   size rather than as a caption: it is what tells the reader in a glance that
+   the words under it were published somewhere they can check. */
+.tp-mark{display:flex;align-items:center;gap:.4rem;font-size:1.02rem;font-weight:600;letter-spacing:-.028em;color:#191919}
+.tp-mark svg{display:block;flex:none;width:1.15rem;height:1.15rem}
+.tp-text{flex:1;font-size:.98rem;line-height:1.55}
+.tp-text:before{content:'\201C'}
+.tp-text:after{content:'\201D'}
+.quote footer{padding-top:.75rem;border-top:1px solid var(--line);font-size:.85rem;font-weight:500;color:var(--muted)}
+.q-note{margin-top:1rem;text-align:center;font-size:.82rem;color:var(--muted)}
+/* ---- pricing card, ported from PlanGrid + pricing.css ---- */
+.plans{display:grid;gap:1rem}
+.mkt-plan{position:relative;display:flex;flex-direction:column;height:100%;transition:transform .22s ease}
+.mkt-plan__shell{display:flex;flex-direction:column;height:100%;padding:.65rem;border-radius:1.65rem;border:1px solid #eef0f4;background:#fff;transition:border-color .2s}
+.mkt-plan--emphasis .mkt-plan__shell{border-color:#e9d5ff}
+.mkt-plan__panel{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:1.35rem 1.15rem 1.2rem;border-radius:1.25rem;border:1px solid #e8ecf1;background:#fff;box-shadow:0 16px 34px -14px rgba(15,23,42,.16),0 8px 18px -10px rgba(15,23,42,.1),0 2px 6px -2px rgba(15,23,42,.06);transition:box-shadow .22s,transform .22s,border-color .2s}
+/* Per-plan colour, the same assignment the pricing page uses. */
+.mkt-plan--launch .mkt-plan__shell{border-color:#fed7aa}
+.mkt-plan--launch .mkt-plan__panel{border-color:#fdba74;background:linear-gradient(180deg,#fff7ed 0,#ffedd5 44%,#fff 100%);box-shadow:0 16px 34px -14px rgba(249,115,22,.12),0 8px 18px -10px rgba(15,23,42,.08),0 2px 6px -2px rgba(15,23,42,.05)}
+.mkt-plan--launch .mkt-plan__mark{background:#ffedd5;color:#ea580c}
+.mkt-plan--emphasis .mkt-plan__panel{border-color:#d8b4fe;background:linear-gradient(180deg,#faf5ff 0,#f3e8ff 44%,#fff 100%);box-shadow:0 16px 34px -14px rgba(168,85,247,.12),0 8px 18px -10px rgba(15,23,42,.08),0 2px 6px -2px rgba(15,23,42,.05)}
+.mkt-plan--emphasis .mkt-plan__period{color:#a855f7}
+.mkt-plan--emphasis .mkt-plan__mark{background:#f3e8ff;color:#9333ea}
+.mkt-plan--scale .mkt-plan__shell{border-color:#fbcfe8}
+.mkt-plan--scale .mkt-plan__panel{border-color:#f9a8d4;background:linear-gradient(180deg,#fdf2f8 0,#fce7f3 44%,#fff 100%);box-shadow:0 16px 34px -14px rgba(236,72,153,.13),0 8px 18px -10px rgba(15,23,42,.08),0 2px 6px -2px rgba(15,23,42,.05)}
+.mkt-plan--scale .mkt-plan__mark{background:#fce7f3;color:#db2777}
+.mkt-plan__title-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem .75rem;width:100%}
+.mkt-plan__name{font-size:.8125rem;font-weight:500;letter-spacing:-.02em;color:#5a6474}
+.mkt-plan__badge{display:inline-flex;align-items:center;min-height:1.35rem;padding:.15rem .6rem;border-radius:9999px;border:1px solid #ddd6fe;background:#ede9fe;color:#6d28d9;font-size:.625rem;font-weight:650;white-space:nowrap}
+.mkt-plan__price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .5rem;width:100%;margin-top:.55rem}
+.mkt-plan__price{font-size:2.1rem;font-weight:500;letter-spacing:-.035em;line-height:1;font-variant-numeric:tabular-nums}
+.mkt-plan__period{font-size:.8125rem;font-weight:450;color:#69727f}
+.mkt-plan__billing-note{margin-top:.4rem;width:100%;min-height:2.9em;font-size:.75rem;line-height:1.45;color:#5a6474}
+.mkt-plan__blurb{margin-top:.65rem;width:100%;min-height:2.5em;font-size:.8125rem;line-height:1.5;color:#5a6474}
+/* The plan buttons are the same object as the hero button, one size down:
+   same lift, same press, same arrow, same sheen. */
+.mkt-plan__cta{position:relative;overflow:hidden;isolation:isolate;width:100%;margin-top:1rem;display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.85rem;padding:0 1rem;border-radius:9999px;font-size:.84rem;font-weight:550;text-decoration:none;transition:background .15s,border-color .15s,box-shadow .25s var(--e),transform .18s var(--e)}
+.mkt-plan__cta:hover{transform:translateY(-2px)}
+.mkt-plan__cta:active{transform:translateY(0) scale(.985);transition-duration:.06s}
+.mkt-plan__cta>span[aria-hidden]{display:inline-block;transition:transform .25s var(--e)}
+.mkt-plan__cta:hover>span[aria-hidden]{transform:translateX(3px)}
+.mkt-plan__cta:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(104deg,transparent 43%,rgba(255,255,255,.58) 50%,transparent 57%);transform:translateX(-130%);animation:shine 6s linear 1.4s infinite;pointer-events:none}
+/* The three are on screen together, so they glint in sequence rather than in
+   unison: one after another reads as one object, three at once as a blink.
+   Source order, which is left to right on desktop; below 760px Growth is
+   hoisted to the top and the sequence runs down the column instead. */
+.mkt-plan--launch .mkt-plan__cta:after{animation-delay:1.4s}
+.mkt-plan--growth .mkt-plan__cta:after{animation-delay:2.1s}
+.mkt-plan--scale .mkt-plan__cta:after{animation-delay:2.8s}
+.mkt-plan__cta--solid{border:1px solid #6d28d9;background:linear-gradient(180deg,#8b5cf6 0,#7c3aed 100%);color:#fff;box-shadow:0 8px 22px -10px rgba(124,58,237,.55)}
+.mkt-plan__cta--solid:hover{background:linear-gradient(180deg,#7c3aed 0,#6d28d9 100%);border-color:#5b21b6;box-shadow:0 16px 34px -14px rgba(124,58,237,.7)}
+.mkt-plan__cta--ghost{border:1px solid #e2e8f0;background:#fff;color:var(--ink);box-shadow:0 2px 10px -4px rgba(15,23,42,.1)}
+.mkt-plan__cta--ghost:hover{background:#fff;border-color:#c4b5fd;box-shadow:0 14px 28px -16px rgba(76,29,149,.45)}
+.mkt-plan__cta--ghost:after{background:linear-gradient(104deg,transparent 43%,rgba(124,58,237,.26) 50%,transparent 57%)}
+.mkt-plan__cta:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
+.mkt-plan__features{flex:1;display:flex;flex-direction:column;padding:.85rem .55rem .35rem}
+.mkt-plan__kicker{margin-bottom:.65rem;padding:0 .35rem;font-size:.8125rem;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.mkt-plan__meters{margin:0;padding:0 .35rem;list-style:none;flex:1;font-size:.8125rem;font-weight:450;color:#3f4b5e}
+.mkt-plan__meters li{display:flex;align-items:center;gap:.55rem;padding:.32rem 0}
+.mkt-plan__mark{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:1.28rem;height:1.28rem;border-radius:999px;background:#f1f5f9;color:#5a6474}
+.mkt-plan__meters li.is-locked{color:#cbd5e1}
+.mkt-plan__meters li.is-locked .mkt-plan__mark{background:#f8fafc;color:#cbd5e1}
+.cycle{display:flex;justify-content:center;gap:.25rem;width:max-content;margin:0 auto 1.6rem;padding:.25rem;border-radius:9999px;background:#ede9fe}
+.cycle button{min-height:2.75rem;padding:0 1.3rem;border:0;border-radius:9999px;background:transparent;font:inherit;font-size:.95rem;font-weight:500;color:var(--chip-ink);cursor:pointer}
+.cycle button.on{background:var(--violet);color:#fff}
+.cycle button:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
+.cycle-note{margin:-.9rem auto 1.8rem;text-align:center;font-size:.86rem;color:var(--muted)}
+#plans[data-cycle="yearly"] .p-monthly,#plans[data-cycle="monthly"] .p-yearly{display:none}
+#plans .p-yearly,#plans .p-monthly{display:inline}
+.incl{width:min(100%,62rem);margin:2.2rem auto 0;padding:1.75rem 1.9rem;border-radius:20px;background:var(--wash);box-shadow:inset 0 0 0 1px #ece5fd}
+.incl-h{font-size:.9rem;font-weight:600;letter-spacing:-.01em;color:var(--chip-ink);text-align:center}
+.incl-gs{display:grid;gap:1.5rem;margin-top:1.25rem}
+.incl-g{display:grid;align-content:start;gap:.1rem}
+.incl-t{font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:none;color:#9b8cb8}
+.ticks{list-style:none;padding:0;margin-top:.6rem;display:grid;align-content:start;gap:.5rem}
+.ticks li{position:relative;padding-left:1.6rem;font-size:.95rem}
+.ticks li:before{content:'';position:absolute;left:.15rem;top:.48rem;width:.7rem;height:.38rem;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg)}
+/* The badge files carry their own white background, which on a lavender section
+   reads as three stray white rectangles. Giving each one a card of its own makes
+   that background deliberate instead of accidental. */
+.foot-note{margin-top:1rem;text-align:center;font-size:.85rem;color:var(--muted)}
+.mid-cta{margin-top:1.8rem;text-align:center}
+/* talk to a person */
+/* ---- footer, ported from MarketingFooter + marketing.css ---- */
+.mkt-foot{position:relative;isolation:isolate;overflow:hidden;background:#fff;border-top:1px solid #f1f5f9;color:var(--ink)}
+.mkt-foot__shell{position:relative;z-index:2;width:min(100%,1180px);margin:0 auto;padding:clamp(2.25rem,3.5vw,2.85rem) clamp(1.25rem,2vw,1.35rem) 1.25rem}
+.mkt-foot__top{display:grid;gap:2rem;align-items:start}
+.mkt-foot__brand{display:flex;flex-direction:column;align-items:flex-start;gap:1rem}
+/* link columns (24 Nov 2026): Product, Resources, Company */
+.mkt-foot__cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.75rem 1.5rem}
+.mkt-foot__capsule{margin:0 0 .75rem;font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#69727f}
+.mkt-foot__list{margin:0;padding:0;list-style:none;display:grid;gap:.55rem}
+.mkt-foot__link{font-size:.8rem;line-height:1.35;color:#3f4b5e;text-decoration:none}
+.mkt-foot__link:hover{color:var(--violet)}
+@media(min-width:768px){.mkt-foot__cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mkt-foot__logo{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;line-height:1}
+.mkt-foot__logo-mark{display:block;width:1.85rem;height:1.85rem;object-fit:contain}
+.mkt-foot__logo-text{font-size:1.02rem;font-weight:500;letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
+.mkt-foot__logo-text span{color:var(--violet)}
+.mkt-foot__company-rows{display:flex;flex-direction:column;gap:.55rem}
+.mkt-foot__company-row{font-size:.72rem;line-height:1.45;color:#5a6474}
+.mkt-foot__company-row a{color:#3f4b5e;text-decoration:none;font-weight:500}
+.mkt-foot__company-row a:hover{color:var(--violet)}
+.mkt-foot__company-sep{margin:0 .3rem;color:#cbd5e1}
+.mkt-foot__social-list{display:flex;gap:.5rem;list-style:none;padding:0;margin:0}
+.mkt-foot__social-btn{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:999px;color:#69727f;background:#f8fafc;box-shadow:inset 0 0 0 1px #eef2f7;transition:color .15s,background .15s}
+.mkt-foot__social-btn:hover{color:var(--violet);background:#f5f3ff}
+.mkt-foot__legal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.55rem 1.1rem;margin-top:.65rem;padding-top:.75rem;border-top:1px solid #f1f5f9;font-size:.72rem;color:#69727f}
+.mkt-foot__legal-links{display:flex;flex-wrap:wrap;gap:.75rem 1rem}
+.mkt-foot__legal-links a{color:#69727f;text-decoration:none}
+.mkt-foot__legal-links a:hover{color:var(--violet)}
+/* The social marks are set in currentColor, not in LinkedIn blue, Instagram
+   magenta and YouTube red: three loud brand colours in the quietest part of
+   the page, and the hover the button defines could never take effect. */
+/* the trust strip, restyled to the brand gradient rather than flat ink */
+.trust{padding:2.1rem 1.25rem 1.6rem;background:#fff}
+/* sticky mobile cta */
+.sticky{display:none}
+/* Below 900px a panel is too narrow for a card to float over another card
+   without covering it, so the pair stacks: subject first, the piece that was
+   floating directly under it. The depth comes from the shadows, which stay. */
+@media(max-width:899px){
+ .pane--hero,.pane--ord{width:100%}
+ .pane--wa,.pane--ask{position:static;width:100%;margin-top:.55rem}
+ .pane--aud{position:static;width:max-content;margin:.7rem 0 0 auto}
+ .orbit{height:auto;min-height:11.5rem}
+ .bx:hover .pane--wa,.bx:hover .pane--ask,.bx:hover .pane--aud{transform:none}
+ /* No marquee below 900px, so the per-item margin that keeps the track's
+    loop seamless goes back to being a gap, or each mark takes its own row. */
+ .trust-marks{animation-duration:60s}
+ .trust-marks li{margin-right:2.4rem}
+ .trust-marks img{height:42px}
+ .mq{width:100%}
+}
+/* What gives on a short phone is the film, which is the one thing still
+   legible at any size. */
+@media(max-width:430px){
+ .film{width:min(100%,calc(30svh * 16 / 9))}
+}
+@media(max-width:380px){
+ .film{width:min(100%,calc(24svh * 16 / 9))}
+ .hero h1{font-size:1.8rem}
+}
+@media(max-width:759px){
+ .mkt-plan--emphasis{order:0}
+ body{padding-bottom:6rem}
+ .hero h1{max-width:16ch}
+ /* The row stacks here: faces on one line, the rating under them. The column
+    is left-aligned beside the faces on desktop, which under them reads as a
+    block of text shoved against the gutter. */
+ .hp{gap:.85rem}
+ .hp-col{align-items:center;text-align:center;gap:.35rem}
+ .hp-stars{flex-wrap:wrap;justify-content:center;row-gap:.15rem}
+ .hp-stars span{margin-left:0}
+ /* The three anchors stack to one column on a phone, and a left-aligned
+    column under a centred headline and a centred film reads as a list that
+    slid off the middle of the page. Disc over claim, both centred, with the
+    measure capped so a three-line claim does not run gutter to gutter. */
+ .pil{gap:1.5rem;margin-top:2.2rem;justify-items:center;text-align:center}
+ .pil li{justify-items:center;gap:.6rem;max-width:30rem}
+ .pil h3{max-width:24ch;margin-inline:auto}
+ /* Both ways in, side by side: the trial is the page's job, but a Shopify
+    merchant who would rather install from the App Store should not have to
+    scroll back up to find that. Equal halves, the trial weighted by colour. */
+ .sticky{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.92);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 -1px 0 rgba(124,58,237,.12),0 -10px 30px -14px rgba(46,16,101,.35);transform:translateY(120%);transition:transform .25s var(--e)}
+ .sticky.on{transform:none}
+ .sticky .btn{width:100%;min-height:2.85rem;padding:0 .7rem;gap:.35rem;font-size:.85rem;letter-spacing:-.01em}
+ .sticky .btn svg{flex:none}
+ .sticky .btn-out{background:#fff;box-shadow:inset 0 0 0 1.5px #ded1fb}
+}
+@media(min-width:760px){
+ /* Two up on a tablet: the six-track bento gives its narrow panels 240px at
+    768, which is not enough for a heading, two lines and an illustration. */
+ .bento-grid{grid-template-columns:repeat(2,1fr)}
+ /* The reporting panel is the one place a real screenshot beats a drawing: it
+    is a chart, and a drawn chart would be a chart of nothing. */
+ /* Two children, two columns: the copy stays a block of its own so the chart
+    beside it cannot stretch the row the heading sits in. */
+ .plans{grid-template-columns:repeat(3,1fr)}
+ .quotes{grid-template-columns:repeat(3,1fr)}
+ .incl-gs{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.25rem}
+ .mkt-foot__top{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:3rem}
+}
+@media(min-width:1024px){
+ .mkt-nav__shell{padding:.85rem 1.15rem 0}
+ .mkt-nav__desktop{display:flex}
+ .mkt-btn-primary{height:2.875rem;padding:0 1.5rem;font-size:.9375rem}
+ .mkt-nav__actions .mkt-nav__link{display:inline-flex}
+ /* ghost over the hero, solid capsule once scrolled, same as the site */
+ .mkt-nav__capsule{background:transparent;border-color:transparent;border-radius:999px;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+ .mkt-nav__capsule.is-solid{background:rgba(255,255,255,.94);border-color:rgba(232,228,245,.98);box-shadow:0 12px 36px -18px rgba(76,29,149,.28),0 2px 8px -4px rgba(15,23,42,.06);backdrop-filter:blur(18px) saturate(1.15);-webkit-backdrop-filter:blur(18px) saturate(1.15)}
+}
+@media(min-width:900px){
+ .paths{grid-template-columns:repeat(3,1fr);width:100%}
+ /* Six tracks so the two panels that need room to breathe take half the row and
+    the three smaller jobs sit on the one below without a ragged last cell. */
+ .bento-grid{grid-template-columns:repeat(6,1fr)}
+ .bx--w{grid-column:span 3}
+ .bx--n{grid-column:span 2}
+ /* The comparison becomes one table. `display:contents` on each row hands its
+    three cells to the parent grid, so the columns line up across rows and the
+    tinted column can be painted cell by cell without a wrapper to position. */
+ /* 16rem for the topic column, so every row label sits on one line: at 13rem
+    "WhatsApp API pricing" and "Customer profile syncing" both wrapped, and a
+    two-line label against one-line prose makes the row look misaligned. */
+ .cmp{display:grid;gap:0;padding:.5rem;border-radius:22px;background:#fff;border:1px solid #ece4fb;box-shadow:0 1px 2px rgba(16,24,40,.03),0 18px 44px -24px rgba(76,29,149,.2);grid-template-columns:minmax(0,16rem) minmax(0,1fr) minmax(0,1fr)}
+ .cmp-row,.cmp-row--head{display:contents}
+ .cmp-t,.cmp-x,.cmp-v{padding:1.35rem 1.5rem;align-items:center;border-radius:0}
+ .cmp-v{background:#f8f4ff}
+ .cmp-row--head .cmp-x,.cmp-row--head .cmp-v{padding-top:.9rem;padding-bottom:.7rem;font-size:.82rem;font-weight:600;color:#8b7ba8}
+ .cmp-row--head .cmp-v{color:var(--chip-ink);border-radius:16px 16px 0 0}
+ .cmp-row:last-child .cmp-v{border-radius:0 0 16px 16px}
+ .cmp-row:not(.cmp-row--head) .cmp-t,.cmp-row:not(.cmp-row--head) .cmp-x,.cmp-row:not(.cmp-row--head) .cmp-v{border-top:1px solid #f3eefb}
+ .cmp-row:nth-child(2) .cmp-t,.cmp-row:nth-child(2) .cmp-x,.cmp-row:nth-child(2) .cmp-v{border-top:0}
+ /* The hero no longer fits a viewport and should not pretend to: the film
+    still clears the first screen, and the anchors are the reward for the
+    first scroll rather than two things squeezed above it. */
+ .hero{padding:7.5rem 0 4.5rem}
+ .hero h1{max-width:none;font-size:clamp(2.4rem,3.9vw,3.1rem)}
+ .film{width:min(100%,calc(min(46svh,28rem) * 16 / 9))}
+ /* 70%, faded at both ends: full bleed read as two bars running off the page
+    rather than as a band the page contains. Desktop only, since 70% of a
+    390px phone is too narrow for a mark to read. */
+ .mq{width:min(88%,76rem)}
+ .pil{grid-template-columns:repeat(3,1fr);gap:2.75rem;margin-top:3.25rem}
+ section{padding:5.25rem 0}
+ .mkt-plan--emphasis{transform:translateY(-.5rem)}
+}
+@media(prefers-reduced-motion:reduce){
+ *{transition:none!important;animation:none!important}
+ .btn:after,.mkt-plan__cta:after{display:none}
+ .btn:hover,.mkt-plan__cta:hover{transform:none}
+ .path:hover .ch:nth-child(2){transform:rotate(5deg)}
+ .path:hover .ch:nth-child(3){transform:rotate(-6deg)}
+ .path:hover .ch:nth-child(4){transform:rotate(4deg)}
+ .path:hover .ch:nth-child(5){transform:rotate(-3deg)}
+ html{scroll-behavior:auto}
+ .trust-marks{width:100%;flex-wrap:wrap;justify-content:center;gap:1.4rem 2.6rem}
+ .trust-marks li{margin-right:0}
+ .trust-marks li[aria-hidden]{display:none}
+}
+/* ---- 2026-10-11 audit rebuild ----
+   The page is bought by the click now, so everything below exists to answer
+   one of four questions inside eight seconds: what is this, what does it cost,
+   is it safe for my Meta account, what do I click. */
+/* The variant proof block. The statistic is the subject and it carries its
+   source underneath, because a number a merchant cannot check is worth less
+   than no number at all. */
+.pf{display:none;gap:1.5rem 2.75rem;align-items:center;width:min(100%,62rem);margin:0 auto}
+.pf[data-pf="platform"]{display:grid}
+/* The figure plate. It is the same object as a bento panel, down to the radius,
+   the hairline and the two-layer shadow, with the subject replaced by a number:
+   a page reads as premium when its surfaces are the same surface, and this one
+   used to be a flat white box that belonged to no system on the page. */
+/* The figure with no plate under it. It was a bento panel, which gave a two
+   line statement the furniture of a feature card and made the number look
+   like a label on a product rather than the point of the sentence beside it.
+   Bigger, and standing on the page. */
+.pf-stat{display:grid;gap:.65rem;justify-items:center;text-align:center}
+.pf-fig{display:flex;align-items:center;gap:.75rem}
+.pf-fig img{display:block;flex:none;width:auto;height:2.6rem}
+.pf-stat b{font-size:clamp(2.9rem,7vw,4.2rem);font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--chip-ink);font-variant-numeric:tabular-nums}
+.pf-stat span{max-width:16rem;font-size:.95rem;line-height:1.5;color:var(--muted);text-wrap:pretty}
+.pf-copy h2{font-size:clamp(1.4rem,3.2vw,1.95rem);font-weight:400;letter-spacing:-.032em;line-height:1.22;text-wrap:balance}
+.pf-copy p{margin-top:.75rem;font-size:1.02rem;line-height:1.6;color:var(--muted);text-wrap:pretty}
+.pf-src{margin-top:.7rem;font-size:.78rem;line-height:1.5;color:#9b8cb8}
+/* One inverted band, on the strongest section. It gives the eye somewhere to
+   rest on a long page and marks the comparison as the thing to read. */
+.dark{background:#140a2b;color:#fff}
+.dark .head h2{color:#fff}
+.dark .chip{background:rgba(167,139,250,.25);color:#ddd0ff}
+.dark .cmp{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1);box-shadow:none}
+.dark .cmp-row{background:transparent;border-color:rgba(255,255,255,.1);box-shadow:none}
+.dark .cmp-t{color:#fff}
+.dark .cmp-x{color:#8d85a6}
+.dark .cmp-x i{background:rgba(255,255,255,.07);color:#8d85a6}
+/* The light rule paints this column near-white, which on the inverted band
+   hides its own text. The tint has to invert with everything else. */
+.dark .cmp-v{background:rgba(167,139,250,.11);color:#f3f0ff}
+.dark .cmp-row--head .cmp-v{color:#d6c9ff}
+.dark .cmp-row--head .cmp-x{color:#8d85a6}
+.dark .cmp-v i{background:rgba(52,210,123,.16);color:#4ade9a}
+.dark .ic{background:rgba(167,139,250,.14);color:#c4b5fd;box-shadow:inset 0 0 0 1px rgba(167,139,250,.2)}
+.mig{width:min(100%,58rem);margin:1.5rem auto 0;padding:1.3rem 1.5rem;border-radius:18px;background:rgba(167,139,250,.12);border:1px solid rgba(167,139,250,.25);display:none}
+.mig h3{font-size:1.08rem;font-weight:500;color:#fff}
+.mig p{margin-top:.4rem;font-size:.97rem;line-height:1.55;color:#cdc3e8;text-wrap:pretty}
+html[data-v="switch"] .mig{display:block}
+/* Going live, numbered. */
+.steps{counter-reset:s;list-style:none;margin:0 auto;padding:0;display:grid;gap:1.25rem;width:min(100%,62rem)}
+/* Centred, like the entry cards two sections up: three short cards in a row
+   with their marks hard left read as a list that lost its bullets. */
+.stp{display:flex;flex-direction:column;align-items:center;padding:1.9rem 1.5rem;border-radius:20px;background:#fff;border:1px solid #ece4fb;box-shadow:0 1px 2px rgba(16,24,40,.03),0 14px 34px -20px rgba(76,29,149,.18);text-align:center}
+/* No chip, no tinted square: a partner's logo inside a box in our brand colour
+   reads as our badge for their product rather than as theirs. The marks are
+   set on the card, larger than the numbers they replace. */
+.stp-m{display:flex;align-items:center;justify-content:center;height:2.9rem;color:var(--violet)}
+.stp-m img,.stp-m svg{display:block;width:auto;height:100%}
+/* Optical sizing, not equal heights: the Shopify bag is taller than it is
+   wide and the Meta symbol is twice as wide as it is tall, so matching their
+   heights makes the bag look half the size of the mark beside it. */
+.stp:nth-child(2) .stp-m{height:2.4rem}
+.stp-m svg{height:2.6rem}
+.stp h3{margin-top:1.15rem;font-size:1.05rem;font-weight:500;letter-spacing:-.02em;text-wrap:balance}
+.stp p{margin-top:.5rem;max-width:22rem;font-size:.95rem;line-height:1.55;color:var(--muted);text-wrap:pretty}
+/* The seven questions, native details so they cost nothing until opened. */
+.narrow{width:min(100% - 2.5rem,48rem)}
+.fqs{display:grid;gap:.6rem}
+.fq{border-radius:16px;background:#fff;border:1px solid #ece4fb;box-shadow:0 1px 2px rgba(16,24,40,.03)}
+.fq summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.05rem 1.2rem;font-size:1rem;font-weight:500;letter-spacing:-.01em;color:var(--ink);cursor:pointer;list-style:none}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary:focus-visible{outline:3px solid #c4b5fd;outline-offset:-3px;border-radius:16px}
+.fq summary i{position:relative;flex:none;width:1.05rem;height:1.05rem}
+.fq summary i:before,.fq summary i:after{content:'';position:absolute;top:50%;left:0;width:100%;height:1.6px;border-radius:2px;background:#8b7ba8;transition:transform .25s var(--e)}
+.fq summary i:after{transform:rotate(90deg)}
+.fq[open] summary i:after{transform:rotate(0)}
+.fq[open] summary{color:var(--chip-ink)}
+.fq p{padding:0 1.2rem 1.15rem;font-size:.97rem;line-height:1.6;color:var(--muted);text-wrap:pretty}
+.fq-more{margin-top:1.4rem;text-align:center;font-size:.95rem;color:var(--muted)}
+.fq-more a{font-weight:500;text-decoration:none}
+/* The price block, rewritten so the yearly saving is the loudest number. */
+.mkt-plan__billing-note em{display:block;margin-top:.3rem;font-style:normal;color:#69727f}
+.save{display:inline-block;margin-left:.3rem;padding:.08rem .4rem;border-radius:999px;background:#e6f8ef;color:#0f7a52;font-size:.68rem;font-weight:700}
+.mkt-plan__gate{margin:.6rem .35rem 0;font-size:.72rem;line-height:1.4;color:#69727f}
+/* The slim header, once the hero CTA is gone. */
+.topbar{position:fixed;inset:0 0 auto;z-index:45;display:none;align-items:center;justify-content:center;gap:1.25rem;padding:.6rem 1.25rem;background:rgba(255,255,255,.93);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 1px 0 rgba(124,58,237,.12),0 10px 30px -18px rgba(46,16,101,.4);transform:translateY(-110%);transition:transform .25s var(--e)}
+.topbar.on{transform:none}
+.topbar p{font-size:.88rem;color:#4b3a6e}
+.topbar .btn{min-height:2.5rem;padding:0 1.2rem;font-size:.88rem}
+@media(min-width:900px){
+ .pf{grid-template-columns:minmax(0,19rem) minmax(0,1fr)}
+ .steps{grid-template-columns:repeat(3,1fr)}
+ .topbar{display:flex}
+}
+
+/* ---- mobile refinements ------------------------------------------- *
+   The heading, the comparison cards and the plan order, all read on a
+   375px screen rather than inferred from the desktop layout. */
+@media(max-width:640px){
+  /* The chip is inline-flex, so "Switch to (mark) TopEdge AI" cannot break:
+     it is one unbreakable 20-character run, and the line above it breaks
+     early to make room. Inline lets the phrase wrap inside the chip, which
+     box-decoration-break has always been set up to paint correctly. */
+  .chip--mark{display:inline;padding:.06em .32em .12em}
+  .chip-bm{display:inline-block;vertical-align:-.16em;margin:0 .16em 0 .06em}
+
+  /* It still wants a size down at this width. */
+  .head h2{font-size:clamp(1.45rem,6.4vw,1.9rem);max-width:20ch}
+
+  /* Card headings centred over the two rows they introduce, rather than
+     hanging left of an icon with the comparison text below it. */
+  .cmp-t{justify-content:center;text-align:center;text-wrap:balance}
+  .cmp-row{padding:1.15rem 1rem;text-align:center}
+  .cmp-x,.cmp-v{text-align:center}
+}
+
+/* Feature clips in the platform panels (20 Nov 2026): the real product films
+   replace the drawn illustrations. 16:9 desktop cut, portrait phone cut. */
+.clip{display:block;width:100%;height:auto;aspect-ratio:16/9;margin-top:1.35rem;border-radius:20px;background:#f6f2ff;object-fit:cover}
+.bx--n .clip{aspect-ratio:4/3}
+@media (max-width:48rem){.clip,.bx--n .clip{aspect-ratio:4/5}}
+.stp-n{display:flex;align-items:center;justify-content:center;width:2.6rem;height:2.6rem;border-radius:999px;background:#f3edff;color:var(--violet);font-weight:600;font-size:1.05rem}
+.steps--5{width:min(100%,72rem)}
+@media (min-width:62rem){.steps--5{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.steps--4{width:min(100%,68rem)}
+@media (min-width:62rem){.steps--4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cmp-note{margin-top:1.25rem;text-align:center;font-size:.8rem;opacity:.7}
+.mid-cta{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+/* Two-column reference table (integration page permissions, 27 Nov 2026).
+   Two columns on purpose: it stays readable at 375px without sideways scroll. */
+.perm-wrap{max-width:52rem;margin:0 auto}
+.perm{width:100%;border-collapse:collapse;font-size:.95rem;text-align:left;background:#fff;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line)}
+.perm caption{caption-side:top;text-align:left;padding:0 .2rem .7rem;font-size:.95rem;font-weight:500;color:var(--ink)}
+.perm th,.perm td{padding:.85rem 1rem;border-top:1px solid var(--line);vertical-align:top}
+.perm thead th{border-top:0;font-size:.8rem;font-weight:600;color:var(--muted)}
+.perm tbody th{width:36%;font-weight:500;color:var(--ink)}
+.perm td{color:var(--muted);text-wrap:pretty}
+.perm-note{margin:.9rem auto 0;max-width:52rem;font-size:.82rem;color:var(--muted)}
