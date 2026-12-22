@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { ArrowUpRight, Play } from 'lucide-react';
 import { YOUTUBE_VIDEOS } from '../../data/homeShowcase';
+import DitherCanvas from '../effects/DitherCanvas';
 import { COMPANY_SOCIAL } from '../../legal/companyIdentity';
 
 /** YouTube loads only after a click; until then this is images and buttons. */
@@ -15,7 +16,7 @@ export default function HomeVideos() {
   };
 
   return (
-    <section className="hp-section" aria-labelledby="hp-videos-title">
+    <section className="hp-section hp-section--ink" aria-labelledby="hp-videos-title">
       <div className="hp-frame">
         <header className="hp-head">
           <div>
@@ -32,6 +33,7 @@ export default function HomeVideos() {
         <div className="hp-videos">
           <div className="hp-videos__main">
             <div className="hp-videos__bezel">
+              <DitherCanvas tone="rose" />
               <div className="hp-videos__player">
                 {started ? (
                   <iframe

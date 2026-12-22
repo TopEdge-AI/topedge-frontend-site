@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { HOME_FEATURES, type HomeFeature } from '../../data/homeShowcase';
+import DitherCanvas from '../effects/DitherCanvas';
 import DemoPixelTrackingUi from './demo/DemoPixelTrackingUi';
 import LoopVideo from './LoopVideo';
 
@@ -52,6 +53,7 @@ export default function HomeFeatureGrid() {
                 </Link>
               </div>
               <div className="hp-card__visual">
+                <DitherCanvas tone={feature.tone} />
                 <div className="hp-card__screen">
                   <FeatureVisual feature={feature} />
                 </div>

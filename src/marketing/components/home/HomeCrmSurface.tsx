@@ -1,3 +1,4 @@
+import DitherCanvas from '../effects/DitherCanvas';
 import { CRM_BENTO } from '../../data/homeFeatureMedia';
 
 const TILES = [CRM_BENTO.orders, CRM_BENTO.profiles, CRM_BENTO.stock];
@@ -16,6 +17,7 @@ export default function HomeCrmSurface() {
           </div>
         </header>
         <div className="hp-crm__shot">
+          <DitherCanvas tone="indigo" />
           <img
             src="/herooo-immage-1600.webp?v=3"
             srcSet="/herooo-immage-800.webp?v=3 800w, /herooo-immage-1200.webp?v=3 1200w, /herooo-immage-1600.webp?v=3 1600w, /herooo-immage-2400.webp?v=3 2398w"

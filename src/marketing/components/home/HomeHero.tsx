@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SHOWCASE_TABS } from '../../data/homeShowcase';
+import DitherCanvas from '../effects/DitherCanvas';
 import HomeShowcase from './HomeShowcase';
 
 const SHOPIFY_APP_URL = 'https://apps.shopify.com/';
@@ -12,7 +13,9 @@ export default function HomeHero() {
 
   return (
     <section className="hp-hero" data-tone={tab.tone}>
-      <div className="hp-hero__wash" aria-hidden />
+      <div className="hp-hero__wash" aria-hidden>
+        <DitherCanvas tone={tab.tone} shape="rise" interactive />
+      </div>
       <div className="hp-hero__copy">
         <h1 className="hp-hero__title">
           <span key={tab.id} className="hp-hero__accent">
