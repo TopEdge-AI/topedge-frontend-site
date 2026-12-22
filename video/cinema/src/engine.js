@@ -21,7 +21,7 @@ const disk = (u, v) => {
 const QUAD = /* glsl */ `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0., 1.); }`;
 
 const FINISH = /* glsl */ `
-  varying vec2 vUv; uniform sampler2D map; uniform float seed, vignette; uniform vec2 size;
+  varying vec2 vUv; uniform sampler2D map, glow; uniform float seed, vignette, bloom; uniform vec2 size;
   // Khronos PBR Neutral: keeps UI whites and brand colours where they were set.
   vec3 neutral(vec3 c){
     float s = .8 - .04, d = .15; float x = min(c.r, min(c.g, c.b));
@@ -32,6 +32,8 @@ const FINISH = /* glsl */ `
   float hash(vec2 p){ vec3 q = fract(vec3(p.xyx) * .1031); q += dot(q, q.yzx + 33.33 + seed); return fract((q.x + q.y) * q.z); }
   void main(){
     vec3 c = texture2D(map, vUv).rgb;
+    if (bloom > 0.) { vec3 b = vec3(0.); for (int i = 0; i < 8; i++) { float a = float(i) * .7854; vec2 o = vec2(cos(a), sin(a)) / size;
+      b += textureLod(glow, vUv + o * 5., 1.).rgb * .05 + textureLod(glow, vUv + o * 18., 3.).rgb * .045 + textureLod(glow, vUv + o * 60., 5.).rgb * .03; } c += b * bloom; }
     vec2 q = vUv - .5; c *= 1. - vignette * smoothstep(.25, .95, dot(q, q) * 2.2);
     c = neutral(c);
     c = mix(c * 12.92, 1.055 * pow(max(c, 0.), vec3(1. / 2.4)) - .055, step(.0031308, c));
@@ -90,8 +92,15 @@ export class Engine {
       blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, depthTest: false, depthWrite: false,
     });
     this.adder = quad(this.addMat);
+    // Light that spills: only what is brighter than white.
+    this.halo = new THREE.WebGLRenderTarget(w >> 1, h >> 1, { type: THREE.HalfFloatType, depthBuffer: false, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
+    this.bright = quad((this.brightMat = new THREE.ShaderMaterial({ uniforms: { map: { value: this.film.texture } }, vertexShader: QUAD, depthTest: false, depthWrite: false,
+      fragmentShader: 'varying vec2 vUv; uniform sampler2D map; void main(){ vec3 c = texture2D(map, vUv).rgb; float m = max(c.r, max(c.g, c.b)); gl_FragColor = vec4(c * smoothstep(1.02, 1.6, m), 1.); }' })));
+    // What a pane of frosted glass sees: the scene behind it, blurred by its mip chain.
+    this.behind = new THREE.WebGLRenderTarget(w >> 1, h >> 1, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
+    this.glass = [];
     this.finMat = new THREE.ShaderMaterial({
-      uniforms: { map: { value: this.film.texture }, seed: { value: 0 }, vignette: { value: 0.22 }, size: { value: new THREE.Vector2(w, h) } },
+      uniforms: { map: { value: this.film.texture }, glow: { value: this.halo.texture }, bloom: { value: 0 }, seed: { value: 0 }, vignette: { value: 0.22 }, size: { value: new THREE.Vector2(w, h) } },
       vertexShader: QUAD, fragmentShader: FINISH, depthTest: false, depthWrite: false,
     });
     this.finisher = quad(this.finMat);
@@ -120,6 +129,14 @@ export class Engine {
   render(t, samples, { pose, paint }) {
     const { renderer: r, camera, sun, sky } = this;
     paint?.(t);
+    const panes = this.glass.filter((m) => m.visible);
+    if (panes.length) {
+      pose(t);
+      this.camera.updateProjectionMatrix();
+      panes.forEach((m) => { m.visible = false; });
+      r.setRenderTarget(this.behind); r.setClearColor(0, 1); r.clear(); r.render(this.scene, this.camera);
+      panes.forEach((m) => { m.visible = true; });
+    }
     r.setRenderTarget(this.film);
     r.setClearColor(0, 0);
     r.clear();
@@ -167,6 +184,7 @@ export class Engine {
       r.render(this.adder, this.ortho);
     }
     this.finMat.uniforms.seed.value = (t * 7.13) % 10;
+    if (this.finMat.uniforms.bloom.value > 0) { r.setRenderTarget(this.halo); r.render(this.bright, this.ortho); }
     r.setRenderTarget(null);
     r.render(this.finisher, this.ortho);
   }

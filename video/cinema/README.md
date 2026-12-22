@@ -3,15 +3,20 @@
 Every product film on the site, except the long homepage hero, is made here: real 3D (three.js), drawn frame by frame in headless Chromium, no recordings.
 
 ## Rules
-1. One idea on screen at a time, at most three props, one of them moving with purpose.
-2. Heroes: words alone, then the picture with no caption, then the payoff. Props leave before words appear.
-3. Clips (`t` tiles, `s` showcases) have no captions. The page prints the sentence beside them.
-4. Show it with objects: a switch, a parcel, a key, coins, two cards becoming one.
-5. Only facts that are on the site. Store Urban Thread, shopper Priya Sharma, Sky Linen Shirt, 2,419 rupees, order #1042.
-6. The loop closes: the last frame leads into the first.
+1. Show the real product. Draw the actual TopEdge AI screen (see `public/docs/img`, `public/aiii`) with real words, built from separate pieces with `studio.js`. No grey placeholder bars, no toy objects.
+2. One idea at a time. The camera frames only the part in use; the rest falls out of focus.
+3. Cause and effect in one continuous shot: a tap, what it changes, what the shopper gets. Things turn into the next thing, they do not pop in and out of an empty room.
+4. Heroes: words alone (two short lines), then the picture. Clips have no word cards, the page prints the sentence beside them.
+5. The moment that matters gets the close-up and at least 0.8 s of stillness.
+6. Light tells the story: green spills when something succeeds. Silk room in the page's colour.
+7. Only facts that are on the site. Store Urban Thread, shopper Priya Sharma, Sky Linen Shirt, 2,419 rupees, order #1042.
+8. The loop closes: the last frame leads into the first.
+
+Reference films: `src/films/brain/h.js` (hero) and `src/films/journeys/t3.js` (clip).
 
 ## Files
 - `src/kit.js`: the API (`film({...})`, cards, phone, tiles, coins, parcel, finger, words, camera).
+- `src/studio.js`: the look. `panel` (a product screen in liftable pieces), `piece`, `pane` (frosted glass), `decal`, `halo`, `silk` (the room).
 - `src/films/<name>.js`: home films. `src/films/<page>/{h,t1..,s1..}.js`: feature page films.
 - `src/engine.js`: averages 12 renders per frame, each with its own moment, lens point, sun and sky direction. That gives motion blur, depth of field, soft shadows and smooth edges.
 

@@ -7,6 +7,7 @@
  */
 import * as THREE from 'three';
 import { clamp, lerp, prog, spring, keys, E } from '../../src/lib/time';
+import { studio } from './studio';
 import { PHONE, phone, plasterSet, slab, block } from './objects';
 import { surface, box, text, icon, image, INK, MUTED, LINE, GREEN } from './ui';
 
@@ -55,7 +56,7 @@ export const show = (t, at, out = 1e9, { dur = 0.9, bounce = 0.16, leave = 0.4 }
 export const tapAt = (t, at) => prog(t, at - 0.14, at, E.move) * (1 - prog(t, at + 0.06, at + 0.32, E.move));
 export const inr = (n) => `₹${Math.round(n).toLocaleString('en-IN')}`;
 
-export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [], cam = [[0, {}]], props = 'none', shade = true, dusk, build }) {
+export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [], cam = [[0, {}]], props = 'none', shade = true, dusk, room: silkRoom, light, bloom = 0, fov = 26, wordSize, build }) {
   const T = TONES[tone];
   const play = async (engine, art) => {
     const { scene, camera, sun, sky } = engine;
@@ -70,7 +71,8 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vAt; uniform sampler2D gobo; uniform vec2 sway; uniform float lit;')
         .replace('#include <map_fragment>', 'vec2 g = vec2(vAt.x + .28 * vAt.y, vAt.y + .3 * vAt.x - .55 * (vAt.z + 1.15)) / vec2(5.6, 4.) + .5 + sway; diffuseColor.rgb *= mix(vec3(1.), mix(vec3(.80, .74, .80), vec3(1.07, 1.05, 1.03), texture2D(gobo, g).r), lit);');
     };
-    scene.add(room);
+    if (silkRoom) { scene.add(camera); camera.add(silkRoom); engine.finMat.uniforms.bloom.value = bloom; engine.finMat.uniforms.vignette.value = 0.34; }
+    else scene.add(room);
     const air = new THREE.HemisphereLight(0xffffff, T.wall, 1);
     scene.add(air);
     const tint = col(T.wall).lerp(col(0xffffff), 0.7);
@@ -90,7 +92,7 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
     const seen = (o) => { for (; o; o = o.parent) if (!o.visible) return false; return true; };
 
     const s = {
-      art, tone: T, env, stage, std, add, K, PT,
+      art, tone: T, env, stage, std, add, K, PT, canvas,
       tall: engine.w < engine.h,
       /** Places a prop. s 0 hides it. Angles in radians. */
       put(o, { x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0, s: k = 1 }) {
@@ -230,10 +232,12 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
         return m;
       },
     };
+    Object.assign(s, { engine, Group: THREE.Group });
+    if (silkRoom) s.studio = studio(engine, s);
     const place = await build(s);
 
     // ---- camera
-    const holds = cam.map(([t, h, d = 1.3]) => ({ t, d, at: V(...(h.at ?? [0, 0, 0])), yaw: h.yaw ?? 0, pitch: h.pitch ?? 0.04, dist: h.dist ?? 4.4, open: h.open ?? 0.02 }));
+    const holds = cam.map(([t, h, d = 1.3]) => ({ t, d, at: V(...(h.at ?? [0, 0, 0])), yaw: h.yaw ?? 0, pitch: h.pitch ?? 0.04, dist: h.dist ?? 4.4, open: h.open ?? 0.02, roll: h.roll ?? 0, focus: h.focus ?? 0.12 }));
     const cur = { at: V(0, 0, 0) };
     const hold = (t) => {
       let a = holds[0]; Object.assign(cur, a, { at: cur.at.copy(a.at) });
@@ -241,7 +245,7 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
         if (t < b.t) break;
         const k = prog(t, b.t, b.t + b.d, E.camera);
         cur.at.copy(a.at).lerp(b.at, k);
-        for (const f of ['yaw', 'pitch', 'dist', 'open']) cur[f] = lerp(a[f], b[f], k);
+        for (const f of ['yaw', 'pitch', 'dist', 'open', 'roll', 'focus']) cur[f] = lerp(a[f], b[f], k);
         a = b;
       }
       return cur;
@@ -257,14 +261,23 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       sky.color.copy(tint).lerp(col(0x9d86ff), n * 0.85); air.color.setHex(0xffffff).lerp(col(0xa99bff), n); sky.intensity = lerp(DAY.skyK, DUSK.skyK, n); air.intensity = lerp(DAY.air, DUSK.air, n);
       sway.value.set(0.006 * wave(1) * (plate ? 0 : calm(t)), 0);
       lit.value = shade ? lerp(1, 0.55, n) : 0;
+      if (silkRoom) {
+        const D = 14, hh = Math.tan((fov * Math.PI) / 360) * D * 2.06, u = silkRoom.u;
+        silkRoom.position.set(0, 0, -D); silkRoom.scale.set(hh * (engine.w / engine.h), hh, 1);
+        u.T.value = (t / dur) * Math.PI * 2; u.asp.value = engine.w / engine.h;
+        const L = light?.(t) ?? {};
+        u.power.value = L.room ?? 1; u.hot.value.set(...(L.hot ?? [0.5, 0.55]));
+        out.sunDir.set(...(L.dir ?? [-1.6, 2.2, 3.2])); out.sunSize = 0.09; sun.color.set(L.sun ?? '#fff4ea'); sun.intensity = L.sunK ?? 2.1;
+        sky.color.copy(silkRoom.tones[2]).lerp(col(0xffffff), 0.62); sky.intensity = L.skyK ?? 1.35; air.color.set('#ffffff'); air.groundColor.copy(silkRoom.tones[1]); air.intensity = L.air ?? 0.75;
+      }
       stage.visible = !plate;
       if (!plate) place(t, wave);
       const c = hold(t), k = plate ? 0 : calm(t) * k0;
       const yaw = c.yaw + 0.022 * wave(1, 0.4) * k, pitch = c.pitch + 0.012 * wave(1, 1.9) * k;
-      camera.fov = 26;
+      camera.fov = fov;
       camera.position.set(Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), Math.cos(yaw) * Math.cos(pitch)).multiplyScalar(c.dist).add(c.at);
-      camera.up.set(0, 1, 0); camera.lookAt(c.at); camera.updateMatrixWorld(true);
-      out.focus = c.dist - 0.12; out.aperture = c.open;
+      camera.up.set(0, 1, 0); camera.lookAt(c.at); camera.rotateZ(c.roll); camera.updateMatrixWorld(true);
+      out.focus = c.dist - c.focus; out.aperture = c.open;
       return out;
     };
     const k0 = 1;
@@ -289,9 +302,9 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       return {
         plate: (plates[w.at] ??= (() => { engine.render(w.at, 64, { pose: (x) => pose(w.at + 0.0001 * (x - w.at), true) }); return createImageBitmap(engine.renderer.domElement); })()),
         draw(c) {
-          const size = (w.size ?? 104) * g, lead = size * 1.06, n = w.lines.length;
+          const size = (w.size ?? (silkRoom ? 128 : 104)) * g, lead = size * 1.06, n = w.lines.length;
           const gone = prog(t, w.to - 0.34, w.to - 0.04, E.exit);
-          c.font = `600 ${size}px Geist`; c.letterSpacing = `${-0.05 * size}px`; c.textAlign = 'left'; c.fillStyle = w.fill ?? (dusk && dusk(w.at + 0.5) > 0.5 ? '#fff6ef' : T.ink);
+          c.font = `600 ${size}px Geist`; c.letterSpacing = `${-0.05 * size}px`; c.textAlign = 'left'; c.fillStyle = w.fill ?? (dusk && dusk(w.at + 0.5) > 0.5 ? '#fff6ef' : silkRoom ? '#ffffff' : T.ink);
           const space = c.measureText(' ').width;
           let i = 0;
           w.lines.forEach((line, l) => {

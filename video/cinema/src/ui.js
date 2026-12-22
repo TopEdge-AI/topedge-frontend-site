@@ -317,8 +317,8 @@ export async function loadArt() {
     await img.decode();
     return img;
   };
-  const [meta, photo, cut, blank, priya, whatsapp, shopify] = await Promise.all([
-    bmp('/brand/meta-mark.webp'), bmp('/shirt-photo.webp'), bmp('/shirt-cut.webp'), bmp('/shirt-paper.webp'), bmp('/priya.webp'), svg('/brand/whatsapp-badge.svg'), svg('/brand/shopify-rich.svg'),
+  const [wave, openai, claude, gemini, meta, photo, cut, blank, priya, whatsapp, shopify] = await Promise.all([
+    bmp('/brand/wave.png'), bmp('/brand/chatgpt.webp'), bmp('/brand/claude.webp'), bmp('/brand/gemini.webp'), bmp('/brand/meta-mark.webp'), bmp('/shirt-photo.webp'), bmp('/shirt-cut.webp'), bmp('/shirt-paper.webp'), bmp('/priya.webp'), svg('/brand/whatsapp-badge.svg'), svg('/brand/shopify-rich.svg'),
   ]);
-  return { meta, photo, cut, paper: blank, priya, whatsapp, shopify };
+  return { wave, openai, claude, gemini, meta, photo, cut, paper: blank, priya, whatsapp, shopify };
 }
