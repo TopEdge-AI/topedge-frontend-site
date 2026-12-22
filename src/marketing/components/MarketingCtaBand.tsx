@@ -96,13 +96,13 @@ export default function MarketingCtaBand({
           {children ?? (
             <div className="mkt-cta__tiles" aria-hidden>
               <span className="mkt-cta__tile">
-                <img src="/platforms/shopify.svg" alt="" width={44} height={44} loading="lazy" decoding="async" />
+                <img src="/platforms/shopify.svg" alt="" aria-hidden="true" width={44} height={44} loading="lazy" decoding="async" />
               </span>
               <span className="mkt-cta__tile mkt-cta__tile--brand">
-                <img src="/logo.png" alt="" width={76} height={76} loading="lazy" decoding="async" />
+                <img src="/logo.png" alt="" aria-hidden="true" width={76} height={76} loading="lazy" decoding="async" />
               </span>
               <span className="mkt-cta__tile">
-                <img src="/platforms/whatsapp.svg" alt="" width={44} height={44} loading="lazy" decoding="async" />
+                <img src="/platforms/whatsapp.svg" alt="" aria-hidden="true" width={44} height={44} loading="lazy" decoding="async" />
               </span>
             </div>
           )}

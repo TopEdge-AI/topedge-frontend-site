@@ -31,7 +31,7 @@ export function CompareAnswer({
         <div className="mkt-cmp__answer-copy">
           <span className="mkt-cmp__answer-logos" aria-hidden>
             {[{ name: 'TopEdge AI', logo: '/logo.png' }, ...peers].map((p) => (
-              <img key={p.name} src={p.logo} alt="" width={44} height={44} decoding="async" />
+              <img key={p.name} src={p.logo} alt="" aria-hidden="true" width={44} height={44} decoding="async" />
             ))}
           </span>
           <h2 id="cmp-answer" className="mkt-cmp__answer-label">

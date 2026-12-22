@@ -40,7 +40,7 @@ export default function MetaBill() {
         </div>
         <div className="is-ours">
           <dt>
-            <BrandMark width={22} height={22} alt="" /> TopEdge AI adds
+            <BrandMark width={22} height={22} alt="" aria-hidden="true" /> TopEdge AI adds
           </dt>
           <dd>₹0</dd>
         </div>

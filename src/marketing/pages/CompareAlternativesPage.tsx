@@ -118,11 +118,11 @@ export default function CompareAlternativesPage() {
         <div className="mkt-cmp-alt__wall fx-row" aria-hidden>
           <DitherCanvas tone="violet" interactive />
           {COMPARE_ALTERNATIVES.slice(0, 5).map((a) => (
-            <img key={a.name} src={a.logo} alt="" width={76} height={76} decoding="async" />
+            <img key={a.name} src={a.logo} alt="" aria-hidden="true" width={76} height={76} decoding="async" />
           ))}
-          <img className="is-te" src="/logo.png" alt="" width={104} height={104} decoding="async" />
+          <img className="is-te" src="/logo.png" alt="" aria-hidden="true" width={104} height={104} decoding="async" />
           {COMPARE_ALTERNATIVES.slice(5).map((a) => (
-            <img key={a.name} src={a.logo} alt="" width={76} height={76} decoding="async" />
+            <img key={a.name} src={a.logo} alt="" aria-hidden="true" width={76} height={76} decoding="async" />
           ))}
         </div>
 

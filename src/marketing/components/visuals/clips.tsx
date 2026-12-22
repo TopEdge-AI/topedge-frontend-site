@@ -194,7 +194,7 @@ function SlotClip({ clip, label, wide, fallback }: { clip: Clip; label: string; 
   return (
     <div ref={box} className="fclip" role="img" aria-label={label}>
       {reduced ? (
-        near ? <img className="fclip__media" src={mediaUrl(`${base}-result.jpg`)} alt="" decoding="async" /> : null
+        near ? <img className="fclip__media" src={mediaUrl(`${base}-result.jpg`)} alt="" aria-hidden="true" decoding="async" /> : null
       ) : (
         <video
           key={base}

@@ -220,6 +220,7 @@ export default function About() {
                       className="mkt-about2__logo"
                       src={CUSTOMER_STORIES.find((c) => c.name === b.name)?.logoColor}
                       alt=""
+                      aria-hidden="true"
                       width={56}
                       height={56}
                       loading="lazy"

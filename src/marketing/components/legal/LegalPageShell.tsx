@@ -44,7 +44,7 @@ export default function LegalPageShell({
       <header className="legal-page__bar">
         <div className="legal-page__bar-inner">
           <a href="https://topedgeai.com/" className="legal-page__brand">
-            <BrandMark width={36} height={36} alt="" />
+            <BrandMark width={36} height={36} alt="" aria-hidden="true" />
             <div className="min-w-0">
               <p className="legal-page__brand-title">{COMPANY_BRAND_NAME}</p>
               <p className="legal-page__brand-sub">Legal</p>

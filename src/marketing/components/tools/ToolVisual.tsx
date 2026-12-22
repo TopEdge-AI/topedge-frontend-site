@@ -28,7 +28,7 @@ function Quiz() {
       ))}
       <span className="mkt-tv__logos">
         {(['topedge', 'wati', 'interakt', 'aisensy', 'bitespeed'] as const).map((id) => (
-          <img key={id} src={VENDORS[id].logo} alt="" width={30} height={30} loading="lazy" />
+          <img key={id} src={VENDORS[id].logo} alt="" aria-hidden="true" width={30} height={30} loading="lazy" />
         ))}
       </span>
     </span>
