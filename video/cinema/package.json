@@ -1,0 +1,10 @@
+{
+  "name": "topedge-cinema",
+  "private": true,
+  "type": "module",
+  "description": "True-3D feature films (three.js, rendered frame by frame). Not part of the website bundle.",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "three": "^0.180.0"
+  }
+}

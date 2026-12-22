@@ -29,6 +29,8 @@ import { ScenesContext, ScenePlaceholder, usePageScenes, useScene } from '../com
 import { AccentContext, MeshContext, SceneSlotContext } from '../components/visuals/kit';
 import { FeatureClip, clipFor, hasClips } from '../components/visuals/clips';
 import { featureFilmFor } from '../data/featureFilms';
+import { PAGE_PHONE } from '../data/phoneScenarios';
+import PhoneScenarios from '../components/phone/PhoneScenarios';
 import { mediaUrl } from '../lib/media';
 import '../styles/product-feature.css';
 import '../styles/feature-premium.css';
@@ -165,6 +167,7 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
   const hasFaqs = Boolean(page.faqs?.length);
   const hasRelated = Boolean(page.related?.length);
   const proof = page.proofTable;
+  const phone = PAGE_PHONE[page.id];
   // A page's own content date, when its entry in productPages.ts carries
   // `updated: 'YYYY-MM-DD'` (generate-sitemap.mjs reads the same field). Read
   // without touching the ProductPage type: any edit to productPages.ts moves the
@@ -328,6 +331,17 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
                 <BentoTile key={`${tile.titleLead}-${tile.titleAccent}`} tile={tile} slot={i} pageId={page.id} />
               ))}
             </div>
+          </section>
+        ) : null}
+
+        {phone ? (
+          <section className="mkt-pf__section fx-sec" aria-labelledby="mkt-pf-phone" data-section="feature-phone">
+            <div className="mkt-pf__head">
+              <h2 id="mkt-pf-phone" className="mkt-pf__head-title">
+                What your shopper sees <span>on WhatsApp</span>
+              </h2>
+            </div>
+            <PhoneScenarios key={page.id} name={page.id} scenarios={phone} />
           </section>
         ) : null}
 

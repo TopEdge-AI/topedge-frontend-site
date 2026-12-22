@@ -14,6 +14,7 @@ import HomeHero from '../marketing/components/home/HomeHero';
 /** Below-fold sections — keep out of the critical homepage JS path for LCP. */
 const HomeShowcase = lazy(() => import('../marketing/components/home/HomeShowcase'));
 const HomeFeatureGrid = lazy(() => import('../marketing/components/home/HomeFeatureGrid'));
+const HomePhone = lazy(() => import('../marketing/components/home/HomePhone'));
 const HomeVideos = lazy(() => import('../marketing/components/home/HomeVideos'));
 const HomeCrmSurface = lazy(() => import('../marketing/components/home/HomeCrmSurface'));
 const HomeTestimonials = lazy(() => import('../marketing/components/home/HomeTestimonials'));
@@ -93,6 +94,7 @@ export default function Home() {
         {belowFoldReady ? (
           <Suspense fallback={null}>
             <HomeShowcase />
+            <HomePhone />
             <HomeFeatureGrid />
             <HomeVideos />
             <HomeCrmSurface />
