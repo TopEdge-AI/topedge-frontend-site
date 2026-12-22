@@ -12,12 +12,11 @@ export type DemoVideo = {
 };
 
 /**
- * Code-rendered feature films (Remotion, src/k/site in the film project): one per
- * home story, 1600x900 on desktop and a portrait 720x900 cut composed for phones.
- * The number in each file name is the film's edition: a new render gets a new name, so
- * no cache and no CDN copy can serve the old one.
+ * Feature films, rendered in 3D from video/cinema: 1600x900, a portrait 720x900 cut for
+ * phones and a 4:3 cut for the half-width cards. The number in each file name is the film's
+ * edition: a new render gets a new name, so no cache and no CDN copy can serve the old one.
  */
-const film = (name: string, ed = 4): DemoVideo => ({
+const film = (name: string, ed = 6): DemoVideo => ({
   src: `/marketing/feature-clips/home/${name}${ed}.mp4`,
   mobileSrc: `/marketing/feature-clips/home/${name}${ed}-mobile.mp4`,
   poster: `/marketing/feature-clips/home/${name}${ed}-poster.jpg`,
@@ -25,10 +24,10 @@ const film = (name: string, ed = 4): DemoVideo => ({
 });
 
 export const HOME_FILMS = {
-  cart: film('cart', 5), // rendered in 3D, video/cinema/
+  cart: film('cart'),
   campaigns: film('campaigns'),
   optin: film('optin'),
-  pixel: film('pixel', 5),
+  pixel: film('pixel'),
   cod: film('cod'),
   flow: film('flow'),
   intent: film('intent'),
@@ -37,12 +36,12 @@ export const HOME_FILMS = {
   profit: film('profit'),
 } as const;
 
-/** Hero films of the feature pages (public/marketing/feature-clips/<dir>/h4*). */
+/** Hero films of the feature pages that have no home film. */
 const pageFilm = (dir: string): DemoVideo => ({
-  src: `/marketing/feature-clips/${dir}/h4.mp4`,
-  mobileSrc: `/marketing/feature-clips/${dir}/h4-m.mp4`,
-  poster: `/marketing/feature-clips/${dir}/h4-poster.jpg`,
-  mobilePoster: `/marketing/feature-clips/${dir}/h4-m-poster.jpg`,
+  src: `/marketing/feature-clips/${dir}/h6.mp4`,
+  mobileSrc: `/marketing/feature-clips/${dir}/h6-m.mp4`,
+  poster: `/marketing/feature-clips/${dir}/h6-poster.jpg`,
+  mobilePoster: `/marketing/feature-clips/${dir}/h6-m-poster.jpg`,
 });
 
 export const PAGE_FILMS = {
@@ -52,22 +51,6 @@ export const PAGE_FILMS = {
   rules: pageFilm('rules'),
   warranty: pageFilm('warranty'),
 } as const;
-
-/** The two half-width home cards: a 4:3 cut on desktop, the portrait cut on phones. */
-export const CARD_FILMS: Record<'flow' | 'intent', DemoVideo> = {
-  flow: {
-    src: '/marketing/feature-clips/home/flow5-card.mp4',
-    poster: '/marketing/feature-clips/home/flow5-card-poster.jpg',
-    mobileSrc: '/marketing/feature-clips/home/flow5-mobile.mp4',
-    mobilePoster: '/marketing/feature-clips/home/flow5-mobile-poster.jpg',
-  },
-  intent: {
-    src: '/marketing/feature-clips/home/intent5-card.mp4',
-    poster: '/marketing/feature-clips/home/intent5-card-poster.jpg',
-    mobileSrc: '/marketing/feature-clips/home/intent4-mobile.mp4',
-    mobilePoster: '/marketing/feature-clips/home/intent4-mobile-poster.jpg',
-  },
-};
 
 export const CRM_BENTO = {
   orders: {

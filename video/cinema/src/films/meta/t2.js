@@ -17,7 +17,7 @@ export default film({
         wrapText(c, 'Your cart is saved, Priya', W - 40).forEach((r, i) => text(c, r, 20, 234 + i * 31, 26, { w: 650, track: -0.023 }));
         c.fillStyle = '#ebe8ee'; c.fillRect(0, 288, W, 1.5); text(c, 'Complete checkout', W / 2, 327, 24, { w: 600, align: 'center', fill: GREEN, track: -0.02 });
       } });
-    const shirt = s.shirt({ size: 0.72, parent: card });
+    const shirt = s.shirt({ size: 0.8, parent: card });
     return (t, wave) => {
       const flip = spring(t, 2.05, 1.05, 0.13) * (1 - prog(t, 4.85, 5.75, E.move));
       const drop = spring(t, 0.75, 0.95, 0.16), press = Math.sin(prog(t, 1.0, 1.5, E.linear) * Math.PI);

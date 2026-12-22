@@ -11,11 +11,11 @@ export default film({
     m(block(1.34, 0.34, 0.14, 0.07, 0.02), 0xffffff, 0, 0, 0.13); m(block(1.34, 0.34, 0.14, 0.07, 0.02), 0xf1f7f3, 0, 0, -0.13); m(block(1.3, 0.24, 0.2, 0.05, 0.01), 0x0a4227, 0, -0.04, 0);
     const lampMat = s.std({ color: 0xffffff, emissive: 0xffffff, emissiveIntensity: 0.3 }), lamp = new THREE.Mesh(new THREE.SphereGeometry(0.062, 36, 20), lampMat); lamp.scale.z = 0.5; lamp.position.set(-0.2, 0, 0.205); lamp.castShadow = true; dock.add(lamp);
     const label = s.card({ w: 100, h: 60, r: 10, d: 0.004, glow: 0.12, parent: dock, draw: (c) => text(c, 'Live', 4, 45, 42, { w: 600, track: -0.03 }) }); label.position.set(0.1, 0, 0.203);
-    const node = (c, x, y, name, on) => { box(c, x - 29, y - 29, 58, 58, 17, on ? '#128a58' : '#dff3e7'); icon(c, name, x - 16, y - 16, 32, on ? '#fff' : '#0a4227', 2.1); };
+    const node = (c, x, y, name, on) => { box(c, x - 35, y - 35, 70, 70, 21, on ? '#128a58' : '#dff3e7'); icon(c, name, x - 20, y - 20, 40, on ? '#fff' : '#0a4227', 2.1); };
     const line = (c, pts) => { c.strokeStyle = '#a6d6ba'; c.lineWidth = 5; c.lineCap = c.lineJoin = 'round'; c.beginPath(); pts.forEach(([x, y], i) => c[i ? 'lineTo' : 'moveTo'](x, y)); c.stroke(); };
     const flow = (name, draw) => s.card({ w: 250, h: 330, r: 26, d: 0.05, draw: (c) => { text(c, name, 125, 48, 31, { w: 600, align: 'center', track: -0.035 }); draw(c); } });
-    const A = flow('Welcome', (c) => { line(c, [[125, 100], [125, 180]]); node(c, 125, 100, 'message-circle', true); node(c, 125, 180, 'package'); });
-    const B = flow('New flow', (c) => { line(c, [[125, 100], [125, 140], [58, 140], [58, 180]]); line(c, [[125, 100], [125, 180]]); line(c, [[125, 140], [192, 140], [192, 180]]); node(c, 125, 100, 'message-circle', true); node(c, 58, 182, 'package'); node(c, 125, 182, 'repeat'); node(c, 192, 182, 'user'); });
+    const A = flow('Welcome', (c) => { line(c, [[125, 108], [125, 200]]); node(c, 125, 108, 'message-circle', true); node(c, 125, 208, 'package'); });
+    const B = flow('New flow', (c) => { line(c, [[125, 108], [125, 158], [46, 158], [46, 200]]); line(c, [[125, 108], [125, 200]]); line(c, [[125, 158], [204, 158], [204, 200]]); node(c, 125, 108, 'message-circle', true); node(c, 46, 208, 'package'); node(c, 125, 208, 'repeat'); node(c, 204, 208, 'user'); });
     const grey = new THREE.Color(0xc3cbc6), green = new THREE.Color(0x18b063);
     return (t, wave) => {
       s.put(dock, { y: -0.6, z: 0.12 });

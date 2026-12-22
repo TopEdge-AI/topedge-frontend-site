@@ -2,7 +2,7 @@
 import { film, prog, spring, clamp, lerp, E } from '../../kit';
 import { box, icon, disc } from './parts.mjs';
 
-const FROM = [[-0.62, 0.42, 0.2, 0.4, -0.2], [0.68, 0.08, 0.16, -0.4, 0.24], [-0.5, -0.4, 0.26, 0.35, 0.16]]; // x y z ry rz
+const FROM = [[-0.62, 0.42, 0.24, 0.12, -0.2], [0.68, 0.08, 0.2, -0.12, 0.24], [-0.5, -0.4, 0.3, 0.1, 0.16]]; // x y z ry rz
 export default film({
   tone: 'emerald', dur: 8, start: 0.5, still: 4.6,
   cam: [[0, { yaw: -0.16, pitch: 0.06, dist: 4.4 }], [1, { yaw: 0.12, pitch: 0.06, dist: 4 }, 3], [5.9, { yaw: -0.16, pitch: 0.06, dist: 4.4 }, 1.9]],

@@ -10,38 +10,30 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { mediaUrl } from '../../lib/media';
 
 type Clip = {
-  /** Base path without extension, e.g. /marketing/feature-clips/journeys/t1 */
+  /** Base path without extension, e.g. /marketing/feature-clips/journeys/t1-3d */
   base: string;
+  /** Portrait 4:5 cut of a hero for phones, base path without extension. */
+  phone?: string;
   /** Showcases ship a 1:1 cut for phones (the slot turns square there). */
   square?: boolean;
-  /** 16:9 heroes ship a portrait cut for phones (the hero frame turns 4:5 there). */
-  hero?: boolean;
-  /** Hero plays this home launch film on desktop (shared file, not a copy). */
-  film?: string;
 };
 
 const DIR = '/marketing/feature-clips';
-const V = '20261118a';
-/** Hero films carry their edition in the file name (h4, cart4), so they need no version query. */
 
 /**
- * Clips by page slot: `${pageId}:h` (hero), `:t1..` (bento tiles), `:s1..` (showcase
- * rows). Keyed by slot rather than image because some pages reuse one image in
- * several slots, and some rows have no image at all.
+ * Films by page slot: `h` (hero), `t1..` (bento tiles), `s1..` (showcase rows). All are
+ * rendered in 3D from video/cinema/src/films. A page whose story is also on the home page
+ * plays that home film as its hero (`film`); the rest have their own `h`. A new render gets
+ * a new file name, so no cache and no CDN copy can serve an old one.
  */
-/**
- * Every page's hero is a launch film (Remotion, film project src/k/site). Pages whose
- * story is also on the home page share that home film for desktop (`film`);
- * the rest have their own `h.mp4`. Each hero also has a portrait phone cut, `h-m.mp4`.
- */
-type PageClips = { dir: string; film?: string; /** edition number in the hero's file names */ ed?: number; tiles: number; shows: number };
+type PageClips = { dir: string; film?: string; tiles: number; shows: number };
 const PAGES: Record<string, PageClips> = {
   'flow-builder': { dir: 'flow', film: 'flow', tiles: 3, shows: 3 },
   'opt-in-tools': { dir: 'optin', film: 'optin', tiles: 3, shows: 4 },
   campaigns: { dir: 'campaigns', film: 'campaigns', tiles: 3, shows: 3 },
   'audience-crm': { dir: 'crm', film: 'identity', tiles: 3, shows: 3 },
   journeys: { dir: 'journeys', tiles: 3, shows: 3 },
-  'tracking-pixel': { dir: 'pixel', film: 'pixel', ed: 5, tiles: 3, shows: 3 },
+  'tracking-pixel': { dir: 'pixel', film: 'pixel', tiles: 3, shows: 3 },
   'ai-brain': { dir: 'brain', tiles: 3, shows: 3 },
   'meta-manager': { dir: 'meta', tiles: 3, shows: 3 },
   'chat-rules': { dir: 'rules', tiles: 3, shows: 3 },
@@ -54,12 +46,10 @@ const PAGES: Record<string, PageClips> = {
 export function clipFor(pageId: string, slot: string): Clip | null {
   const p = PAGES[pageId];
   if (!p) return null;
-  const base = `${DIR}/${p.dir}/${slot}`;
-  if (slot === 'h') return { base: `${base}${p.ed ?? 4}`, hero: true, film: p.film && `${p.film}${p.ed ?? 4}` };
+  if (slot === 'h') return p.film ? { base: `${DIR}/home/${p.film}6`, phone: `${DIR}/home/${p.film}6-mobile` } : { base: `${DIR}/${p.dir}/h6`, phone: `${DIR}/${p.dir}/h6-m` };
   const n = Number(slot.slice(1));
-  if (slot[0] === 't') return n >= 1 && n <= p.tiles ? { base } : null;
-  if (slot[0] === 's') return n >= 1 && n <= p.shows ? { base, square: true } : null;
-  return null;
+  if (n < 1 || n > (slot[0] === 't' ? p.tiles : p.shows)) return null;
+  return { base: `${DIR}/${p.dir}/${slot}-3d`, square: slot[0] === 's' };
 }
 
 /**
@@ -106,16 +96,14 @@ function useMedia(q: string) {
 function HeroClip({ clip, label, fallback }: { clip: Clip; label: string; fallback: ReactNode }) {
   const box = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
-  const b = clip.base;
-  // Desktop: the shared home film when the page has one, else the page's own.
-  const main = clip.film ? `${DIR}/home/${clip.film}` : b;
+  const main = clip.base, phone = clip.phone;
   // Films open on a composed frame, so each crop needs its own first frame: the
   // still sits behind a poster-less (transparent until its first frame) video.
   const alt = label.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
   const html =
-    `<picture><source srcset="${b}-m-poster.jpg" media="${PHONE_HERO}"><img class="fclip__media" src="${main}-poster.jpg" alt="${alt}" fetchpriority="high" width="1600" height="900"></picture>` +
+    `<picture><source srcset="${phone}-poster.jpg" media="${PHONE_HERO}"><img class="fclip__media" src="${main}-poster.jpg" alt="${alt}" fetchpriority="high" width="1600" height="900"></picture>` +
     `<video class="fclip__media" autoplay muted loop playsinline preload="auto" aria-hidden="true">` +
-    `<source src="${mediaUrl(`${b}-m.mp4`)}" type="video/mp4" media="${PHONE_HERO}">` +
+    `<source src="${mediaUrl(`${phone}.mp4`)}" type="video/mp4" media="${PHONE_HERO}">` +
     `<source src="${mediaUrl(`${main}.mp4`)}" type="video/mp4"></video>`;
 
   useEffect(() => {
@@ -148,7 +136,7 @@ function HeroClip({ clip, label, fallback }: { clip: Clip; label: string; fallba
 }
 
 export function FeatureClip({ clip, label, wide, fallback }: { clip: Clip; label: string; wide?: boolean; fallback: ReactNode }) {
-  if (clip.hero) return <HeroClip clip={clip} label={label} fallback={fallback} />;
+  if (clip.phone) return <HeroClip clip={clip} label={label} fallback={fallback} />;
   return <SlotClip clip={clip} label={label} wide={wide} fallback={fallback} />;
 }
 
@@ -198,7 +186,7 @@ function SlotClip({ clip, label, wide, fallback }: { clip: Clip; label: string; 
   return (
     <div ref={box} className="fclip" role="img" aria-label={label}>
       {reduced ? (
-        near ? <img className="fclip__media" src={mediaUrl(`${base}-result.jpg?v=${V}`)} alt="" decoding="async" /> : null
+        near ? <img className="fclip__media" src={mediaUrl(`${base}-result.jpg`)} alt="" decoding="async" /> : null
       ) : (
         <video
           key={base}
@@ -208,12 +196,11 @@ function SlotClip({ clip, label, wide, fallback }: { clip: Clip; label: string; 
           loop
           playsInline
           preload="none"
-          poster={near ? mediaUrl(`${base}-poster.jpg?v=${V}`) : undefined}
+          poster={near ? mediaUrl(`${base}-poster.jpg`) : undefined}
           aria-hidden="true"
           onError={() => setFailed(true)}
         >
-          {near ? <source src={mediaUrl(`${base}.webm?v=${V}`)} type="video/webm" /> : null}
-          {near ? <source src={mediaUrl(`${base}.mp4?v=${V}`)} type="video/mp4" onError={() => setFailed(true)} /> : null}
+          {near ? <source src={mediaUrl(`${base}.mp4`)} type="video/mp4" onError={() => setFailed(true)} /> : null}
         </video>
       )}
     </div>

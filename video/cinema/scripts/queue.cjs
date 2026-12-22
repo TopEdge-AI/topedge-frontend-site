@@ -24,7 +24,7 @@ const cuts = (n) => {
   if (/\/t\d$/.test(n)) return [[`${n}-3d`, 'null', 23]];
   if (/\/s\d$/.test(n)) return [[`${n}-3d`, 'null', 23], [`${n}-3d-sq`, 'crop=800:800,scale=720:720:flags=lanczos', 24]];
   if (/\/h$/.test(n)) return [[`${n}6`, 'null', 22], [`${n}6-m`, 'crop=720:900', 24]];
-  return [[`home/${n}6`, 'null', 22], [`home/${n}6-mobile`, 'crop=720:900', 24], [`home/${n}6-card`, 'crop=1200:900,scale=960:720:flags=lanczos', 24]];
+  return [[`home/${n}6`, 'null', 22], [`home/${n}6-mobile`, 'crop=720:900', 24]];
 };
 const run = (args) => new Promise((ok, no) => execFile('ffmpeg', ['-v', 'error', '-y', ...args], (e, _o, err) => (e ? no(new Error(err)) : ok())));
 const bt = 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p';

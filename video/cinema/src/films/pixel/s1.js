@@ -13,11 +13,11 @@ export default film({
       for (let i = 0; i < 3; i++) box(c, 26, 830 + i * 30, 330 - i * 60, 13, 6, '#e3e8e7');
       const on = prog(t, 4.0, 4.2) * (1 - prog(t, 6.5, 7, E.move)), p = 1 - 0.04 * tapAt(t, 3.95);
       c.translate(196.5, 988); c.scale(p, p); box(c, -172, -44, 344, 88, 26, INK); c.globalAlpha = on; box(c, -172, -44, 344, 88, 26, '#16a45c');
-      c.globalAlpha = 1 - on; text(c, 'Add to cart', 0, 11, 31, { w: 600, align: 'center', fill: '#fff' }); c.globalAlpha = on; icon(c, 'check', -24, -24, 48, '#fff', 3); c.restore();
+      c.globalAlpha = clamp(1 - 2 * on); text(c, 'Add to cart', 0, 11, 31, { w: 600, align: 'center', fill: '#fff' }); c.globalAlpha = clamp(2 * on - 1); icon(c, 'check', -24, -24, 48, '#fff', 3); c.restore();
       box(c, 0, 0, 393, 118, 0, '#fff'); box(c, 134, 12, 125, 36, 18, '#000'); text(c, 'URBAN THREAD', 196.5, 93, 23, { w: 700, align: 'center', track: 0.09 }); box(c, 0, 117, 393, 1, 0, '#e6ebea');
       box(c, 127, 836, 139, 5, 2.5, '#000');
     });
-    const faces = ['eye', 'mouse', 'shopping-cart'].map((n, i) => s.tile(n, { size: 0.6, d: 0.1, bg: i === 2 ? '#0f857c' : '#ffffff', fg: i === 2 ? '#ffffff' : '#0f857c' }));
+    const faces = ['eye', 'move-vertical', 'shopping-cart'].map((n, i) => s.tile(n, { size: 0.6, d: 0.1, bg: i === 2 ? '#0f857c' : '#ffffff', fg: i === 2 ? '#ffffff' : '#0f857c' }));
     const f = s.finger({ size: 0.1 });
     return (t, wave) => {
       const S = 1.12; s.put(phone, { x: -0.36, y: 0.01 * wave(1), z: 0.1, ry: 0.1, s: S });

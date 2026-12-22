@@ -19,9 +19,9 @@ export default film({
     return (t, wave) => {
       const go = prog(t, 1.45, 2.55, E.move) * (1 - prog(t, 4.85, 5.75, E.move)), lift = Math.sin(go * Math.PI), nod = Math.sin(prog(t, 2.45, 2.95, E.linear) * Math.PI), shove = Math.sin(prog(t, 1.15, 1.75, E.linear) * Math.PI);
       s.put(base, { x: -0.44, y: -0.835, z: 0.12 });
-      s.put(bot, { x: -0.44, y: -0.58 - 0.0 * shove, z: 0.12, ry: 0.1, rz: -0.1 * shove, s: 1 - 0.14 * go });
+      s.put(bot, { x: -0.44, y: -0.58 - 0.029 * go, z: 0.12, ry: 0.1, rz: -0.1 * shove, s: 1 - 0.14 * go });
       s.put(human, { x: 0.44, y: -0.8, z: 0.12 }); human.nod(nod);
-      s.put(chat, { x: lerp(-0.27, 0.27, go), y: 0.33 + 0.1 * lift, z: 0.14 + 0.2 * lift, rz: -0.09 * Math.sin(go * Math.PI * 2) + lerp(0.03, -0.03, go), rx: -0.02 });
+      s.put(chat, { x: lerp(-0.27, 0.27, go), y: 0.32 + 0.01 * lift, z: 0.14 + 0.2 * lift, rz: -0.09 * Math.sin(go * Math.PI * 2) + lerp(0.03, -0.03, go), rx: -0.02 });
     };
   },
 });

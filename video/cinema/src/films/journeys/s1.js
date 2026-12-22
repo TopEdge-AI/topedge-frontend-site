@@ -23,7 +23,7 @@ export default film({
       s.put(cart, { x, y, z: 0.05, rz: -0.18 * Math.sin(k * Math.PI), ry: flip * Math.PI * 0.5, s: t < 0.85 || flip >= 1 ? 0 : 1 });
       const w = HOPS.findIndex((h) => t >= h + 0.5 && t < h + 1.35);
       const p = w < 0 ? 0 : show(t, HOPS[w] + 0.5, HOPS[w] + 1.34, { dur: 0.55, bounce: 0.3, leave: 0.25 });
-      s.put(chat, { x: X[Math.max(w, 0)] + 0.17, y: TOP[Math.max(w, 0)] + 0.66, z: 0.2, rz: -0.08, s: p });
+      s.put(chat, { x: X[Math.max(w, 0)] + 0.24, y: TOP[Math.max(w, 0)] + 0.5, z: 0.24, rz: -0.08, s: p });
       const d = show(t, 5.05, 7.7, { dur: 0.9, bounce: 0.25, leave: 0.6 });
       s.put(paid, { x: 0.4, y: TOP[2] + 0.2 + (1 - clamp(d)) * -0.05, z: 0.12, ry: (1 - clamp(d)) * -1.5, s: d });
     };

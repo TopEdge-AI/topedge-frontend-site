@@ -1,5 +1,5 @@
 /** Real objects for the opt-in films: a prize wheel, a ticket, a rubber stamp, a gift box. */
-import { THREE, text, icon, box, clamp } from '../../kit';
+import { THREE, text, icon, image, box, clamp } from '../../kit';
 import { surface } from '../../ui';
 import { block, paper } from '../../objects';
 
@@ -116,3 +116,6 @@ export function gift(s, { size = 0.8, parent } = {}) {
   (parent ?? s.stage).add(g);
   return g;
 }
+
+/** A round portrait at x, y with diameter d; drawn a touch large so the photo's own edge never shows. */
+export const portrait = (c, img, x, y, d) => { c.save(); c.beginPath(); c.arc(x + d / 2, y + d / 2, d / 2, 0, 7); c.clip(); const m = d * 0.08; image(c, img, x - m, y - m, d + 2 * m, d + 2 * m, 0, 0.4); c.restore(); };

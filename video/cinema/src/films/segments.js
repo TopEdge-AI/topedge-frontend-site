@@ -4,7 +4,7 @@ import { ghost, priya } from './crm/parts.mjs';
 
 export default film({
   tone: 'violet', dur: 12, start: 0.85, still: 5.6,
-  words: [{ at: 0, to: 2.1, lines: ["Don't message", 'everyone.'] }, { at: 6.4, to: 8.1, lines: ['Just the few', 'who care.'] }],
+  words: [{ at: 0, to: 2.1, lines: ['Don’t message', 'everyone.'] }, { at: 6.4, to: 8.1, lines: ['Just the few', 'who care.'] }],
   cam: [[0, { yaw: -0.1 }], [2.6, { yaw: 0.12, dist: 4.1 }, 2.8], [6.4, { yaw: 0.16, dist: 4.2 }, 0.2], [8.2, { yaw: -0.1 }, 3]],
   build(s) {
     const pick = { 8: 0, 14: 1, 9: 2 }, who = ['R', 'priya', 'A'], tint = ['#0f857c', '#6d28d9', '#c97a00'], home = [];

@@ -32,10 +32,10 @@ export default film({
       const turn = prog(t, 6.45, 7.65, E.move), scr = run(t) > 0 && run(t) < 1 ? 1 : 0;
       s.put(card, { y: 0.0, z: 0.1 + 0.35 * Math.sin(turn * Math.PI), rx: turn * Math.PI * 2 - 0.05, rz: 0.008 * scr * Math.sin(t * 22), s: 1.12 });
       const [x, y] = at(run(t)), k = s.K * 1.12, inn = show(t, 0.2, 4.1, { dur: 0.85, bounce: 0.08, leave: 0.75 }), o = 1 - clamp(inn);
-      s.put(coin, { x: x * k + o * 0.75, y: -(y + FY + FH / 2 - H / 2) * k - 0.06 - o * 0.6, z: 0.24 + 0.35 * o, rx: -0.55 + o * 1.4, ry: 0.25, rz: -0.2, s: inn < 0.05 ? 0 : 1 - 0.4 * o });
+      s.put(coin, { x: x * k + o * 0.75, y: -(y + FY + FH / 2 - H / 2) * k - 0.06 - o * 0.6, z: 0.24 + 0.35 * o, rx: -0.55 + o * 1.4, ry: 0.25, rz: -0.2, s: inn < 0.12 ? 0 : 1 - 0.4 * o });
       for (const { m, k: q, a } of bits) { const born = A + q * (B - A), d = t - born; m.visible = d > 0 && d < 0.8; if (!m.visible) continue; const [bx, by] = at(q); m.position.set((bx + 24 * Math.cos(a)) * s.K + Math.cos(a) * 0.16 * d, -(by + FY + FH / 2 - H / 2) * s.K + 0.25 * d - 1.5 * d * d, 0.03 + 0.26 * d); m.rotation.set(a + d * 9, d * 7, a); m.scale.setScalar(1 - prog(t, born + 0.5, born + 0.8)); }
       const m = show(t, 4.35, 6.4, { bounce: 0.32, leave: 0.55 });
-      s.put(ok, { x: 0.6, y: 0.5, z: 0.36, ry: (1 - clamp(m)) * -2.2, s: m < 0.05 ? 0 : m });
+      s.put(ok, { x: 0.6, y: 0.5, z: 0.36, ry: (1 - clamp(m)) * -2.2, s: m < 0.12 ? 0 : m });
     };
   },
 });

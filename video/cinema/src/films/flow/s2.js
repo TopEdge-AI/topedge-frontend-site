@@ -10,7 +10,7 @@ export default film({
     const keysTop = ['package', 'repeat', 'user'].map((n) => s.tile(n, { size: 0.4, d: 0.16, bg: '#ffffff', fg: '#0f7a4e', pad: 0.25, lw: 2.2 }));
     const wells = X.map(() => { const m = new THREE.Mesh(block(0.47, 0.47, 0.07, 0.13, 0.02), s.std({ color: 0x0f7a4e })); m.castShadow = m.receiveShadow = true; s.stage.add(m); return m; });
     const wire = X.map((x) => s.cable([[x, -0.4, 0.08], [x, -0.29, 0.08], [x * 0.35, -0.17, 0.08], [0, 0.0, 0.08]], { r: 0.017, bead: 0.05 }));
-    const got = [s.parcel({ size: 0.74 }), s.shirt({ size: 1.02 }), s.person('priya', { size: 0.01 })];
+    const got = [s.parcel({ size: 0.74 }), s.shirt({ size: 0.92 }), s.person('priya', { size: 0.01 })];
     got[2].visible = false;
     const human = s.card({ w: 200, h: 200, r: 100, d: 0.08, k: 0.0036, draw: (c) => { c.beginPath(); c.arc(100, 100, 91, 0, 7); c.fillStyle = '#ffd58c'; c.fill(); c.save(); c.clip(); c.fillStyle = '#0a4227'; c.beginPath(); c.ellipse(100, 192, 66, 66, 0, 0, 7); c.fill(); c.beginPath(); c.arc(100, 82, 36, 0, 7); c.fill(); c.restore(); } });
     const f = s.finger({ size: 0.11 });

@@ -15,7 +15,7 @@ export default film({
     return (t) => {
       let bump = 0;
       tiles.forEach((g, i) => {
-        const at = 0.45 + i * 0.75, k = spring(t, at, 0.95, 0.12), out = prog(t, 4.75 + i * 0.13, 5.5 + i * 0.13, E.exit), X = (i - 1) * 0.404, Y = -0.42;
+        const at = 0.45 + i * 0.75, k = spring(t, at, 0.95, 0.12), out = prog(t, 4.75 + i * 0.13, 5.5 + i * 0.13, E.exit), X = (i - 1) * 0.404, Y = -0.375;
         const v = k * (1 - out), far = 1 - v;
         s.put(g, { x: lerp(X, from[i][0], far), y: lerp(Y, from[i][1] * 1.15, far), z: 0.1 + 0.55 * Math.sin(clamp(far) * Math.PI) + 0.05, rz: far * (i - 1 || 0.6) * 0.8, s: t > at && out < 1 ? 1 : 0 });
         bump += Math.sin(prog(t, at + 0.4, at + 0.85, E.linear) * Math.PI) * 0.03;

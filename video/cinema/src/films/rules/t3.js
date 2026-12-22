@@ -22,7 +22,7 @@ export default film({
         const x = ((i % 3) - 1) * 0.54, y = 0.68 - Math.floor(i / 3) * 0.42, back = prog(t, 4.5 + i * 0.03, 5.3 + i * 0.03, E.move);
         if (hot < 0) { const k = prog(t, 1.2 + i * 0.035, 1.85 + i * 0.035, E.move) * (1 - back); s.put(o, { x, y, z: 0.1 - 0.9 * k, s: 1 - k }); return; }
         const k = spring(t, 1.55 + hot * 0.1, 0.95, 0.15) * (1 - back);
-        s.put(o, { x: lerp(x, (hot - 1) * 0.56, k), y: lerp(y, 0.2, k), z: 0.1 + 0.3 * clamp(k), s: 1 + 0.12 * k });
+        s.put(o, { x: lerp(x, (hot - 1) * 0.5, k), y: lerp(y, 0.2, k), z: 0.1 + 0.14 * clamp(k) + 0.12 * hot * Math.sin(clamp(k) * Math.PI), s: 1 });
       });
     };
   },

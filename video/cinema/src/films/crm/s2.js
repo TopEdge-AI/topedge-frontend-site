@@ -1,5 +1,6 @@
 /** One tap opens Priya like a book: order, chat and campaign are all inside. */
-import { film, show, prog, spring, tapAt, text, box, icon, image, lerp, clamp, E, INK, THREE } from '../../kit';
+import { film, show, prog, spring, tapAt, text, box, icon, lerp, clamp, E, INK, THREE } from '../../kit';
+import { face } from './parts.mjs';
 
 export default film({
   tone: 'sky', dur: 8, start: 0.3, still: 4.6,
@@ -17,14 +18,14 @@ export default film({
       });
     } });
     const hinge = new THREE.Group(); s.stage.add(hinge);
-    const cover = s.card({ w: W, h: H, r: 24, d: 0.022, parent: hinge, draw: (c) => { image(c, s.art.priya, 12, 12, W - 24, 226, 16, 0.4); text(c, 'Priya', W / 2, 288, 40, { w: 600, align: 'center', track: -0.035 }); },
-      back: (c) => { c.save(); c.translate(W, H); c.rotate(Math.PI); box(c, 0, 0, W, H, 0, '#e4eefa'); image(c, s.art.priya, W / 2 - 62, 74, 124, 124, 62, 0.4); text(c, 'Priya', W / 2, 250, 34, { w: 600, align: 'center', track: -0.035 }); c.restore(); } });
+    const cover = s.card({ w: W, h: H, r: 24, d: 0.022, parent: hinge, draw: (c) => { face(c, s.art.priya, W / 2, 124, 96); text(c, 'Priya', W / 2, 288, 40, { w: 600, align: 'center', track: -0.035 }); },
+      back: (c) => { c.save(); c.translate(W, H); c.rotate(Math.PI); box(c, 0, 0, W, H, 0, '#e4eefa'); face(c, s.art.priya, W / 2, 136, 64); text(c, 'Priya', W / 2, 250, 34, { w: 600, align: 'center', track: -0.035 }); c.restore(); } });
     cover.position.set(w / 2, 0, 0.015);
     const f = s.finger({ size: 0.11 });
     return (t) => {
-      const open = spring(t, 1.35, 1.5, 0.1) * (1 - prog(t, 6.2, 7.3, E.move)), press = tapAt(t, 1.2), x = 0.42 * open;
-      s.put(page, { x, z: 0.12 - 0.015 * press, s: 1.12 });
-      hinge.position.set(x - (w / 2) * 1.12, 0, 0.145 - 0.015 * press); hinge.scale.setScalar(1.12); hinge.rotation.y = -2.55 * open;
+      const open = spring(t, 1.35, 1.5, 0.1) * (1 - prog(t, 6.2, 7.3, E.move)), press = tapAt(t, 1.2), x = 0.43 * open;
+      s.put(page, { x, z: 0.12 - 0.015 * press, s: 1.02 });
+      hinge.position.set(x - (w / 2) * 1.02, 0, 0.145 - 0.015 * press); hinge.scale.setScalar(1.02); hinge.rotation.y = -2.55 * open;
       const seen = show(t, 0.45, 1.75, { bounce: 0, leave: 0.35 });
       f.set(0.2 + (1 - clamp(seen)) * 0.3, -0.25 - (1 - clamp(seen)) * 0.4, 0.19, press, seen);
     };

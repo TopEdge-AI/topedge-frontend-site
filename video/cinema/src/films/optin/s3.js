@@ -18,9 +18,9 @@ export default film({
       const a = angle(t); w.turn(a); w.flap(w.bend(a, Math.abs(angle(t + 0.01) - angle(t - 0.01)) / 0.02));
       const win = prog(t, 3.4, 3.85, E.enter) * (1 - prog(t, 6.8, 7.5, E.move)); w.pull(2, 0.16 * win, 0.05 * win, 1 + 0.06 * win);
       const k = spring(t, 3.95, 1.0, 0.16) * (1 - prog(t, 6.1, 6.95, E.move));
-      s.put(c, { y: lerp(0.4, -0.12, k), z: lerp(0.1, 0.62, k), rx: (1 - clamp(k)) * 1.4, ry: 0.02 * wave(2), s: k < 0.05 ? 0 : lerp(0.3, 1.0, k) });
+      s.put(c, { y: lerp(0.4, -0.12, k), z: lerp(0.1, 0.62, k), rx: (1 - clamp(k)) * 1.4, ry: 0.02 * wave(2), s: k < 0.12 ? 0 : lerp(0.3, 1.0, k) });
       const m = show(t, 4.75, 6.35, { bounce: 0.32, leave: 0.55 });
-      s.put(ok, { x: 0.52, y: 0.14, z: 0.72, ry: (1 - clamp(m)) * -2, s: m < 0.05 ? 0 : m });
+      s.put(ok, { x: 0.52, y: 0.14, z: 0.72, ry: (1 - clamp(m)) * -2, s: m < 0.12 ? 0 : m });
     };
   },
 });

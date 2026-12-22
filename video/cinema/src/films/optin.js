@@ -3,7 +3,7 @@
  * 6.9 words. 8.4 she ticks the box herself, and WhatsApp joins her card.
  */
 import { film, show, prog, spring, tapAt, text, box, image, clamp, lerp, E } from '../kit';
-import { wheel } from './optin/parts.mjs';
+import { wheel, portrait } from './optin/parts.mjs';
 
 export default film({
   tone: 'amber', dur: 12.6, start: 0.85, still: 6.1,
@@ -17,7 +17,7 @@ export default film({
     ], { R: 0.6 });
     const f = s.finger({ size: 0.12 });
     const card = s.card({ w: 340, h: 380, r: 44, d: 0.035, draw: (c, t) => {
-      image(c, s.art.priya, 100, 34, 140, 140, 70, 0.4);
+      portrait(c, s.art.priya, 100, 34, 140);
       text(c, 'Priya Sharma', 170, 222, 36, { w: 600, align: 'center', track: -0.035 });
       const k = clamp(spring(t, 9.95, 0.5, 0.3), 0, 1.2), on = prog(t, 9.92, 10.1);
       box(c, 24, 264, 292, 88, 26, on > 0.5 ? '#def5e6' : '#f5f1e9');
@@ -30,7 +30,7 @@ export default film({
     const angle = (t) => lerp(FROM, TO, prog(t, 3.3, 5.45, (x) => 1 - Math.pow(1 - x, 3.2))) - 0.24 * Math.sin(prog(t, 2.85, 3.38, E.linear) * Math.PI);
     return (t, wave) => {
       const k = show(t, 2.05, 6.9, { dur: 1.1, bounce: 0.14, leave: 0.8 });
-      s.put(w, { y: -0.02 - (1 - clamp(k)) * 0.5, z: 0, ry: (1 - clamp(k)) * -1.4, s: k < 0.04 ? 0 : k });
+      s.put(w, { y: -0.02 - (1 - clamp(k)) * 0.5, z: 0, ry: (1 - clamp(k)) * -1.4, s: k < 0.12 ? 0 : k });
       const a = angle(t); w.turn(a); w.flap(w.bend(a, (angle(t + 0.01) - angle(t - 0.01)) / 0.02) + 0);
       const win = spring(t, 5.5, 0.7, 0.28); w.pull(0, 0.12 * win, 0.02 * win, 1 + 0.13 * win);
       const swipe = prog(t, 3.05, 3.4, E.move), seen = show(t, 2.65, 3.85, { bounce: 0, leave: 0.4 }), fa = lerp(0.95, 2.0, swipe);
@@ -38,9 +38,9 @@ export default film({
       if (t < 5) f.set(Math.sin(fa) * 0.5, Math.cos(fa) * 0.5 - 0.02, 0.1, prog(t, 2.9, 3.05) * (1 - prog(t, 3.38, 3.5)), seen);
       else f.set(-0.4 + (1 - clamp(g)) * 0.4, -0.52 - (1 - clamp(g)) * 0.35, 0.2, tapAt(t, 9.92), g);
       const c = show(t, 8.45, 12.55, { dur: 1.05, bounce: 0.15, leave: 0.75 });
-      s.put(card, { y: -(1 - clamp(c)) * 0.4, z: 0.14, ry: (1 - clamp(c)) * -1.3 + 0.03 * wave(2), s: (c < 0.04 ? 0 : c) * 0.98 });
+      s.put(card, { y: -(1 - clamp(c)) * 0.4, z: 0.14, ry: (1 - clamp(c)) * -1.3 + 0.03 * wave(2), s: (c < 0.12 ? 0 : c) * 0.98 });
       const m = show(t, 10.45, 12.35, { bounce: 0.3, leave: 0.6 });
-      s.put(wa, { x: 0.37, y: 0.27 - (1 - clamp(m)) * 0.1, z: 0.3 + (1 - clamp(m)) * 0.5, rz: -0.1, ry: (1 - clamp(m)) * 1.8, s: m < 0.04 ? 0 : m });
+      s.put(wa, { x: 0.37, y: 0.27 - (1 - clamp(m)) * 0.1, z: 0.3 + (1 - clamp(m)) * 0.5, rz: -0.1, ry: (1 - clamp(m)) * 1.8, s: m < 0.12 ? 0 : m });
     };
   },
 });

@@ -12,14 +12,14 @@ function piece(s, { w, color, knob, socket, draw }) {
   sh.lineTo(-x, -y + r); sh.absarc(-x + r, -y + r, r, q * 2, q * 3, false);
   const g = new THREE.Group(), m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: 0.12, bevelEnabled: true, bevelSize: -0.008, bevelOffset: 0, bevelThickness: 0.012, bevelSegments: 5, curveSegments: 24 }), s.std({ color }));
   m.position.z = -0.06; m.castShadow = m.receiveShadow = true; g.add(m);
-  const cw = 150, ch = 110, label = s.card({ w: cw, h: ch, r: 10, d: 0.003, edge: color, glow: 0, parent: g, draw }); label.position.set(socket ? 0.06 : 0, 0, 0.0755);
+  const cw = 150, ch = 110, label = s.card({ w: cw, h: ch, r: 10, d: 0.003, edge: color, glow: 0, parent: g, draw }); label.position.set(socket ? 0.06 : 0, 0, 0.0708);
   s.add(g); return g;
 }
 export default film({
   tone: 'teal', dur: 8, start: 0.3, still: 4.6,
   cam: [[0, { yaw: -0.2, pitch: 0.08 }], [1.6, { yaw: 0.14, pitch: 0.06, dist: 4.1 }, 2.4], [5.2, { yaw: -0.2, pitch: 0.08 }, 2.3]],
   build(s) {
-    const word = (str) => (c) => text(c, str, 75, 70, 42, { w: 600, align: 'center', fill: '#fff', track: -0.035 });
+    const word = (str) => (c) => text(c, str, 75, 71, str.length < 4 ? 54 : 42, { w: 600, align: 'center', fill: '#fff', track: -0.035 });
     const cod = piece(s, { w: 0.76, color: COD, knob: true, draw: word('COD') }), refund = piece(s, { w: 0.76, color: REFUND, knob: true, draw: word('Refund') });
     const who = piece(s, { w: 0.8, color: VIP, socket: true, draw: (c) => { c.fillStyle = '#fff'; c.beginPath(); c.arc(75, 33, 21, 0, 7); c.fill(); c.beginPath(); c.roundRect(37, 61, 76, 44, [36, 36, 10, 10]); c.fill(); } });
     const ok = s.medal('check', { size: 0.34 });

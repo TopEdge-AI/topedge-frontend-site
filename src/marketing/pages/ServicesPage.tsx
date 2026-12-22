@@ -28,9 +28,9 @@ const FILMS: Record<string, { film: DemoVideo; tone: DitherTone }> = {
   'recover-revenue': { film: HOME_FILMS.cart, tone: 'coral' },
   'meta-compliance': { film: PAGE_FILMS.meta, tone: 'sky' },
   'grow-list': { film: HOME_FILMS.optin, tone: 'amber' },
-  campaigns: { film: HOME_FILMS.campaigns, tone: 'rose' },
-  'support-at-scale': { film: PAGE_FILMS.brain, tone: 'stone' },
-  'post-purchase': { film: PAGE_FILMS.warranty, tone: 'navy' },
+  campaigns: { film: HOME_FILMS.campaigns, tone: 'coral' },
+  'support-at-scale': { film: PAGE_FILMS.brain, tone: 'violet' },
+  'post-purchase': { film: PAGE_FILMS.warranty, tone: 'emerald' },
 };
 
 function Outcome({ group }: { group: (typeof SERVICE_GROUPS)[number] }) {

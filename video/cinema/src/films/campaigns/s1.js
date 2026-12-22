@@ -6,7 +6,7 @@ import { WHO } from './parts.mjs';
 const FOLK = [[4, 0.3], [2, 0.92], [0, 0.45], [1, 0.78], [3, 0.18]];
 export default film({
   tone: 'coral', dur: 8, start: 0.6, still: 4.6,
-  cam: [[0, { yaw: 0.16, dist: 4.5 }], [1.0, { yaw: -0.08, dist: 4.2 }, 3], [6.2, { yaw: 0.16, dist: 4.5 }, 1.6]],
+  cam: [[0, { yaw: 0.16, dist: 4.3 }], [1.0, { yaw: -0.08, dist: 4.0 }, 3], [6.2, { yaw: 0.16, dist: 4.3 }, 1.6]],
   build(s) {
     const H = 1.05, FLOOR = -0.86;
     const folk = FOLK.map(([w, h], i) => {

@@ -47,6 +47,11 @@
   margin: 0 auto;
 }
 
+/* The homepage's side rails. */
+@media (min-width: 768px) {
+  .fx-shell { border-inline: 1px solid var(--fx-line); }
+}
+
 /* ——— Rows and sections ——— */
 .fx-row {
   border-bottom: 1px solid var(--fx-line);

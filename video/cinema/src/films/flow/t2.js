@@ -19,9 +19,9 @@ export default film({
       const hold = Math.sin(clamp((t - 1.75) / 0.8) * Math.PI) + Math.sin(clamp((t - 5.1) / 0.8) * Math.PI);
       s.put(face, { y: 0.24 + 0.01 * wave(1), z: 0.12 + 0.3 * hold, rx: (t > 5.97 ? 2 : turn) * Math.PI, s: 1.12 });
       const a = show(t, 0.35, 1.75, { bounce: 0.24, leave: 0.45 });
-      s.put(ask, { x: 0, y: -0.5 - (1 - clamp(a)) * 0.18, z: 0.3, rz: (1 - clamp(a)) * -0.12, s: a });
+      s.put(ask, { x: 0, y: -0.5 - (1 - clamp(a)) * 0.18, z: 0.3, rz: (1 - clamp(a)) * -0.12, s: a < 0.12 ? 0 : a });
       const o = show(t, 2.45, 5.35, { dur: 1, bounce: 0.2, leave: 0.7 });
-      s.put(order, { y: -0.5 - (1 - clamp(o)) * 0.5, z: 0.32, rx: (1 - clamp(o)) * -0.9, s: o });
+      s.put(order, { y: -0.5 - (1 - clamp(o)) * 0.5, z: 0.32, rx: (1 - clamp(o)) * -0.9, s: o < 0.12 ? 0 : o });
     };
   },
 });

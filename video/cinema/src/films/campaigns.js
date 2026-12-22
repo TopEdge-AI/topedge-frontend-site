@@ -26,7 +26,7 @@ export default film({
         const seat = [((i % 3) - 1) * 0.56, (1 - Math.floor(i / 3)) * 0.56], p = PICK.indexOf(i), a = show(t, 1.95 + i * 0.045, 1e9, { dur: 0.7 });
         if (p < 0) { const g = prog(t, 3.05 + (i % 3) * 0.06, 3.75 + (i % 3) * 0.06, E.move); s.put(o, { x: seat[0], y: seat[1] - g * 0.12, z: 0.05 - g * 0.5, s: a * (1 - g) }); return; }
         const up = prog(t, 2.75, 3.1, E.move), k = prog(t, 3.5, 4.35, E.move), nod = Math.sin(prog(t, 5.15, 5.5, E.linear) * Math.PI);
-        s.put(o, { x: lerp(seat[0], TO[i], k), y: lerp(seat[1], 0.42, k) + out * 1.3, z: 0.05 + up * 0.22, s: a * (1 + 0.1 * up + 0.07 * nod) });
+        s.put(o, { x: lerp(seat[0], TO[i], k), y: lerp(seat[1], 0.42, k) + out * 1.3, z: 0.05 + up * 0.22, s: t < 7.02 ? a * (1 + 0.1 * up + 0.07 * nod) : 0 });
         const m = ticks[p];
         s.put(m, { x: TO[i] + 0.19, y: 0.22 + out * 1.3, z: 0.4, s: spring(t, 5.3, 0.5, 0.35) * (t < 7) });
       });

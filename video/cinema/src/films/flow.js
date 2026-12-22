@@ -22,15 +22,15 @@ export default film({
       const up = show(t, 2.05, 7.95, { dur: 1.1, bounce: 0.12, leave: 0.85 });
       s.put(phone, { x: lerp(0, 0.3, prog(t, 3.4, 4.3, E.move)), y: -(1 - up) * 1.9, z: 0.1, ry: 0.0 + (1 - clamp(up)) * 0.6, rx: -0.02, s: up > 0.002 ? 1.12 : 0 });
       const sh = show(t, 3.6, 7.75, { bounce: 0.22, leave: 0.6 }), read = Math.sin(prog(t, 4.85, 5.35, E.linear) * Math.PI);
-      s.put(shop, { x: -0.51, y: 0.26 + 0.05 * read, z: 0.12, ry: 0.16 + (1 - clamp(sh)) * -1.6, s: sh * (1 + 0.08 * read) });
+      s.put(shop, { x: -0.51, y: 0.26 + 0.05 * read, z: 0.12, ry: 0.16 + (1 - clamp(sh)) * -1.6, s: sh < 0.12 ? 0 : sh * (1 + 0.08 * read) });
       wire.visible = t > 4.05 && t < 7.4; wire.set(prog(t, 4.0, 4.5, E.move) * (1 - prog(t, 7.1, 7.65, E.move)));
       wire.ball(t < 5.05 ? 1 - prog(t, 4.4, 4.95, E.move) : prog(t, 5.25, 5.9, E.move), 1);
       const b = show(t, 9.6, 12.95, { dur: 1, bounce: 0.2, leave: 0.75 }), gone = prog(t, 12.2, 12.95, E.exit);
-      s.put(box, { x: 0, y: 0.0 + (1 - clamp(b)) * 0.9 * (t < 11 ? 1 : 0), z: 0.1 + gone * 0.2, ry: -0.42 + (1 - clamp(b)) * -0.8, rx: 0.16, s: b });
+      s.put(box, { x: 0, y: 0.0 + (1 - clamp(b)) * 0.9 * (t < 11 ? 1 : 0), z: 0.1 + gone * 0.2, ry: -0.42 + (1 - clamp(b)) * -0.8, rx: 0.16, s: b < 0.12 ? 0 : b });
       const d = show(t, 10.3, 12.75, { bounce: 0.24, leave: 0.6 });
-      s.put(day, { x: 0, y: -0.62, z: 0.5, rx: (1 - clamp(d)) * 1.2, s: d });
+      s.put(day, { x: 0, y: -0.62, z: 0.5, rx: (1 - clamp(d)) * 1.2, s: d < 0.12 ? 0 : d });
       const k = show(t, 10.85, 12.65, { bounce: 0.34, leave: 0.55 });
-      s.put(ok, { x: 0.42, y: 0.36, z: 0.5, ry: (1 - clamp(k)) * -2, s: k });
+      s.put(ok, { x: 0.42, y: 0.36, z: 0.5, ry: (1 - clamp(k)) * -2, s: k < 0.12 ? 0 : k });
     };
   },
 });

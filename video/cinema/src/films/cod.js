@@ -5,7 +5,7 @@ import { film, show, prog, tapAt, thread, onPhone, text, lerp, clamp, E } from '
 
 export default film({
   tone: 'sand', dur: 13, start: 0.85, still: 10.95,
-  words: [{ at: 0, to: 2.1, lines: ['Will she really', 'take it?'] }, { at: 7.7, to: 9.4, lines: ['Only a yes', 'gets shipped.'] }],
+  words: [{ at: 0, to: 2.1, lines: ['Will she', 'take it?'] }, { at: 7.7, to: 9.4, lines: ['Only a yes', 'gets shipped.'] }],
   cam: [[0, { yaw: -0.16, pitch: 0.12, dist: 4.4 }], [2.4, { yaw: 0.12, pitch: 0.12, dist: 4.1 }, 1.9], [4.6, { yaw: -0.08, pitch: 0.04, dist: 4.05 }, 1.8], [7.7, { yaw: 0.12, pitch: 0.12, dist: 4.4 }, 0.1], [9.6, { yaw: -0.16, pitch: 0.12, dist: 4.4 }, 3]],
   build(s) {
     const wait = s.parcel({ size: 0.98 }), yes = s.parcel({ size: 0.66 }), no = s.parcel({ size: 0.66 });
@@ -25,7 +25,7 @@ export default film({
       f.set(phone.position.x + bx * 1.16 + (1 - clamp(seen)) * 0.35, phone.position.y + by * 1.16 - (1 - clamp(seen)) * 0.45, 0.1 + bz * 1.16 + 0.03, press, seen);
       // two parcels: the confirmed one drives off, the silent one stays
       const y1 = show(t, 9.3, 99, { dur: 0.95, bounce: 0.16 }), n1 = show(t, 9.5, 12.95, { dur: 0.95, bounce: 0.16, leave: 0.6 });
-      const go = prog(t, 11.15, 12.45, E.exit), back = prog(t, 10.85, 11.2, E.move) * (1 - prog(t, 11.2, 11.5));
+      const go = prog(t, 11.2, 12.5, E.move), back = prog(t, 10.85, 11.2, E.move) * (1 - prog(t, 11.2, 11.5));
       const x = -0.48 - go * 3.2 + back * 0.05;
       s.put(yes, { x, y: -0.08 + (1 - y1) * 0.5, z: 0.25, rx: 0.12, ry: 0.36, rz: go * 0.04, s: t < 12.9 ? y1 : 0 });
       s.put(tick, { x: x + 0.02, y: 0.4, z: 0.4, ry: (1 - clamp(show(t, 10.05))) * 2.6, s: t < 12.9 ? show(t, 10.05, 99, { bounce: 0.32 }) : 0 });

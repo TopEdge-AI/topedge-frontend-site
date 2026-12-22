@@ -5,7 +5,7 @@ import { solid, block, cyl, brass, PI } from './parts.mjs';
 const SIDES = [['truck', 'Shipping'], ['undo-2', 'Returns'], ['banknote', 'COD'], ['user', 'Your team']];
 export default film({
   tone: 'rose', dur: 8, start: 1.2, still: 1.45,
-  cam: [[0, { yaw: 0.0, pitch: 0.2, dist: 4.5 }]],
+  cam: [[0, { yaw: 0.0, pitch: 0.2, dist: 4.0, at: [0, 0, -0.1] }]],
   build(s) {
     const g = new THREE.Group(), W = 1.02, H = 0.8; s.stage.add(g);
     g.add(solid(new THREE.Mesh(block(W, H, W, 0.05, 0.02), s.std({ color: 0xffffff }))));
@@ -19,7 +19,7 @@ export default film({
       const w = s.toggle({ size: 0.56, parent: side }); w.position.set(0.25, 0.185, W / 2 + 0.04);
       return w;
     });
-    const f = s.finger({ size: 0.1 });
+    const f = s.finger({ size: 0.21 });
     return (t) => {
       const n = Math.floor(t / 2), u = t % 2;
       s.put(g, { y: 0.02, z: -0.3, ry: 0.26 - (n + prog(u, 0, 0.95, E.camera)) * PI / 2 }); s.put(foot, { y: -0.55, z: -0.3 });

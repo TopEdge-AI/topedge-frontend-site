@@ -86,7 +86,7 @@ const ROLLOUT = [
 
 /** The product film beside each story: the part of TopEdge AI that customer talks about. */
 const STORY_FILM = {
-  delitech: { film: HOME_FILMS.cod, title: 'COD confirmation in TopEdge AI', tone: 'emerald' },
+  delitech: { film: HOME_FILMS.cod, title: 'COD confirmation in TopEdge AI', tone: 'sand' },
   'apex-light': { film: HOME_FILMS.identity, title: 'Order history beside the chat in TopEdge AI', tone: 'sky' },
 } as const;
 

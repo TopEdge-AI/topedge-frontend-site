@@ -17,20 +17,20 @@ export default film({
     } });
     const say = bubble(s, { w: 190, h: 88, r: 32, tail: 0, d: 0.06, draw: (c, t) => {
       const mine = t > 2.2 && t < 6.1;
-      if (mine) { box(c, 0, 0, 190, 88, 0, '#0f857c'); const k = prog(t, 2.9, 3.7), j = prog(t, 3.4, 4.1); box(c, 28, 26, 134 * k, 13, 6.5, k > 0.05 ? '#fff' : null); box(c, 28, 50, 86 * j, 13, 6.5, j > 0.08 ? '#bfe6e0' : null); } else
+      if (mine) { box(c, 0, 0, 190, 88, 0, '#0f857c'); const k = prog(t, 2.65, 3.3), j = prog(t, 3.0, 3.7); box(c, 28, 26, 134 * k, 13, 6.5, k > 0.05 ? '#fff' : null); box(c, 28, 50, 86 * j, 13, 6.5, j > 0.08 ? '#bfe6e0' : null); } else
         for (let i = 0; i < 3; i++) { c.beginPath(); c.arc(63 + i * 32, 44 - 6 * Math.max(0, Math.sin((t * 1.0 - i * 0.14) * Math.PI * 2)), 10, 0, 7); c.fillStyle = '#8fa9a6'; c.fill(); }
     } });
     say.children[1].material = say.children[1].material.clone();
     const dark = new THREE.Color(VIP), light = new THREE.Color(0xffffff);
     return (t, wave) => {
-      const a = Math.PI * (prog(t, 1.35, 2.55, E.move) + prog(t, 5.2, 6.4, E.move)), R = 0.4, zc = -0.02;
+      const a = Math.PI * (-0.2 + prog(t, 1.35, 2.55, E.move) + prog(t, 5.2, 6.4, E.move)), R = 0.44, zc = -0.02;
       s.put(table, { y: -0.72, z: zc, ry: a });
       s.put(bot, { x: Math.sin(a) * R, y: -0.42 - 0.02 * nap(t), z: zc + Math.cos(a) * R, rx: 0.12 * nap(t), s: 1 });
       s.put(human, { x: -Math.sin(a) * R, y: -0.675, z: zc - Math.cos(a) * R });
-      const front = a < 0.01 || a > Math.PI * 1.99, mid = t > 2.2 && t < 6.1;
+      const mid = t > 2.2 && t < 6.1;
       const k = (1 - prog(t, 1.15, 1.6, E.move)) + spring(t, 2.5, 0.75, 0.2) * (1 - prog(t, 5.0, 5.45, E.move)) + spring(t, 6.4, 0.75, 0.2);
       const m = say.children[1].material; m.color.copy(mid ? dark : light).multiplyScalar(0.8); m.emissive.copy(mid ? dark : light);
-      s.put(say, { x: 0, y: (mid ? 0.42 : 0.12) , z: 0.36, s: k });
+      s.put(say, { x: mid ? -0.26 : -0.36, y: mid ? 0.4 : 0.16, z: 0.36, s: k });
     };
   },
 });

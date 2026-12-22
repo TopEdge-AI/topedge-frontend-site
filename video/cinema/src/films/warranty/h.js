@@ -7,7 +7,7 @@ import { cert } from './parts.mjs';
 const T0 = 6.05;
 export default film({
   tone: 'emerald', dur: 12.5, start: 0.85, still: 11.1,
-  words: [{ at: 0, to: 2.1, lines: ['Paper warranties', 'get lost.'] }, { at: 4.4, to: 6.0, lines: ['Keep them on', 'WhatsApp.'] }],
+  words: [{ at: 0, to: 2.1, lines: ['Paper cards', 'get lost.'] }, { at: 4.4, to: 6.0, lines: ['Keep them on', 'WhatsApp.'] }],
   cam: [[0, { yaw: -0.16, dist: 4.4 }], [2.4, { yaw: 0.1, dist: 4.1 }, 1.8], [4.4, { yaw: -0.14, dist: 4 }, 0.1], [6.3, { yaw: 0.1, dist: 4.05 }, 2.2], [9.3, { yaw: -0.16, dist: 4.4 }, 1.9]],
   build(s) {
     const paper = s.card({ w: 300, h: 250, r: 8, d: 0.006, edge: 0xfff6e2, draw: (c) => {

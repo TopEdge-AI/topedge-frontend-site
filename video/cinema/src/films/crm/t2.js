@@ -15,8 +15,8 @@ export default film({
       wires.forEach((w, i) => w.set(prog(t, 0.35 + i * 0.12, 1.15 + i * 0.12, E.move) * (1 - back)));
       const hits = [0, 0];
       riders.forEach((g, i) => {
-        const w = i % 2, at = 1.35 + i * 0.36, k = prog(t, at, at + 1.15, E.move), p = wires[w].at(k), end = t - at - 1.0;
-        s.put(g, { x: p.x, y: p.y, z: p.z + 0.09, s: k > 0 && k < 1 ? Math.min(1, k * 6, (1 - k) * 6) : 0 });
+        const w = i % 2, at = 1.35 + i * 0.36, k = prog(t, at, at + 1.15, E.move), p = wires[w].at(0.3 + 0.62 * k), end = t - at - 1.0;
+        s.put(g, { x: p.x, y: p.y, z: p.z + 0.09, s: k > 0 && k < 1 ? Math.min(1, k * 6, (1 - k) * 9) : 0 });
         if (end > 0) hits[w] += Math.exp(-end * 7) * Math.sin(end * 16);
       });
       s.put(group, { x: -0.44, z: 0.1, ry: 0.1 });

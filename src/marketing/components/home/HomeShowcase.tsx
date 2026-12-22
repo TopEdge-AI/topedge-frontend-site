@@ -68,7 +68,7 @@ export default function HomeShowcase() {
           <h2 id="hp-show-title" className="hp-h2 hp-h2--lg">
             Watch it sell on <BrandName platform="whatsapp">WhatsApp</BrandName>
           </h2>
-          <p className="hp-sub">Pick a job. Each film takes 16 seconds.</p>
+          <p className="hp-sub">Pick a job. Each film takes a few seconds.</p>
         </header>
 
         <div className="hp-show" data-tone={tab.tone}>

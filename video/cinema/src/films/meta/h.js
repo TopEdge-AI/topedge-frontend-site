@@ -5,7 +5,7 @@ import { message } from './parts.mjs';
 export default film({
   tone: 'sky', dur: 12.4, start: 0.85, still: 4.9,
   words: [{ at: 0, to: 2.1, lines: ['Meta says', 'yes first.'] }, { at: 7.0, to: 8.6, lines: ['Then it', 'reaches her.'] }],
-  cam: [[0, { yaw: -0.16, dist: 4.4 }], [2.5, { yaw: 0.12, dist: 4.1 }, 2.4], [5.1, { yaw: -0.05, dist: 4.4 }, 1.6], [9.0, { yaw: 0.12, dist: 3.5, at: [0, 0.02, 0] }, 2.2], [11.0, { yaw: -0.16, dist: 4.4 }, 1.35]],
+  cam: [[0, { yaw: -0.16, dist: 4.4 }], [2.5, { yaw: 0.12, dist: 4.1 }, 2.4], [5.1, { yaw: -0.05, dist: 4.4 }, 1.6], [9.0, { yaw: 0.12, dist: 3.95 }, 2.2], [11.0, { yaw: -0.16, dist: 4.4 }, 1.35]],
   build(s) {
     const msg = s.card({ w: 210, h: 270, r: 24, d: 0.03, draw: (c) => message(c, s.art) });
     // the gate: a post, and an arm that turns on it
@@ -29,7 +29,7 @@ export default film({
       const knock = Math.sin(prog(t, 3.42, 4.1, E.linear) * Math.PI * 4) * (1 - prog(t, 3.42, 4.1, E.linear)) * 0.03;
       arm.rotation.z = -1.42 * spring(t, 5.0, 0.95, 0.18) + knock;
       const flip = spring(t, 4.3, 0.75, 0.16);
-      s.put(meta, { y: 0.24, z: 0.02 + 0.2 * Math.sin(clamp(flip) * Math.PI), rx: -Math.PI * flip });
+      s.put(meta, { y: 0.24, z: 0.19 + 0.2 * Math.sin(clamp(flip) * Math.PI), rx: -Math.PI * flip });
       const come = prog(t, 2.35, 3.45, E.move), bump = Math.sin(prog(t, 3.42, 3.9, E.linear) * Math.PI) * -0.07;
       const through = prog(t, 5.45, 6.4, E.move), off = prog(t, 6.05, 7.0, E.move);
       s.put(msg, { x: -0.12 - off * 2.9, y: 0.12 + 0.2 * (1 - come), z: lerp(-0.72, 0.1, come) + bump + through * 0.95, ry: 0.1 * (1 - come) + off * 0.5, rx: -0.03, s: t > 7 ? 0 : spring(t, 2.3, 0.9, 0.1) });

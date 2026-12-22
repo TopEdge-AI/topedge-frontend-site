@@ -9,7 +9,7 @@ export default film({
   cam: [[0, { yaw: -0.1, pitch: 0.06, dist: 4.2 }]],
   build(s) {
     const tile = s.tile('truck', { size: 0.64, bg: s.tone.deep, fg: '#ffffff', d: 0.14, pad: 0.23, lw: 1.9 });
-    const say = SAY.map(([label], i) => bubble(s, { w: 250, h: 100, r: 38, label, size: 40, side: i % 2 ? 1 : -1 }));
+    const say = SAY.map(([label], i) => bubble(s, { w: label.length > 12 ? 272 : 250, h: 100, r: 38, label, size: label.length > 12 ? 37 : 40, side: i % 2 ? 1 : -1 }));
     const pegs = SAY.map(() => { const m = cyl(0.062, 0.07, s.std({ color: 0xffffff })); s.stage.add(m); return m; });
     const off = new THREE.Color(0xffffff), on = new THREE.Color(0x16a45c);
     return (t) => {

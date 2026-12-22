@@ -845,9 +845,9 @@ function pathsHtml(slug) {
   ).join('\n');
 }
 
-/** Home films. The number is the edition (see homeFeatureMedia.ts); tracking is on its fifth. */
+/** Home films. The number is the edition (see homeFeatureMedia.ts). */
 const homeFilm = (name) => {
-  const base = `/marketing/feature-clips/home/${name}${name === 'pixel' ? 5 : 4}`;
+  const base = `/marketing/feature-clips/home/${name}6`;
   if (!fs.existsSync(path.join(root, 'public', `${base}.mp4`))) throw new Error(`no home film ${base}.mp4`);
   return {
     lg: cdnShort(`${base}.mp4`),

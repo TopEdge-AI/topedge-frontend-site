@@ -9,9 +9,9 @@ export default film({
   build(s) {
     const table = new THREE.Group(); s.stage.add(table);
     const belt = solid(new THREE.Mesh(block(7, 0.86, 0.08, 0.04, 0.015), s.std({ color: s.tone.deep }))); table.add(belt);
-    const cards = ['kab aayega?', 'Where is my order?'].map((label, i) => s.card({ w: 330, h: 156, r: 26, d: 0.03, parent: table, draw: (c, t) => {
-      const u = ((t - 4 * i) % 8 + 8) % 8, small = label.length > 12;
-      if (small) { text(c, 'Where is', 28, 72, 40, { w: 600, track: -0.035 }); text(c, 'my order?', 28, 118, 40, { w: 600, track: -0.035 }); } else text(c, label, 26, 92, 38, { w: 600, track: -0.04 });
+    const cards = [['order kab', 'aayega?'], ['Where is', 'my order?']].map((label, i) => s.card({ w: 330, h: 156, r: 26, d: 0.03, parent: table, draw: (c, t) => {
+      const u = ((t - 4 * i) % 8 + 8) % 8;
+      label.forEach((row, r) => text(c, row, 28, 70 + r * 47, 42, { w: 600, track: -0.035 }));
       if (u > HIT && u < 6.5) { c.save(); c.translate(272, 80); c.rotate(-0.12); c.beginPath(); c.arc(0, 0, 45, 0, 7); c.fillStyle = '#12894c'; c.fill(); icon(c, 'truck', -26, -26, 52, '#ffffff', 2.2); c.restore(); }
     } }));
     const st = new THREE.Group(); table.add(st);

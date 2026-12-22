@@ -39,6 +39,16 @@ const FINISH = /* glsl */ `
     gl_FragColor = vec4(c + n * .011, 1.);
   }`;
 
+/*
+ * Shadows: one lookup per sample at a random spot inside the filter radius. The sample average
+ * does the filtering, at under half the cost of filtering inside every sample.
+ */
+THREE.ShaderChunk.shadowmap_pars_fragment = THREE.ShaderChunk.shadowmap_pars_fragment.replace(
+  /shadow = texture2DCompare\( shadowMap, shadowCoord\.xy, shadowCoord\.z \);(?=\s*#endif)/,
+  `vec2 jq = gl_FragCoord.xy + fract(shadowCoord.xy * 917.) * 64.; float ja = fract(52.9829189 * fract(dot(jq, vec2(.06711056, .00583715)))) * 6.2831853, jr = sqrt(fract(ja * 7.31));
+  shadow = texture2DCompare( shadowMap, shadowCoord.xy + vec2(cos(ja), sin(ja)) * jr * shadowRadius * 1.6 / shadowMapSize, shadowCoord.z );`,
+);
+
 export class Engine {
   constructor(w, h, { fps = 30, shutter = 0.5 } = {}) {
     Object.assign(this, { w, h, fps, shutter });
@@ -47,7 +57,7 @@ export class Engine {
     r.setSize(w, h);
     r.autoClear = false;
     r.shadowMap.enabled = true;
-    r.shadowMap.type = THREE.PCFShadowMap; // each sample is slightly soft, the averaged sun positions do the rest
+    r.shadowMap.type = THREE.BasicShadowMap;
     document.body.appendChild(r.domElement);
 
     const opts = { type: THREE.HalfFloatType, depthBuffer: true, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter };

@@ -6,7 +6,7 @@ export default film({
   tone: 'emerald', dur: 8, start: 2.6, still: 5.4,
   cam: [[0, { yaw: -0.24, pitch: 0.1, dist: 4.4 }], [1.8, { yaw: 0.2, pitch: 0.12, dist: 4.1 }, 3.4], [6.3, { yaw: -0.24, pitch: 0.1, dist: 4.4 }, 1.6]],
   build(s) {
-    const W = 0.28, X = (i) => (i - 2) * 0.32, Y = -0.72, geo = new THREE.BoxGeometry(W, 1, 0.3);
+    const W = 0.28, X = (i) => (i - 2) * 0.32, Y = -0.8, geo = new THREE.BoxGeometry(W, 1, 0.3);
     const steps = TOP.map((_, i) => { const m = new THREE.Mesh(geo, s.std({ color: i === 0 || i === 4 ? 0x128a58 : 0xffffff })); m.receiveShadow = true; return s.add(m); });
     const red = new THREE.Color(0xe2603f), white = new THREE.Color(0xffffff);
     const coin = s.coin({ size: 0.3 });
@@ -25,7 +25,7 @@ export default film({
       const S = [[1.95, 0, 1, 0.45], [2.45, 1, 2, 0.62], [3.12, 2, 3, 0.48], [3.65, 3, 4, 0.52]];
       const pos = [[X(0), TOP[0]], [X(1), TOP[1]], [X(2), TOP[2]], [X(3), TOP[3]], [X(4), TOP[4]]];
       [x, y] = pos[0];
-      for (const [at, a, b, d] of S) { const k = clamp((t - at) / d); if (k <= 0) break; x = lerp(pos[a][0], pos[b][0], k); y = lerp(pos[a][1], pos[b][1], k * k); hop = Math.sin(k * Math.PI) * 0.15; turn += k; }
+      for (const [at, a, b, d] of S) { const k = clamp((t - at) / d); if (k <= 0) break; x = lerp(pos[a][0], pos[b][0], k); y = lerp(pos[a][1], pos[b][1], k * k); hop = Math.sin(k * Math.PI) * (a ? 0.15 : 0.06); turn += k; }
       const drop = clamp((t - 1.2) / 0.45), sq = t > 4.17 ? Math.exp(-(t - 4.17) * 6) * Math.abs(Math.sin((t - 4.17) * 11)) * 0.05 : 0;
       s.put(coin, { x, y: Y + y + r + 0.005 + hop + sq + (1 - drop * drop) * 0.9 + off * 1.6, z: 0.16, ry: turn * Math.PI * 2, s: t > 1.2 && off < 1 ? 1.0 : 0 });
     };

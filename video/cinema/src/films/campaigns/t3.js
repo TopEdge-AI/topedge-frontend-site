@@ -4,7 +4,7 @@ import { flat } from './parts.mjs';
 
 export default film({
   tone: 'coral', dur: 6, start: 0.2, still: 3.9,
-  cam: [[0, { yaw: -0.16, pitch: 0.2, dist: 4.4, at: [0, -0.08, 0] }], [0.9, { yaw: 0.12, pitch: 0.2, dist: 4.1, at: [0, -0.08, 0] }, 2.4], [4.5, { yaw: -0.16, pitch: 0.2, dist: 4.4, at: [0, -0.08, 0] }, 1.4]],
+  cam: [[0, { yaw: -0.16, pitch: 0.2, dist: 4.4, at: [0, -0.16, 0] }], [0.9, { yaw: 0.12, pitch: 0.2, dist: 4.1, at: [0, -0.16, 0] }, 2.4], [4.5, { yaw: -0.16, pitch: 0.2, dist: 4.4, at: [0, -0.16, 0] }, 1.4]],
   build(s) {
     const N = 7, coins = Array.from({ length: N }, () => s.coin({ size: 0.66 }));
     const meta = s.tile('meta', { size: 0.44, d: 0.1 }), tick = s.medal('check', { size: 0.4, d: 0.07 });

@@ -119,7 +119,7 @@ export const HOME_FEATURES: HomeFeature[] = [
     href: '/features/ai-brain',
     cta: 'See AI Brain',
     film: PAGE_FILMS.brain,
-    tone: 'stone',
+    tone: 'violet',
   },
   {
     id: 'chat-rules',
@@ -128,7 +128,7 @@ export const HOME_FEATURES: HomeFeature[] = [
     href: '/features/chat-rules',
     cta: 'See chat rules',
     film: PAGE_FILMS.rules,
-    tone: 'lime',
+    tone: 'teal',
   },
   {
     id: 'warranty',
@@ -137,7 +137,7 @@ export const HOME_FEATURES: HomeFeature[] = [
     href: '/features/warranty',
     cta: 'See warranty',
     film: PAGE_FILMS.warranty,
-    tone: 'navy',
+    tone: 'emerald',
   },
   {
     id: 'net-profit',
@@ -146,7 +146,7 @@ export const HOME_FEATURES: HomeFeature[] = [
     href: '/features/profit-loss',
     cta: 'See profit and costs',
     film: HOME_FILMS.profit,
-    tone: 'forest',
+    tone: 'emerald',
   },
 ];
 

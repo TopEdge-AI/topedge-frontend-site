@@ -26,7 +26,7 @@ export default film({
       const from = ANG[2], a = from + (ANG[0] - from) * step(0) + (ANG[1] - ANG[0]) * step(1) + (ANG[2] - ANG[1]) * step(2);
       turn.rotation.z = -a;
       const u = t % 2, k = show(u, 0.42, 2.0, { dur: 0.75, bounce: 0.26, leave: 0.42 });
-      s.put(pop, { y: 0.52 - (1 - clamp(k)) * 0.28, z: 0.24, rx: (1 - clamp(k)) * -1.1, s: k < 0.05 ? 0 : k * 1.05 });
+      s.put(pop, { y: 0.57 - (1 - clamp(k)) * 0.28, z: 0.24, rx: (1 - clamp(k)) * -1.1, s: k < 0.12 ? 0 : k * 0.95 });
     };
   },
 });

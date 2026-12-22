@@ -17,7 +17,7 @@ export const ghost = (s, { size = 0.4, bg, fg, parent, d = 0.05 } = {}) => s.car
 /** A group whose front is one thing and whose back is another; turn it with ry. */
 export const coinFlip = (s, make1, make2) => {
   const g = new s.stage.constructor(); s.stage.add(g);
-  const a = make1(g), b = make2(g); b.rotation.y = Math.PI; b.position.z = -0.002;
+  const a = make1(g), b = make2(g); b.rotation.y = Math.PI; a.position.z = 0.025; b.position.z = -0.025;
   return g;
 };
 export const number = (s, n, o = {}) => s.card({ w: 270, h: 84, r: 42, d: 0.04, ...o, draw: (c) => { c.drawImage(s.art.whatsapp, 18, 18, 48, 48); text(c, n, 82, 54, 32, { w: 600, track: -0.02, fill: INK }); } });
