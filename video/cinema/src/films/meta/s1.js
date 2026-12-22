@@ -1,35 +1,58 @@
-/** A card box with four coloured tabs. A template made in Meta drops into the green one. */
-import { film, prog, spring, icon, lerp, clamp, E, THREE } from '../../kit';
-import { block } from '../../objects';
-import { message } from './parts.mjs';
+/**
+ * Statuses and sync, 8 s. "See draft, pending, approved and rejected at a glance. Sync from Meta when templates were
+ * created outside." Two templates wait behind frosted glass, in Meta's own manager. One tap on sync and the list opens
+ * a gap; they slide out from behind the glass, turn sharp, and land in the list with their real status.
+ */
+import { film, tapAt, show } from '../../kit';
+import { silk, box, text, icon, VIOLET, BODY, HAIR, clamp, lerp, prog, spring, E } from '../../studio';
+import { status, tw, lift } from './parts.mjs';
 
-const TABS = [['check', 0x16a45c], ['clock', 0xe08a12], ['x', 0xdc3f3f], ['pencil', 0x8d8a98]];
+const PK = 0.0026, W = 680, H = 610, RW = 632, RH = 84, TOP = 122, GAP = 94;
+const ROWS = [['Cart Recovery 1', 'Approved', 0, 0], ['Diwali Sale 2026', 'In review', 1, 1], ['Order Confirmation', 'Approved', null, 2], ['Shipping Update', 'Rejected', null, 3], ['Welcome Offer 10', 'Draft', 2, 4]];
+const TAP = 1.25, COME = 1.95, BACK = 6.75, PX = -0.16;
 export default film({
-  tone: 'sky', dur: 8, start: 0.6, still: 3.4,
-  cam: [[0, { yaw: -0.2, pitch: 0.16, dist: 4.6, at: [0, -0.04, 0] }], [1.6, { yaw: 0.12, pitch: 0.13, dist: 4.35, at: [0, -0.04, 0] }, 2.4], [5.4, { yaw: -0.2, pitch: 0.16, dist: 4.6, at: [0, -0.04, 0] }, 2.2]],
+  tone: 'sky', dur: 8, start: 0.4, still: 5.4, bloom: 1, fov: 24, room: silk('sky'),
+  cam: [
+    [0, { yaw: 0.3, pitch: 0.08, dist: 4.35, at: [0.12, 0, 0], open: 0.022, roll: 0.012 }],
+    [1.5, { yaw: 0.44, pitch: 0.06, dist: 3.55, at: [0.42, -0.1, 0], open: 0.032, roll: 0.02 }, 1.5],
+    [3.45, { yaw: -0.16, pitch: 0.05, dist: 4.3, at: [0.0, 0, 0], open: 0.02 }, 1.7],
+    [6.5, { yaw: 0.3, pitch: 0.08, dist: 4.35, at: [0.12, 0, 0], open: 0.022, roll: 0.012 }, 1.45],
+  ],
   build(s) {
-    const crate = new THREE.Group(), wood = s.std({ color: 0xffffff });
-    const wall = (w, h, d, x, y, z) => { const m = new THREE.Mesh(block(w, h, d, 0.03, 0.01), wood); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; crate.add(m); };
-    wall(1.44, 0.46, 0.05, 0, 0, 0.42); wall(1.44, 0.46, 0.05, 0, 0, -0.42);
-    for (const x of [-0.695, 0.695]) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.44, 0.8), wood); m.position.x = x; m.castShadow = m.receiveShadow = true; crate.add(m); }
-    s.add(crate);
-    const folders = TABS.map(([ic, color], i) => {
-      const g = new THREE.Group(), mat = s.std({ color }), body = new THREE.Mesh(block(1.26, 0.74, 0.022, 0.05, 0.006), mat);
-      const x = -0.46 + i * 0.307, tab = s.card({ w: 76, h: 62, r: 18, d: 0.022, edge: color, glow: 0, parent: g, draw: (c) => icon(c, ic, 21, 9, 34, '#fff', 3.2) });
-      tab.position.set(x, 0.42, 0); g.add(body); s.add(g); return g;
+    const st = s.studio, { art } = s, home = (t) => 1 - prog(t, BACK, BACK + 0.8, E.move);
+    const n = (t) => 3 + Math.round(prog(t, COME + 0.75, COME + 0.76)) + Math.round(prog(t, COME + 1.1, COME + 1.11)) - (t > BACK + 0.35 ? 2 : 0);
+    const p = st.panel({ w: W, h: H, r: 40, k: PK, base: (c, t) => {
+      text(c, 'WhatsApp', 32, 76, 38, { w: 560, track: -0.04 }); text(c, 'templates', 32 + tw('WhatsApp ', 38, 560, -0.04), 76, 38, { w: 560, fill: VIOLET, track: -0.04 });
+      box(c, 384, 40, 54, 54, 27, '#f3f1f6'); text(c, String(n(t)), 411, 76, 25, { w: 600, align: 'center', fill: BODY });
+    }, parts: { sync: { x: W - 208, y: 34, w: 184, h: 66, r: 33, z: 0.09, d: 0.03, bg: '#f4eeff', draw: (c, t) => {
+      c.strokeStyle = '#d6c5fb'; c.lineWidth = 3; c.beginPath(); c.roundRect(1.5, 1.5, 181, 63, 32); c.stroke();
+      c.save(); c.translate(48, 33); c.rotate(prog(t, TAP, TAP + 1.9, E.move) * Math.PI * 4); icon(c, 'refresh-cw', -16, -16, 32, VIOLET, 2.4); c.restore(); text(c, 'Sync', 82, 43, 29, { w: 620, fill: VIOLET, track: -0.02 });
+    } } } });
+    const X = 0, slot = (i) => (H / 2 - TOP - RH / 2 - i * GAP) * PK;
+    const rows = ROWS.map(([name, stat]) => {
+      const g = st.piece({ w: RW, h: RH, r: 24, k: PK, d: 0.022, res: 3, parent: p, draw: (c) => { c.strokeStyle = HAIR; c.lineWidth = 2; c.beginPath(); c.roundRect(1, 1, RW - 2, RH - 2, 23); c.stroke(); box(c, 16, 14, 56, 56, 17, '#f2ecff'); icon(c, 'layout-template', 30, 28, 28, VIOLET, 2); text(c, name, 90, 52, 28, { w: 620, track: -0.03 }); } });
+      g.pill = st.piece({ w: 170, h: 54, r: 27, k: PK, d: 0.024, res: 3, parent: g, draw: (c) => status(c, stat, 170, 54) });
+      return g;
     });
-    const meta = s.tile('meta', { size: 0.4 }), msg = s.card({ w: 210, h: 270, k: 0.0026, d: 0.02, draw: (c) => message(c, s.art) });
+    // Meta's side: a tall sheet of glass
+    const door = new s.Group(); s.stage.add(door);
+    const glass = st.pane({ w: 0.98, h: 1.72, r: 0.13, d: 0.07, frost: 3.1, tint: '#d3e4ff', wash: 0.16, parent: door });
+    const badge = st.piece({ w: 116, h: 116, r: 36, k: PK, d: 0.05, res: 3, parent: door, draw: (c) => c.drawImage(art.meta, 22, 22, 72, 72) });
+    const f = s.finger({ size: 0.13 });
     return (t, wave) => {
-      const land = Math.sin(prog(t, 2.95, 3.5, E.linear) * Math.PI) * (1 - prog(t, 2.95, 3.6, E.linear));
-      s.put(crate, { y: -0.6 - 0.03 * land });
-      folders.forEach((g, i) => {
-        const hop = i ? 0 : 0.13 * spring(t, 3.15, 0.8, 0.25) * (1 - prog(t, 5.6, 6.6, E.move)), glance = 0.07 * Math.sin(prog(t, 0.5 + i * 0.13, 1.2 + i * 0.13, E.linear) * Math.PI);
-        s.put(g, { y: -0.36 + i * 0.085 + hop + glance - 0.03 * land, z: 0.14 - i * 0.15, rx: -0.07 });
+      s.put(p, { x: PX, y: 0.006 * wave(1) }); lift(p, 1, { sync: -0.06 * tapAt(t, TAP) });
+      ROWS.forEach(([, , from, to], i) => {
+        const g = rows[i], late = i === 3 ? 0.35 : 0;
+        const k = from === null ? spring(t, COME + late, 1.25, 0.08) * home(t) : 0, move = from === null ? 1 : spring(t, COME - 0.3, 1.1, 0.12) * home(t);
+        const y = slot(from === null ? to : lerp(from, to, move));
+        const glance = Math.exp(-(((t - 5.0 - i * 0.16) / 0.13) ** 2));
+        if (from === null) g.position.set(lerp(1.5, X, k), y, 0.05 + lerp(-0.42, 0, clamp(k * 1.6)) + 0.22 * Math.sin(clamp(k) * Math.PI));
+        else g.position.set(X, y, 0.05);
+        g.pill.position.set((RW / 2 - 100) * PK, 0, 0.034 + 0.09 * glance);
       });
-      const m = spring(t, 0.9, 0.9, 0.16) * (1 - prog(t, 4.6, 5.5, E.move));
-      s.put(meta, { y: 0.68 + (1 - m) * 0.75, z: 0.27, ry: 0.06 * wave(2) + (1 - clamp(m)) * 1.2, s: m > 0.003 ? 1 : 0 });
-      const slip = prog(t, 1.75, 2.35, E.enter), drop = prog(t, 2.4, 3.1, E.exit), gone = prog(t, 5.6, 6.9, E.move);
-      s.put(msg, { x: -0.02, y: lerp(lerp(0.7, 0.24, slip), -0.2, drop) + 0.13 * spring(t, 3.15, 0.8, 0.25) - gone * 0.55, z: 0.265, rz: 0.05 * Math.sin(slip * Math.PI) + 0.03 * drop, s: t > 1.75 && t < 6.95 ? lerp(0.4, 1, slip) : 0 });
+      s.put(door, { x: 1.28, y: 0.006 * wave(1), z: 0.12, ry: -0.1 }); badge.position.set(0, 0.52, 0.07);
+      const k = show(t, 0.35, 1.8, { bounce: 0, dur: 0.6 }), at = p.at(W - 90, 78);
+      f.set(PX + at[0] + (1 - clamp(k)) * 0.3, at[1] - (1 - clamp(k)) * 0.3, 0.17, tapAt(t, TAP), clamp(k));
     };
   },
 });

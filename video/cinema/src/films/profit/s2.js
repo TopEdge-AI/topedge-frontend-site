@@ -1,33 +1,41 @@
-/** Sales to profit as a staircase: a coin hops down each cost, the biggest step is called out, and it lands on what is kept. */
-import { film, prog, spring, show, lerp, clamp, E, THREE } from '../../kit';
+/**
+ * Cost waterfall, 8 s. The bars are solid. The camera walks down the stairs from revenue as each cost drops from the step before it,
+ * lands on what is left, then the key findings step out into the empty sky above the stairs.
+ */
+import { film } from '../../kit';
+import { silk, box, text, VIOLET, INK, MUTE, HAIR, clamp, lerp, prog, spring, E } from '../../studio';
+import { REVENUE, NET, COSTS, BLUE, ORANGE, GREEN, GREEN_INK, money } from './parts.mjs';
 
-const TOP = [1.3, 1.3, 0.72, 0.52, 0.34], LOW = [0, 0.72, 0.52, 0.34, 0]; // sales, product, delivery, returns, kept
+const K1 = 0.00234, W = 790, H = 610, BASE = 504, S = 350 / REVENUE, FOLD = 0.35, AT = [1.55, 2.15, 2.6, 3.05], NETAT = 3.6, FIND = [4.5, 4.75, 5.0], X = (i) => 36 + i * 122, BW = 108;
+const NAMES = [['Revenue'], ['Product &', 'delivery'], ['Marketing'], ['Returns', '(RTO)'], ['Fees &', 'fixed'], ['Net profit']];
+const VALUE = [REVENUE, ...COSTS.map(([, v]) => v), NET], TOP = [REVENUE]; COSTS.forEach(([, v], i) => TOP.push(i ? TOP[i] - COSTS[i - 1][1] : REVENUE)); TOP.push(NET);
+const NOTES = [['Biggest cost: product & delivery'], ['RTO is costing ₹272 in this period'], ['64% of your orders are COD']];
 export default film({
-  tone: 'emerald', dur: 8, start: 2.6, still: 5.4,
-  cam: [[0, { yaw: -0.24, pitch: 0.1, dist: 4.4 }], [1.8, { yaw: 0.2, pitch: 0.12, dist: 4.1 }, 3.4], [6.3, { yaw: -0.24, pitch: 0.1, dist: 4.4 }, 1.6]],
+  tone: 'emerald', dur: 8, start: 0, still: 6.6, bloom: 1, fov: 24, room: silk('sky'),
+  cam: [
+    [0, { yaw: 0.2, pitch: 0.1, dist: 4.35, at: [0, 0, 0], open: 0.022, roll: 0.01 }],
+    [0.45, { yaw: -0.3, pitch: 0.1, dist: 2.9, at: [-0.42, -0.02, 0.1], open: 0.034, roll: -0.02 }, 1.3],
+    [1.95, { yaw: 0.3, pitch: 0.12, dist: 2.9, at: [0.36, -0.28, 0.1], open: 0.034, roll: 0.02 }, 2.0],
+    [4.2, { yaw: 0.2, pitch: 0.1, dist: 4.35, at: [0, 0, 0], open: 0.022, roll: 0.01 }, 1.7],
+  ],
   build(s) {
-    const W = 0.28, X = (i) => (i - 2) * 0.32, Y = -0.8, geo = new THREE.BoxGeometry(W, 1, 0.3);
-    const steps = TOP.map((_, i) => { const m = new THREE.Mesh(geo, s.std({ color: i === 0 || i === 4 ? 0x128a58 : 0xffffff })); m.receiveShadow = true; return s.add(m); });
-    const red = new THREE.Color(0xe2603f), white = new THREE.Color(0xffffff);
-    const coin = s.coin({ size: 0.3 });
-    const icons = ['shirt', 'truck', 'undo-2'].map((n) => s.tile(n, { size: 0.2, d: 0.03, fg: '#0a4227', pad: 0.2 }));
-    return (t) => {
-      const off = prog(t, 6.9, 7.7, E.move), big = show(t, 4.95, 6.7, { dur: 0.7, bounce: 0.2, leave: 0.5 });
-      steps.forEach((m, i) => {
-        const k = spring(t, 0.25 + i * 0.2, 0.95, 0.12) * (1 - off), h = TOP[i] - LOW[i], base = LOW[i] || 0;
-        m.visible = k > 0.01; m.scale.y = Math.max(0.001, h * k);
-        m.position.set(X(i), Y + base * clamp(k) + (h * k) / 2, 0.15 + (i === 1 ? big * 0.16 : 0));
-        if (i === 1) m.material.color.copy(white).lerp(red, clamp(big));
-      });
-      icons.forEach((m, i) => { const a = spring(t, 1.0 + i * 0.2, 0.7, 0.2) * (1 - prog(t, 6.6, 7.1, E.move)); s.put(m, { x: X(i + 1), y: Y + LOW[i + 1] - 0.16, z: 0.2 + (i === 0 ? big * 0.12 : 0), s: a * (i === 0 ? 1 + 0.12 * big : 1) }); });
-      // the coin
-      const r = 0.15; let x, y, hop = 0, turn = 0;
-      const S = [[1.95, 0, 1, 0.45], [2.45, 1, 2, 0.62], [3.12, 2, 3, 0.48], [3.65, 3, 4, 0.52]];
-      const pos = [[X(0), TOP[0]], [X(1), TOP[1]], [X(2), TOP[2]], [X(3), TOP[3]], [X(4), TOP[4]]];
-      [x, y] = pos[0];
-      for (const [at, a, b, d] of S) { const k = clamp((t - at) / d); if (k <= 0) break; x = lerp(pos[a][0], pos[b][0], k); y = lerp(pos[a][1], pos[b][1], k * k); hop = Math.sin(k * Math.PI) * (a ? 0.15 : 0.06); turn += k; }
-      const drop = clamp((t - 1.2) / 0.45), sq = t > 4.17 ? Math.exp(-(t - 4.17) * 6) * Math.abs(Math.sin((t - 4.17) * 11)) * 0.05 : 0;
-      s.put(coin, { x, y: Y + y + r + 0.005 + hop + sq + (1 - drop * drop) * 0.9 + off * 1.6, z: 0.16, ry: turn * Math.PI * 2, s: t > 1.2 && off < 1 ? 1.0 : 0 });
+    const st = s.studio, fold = (t) => prog(t, FOLD, FOLD + 0.7, E.move);
+    const on = (t, i) => (i === 0 ? 1 : t < 1.3 ? 1 - fold(t) : spring(t, i === 5 ? NETAT : AT[i - 1], 0.75, 0.12));
+    const p = st.panel({ w: W, h: H, r: 40, k: K1, res: 3, base: (c, t) => {
+      text(c, 'Where your money went', 36, 70, 34, { w: 650, track: -0.04 }); c.fillStyle = HAIR; c.fillRect(30, BASE, 730, 2.5);
+      NAMES.forEach((rows, i) => rows.forEach((r, j) => text(c, r, X(i) + BW / 2, BASE + 38 + j * 28, 23, { w: i === 5 ? 640 : 480, align: 'center', fill: i === 5 ? GREEN_INK : '#4a4554', track: -0.03 })));
+      VALUE.forEach((v, i) => { const k = clamp(on(t, i)); c.globalAlpha = k; text(c, (i % 5 ? '−' : '') + money(v), X(i) + BW / 2, BASE - TOP[i] * S - 14 - 8 * (1 - k), i === 5 ? 30 : 25, { w: 640, align: 'center', fill: i === 0 ? '#4338ca' : i === 5 ? GREEN_INK : '#c2500a', track: -0.045 }); });
+      c.globalAlpha = 1; c.strokeStyle = '#c9c4d2'; c.lineWidth = 2; c.setLineDash([5, 6]);
+      for (let i = 1; i < 5; i++) { const k = clamp(on(t, i)), y = BASE - (TOP[i] - VALUE[i]) * S; if (k > 0.6) { c.beginPath(); c.moveTo(X(i) + BW, y); c.lineTo(X(i + 1) + 2, y); c.stroke(); } } c.setLineDash([]);
+    }, parts: {} });
+    const bars = VALUE.map((v, i) => { const h = Math.max(9, v * S), g = new s.Group(); p.add(g); const m = st.piece({ w: BW, h, r: Math.min(12, h / 2.3), k: K1, d: 0.1, parent: g, bg: i === 0 ? BLUE : i === 5 ? GREEN : ORANGE, draw: () => {} }), up = i === 5; m.position.y = ((up ? 1 : -1) * h * K1) / 2; g.userData.y = up ? BASE : BASE - TOP[i] * S; return g; });
+    const notes = NOTES.map(([a]) => st.piece({ w: 446, h: 66, r: 18, k: K1, d: 0.026, res: 3.2, parent: p, draw: (c) => { box(c, 0, 0, 9, 66, 0, VIOLET); text(c, a, 28, 42, 25, { w: 560, track: -0.028 }); } }));
+    const spill = st.halo({ size: 2.6, color: '#2fe594' });
+    return (t, wave) => {
+      s.put(p, { y: 0.008 * wave(1), rx: -0.02 });
+      bars.forEach((g, i) => { const k = on(t, i), [x, y] = p.at(X(i) + BW / 2, g.userData.y), from = i && i < 5 && t > 1.3 ? (1 - clamp(k)) * 0.16 : 0; g.visible = k > 0.01; g.position.set(x - from, y + from * 0.4, 0.078 + 0.12 * Math.sin(clamp(k) * Math.PI)); g.scale.set(1, Math.max(0.01, k), 1); });
+      notes.forEach((n, i) => { const k = t < 2 ? 1 - prog(t, FOLD - 0.1 + i * 0.05, FOLD + 0.45 + i * 0.05, E.move) : spring(t, FIND[i], 0.95, 0.12), [x, y] = p.at(530, 138 + i * 76); s.put(n, { x: x + (1 - clamp(k)) * 0.5, y, z: 0.1 + 0.02 * wave(1, i) * 0.4 + (1 - clamp(k)) * 0.4, ry: (1 - clamp(k)) * 1.1, s: clamp(k) }); });
+      spill.position.set(0.75, -0.35, -0.6); spill.set(0.5 * (t > 2 ? prog(t, NETAT + 0.1, NETAT + 0.6) : 1 - fold(t)));
     };
   },
 });

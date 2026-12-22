@@ -1,35 +1,45 @@
-/** Points on a track: a shipping question goes to the flow, only a product question goes to the AI and costs a coin. */
-import { film, prog, spring, clamp, lerp, E, THREE } from '../../kit';
-import { bot, bubble, brass, solid, block, cyl, PI } from './parts.mjs';
+/**
+ * Matched, so the flow answers, 7.5 s. The shopper's message is the top fold of a leaflet. It drops open by itself:
+ * the intent it matched, the flow that starts, and last the AI bill, zero. The camera falls with it, then takes it all in.
+ */
+import { film } from '../../kit';
+import { silk, field, box, text, icon, tag, INK, VIOLET, MUTE, OK, clamp, lerp, prog, spring, E } from '../brain/base.mjs';
+import { badge, grad, tick, ticks, PI, WA, SOFT } from '../brain/parts.mjs';
 
+const AT = [1.0, 1.85, 2.75], BACK = 6.3, K = 0.0028, W = 520, H = [112, 142, 142, 168];
 export default film({
-  tone: 'rose', dur: 6, start: 0.35, still: 2.3,
-  cam: [[0, { yaw: -0.1, pitch: 0.08, dist: 4.25 }]],
+  tone: 'rose', dur: 7.5, start: 0.2, still: 4.9, bloom: 1, fov: 24, room: silk('sky'),
+  cam: [
+    [0, { yaw: -0.18, pitch: 0.06, dist: 3.75, at: [0, 0.42, 0.05], open: 0.024 }],
+    [0.9, { yaw: 0.36, pitch: 0.16, dist: 3.75, at: [0, 0.24, 0.1], open: 0.028, roll: 0.03 }, 1.3],
+    [2.2, { yaw: 0.2, pitch: -0.04, dist: 3.75, at: [0, -0.3, 0.1], open: 0.026, roll: 0.01 }, 1.4],
+    [3.9, { yaw: -0.14, pitch: 0.04, dist: 4.55, at: [0, 0, 0], open: 0.018 }, 1.5],
+    [6.05, { yaw: -0.18, pitch: 0.06, dist: 3.75, at: [0, 0.42, 0.05], open: 0.024 }, 1.4],
+  ],
   build(s) {
-    const J = [0, 0.1], bend = (x) => [[J[0], 0.7, 0.0], [0, 0.42, 0], [0, 0.16, 0], [x * 0.35, -0.04, 0], [x * 0.9, -0.22, 0], [x, -0.42, 0]];
-    const L = s.cable(bend(-0.4)), R = s.cable(bend(0.4)); L.set(0); R.set(0); // the paths; what you see is the stem and two arms
-    const seen = [s.cable([[0, 0.7, 0], [0, 0.42, 0], [0, 0.14, 0]], { r: 0.026, color: '#ffffff' }), s.cable(bend(-0.4).slice(2), { r: 0.026 }), s.cable(bend(0.4).slice(2), { r: 0.026, color: '#ffffff' })]; seen.forEach((c) => c.set(1));
-    const arm = new THREE.Group(); s.stage.add(arm); // the points lever
-    const blade = solid(new THREE.Mesh(block(0.07, 0.34, 0.05, 0.03, 0.01), brass(s))); blade.position.y = -0.13; arm.add(blade);
-    const pin = cyl(0.075, 0.08, brass(s)); pin.rotation.x = PI / 2; arm.add(pin);
-    const flow = s.tile('truck', { size: 0.5, bg: s.tone.deep, fg: '#ffffff', d: 0.12, pad: 0.23 });
-    const wake = (t) => prog(t, 4.35, 4.6) * (1 - prog(t, 5.6, 5.9, E.move));
-    const b = bot(s, { size: 0.5, d: 0.2, awake: wake }); b.children.slice(1).forEach((o) => (o.visible = false));
-    const ok = s.medal('check', { size: 0.24 }), coin = s.coin({ size: 0.26 });
-    const one = bubble(s, { w: 230, h: 92, r: 36, label: 'kab aayega?', size: 36, tail: false }), two = bubble(s, { w: 230, h: 92, r: 36, label: 'Which size?', size: 36, tail: false });
-    const ride = (o, t, at, track) => {
-      const k = t < at ? 0 : spring(t, at, 0.7, 0.18), go = prog(t, at + 1.0, at + 1.85, E.move), p = track.at(go), sink = prog(t, at + 1.65, at + 1.9, E.exit);
-      s.put(o, { x: p.x, y: p.y - 0.06 + (1 - clamp(k)) * 0.35, z: lerp(0.17, 0.0, sink), s: sink < 1 ? clamp(k * 1.4) * lerp(1, 0.6, go) : 0 });
-    };
-    return (t) => {
-      s.put(L, {}); s.put(R, {});
-      const side = lerp(-1, 1, prog(t, 3.05, 3.4, E.move)) * (1 - 0) - 2 * prog(t, 5.6, 5.95, E.move);
-      s.put(arm, { x: 0, y: 0.13, z: 0.06, rz: side * 0.72 });
-      ride(one, t, -0.02, L); ride(two, t, 2.75, R);
-      const hit = t - 1.8, bump = hit > 0 ? Math.exp(-hit * 6) * Math.sin(hit * 15) : 0, h2 = t - 4.6, b2 = h2 > 0 ? Math.exp(-h2 * 6) * Math.sin(h2 * 15) : 0;
-      s.put(flow, { x: -0.42, y: -0.56, z: 0.08, s: 1 + 0.1 * bump }); s.put(b, { x: 0.42, y: -0.56, z: 0.08, s: 1 + 0.1 * b2 });
-      const m = (t < 1.9 ? 0 : spring(t, 1.9, 0.6, 0.35)) * (1 - prog(t, 2.95, 3.4, E.move)); s.put(ok, { x: -0.18, y: -0.32, z: 0.24, s: m });
-      const c = (t < 4.65 ? 0 : spring(t, 4.65, 0.7, 0.2)) * (1 - prog(t, 5.5, 5.9, E.move)); s.put(coin, { x: 0.66, y: -0.3 + 0.16 * (1 - clamp(c)), z: 0.26, ry: -0.25 + (1 - clamp(c)) * 5, s: c });
+    const { art } = s, st = s.studio;
+    const paint = [
+      (c) => { c.drawImage(art.whatsapp, 26, 27, 58, 58); text(c, 'Where is my order?', 104, 68, 37, { w: 560, track: -0.035 }); ticks(c, W - 48, 84); },
+      (c) => { badge(c, 'target', 26, 34, 74); text(c, 'Intent matched', 122, 58, 23, { fill: MUTE }); text(c, 'Shipping', 121, 102, 39, { w: 650, track: -0.04 }); tag(c, '94%', W - 26, 45, { size: 27, align: 'right', bg: '#7430e8', fg: '#fff' }); },
+      (c) => { badge(c, 'git-branch', 26, 34, 74); text(c, 'Flow started', 122, 58, 23, { fill: MUTE }); text(c, 'Order status', 121, 102, 39, { w: 650, track: -0.04 }); box(c, W - 88, 41, 60, 60, 30, '#16a45c'); tick(c, W - 58, 71, 34); },
+      (c, t) => { grad(c, W, H[3], '#8a4dff', '#5a1cc9'); text(c, '₹0', 30, 122, 112, { w: 690, fill: '#fff', track: -0.06 }); text(c, 'AI tokens', 206, 78, 34, { w: 620, fill: '#fff', track: -0.03 }); text(c, 'not used', 206, 118, 34, { w: 500, fill: '#dccbff', track: -0.03 }); },
+    ];
+    const root = new s.Group(); s.stage.add(root);
+    const seg = []; let parent = root;
+    H.forEach((h, i) => { // each fold hangs from the bottom edge of the one above
+      const g = new s.Group(); parent.add(g); const m = st.piece({ w: W, h, r: 26, k: K, d: 0.03, res: 3, bg: i ? '#ffffff' : WA, edge: i === 3 ? '#6421d8' : i ? '#ffffff' : '#eefbe6', parent: g, draw: paint[i], back: (c) => { c.fillStyle = i === 3 ? '#6421d8' : '#f4eefc'; c.fillRect(0, 0, W, h); } });
+      m.position.y = (-h * K) / 2; seg.push({ g, m }); parent = g;
+    });
+    const total = H.reduce((a, b) => a + b + 5, 0) * K, spill = st.halo({ size: 3.4, color: '#a678ff' });
+    return (t, wave) => {
+      s.put(root, { y: total / 2 + 0.008 * wave(1), z: 0.02, rx: -0.02, ry: 0.015 * wave(1, 1) });
+      const open = AT.map((a, i) => clamp(spring(t, a, 1.15, 0.22), 0, 1.3) * (1 - prog(t, BACK + (2 - i) * 0.16, BACK + 0.55 + (2 - i) * 0.16, E.move)));
+      seg.forEach(({ g, m }, i) => {
+        if (!i) return; const k = open[i - 1], dir = i % 2 ? 1 : -1; // folds back, forward, back: an accordion behind the message
+        g.position.set(0, -H[i - 1] * K - 0.014 * clamp(k), dir * -0.034 * (1 - clamp(k))); g.rotation.x = dir * PI * (1 - k);
+        g.visible = k > 0.004;
+      });
+      spill.position.set(0, -0.5, -0.6); spill.set(0.35 * open[2]);
     };
   },
 });

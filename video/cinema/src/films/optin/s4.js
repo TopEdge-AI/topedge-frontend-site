@@ -1,41 +1,49 @@
-/** Mystery discount: a coin scratches the silver away, the prize is under it, and the yes is kept. */
-import { film, THREE, show, prog, spring, text, box, icon, clamp, lerp, E } from '../../kit';
-import { solid } from './parts.mjs';
+/**
+ * Mystery discount, 8 s. A silver card, seen from close and low so the foil catches the light. A finger rubs it away stroke by
+ * stroke, the prize is underneath, and the strip that hands it over takes the number and the tick.
+ */
+import { film, show } from '../../kit';
+import { silk, box, text, icon, MUTE, OK, VIOLET, clamp, lerp, prog, spring, E } from '../../studio';
+import { consent, number, shopBrand, tag, tick } from './parts.mjs';
 
-// the coin's path over the foil, in card points from the foil's centre
-const PATH = [[-118, 34], [-86, -44], [-58, 46], [-26, -46], [4, 46], [34, -46], [64, 46], [92, -44], [122, 34]], A = 1.0, B = 3.3;
-const at = (k) => { const x = clamp(k) * (PATH.length - 1), i = Math.min(PATH.length - 2, Math.floor(x)), u = E.move(x - i); return [lerp(PATH[i][0], PATH[i + 1][0], x - i), lerp(PATH[i][1], PATH[i + 1][1], u)]; };
-const run = (t) => clamp((t - A) / (B - A));
+const RUB = 0.7, DONE = 2.95, FORM = 3.5, TYPE = 4.0, AGREE = 5.05, BACK = 6.75, K = 0.0027, FW = 500, FH = 236;
+const PATH = [[40, 60], [430, 40], [70, 128], [450, 104], [50, 196], [440, 176], [110, 224], [470, 214]];
+const along = (k) => { const n = PATH.length - 1, x = clamp(k) * n, i = Math.min(n - 1, Math.floor(x)), f = x - i, e = f * f * (3 - 2 * f); return [lerp(PATH[i][0], PATH[i + 1][0], e), lerp(PATH[i][1], PATH[i + 1][1], f)]; };
 export default film({
-  tone: 'amber', dur: 8, start: 1.9, still: 4.4,
-  cam: [[0, { yaw: -0.22, pitch: 0.08, dist: 3.9 }], [2.6, { yaw: 0.14, pitch: 0.05, dist: 3.6 }, 2.3], [6.0, { yaw: -0.22, pitch: 0.08, dist: 3.9 }, 1.9]],
+  tone: 'emerald', dur: 8, start: 0.25, still: 5.7, bloom: 1, fov: 24, room: silk('emerald'),
+  cam: [
+    [0, { yaw: -0.3, pitch: -0.04, dist: 3.5, at: [0, 0.03, 0.05], open: 0.032, roll: -0.025 }],
+    [0.6, { yaw: 0.34, pitch: -0.02, dist: 3.05, at: [0.0, 0.05, 0.1], open: 0.036, roll: 0.025 }, 2.2],
+    [2.9, { yaw: 0.02, pitch: 0.06, dist: 4.15, at: [0, 0, 0.05], open: 0.024 }, 1.5],
+    [6.4, { yaw: -0.3, pitch: -0.04, dist: 3.5, at: [0, 0.03, 0.05], open: 0.032, roll: -0.025 }, 1.55],
+  ],
   build(s) {
-    const W = 360, H = 250, FX = 26, FY = 62, FW = 308, FH = 162, res = 2.6;
-    const foil = new OffscreenCanvas(FW * res, FH * res), pen = foil.getContext('2d');
-    const paintFoil = (c, t) => { // a sheet of silver with the coin's strokes rubbed out
-      pen.setTransform(res, 0, 0, res, 0, 0); pen.globalCompositeOperation = 'source-over'; pen.clearRect(0, 0, FW, FH);
-      box(pen, 0, 0, FW, FH, 18, '#b9b6b4'); pen.save(); pen.beginPath(); pen.roundRect(0, 0, FW, FH, 18); pen.clip();
-      pen.strokeStyle = 'rgba(255,255,255,.34)'; pen.lineWidth = 7; for (let i = -10; i < 22; i++) { pen.beginPath(); pen.moveTo(i * 22, 0); pen.lineTo(i * 22 + 90, FH); pen.stroke(); }
-      icon(pen, 'gift', FW / 2 - 36, FH / 2 - 36, 72, '#837d79', 1.8); pen.restore();
-      const k = run(t); if (k > 0) { pen.globalCompositeOperation = 'destination-out'; pen.lineCap = pen.lineJoin = 'round'; pen.lineWidth = 58; pen.beginPath(); const n = Math.ceil(k * 260); for (let i = 0; i <= n; i++) { const [x, y] = at((i / n) * k); pen[i ? 'lineTo' : 'moveTo'](FW / 2 + x, FH / 2 + y); } pen.stroke(); pen.globalAlpha = 1 - 0; }
-      c.save(); c.globalAlpha = 1 - prog(t, 3.3, 3.85, E.move); c.shadowColor = 'rgba(60,40,10,.35)'; c.shadowBlur = 5; c.shadowOffsetY = 2; c.drawImage(foil, FX, FY, FW, FH); c.restore();
-    };
-    const face = (c, t) => {
-      box(c, 0, 0, W, H, 0, '#e8682c'); text(c, 'Urban Thread', W / 2, 43, 27, { w: 600, align: 'center', fill: '#ffffff', track: -0.03 });
-      box(c, FX, FY, FW, FH, 18, '#fffaf0'); text(c, '10% off', W / 2, FY + 105, 76, { w: 700, align: 'center', fill: '#573600', track: -0.055 }); paintFoil(c, t);
-    };
-    const fresh = (t) => (t > 7.0 ? 0 : t); // the card turns over once, and comes back unscratched
-    const card = s.card({ w: W, h: H, r: 30, d: 0.03, edge: 0xe8682c, draw: (c, t) => face(c, fresh(t)), back: (c, _t) => { box(c, 0, 0, W, H, 0, '#e8682c'); icon(c, 'gift', W / 2 - 50, H / 2 - 50, 100, '#ffd9bd', 1.6); } });
-    const coin = s.coin({ size: 0.3 }), ok = s.medal('check', { size: 0.32 });
-    const bitGeo = new THREE.BoxGeometry(0.026, 0.012, 0.004), bitMat = s.std({ color: 0xaaa6a3 }), bits = Array.from({ length: 16 }, (_, i) => { const m = solid(bitGeo, bitMat); card.add(m); return { m, k: (i + 0.6) / 16.5, a: i * 2.4 }; });
+    const { art } = s, st = s.studio, W = 560, H = 440, back = (t) => 1 - prog(t, BACK, BACK + 0.6, E.move);
+    const p = st.panel({ w: W, h: H, r: 42, k: K, d: 0.055, base: (c, t) => { shopBrand(c, W / 2, 54, 18, 'center', MUTE); const v = prog(t, DONE - 0.1, DONE + 0.3) * back(t); c.globalAlpha = 1 - v; text(c, 'Scratch & unlock', W / 2, 116, 45, { w: 690, align: 'center', track: -0.045 }); c.globalAlpha = v; text(c, 'You unlocked a prize', W / 2, 116, 42, { w: 690, align: 'center', track: -0.045 }); c.globalAlpha = 1; }, parts: {
+      prize: { x: 30, y: 158, w: FW, h: FH, r: 30, z: 0.1, bg: '#fff6e2', draw: (c) => { const g = c.createLinearGradient(0, 0, FW, FH); g.addColorStop(0, '#fff3d2'); g.addColorStop(1, '#ffe2a6'); c.fillStyle = g; c.fillRect(0, 0, FW, FH); box(c, 10, 10, FW - 20, FH - 20, 22, null, '#e3ab3c', 3); text(c, '₹99', FW / 2, 128, 98, { w: 720, align: 'center', track: -0.05, fill: '#7a4800' }); text(c, 'shipping credit', FW / 2, 182, 36, { w: 600, align: 'center', fill: '#7a4800', track: -0.03 }); } },
+    } });
+    const foil = st.decal({ w: FW, h: FH, k: K, res: 2.2, parent: p.part.prize, draw: (c, t) => {
+      const again = t > BACK, k = again ? 0 : (t - RUB) / (DONE - RUB); c.save(); c.beginPath(); c.roundRect(0, 0, FW, FH, 30); c.clip(); c.globalAlpha = again ? prog(t, BACK + 0.35, BACK + 0.9) : 1 - prog(t, DONE - 0.05, DONE + 0.35);
+      const x = -300 + ((t + 1) / 8) * 1100, g = c.createLinearGradient(x - 260, 0, x + 260, 170); g.addColorStop(0, '#a9adb8'); g.addColorStop(0.32, '#c9ccd5'); g.addColorStop(0.5, '#ffffff'); g.addColorStop(0.68, '#c4c7d1'); g.addColorStop(1, '#a3a7b3'); c.fillStyle = g; c.fillRect(0, 0, FW, FH);
+      c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 2; for (let i = -10; i < 30; i++) { c.beginPath(); c.moveTo(i * 26, 0); c.lineTo(i * 26 + 110, FH); c.stroke(); }
+      icon(c, 'gift', FW / 2 - 34, 48, 68, '#5b5f6d', 1.8); text(c, 'Scratch here', FW / 2, 168, 36, { w: 640, align: 'center', fill: '#4c505d', track: -0.03 });
+      if (k > 0) { c.globalAlpha = 1; c.globalCompositeOperation = 'destination-out'; c.lineCap = c.lineJoin = 'round'; for (const [lw, o] of [[84, 0], [66, 7], [58, -9]]) { c.lineWidth = lw; c.beginPath(); const m = 160 * clamp(k); for (let i = 0; i <= m; i++) { const [a, b] = along(i / 160), n = Math.sin(i * 2.7 + o) * 5; c.lineTo(a + n, b + o + Math.cos(i * 3.9) * 5); } c.stroke(); } }
+      c.restore(); } });
+    const form = st.panel({ w: 610, h: 206, r: 40, k: K, d: 0.045, base: () => {}, parts: {
+      num: { x: 24, y: 24, w: 340, h: 76, r: 21, z: 0.1, draw: (c, t) => number(c, 340, 76, Math.floor(clamp((t - TYPE) / 0.75) * 11.01) * (t < BACK + 0.5 ? 1 : 0), prog(t, TYPE - 0.25, TYPE) * (1 - prog(t, TYPE + 0.8, TYPE + 1)), 30, OK) },
+      go: { x: 384, y: 24, w: 202, h: 76, r: 38, z: 0.16, d: 0.03, bg: '#ebe8f0', draw: (c, t) => { const v = prog(t, AGREE + 0.1, AGREE + 0.45); c.globalAlpha = v; c.fillStyle = OK; c.fillRect(0, 0, 202, 76); c.globalAlpha = 1; text(c, 'Claim', 101, 49, 31, { w: 650, align: 'center', fill: v > 0.5 ? '#fff' : '#8d8799' }); } },
+      yes: { x: 24, y: 114, w: 562, h: 72, r: 20, z: 0.07, bg: '#f7f5fa', draw: (c, t) => consent(c, 16, 14, prog(t, AGREE, AGREE + 0.35) * (t < BACK + 0.5 ? 1 : 0), { l1: 'Send me WhatsApp offers', l2: '', fs: 28 }) },
+    } });
+    const f = s.finger({ size: 0.17, parent: p.part.prize }), f2 = s.finger({ size: 0.12, parent: form }), glow = st.halo({ size: 3.8, color: '#ffd76a' }), ok = st.halo({ size: 3.8, color: '#37e58f' });
     return (t, wave) => {
-      const turn = prog(t, 6.45, 7.65, E.move), scr = run(t) > 0 && run(t) < 1 ? 1 : 0;
-      s.put(card, { y: 0.0, z: 0.1 + 0.35 * Math.sin(turn * Math.PI), rx: turn * Math.PI * 2 - 0.05, rz: 0.008 * scr * Math.sin(t * 22), s: 1.12 });
-      const [x, y] = at(run(t)), k = s.K * 1.12, inn = show(t, 0.2, 4.1, { dur: 0.85, bounce: 0.08, leave: 0.75 }), o = 1 - clamp(inn);
-      s.put(coin, { x: x * k + o * 0.75, y: -(y + FY + FH / 2 - H / 2) * k - 0.06 - o * 0.6, z: 0.24 + 0.35 * o, rx: -0.55 + o * 1.4, ry: 0.25, rz: -0.2, s: inn < 0.12 ? 0 : 1 - 0.4 * o });
-      for (const { m, k: q, a } of bits) { const born = A + q * (B - A), d = t - born; m.visible = d > 0 && d < 0.8; if (!m.visible) continue; const [bx, by] = at(q); m.position.set((bx + 24 * Math.cos(a)) * s.K + Math.cos(a) * 0.16 * d, -(by + FY + FH / 2 - H / 2) * s.K + 0.25 * d - 1.5 * d * d, 0.03 + 0.26 * d); m.rotation.set(a + d * 9, d * 7, a); m.scale.setScalar(1 - prog(t, born + 0.5, born + 0.8)); }
-      const m = show(t, 4.35, 6.4, { bounce: 0.32, leave: 0.55 });
-      s.put(ok, { x: 0.6, y: 0.5, z: 0.36, ry: (1 - clamp(m)) * -2.2, s: m < 0.12 ? 0 : m });
+      const b = back(t), k = clamp((t - RUB) / (DONE - RUB)), up = prog(t, FORM - 0.2, FORM + 0.8, E.move) * b;
+      s.put(p, { y: 0.2 * up + 0.006 * wave(1), rx: 0.015 * Math.sin(k * 40) * (k > 0 && k < 1 ? 1 : 0) }); p.open(0.4);
+      const pop = Math.sin(prog(t, DONE - 0.05, DONE + 0.7, E.linear) * Math.PI); p.part.prize.position.z += 0.16 * pop; foil.position.z = 0.0105; foil.visible = t < DONE + 0.36 || t > BACK + 0.34;
+      const [x, y] = along(k), h = clamp(show(t, 0.15, DONE + 0.35, { bounce: 0, dur: 0.55 })); f.set((x - FW / 2) * K, (FH / 2 - y) * K - (1 - h) * 0.3, 0.02, k > 0 && k < 1 ? 1 : 0, h);
+      const m = spring(t, FORM, 1.15, 0.09) * b, q = clamp(m); s.put(form, { y: -0.6 - (1 - m) * 0.7, z: 0.2, rx: (1 - q) * -0.9, s: m > 0.005 ? 1 : 0 }); form.open(0.6);
+      const h2 = clamp(show(t, AGREE - 0.7, AGREE + 0.55, { bounce: 0, dur: 0.55 })), a = form.at(62, 150); f2.set(a[0] + 0.02 + (1 - h2) * 0.25, a[1] - (1 - h2) * 0.25, 0.09, tapAt2(t), h2);
+      glow.position.set(0, 0.1, -0.7); glow.set(0.7 * prog(t, DONE - 0.1, DONE + 0.3) * (1 - prog(t, AGREE, AGREE + 0.5))); ok.position.set(0, -0.2, -0.7); ok.set(0.8 * prog(t, AGREE + 0.1, AGREE + 0.6) * b);
     };
   },
 });
+const tapAt2 = (t) => prog(t, AGREE - 0.14, AGREE, E.move) * (1 - prog(t, AGREE + 0.06, AGREE + 0.32, E.move));

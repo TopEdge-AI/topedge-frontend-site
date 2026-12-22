@@ -1,34 +1,25 @@
-import { icon, text, THREE } from '../../kit';
-import { block } from '../../objects';
+/** Chat rules and inbox parts: teammates, condition chips, bubbles, buttons. */
+import { box, text, icon, VIOLET, INK, MUTE, HAIR } from '../../studio';
 
-export const COD = 0xf0a02c, REFUND = 0xe4604a, VIP = 0x0f857c;
-/** A teammate: a turned figure on a round base. Feet at y 0, about 0.62 tall. */
-export function pawn(s, color, { size = 1, name, parent } = {}) {
-  const g = new THREE.Group(), mat = s.std({ color }), inner = new THREE.Group();
-  const pts = [[0, 0], [0.2, 0], [0.205, 0.02], [0.2, 0.05], [0.185, 0.14], [0.165, 0.24], [0.135, 0.315], [0.085, 0.36], [0, 0.372]].map(([x, y]) => new THREE.Vector2(x, y));
-  const body = new THREE.Mesh(new THREE.LatheGeometry(new THREE.SplineCurve(pts.slice(1, -1)).getPoints(40), 56), mat);
-  const cap = new THREE.Mesh(new THREE.SphereGeometry(0.0852, 32, 16), mat); cap.scale.y = 0.3; cap.position.y = 0.355;
-  const head = new THREE.Mesh(new THREE.SphereGeometry(0.128, 40, 26), mat); head.position.y = 0.49;
-  inner.add(body, cap, head); g.add(inner);
-  for (const m of [body, cap, head]) m.castShadow = m.receiveShadow = true;
-  const plinth = new THREE.Mesh(new THREE.CylinderGeometry(0.26, 0.27, 0.07, 64), s.std({ color: 0xffffff })); plinth.position.y = -0.035; plinth.castShadow = plinth.receiveShadow = true; g.add(plinth);
-  inner.scale.setScalar(size); g.userData.name = name;
-  /** nod 0..1: a small squash, as when something lands. */
-  g.nod = (k) => inner.scale.set(size * (1 + 0.09 * k), size * (1 - 0.12 * k), size * (1 + 0.09 * k));
-  g.inner = inner;
-  (parent ?? s.stage).add(g);
-  return g;
-}
-const hex = (n) => '#' + n.toString(16).padStart(6, '0');
-/** A chat bubble you could hold. label: words; ic: an icon. tail: -1 left, 1 right, 0 middle. */
-export function bubble(s, { color = 0xffffff, ic, label, w = 80, h = 66, r = 22, d = 0.075, fg = '#ffffff', fs = 34, tail = -1, k = 0.004, draw, parent } = {}) {
-  const g = s.card({ w, h, r, d, k, edge: color, glow: 0.3, parent, draw: draw ?? ((c) => {
-    if (ic) icon(c, ic, w / 2 - h * 0.31, h * 0.19, h * 0.62, fg, 2.5);
-    if (label) text(c, label, w / 2, h / 2 + fs * 0.35, fs, { w: 600, align: 'center', fill: fg, track: -0.03 });
-  }) });
-  const T = 26 * k, sh = new THREE.Shape(); sh.moveTo(-T * 0.55, T * 0.5); sh.lineTo(T * 0.55, T * 0.5); sh.lineTo(tail * T * 0.45, -T * 0.55); sh.closePath();
-  const c = new THREE.Color(color), m = new THREE.Mesh(new THREE.ExtrudeGeometry(sh, { depth: d * 0.72, bevelEnabled: true, bevelSize: 0.006, bevelThickness: 0.006, bevelSegments: 3 }), s.std({ color: c.clone().multiplyScalar(0.8), emissive: c, emissiveIntensity: 0.2 }));
-  m.position.set(tail * w * k * 0.27, -h * k / 2 - T * 0.1, -d * 0.36); m.castShadow = true; g.add(m);
-  return g;
-}
-export { block, hex };
+let probe;
+/** Width of a string, so chips can sit inside a sentence. */
+export const tw = (s, size, w = 400, track = -0.011) => { probe ??= new OffscreenCanvas(4, 4).getContext('2d'); probe.font = `${w} ${size}px Geist`; probe.letterSpacing = `${size * track}px`; return probe.measureText(s).width; };
+/** The product's violet button. */
+export const violet = (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#9a63ff'); g.addColorStop(1, '#6421d8'); c.fillStyle = g; c.fillRect(0, 0, w, h); };
+export const tick = (c, x, y, s, k = 1, color = '#fff', lw = 5) => { if (k <= 0) return; c.save(); c.translate(x, y); c.scale(s, s); c.strokeStyle = color; c.lineWidth = lw; c.lineCap = c.lineJoin = 'round'; c.setLineDash([50]); c.lineDashOffset = 50 * (1 - k); c.beginPath(); c.moveTo(-15, 0); c.lineTo(-5, 10); c.lineTo(15, -11); c.stroke(); c.restore(); };
+
+/** The team on the product screens. */
+export const TEAM = { 'Neha Kapoor': ['#ffd9b8', '#8a3f0c'], 'Aisha Khan': ['#d9d2ff', '#4a2ab0'] };
+export const face = (c, name, x, y, d) => { const [bg, fg] = TEAM[name] ?? ['#e6e3ec', '#55505f']; c.beginPath(); c.arc(x + d / 2, y + d / 2, d / 2, 0, 7); c.fillStyle = bg; c.fill(); text(c, name.split(' ').map((v) => v[0]).join(''), x + d / 2, y + d * 0.645, d * 0.4, { w: 640, align: 'center', fill: fg, track: -0.02 }); };
+/** message contains "exchange", as printed on a rule. */
+export const cond = (c, word, w, h, { on = 0 } = {}) => {
+  box(c, 0, 0, w, h, 0, '#fffbe8'); if (on) { c.globalAlpha = on; c.fillStyle = '#ffc93c'; c.fillRect(0, 0, w, h); c.globalAlpha = 1; }
+  c.strokeStyle = '#ffe08a'; c.lineWidth = 2.5; c.beginPath(); c.roundRect(1.5, 1.5, w - 3, h - 3, h / 2 - 1); c.stroke();
+  const s = h * 0.42, y = h / 2 + s * 0.36; icon(c, 'zap', h * 0.32, h / 2 - s * 0.5, s, '#d98300', 2.4);
+  let x = h * 0.32 + s * 1.25; for (const [str, wt, f] of [['message', 620, '#6b2f06'], ['contains', 400, '#a4662c'], [`"${word}"`, 680, '#6b2f06']]) { text(c, str, x, y, s, { w: wt, fill: f }); x += tw(str, s, wt) + s * 0.34; }
+};
+export const condW = (word, h) => { const s = h * 0.42; return h * 0.32 + s * 1.25 + tw('message', s, 620) + tw('contains', s) + tw(`"${word}"`, s, 680) + s * 0.68 + h * 0.4; };
+export const hair = (c, w, h, r, color = HAIR, lw = 2) => { c.strokeStyle = color; c.lineWidth = lw; c.beginPath(); c.roundRect(lw / 2, lw / 2, w - lw, h - lw, r); c.stroke(); };
+export { VIOLET, INK, MUTE };
+/** Lift a panel's pieces straight up, so words printed around them stay aligned. */
+export const lift = (p, o, extra = {}) => { for (const [id, m] of Object.entries(p.part)) { const [x, y, z] = m.userData.home; m.position.set(x, y, z + m.userData.lift * (typeof o === 'function' ? o(id) : o) + (extra[id] ?? 0)); } };

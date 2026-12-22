@@ -1,31 +1,39 @@
-/** The library: one solid drum, an intent on every side, each with its own switch. */
-import { film, prog, spring, text, icon, clamp, lerp, E, THREE } from '../../kit';
-import { solid, block, cyl, brass, PI } from './parts.mjs';
+/**
+ * The intent list, 8 s. Four rows of the real table, all paused. A finger runs down the Live switches: each row it
+ * touches steps out of the table, its status turns to Active and its light comes on. A last pass along the rows.
+ */
+import { film } from '../../kit';
+import { silk, field, box, text, icon, tag, INK, VIOLET, MUTE, OK, clamp, lerp, prog, spring, E } from '../brain/base.mjs';
+import { hand, badge, sw, PI, SOFT } from '../brain/parts.mjs';
 
-const SIDES = [['truck', 'Shipping'], ['undo-2', 'Returns'], ['banknote', 'COD'], ['user', 'Your team']];
+const ROWS = [['truck', 'Track My Order', '46 patterns'], ['undo-2', 'Exchange Or Return', '44 patterns'], ['banknote', 'COD Confirmation', '38 patterns'], ['user', 'Asking For Assistance', '90 patterns']];
+const AT = [1.35, 2.1, 2.8, 3.5], BACK = 6.6, W = 720, H = 600, K = 0.0026, RW = W - 60, RH = 104;
 export default film({
-  tone: 'rose', dur: 8, start: 1.2, still: 1.45,
-  cam: [[0, { yaw: 0.0, pitch: 0.2, dist: 4.0, at: [0, 0, -0.1] }]],
+  tone: 'rose', dur: 8, start: 0.3, still: 5.4, bloom: 1, fov: 24, room: silk('rose'),
+  cam: [
+    [0, { yaw: -0.12, pitch: 0.05, dist: 4.4, at: [0, 0, 0], open: 0.02 }],
+    [0.4, { yaw: 0.44, pitch: 0.1, dist: 3.0, at: [0.32, 0.3, 0.1], open: 0.034, roll: 0.03 }, 1.0],
+    [1.6, { yaw: 0.4, pitch: 0.02, dist: 3.1, at: [0.28, -0.32, 0.1], open: 0.034, roll: 0.01 }, 2.2],
+    [3.7, { yaw: -0.32, pitch: 0.08, dist: 4.35, at: [0.0, -0.02, 0], open: 0.022, roll: -0.02 }, 1.6],
+    [6.2, { yaw: -0.12, pitch: 0.05, dist: 4.4, at: [0, 0, 0], open: 0.02 }, 1.6],
+  ],
   build(s) {
-    const g = new THREE.Group(), W = 1.02, H = 0.8; s.stage.add(g);
-    g.add(solid(new THREE.Mesh(block(W, H, W, 0.05, 0.02), s.std({ color: 0xffffff }))));
-    for (const [y, h] of [[-H / 2 - 0.05, 0.06], [H / 2 + 0.05, 0.06]]) { const c = cyl(0.44, h, s.std({ color: s.tone.deep })); c.position.y = y; g.add(c); }
-    const knob = cyl(0.09, 0.08, brass(s)); knob.position.y = H / 2 + 0.11; g.add(knob);
-    const foot = cyl(0.62, 0.07, s.std({ color: 0xffffff })); s.stage.add(foot);
-    const sw = SIDES.map(([ic, name], i) => {
-      const side = new THREE.Group(); side.rotation.y = (i * PI) / 2; g.add(side);
-      const c = s.card({ w: 236, h: 180, r: 22, d: 0.016, parent: side, draw: (c) => { icon(c, ic, 22, 18, 62, s.tone.deep, 1.9); text(c, name, 20, 146, 42, { w: 600, track: -0.04 }); } });
-      c.position.z = W / 2 + 0.008;
-      const w = s.toggle({ size: 0.56, parent: side }); w.position.set(0.25, 0.185, W / 2 + 0.04);
-      return w;
-    });
-    const f = s.finger({ size: 0.21 });
-    return (t) => {
-      const n = Math.floor(t / 2), u = t % 2;
-      s.put(g, { y: 0.02, z: -0.3, ry: 0.26 - (n + prog(u, 0, 0.95, E.camera)) * PI / 2 }); s.put(foot, { y: -0.55, z: -0.3 });
-      sw.forEach((w, i) => { const at = ((i - 1 + 4) % 4) * 2 + 1.3, q = ((t - at) % 8 + 8) % 8; w.set(spring(q, 0, 0.4, 0.15) * (1 - prog(q, 3, 3.3))); });
-      const seen = prog(u, 0.9, 1.15) * (1 - prog(u, 1.5, 1.8, E.move)), slide = prog(u, 1.26, 1.45, E.move), a = 0.26, lx = 0.25 + lerp(-0.078, 0.078, slide), lz = W / 2 + 0.115;
-      f.set(lx * Math.cos(a) + lz * Math.sin(a), 0.205 - (1 - seen) * 0.2, -0.3 + lz * Math.cos(a) - lx * Math.sin(a), prog(u, 1.14, 1.26) * (1 - prog(u, 1.46, 1.6)), seen);
+    const st = s.studio, off = (t, i) => 1 - prog(t, BACK + i * 0.12, BACK + 0.45 + i * 0.12, E.move), on = (t, i) => clamp(spring(t, AT[i], 0.5, 0.1), 0, 1.08) * off(t, i);
+    const p = st.panel({ w: W, h: H, r: 40, k: K, base: (c) => { text(c, 'What customers ask', 34, 72, 35, { w: 650, track: -0.035 }); text(c, 'Live', W - 78, 72, 24, { fill: MUTE, w: 550, align: 'center' }); } , parts: Object.fromEntries(ROWS.map(([ic, name, n], i) => [`r${i}`, { x: 30, y: 104 + i * 119, w: RW, h: RH, r: 26, z: 0.06, d: 0.028, res: 3, draw: (c, t) => {
+      const k = clamp(on(t, i)); field(c, RW, RH, { r: 26, on: k }); badge(c, ic, 20, 21, 62, k > 0.5 ? '#7430e8' : '#f1eff5', k > 0.5 ? '#fff' : '#8a8495');
+      text(c, name, 102, 49, 30, { w: 640, track: -0.035 }); text(c, n, 102, 80, 22, { fill: MUTE }); sw(c, RW - 100, 30, 78, k);
+    } }])) });
+    const pills = ROWS.map((_, i) => st.piece({ w: 118, h: 42, r: 21, k: K, d: 0.02, res: 3, bg: '#eceaf0', parent: p.part[`r${i}`], draw: (c) => text(c, 'Paused', 59, 28, 20, { w: 600, align: 'center', fill: '#6d6878' }), back: (c) => { c.fillStyle = '#16a45c'; c.fillRect(0, 0, 118, 42); text(c, 'Active', 59, 28, 21, { w: 640, align: 'center', fill: '#fff' }); } }));
+    const spill = st.halo({ size: 3.6, color: '#c9a2ff' }), finger = hand(s, 0.12);
+    return (t, wave) => {
+      s.put(p, { y: 0.01 * wave(1), rx: -0.02, ry: 0.01 * wave(1, 1) }); p.open(1);
+      ROWS.forEach((_, i) => {
+        const k = spring(t, AT[i] + 0.05, 0.9, 0.22) * off(t, i), m = p.part[`r${i}`], hit = clamp(1 - Math.abs(t - AT[i]) / 0.16), run = Math.exp(-(((t - 5.0 - i * 0.14) / 0.2) ** 2));
+        m.position.z += 0.17 * k - 0.05 * hit + 0.09 * run; m.position.x += 0.035 * k; m.rotation.y = -0.05 * k * (1 - clamp(k)) ;
+        const l = pills[i]; l.position.set((RW / 2 - 182) * K, 0, 0.026); const f = spring(t, AT[i] + 0.12, 0.8, 0.2) * off(t, i); l.rotation.x = PI * f; l.position.z += 0.1 * Math.sin(clamp(f) * PI);
+      });
+      spill.position.set(0.3, 0.1, -0.7); spill.set(0.25 * prog(t, AT[0], AT[3] + 0.3) * off(t, 1));
+      const x = 30 + RW - 60, y = (i) => 104 + i * 119 + 56; finger(p, t, [[0.95, x + 30, 300, 0.24], ...AT.map((a, i) => [a, x + 14, y(i), 0.12])], AT, 4.1);
     };
   },
 });
