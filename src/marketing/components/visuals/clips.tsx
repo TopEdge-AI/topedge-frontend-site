@@ -8,6 +8,7 @@
  */
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { mediaUrl } from '../../lib/media';
+import { filmPending, homeEdition } from '../../data/homeFeatureMedia';
 
 type Clip = {
   /** Base path without extension, e.g. /marketing/feature-clips/journeys/t1-3d */
@@ -46,10 +47,17 @@ const PAGES: Record<string, PageClips> = {
 export function clipFor(pageId: string, slot: string): Clip | null {
   const p = PAGES[pageId];
   if (!p) return null;
-  if (slot === 'h') return p.film ? { base: `${DIR}/home/${p.film}6`, phone: `${DIR}/home/${p.film}6-mobile` } : { base: `${DIR}/${p.dir}/h6`, phone: `${DIR}/${p.dir}/h6-m` };
+  if (slot === 'h') {
+    if (p.film) {
+      const base = `${DIR}/home/${p.film}${homeEdition(p.film)}`;
+      return { base, phone: `${base}-mobile` };
+    }
+    const base = `${DIR}/${p.dir}/h${filmPending(`${p.dir}/h`) ? 4 : 6}`;
+    return { base, phone: `${base}-m` };
+  }
   const n = Number(slot.slice(1));
   if (n < 1 || n > (slot[0] === 't' ? p.tiles : p.shows)) return null;
-  return { base: `${DIR}/${p.dir}/${slot}-3d`, square: slot[0] === 's' };
+  return { base: `${DIR}/${p.dir}/${slot}${filmPending(`${p.dir}/${slot}`) ? '' : '-3d'}`, square: slot[0] === 's' };
 }
 
 /**

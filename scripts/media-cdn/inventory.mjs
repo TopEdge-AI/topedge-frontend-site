@@ -46,13 +46,13 @@ for (const f of textFiles) {
 // 2. Home films.
 const hf = fs.readFileSync(path.join(root, 'src/marketing/data/homeFeatureMedia.ts'), 'utf8');
 const homeNames = [...hf.matchAll(/film\('([a-z-]+)'(?:, (\d+))?\)/g)];
-for (const [, n, ed = '6'] of homeNames) for (const suf of ['.mp4', '-mobile.mp4', '-poster.jpg', '-mobile-poster.jpg']) add(`/marketing/feature-clips/home/${n}${ed}${suf}`);
+for (const [, n] of homeNames) for (const ed of ['4', '5', '6']) for (const suf of ['.mp4', '-mobile.mp4', '-poster.jpg', '-mobile-poster.jpg']) add(`/marketing/feature-clips/home/${n}${ed}${suf}`);
 
 // 3. Feature clips.
 const clips = fs.readFileSync(path.join(root, 'src/marketing/components/visuals/clips.tsx'), 'utf8');
 for (const m of clips.matchAll(/'?([a-z-]+)'?: \{ dir: '([a-z]+)'(?:, film: '([a-z]+)')?, tiles: (\d+), shows: (\d+) \}/g)) {
   const dir = path.join(pub, 'marketing/feature-clips', m[2]);
-  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (/^(h6|[ts]\d-3d)[.-]/.test(f)) add(`/marketing/feature-clips/${m[2]}/${f}`);
+  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) if (/^(h\d|[ts]\d(-3d)?)[.-]/.test(f)) add(`/marketing/feature-clips/${m[2]}/${f}`);
 }
 
 const list = [...used].sort().map((p) => ({ path: p, bytes: fs.statSync(path.join(pub, p)).size }));
