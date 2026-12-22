@@ -1,3 +1,4 @@
+import BrandText from '../BrandText';
 import { ReactNode } from 'react';
 import ProofBadges from '../ProofBadges';
 import { FxCrumbs, type Crumb } from './Framed';
@@ -23,14 +24,16 @@ import '../../styles/journey-flow.css';
  * rather than rendering a half-matched span.
  */
 function renderAccent(title: string, accent?: string) {
-  if (!accent) return title;
+  if (!accent) return <BrandText>{title}</BrandText>;
   const i = title.indexOf(accent);
-  if (i < 0) return title;
+  if (i < 0) return <BrandText>{title}</BrandText>;
   return (
     <>
-      {title.slice(0, i)}
-      <span className="mkt-jh__hl">{accent}</span>
-      {title.slice(i + accent.length)}
+      <BrandText>{title.slice(0, i)}</BrandText>
+      <span className="mkt-jh__hl">
+        <BrandText>{accent}</BrandText>
+      </span>
+      <BrandText>{title.slice(i + accent.length)}</BrandText>
     </>
   );
 }

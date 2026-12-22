@@ -1,3 +1,4 @@
+import BrandText from '../components/BrandText';
 import { Link, Navigate } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
@@ -29,9 +30,11 @@ function withAccent(text: string, accent: string) {
   if (i < 0) return text;
   return (
     <>
-      {text.slice(0, i)}
-      <span className="mkt-hl">{text.slice(i, i + accent.length)}</span>
-      {text.slice(i + accent.length)}
+      <BrandText>{text.slice(0, i)}</BrandText>
+      <span className="mkt-hl">
+        <BrandText>{text.slice(i, i + accent.length)}</BrandText>
+      </span>
+      <BrandText>{text.slice(i + accent.length)}</BrandText>
     </>
   );
 }
@@ -111,7 +114,11 @@ export default function SeoTopicPage({ slug }: Props) {
                 withAccent(topic.h1, topic.h1Accent)
               ) : (
                 <>
-                  Shopify <span className="mkt-hl">WhatsApp integration</span> for Indian D2C stores
+                  <BrandText>Shopify</BrandText>{' '}
+                  <span className="mkt-hl">
+                    <BrandText>WhatsApp integration</BrandText>
+                  </span>{' '}
+                  for Indian D2C stores
                 </>
               )}
             </h1>

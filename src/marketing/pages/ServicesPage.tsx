@@ -1,3 +1,4 @@
+import BrandText from '../components/BrandText';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Check } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
@@ -118,8 +119,10 @@ export default function ServicesPage() {
               </ol>
             </nav>
             <h1 className="mkt-svc__title">
-              WhatsApp automation services for{' '}
-              <span className="mkt-svc__title-accent">Shopify stores in India</span>
+              <BrandText>WhatsApp automation services for</BrandText>{' '}
+              <span className="mkt-svc__title-accent">
+                <BrandText>Shopify stores in India</BrandText>
+              </span>
             </h1>
             <p className="mkt-svc__sub">
               Seven things we take responsibility for, from recovering abandoned carts and COD

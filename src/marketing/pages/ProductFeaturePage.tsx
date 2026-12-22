@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
+import BrandText from '../components/BrandText';
 import BrandWord from '../components/BrandWord';
 import DemoProductVideoFrame from '../components/home/demo/DemoProductVideoFrame';
 import {
@@ -192,7 +193,10 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
           </div>
           <header className="mkt-pf__hero-copy">
             <h1 className="mkt-pf__title">
-              {page.title} <span>{page.titleAccent}</span>
+              <BrandText>{page.title}</BrandText>{' '}
+              <span className="mkt-pf__accent">
+                <BrandText>{page.titleAccent}</BrandText>
+              </span>
             </h1>
             <p className="mkt-pf__sub">
               {page.subtitle.split('\n').map((line, i) => (

@@ -2536,12 +2536,28 @@ html .mkt-nav__actions .mkt-nav__cta {
    a homepage against. */
 .mkt-brandmark {
   display: inline-block;
-  width: 0.82em;
-  height: 0.82em;
-  margin-right: 0.17em;
-  vertical-align: -0.1em;
+  width: 0.92em;
+  height: 0.92em;
+  margin-right: 0.16em;
+  vertical-align: -0.13em;
   flex: none;
 }
+.mkt-brandmark--shopify { width: 0.98em; height: 0.98em; margin-right: 0.1em; vertical-align: -0.12em; }
+.mkt-brandmark--meta { object-fit: contain; }
+/* A logo and its name never split across two lines. */
+.mkt-brandword { white-space: nowrap; }
+/* The AI providers a store can bring a key from, overlapped like app icons. */
+.mkt-brandstack { display: inline-flex; margin: 0 0.24em 0 0.06em; vertical-align: -0.12em; }
+.mkt-brandstack img {
+  flex: none;
+  max-width: none;
+  width: 0.9em;
+  height: 0.9em;
+  border-radius: 24%;
+  background: #fff;
+  box-shadow: 0 0 0 0.045em #fff, 0 0.06em 0.16em rgb(11 9 16 / 0.22);
+}
+.mkt-brandstack img + img { margin-left: -0.08em; }
 
 /* Trailing variant, for a mark that follows its word rather than leads it. */
 .mkt-brandmark--after {

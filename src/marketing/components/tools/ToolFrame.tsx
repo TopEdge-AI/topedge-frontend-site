@@ -1,3 +1,4 @@
+import BrandText from '../BrandText';
 import { Fragment, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
@@ -21,14 +22,16 @@ type Crumb = { name: string; to?: string };
 
 /** Splits the H1 on its accent phrase; the text itself is never changed. */
 function withAccent(title: string, accent?: string) {
-  if (!accent) return title;
+  if (!accent) return <BrandText>{title}</BrandText>;
   const i = title.indexOf(accent);
-  if (i < 0) return title;
+  if (i < 0) return <BrandText>{title}</BrandText>;
   return (
     <>
-      {title.slice(0, i)}
-      <span className="mkt-toolpage__hl">{accent}</span>
-      {title.slice(i + accent.length)}
+      <BrandText>{title.slice(0, i)}</BrandText>
+      <span className="mkt-toolpage__hl">
+        <BrandText>{accent}</BrandText>
+      </span>
+      <BrandText>{title.slice(i + accent.length)}</BrandText>
     </>
   );
 }

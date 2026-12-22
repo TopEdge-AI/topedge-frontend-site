@@ -1,3 +1,4 @@
+import BrandText from '../components/BrandText';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, Check } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
@@ -187,8 +188,10 @@ export default function CustomersPage() {
             </nav>
 
             <h1 className="mkt-customers__title">
-              How Indian Shopify brands recover carts and confirm COD on{' '}
-              <span className="mkt-hl">WhatsApp</span>
+              <BrandText>How Indian Shopify brands recover carts and confirm COD on</BrandText>{' '}
+              <span className="mkt-hl">
+                <BrandText>WhatsApp</BrandText>
+              </span>
             </h1>
 
             <div className="mkt-customers__actions">

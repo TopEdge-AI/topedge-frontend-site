@@ -167,7 +167,7 @@
   letter-spacing: -0.05em;
   text-wrap: balance;
 }
-.mkt-pf__title > span:not(.mkt-pf__brand) { color: var(--grey); }
+.mkt-pf__title > span:not(.mkt-pf__brand, .mkt-brandword) { color: var(--grey); }
 .mkt-pf__sub {
   max-width: 36rem;
   margin: 1.15rem 0 0;

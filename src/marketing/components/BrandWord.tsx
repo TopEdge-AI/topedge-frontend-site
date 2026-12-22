@@ -14,7 +14,8 @@
  */
 const MARKS = {
   whatsapp: '/platforms/whatsapp-badge.svg',
-  shopify: '/platforms/shopify.svg',
+  shopify: '/platforms/shopify-rich.svg',
+  meta: '/brand/meta-mark.webp',
 } as const;
 
 export type BrandPlatform = keyof typeof MARKS;
@@ -33,11 +34,11 @@ export default function BrandWord({
   return (
     <>
       <img
-        className={small ? 'mkt-brandmark mkt-brandmark--sm' : 'mkt-brandmark'}
+        className={`mkt-brandmark mkt-brandmark--${platform}${small ? ' mkt-brandmark--sm' : ''}`}
         src={MARKS[platform]}
         alt=""
-        width={24}
-        height={24}
+        width={48}
+        height={48}
         decoding="async"
         aria-hidden
       />
