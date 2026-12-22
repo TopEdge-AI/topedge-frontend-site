@@ -316,7 +316,7 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
         },
       };
     };
-    return { pose, paint, word, duration: dur, start, still, samples: (t, n) => Math.round(clamp(speed(wrap(t)) * 0.8, n, n * 3)) };
+    return { pose, paint, word, duration: dur, start, still, samples: (t, n) => Math.round(clamp(speed(wrap(t)) * 0.8, n, n * 2.2)) };
   };
   return play;
 }

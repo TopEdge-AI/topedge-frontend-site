@@ -32,8 +32,8 @@ const FINISH = /* glsl */ `
   float hash(vec2 p){ vec3 q = fract(vec3(p.xyx) * .1031); q += dot(q, q.yzx + 33.33 + seed); return fract((q.x + q.y) * q.z); }
   void main(){
     vec3 c = texture2D(map, vUv).rgb;
-    if (bloom > 0.) { vec3 b = vec3(0.); for (int i = 0; i < 8; i++) { float a = float(i) * .7854; vec2 o = vec2(cos(a), sin(a)) / size;
-      b += textureLod(glow, vUv + o * 5., 1.).rgb * .05 + textureLod(glow, vUv + o * 18., 3.).rgb * .045 + textureLod(glow, vUv + o * 60., 5.).rgb * .03; } c += b * bloom; }
+    if (bloom > 0. && dot(textureLod(glow, vUv, 5.).rgb, vec3(1.)) > .0015) { vec3 b = vec3(0.); for (int i = 0; i < 8; i++) { float a = float(i) * .7854; vec2 o = vec2(cos(a), sin(a)) / size;
+      b += textureLod(glow, vUv + o * 5., 0.).rgb * .05 + textureLod(glow, vUv + o * 18., 2.).rgb * .045 + textureLod(glow, vUv + o * 60., 4.).rgb * .03; } c += b * bloom; }
     vec2 q = vUv - .5; c *= 1. - vignette * smoothstep(.25, .95, dot(q, q) * 2.2);
     c = neutral(c);
     c = mix(c * 12.92, 1.055 * pow(max(c, 0.), vec3(1. / 2.4)) - .055, step(.0031308, c));
@@ -93,11 +93,11 @@ export class Engine {
     });
     this.adder = quad(this.addMat);
     // Light that spills: only what is brighter than white.
-    this.halo = new THREE.WebGLRenderTarget(w >> 1, h >> 1, { type: THREE.HalfFloatType, depthBuffer: false, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
+    this.halo = new THREE.WebGLRenderTarget(w >> 2, h >> 2, { type: THREE.HalfFloatType, depthBuffer: false, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
     this.bright = quad((this.brightMat = new THREE.ShaderMaterial({ uniforms: { map: { value: this.film.texture } }, vertexShader: QUAD, depthTest: false, depthWrite: false,
       fragmentShader: 'varying vec2 vUv; uniform sampler2D map; void main(){ vec3 c = texture2D(map, vUv).rgb; float m = max(c.r, max(c.g, c.b)); gl_FragColor = vec4(c * smoothstep(1.02, 1.6, m), 1.); }' })));
     // What a pane of frosted glass sees: the scene behind it, blurred by its mip chain.
-    this.behind = new THREE.WebGLRenderTarget(w * 2, h * 2, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
+    this.behind = new THREE.WebGLRenderTarget(Math.round(w * 1.25), Math.round(h * 1.25), { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
     this.glass = [];
     this.finMat = new THREE.ShaderMaterial({
       uniforms: { map: { value: this.film.texture }, glow: { value: this.halo.texture }, bloom: { value: 0 }, seed: { value: 0 }, vignette: { value: 0.22 }, size: { value: new THREE.Vector2(w, h) } },

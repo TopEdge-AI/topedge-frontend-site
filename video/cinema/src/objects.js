@@ -22,7 +22,7 @@ export function rounded(w, h, r) {
 
 /** Flat rounded face with 0..1 UVs. */
 export function face(w, h, r) {
-  const g = new THREE.ShapeGeometry(rounded(w, h, r), 20);
+  const g = new THREE.ShapeGeometry(rounded(w, h, r), 12);
   const p = g.attributes.position, uv = g.attributes.uv;
   for (let i = 0; i < p.count; i++) uv.setXY(i, p.getX(i) / w + 0.5, p.getY(i) / h + 0.5);
   return g;
@@ -30,7 +30,7 @@ export function face(w, h, r) {
 
 export function block(w, h, d, r, bevel) {
   const g = new THREE.ExtrudeGeometry(rounded(w - bevel * 2, h - bevel * 2, Math.max(r - bevel, 0.001)), {
-    depth: d - bevel * 2, bevelEnabled: true, bevelThickness: bevel, bevelSize: bevel, bevelSegments: 6, curveSegments: 20,
+    depth: d - bevel * 2, bevelEnabled: true, bevelThickness: bevel, bevelSize: bevel, bevelSegments: 3, curveSegments: 9,
   });
   g.translate(0, 0, -d / 2 + bevel);
   return g;

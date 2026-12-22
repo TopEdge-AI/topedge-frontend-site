@@ -4,7 +4,7 @@
 const { chromium } = require('playwright');
 const { execFile, execFileSync } = require('child_process');
 const fs = require('fs'), path = require('path');
-const FPS = Number(process.env.FPS || 30), SAMPLES = Number(process.env.SAMPLES || 12), WORKERS = Number(process.env.WORKERS || 4);
+const FPS = Number(process.env.FPS || 24), SAMPLES = Number(process.env.SAMPLES || 10), WORKERS = Number(process.env.WORKERS || 4);
 // A frozen build, so editing films while the queue runs cannot reload a page mid-render.
 const PORT = Number(process.env.PORT || 5196);
 const dist = path.join(process.argv[2], 'build'), http = require('http');
