@@ -89,7 +89,7 @@ export function studio(engine, s) {
       fragmentShader: `varying vec3 vN, vV, vP; uniform sampler2D behind; uniform vec2 size, half_; uniform float frost, wash; uniform vec3 tint;
         void main(){
           vec3 n = normalize(vN), v = normalize(vV); vec2 uv = gl_FragCoord.xy / size - n.xy * .07;
-          vec3 c = vec3(0.); for (int i = 0; i < 12; i++) { float a = float(i) * 2.399963, q = sqrt((float(i) + .5) / 12.); c += textureLod(behind, uv + vec2(cos(a), sin(a)) * q * .008 * frost, frost).rgb; } c /= 12.;
+          vec3 c = vec3(0.); for (int i = 0; i < 12; i++) { float a = float(i) * 2.399963, q = sqrt((float(i) + .5) / 12.); c += textureLod(behind, uv + vec2(cos(a), sin(a)) * q * .0014 * exp2(frost * .85), frost).rgb; } c /= 12.;
           float f = pow(1. - max(dot(n, v), 0.), 3.); vec3 l = normalize(vec3(-.45, .75, .5)), m = normalize(vec3(.8, -.35, .4)); vec3 rf = reflect(-v, n);
           float rim = smoothstep(.0, 1., f) * .9 + pow(max(dot(rf, l), 0.), 26.) * 1.5 + pow(max(dot(rf, m), 0.), 18.) * .55;
           vec2 g = vP.xy / half_; float sheen = smoothstep(-.9, 1.1, g.y * .7 - g.x * .55) * .55 + .45;

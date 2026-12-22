@@ -80,7 +80,7 @@ export default film({
 
     // ---- the glass
     const brain = new s.Group(); s.stage.add(brain);
-    const glass = st.pane({ w: 0.98, h: 0.98, r: 0.27, d: 0.15, frost: 2.3, tint: '#c9b2ff', wash: 0.2, parent: brain });
+    const glass = st.pane({ w: 0.98, h: 0.98, r: 0.27, d: 0.15, frost: 4, tint: '#c9b2ff', wash: 0.2, parent: brain });
     const mark = st.decal({ w: 300, h: 300, k: 0.0024, res: 3, light: 1, parent: glass, draw: (c) => c.drawImage(art.wave, 14, 14, 272, 272) });
     const aura = st.halo({ size: 3.4, color: '#a66bff' });
     const docs = DOCS.map(([title, a, b], i) => st.piece({ w: 430, h: 300, r: 28, k: 0.0022, d: 0.018, res: 2.6, draw: (c) => {

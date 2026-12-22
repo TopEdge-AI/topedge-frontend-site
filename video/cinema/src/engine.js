@@ -97,7 +97,7 @@ export class Engine {
     this.bright = quad((this.brightMat = new THREE.ShaderMaterial({ uniforms: { map: { value: this.film.texture } }, vertexShader: QUAD, depthTest: false, depthWrite: false,
       fragmentShader: 'varying vec2 vUv; uniform sampler2D map; void main(){ vec3 c = texture2D(map, vUv).rgb; float m = max(c.r, max(c.g, c.b)); gl_FragColor = vec4(c * smoothstep(1.02, 1.6, m), 1.); }' })));
     // What a pane of frosted glass sees: the scene behind it, blurred by its mip chain.
-    this.behind = new THREE.WebGLRenderTarget(w >> 1, h >> 1, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
+    this.behind = new THREE.WebGLRenderTarget(w * 2, h * 2, { type: THREE.HalfFloatType, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter });
     this.glass = [];
     this.finMat = new THREE.ShaderMaterial({
       uniforms: { map: { value: this.film.texture }, glow: { value: this.halo.texture }, bloom: { value: 0 }, seed: { value: 0 }, vignette: { value: 0.22 }, size: { value: new THREE.Vector2(w, h) } },

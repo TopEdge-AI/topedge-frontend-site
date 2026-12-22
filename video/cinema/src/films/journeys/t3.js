@@ -49,7 +49,7 @@ export default film({
     const spill = st.halo({ size: 4.6, color: '#1fe287' });
     // Meta's review: a pane of glass that reads the message top to bottom
     const lens = new s.Group(); s.stage.add(lens);
-    const glass = st.pane({ w: 1.56, h: 0.36, r: 0.13, d: 0.07, frost: 0.2, tint: '#dbe9ff', wash: 0.03, parent: lens });
+    const glass = st.pane({ w: 1.56, h: 0.36, r: 0.13, d: 0.07, frost: 1.35, tint: '#dbe9ff', wash: 0.03, parent: lens });
     const beam = st.decal({ w: 600, h: 60, k: 0.0025, res: 2, light: 1.9, parent: lens, draw: (c) => { const g = c.createLinearGradient(0, 0, 600, 0); g.addColorStop(0, 'rgba(90,160,255,0)'); g.addColorStop(0.5, 'rgba(120,180,255,1)'); g.addColorStop(1, 'rgba(90,160,255,0)'); c.fillStyle = g; c.beginPath(); c.roundRect(20, 26, 560, 7, 4); c.fill(); } });
     const meta = st.piece({ w: 96, h: 96, r: 30, k: 0.00262, d: 0.05, parent: lens, draw: (c) => c.drawImage(art.meta, 18, 18, 60, 60) });
     const f = s.finger({ size: 0.13 });
