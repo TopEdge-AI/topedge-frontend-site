@@ -1,3 +1,4 @@
+import BrandText from '../marketing/components/BrandText';
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import MarketingSEO from '../marketing/components/MarketingSEO';
@@ -111,7 +112,7 @@ export default function Contact() {
               </ol>
             </nav>
             <h1 className="mkt-contact__title">
-              Message us where you already{' '}
+              <BrandText>Message us where you already</BrandText>{' '}
               <span className="mkt-contact__title-accent">message everyone</span>
             </h1>
             <p className="mkt-contact__sub">

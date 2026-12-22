@@ -1,3 +1,4 @@
+import BrandText from '../components/BrandText';
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
@@ -128,7 +129,7 @@ export default function PartnersPage() {
                 For agencies, freelancers and creators who work with Shopify brands
               </p>
               <h1 className="pk-hero__title">
-                <span className="pk-hero__line">Recommend TopEdge AI.</span>
+                <span className="pk-hero__line"><BrandText>Recommend TopEdge AI.</BrandText></span>
                 <br />
                 <span className="pk-hero__accent">Earn {PARTNER_RATE_RANGE},</span>
                 <br />

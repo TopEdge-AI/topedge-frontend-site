@@ -5,31 +5,21 @@
 
 .mkt-pwall__grid {
   display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  grid-auto-rows: clamp(4.75rem, 9vw, 7rem);
   gap: 10px;
   margin: 0;
   padding: 4px 0;
   list-style: none;
-  /* Fade only the outer ring of tiles (as on babylovegrowth.ai), so the real
-     tiles in the middle keep full ink. Two linear masks, intersected. */
-  -webkit-mask-image:
-    linear-gradient(to right, transparent 0, #000 13%, #000 87%, transparent 100%),
-    linear-gradient(to bottom, transparent 0, #000 18%, #000 82%, transparent 100%);
-  -webkit-mask-composite: source-in;
-  mask-image:
-    linear-gradient(to right, transparent 0, #000 13%, #000 87%, transparent 100%),
-    linear-gradient(to bottom, transparent 0, #000 18%, #000 82%, transparent 100%);
-  mask-composite: intersect;
 }
 
 .mkt-pwall__grid > li {
   min-width: 0;
-  aspect-ratio: 1;
 }
 
 .mkt-pwall__grid > li.mkt-pwall__cell--wide {
   grid-column: span 2;
-  aspect-ratio: auto;
 }
 
 .mkt-pwall-tile {
@@ -436,3 +426,23 @@
     gap: 5px;
   }
 }
+
+/* Owner, 22 Dec 2026: a full wall. Every logo we have, larger and in its own colour, and
+   the review source sits on the face it belongs to, not in the corner of the cell. */
+.mkt-pwall-tile--customer img { max-width: 78%; max-height: 52px; }
+.mkt-pwall-tile--customer img[src*='ecom'] { max-height: 40px; border-radius: 9px; }
+.mkt-pwall-tile.mkt-pwall-tile--review { background: #f8f7fa; }
+.mkt-pwall-tile--review .mkt-pwall-tile__badge { right: calc(50% - 34px); bottom: calc(50% - 32px); width: 22px; height: 22px; }
+.mkt-pwall-tile--review .mkt-pwall-tile__badge svg { width: 13px; height: 13px; }
+.mkt-pwall-card__logo:has(img) { width: 64px; height: 40px; }
+.mkt-pwall-card__logo img { max-width: 54px; max-height: 32px; }
+.mkt-pwall-card__name { font-size: 0.9375rem; letter-spacing: -0.025em; }
+.mkt-pwall-card__src { font-size: 0.8125rem; }
+.mkt-pwall-card__quote { font-size: 0.875rem; }
+.mkt-pwall-section, .fr .mkt-pwall-section { width: min(100% - 2rem, 62rem); }
+@media (max-width: 767px) {
+  .mkt-pwall__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .mkt-pwall-tile--filler { display: none; }
+}
+
+.mkt-pwall-tile--platform > svg { width: 34px; height: 34px; }

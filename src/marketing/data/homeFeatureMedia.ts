@@ -67,20 +67,17 @@ export const CRM_BENTO = {
     titleLead: 'Orders &',
     titleAccent: 'care',
     body: 'Track shipments and warranty claims without leaving WhatsApp.',
-    image: '/1.webp?v=20260921lcp',
   },
   profiles: {
     id: 'profiles',
     titleLead: 'Customer',
     titleAccent: 'profiles',
     body: 'Live carts, order value and recovery status in one table.',
-    image: '/2.webp?v=20260921lcp',
   },
   stock: {
     id: 'stock',
     titleLead: 'Live',
     titleAccent: 'stock',
     body: 'SKU availability and low-stock alerts, synced from Shopify.',
-    image: '/3.webp?v=20260921lcp',
   },
 } as const;

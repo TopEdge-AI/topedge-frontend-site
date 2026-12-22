@@ -11,6 +11,8 @@ import {
   planFeatureKicker,
   planPricing,
 } from '../../lib/billingCatalog';
+import { SETUP_OFFER } from '../../data/setupOffer';
+import SetupOffer from './SetupOffer';
 import CycleToggle from './CycleToggle';
 import PriceRoll from './PriceRoll';
 
@@ -192,6 +194,9 @@ function PlanCard({ plan, cycle, fits }: { plan: CatalogPlan; cycle: BillingCycl
       >
         <CtaFace slug={slug} label={`Choose ${plan.displayName}`} />
       </Link>
+      <p className="mkt-plan__setup">
+        End-to-end setup <s>{SETUP_OFFER.price}</s> <b>Free</b>
+      </p>
       <PlanLimits kicker={planFeatureKicker(slug)} rows={planLimits(plan)} />
     </article>
   );
@@ -246,6 +251,7 @@ export default function PlanGrid({
           <PlanCard key={plan.slug} plan={plan} cycle={cycle} fits={i === index ? orders : undefined} />
         ))}
       </div>
+      <SetupOffer />
       <TrialRow />
       {footnote ? <div className="mkt-pricing__footnote">{footnote}</div> : null}
     </div>

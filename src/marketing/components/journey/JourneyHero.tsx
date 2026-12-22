@@ -29,11 +29,11 @@ function renderAccent(title: string, accent?: string) {
   if (i < 0) return <BrandText>{title}</BrandText>;
   return (
     <>
-      <BrandText>{title.slice(0, i)}</BrandText>
+      <BrandText context={title}>{title.slice(0, i)}</BrandText>
       <span className="mkt-jh__hl">
-        <BrandText>{accent}</BrandText>
+        <BrandText context={title}>{accent}</BrandText>
       </span>
-      <BrandText>{title.slice(i + accent.length)}</BrandText>
+      <BrandText context={title}>{title.slice(i + accent.length)}</BrandText>
     </>
   );
 }

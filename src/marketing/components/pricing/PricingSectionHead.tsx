@@ -1,3 +1,4 @@
+import BrandText from '../BrandText';
 import { ReactNode } from 'react';
 import { cn } from '@/lib/utils';
 
@@ -33,11 +34,11 @@ export default function PricingSectionHead({
         id={id}
         className={cn('mkt-psec__title', Tag === 'h1' && 'mkt-psec__title--hero')}
       >
-        {title}
+        {Tag === 'h1' ? <BrandText>{title}</BrandText> : title}
         {highlight ? (
           <>
             {' '}
-            <span className="mkt-psec__hl">{highlight}</span>
+            <span className="mkt-psec__hl">{Tag === 'h1' ? <BrandText context={`${title} ${highlight}`}>{highlight}</BrandText> : highlight}</span>
           </>
         ) : null}
       </Tag>

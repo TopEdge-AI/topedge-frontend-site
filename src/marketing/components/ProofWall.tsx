@@ -2,7 +2,8 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, typ
 import clsx from 'clsx';
 import { SiMeta, SiWhatsapp } from 'react-icons/si';
 import raw from '../data/socialProof.json';
-import { TRUSTPILOT_QUOTES } from '../data/socialProof';
+import trustBrands from '../data/trustBrands.json';
+import { PRODUCT_HUNT, TRUSTPILOT, TRUSTPILOT_QUOTES } from '../data/socialProof';
 import { ProductHuntMark } from './ProductHuntProof';
 import '../styles/proof-wall.css';
 
@@ -28,9 +29,9 @@ type Tile =
   | { id: string; kind: 'customer'; label: string; logo: string; wide?: boolean }
   | { id: string; kind: 'platform'; label: string; detail: string; href?: string; icon: ReactNode; tone?: string };
 
+/** Every brand logo on the site (trustBrands.json), then the merchants who are only on this wall. */
 const WALL_LOGOS = [
-  { name: 'Delitech Smart Home', logo: '/trust/delitech-color.png' },
-  { name: 'Apex Light', logo: '/trust/apex-color.png' },
+  ...trustBrands.map((b) => ({ name: b.name, logo: b.src })),
   { name: 'ajeeb', logo: '/trust/ajeeb-black.png' },
   { name: 'Ecom', logo: '/trust/ecom-black.png' },
   { name: 'Oleez Online', logo: '/trust/oleez-black.png' },
@@ -90,22 +91,23 @@ function buildTiles(): Tile[] {
     tone: ['violet', 'peach', 'mint'][i % 3],
   }));
   const customers: Tile[] = WALL_LOGOS.map((c, i) => ({ id: `customer-${i}`, kind: 'customer', label: c.name, logo: c.logo, wide: true }));
-  const shopify: Tile = { id: 'shopify', kind: 'platform', label: 'Shopify App Store', detail: 'Available on the Shopify App Store', icon: <ShopifyBag /> };
+  const shopify: Tile = { id: 'shopify', kind: 'platform', label: 'Shopify App Store', detail: 'Available on the Shopify App Store', icon: <ShopifyBag size={34} /> };
   const whatsapp: Tile = { id: 'wa', kind: 'platform', label: 'WhatsApp Business Platform', detail: 'Sends through the official WhatsApp Cloud API', icon: <SiWhatsapp size={20} color="#25D366" aria-hidden /> };
   const meta: Tile = { id: 'meta', kind: 'platform', label: 'Meta Business Partner', detail: 'Approved Meta Business Partner', icon: <SiMeta size={20} color="#0866FF" aria-hidden /> };
 
-  let f = 0;
-  const filler = (): Tile => ({ id: `f-${f++}`, kind: 'filler' });
-  const R = (n: number) => reviewers[n] || filler();
-  const C = (n: number) => customers[n] || filler();
-  // 7 columns x 6 rows; the outer ring fades. Same layout as the sign-in wall.
+  const trustpilot: Tile = { id: 'tp', kind: 'platform', label: 'Trustpilot', detail: `${TRUSTPILOT.score} out of 5 from ${TRUSTPILOT.reviews} reviews`, icon: <TrustpilotStar size={30} /> };
+  const productHunt: Tile = { id: 'ph', kind: 'platform', label: 'Product Hunt', detail: `${PRODUCT_HUNT.rating} out of 5 from ${PRODUCT_HUNT.reviews} reviews`, icon: <ProductHuntMark size={30} /> };
+  const topedge: Tile = { id: 'te', kind: 'platform', label: 'TopEdge AI', detail: 'Built in Ahmedabad for Shopify brands', icon: <img src="/brand-mark-56.png" alt="" aria-hidden="true" width={34} height={34} loading="lazy" decoding="async" /> };
+  const filler = (n: number): Tile => ({ id: `f-${n}`, kind: 'filler' });
+  const R = (n: number) => reviewers[n] || filler(n);
+  const C = (n: number) => customers[n] || filler(100 + n);
+  // 8 columns x 5 rows, no empty cells: 12 logos (2 cells each), 10 reviews, 6 platforms.
   return [
-    filler(), R(3), filler(), R(7), filler(), R(9), filler(),
-    filler(), R(0), C(0), R(4), filler(), filler(),
-    R(5), shopify, filler(), C(1), R(1), filler(),
-    filler(), C(2), filler(), R(2), whatsapp, R(8),
-    filler(), C(3), meta, C(4), filler(),
-    filler(), filler(), R(6), filler(), filler(), filler(), filler(),
+    R(3), C(0), C(1), R(7), C(2),
+    C(3), R(0), shopify, C(4), R(4), R(9),
+    R(5), C(5), R(1), whatsapp, C(6), trustpilot,
+    C(7), R(8), topedge, C(8), meta, R(2),
+    productHunt, C(9), C(10), R(6), C(11),
   ];
 }
 
@@ -231,7 +233,7 @@ export default function ProofWall({
             const content =
               tile.kind === 'review' ? (
                 <>
-                  <Avatar seed={tile.label} size={46} />
+                  <Avatar seed={tile.label} size={56} />
                   <span className="mkt-pwall-tile__badge" aria-hidden>
                     {tile.source === 'productHunt' ? <ProductHuntMark size={10} /> : <TrustpilotStar size={9} />}
                   </span>

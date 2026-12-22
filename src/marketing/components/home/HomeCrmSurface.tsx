@@ -1,6 +1,12 @@
+import '../../styles/crm-scenes.css';
 import { CRM_BENTO } from '../../data/homeFeatureMedia';
+import { OrdersScene, ProfileScene, StockScene } from './CrmScenes';
 
-const TILES = [CRM_BENTO.orders, CRM_BENTO.profiles, CRM_BENTO.stock];
+const TILES = [
+  { ...CRM_BENTO.orders, Scene: OrdersScene },
+  { ...CRM_BENTO.profiles, Scene: ProfileScene },
+  { ...CRM_BENTO.stock, Scene: StockScene },
+];
 
 /** Orders, profiles and stock beside the chat. */
 export default function HomeCrmSurface() {
@@ -14,16 +20,9 @@ export default function HomeCrmSurface() {
           <p className="hp-sub">Nobody opens Shopify admin to answer a customer.</p>
         </header>
         <div className="hp-crm__tiles">
-          {TILES.map((tile) => (
+          {TILES.map(({ Scene, ...tile }) => (
             <article key={tile.id} className="hp-crm__tile">
-              <img
-                src={tile.image}
-                alt={`TopEdge AI ${tile.titleLead} ${tile.titleAccent} product screenshot`}
-                width={1400}
-                height={1400}
-                loading="lazy"
-                decoding="async"
-              />
+              <Scene />
               <h3 className="hp-h3">
                 {tile.titleLead} {tile.titleAccent}
               </h3>

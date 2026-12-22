@@ -1,3 +1,4 @@
+import BrandText from '../marketing/components/BrandText';
 import { useLayoutEffect, useMemo, useRef } from 'react';
 import { faqAnswerParagraphs } from '../data/faqHtml';
 import { useParams, Link, Navigate } from 'react-router-dom';
@@ -254,7 +255,9 @@ export default function BlogPost() {
                   </ol>
                 </nav>
 
-                <h1 className="mkt-blog-title">{post.title}</h1>
+                <h1 className="mkt-blog-title">
+                  <BrandText>{post.title}</BrandText>
+                </h1>
                 <p className="mkt-blog-lede">{post.description}</p>
 
                 <div className="mkt-blog-meta">

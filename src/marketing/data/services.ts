@@ -174,7 +174,7 @@ export const SERVICE_FAQS = [
   {
     question: 'Is this a managed service or software I run myself?',
     answer:
-      'It is software you run yourself, with guided onboarding. You connect Shopify and your own Meta WhatsApp Cloud API credentials, and your number and Meta assets stay in your name. There is no agency retainer and no implementation fee.',
+      'It is software you run yourself, with guided onboarding. You connect Shopify and your own Meta WhatsApp Cloud API credentials, and your number and Meta assets stay in your name. There is no agency retainer and no implementation fee: our team does the first end-to-end setup with you, free on every plan.',
   },
   {
     question: 'What does WhatsApp automation cost in India?',

@@ -468,11 +468,6 @@
   padding-inline: clamp(1.25rem, 3vw, 2.5rem);
 }
 
-@media (min-width: 1280px) {
-  .mkt-blog-article .mkt-blog-shell {
-    padding-inline: 0;
-  }
-}
 
 .mkt-blog-hero {
   padding-top: var(--mkt-nav-h, 4.5rem);

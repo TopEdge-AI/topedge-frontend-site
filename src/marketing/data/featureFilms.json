@@ -47,9 +47,9 @@
     },
     "tracking-pixel": {
       "page": "/features/analytics",
-      "src": "/marketing/feature-clips/home/pixel5.mp4",
-      "poster": "/marketing/feature-clips/home/pixel5-poster.jpg",
-      "duration": "PT16S",
+      "src": "/marketing/feature-clips/home/pixel6.mp4",
+      "poster": "/marketing/feature-clips/home/pixel6-result.jpg",
+      "duration": "PT13.5S",
       "uploadDate": "2026-12-22",
       "name": "The Shopify visitor tracking pixel in TopEdge AI",
       "description": "A silent film of TopEdge AI tracking pixel: an anonymous visitor views a shirt and adds it to cart, a WhatsApp number at checkout identifies her, and a message about that shirt arrives."
@@ -92,9 +92,9 @@
     },
     "profit-loss": {
       "page": "/features/profit-loss",
-      "src": "/marketing/feature-clips/home/profit4.mp4",
-      "poster": "/marketing/feature-clips/home/profit4-poster.jpg",
-      "duration": "PT16S",
+      "src": "/marketing/feature-clips/home/profit6.mp4",
+      "poster": "/marketing/feature-clips/home/profit6-result.jpg",
+      "duration": "PT14S",
       "uploadDate": "2026-12-22",
       "name": "Shopify profit and loss for India in TopEdge AI",
       "description": "A silent film of TopEdge AI profit and costs: revenue with product, delivery, marketing, return and fee costs taken off one by one, down to the net profit."

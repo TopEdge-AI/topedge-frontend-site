@@ -1,3 +1,4 @@
+import BrandText from '../marketing/components/BrandText';
 import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, BadgeCheck, LineChart, Megaphone, MessagesSquare, Workflow, Users } from 'lucide-react';
@@ -124,7 +125,9 @@ export default function About() {
             <h1 id="about-title" className="mkt-about2__h1">
               Built in Ahmedabad,
               <br />
-              <span className="mkt-hl">for Shopify brands.</span>
+              <span className="mkt-hl">
+                <BrandText>for Shopify brands.</BrandText>
+              </span>
             </h1>
             <div className="mkt-about2__body">
               <p>

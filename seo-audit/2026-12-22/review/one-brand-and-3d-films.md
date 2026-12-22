@@ -30,3 +30,13 @@ WhatsApp, Shopify, Meta and AI provider logos sit in front of those words in fea
 
 ## Owner decision
 /partners shows 799.80 rupees as an example commission. That is 20% of the price including GST, while the page says commission is before GST (about 678 rupees). This was there before; it was not changed.
+
+## Added later the same day (owner request)
+| Change | Check |
+|---|---|
+| /pricing: "End-to-end setup, Free" with 10,000 rupees struck through, one-time, on every plan; new FAQ "Is setup included?" | Confirm it applies to every plan and that 10,000 is a price you really charge |
+| /services FAQ 1 | now says our team does the first setup free on every plan |
+| Home, pricing, customers review wall | 12 brand logos and all 10 published reviews; no new review was written |
+| Home product panels | drawn in code; people, orders and stock counts are examples |
+| Products menu | one-line descriptions, Meta Manager added |
+| Titles on every page and blog post | logos or one subject icon; words unchanged |

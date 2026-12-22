@@ -193,9 +193,9 @@ function ProductFeatureView({ page }: { page: ProductPage }) {
           </div>
           <header className="mkt-pf__hero-copy">
             <h1 className="mkt-pf__title">
-              <BrandText>{page.title}</BrandText>{' '}
+              <BrandText context={`${page.title} ${page.titleAccent}`}>{page.title}</BrandText>{' '}
               <span className="mkt-pf__accent">
-                <BrandText>{page.titleAccent}</BrandText>
+                <BrandText context={`${page.title} ${page.titleAccent}`}>{page.titleAccent}</BrandText>
               </span>
             </h1>
             <p className="mkt-pf__sub">

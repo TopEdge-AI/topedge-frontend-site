@@ -410,3 +410,40 @@
   .mkt-plan__fits, .mkt-plan__cta, .mkt-plan__cta-arrow, .mkt-cycle__btn { transition: none; }
   .mkt-price__slot-track { transform: none !important; }
 }
+
+/* ---------- Free end-to-end setup (owner, 22 Dec 2026) ---------- */
+.mkt-plan .mkt-plan__setup {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: stretch;
+  justify-content: center;
+  max-width: none;
+  margin: 0.75rem 0 0;
+  padding: 0.6rem 0.85rem;
+  border-radius: 12px;
+  background: #e9f8ef;
+  color: #17131f;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+.mkt-plan__setup s { color: #625e6b; font-weight: 450; }
+.mkt-plan__setup b { color: #126a35; font-weight: 600; }
+.mkt-setup { padding: 1.9rem 2rem 2rem; border-top: 1px solid var(--fx-line); border-bottom: 1px solid var(--fx-line); background: linear-gradient(180deg, #f2fbf5, #fff); }
+.mkt-setup__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 2rem; }
+.mkt-setup__title { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.05em; color: var(--mkt-ink); }
+.mkt-setup__title span { color: var(--hl-fg); }
+.mkt-setup__price { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.65rem; margin: 0; color: var(--fx-muted); }
+.mkt-setup__price b { padding: 0.25rem 0.9rem; border-radius: 99px; background: #15803d; color: #fff; font-size: 1.125rem; font-weight: 600; letter-spacing: -0.03em; }
+.mkt-setup__price s { font-size: 1.25rem; font-weight: 500; letter-spacing: -0.04em; }
+.mkt-setup__steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin: 1.6rem 0 0; padding: 0; list-style: none; }
+.mkt-setup__steps img { width: 34px; height: 34px; object-fit: contain; }
+.mkt-setup__steps h3 { margin: 0.75rem 0 0.2rem; font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.035em; color: var(--mkt-ink); }
+.mkt-setup__steps p { margin: 0; color: var(--fx-muted); font-size: 0.9375rem; line-height: 1.45; }
+@media (max-width: 859px) {
+  .mkt-setup__steps { grid-template-columns: 1fr 1fr; gap: 1.4rem 1.1rem; }
+}
+@media (max-width: 767px) {
+  .mkt-setup { padding: 1.6rem 1.25rem; }
+}

@@ -30,11 +30,11 @@ function withAccent(text: string, accent: string) {
   if (i < 0) return text;
   return (
     <>
-      <BrandText>{text.slice(0, i)}</BrandText>
+      <BrandText context={text}>{text.slice(0, i)}</BrandText>
       <span className="mkt-hl">
-        <BrandText>{text.slice(i, i + accent.length)}</BrandText>
+        <BrandText context={text}>{text.slice(i, i + accent.length)}</BrandText>
       </span>
-      <BrandText>{text.slice(i + accent.length)}</BrandText>
+      <BrandText context={text}>{text.slice(i + accent.length)}</BrandText>
     </>
   );
 }

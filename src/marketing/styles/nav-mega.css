@@ -300,3 +300,18 @@ html .mkt-nav .mkt-nav__mobile-item:focus-visible .mkt-nav__mobile-item-icon {
   transform: none;
   box-shadow: none;
 }
+
+/* Owner, 22 Dec 2026: rows on one grid. Every row is a name and one line, the icon
+   sits level with them, and the three columns and the card end on the same line. */
+@media (min-width: 1024px) {
+  html .mkt-nav .mkt-nav__mega-cols { align-items: stretch; }
+  html .mkt-nav .mkt-nav__mega-promo { align-self: stretch; }
+  html .mkt-nav .mkt-nav__mega-promo-cta { margin-top: auto; }
+  html .mkt-nav .mkt-nav__mega-link { min-height: 60px; }
+  html .mkt-nav .mkt-nav__mega-link-desc { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* Keyboard focus on the logo: a soft brand ring, never the browser's blue box. A
+   mouse click leaves no ring at all. */
+html .mkt-nav .mkt-nav__brand { border-radius: 14px; outline: none; }
+html .mkt-nav .mkt-nav__brand:focus-visible { box-shadow: 0 0 0 4px #fff, 0 0 0 6px rgb(124 58 237 / 0.55); }

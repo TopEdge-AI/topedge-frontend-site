@@ -1,3 +1,4 @@
+import BrandText from '../marketing/components/BrandText';
 import { Link, Navigate } from 'react-router-dom';
 import MarketingSEO from '../marketing/components/MarketingSEO';
 import {
@@ -312,14 +313,18 @@ export default function Blog({ page = 1, categorySlug }: Props) {
           </p>
           {category ? (
             <>
-              <h1 className="mkt-blog-index__title">{heading}</h1>
+              <h1 className="mkt-blog-index__title">
+                <BrandText>{heading}</BrandText>
+              </h1>
               <p className="mkt-blog-index__sub">{category.blurb}</p>
             </>
           ) : (
             <>
               <h1 className="mkt-blog-index__title">
-                {heading}{' '}
-                <span className="mkt-blog-index__title-accent">WhatsApp growth</span>
+                <BrandText>{heading}</BrandText>{' '}
+                <span className="mkt-blog-index__title-accent">
+                  <BrandText>WhatsApp growth</BrandText>
+                </span>
               </h1>
               <p className="mkt-blog-index__sub">
                 Deep Shopify + WhatsApp playbooks for Indian D2C: cart recovery, COD confirmation,

@@ -1,3 +1,4 @@
+import BrandText from '../components/BrandText';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, ChevronDown, ChevronRight, ExternalLink, Menu, X } from 'lucide-react';
@@ -181,7 +182,7 @@ export default function DocsPage() {
           <article className="docs-article">
             <header className="docs-head">
               {!isHome && group ? <p className="docs-eyebrow">{group.label}</p> : null}
-              <h1 className="docs-h1">{article.h1}</h1>
+              <h1 className="docs-h1"><BrandText>{article.h1}</BrandText></h1>
               <p className="docs-lead">
                 <DocInline text={article.lead} />
               </p>

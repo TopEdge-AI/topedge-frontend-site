@@ -1,3 +1,4 @@
+import BrandText from '../components/BrandText';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CalendarCheck, FileSearch, Receipt } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
@@ -162,7 +163,7 @@ export default function CompareIndexPage() {
                 answer engines. A bare {' '} between items would become an
                 anonymous flex item and pick up the row gap. */}
             <span className="mkt-cmp__h1-vs"> vs </span>
-            <span className="mkt-cmp__h1-rest">WhatsApp tools for Shopify India</span>
+            <span className="mkt-cmp__h1-rest"><BrandText>WhatsApp tools for Shopify India</BrandText></span>
           </h1>
           <p className="mkt-cmpx__sub">
             WhatsApp tools for Shopify compared for Indian D2C brands: TopEdge AI against 11

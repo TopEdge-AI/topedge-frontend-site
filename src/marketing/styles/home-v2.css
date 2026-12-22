@@ -497,12 +497,15 @@
 .hp-crm__tiles { display: grid; grid-template-columns: repeat(3, 1fr); }
 .hp-crm__tile { padding: var(--gutter); }
 .hp-crm__tile + .hp-crm__tile { border-left: 1px solid var(--line); }
-.hp-crm__tile img { display: block; width: 100%; height: auto; margin-bottom: 1.4rem; border-radius: 14px; }
+
+/* Drifting review cards under the wall. */
+.hp-reviews .rs-card { box-shadow: none; border: 1px solid var(--line); background: var(--soft); }
+.hp .hp-reviews .mkt-pwall-section { padding-bottom: 2rem; }
 
 /* ---------- Review wall (component styles live in proof-wall.css) ---------- */
 
 .hp .mkt-pwall-section { width: auto; margin: 0; padding: 5rem 1.25rem 4rem; border-top: 1px solid var(--line); }
-.hp .mkt-pwall-section > * { max-width: 44rem; margin-inline: auto; }
+.hp .mkt-pwall-section > * { max-width: 62rem; margin-inline: auto; }
 .hp .mkt-pwall-section__title { font-size: clamp(1.75rem, 3.2vw, 2.375rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.05em; color: var(--ink); }
 .hp .mkt-pwall-section__title { font-weight: 500; }
 .hp .mkt-pwall-section__hl { margin: 0; padding: 0; background: none; color: #8a8495; font-weight: inherit; }

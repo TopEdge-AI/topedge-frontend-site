@@ -1,3 +1,4 @@
+import BrandText from '../components/BrandText';
 import { Link } from 'react-router-dom';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
@@ -111,7 +112,7 @@ export default function WatchPage() {
               </ol>
             </nav>
             <h1 className="mkt-watch__title">
-              TopEdge AI demo: from a lost cart to a <span className="mkt-hl">repeat order</span>
+              <BrandText>TopEdge AI demo: from a lost cart to a</BrandText> <span className="mkt-hl">repeat order</span>
             </h1>
             <p className="mkt-watch__meta">1 min 39 s, with sound. Published 7 December 2026.</p>
           </header>

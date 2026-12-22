@@ -1,5 +1,6 @@
-import ProofWall from '../ProofWall';
-import ProofBadges from '../ProofBadges';
+import ProofWall from "../ProofWall";
+import ProofBadges from "../ProofBadges";
+import ReviewStrip from "../ReviewStrip";
 
 /**
  * Home testimonials: the same review wall as /customers. Real faces and logos
@@ -9,12 +10,15 @@ import ProofBadges from '../ProofBadges';
  */
 export default function HomeTestimonials() {
   return (
-    <ProofWall
-      title="Trusted by founders"
-      highlight="we work with"
-      sub="Hover any face or logo to read the published review or the brand behind it."
-    >
-      <ProofBadges compact />
-    </ProofWall>
+    <div className="hp-reviews">
+      <ProofWall
+        title="Trusted by founders"
+        highlight="we work with"
+        sub="Hover any face or logo to see the published review or the brand behind it."
+      >
+        <ProofBadges compact />
+      </ProofWall>
+      <ReviewStrip />
+    </div>
   );
 }
