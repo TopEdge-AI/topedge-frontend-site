@@ -276,9 +276,9 @@ must(!/\.orb--(warn|wa)\{[^}]*rgba\((244,63,94|37,211,102)/.test(html), 'an orb 
 // a third party to paint is an ad page that loses the click it just paid for.
 // The contract rule above already bans the external link; these say the
 // replacement is actually wired up.
-must(/@font-face\{[^}]*font-family:'Plus Jakarta Sans'[^}]*url\(\/fonts\/pjs-latin\.woff2\)/.test(html), 'the page is no longer self-hosting its face');
-must(/@font-face\{[^}]*url\(\/fonts\/pjs-latin-ext\.woff2\)/.test(html), 'the latin-ext file is gone; the rupee sign will fall back mid-price');
-must(/--font:'Plus Jakarta Sans'/.test(html), 'the face is loaded but nothing is set in it');
+must(/@font-face\{[^}]*font-family:'Geist'[^}]*url\(\/fonts\/geist-latin\.woff2\)/.test(html), 'the page is no longer self-hosting its face');
+must(/@font-face\{[^}]*url\(\/fonts\/geist-latin-ext\.woff2\)/.test(html), 'the latin-ext file is gone; the rupee sign will fall back mid-price');
+must(/--font:'Geist'/.test(html), 'the face is loaded but nothing is set in it');
 must(/font-display:swap/.test(html), 'the face blocks first paint');
 // The files are subset. Everything the page paints has to be inside that
 // subset, or a letter in the middle of a headline silently comes from another

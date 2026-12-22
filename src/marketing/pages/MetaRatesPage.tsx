@@ -1,6 +1,8 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
+import { Check } from 'lucide-react';
 import '../styles/pricing.css';
+import '../styles/framed-page.css';
 import '../styles/meta-rates.css';
 import MarketingSEO from '../components/MarketingSEO';
 import {
@@ -12,6 +14,7 @@ import {
 } from '../data/pageSeo';
 import { metaRatesModifiedIso } from '../data/contentDates';
 import MarketingPage from '../components/MarketingPage';
+import DitherCanvas from '../components/effects/DitherCanvas';
 import PricingSectionHead from '../components/pricing/PricingSectionHead';
 import PricingSalesCta from '../components/pricing/PricingSalesCta';
 import CostCalculator from '../components/CostCalculator';
@@ -152,9 +155,9 @@ export default function MetaRatesPage() {
           }),
         ]}
       />
-      <MarketingPage className="mkt-rates fx">
+      <MarketingPage className="mkt-rates fx fr">
         <div className="fx-shell">
-          <header className="mkt-rates__hero">
+          <header className="mkt-rates__hero fx-row">
             <motion.div {...rise(0)}>
               {/* Mirrors the BreadcrumbList above: Home, Pricing, Meta rates. */}
               <nav aria-label="Breadcrumb">
@@ -170,7 +173,6 @@ export default function MetaRatesPage() {
               </nav>
               <PricingSectionHead
                 as="h1"
-                eyebrow="META FEES"
                 title="Meta WhatsApp rates for India."
                 highlight="We add ₹0."
                 sub="The India rate card you are charged on, what a platform markup costs when one is added to it, and a calculator that runs both on your own volume."
@@ -178,7 +180,7 @@ export default function MetaRatesPage() {
             </motion.div>
           </header>
 
-          <motion.ul className="mkt-rates__stats fx-cells" {...rise(0.08)}>
+          <motion.ul className="mkt-rates__stats fx-cells fx-row" {...rise(0.08)}>
             <li className="fx-stat">
               <b className="fx-stat__fig">₹0.8631</b>
               <span className="fx-stat__label">Meta’s India marketing rate, per delivered message</span>
@@ -193,10 +195,9 @@ export default function MetaRatesPage() {
             </li>
           </motion.ul>
 
-          <section className="mkt-rates__block mkt-rates__block--answer fx-sec" aria-labelledby="per-message">
+          <section className="mkt-rates__short fx-sec" aria-labelledby="per-message">
             <PricingSectionHead
               id="per-message"
-              eyebrow="THE SHORT ANSWER"
               title="How much does the WhatsApp API cost per message in"
               highlight="India?"
             />
@@ -214,21 +215,23 @@ export default function MetaRatesPage() {
             </div>
           </section>
 
-          <section className="mkt-rates__block mkt-rates__block--calc fx-sec fx-sec--tint" aria-labelledby="calc">
+          <section className="mkt-rates__calc fx-sec" aria-labelledby="calc">
             <PricingSectionHead
               id="calc"
-              eyebrow="CALCULATOR"
               title="WhatsApp API cost calculator for"
               highlight="India"
               sub="Put in a month of messages. It runs Meta’s India rate card, adds GST, then shows what two published markups add. Nothing is gated and nothing is sent anywhere."
             />
-            <CostCalculator calc="whatsapp-bill">
+            <div className="fr-stage mkt-rates__stage">
+              <DitherCanvas tone="violet" />
+              <CostCalculator calc="whatsapp-bill">
               <p>
                 At 10,000 marketing, 10,000 utility and 5,000 service replies a month, Meta’s own
                 bill is ₹10,241 before GST, or about ₹12,084 with 18% GST. We add ₹0 to every line
                 of it.
               </p>
-            </CostCalculator>
+              </CostCalculator>
+            </div>
             <div className="mkt-rates__sums">
               <h3 className="mkt-rates__sums-title">What 10,000 WhatsApp messages cost</h3>
               <ul>
@@ -260,15 +263,14 @@ export default function MetaRatesPage() {
             </div>
           </section>
 
-          <section className="mkt-rates__block mkt-rates__block--card fx-sec" aria-labelledby="rate-card">
+          <section className="mkt-rates__flush fx-sec" aria-labelledby="rate-card">
             <PricingSectionHead
               id="rate-card"
-              eyebrow="RATE CARD"
               title="What Meta charges in"
               highlight="India"
               sub="Meta prices the category, not the message. Marketing costs 7.5 times what utility costs, which is the single biggest lever on your bill."
             />
-            <ul className="mkt-rates__cards fx-cells fx-cells--4 fx-cells--bleed">
+            <ul className="mkt-rates__cards fx-cells fx-cells--4">
               {RATE_CARD.map((r) => (
                 <li className="mkt-rates__card" key={r.category}>
                   <p className="mkt-rates__card-cat">{r.category}</p>
@@ -278,11 +280,7 @@ export default function MetaRatesPage() {
                   </p>
                   <p className="mkt-rates__card-covers">{r.covers}</p>
                   <p className="mkt-rates__card-add">
-                    <span className="mkt-rates__tick" aria-hidden>
-                      <svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                        <path d="M20 6 9 17l-5-5" />
-                      </svg>
-                    </span>
+                    <Check aria-hidden />
                     TopEdge AI adds ₹0
                   </p>
                 </li>
@@ -294,15 +292,14 @@ export default function MetaRatesPage() {
             </p>
           </section>
 
-          <section className="mkt-rates__block fx-sec" aria-labelledby="changes-2027">
+          <section className="mkt-rates__flush fx-sec" aria-labelledby="changes-2027">
             <PricingSectionHead
               id="changes-2027"
-              eyebrow="2027 RATE CARD"
               title="What changes on"
               highlight="1 January 2027"
               sub="Meta published its 2027 rate sheets on its pricing page. We read them on 12 December 2026."
             />
-            <ul className="mkt-rates__changes">
+            <ul className="mkt-rates__changes fx-cells">
               <li>
                 <b>Rupee rates for India stay the same.</b> ₹0.8631 marketing and ₹0.115 utility,
                 authentication and service, on the INR sheet effective 1 January 2027.
@@ -320,10 +317,9 @@ export default function MetaRatesPage() {
             </ul>
           </section>
 
-          <section className="mkt-rates__block fx-sec" aria-labelledby="markup">
+          <section className="mkt-rates__flush fx-sec" aria-labelledby="markup">
             <PricingSectionHead
               id="markup"
-              eyebrow="MARKUPS"
               title="What a markup costs when a platform"
               highlight="adds one"
               sub="Only the Meta line is shown here. Subscription fees are left out on purpose, because a markup can only hide in the per-message line."
@@ -350,15 +346,14 @@ export default function MetaRatesPage() {
           </section>
 
 
-          <section className="mkt-rates__block fx-sec" aria-labelledby="verify">
+          <section className="mkt-rates__flush fx-sec" aria-labelledby="verify">
             <PricingSectionHead
               id="verify"
-              eyebrow="VERIFY IT"
               title="The ten-minute test that settles"
               highlight="any 0% claim"
               sub="Ours included. It is the only check that does not depend on a vendor being honest with you."
             />
-            <ol className="mkt-rates__steps fx-cells fx-cells--bleed">
+            <ol className="mkt-rates__steps fx-cells">
               <li>
                 <b>Take one month.</b> Open the per-conversation total on your platform invoice.
               </li>
@@ -373,7 +368,7 @@ export default function MetaRatesPage() {
             </ol>
           </section>
 
-          <section className="mkt-rates__block mkt-rates__block--links fx-sec fx-sec--flush">
+          <section className="mkt-rates__more fx-sec fx-sec--flush">
             <div className="mkt-rates__links fx-cells fx-cells--2">
               <Link className="mkt-rates__link" to="/pricing">
                 <span className="mkt-rates__link-eyebrow">Plans</span>

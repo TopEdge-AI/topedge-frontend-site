@@ -604,6 +604,10 @@
 
 /* ---------- Post: closing blocks ---------- */
 
+.mkt-blog-article .mkt-cta--inline {
+  padding: 0;
+}
+
 .mkt-blog-article .fx-shell > .mkt-blog-shell {
   padding-bottom: clamp(3rem, 6vw, 5rem);
 }

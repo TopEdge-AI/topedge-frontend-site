@@ -13,6 +13,7 @@ import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
 import FaqAccordion from '../components/topic/FaqAccordion';
 import { PrimaryButton, GhostButton } from '../components/ui';
+import DitherCanvas from '../components/effects/DitherCanvas';
 import '../styles/integrations.css';
 
 function InstagramGlyph({ size = 22 }: { size?: number }) {
@@ -238,7 +239,8 @@ export default function IntegrationsPage() {
             </div>
           </header>
 
-          <div className="mkt-int__stage fx-stage">
+          <div className="mkt-int__stage">
+            <DitherCanvas tone="violet" interactive />
             <Hub />
           </div>
 

@@ -1,6 +1,8 @@
 import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, BadgeCheck, LineChart, Megaphone, MessagesSquare, Workflow, Users } from 'lucide-react';
+import DitherCanvas from '../marketing/components/effects/DitherCanvas';
+import { CUSTOMER_STORIES } from '../marketing/data/socialProof';
 import MarketingSEO from '../marketing/components/MarketingSEO';
 import {
   PAGE_SEO,
@@ -13,6 +15,7 @@ import { SITE_URL } from '../marketing/data/marketingSeo';
 import MarketingPage from '../marketing/components/MarketingPage';
 import MarketingCtaBand from '../marketing/components/MarketingCtaBand';
 import { highlightTitle } from '../marketing/lib/highlight';
+import '../marketing/styles/framed-page.css';
 import '../marketing/styles/about.css';
 
 const founders = [
@@ -95,18 +98,19 @@ export default function About() {
           ]),
         ]}
       />
-      <MarketingPage className="mkt-about2 fx">
+      <MarketingPage className="mkt-about2 fx fr">
         {/*
           Layout and motion after kachingappz.com/about (owner, 22 Nov 2026):
           a letter on notebook paper that settles in and marks that draw
           themselves. Our font, our words, our facts.
 
-          24 Nov 2026: the page sits in the framed column (styles/frame.css).
-          The letter is the deliberate left-aligned exception; it now lies on
-          the stage row instead of floating on open white.
+          The letter is the deliberate left-aligned exception. It lies on the
+          same living wash as the homepage hero.
         */}
-        <div className="fx-shell">
-        <header className="mkt-about2__stage fx-stage fx-stage--soft">
+        <header className="fr-top mkt-about2__stage">
+          <div className="fr-top__wash" aria-hidden>
+            <DitherCanvas tone="violet" shape="rise" interactive />
+          </div>
           <nav aria-label="Breadcrumb">
             <ol className="fx-crumbs">
               <li>
@@ -167,34 +171,31 @@ export default function About() {
           </div>
         </header>
 
+        <div className="fx-shell">
           <section className="mkt-about2__section fx-sec" aria-labelledby="about-build">
-            <div className="mkt-about2__head">
-              <div>
-                <h2 id="about-build" className="mkt-about2__h2">
+            <div className="fx-head">
+                <h2 id="about-build" className="fx-head__title">
                   {highlightTitle('What we build.', 'build.')}
                 </h2>
-                <p className="mkt-about2__sub">
+                <p className="fx-head__sub">
                   Six modules, one customer record.
                   <br />
                   Start with one and switch on the rest when you need them.
                 </p>
-              </div>
-              <Link to="/features" className="mkt-about2__all">
-                All features <ArrowRight aria-hidden className="h-4 w-4" />
+              <Link to="/features" className="fr-link">
+                All features <ArrowRight aria-hidden />
               </Link>
             </div>
-            <ul className="mkt-about2__grid fx-cells fx-cells--bleed">
+            <ul className="fx-cells fx-cells--bleed">
               {modules.map((m) => (
                 <li key={m.name}>
                   <Link to={m.href} className="mkt-about2__cell">
-                    <span className="mkt-about2__icon" aria-hidden>
-                      <m.icon className="h-5 w-5" />
-                    </span>
+                    <m.icon className="mkt-about2__icon" strokeWidth={1.8} aria-hidden />
                     <span className="mkt-about2__cell-text">
                       <span className="mkt-about2__cell-name">{m.name}</span>
                       <span className="mkt-about2__cell-desc">{m.desc}</span>
                     </span>
-                    <ArrowUpRight aria-hidden className="mkt-about2__cell-arrow h-4 w-4" />
+                    <ArrowUpRight aria-hidden className="mkt-about2__cell-arrow" />
                   </Link>
                 </li>
               ))}
@@ -202,27 +203,34 @@ export default function About() {
           </section>
 
           <section className="mkt-about2__section fx-sec" aria-labelledby="about-brands">
-            <div className="mkt-about2__head">
-              <div>
-                <h2 id="about-brands" className="mkt-about2__h2">
+            <div className="fx-head">
+                <h2 id="about-brands" className="fx-head__title">
                   {highlightTitle('Brands that run on it.', 'run on it.')}
                 </h2>
-                <p className="mkt-about2__sub">Shopify brands in India using TopEdge AI today.</p>
-              </div>
-              <Link to="/customers" className="mkt-about2__all">
-                Customer stories <ArrowRight aria-hidden className="h-4 w-4" />
+                <p className="fx-head__sub">Shopify brands in India using TopEdge AI today.</p>
+              <Link to="/customers" className="fr-link">
+                Customer stories <ArrowRight aria-hidden />
               </Link>
             </div>
-            <ul className="mkt-about2__grid mkt-about2__grid--two fx-cells fx-cells--2 fx-cells--bleed">
+            <ul className="fx-cells fx-cells--2 fx-cells--bleed">
               {brands.map((b) => (
                 <li key={b.name}>
                   <a href={b.href} target="_blank" rel="noopener noreferrer" className="mkt-about2__cell mkt-about2__cell--brand">
+                    <img
+                      className="mkt-about2__logo"
+                      src={CUSTOMER_STORIES.find((c) => c.name === b.name)?.logoColor}
+                      alt=""
+                      width={56}
+                      height={56}
+                      loading="lazy"
+                      decoding="async"
+                    />
                     <span className="mkt-about2__cell-text">
                       <span className="mkt-about2__cell-name">{b.name}</span>
                       <span className="mkt-about2__cell-desc">{b.tag}</span>
                       <span className="mkt-about2__cell-copy">{b.copy}</span>
                     </span>
-                    <ArrowUpRight aria-hidden className="mkt-about2__cell-arrow h-4 w-4" />
+                    <ArrowUpRight aria-hidden className="mkt-about2__cell-arrow" />
                   </a>
                 </li>
               ))}

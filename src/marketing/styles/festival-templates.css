@@ -111,18 +111,14 @@ a.mkt-ftc__festival:hover {
 .mkt-ftc__stage {
   font-size: 0.875rem;
   font-weight: 500;
-  color: var(--mkt-violet);
+  color: var(--fx-muted);
 }
 
 .mkt-ftc__when {
   flex: none;
-  padding: 0.2rem 0.5rem;
-  border-radius: 999px;
-  background: #f4f1fe;
-  font-size: 0.875rem;
-  font-weight: 600;
+  font-size: 0.9375rem;
   font-variant-numeric: tabular-nums;
-  color: #6d28d9;
+  color: var(--fx-muted);
   white-space: nowrap;
 }
 
@@ -209,7 +205,7 @@ a.mkt-ftc__festival:hover {
   margin-top: 0.85rem;
   font-size: 0.9375rem;
   font-weight: 500;
-  color: var(--mkt-violet);
+  color: var(--mkt-ink);
   text-decoration: none;
 }
 
@@ -332,17 +328,13 @@ a.mkt-ftc__festival:hover {
 .mkt-fc__stages {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.3rem;
+  gap: 0.15rem 0.9rem;
   margin-top: 0.55rem;
 }
 
 .mkt-fc__chip {
-  padding: 0.14rem 0.45rem;
-  border: 1px solid var(--mkt-border);
-  border-radius: 999px;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--mkt-muted);
+  font-size: 0.9375rem;
+  color: var(--fx-muted);
 }
 
 /* Pinned to the bottom so cards of different text lengths still line their
@@ -355,7 +347,7 @@ a.mkt-ftc__festival:hover {
   padding-top: 0.7rem;
   font-size: 0.9375rem;
   font-weight: 500;
-  color: var(--mkt-violet);
+  color: var(--mkt-ink);
   transition: gap 0.15s ease;
 }
 
@@ -590,7 +582,7 @@ a.mkt-ftc__festival:hover {
   font: inherit;
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--mkt-violet);
+  color: var(--mkt-ink);
   cursor: pointer;
   transition: border-color 0.15s ease, background 0.15s ease;
 }
@@ -936,7 +928,7 @@ a.mkt-ftc__festival:hover {
 .mkt-fper__link {
   font-size: 0.9375rem;
   font-weight: 500;
-  color: var(--mkt-violet);
+  color: var(--mkt-ink);
   text-decoration: none;
 }
 
@@ -1032,7 +1024,7 @@ a.mkt-ftc__festival:hover {
   margin: 0;
   font-size: 0.9375rem;
   font-weight: 600;
-  color: var(--mkt-violet);
+  color: var(--fx-muted);
 }
 
 .mkt-fbrief__item--warn .mkt-fbrief__label {
@@ -1132,7 +1124,7 @@ a.mkt-ftc__festival:hover {
   background: var(--mkt-violet-light);
   font-size: 0.875rem;
   font-weight: 600;
-  color: #6d28d9;
+  color: var(--fx-muted);
   font-variant-numeric: tabular-nums;
 }
 
@@ -1190,7 +1182,7 @@ a.mkt-ftc__festival:hover {
 .mkt-fhero-actions__link {
   font-size: 0.9375rem;
   font-weight: 500;
-  color: var(--mkt-violet);
+  color: var(--mkt-ink);
   text-decoration: none;
 }
 
@@ -1353,7 +1345,7 @@ a.mkt-ftc__festival:hover {
   font: inherit;
   font-size: 0.9375rem;
   font-weight: 500;
-  color: #5b21b6;
+  color: var(--mkt-ink);
   cursor: pointer;
   transition: border-color 0.15s ease, background 0.15s ease;
 }
@@ -1472,23 +1464,21 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-fcal__name {
-  font-size: 1.08rem;
-  font-weight: 600;
+  font-size: 1.1875rem;
+  font-weight: 500;
   line-height: 1.35;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.035em;
   white-space: normal;
 }
 
 .mkt-jx.fx .mkt-fcal__date {
   margin-top: 0.25rem;
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--fx-muted);
 }
 
 /* Timing chips: quiet by default; red and green only for "now" and "soon". */
-.mkt-jx.fx .mkt-fcal__badge,
-.mkt-jx.fx .mkt-fplate__pill,
-.mkt-jx.fx .mkt-ftc__when {
+.mkt-jx.fx .mkt-fcal__badge {
   border: 1px solid var(--fx-line);
   background: #fff;
   color: var(--fx-body);
@@ -1496,8 +1486,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-fcal__badge--later,
-.mkt-jx.fx .mkt-fcal__badge--none,
-.mkt-jx.fx .mkt-fplate__pill--date {
+.mkt-jx.fx .mkt-fcal__badge--none {
   border-color: #e6dcfb;
   background: var(--fx-tint-2);
   color: var(--fx-deep);
@@ -1561,7 +1550,7 @@ a.mkt-ftc__festival:hover {
 .mkt-jx.fx .mkt-fst__title {
   margin: 0.3rem 0 0;
   font-weight: 600;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.035em;
 }
 
 .mkt-jx.fx .mkt-fst__purpose {
@@ -1606,13 +1595,13 @@ a.mkt-ftc__festival:hover {
   max-width: 100%;
   font-size: 1rem;
   font-weight: 600;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.035em;
 }
 
 .mkt-jx.fx .mkt-fgroup__count {
   border: 1px solid #e6dcfb;
   background: #fff;
-  color: var(--fx-deep);
+  color: var(--fx-muted);
 }
 
 .mkt-jx.fx .mkt-fgroup__blurb {
@@ -1687,9 +1676,9 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-fc__name {
-  font-size: 1.08rem;
-  font-weight: 600;
-  letter-spacing: -0.018em;
+  font-size: 1.1875rem;
+  font-weight: 500;
+  letter-spacing: -0.035em;
 }
 
 .mkt-jx.fx .mkt-fc__date {
@@ -1701,16 +1690,9 @@ a.mkt-ftc__festival:hover {
   margin-top: 0.7rem;
 }
 
-.mkt-jx.fx .mkt-fc__chip {
-  padding: 0.16rem 0.5rem;
-  border-color: var(--fx-line);
-  font-size: 0.875rem;
-  color: var(--fx-muted);
-}
-
 .mkt-jx.fx .mkt-fc__go {
   padding-top: 0.9rem;
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 
 /* On the hub the cell runs sideways: 25 festivals read as an index. */
@@ -1825,7 +1807,7 @@ a.mkt-ftc__festival:hover {
   border: 1px solid rgba(124, 58, 237, 0.18);
   background: #fff;
   font-family: inherit;
-  font-size: 0.92rem;
+  font-size: 1rem;
   color: var(--mkt-ink);
   cursor: pointer;
 }
@@ -1879,16 +1861,12 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-ftc__festival {
-  font-size: 0.92rem;
+  font-size: 1rem;
   letter-spacing: -0.012em;
 }
 
 .mkt-jx.fx .mkt-ftc__stage {
   color: var(--fx-muted);
-}
-
-.mkt-jx.fx .mkt-ftc__when {
-  padding: 0.18rem 0.5rem;
 }
 
 /* The preview on a tint panel. The chat inside is not restyled. */
@@ -1910,9 +1888,9 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-ftc__title {
-  font-size: 1.02rem;
+  font-size: 1rem;
   font-weight: 600;
-  letter-spacing: -0.015em;
+  letter-spacing: -0.035em;
 }
 
 /* Two-line titles in one row of cells keep the chips and buttons level. */
@@ -1938,25 +1916,6 @@ a.mkt-ftc__festival:hover {
   font-size: 0.875rem;
 }
 
-.mkt-jx.fx .mkt-ftc__meta > span {
-  padding: 0.2rem 0.55rem;
-  border: 1px solid var(--fx-line);
-  border-radius: 999px;
-  background: #fff;
-  color: var(--fx-body);
-  white-space: nowrap;
-}
-
-.mkt-jx.fx .mkt-ftc__meta > span[aria-hidden] {
-  display: none;
-}
-
-.mkt-jx.fx .mkt-ftc__meta > span:last-child {
-  border-color: #e6dcfb;
-  background: var(--fx-tint-2);
-  color: var(--fx-deep);
-}
-
 .mkt-jx.fx .mkt-ftc__rate {
   color: inherit;
 }
@@ -1966,7 +1925,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-ftc__cta {
-  font-size: 0.9rem;
+  font-size: 1rem;
 }
 
 .mkt-jx.fx .mkt-ftc__cta:hover {
@@ -2026,9 +1985,9 @@ a.mkt-ftc__festival:hover {
 
 .mkt-jx.fx .mkt-fper__h3 {
   margin: 0 0 1.35rem;
-  font-size: 1.08rem;
-  font-weight: 600;
-  letter-spacing: -0.018em;
+  font-size: 1.1875rem;
+  font-weight: 500;
+  letter-spacing: -0.035em;
 }
 
 .mkt-jx.fx .mkt-fper__list,
@@ -2043,11 +2002,11 @@ a.mkt-ftc__festival:hover {
 
 .mkt-jx.fx .mkt-fper__list strong,
 .mkt-jx.fx .mkt-fper__ol strong {
-  font-size: 0.97rem;
+  font-size: 1rem;
 }
 
 .mkt-jx.fx .mkt-fper__detail {
-  font-size: 0.9rem;
+  font-size: 1rem;
   color: var(--fx-muted);
 }
 
@@ -2123,7 +2082,7 @@ a.mkt-ftc__festival:hover {
   margin-top: 1.1rem;
   font-size: 1.08rem;
   line-height: 1.35;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.035em;
 }
 
 .mkt-jx.fx .mkt-fper--compact .mkt-fper__cta {
@@ -2139,8 +2098,10 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-fplate__pill {
-  padding: 0.3rem 0.75rem;
-  font-size: 0.9375rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 1rem;
 }
 
 /* --- What moves: brief cells --- */
@@ -2179,7 +2140,7 @@ a.mkt-ftc__festival:hover {
 }
 
 .mkt-jx.fx .mkt-fbrief__sells > li {
-  font-size: 0.95rem;
+  font-size: 1rem;
   color: var(--fx-body);
 }
 
@@ -2245,13 +2206,13 @@ a.mkt-ftc__festival:hover {
 
 /* Festival brief table on the hub (19 Dec 2026): the demand window, what sells
    and the watch-out for every festival, after 21 thin pages were folded in. */
-.mkt-fbrief { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid #ECE8F5; border-radius: 16px; background: #fff; }
-.mkt-fbrief__table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 15px; line-height: 1.55; color: #3F3F46; text-align: left; }
-.mkt-fbrief__table thead th { font-size: 13px; font-weight: 600; color: #18181B; background: #FAF8FF; padding: 12px 16px; border-bottom: 1px solid #ECE8F5; }
+.mkt-fbrief:has(> table) { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--fx-line); border-radius: 18px; background: #fff; }
+.mkt-fbrief__table { width: 100%; min-width: 760px; border-collapse: collapse; font-size: 16px; line-height: 1.5; color: #3F3F46; text-align: left; }
+.mkt-fbrief__table thead th { font-size: 15px; font-weight: 600; color: #18181B; background: var(--fx-tint); padding: 12px 16px; border-bottom: 1px solid var(--fx-line); }
 .mkt-fbrief__table tbody th, .mkt-fbrief__table td { padding: 14px 16px; vertical-align: top; border-bottom: 1px solid #F1EEF7; }
 .mkt-fbrief__table tbody tr:last-child th, .mkt-fbrief__table tbody tr:last-child td { border-bottom: 0; }
 .mkt-fbrief__table tbody th { width: 17%; font-weight: 600; color: #18181B; }
-.mkt-fbrief__table tbody th a { color: #6D28D9; text-decoration: none; }
+.mkt-fbrief__table tbody th a { color: var(--mkt-ink); text-decoration: none; }
 .mkt-fbrief__table tbody th a:hover { text-decoration: underline; }
-.mkt-fbrief__date { display: block; margin-top: 4px; font-size: 13px; font-weight: 450; color: #71717A; }
+.mkt-fbrief__date { display: block; margin-top: 4px; font-size: 15px; font-weight: 450; color: #71717A; }
 .mkt-fbrief__table tbody tr:target { background: #FAF5FF; }

@@ -1,21 +1,12 @@
-/* Plus Jakarta Sans, self-hosted. The owner asked for the face humanto.io uses;
-   that site reads as Satoshi (Fontshare) and neither the site nor Fontshare is
-   reachable from the build container, so this is the closest match on a source
-   that is: same geometric grotesque, single-storey g, angled t, large x-height.
-   Swap the two files and this block if the real face is ever supplied.
-
-   Self-hosted on purpose. The page contract bans an external stylesheet or
-   webfont because an ad page that waits on fonts.googleapis is an ad page that
-   paints late; these are two files on our own origin, subset to the printable
-   ASCII range plus the punctuation this page sets, 16 KB for both. The arrow
-   and tick glyphs are not in the family at all and fall back, which is
-   invisible: a geometric arrow is a geometric arrow. */
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/pjs-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2212,U+FEFF,U+FFFD}
-@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/pjs-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+20A0-20CF}
-:root{--violet:#7c3aed;--violet-hover:#6d28d9;--ink:#0c1222;--muted:#5b6677;--line:#eef0f4;--wash:#f8f6ff;--chip-bg:#e4d4ff;--hl-bg:#0c1222;--hl-fg:#fff;--hl-bg-hero:#f2e8d5;--chip-ink:#5b21b6;--ok:#0f9d6a;--font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Inter',system-ui,'Segoe UI',Roboto,sans-serif}
+/* Geist, self-hosted: the same two files the rest of the site uses. An ad page
+   never waits on a third party for its face. The arrow and tick glyphs may fall
+   back, which is invisible: a geometric arrow is a geometric arrow. */
+@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/geist-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2122,U+2212,U+FEFF,U+FFFD}
+@font-face{font-family:'Geist';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/geist-latin-ext.woff2) format('woff2');unicode-range:U+0100-024F,U+20A0-20CF}
+:root{--violet:#7c3aed;--violet-hover:#6d28d9;--ink:#0b0910;--muted:#625e6b;--line:#e9e7ed;--wash:#f8f7fa;--chip-bg:#e4d4ff;--hl-fg:#8a8495;--chip-ink:#5b21b6;--ok:#0f9d6a;--font:'Geist',-apple-system,BlinkMacSystemFont,'Inter',system-ui,'Segoe UI',Roboto,sans-serif}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{margin:0;font-family:var(--font);color:var(--ink);background:#fff;font-weight:450;letter-spacing:-.014em;line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:var(--violet)}
 h1,h2,h3,p,ul,ol,figure{margin:0}
 img{max-width:100%}
@@ -36,10 +27,10 @@ img{max-width:100%}
 .mkt-nav__actions .mkt-nav__link{display:none}
 .mkt-nav__desktop{gap:.15rem}
 .mkt-nav__actions{gap:.35rem}
-.mkt-nav__link{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:.4rem .7rem;min-height:2.1rem;font-size:.875rem;font-weight:500;letter-spacing:-.015em;line-height:1;color:#3f4b5e;text-decoration:none;transition:color .2s,background .2s}
-.mkt-nav__link:hover,.mkt-nav__link:focus-visible{color:#0f172a;background:#f1f5f9}
-.mkt-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;height:2.5rem;padding:0 1.1rem;font-size:.875rem;padding:0 1.5rem;border-radius:9999px;font-size:.9375rem;font-weight:450;color:#fff;background:var(--violet);text-decoration:none;transition:background .2s}
-.mkt-btn-primary:hover,.mkt-btn-primary:focus-visible{background:var(--violet-hover)}
+.mkt-nav__link{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:.4rem .7rem;min-height:2.1rem;font-size:.875rem;font-weight:500;letter-spacing:-.015em;line-height:1;color:#4a4554;text-decoration:none;transition:color .2s,background .2s}
+.mkt-nav__link:hover,.mkt-nav__link:focus-visible{color:#0b0910;background:#f3f1f6}
+.mkt-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;height:2.6rem;padding:0 1.15rem;border-radius:9999px;font-size:1rem;font-weight:500;letter-spacing:-.03em;color:#fff;background:linear-gradient(#8b52f2,#6d28d9);text-decoration:none;transition:filter .2s}
+.mkt-btn-primary:hover,.mkt-btn-primary:focus-visible{filter:brightness(1.08)}
 .mkt-btn-primary:focus-visible,.mkt-nav__link:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
 /* ---- 2026-10-09 redesign: tokens, type scale, reveal ----
    The page sells the platform, not one feature, so the structure is a set of
@@ -48,7 +39,7 @@ img{max-width:100%}
    here: a gradient panel costs a few hundred bytes and stays sharp on every
    screen, where a PNG of the same box costs 20 KB and goes stale the next time
    the product moves. */
-:root{--deep:#2e1065;--panel:linear-gradient(165deg,#fbf8ff 0,#f2eaff 46%,#e7d9ff 100%);--e:cubic-bezier(.22,1,.36,1);--ring:0 0 0 1px rgba(124,58,237,.09);--lift:0 2px 6px rgba(15,23,42,.035),0 14px 34px -18px rgba(76,29,149,.26)}
+:root{--deep:#0b0910;--panel:linear-gradient(165deg,#fbf8ff 0,#f2eaff 46%,#e7d9ff 100%);--e:cubic-bezier(.22,1,.36,1);--ring:0 0 0 1px rgba(124,58,237,.09);--lift:0 2px 6px rgba(15,23,42,.035),0 14px 34px -18px rgba(76,29,149,.26)}
 /* Scroll reveal. page.js sets .js-rv on <html> only when it will actually run
    the observer, so with no JS, with reduced motion, or if the script fails the
    content is simply visible: nothing is hidden by a stylesheet that is waiting
@@ -75,12 +66,11 @@ img{max-width:100%}
    The gradient still ends on a flat violet and stops at the hero's own edge. */
 .hero{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:5.5rem 0 3.5rem;text-align:center;background:linear-gradient(180deg,#fff 0,#fdfcff 16%,rgba(196,181,253,.34) 44%,rgba(167,139,250,.62) 64%,#a78bfa 82%,#a78bfa 100%)}
 .hero-in{display:flex;flex-direction:column;align-items:center;width:min(100% - 2.5rem,70rem)}
-.chip{color:var(--hl-fg);background:var(--hl-bg);border-radius:.38em;padding:.02em .22em .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-mark.chip{background:var(--hl-bg)}h1{--hl-bg:var(--hl-bg-hero);--hl-fg:var(--ink)}
+.chip{color:var(--hl-fg);background:none}
 /* A heading chip that carries a mark as well as a word. The mark sits on the
    text baseline rather than in a box of its own, so the pair reads as one
    phrase: "...say on [star]Trustpilot", "Switch to [TopEdge]". */
-.chip--mark{display:inline-flex;align-items:center;gap:.3em;padding:.08em .4em .14em}
+.chip--mark{display:inline-flex;align-items:center;gap:.22em}
 .chip--mark svg{display:block;flex:none;width:.78em;height:.78em}
 .chip-bm{display:block;flex:none;width:.95em;height:.95em;border-radius:50%}
 /* The brand mark inside the highlight, so the headline is a lockup rather than
@@ -89,7 +79,7 @@ mark.chip{background:var(--hl-bg)}h1{--hl-bg:var(--hl-bg-hero);--hl-fg:var(--ink
    would make nonsense of, and data-v is set before the body parses. */
 .hero-bm{display:inline-block;width:.92em;height:.92em;margin:0 .22em -.1em 0;vertical-align:baseline}
 html[data-v]:not([data-v="platform"]) .hero-bm{display:none}
-.hero h1{margin:0;max-width:19ch;font-size:clamp(2rem,5.2vw,3.4rem);font-weight:500;letter-spacing:-.042em;line-height:1.12;text-wrap:balance}
+.hero h1{margin:0;max-width:19ch;font-size:clamp(2.125rem,5.2vw,3.75rem);font-weight:600;letter-spacing:-.055em;line-height:1.08;text-wrap:balance}
 .sub{margin:.95rem 0 0;max-width:40rem;font-size:clamp(1rem,2.1vw,1.13rem);color:var(--muted);text-wrap:pretty}
 .cta-row{position:relative;margin-top:1.5rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.7rem}
 /* Every button on the page behaves the same way, because a page where one CTA
@@ -100,9 +90,9 @@ html[data-v]:not([data-v="platform"]) .hero-bm{display:none}
    and its arrow moves the way the click is about to. The sheen is the one
    flourish; it runs once per hover and is a light source crossing a surface,
    not an animation asking for attention. */
-.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;padding:0 1.6rem;border-radius:9999px;background:linear-gradient(180deg,#8b5cf6,#7c3aed);color:#fff;font:inherit;font-size:.95rem;font-weight:500;text-decoration:none;box-shadow:0 10px 26px -12px rgba(124,58,237,.7);transition:background .2s,box-shadow .25s var(--e),transform .18s var(--e)}
-.btn:hover,.btn:focus-visible{background:linear-gradient(180deg,#7c3aed,#6d28d9);box-shadow:0 18px 38px -14px rgba(109,40,217,.8);transform:translateY(-2px)}
-.btn:active{transform:translateY(0) scale(.985);box-shadow:0 6px 16px -10px rgba(109,40,217,.7);transition-duration:.06s}
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3rem;padding:0 1.6rem;border-radius:9999px;background:linear-gradient(#8b52f2,#6d28d9);color:#fff;font:inherit;font-size:1.0625rem;font-weight:500;letter-spacing:-.03em;text-decoration:none;transition:filter .2s,transform .18s var(--e)}
+.btn:hover,.btn:focus-visible{filter:brightness(1.08);transform:translateY(-1px)}
+.btn:active{transform:scale(.98)}
 .btn:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
 .btn>span[aria-hidden]{display:inline-block;transition:transform .25s var(--e)}
 .btn:hover>span[aria-hidden],.btn:focus-visible>span[aria-hidden]{transform:translateX(3px)}
@@ -114,10 +104,10 @@ html[data-v]:not([data-v="platform"]) .hero-bm{display:none}
    as light crossing a surface rather than something asking to be looked at,
    and it starts late enough that it is not competing with first paint.
    Reduced motion kills it outright, two rules down. */
-.btn:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(104deg,transparent 43%,rgba(255,255,255,.58) 50%,transparent 57%);transform:translateX(-130%);animation:shine 6s linear 1.4s infinite;pointer-events:none}
+.btn:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(104deg,transparent 43%,rgba(255,255,255,.22) 50%,transparent 57%);transform:translateX(-130%);animation:shine 6s linear 1.4s infinite;pointer-events:none}
 @keyframes shine{0%{transform:translateX(-130%)}14%,100%{transform:translateX(130%)}}
-.btn-out{background:rgba(255,255,255,.9);color:var(--chip-ink);box-shadow:inset 0 0 0 1.5px #ded1fb}
-.btn-out:hover,.btn-out:focus-visible{background:#fff;box-shadow:inset 0 0 0 1.5px #c4b5fd,0 14px 30px -16px rgba(76,29,149,.5)}
+.btn-out{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px #dcd9e2}
+.btn-out:hover,.btn-out:focus-visible{background:#fff;box-shadow:inset 0 0 0 1px #a9a4b5}
 .btn-out:after{background:linear-gradient(105deg,transparent 36%,rgba(124,58,237,.12) 50%,transparent 64%);animation:none;transition:transform .62s var(--e)}
 .btn-out:hover:after,.btn-out:focus-visible:after{transform:translateX(130%)}
 /* The hand-drawn aside beside the primary button. It is decoration and it is the
@@ -125,9 +115,9 @@ html[data-v]:not([data-v="platform"]) .hero-bm{display:none}
    out of flow and hidden below 1100px rather than allowed to wrap. */
 .free{display:none}
 @media(min-width:1100px){
- .free{display:flex;position:absolute;left:calc(100% + .4rem);top:50%;transform:translateY(-52%);align-items:center;gap:.35rem;color:#2e1065;white-space:nowrap}
+ .free{display:flex;position:absolute;left:calc(100% + .4rem);top:50%;transform:translateY(-52%);align-items:center;gap:.35rem;color:#0b0910;white-space:nowrap}
  .free img{display:block;flex:none;width:5rem;height:auto}
- .free b{font-weight:600;font-size:.86rem;transform:rotate(-8deg) translateY(-.32rem);color:#2e1065;letter-spacing:-.015em}
+ .free b{font-weight:600;font-size:.86rem;transform:rotate(-8deg) translateY(-.32rem);color:#0b0910;letter-spacing:-.015em}
 }
 /* The three anchors that close the hero, set straight on the violet the
    gradient ends on: a tick in a filled disc, then the claim. No card. The ink
@@ -135,9 +125,9 @@ html[data-v]:not([data-v="platform"]) .hero-bm{display:none}
    mid-tone ground, and is how the reference does it on its own tint. */
 .pil{display:grid;gap:1.6rem 2.5rem;width:min(100% - 2.5rem,70rem);margin:2.6rem auto 0;padding:0;list-style:none;text-align:left}
 .pil li{display:grid;gap:.85rem;justify-items:start}
-.pil-t{display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:#2e1065;color:#fff}
+.pil-t{display:grid;place-items:center;width:1.8rem;height:1.8rem;border-radius:50%;background:#0b0910;color:#fff}
 .pil-t svg{display:block;width:.8rem;height:.8rem}
-.pil h3{margin:0;max-width:22ch;font-size:1.08rem;font-weight:500;letter-spacing:-.026em;line-height:1.34;color:#2e1065;text-wrap:pretty}
+.pil h3{margin:0;max-width:22ch;font-size:1.08rem;font-weight:500;letter-spacing:-.026em;line-height:1.34;color:#0b0910;text-wrap:pretty}
 /* Company marks on the left, the rating over the line that reads it, on the
    right: the shape of the proof block the owner sent as the reference.
 
@@ -152,25 +142,25 @@ html[data-v]:not([data-v="platform"]) .hero-bm{display:none}
 .hp-faces>span:hover{z-index:6;transform:translateY(-3px)}
 .hp-ph{display:block;width:auto;height:1.05rem;max-width:5rem;object-fit:contain;filter:brightness(0);opacity:.72}
 .hp-faces>span:hover .hp-ph{opacity:.95}
-.hp-tip{position:absolute;bottom:calc(100% + .55rem);left:50%;transform:translateX(-50%);display:grid;gap:.1rem;padding:.4rem .7rem;border-radius:10px;background:#2e1065;color:#fff;font-size:.74rem;font-weight:500;line-height:1.3;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+.hp-tip{position:absolute;bottom:calc(100% + .55rem);left:50%;transform:translateX(-50%);display:grid;gap:.1rem;padding:.4rem .7rem;border-radius:10px;background:#0b0910;color:#fff;font-size:.74rem;font-weight:500;line-height:1.3;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
 .hp-tip em{font-style:normal;font-weight:400;color:#c4b5fd}
-.hp-tip:after{content:'';position:absolute;top:100%;left:50%;margin-left:-5px;border:5px solid transparent;border-top-color:#2e1065}
+.hp-tip:after{content:'';position:absolute;top:100%;left:50%;margin-left:-5px;border:5px solid transparent;border-top-color:#0b0910}
 .hp-faces>span:hover .hp-tip{opacity:1}
 /* Trustpilot's stars sit in their own boxes in Trustpilot's widget, which is
    how the mark is recognised; the gap between them is the box edge. */
-.hp-stars{display:inline-flex;align-items:center;gap:.2rem;font-size:.92rem;color:#4b3a6e}
+.hp-stars{display:inline-flex;align-items:center;gap:.2rem;font-size:.92rem;color:#4a4554}
 .hp-stars .st{display:block}
 .hp-stars span{display:inline-flex;align-items:center;gap:.3rem;margin-left:.55rem}
-.hp-stars b{font-weight:600;color:#2e1065}
+.hp-stars b{font-weight:600;color:#0b0910}
 /* Trustpilot's mark, not ours: their green star and their ink, set tight so
    the star and the word read as one lockup rather than an icon beside a link. */
 .tp{display:inline-flex;align-items:center;gap:.22rem;color:#191919;font-weight:600;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
 .tp svg{display:block;flex:none;margin-bottom:.06em}
 .tp:hover{text-decoration:underline;text-underline-offset:2px}
 /* Product Hunt lockup, same rules as .tp: their mark, their ink. */
-.hp-ph2{margin:.2rem 0 0;font-size:.92rem;color:#4b3a6e}
+.hp-ph2{margin:.2rem 0 0;font-size:.92rem;color:#4a4554}
 .hp-ph2 span{display:inline-flex;align-items:center;gap:.3rem}
-.hp-ph2 b{font-weight:600;color:#2e1065}
+.hp-ph2 b{font-weight:600;color:#0b0910}
 .ph{display:inline-flex;align-items:center;gap:.25rem;color:#191919;font-weight:600;letter-spacing:-.025em;text-decoration:none;white-space:nowrap}
 .ph svg{display:block;flex:none}
 .ph:hover{text-decoration:underline;text-underline-offset:2px}
@@ -187,8 +177,8 @@ section{padding:3.75rem 0}
    separated by space and by the cards sitting on them, not by fills. */
 .alt{background:#fff}
 .head{text-align:center;margin-bottom:2.3rem}
-.head h2{max-width:24ch;margin:0 auto;font-size:clamp(1.65rem,4.2vw,2.5rem);font-weight:500;letter-spacing:-.036em;line-height:1.18;text-wrap:balance}
-.head p{margin:.85rem auto 0;max-width:36rem;color:var(--muted);font-size:1.02rem;text-wrap:pretty}
+.head h2{max-width:24ch;margin:0 auto;font-size:clamp(1.875rem,4.2vw,2.75rem);font-weight:600;letter-spacing:-.05em;line-height:1.12;text-wrap:balance}
+.head p{margin:.85rem auto 0;max-width:36rem;color:var(--muted);font-size:1.125rem;letter-spacing:-.02em;text-wrap:pretty}
 .card{border-radius:20px;background:#fff;box-shadow:var(--ring),var(--lift)}
 /* ---- the three entry points, the panel this page is built around ----
    A visitor off a search ad arrives in one of three states: carrying a problem,
@@ -307,7 +297,7 @@ section{padding:3.75rem 0}
 .stage{position:relative;z-index:1;height:100%}
 /* the recovered total, which is the subject, and the reminder that earned it */
 .pane--hero{width:61%;padding:.95rem 1.05rem 1.05rem}
-.k{font-size:.7rem;color:#8b7ba8}
+.k{font-size:.7rem;color:#625e6b}
 .k i{display:inline-block;margin-left:.3rem;padding:.05rem .3rem;border-radius:4px;background:rgba(124,58,237,.1);font-style:normal;font-size:.6rem;font-weight:600;letter-spacing:.03em;color:#7c3aed;vertical-align:.08em}
 .big{margin-top:.15rem;font-size:1.72rem;font-weight:500;letter-spacing:-.035em;line-height:1.1;color:var(--chip-ink);font-variant-numeric:tabular-nums}
 .spark{display:flex;align-items:flex-end;gap:.28rem;height:1.9rem;margin-top:.7rem}
@@ -328,7 +318,7 @@ section{padding:3.75rem 0}
 .ord-h{display:flex;align-items:center;gap:.65rem}
 .thumb{flex:none;width:2.6rem;height:2.6rem;border-radius:11px;background:linear-gradient(145deg,#ddd3c4,#b9ab95);box-shadow:inset 0 -.6rem .8rem -.5rem rgba(0,0,0,.18)}
 .ord-h b{display:block;font-size:.82rem;font-weight:600;color:#3b2d5c}
-.ord-h em{display:block;margin-top:.1rem;font-style:normal;font-size:.7rem;color:#9b8cb8}
+.ord-h em{display:block;margin-top:.1rem;font-style:normal;font-size:.7rem;color:#6d6977}
 .ord-f{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.7rem}
 .tag{padding:.2rem .5rem;border-radius:999px;font-size:.64rem;font-weight:600;font-style:normal;white-space:nowrap}
 .tag--ok{background:#e6f8ef;color:#0f7a52}
@@ -343,7 +333,7 @@ section{padding:3.75rem 0}
 .ring--1{width:6.5rem;height:6.5rem}
 .ring--2{width:10rem;height:10rem;border-color:rgba(124,58,237,.14)}
 .core{display:grid;place-items:center;width:3.3rem;height:3.3rem;border-radius:50%;background:linear-gradient(145deg,#34d27b,#0b9e62);box-shadow:0 10px 24px -10px rgba(11,158,98,.85),0 0 0 7px rgba(37,211,102,.1)}
-.sat{position:absolute;padding:.3rem .6rem;border-radius:999px;background:rgba(255,255,255,.95);box-shadow:0 1px 2px rgba(16,24,40,.05),0 10px 22px -12px rgba(46,16,101,.6);font-size:.69rem;color:#4b3a6e;white-space:nowrap;transition:transform .55s var(--e)}
+.sat{position:absolute;padding:.3rem .6rem;border-radius:999px;background:rgba(255,255,255,.95);box-shadow:0 1px 2px rgba(16,24,40,.05),0 10px 22px -12px rgba(46,16,101,.6);font-size:.69rem;color:#4a4554;white-space:nowrap;transition:transform .55s var(--e)}
 .sat--1{top:.2rem;left:.1rem}
 .sat--2{right:-.2rem;top:42%}
 .sat--3{bottom:.35rem;left:1.6rem}
@@ -352,12 +342,12 @@ section{padding:3.75rem 0}
 .bx:hover .sat--3{transform:translate(-.2rem,.2rem)}
 .pane--aud{position:absolute;right:.5rem;bottom:.5rem;display:grid;padding:.45rem .7rem;text-align:right}
 .pane--aud b{font-size:1.04rem;font-weight:600;letter-spacing:-.02em;color:var(--chip-ink);font-variant-numeric:tabular-nums}
-.pane--aud span{font-size:.62rem;color:#8b7ba8}
+.pane--aud span{font-size:.62rem;color:#625e6b}
 .bx:hover .pane--aud{transform:translate(-.2rem,-.2rem)}
 /* the visitor trail, inside the browser it happened in */
 .pane--trail{padding:0 0 .55rem;overflow:hidden}
 .brow{display:flex;align-items:center;gap:.28rem;padding:.45rem .6rem;border-bottom:1px solid #f3eefb}
-.brow span{margin-left:.3rem;padding:.12rem .5rem;border-radius:999px;background:#f5f1fd;font-size:.62rem;color:#8b7ba8}
+.brow span{margin-left:.3rem;padding:.12rem .5rem;border-radius:999px;background:#f5f1fd;font-size:.62rem;color:#625e6b}
 .trail{position:relative;list-style:none;margin:0;padding:.65rem .7rem .1rem 1.5rem}
 .trail:before{content:'';position:absolute;left:.95rem;top:1rem;bottom:.8rem;width:1.5px;background:linear-gradient(180deg,#c4b5fd,#f0e4ff)}
 .trail:after{content:'';position:absolute;left:.7rem;top:.95rem;width:.52rem;height:.52rem;border-radius:50%;background:#7c3aed;box-shadow:0 0 0 4px rgba(124,58,237,.16);animation:trail 3.6s cubic-bezier(.65,0,.35,1) infinite}
@@ -366,7 +356,7 @@ section{padding:3.75rem 0}
 .trail li+li{margin-top:.45rem}
 .trail b{position:absolute;left:-.62rem;top:.75rem;width:.38rem;height:.38rem;border-radius:50%;background:#c4b5fd}
 .trail span{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;width:100%;padding:.4rem .55rem;border-radius:10px;background:#faf8ff;box-shadow:inset 0 0 0 1px #f1ebfd;font-size:.75rem;color:#3b2d5c}
-.trail em{font-style:normal;font-size:.64rem;color:#9b8cb8;font-variant-numeric:tabular-nums}
+.trail em{font-style:normal;font-size:.64rem;color:#6d6977;font-variant-numeric:tabular-nums}
 .trail .is-drop b{background:#f43f5e}
 .trail .is-drop span{color:#be2458;background:#fff5f8;box-shadow:inset 0 0 0 1px #fde0e8}
 /* a flow is built on a canvas, so the panel behind it reads as one */
@@ -393,7 +383,7 @@ section{padding:3.75rem 0}
    height clamps, and a 16:9 file then letterboxes itself inside it, which is
    the grey bars either side the owner saw. */
 .film{display:block;width:min(100%,calc(min(44svh,29rem) * 16 / 9));height:auto;aspect-ratio:16/9;margin:0 auto;border-radius:20px;background:#ece7fa;border:1px solid rgba(124,58,237,.16);object-fit:cover}
-.trust-l{text-align:center;font-size:.78rem;font-weight:500;letter-spacing:.01em;color:#9b8cb8}
+.trust-l{text-align:center;font-size:.78rem;font-weight:500;letter-spacing:.01em;color:#6d6977}
 /* The logo ribbon. The track holds three copies of the four marks and travels
    exactly one copy, so the frame it lands on is identical to the one it left
    and the loop has no seam. The mask fades both ends so a mark enters and
@@ -459,7 +449,7 @@ section{padding:3.75rem 0}
 /* ---- pricing card, ported from PlanGrid + pricing.css ---- */
 .plans{display:grid;gap:1rem}
 .mkt-plan{position:relative;display:flex;flex-direction:column;height:100%;transition:transform .22s ease}
-.mkt-plan__shell{display:flex;flex-direction:column;height:100%;padding:.65rem;border-radius:1.65rem;border:1px solid #eef0f4;background:#fff;transition:border-color .2s}
+.mkt-plan__shell{display:flex;flex-direction:column;height:100%;padding:.65rem;border-radius:1.65rem;border:1px solid #e9e7ed;background:#fff;transition:border-color .2s}
 .mkt-plan--emphasis .mkt-plan__shell{border-color:#e9d5ff}
 .mkt-plan__panel{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:1.35rem 1.15rem 1.2rem;border-radius:1.25rem;border:1px solid #e8ecf1;background:#fff;box-shadow:0 16px 34px -14px rgba(15,23,42,.16),0 8px 18px -10px rgba(15,23,42,.1),0 2px 6px -2px rgba(15,23,42,.06);transition:box-shadow .22s,transform .22s,border-color .2s}
 /* Per-plan colour, the same assignment the pricing page uses. */
@@ -473,21 +463,21 @@ section{padding:3.75rem 0}
 .mkt-plan--scale .mkt-plan__panel{border-color:#f9a8d4;background:linear-gradient(180deg,#fdf2f8 0,#fce7f3 44%,#fff 100%);box-shadow:0 16px 34px -14px rgba(236,72,153,.13),0 8px 18px -10px rgba(15,23,42,.08),0 2px 6px -2px rgba(15,23,42,.05)}
 .mkt-plan--scale .mkt-plan__mark{background:#fce7f3;color:#db2777}
 .mkt-plan__title-row{display:flex;align-items:center;justify-content:space-between;gap:.5rem .75rem;width:100%}
-.mkt-plan__name{font-size:.8125rem;font-weight:500;letter-spacing:-.02em;color:#5a6474}
+.mkt-plan__name{font-size:.8125rem;font-weight:500;letter-spacing:-.02em;color:#625e6b}
 .mkt-plan__badge{display:inline-flex;align-items:center;min-height:1.35rem;padding:.15rem .6rem;border-radius:9999px;border:1px solid #ddd6fe;background:#ede9fe;color:#6d28d9;font-size:.625rem;font-weight:650;white-space:nowrap}
 .mkt-plan__price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .5rem;width:100%;margin-top:.55rem}
 .mkt-plan__price{font-size:2.1rem;font-weight:500;letter-spacing:-.035em;line-height:1;font-variant-numeric:tabular-nums}
-.mkt-plan__period{font-size:.8125rem;font-weight:450;color:#69727f}
-.mkt-plan__billing-note{margin-top:.4rem;width:100%;min-height:2.9em;font-size:.75rem;line-height:1.45;color:#5a6474}
-.mkt-plan__blurb{margin-top:.65rem;width:100%;min-height:2.5em;font-size:.8125rem;line-height:1.5;color:#5a6474}
+.mkt-plan__period{font-size:.8125rem;font-weight:450;color:#625e6b}
+.mkt-plan__billing-note{margin-top:.4rem;width:100%;min-height:2.9em;font-size:.75rem;line-height:1.45;color:#625e6b}
+.mkt-plan__blurb{margin-top:.65rem;width:100%;min-height:2.5em;font-size:.8125rem;line-height:1.5;color:#625e6b}
 /* The plan buttons are the same object as the hero button, one size down:
-   same lift, same press, same arrow, same sheen. */
-.mkt-plan__cta{position:relative;overflow:hidden;isolation:isolate;width:100%;margin-top:1rem;display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.85rem;padding:0 1rem;border-radius:9999px;font-size:.84rem;font-weight:550;text-decoration:none;transition:background .15s,border-color .15s,box-shadow .25s var(--e),transform .18s var(--e)}
-.mkt-plan__cta:hover{transform:translateY(-2px)}
-.mkt-plan__cta:active{transform:translateY(0) scale(.985);transition-duration:.06s}
+   same press, same arrow, same sheen. */
+.mkt-plan__cta{position:relative;overflow:hidden;isolation:isolate;width:100%;margin-top:1rem;display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.85rem;padding:0 1rem;border-radius:9999px;font-size:1rem;font-weight:500;letter-spacing:-.03em;text-decoration:none;transition:filter .2s,border-color .15s,transform .18s var(--e)}
+.mkt-plan__cta:hover{transform:translateY(-1px)}
+.mkt-plan__cta:active{transform:scale(.98)}
 .mkt-plan__cta>span[aria-hidden]{display:inline-block;transition:transform .25s var(--e)}
 .mkt-plan__cta:hover>span[aria-hidden]{transform:translateX(3px)}
-.mkt-plan__cta:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(104deg,transparent 43%,rgba(255,255,255,.58) 50%,transparent 57%);transform:translateX(-130%);animation:shine 6s linear 1.4s infinite;pointer-events:none}
+.mkt-plan__cta:after{content:'';position:absolute;z-index:-1;inset:0;background:linear-gradient(104deg,transparent 43%,rgba(255,255,255,.22) 50%,transparent 57%);transform:translateX(-130%);animation:shine 6s linear 1.4s infinite;pointer-events:none}
 /* The three are on screen together, so they glint in sequence rather than in
    unison: one after another reads as one object, three at once as a blink.
    Source order, which is left to right on desktop; below 760px Growth is
@@ -495,19 +485,19 @@ section{padding:3.75rem 0}
 .mkt-plan--launch .mkt-plan__cta:after{animation-delay:1.4s}
 .mkt-plan--growth .mkt-plan__cta:after{animation-delay:2.1s}
 .mkt-plan--scale .mkt-plan__cta:after{animation-delay:2.8s}
-.mkt-plan__cta--solid{border:1px solid #6d28d9;background:linear-gradient(180deg,#8b5cf6 0,#7c3aed 100%);color:#fff;box-shadow:0 8px 22px -10px rgba(124,58,237,.55)}
-.mkt-plan__cta--solid:hover{background:linear-gradient(180deg,#7c3aed 0,#6d28d9 100%);border-color:#5b21b6;box-shadow:0 16px 34px -14px rgba(124,58,237,.7)}
-.mkt-plan__cta--ghost{border:1px solid #e2e8f0;background:#fff;color:var(--ink);box-shadow:0 2px 10px -4px rgba(15,23,42,.1)}
+.mkt-plan__cta--solid{border:0;background:linear-gradient(#8b52f2,#6d28d9);color:#fff}
+.mkt-plan__cta--solid:hover{filter:brightness(1.08)}
+.mkt-plan__cta--ghost{border:1px solid #dcd9e2;background:#fff;color:var(--ink)}
 .mkt-plan__cta--ghost:hover{background:#fff;border-color:#c4b5fd;box-shadow:0 14px 28px -16px rgba(76,29,149,.45)}
 .mkt-plan__cta--ghost:after{background:linear-gradient(104deg,transparent 43%,rgba(124,58,237,.26) 50%,transparent 57%)}
 .mkt-plan__cta:focus-visible{outline:3px solid #c4b5fd;outline-offset:2px}
 .mkt-plan__features{flex:1;display:flex;flex-direction:column;padding:.85rem .55rem .35rem}
 .mkt-plan__kicker{margin-bottom:.65rem;padding:0 .35rem;font-size:.8125rem;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
-.mkt-plan__meters{margin:0;padding:0 .35rem;list-style:none;flex:1;font-size:.8125rem;font-weight:450;color:#3f4b5e}
+.mkt-plan__meters{margin:0;padding:0 .35rem;list-style:none;flex:1;font-size:.8125rem;font-weight:450;color:#4a4554}
 .mkt-plan__meters li{display:flex;align-items:center;gap:.55rem;padding:.32rem 0}
-.mkt-plan__mark{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:1.28rem;height:1.28rem;border-radius:999px;background:#f1f5f9;color:#5a6474}
+.mkt-plan__mark{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:1.28rem;height:1.28rem;border-radius:999px;background:#f3f1f6;color:#625e6b}
 .mkt-plan__meters li.is-locked{color:#cbd5e1}
-.mkt-plan__meters li.is-locked .mkt-plan__mark{background:#f8fafc;color:#cbd5e1}
+.mkt-plan__meters li.is-locked .mkt-plan__mark{background:#f8f7fa;color:#cbd5e1}
 .cycle{display:flex;justify-content:center;gap:.25rem;width:max-content;margin:0 auto 1.6rem;padding:.25rem;border-radius:9999px;background:#ede9fe}
 .cycle button{min-height:2.75rem;padding:0 1.3rem;border:0;border-radius:9999px;background:transparent;font:inherit;font-size:.95rem;font-weight:500;color:var(--chip-ink);cursor:pointer}
 .cycle button.on{background:var(--violet);color:#fff}
@@ -519,7 +509,7 @@ section{padding:3.75rem 0}
 .incl-h{font-size:.9rem;font-weight:600;letter-spacing:-.01em;color:var(--chip-ink);text-align:center}
 .incl-gs{display:grid;gap:1.5rem;margin-top:1.25rem}
 .incl-g{display:grid;align-content:start;gap:.1rem}
-.incl-t{font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:none;color:#9b8cb8}
+.incl-t{font-size:.72rem;font-weight:600;letter-spacing:.07em;text-transform:none;color:#6d6977}
 .ticks{list-style:none;padding:0;margin-top:.6rem;display:grid;align-content:start;gap:.5rem}
 .ticks li{position:relative;padding-left:1.6rem;font-size:.95rem}
 .ticks li:before{content:'';position:absolute;left:.15rem;top:.48rem;width:.7rem;height:.38rem;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg)}
@@ -530,15 +520,15 @@ section{padding:3.75rem 0}
 .mid-cta{margin-top:1.8rem;text-align:center}
 /* talk to a person */
 /* ---- footer, ported from MarketingFooter + marketing.css ---- */
-.mkt-foot{position:relative;isolation:isolate;overflow:hidden;background:#fff;border-top:1px solid #f1f5f9;color:var(--ink)}
+.mkt-foot{position:relative;isolation:isolate;overflow:hidden;background:#fff;border-top:1px solid #f3f1f6;color:var(--ink)}
 .mkt-foot__shell{position:relative;z-index:2;width:min(100%,1180px);margin:0 auto;padding:clamp(2.25rem,3.5vw,2.85rem) clamp(1.25rem,2vw,1.35rem) 1.25rem}
 .mkt-foot__top{display:grid;gap:2rem;align-items:start}
 .mkt-foot__brand{display:flex;flex-direction:column;align-items:flex-start;gap:1rem}
 /* link columns (24 Nov 2026): Product, Resources, Company */
 .mkt-foot__cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.75rem 1.5rem}
-.mkt-foot__capsule{margin:0 0 .75rem;font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#69727f}
+.mkt-foot__capsule{margin:0 0 .75rem;font-size:.9375rem;font-weight:600;letter-spacing:-.025em;color:var(--ink)}
 .mkt-foot__list{margin:0;padding:0;list-style:none;display:grid;gap:.55rem}
-.mkt-foot__link{font-size:.8rem;line-height:1.35;color:#3f4b5e;text-decoration:none}
+.mkt-foot__link{font-size:.8rem;line-height:1.35;color:#4a4554;text-decoration:none}
 .mkt-foot__link:hover{color:var(--violet)}
 @media(min-width:768px){.mkt-foot__cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .mkt-foot__logo{display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;line-height:1}
@@ -546,16 +536,16 @@ section{padding:3.75rem 0}
 .mkt-foot__logo-text{font-size:1.02rem;font-weight:500;letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
 .mkt-foot__logo-text span{color:var(--violet)}
 .mkt-foot__company-rows{display:flex;flex-direction:column;gap:.55rem}
-.mkt-foot__company-row{font-size:.72rem;line-height:1.45;color:#5a6474}
-.mkt-foot__company-row a{color:#3f4b5e;text-decoration:none;font-weight:500}
+.mkt-foot__company-row{font-size:.72rem;line-height:1.45;color:#625e6b}
+.mkt-foot__company-row a{color:#4a4554;text-decoration:none;font-weight:500}
 .mkt-foot__company-row a:hover{color:var(--violet)}
 .mkt-foot__company-sep{margin:0 .3rem;color:#cbd5e1}
 .mkt-foot__social-list{display:flex;gap:.5rem;list-style:none;padding:0;margin:0}
-.mkt-foot__social-btn{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:999px;color:#69727f;background:#f8fafc;box-shadow:inset 0 0 0 1px #eef2f7;transition:color .15s,background .15s}
+.mkt-foot__social-btn{display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:999px;color:#625e6b;background:#f8f7fa;box-shadow:inset 0 0 0 1px #eef2f7;transition:color .15s,background .15s}
 .mkt-foot__social-btn:hover{color:var(--violet);background:#f5f3ff}
-.mkt-foot__legal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.55rem 1.1rem;margin-top:.65rem;padding-top:.75rem;border-top:1px solid #f1f5f9;font-size:.72rem;color:#69727f}
+.mkt-foot__legal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.55rem 1.1rem;margin-top:.65rem;padding-top:.75rem;border-top:1px solid #f3f1f6;font-size:.72rem;color:#625e6b}
 .mkt-foot__legal-links{display:flex;flex-wrap:wrap;gap:.75rem 1rem}
-.mkt-foot__legal-links a{color:#69727f;text-decoration:none}
+.mkt-foot__legal-links a{color:#625e6b;text-decoration:none}
 .mkt-foot__legal-links a:hover{color:var(--violet)}
 /* The social marks are set in currentColor, not in LinkedIn blue, Instagram
    magenta and YouTube red: three loud brand colours in the quietest part of
@@ -655,7 +645,7 @@ section{padding:3.75rem 0}
  .cmp-row,.cmp-row--head{display:contents}
  .cmp-t,.cmp-x,.cmp-v{padding:1.35rem 1.5rem;align-items:center;border-radius:0}
  .cmp-v{background:#f8f4ff}
- .cmp-row--head .cmp-x,.cmp-row--head .cmp-v{padding-top:.9rem;padding-bottom:.7rem;font-size:.82rem;font-weight:600;color:#8b7ba8}
+ .cmp-row--head .cmp-x,.cmp-row--head .cmp-v{padding-top:.9rem;padding-bottom:.7rem;font-size:.82rem;font-weight:600;color:#625e6b}
  .cmp-row--head .cmp-v{color:var(--chip-ink);border-radius:16px 16px 0 0}
  .cmp-row:last-child .cmp-v{border-radius:0 0 16px 16px}
  .cmp-row:not(.cmp-row--head) .cmp-t,.cmp-row:not(.cmp-row--head) .cmp-x,.cmp-row:not(.cmp-row--head) .cmp-v{border-top:1px solid #f3eefb}
@@ -709,14 +699,14 @@ section{padding:3.75rem 0}
 .pf-fig img{display:block;flex:none;width:auto;height:2.6rem}
 .pf-stat b{font-size:clamp(2.9rem,7vw,4.2rem);font-weight:500;letter-spacing:-.05em;line-height:1;color:var(--chip-ink);font-variant-numeric:tabular-nums}
 .pf-stat span{max-width:16rem;font-size:.95rem;line-height:1.5;color:var(--muted);text-wrap:pretty}
-.pf-copy h2{font-size:clamp(1.4rem,3.2vw,1.95rem);font-weight:400;letter-spacing:-.032em;line-height:1.22;text-wrap:balance}
+.pf-copy h2{font-size:clamp(1.5rem,3.2vw,2.125rem);font-weight:600;letter-spacing:-.048em;line-height:1.22;text-wrap:balance}
 .pf-copy p{margin-top:.75rem;font-size:1.02rem;line-height:1.6;color:var(--muted);text-wrap:pretty}
-.pf-src{margin-top:.7rem;font-size:.78rem;line-height:1.5;color:#9b8cb8}
+.pf-src{margin-top:.7rem;font-size:.78rem;line-height:1.5;color:#6d6977}
 /* One inverted band, on the strongest section. It gives the eye somewhere to
    rest on a long page and marks the comparison as the thing to read. */
 .dark{background:#140a2b;color:#fff}
 .dark .head h2{color:#fff}
-.dark .chip{background:rgba(167,139,250,.25);color:#ddd0ff}
+.dark .chip{color:#a8a1b6}
 .dark .cmp{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.1);box-shadow:none}
 .dark .cmp-row{background:transparent;border-color:rgba(255,255,255,.1);box-shadow:none}
 .dark .cmp-t{color:#fff}
@@ -758,7 +748,7 @@ html[data-v="switch"] .mig{display:block}
 .fq summary::-webkit-details-marker{display:none}
 .fq summary:focus-visible{outline:3px solid #c4b5fd;outline-offset:-3px;border-radius:16px}
 .fq summary i{position:relative;flex:none;width:1.05rem;height:1.05rem}
-.fq summary i:before,.fq summary i:after{content:'';position:absolute;top:50%;left:0;width:100%;height:1.6px;border-radius:2px;background:#8b7ba8;transition:transform .25s var(--e)}
+.fq summary i:before,.fq summary i:after{content:'';position:absolute;top:50%;left:0;width:100%;height:1.6px;border-radius:2px;background:#625e6b;transition:transform .25s var(--e)}
 .fq summary i:after{transform:rotate(90deg)}
 .fq[open] summary i:after{transform:rotate(0)}
 .fq[open] summary{color:var(--chip-ink)}
@@ -766,13 +756,13 @@ html[data-v="switch"] .mig{display:block}
 .fq-more{margin-top:1.4rem;text-align:center;font-size:.95rem;color:var(--muted)}
 .fq-more a{font-weight:500;text-decoration:none}
 /* The price block, rewritten so the yearly saving is the loudest number. */
-.mkt-plan__billing-note em{display:block;margin-top:.3rem;font-style:normal;color:#69727f}
+.mkt-plan__billing-note em{display:block;margin-top:.3rem;font-style:normal;color:#625e6b}
 .save{display:inline-block;margin-left:.3rem;padding:.08rem .4rem;border-radius:999px;background:#e6f8ef;color:#0f7a52;font-size:.68rem;font-weight:700}
-.mkt-plan__gate{margin:.6rem .35rem 0;font-size:.72rem;line-height:1.4;color:#69727f}
+.mkt-plan__gate{margin:.6rem .35rem 0;font-size:.72rem;line-height:1.4;color:#625e6b}
 /* The slim header, once the hero CTA is gone. */
 .topbar{position:fixed;inset:0 0 auto;z-index:45;display:none;align-items:center;justify-content:center;gap:1.25rem;padding:.6rem 1.25rem;background:rgba(255,255,255,.93);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 1px 0 rgba(124,58,237,.12),0 10px 30px -18px rgba(46,16,101,.4);transform:translateY(-110%);transition:transform .25s var(--e)}
 .topbar.on{transform:none}
-.topbar p{font-size:.88rem;color:#4b3a6e}
+.topbar p{font-size:.88rem;color:#4a4554}
 .topbar .btn{min-height:2.5rem;padding:0 1.2rem;font-size:.88rem}
 @media(min-width:900px){
  .pf{grid-template-columns:minmax(0,19rem) minmax(0,1fr)}
@@ -788,7 +778,7 @@ html[data-v="switch"] .mig{display:block}
      it is one unbreakable 20-character run, and the line above it breaks
      early to make room. Inline lets the phrase wrap inside the chip, which
      box-decoration-break has always been set up to paint correctly. */
-  .chip--mark{display:inline;padding:.06em .32em .12em}
+  .chip--mark{display:inline}
   .chip-bm{display:inline-block;vertical-align:-.16em;margin:0 .16em 0 .06em}
 
   /* It still wants a size down at this width. */

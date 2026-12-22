@@ -5,6 +5,16 @@ const { chromium } = require('playwright');
 const { execFile, execFileSync } = require('child_process');
 const fs = require('fs'), path = require('path');
 const FPS = 24, SAMPLES = Number(process.env.SAMPLES || 8), WORKERS = Number(process.env.WORKERS || 4);
+// A frozen build, so editing films while the queue runs cannot reload a page mid-render.
+const PORT = Number(process.env.PORT || 5196);
+const dist = path.join(process.argv[2], 'build'), http = require('http');
+execFileSync('npx', ['vite', 'build', '--outDir', dist, '--emptyOutDir', '--logLevel', 'error'], { cwd: path.resolve(__dirname, '..'), stdio: 'inherit' });
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+const server = http.createServer((q, r) => {
+  const f = path.join(dist, new URL(q.url, 'http://x').pathname.replace(/\/$/, '/index.html'));
+  fs.readFile(f, (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPES[path.extname(f)] ?? 'application/octet-stream' }); r.end(b); });
+}).listen(PORT, '127.0.0.1');
+const BASE = `http://127.0.0.1:${PORT}`;
 const root = path.resolve(__dirname, '..'), out = path.resolve(root, '../../public/marketing/feature-clips');
 const [work, ...names] = process.argv.slice(2);
 const films = names.length ? names : execFileSync('find', ['src/films', '-name', '*.js'], { cwd: root }).toString().trim().split('\n').map((f) => f.slice(10, -3)).sort();
@@ -13,7 +23,7 @@ const kind = (n) => (/\/t\d$/.test(n) ? [800, 800] : /\/s\d$/.test(n) ? [1280, 8
 const cuts = (n) => {
   if (/\/t\d$/.test(n)) return [[`${n}-3d`, 'null', 23]];
   if (/\/s\d$/.test(n)) return [[`${n}-3d`, 'null', 23], [`${n}-3d-sq`, 'crop=800:800,scale=720:720:flags=lanczos', 24]];
-  if (/\/h$/.test(n)) return [[`${n}6`, 'null', 22], [`${n}6-m`, 'crop=1200:900,scale=960:720:flags=lanczos', 24], [`${n}6-tall`, 'crop=720:900', 24]];
+  if (/\/h$/.test(n)) return [[`${n}6`, 'null', 22], [`${n}6-m`, 'crop=720:900', 24]];
   return [[`home/${n}6`, 'null', 22], [`home/${n}6-mobile`, 'crop=720:900', 24], [`home/${n}6-card`, 'crop=1200:900,scale=960:720:flags=lanczos', 24]];
 };
 const run = (args) => new Promise((ok, no) => execFile('ffmpeg', ['-v', 'error', '-y', ...args], (e, _o, err) => (e ? no(new Error(err)) : ok())));
@@ -42,7 +52,7 @@ async function encode(n, dir, still) {
         const me = cur;
         me.ready = (async () => {
           const [w, h] = kind(n), p = await b.newPage({ viewport: { width: w, height: h } });
-          await p.goto(`http://127.0.0.1:5195/?film=${n}&w=${w}&h=${h}&fps=${FPS}`); await p.waitForFunction('window.ready', null, { timeout: 120000 });
+          await p.goto(`${BASE}/?film=${n}&w=${w}&h=${h}&fps=${FPS}`); await p.waitForFunction('window.ready', null, { timeout: 120000 });
           [me.dur, me.still] = await p.evaluate(() => [window.duration, window.still]);
           fs.mkdirSync(me.dir, { recursive: true });
           me.total = Math.round(me.dur * FPS); me.left = me.total;
@@ -57,7 +67,7 @@ async function encode(n, dir, still) {
       if (!me.left) { if (!open[me.n]) { open[me.n] = 1; await encode(me.n, me.dir, me.still); } continue; }
       const [w, h] = kind(me.n), p = await b.newPage({ viewport: { width: w, height: h } });
       p.on('pageerror', (e) => { console.error(me.n, e.stack); });
-      await p.goto(`http://127.0.0.1:5195/?film=${me.n}&w=${w}&h=${h}&fps=${FPS}`); await p.waitForFunction('window.ready', null, { timeout: 120000 });
+      await p.goto(`${BASE}/?film=${me.n}&w=${w}&h=${h}&fps=${FPS}`); await p.waitForFunction('window.ready', null, { timeout: 120000 });
       while (me.todo.length) {
         const i = me.todo.shift(), f = `${me.dir}/${String(i).padStart(4, '0')}.jpg`;
         fs.writeFileSync(`${f}.part`, Buffer.from(await p.evaluate(([t, s]) => window.frame(t, s, 'image/jpeg'), [i / FPS, SAMPLES]), 'base64'));
@@ -70,4 +80,5 @@ async function encode(n, dir, still) {
     await b.close();
   };
   await Promise.all([...Array(WORKERS)].map(worker));
+  server.close();
 })();

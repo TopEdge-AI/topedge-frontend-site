@@ -2536,7 +2536,7 @@
 }
 
 .mkt-cmp.fx .mkt-cmp__hero-note a {
-  color: var(--fx-deep);
+  color: var(--mkt-ink);
 }
 
 .mkt-cmp.fx .mkt-cmp__proof {

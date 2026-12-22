@@ -462,11 +462,13 @@ html .mkt-cta .mkt-btn-ghost:hover {
 
   .mkt-cta__inner,
   .mkt-cta--inline .mkt-cta__inner {
-    padding: 2.5rem 1.5rem 1.5rem;
+    padding: 2.5rem 1.5rem 2.5rem;
+    /* The dither turns light down the card; the copy keeps solid ink behind it. */
+    background: linear-gradient(#0b0910 calc(100% - 2.5rem), transparent);
   }
 
   .mkt-cta__aside {
-    padding: 1.75rem 1.25rem 2.5rem;
+    padding: 1rem 1.25rem 2.5rem;
   }
 }
 
@@ -854,6 +856,7 @@ html.mkt-has-ann.mkt-nav-locked body {
 }
 
 .mkt-nav__burger {
+  margin-left: 0.4rem;
   display: grid;
   place-items: center;
   width: 2.35rem;

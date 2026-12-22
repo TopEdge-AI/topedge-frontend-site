@@ -591,15 +591,10 @@
   color: var(--hl-fg);
 }
 
-.mkt-int.fx .mkt-int__h1 .mkt-int__hl {
-  padding: 0.04em 0.24em 0.1em;
-  border-radius: 0.3em;
-}
-
 .mkt-int.fx .mkt-int__sub {
   max-width: 37rem;
   margin: 1.35rem auto 0;
-  font-size: clamp(1.02rem, 1.4vw, 1.12rem);
+  font-size: 1.125rem;
   line-height: 1.55;
   color: var(--fx-muted);
 }
@@ -622,7 +617,20 @@
 }
 
 /* --- Connection diagram on the dither stage --- */
+.mkt-int.fx .hp-dither {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
 .mkt-int.fx .mkt-int__stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--fx-tint-2);
   padding: clamp(2rem, 5vw, 4rem) var(--fx-gut);
   border-top: 1px solid var(--fx-line);
   border-bottom: 1px solid var(--fx-line);
@@ -633,11 +641,9 @@
   margin: 0 auto;
   padding: clamp(1.1rem, 3vw, 2rem);
   border: 0;
-  border-radius: 18px;
+  border-radius: 24px;
   background: #fff;
-  box-shadow: 0 0 0 1px rgba(12, 18, 34, 0.05), 0 36px 72px -40px rgba(46, 16, 101, 0.5);
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
+  box-shadow: 0 0 0 8px rgb(255 255 255 / 0.28), 0 40px 80px -36px rgb(23 19 31 / 0.5);
 }
 
 .mkt-int.fx .mkt-int-hub__node,
@@ -686,7 +692,7 @@
 .mkt-int.fx .mkt-int__head p {
   max-width: 34rem;
   margin: 1rem auto 0;
-  font-size: 1.02rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: var(--fx-muted);
 }
@@ -726,23 +732,17 @@
 }
 
 .mkt-int.fx .mkt-int-card h3 {
-  font-size: 1.08rem;
-  font-weight: 600;
+  font-size: 1.1875rem;
+  font-weight: 500;
   line-height: 1.3;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.035em;
   color: var(--mkt-ink);
 }
 
 .mkt-int.fx .mkt-int-card__kind {
-  display: inline-block;
-  margin: 0.35rem 0 0;
-  padding: 0.14rem 0.55rem;
-  border-radius: 999px;
-  background: var(--fx-tint-2);
-  font-size: 0.875rem;
-  font-weight: 500;
-  line-height: 1.5;
-  color: var(--fx-deep);
+  margin: 0.15rem 0 0;
+  font-size: 1rem;
+  color: var(--fx-muted);
 }
 
 .mkt-int.fx .mkt-int-card__points {
@@ -756,7 +756,7 @@
 
 .mkt-int.fx .mkt-int-card__points li {
   display: block;
-  font-size: 0.93rem;
+  font-size: 1rem;
   line-height: 1.5;
   color: var(--fx-body);
 }
@@ -772,7 +772,7 @@
   margin: 0 calc(var(--fx-gut) * -1);
   padding: 1rem var(--fx-gut);
   border-top: 1px solid var(--fx-line);
-  font-size: 0.9rem;
+  font-size: 1rem;
   font-weight: 500;
   color: var(--mkt-ink);
   transition: background 0.15s ease, color 0.15s ease;
@@ -835,16 +835,16 @@
 
 .mkt-int.fx .mkt-int-step h3 {
   margin: 1.1rem 0 0;
-  font-size: 1.08rem;
-  font-weight: 600;
+  font-size: 1.1875rem;
+  font-weight: 500;
   line-height: 1.35;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.035em;
   color: var(--mkt-ink);
 }
 
 .mkt-int.fx .mkt-int-step p {
   margin: 0.55rem 0 0;
-  font-size: 0.95rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: var(--fx-muted);
 }
@@ -878,18 +878,16 @@
 .mkt-int.fx .mkt-int-guide__label {
   display: block;
   padding-right: 1.5rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  letter-spacing: -0.01em;
-  color: var(--mkt-violet);
+  font-size: 0.9375rem;
+  color: var(--fx-muted);
 }
 
 .mkt-int.fx .mkt-int-guide h3 {
   margin: 1.1rem 0 0;
-  font-size: 1.08rem;
-  font-weight: 600;
+  font-size: 1.1875rem;
+  font-weight: 500;
   line-height: 1.35;
-  letter-spacing: -0.018em;
+  letter-spacing: -0.035em;
   color: var(--mkt-ink);
 }
 
@@ -899,7 +897,7 @@
 
 .mkt-int.fx .mkt-int-guide p {
   margin: 0.55rem 0 0;
-  font-size: 0.95rem;
+  font-size: 1rem;
   line-height: 1.6;
   color: var(--fx-muted);
 }
@@ -976,26 +974,6 @@
 /* A platform mark stays on the same line as its own name. */
 .mkt-int.fx .mkt-int__brand {
   white-space: nowrap;
-}
-
-/* The highlight sits under the heading's own text, so the descenders of the
-   line above it ("Shopify") are drawn over the lilac, not cut off by it. */
-.mkt-int.fx .mkt-int__h1 {
-  isolation: isolate;
-}
-
-.mkt-int.fx .mkt-int__h1 .mkt-int__hl {
-  position: relative;
-  z-index: -1;
-}
-
-.mkt-int.fx .mkt-int__head h2 {
-  isolation: isolate;
-}
-
-.mkt-int.fx .mkt-int__head h2 .mkt-int__hl {
-  position: relative;
-  z-index: -1;
 }
 
 /* On a phone the two hero pills stack at one width. */

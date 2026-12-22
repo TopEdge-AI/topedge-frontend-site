@@ -1,6 +1,7 @@
 import { ReactNode } from 'react';
 import ProofBadges from '../ProofBadges';
 import { FxCrumbs, type Crumb } from './Framed';
+import DitherCanvas from '../effects/DitherCanvas';
 import '../../styles/journey-flow.css';
 
 /**
@@ -88,7 +89,8 @@ export default function JourneyHero({
       </div>
 
       {image && (
-        <figure className={`mkt-jh__stage${stage ? ' fx-stage' : ''}`}>
+        <figure className="mkt-jh__stage">
+          {stage && <DitherCanvas tone="violet" interactive />}
           <img
             src={image}
             alt={imageAlt ?? ''}

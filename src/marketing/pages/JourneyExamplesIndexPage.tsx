@@ -24,6 +24,8 @@ import {
  * Without it the cards arrive as unstyled inline spans with every line of copy
  * run together.
  */
+import PhoneScenarios from '../components/phone/PhoneScenarios';
+import { PAGE_PHONE } from '../data/phoneScenarios';
 import '../styles/journey-flow.css';
 
 const PATH = '/whatsapp-journey-examples';
@@ -150,6 +152,10 @@ export default function JourneyExamplesIndexPage() {
             </>
           }
         />
+
+        <section className="fx-row" aria-label="WhatsApp journeys in a chat">
+          <PhoneScenarios name="journeys" scenarios={PAGE_PHONE.journeys!} />
+        </section>
 
         <section className="fx-sec fx-sec--flush">
           <ul className="mkt-jx-cards fx-cells fx-cells--2">

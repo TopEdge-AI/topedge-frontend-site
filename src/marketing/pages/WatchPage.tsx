@@ -11,6 +11,7 @@ import {
 } from '../data/pageSeo';
 import { FEATURE_FILMS } from '../data/featureFilms';
 import { mediaUrl } from '../lib/media';
+import DitherCanvas from '../components/effects/DitherCanvas';
 import '../styles/watch.css';
 
 /**
@@ -112,6 +113,11 @@ export default function WatchPage() {
             <h1 className="mkt-watch__title">
               TopEdge AI demo: from a lost cart to a <span className="mkt-hl">repeat order</span>
             </h1>
+            <p className="mkt-watch__meta">1 min 39 s, with sound. Published 7 December 2026.</p>
+          </header>
+
+          <div className="mkt-watch__stage fx-row">
+            <DitherCanvas tone="violet" interactive />
             <video
               className="mkt-watch__player"
               src={mediaUrl(film.src)}
@@ -123,8 +129,7 @@ export default function WatchPage() {
               preload="metadata"
               aria-label={film.name}
             />
-            <p className="mkt-watch__meta">1 min 39 s, with sound. Published 7 December 2026.</p>
-          </header>
+          </div>
 
           <section className="fx-sec" aria-labelledby="watch-scenes">
             <div className="fx-head">
@@ -135,7 +140,7 @@ export default function WatchPage() {
                 One shopper, six moments, and the part of TopEdge AI behind each.
               </p>
             </div>
-            <ol className="mkt-watch__scenes">
+            <ol className="mkt-watch__scenes fx-cells fx-cells--bleed">
               {SCENES.map((s) => (
                 <li key={s.title}>
                   <h3>{s.title}</h3>
@@ -169,8 +174,8 @@ export default function WatchPage() {
               </p>
             </div>
           </section>
+          <MarketingCtaBand title="Try it on your own Shopify store" />
         </div>
-        <MarketingCtaBand title="Try it on your own Shopify store" />
       </MarketingPage>
     </>
   );

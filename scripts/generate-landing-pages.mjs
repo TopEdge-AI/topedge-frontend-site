@@ -1634,7 +1634,7 @@ const SUITE_CARDS = [
 // This page takes paid clicks: the font and the poster for this screen start first, and
 // the video host is already connected when the film asks for it.
 const SUITE_PRELOADS = `
-<link rel="preload" href="/fonts/pjs-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/marketing/demos/topedge-launch-poster-v6-portrait.webp" as="image" media="(max-width:48rem)" fetchpriority="high">
 <link rel="preload" href="/marketing/demos/topedge-launch-poster-v6.webp" as="image" media="(min-width:48.01rem)" fetchpriority="high">
 <link rel="preconnect" href="${MEDIA_ORIGIN}">`;

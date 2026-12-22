@@ -8,6 +8,7 @@ import {
   webPageJsonLd,
 } from '../marketing/data/pageSeo';
 import MarketingPage from '../marketing/components/MarketingPage';
+import DitherCanvas from '../marketing/components/effects/DitherCanvas';
 import ProofBadges from '../marketing/components/ProofBadges';
 import { highlightTitle } from '../marketing/lib/highlight';
 import {
@@ -17,6 +18,7 @@ import {
   COMPANY_SOCIAL,
   COMPANY_WHATSAPP_URL,
 } from '../marketing/legal/companyIdentity';
+import '../marketing/styles/framed-page.css';
 import '../marketing/styles/contact.css';
 
 function WhatsAppGlyph() {
@@ -94,11 +96,11 @@ export default function Contact() {
           ]),
         ]}
       />
-      <MarketingPage className="mkt-contact fx">
+      <MarketingPage className="mkt-contact fx fr">
         <div className="fx-shell">
         {/* Split hero, as on /partners: copy on white, the two channels in one
             window on the stage. */}
-        <div className="mkt-contact__hero">
+        <div className="mkt-contact__hero fx-row">
           <header className="mkt-contact__copy">
             <nav aria-label="Breadcrumb">
               <ol className="fx-crumbs">
@@ -117,13 +119,12 @@ export default function Contact() {
               WhatsApp cart recovery, COD confirmation, or the whole rollout, and you will be
               talking to the people who build it.
             </p>
-            <div className="mkt-contact__score">
-              <ProofBadges compact />
-            </div>
+            <ProofBadges compact />
           </header>
 
-          <section className="mkt-contact__channels fx-stage" aria-label="Ways to reach TopEdge AI">
-            <div className="mkt-contact__window fx-window">
+          <section className="mkt-contact__channels fr-stage" aria-label="Ways to reach TopEdge AI">
+            <DitherCanvas tone="violet" interactive />
+            <div className="mkt-contact__window fr-card">
               {CHANNELS.map(({ id, Glyph, label, lede, action, href, note }) => (
                 <a
                   key={id}
@@ -159,7 +160,7 @@ export default function Contact() {
 
         <section className="mkt-contact__rest fx-sec" aria-labelledby="contact-rest-head">
           <div className="fx-head">
-            <h2 className="mkt-contact__rest-head fx-head__title" id="contact-rest-head">
+            <h2 className="fx-head__title" id="contact-rest-head">
               {highlightTitle('Not a sales question?')}
             </h2>
           </div>

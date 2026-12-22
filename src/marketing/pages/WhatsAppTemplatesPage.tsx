@@ -25,6 +25,8 @@ import {
   softwareApplicationJsonLd,
   webPageJsonLd,
 } from '../data/pageSeo';
+import PhoneScenarios from '../components/phone/PhoneScenarios';
+import { PAGE_PHONE } from '../data/phoneScenarios';
 import '../styles/journey-flow.css';
 import { track } from '../lib/tracking';
 
@@ -425,6 +427,10 @@ export default function WhatsAppTemplatesPage() {
             </>
           }
         />
+
+        <section className="fx-row" aria-label="WhatsApp templates in a chat">
+          <PhoneScenarios name="templates" scenarios={PAGE_PHONE['cod-confirmation']!} />
+        </section>
 
         <section className="fx-sec" id="copy">
           <CopyTemplates />

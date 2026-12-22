@@ -5,6 +5,7 @@ import { markNotFound, track } from '../lib/tracking';
 import { hostOf, isOwnHost } from '../lib/tracking/classify';
 import MarketingPage from '../components/MarketingPage';
 import MarketingSEO from '../components/MarketingSEO';
+import DitherCanvas from '../components/effects/DitherCanvas';
 import '../styles/not-found.css';
 
 export default function NotFoundPage() {
@@ -45,8 +46,9 @@ export default function NotFoundPage() {
       />
       <div className="fx-shell mkt-nf__shell">
         <section className="mkt-nf__row">
-          <div className="fx-card mkt-nf__block">
-            <p className="fx-eyebrow mkt-nf__code">404</p>
+          <DitherCanvas tone="violet" interactive />
+          <div className="mkt-nf__block">
+            <p className="mkt-nf__code">404</p>
             <h1 className="mkt-nf__title">
               Page <span className="mkt-hl">not found</span>
             </h1>

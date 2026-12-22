@@ -72,8 +72,8 @@
   align-items: center;
   justify-content: space-between;
   padding: 0.5rem 1rem 0.3rem;
-  background: #0f6d60;
-  color: #ffffff;
+  background: #fff;
+  color: #111b21;
   font-size: 0.64rem;
   font-weight: 600;
 }
@@ -91,7 +91,7 @@
 
 .mkt-ph__icons {
   display: inline-flex;
-  color: #ffffff;
+  color: #111b21;
 }
 
 /* ---------- business header ---------- */
@@ -101,8 +101,9 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.45rem 0.7rem 0.55rem;
-  background: #0f6d60;
-  color: #ffffff;
+  border-bottom: 1px solid #ebe6df;
+  background: #fff;
+  color: #111b21;
 }
 
 .mkt-ph__back {
@@ -127,7 +128,7 @@
 }
 
 .mkt-ph__name {
-  font-size: 0.76rem;
+  font-size: 0.875rem;
   font-weight: 600;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -135,7 +136,7 @@
 }
 
 .mkt-ph__sub {
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   opacity: 0.8;
 }
 
@@ -236,7 +237,7 @@
   text-align: center;
   font-size: 0.7rem;
   font-weight: 500;
-  color: #0096de;
+  color: #1b8755;
 }
 
 .mkt-ph__button + .mkt-ph__button {
@@ -270,7 +271,7 @@
   height: 1.65rem;
   flex: none;
   border-radius: 999px;
-  background: #0f6d60;
+  background: #1daa61;
   color: #ffffff;
 }
 
@@ -333,11 +334,11 @@
 }
 
 .mkt-ph--compact .mkt-ph__body {
-  font-size: 0.78rem;
+  font-size: 0.875rem;
 }
 
 .mkt-ph--compact .mkt-ph__button {
-  font-size: 0.74rem;
+  font-size: 0.875rem;
 }
 
 /* Merchant-filled slots, which the festive catalog writes as [Store Name]
@@ -377,5 +378,5 @@
 }
 
 .mkt-ph--compact .mkt-ph__footer {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
 }

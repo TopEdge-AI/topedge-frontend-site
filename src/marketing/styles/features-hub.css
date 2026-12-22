@@ -87,7 +87,11 @@
 .mkt-fx .mkt-fx__grid.has-lead > :last-child { grid-column: auto; }
 
 @media (min-width: 768px) {
-  .mkt-fx__grid.has-lead > :first-child { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 3rem; }
+  .mkt-fx__grid.has-lead > :first-child { grid-column: 1 / -1; }
+}
+
+@media (min-width: 900px) {
+  .mkt-fx__grid.has-lead > :first-child { flex-direction: row; align-items: center; gap: 3rem; }
   .mkt-fx__grid.has-lead > :first-child .hp-film { flex: 0 0 62%; }
   .mkt-fx__grid.has-lead > :first-child .mkt-pf__h3 { font-size: 1.625rem; line-height: 1.2; }
   .mkt-fx__grid.has-lead > :first-child .mkt-pf__copy { font-size: 1.0625rem; }

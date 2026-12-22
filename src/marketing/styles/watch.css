@@ -1,16 +1,42 @@
-/* /watch/*: one film, as large as the column allows, then what it shows. */
+/* /watch/*: one film on the living dither, then the six moments it shows. */
 .mkt-watch__hero {
-  padding: clamp(5.25rem, 9vw, 6.75rem) clamp(1rem, 3vw, 2rem) 2rem;
+  padding: calc(var(--mkt-nav-h, 4.5rem) + clamp(2.25rem, 5vw, 4rem)) var(--fx-gut) clamp(2.25rem, 4vw, 3.25rem);
   text-align: center;
 }
+
 .mkt-watch__title {
-  max-width: 46rem;
-  margin: 0.9rem auto 1.5rem;
-  font-size: clamp(1.75rem, 4vw, 2.75rem);
-  line-height: 1.15;
-  letter-spacing: -0.02em;
+  max-width: 48rem;
+  margin: 1.1rem auto 0;
+  font-size: clamp(2.05rem, 4.6vw, 3.35rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
   text-wrap: balance;
 }
+
+.mkt-watch__meta {
+  margin: 1.25rem 0 0;
+  font-size: 1.125rem;
+  color: var(--fx-muted);
+}
+
+.mkt-watch .hp-dither {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
+.mkt-watch__stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: clamp(1rem, 5vw, 4rem);
+  background: var(--fx-tint-2);
+}
+
 .mkt-watch__player {
   display: block;
   width: 100%;
@@ -18,41 +44,73 @@
   height: auto;
   aspect-ratio: 16 / 9;
   margin: 0 auto;
-  border-radius: 14px;
+  border-radius: 18px;
   background: #0d0a16;
+  box-shadow: 0 0 0 8px rgb(255 255 255 / 0.28), 0 40px 80px -36px rgb(23 19 31 / 0.6);
 }
-.mkt-watch__meta {
-  margin: 0.85rem 0 0;
-  font-size: 0.9rem;
-  color: #55506a;
-}
+
 .mkt-watch__scenes {
-  max-width: 44rem;
-  margin: 0 auto;
-  padding: 0 clamp(1rem, 3vw, 2rem);
+  padding: 0;
   list-style: none;
 }
-.mkt-watch__scenes > li + li {
-  margin-top: 2rem;
+
+.mkt-watch__scenes > li {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.75rem, 3vw, 2.5rem) var(--fx-gut);
 }
+
 .mkt-watch__scenes h3 {
-  margin: 0 0 0.4rem;
-  font-size: 1.15rem;
-}
-.mkt-watch__scenes p {
   margin: 0;
-  line-height: 1.65;
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
 }
-.mkt-watch__links {
+
+.mkt-watch__scenes p {
+  margin: 0.75rem 0 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--fx-muted);
+}
+
+.mkt-watch__scenes .mkt-watch__links {
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1.25rem;
-  padding-top: 0.5rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
 }
+
 .mkt-watch__links a,
 .mkt-watch .fx-head__sub a {
-  display: inline-block;
-  color: #6d28d9;
+  font-weight: 500;
+  color: var(--mkt-ink);
   text-decoration: underline;
-  text-underline-offset: 3px;
+  text-decoration-color: #cfc9d8;
+  text-underline-offset: 4px;
+}
+
+.mkt-watch__links a:hover,
+.mkt-watch .fx-head__sub a:hover {
+  text-decoration-color: currentColor;
+}
+
+@media (max-width: 899px) {
+  .mkt-watch__scenes {
+    --fx-cols: 2;
+  }
+}
+
+@media (max-width: 599px) {
+  .mkt-watch__scenes {
+    --fx-cols: 1;
+  }
+
+  .mkt-watch__player {
+    border-radius: 12px;
+    box-shadow: 0 0 0 4px rgb(255 255 255 / 0.28);
+  }
 }

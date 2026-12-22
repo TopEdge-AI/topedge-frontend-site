@@ -47,7 +47,7 @@
   }
 
   html .mkt-nav .mkt-nav__mega-cols {
-    grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 22rem);
+    grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(0, 18.5rem);
     gap: 0 6px;
   }
 

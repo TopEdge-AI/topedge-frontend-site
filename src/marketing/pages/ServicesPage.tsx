@@ -1,10 +1,14 @@
 import { Link } from 'react-router-dom';
+import { ArrowRight, Check } from 'lucide-react';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingPage from '../components/MarketingPage';
 import MarketingCtaBand from '../components/MarketingCtaBand';
 import ProofBadges from '../components/ProofBadges';
 import FaqAccordion from '../components/topic/FaqAccordion';
 import TrustBand from '../components/journey/TrustBand';
+import DitherCanvas, { type DitherTone } from '../components/effects/DitherCanvas';
+import LoopFilm from '../components/home/LoopFilm';
+import { HOME_FILMS, PAGE_FILMS, type DemoVideo } from '../data/homeFeatureMedia';
 import { highlightTitle } from '../lib/highlight';
 import { SITE_URL } from '../data/marketingSeo';
 import { PAGE_SEO, breadcrumbJsonLd, organizationJsonLd, webPageJsonLd } from '../data/pageSeo';
@@ -14,9 +18,55 @@ import {
   SERVICE_GROUPS,
   SERVICE_STEPS,
 } from '../data/services';
+import '../styles/framed-page.css';
 import '../styles/services.css';
 
 const seo = PAGE_SEO.services;
+
+/** The product film for each outcome. An outcome with no film puts its deliverables on the stage. */
+const FILMS: Record<string, { film: DemoVideo; tone: DitherTone }> = {
+  'recover-revenue': { film: HOME_FILMS.cart, tone: 'coral' },
+  'meta-compliance': { film: PAGE_FILMS.meta, tone: 'sky' },
+  'grow-list': { film: HOME_FILMS.optin, tone: 'amber' },
+  campaigns: { film: HOME_FILMS.campaigns, tone: 'rose' },
+  'support-at-scale': { film: PAGE_FILMS.brain, tone: 'stone' },
+  'post-purchase': { film: PAGE_FILMS.warranty, tone: 'navy' },
+};
+
+function Outcome({ group }: { group: (typeof SERVICE_GROUPS)[number] }) {
+  const visual = FILMS[group.id];
+  const deliverables = (
+    <ul className="mkt-svc__list">
+      {group.deliverables.map((d) => (
+        <li key={d}>
+          <Check aria-hidden /> {d}
+        </li>
+      ))}
+    </ul>
+  );
+  return (
+    <li id={group.id} className="mkt-svc__row fx-row">
+      <div className="mkt-svc__row-main">
+        <h3 className="mkt-svc__row-title">{group.title}</h3>
+        <p className="mkt-svc__row-copy">{group.body}</p>
+        {visual ? deliverables : null}
+        <div className="mkt-svc__row-links">
+          {group.links.map((l) => (
+            <Link key={l.href} className="fr-link" to={l.href}>
+              {l.label} <ArrowRight aria-hidden />
+            </Link>
+          ))}
+        </div>
+      </div>
+      <div className="fr-stage">
+        <DitherCanvas tone={visual?.tone ?? 'violet'} />
+        <div className={visual ? 'fr-card mkt-svc__film' : 'fr-card mkt-svc__moves'}>
+          {visual ? <LoopFilm film={visual.film} title={group.title} /> : deliverables}
+        </div>
+      </div>
+    </li>
+  );
+}
 
 export default function ServicesPage() {
   return (
@@ -56,9 +106,9 @@ export default function ServicesPage() {
           rails, hairline rows. The seven outcomes are split rows (promise on
           the left, deliverables on the right), the steps are step cells and
           the questions use the shared accordion. Copy is unchanged. */}
-      <MarketingPage className="mkt-svc fx">
+      <MarketingPage className="mkt-svc fx fr">
         <div className="fx-shell">
-          <header className="mkt-svc__hero">
+          <header className="mkt-svc__hero fx-row">
             <nav aria-label="Breadcrumb">
               <ol className="fx-crumbs">
                 <li>
@@ -91,9 +141,8 @@ export default function ServicesPage() {
             </p>
           </div>
 
-          <section className="mkt-svc__outcomes fx-sec fx-sec--flush" aria-labelledby="svc-outcomes">
-            <div className="fx-head mkt-svc__head">
-              <p className="fx-eyebrow">What we do</p>
+          <section className="mkt-svc__outcomes" aria-labelledby="svc-outcomes">
+            <div className="fx-head mkt-svc__head fx-row">
               <h2 id="svc-outcomes" className="fx-head__title">
                 {highlightTitle(
                   'Seven outcomes, and the product behind each one',
@@ -106,31 +155,13 @@ export default function ServicesPage() {
             </div>
             <ul className="mkt-svc__rows">
               {SERVICE_GROUPS.map((g) => (
-                <li key={g.id} id={g.id} className="mkt-svc__row">
-                  <div className="mkt-svc__row-main">
-                    <h3 className="mkt-svc__row-title">{g.title}</h3>
-                    <p className="mkt-svc__row-copy">{g.body}</p>
-                  </div>
-                  <ul className="mkt-svc__row-list fx-checks">
-                    {g.deliverables.map((d) => (
-                      <li key={d}>{d}</li>
-                    ))}
-                  </ul>
-                  <div className="mkt-svc__row-links">
-                    {g.links.map((l) => (
-                      <Link key={l.href} to={l.href}>
-                        {l.label}
-                      </Link>
-                    ))}
-                  </div>
-                </li>
+                <Outcome key={g.id} group={g} />
               ))}
             </ul>
           </section>
 
           <section className="mkt-svc__steps fx-sec" aria-labelledby="svc-steps">
             <div className="fx-head">
-              <p className="fx-eyebrow">How it starts</p>
               <h2 id="svc-steps" className="fx-head__title">
                 {highlightTitle(
                   'Four steps from signup to a journey that sends',
@@ -160,7 +191,6 @@ export default function ServicesPage() {
 
           <section className="mkt-svc__faq fx-sec" aria-labelledby="svc-faq">
             <div className="fx-head">
-              <p className="fx-eyebrow">Questions</p>
               <h2 id="svc-faq" className="fx-head__title">
                 {highlightTitle('What stores ask before they start', 'before they start')}
               </h2>

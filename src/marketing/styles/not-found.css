@@ -2,7 +2,7 @@
  * 404 page, framed layout (24 Nov 2026).
  *
  * One row inside the site frame (styles/frame.css): a centred, hairline
- * block on a flat tint, holding the heading, one line and the way home.
+ * card on the living dither, holding the heading, one line and the way home.
  * Every rule is scoped `.mkt-nf.fx`.
  */
 
@@ -12,7 +12,19 @@
   min-height: 100svh;
 }
 
+.mkt-nf.fx .hp-dither {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
 .mkt-nf.fx .mkt-nf__row {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: flex;
   flex: 1;
   align-items: center;
@@ -24,19 +36,25 @@
 .mkt-nf.fx .mkt-nf__block {
   width: min(100%, 34rem);
   padding: clamp(2.25rem, 6vw, 3.5rem) clamp(1.5rem, 5vw, 3rem);
+  border-radius: 28px;
+  background: #fff;
+  box-shadow: 0 0 0 8px rgb(255 255 255 / 0.28), 0 40px 80px -36px rgb(23 19 31 / 0.5);
   text-align: center;
 }
 
 .mkt-nf.fx .mkt-nf__code {
   margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: var(--mkt-violet);
 }
 
 .mkt-nf.fx .mkt-nf__title {
-  margin: 1rem 0 0;
+  margin: 0.5rem 0 0;
   font-family: var(--mkt-font);
-  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-size: clamp(2.25rem, 5vw, 3.25rem);
   font-weight: 600;
-  line-height: 1.16;
+  line-height: 1.08;
   letter-spacing: -0.045em;
   color: var(--mkt-ink);
   text-wrap: balance;
@@ -49,7 +67,7 @@
 .mkt-nf.fx .mkt-nf__sub {
   max-width: 26rem;
   margin: 1rem auto 0;
-  font-size: 1.02rem;
+  font-size: 1.125rem;
   line-height: 1.6;
   color: var(--fx-muted);
 }
