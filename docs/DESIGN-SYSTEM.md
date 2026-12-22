@@ -5,6 +5,9 @@
 > - Titles have no highlight chip. The closing phrase is set in quiet grey (`--hl-fg: #8a8495`), nothing else.
 > - Ink `#0b0910`, body `#4a4554`, muted `#625e6b`, hairline `#e9e7ed`, soft surface `#f8f7fa`, column 1200px.
 > - Primary button: violet gradient pill. Second button: white pill with a hairline.
+> - Colour: a page takes the colour of its film (`PAGE_TONE` in `ProductFeaturePage.tsx`), and `DitherCanvas` draws the backdrop. Everything else stays white, ink and violet.
+> - Side rails run down both sides of the column from 768px, as on the homepage.
+> - Films: one idea on screen at a time. Heroes show words alone, then the picture alone. Feature clips carry no caption, because the page prints the sentence beside them. Kit and rules: `video/cinema/README.md`.
 > - Product films may be replaced: the owner asked for new 3D films (`video/cinema/`). The long hero film on the homepage stays.
 
 Set 24 Nov 2026. This is the one layout language for every marketing page. It is lifted from `/partners` (the page the owner chose as the reference) and from two reference sites read the same day: kachingappz.com (framed column, hairline rails, cell grids, stat strips) and instantly.ai (one consistent stage behind every product visual).

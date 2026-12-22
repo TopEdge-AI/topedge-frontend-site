@@ -1,23 +1,25 @@
-# Cinema: films rendered in 3D
+# Feature films
 
-A small film renderer on three.js. The phone, the plaster set, the cards and the sun are real 3D objects,
-and every frame is a pure function of time, so any frame can be rendered alone and always comes out the same.
+Every product film on the site, except the long homepage hero, is made here: real 3D (three.js), drawn frame by frame in headless Chromium, no recordings.
 
-One output frame is the average of 14 to 28 renders. Each has a slightly different moment, lens position and
-sun direction, which gives real motion blur, depth of field, soft shadows and anti-aliasing (`src/engine.js`).
+## Rules
+1. One idea on screen at a time, at most three props, one of them moving with purpose.
+2. Heroes: words alone, then the picture with no caption, then the payoff. Props leave before words appear.
+3. Clips (`t` tiles, `s` showcases) have no captions. The page prints the sentence beside them.
+4. Show it with objects: a switch, a parcel, a key, coins, two cards becoming one.
+5. Only facts that are on the site. Store Urban Thread, shopper Priya Sharma, Sky Linen Shirt, 2,419 rupees, order #1042.
+6. The loop closes: the last frame leads into the first.
 
+## Files
+- `src/kit.js`: the API (`film({...})`, cards, phone, tiles, coins, parcel, finger, words, camera).
+- `src/films/<name>.js`: home films. `src/films/<page>/{h,t1..,s1..}.js`: feature page films.
+- `src/engine.js`: averages 12 renders per frame, each with its own moment, lens point, sun and sky direction. That gives motion blur, depth of field, soft shadows and smooth edges.
+
+## Use
 ```bash
-cd video/cinema && npm install
-BROWSER=none npx vite                                                     # keep running
-node scripts/stills.cjs /tmp/stills 12 1600 900 1.6 7.9 13.4              # a few frames, to look at
-node scripts/render.cjs /tmp/wide /tmp/cart5.mp4 1920 1080 30 14 4        # the film (resumes if stopped)
-node scripts/render.cjs /tmp/tall /tmp/cart5-tall.mp4 900 1125 30 14 4    # the phone cut
-scripts/publish.sh cart5 /tmp/wide /tmp/tall 7.9                          # site encodes and posters
+npm install && node scripts/icons.cjs > src/lucide.json
+npx vite                                             # preview server on 5195, needed for stills
+node scripts/stills.cjs journeys/t3 sheet.png 4 0 1 2 3 4 5
+node scripts/queue.cjs /tmp/frames journeys/t3       # frames, then every encode the site uses
 ```
-
-- `src/films/cart.js`: the abandoned cart film. Camera holds, light, cast and timing are tables at the top.
-- `src/ui.js`: the phone screens and cards, drawn on canvas. `src/objects.js`: phone, set and slabs.
-- `scripts/shirt_plates.py`: cuts the Sky Linen Shirt out of our own launch film.
-- To add a film, write `src/films/<name>.js` and list it in `src/main.js`.
-
-Lighting starts warm, falls to dusk as the clock rolls 25 minutes, and returns when the order is paid.
+A changed film needs a new file name (`6` in `home/cart6`, `-3d` in `t1-3d`), or caches keep showing the old one.

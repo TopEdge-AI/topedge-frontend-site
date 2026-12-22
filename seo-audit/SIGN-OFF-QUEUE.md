@@ -45,6 +45,7 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 40 | https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp | 2026-12-22 | `2026-12-22/review/getgabs-alternative-shopify-whatsapp.md` | 36 in 28 days |  | Day 35 facts: App Store listing live, COD to prepaid listed |
 | 41 | https://topedgeai.com/blog/updatrr-alternative-shopify-india | 2026-12-22 | `2026-12-22/review/updatrr-alternative-shopify-india.md` | not in the 28-day export |  | Day 35: one Getgabs price |
 | 42 | https://topedgeai.com/ | not shipped | `2026-12-22/review/home-redesign.md` | not checked |  | Home page redesign, on a branch. Sign before it is merged |
+| 44 | https://topedgeai.com/ (every page) | 2026-12-22 | `2026-12-22/review/one-brand-and-3d-films.md` | design and films |  | One brand on every page, 85 new 3D films. Example content in films needs a read. |
 | 43 | https://topedgeai.com/ and seven /features/ pages (listed in the file) | 2026-12-22 | `2026-12-22/review/phone-section-and-cart-film.md` | phone section and new cart film |  | On a branch, not live until the owner approves |
 
 ### Tier 2: quick batch clear
