@@ -1,5 +1,5 @@
 import { Suspense, lazy, useEffect, useState } from 'react';
-import '../marketing/styles/home.css';
+import '../marketing/styles/home-v2.css';
 import MarketingSEO from '../marketing/components/MarketingSEO';
 import { OG_IMAGES } from '../marketing/data/marketingSeo';
 import { faqs } from '../marketing/data/home';
@@ -13,10 +13,12 @@ import MarketingPage from '../marketing/components/MarketingPage';
 import HomeHero from '../marketing/components/home/HomeHero';
 
 /** Below-fold sections — keep out of the critical homepage JS path for LCP. */
-const HomeStickyStories = lazy(() => import('../marketing/components/home/HomeStickyStories'));
-const HomeCrmSurface = lazy(() => import('../marketing/components/home/HomeCrmSurface'));
+const HomeProof = lazy(() => import('../marketing/components/home/HomeProof'));
+const HomeFeatureGrid = lazy(() => import('../marketing/components/home/HomeFeatureGrid'));
+const HomeVideos = lazy(() => import('../marketing/components/home/HomeVideos'));
 const HomeRoiPayoff = lazy(() => import('../marketing/components/home/HomeRoiPayoff'));
-const HomeTestimonials = lazy(() => import('../marketing/components/home/HomeTestimonials'));
+const HomeCrmSurface = lazy(() => import('../marketing/components/home/HomeCrmSurface'));
+const HomeVoices = lazy(() => import('../marketing/components/home/HomeVoices'));
 const HomeFaq = lazy(() => import('../marketing/components/home/HomeFaq'));
 const HomeClose = lazy(() => import('../marketing/components/home/HomeClose'));
 
@@ -69,24 +71,24 @@ export default function Home() {
         faqSchema={faqs}
         jsonLd={[organizationJsonLd(), softwareApplicationJsonLd({ withReviews: true }), websiteJsonLd()]}
         preloadLcpImage={{
-          href: '/herooo-immage-800.webp?v=3',
+          href: '/marketing/hero/cart-recovery-1280.webp',
           imagesrcset:
-            '/herooo-immage-800.webp?v=3 800w, /herooo-immage-1200.webp?v=3 1200w, /herooo-immage-1600.webp?v=3 1600w, /herooo-immage-2400.webp?v=3 2398w',
-          imagesizes: '(max-width: 960px) 92vw, min(1040px, 92vw)',
+            '/marketing/hero/cart-recovery-720.webp 720w, /marketing/hero/cart-recovery-1280.webp 1280w',
+          imagesizes: '(max-width: 1240px) 94vw, 1168px',
           type: 'image/webp',
         }}
       />
 
-      <MarketingPage className="home-page !bg-white">
-        <div className="home-hero-stage">
-          <HomeHero />
-        </div>
+      <MarketingPage className="hp !bg-white">
+        <HomeHero />
         {belowFoldReady ? (
           <Suspense fallback={null}>
-            <HomeStickyStories />
-            <HomeCrmSurface />
+            <HomeProof />
+            <HomeFeatureGrid />
+            <HomeVideos />
             <HomeRoiPayoff />
-            <HomeTestimonials />
+            <HomeCrmSurface />
+            <HomeVoices />
             <HomeFaq />
             <HomeClose />
           </Suspense>

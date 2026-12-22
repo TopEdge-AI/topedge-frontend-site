@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Code2 } from 'lucide-react';
+import '../../styles/home.css';
 
 /**
  * Illustrative Shopify D2C sample (coherent math):
@@ -300,7 +301,8 @@ export default function HomeRoiPayoff() {
             </span>
           </h2>
           <p className="home-roi__sub">
-            Drag to compare email-only follow-up vs WhatsApp recovery on the same abandoned value.
+            Drag to compare email with WhatsApp on a sample store with {formatInr(ABANDONED_MO)} in
+            abandoned carts a month.
           </p>
         </header>
 
@@ -421,7 +423,7 @@ export default function HomeRoiPayoff() {
                 Same carts. Clearer recovery.
               </h3>
               <p className="home-roi__foot-sub">
-                Drag or use arrow keys. Email leaves most of {formatInr(ABANDONED_MO)} on the table , 
+                Drag or use arrow keys. Email leaves most of {formatInr(ABANDONED_MO)} on the table.
                 WhatsApp brings {formatInr(RECOVERED_MO)} back each month.
               </p>
             </div>

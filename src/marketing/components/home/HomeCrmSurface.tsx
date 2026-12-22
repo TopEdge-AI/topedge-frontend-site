@@ -1,58 +1,49 @@
 import { CRM_BENTO } from '../../data/homeFeatureMedia';
 
-type Tile = (typeof CRM_BENTO)[keyof typeof CRM_BENTO];
+const TILES = [CRM_BENTO.orders, CRM_BENTO.profiles, CRM_BENTO.stock];
 
-function TileTitle({ lead, accent }: { lead: string; accent: string }) {
-  return (
-    <h3 className="home-crm__tile-title">
-      {lead} <span className="home-crm__tile-accent">{accent}</span>
-    </h3>
-  );
-}
-
-function BentoTile({ tile }: { tile: Tile }) {
-  return (
-    <article className={`home-crm__tile home-crm__tile--${tile.id}`} data-tile={tile.id}>
-      <div className="home-crm__tile-visual">
-        <img
-          className="home-crm__tile-img"
-          src={tile.image}
-          alt={`TopEdge ${tile.titleLead} ${tile.titleAccent} product screenshot`}
-          width={1400}
-          height={1400}
-          loading="lazy"
-          decoding="async"
-          fetchPriority="low"
-        />
-      </div>
-      <div className="home-crm__tile-body">
-        <TileTitle lead={tile.titleLead} accent={tile.titleAccent} />
-        <p className="home-crm__tile-copy">{tile.body}</p>
-      </div>
-    </article>
-  );
-}
-
-/** CRM bento, Orders · Profiles · Stock (Codex-style showcase tiles). */
+/** Dashboard overview, then orders, profiles and stock. */
 export default function HomeCrmSurface() {
-  const { orders, profiles, stock } = CRM_BENTO;
-
   return (
-    <section className="home-crm" aria-labelledby="home-crm-title">
-      <div className="home-crm__inner">
-        <header className="home-crm__header">
-          <h2 id="home-crm-title" className="home-crm__title">
-            Identity & <span className="home-crm__title-accent">CRM</span>
-          </h2>
-          <p className="home-crm__sub">
-            Orders, profiles, and stock, the ops surface your team opens every day.
-          </p>
+    <section className="hp-section hp-section--soft" aria-labelledby="hp-crm-title">
+      <div className="hp-frame">
+        <header className="hp-head">
+          <div>
+            <h2 id="hp-crm-title" className="hp-h2">
+              Your whole store in one workspace.
+            </h2>
+            <p className="hp-sub">Orders, profiles and stock sit next to every conversation.</p>
+          </div>
         </header>
-
-        <div className="home-crm__bento home-crm__bento--three">
-          <BentoTile tile={orders} />
-          <BentoTile tile={profiles} />
-          <BentoTile tile={stock} />
+        <div className="hp-crm__shot">
+          <img
+            src="/herooo-immage-1600.webp?v=3"
+            srcSet="/herooo-immage-800.webp?v=3 800w, /herooo-immage-1200.webp?v=3 1200w, /herooo-immage-1600.webp?v=3 1600w, /herooo-immage-2400.webp?v=3 2398w"
+            sizes="(max-width: 1240px) 90vw, 1080px"
+            alt="TopEdge dashboard with sales, orders and top products"
+            width={1600}
+            height={809}
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div className="hp-crm__tiles">
+          {TILES.map((tile) => (
+            <article key={tile.id} className="hp-crm__tile">
+              <img
+                src={tile.image}
+                alt={`TopEdge ${tile.titleLead} ${tile.titleAccent} screen`}
+                width={1400}
+                height={1400}
+                loading="lazy"
+                decoding="async"
+              />
+              <h3 className="hp-h3">
+                {tile.titleLead} {tile.titleAccent}
+              </h3>
+              <p className="hp-card__body">{tile.body}</p>
+            </article>
+          ))}
         </div>
       </div>
     </section>

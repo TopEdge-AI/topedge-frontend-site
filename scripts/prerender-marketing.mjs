@@ -157,7 +157,7 @@ function sanitizePrerenderHtml(html) {
   out = out.replace(/<link\b[^>]*>/gi, (tag) => {
     if (!/rel=["']preload["']/i.test(tag)) return tag;
     if (!/as=["']image["']/i.test(tag)) return tag;
-    if (!/herooo-immage/i.test(tag)) return tag;
+    if (!/\/marketing\/hero\//i.test(tag)) return tag;
     lcpPreload = tag;
     return '';
   });
@@ -201,8 +201,8 @@ async function renderHomeBelowFold(page) {
     [...document.head.querySelectorAll('link[href]')].map((l) => l.getAttribute('href')),
   );
   await page.evaluate((evt) => window.dispatchEvent(new Event(evt)), HOME_BELOW_FOLD_EVENT);
-  await page.waitForSelector('.home-qa', { timeout: 20000 });
-  await page.waitForSelector('.mkt-cta', { timeout: 20000 });
+  await page.waitForSelector('.hp-faq', { timeout: 20000 });
+  await page.waitForSelector('.hp-cta', { timeout: 20000 });
   await sleep(150);
   return baselineHrefs;
 }
