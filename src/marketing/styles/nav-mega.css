@@ -315,3 +315,9 @@ html .mkt-nav .mkt-nav__mobile-item:focus-visible .mkt-nav__mobile-item-icon {
    mouse click leaves no ring at all. */
 html .mkt-nav .mkt-nav__brand { border-radius: 14px; outline: none; }
 html .mkt-nav .mkt-nav__brand:focus-visible { box-shadow: 0 0 0 4px #fff, 0 0 0 6px rgb(124 58 237 / 0.55); }
+
+/* Small laptops: the three columns take the whole panel so no line is cut. */
+@media (min-width: 1024px) and (max-width: 1239px) {
+  html .mkt-nav .mkt-nav__mega-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  html .mkt-nav .mkt-nav__mega-promo { display: none; }
+}
