@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T17:16:46.774Z",
+  "generated": "2026-12-22T17:30:10.639Z",
   "files": [
     {
       "path": "/marketing/demos/cod-prepaid-poster.jpg",
@@ -590,20 +590,20 @@
       "bytes": 1317843
     },
     {
-      "path": "/marketing/feature-clips/home/optin4-mobile-poster.jpg",
-      "bytes": 69767
+      "path": "/marketing/feature-clips/home/optin6-mobile-poster.jpg",
+      "bytes": 25525
     },
     {
-      "path": "/marketing/feature-clips/home/optin4-mobile.mp4",
-      "bytes": 1556197
+      "path": "/marketing/feature-clips/home/optin6-mobile.mp4",
+      "bytes": 774625
     },
     {
-      "path": "/marketing/feature-clips/home/optin4-poster.jpg",
-      "bytes": 95877
+      "path": "/marketing/feature-clips/home/optin6-poster.jpg",
+      "bytes": 33911
     },
     {
-      "path": "/marketing/feature-clips/home/optin4.mp4",
-      "bytes": 2893939
+      "path": "/marketing/feature-clips/home/optin6.mp4",
+      "bytes": 1490440
     },
     {
       "path": "/marketing/feature-clips/home/pixel5-mobile-poster.jpg",
@@ -1002,76 +1002,76 @@
       "bytes": 588289
     },
     {
-      "path": "/marketing/feature-clips/meta/t2-poster.jpg",
-      "bytes": 23418
+      "path": "/marketing/feature-clips/meta/t2-3d-poster.jpg",
+      "bytes": 49227
     },
     {
-      "path": "/marketing/feature-clips/meta/t2-result.jpg",
-      "bytes": 34090
+      "path": "/marketing/feature-clips/meta/t2-3d-result.jpg",
+      "bytes": 49104
     },
     {
-      "path": "/marketing/feature-clips/meta/t2.mp4",
-      "bytes": 372889
+      "path": "/marketing/feature-clips/meta/t2-3d.mp4",
+      "bytes": 533160
     },
     {
-      "path": "/marketing/feature-clips/meta/t3-poster.jpg",
-      "bytes": 33483
+      "path": "/marketing/feature-clips/meta/t3-3d-poster.jpg",
+      "bytes": 49829
     },
     {
-      "path": "/marketing/feature-clips/meta/t3-result.jpg",
-      "bytes": 38652
+      "path": "/marketing/feature-clips/meta/t3-3d-result.jpg",
+      "bytes": 48204
     },
     {
-      "path": "/marketing/feature-clips/meta/t3.mp4",
-      "bytes": 401296
+      "path": "/marketing/feature-clips/meta/t3-3d.mp4",
+      "bytes": 590175
     },
     {
-      "path": "/marketing/feature-clips/optin/s1-poster.jpg",
-      "bytes": 29072
+      "path": "/marketing/feature-clips/optin/s1-3d-poster.jpg",
+      "bytes": 38346
     },
     {
-      "path": "/marketing/feature-clips/optin/s1-result.jpg",
-      "bytes": 38265
+      "path": "/marketing/feature-clips/optin/s1-3d-result.jpg",
+      "bytes": 56527
     },
     {
-      "path": "/marketing/feature-clips/optin/s1-sq-poster.jpg",
-      "bytes": 22822
+      "path": "/marketing/feature-clips/optin/s1-3d-sq-poster.jpg",
+      "bytes": 26545
     },
     {
-      "path": "/marketing/feature-clips/optin/s1-sq-result.jpg",
-      "bytes": 31110
+      "path": "/marketing/feature-clips/optin/s1-3d-sq-result.jpg",
+      "bytes": 42202
     },
     {
-      "path": "/marketing/feature-clips/optin/s1-sq.mp4",
-      "bytes": 513634
+      "path": "/marketing/feature-clips/optin/s1-3d-sq.mp4",
+      "bytes": 320468
     },
     {
-      "path": "/marketing/feature-clips/optin/s1.mp4",
-      "bytes": 678143
+      "path": "/marketing/feature-clips/optin/s1-3d.mp4",
+      "bytes": 528850
     },
     {
-      "path": "/marketing/feature-clips/optin/s2-poster.jpg",
-      "bytes": 47933
+      "path": "/marketing/feature-clips/optin/s2-3d-poster.jpg",
+      "bytes": 64546
     },
     {
-      "path": "/marketing/feature-clips/optin/s2-result.jpg",
-      "bytes": 42356
+      "path": "/marketing/feature-clips/optin/s2-3d-result.jpg",
+      "bytes": 72541
     },
     {
-      "path": "/marketing/feature-clips/optin/s2-sq-poster.jpg",
-      "bytes": 37249
+      "path": "/marketing/feature-clips/optin/s2-3d-sq-poster.jpg",
+      "bytes": 47712
     },
     {
-      "path": "/marketing/feature-clips/optin/s2-sq-result.jpg",
-      "bytes": 30869
+      "path": "/marketing/feature-clips/optin/s2-3d-sq-result.jpg",
+      "bytes": 53835
     },
     {
-      "path": "/marketing/feature-clips/optin/s2-sq.mp4",
-      "bytes": 726372
+      "path": "/marketing/feature-clips/optin/s2-3d-sq.mp4",
+      "bytes": 426338
     },
     {
-      "path": "/marketing/feature-clips/optin/s2.mp4",
-      "bytes": 963537
+      "path": "/marketing/feature-clips/optin/s2-3d.mp4",
+      "bytes": 655399
     },
     {
       "path": "/marketing/feature-clips/optin/s3-poster.jpg",

@@ -4,7 +4,7 @@ Status: waiting for review. Claude does not sign.
 
 ## What changed
 - Every page: Geist type, ink, buttons, grey closing phrase in titles, side rails, closing card with live dither.
-- 85 new 3D films replace the old feature films and clips. The long homepage hero film is unchanged.
+- 85 new 3D films replace the old feature films and clips. They go live as they finish rendering; `src/marketing/data/filmsPending.json` lists the ones still to come. The long homepage hero film is unchanged.
 - WhatsApp phone section added to warranty and chat rules.
 - Pricing: orders slider that points to the matching plan, and a Meta bill slider.
 - Homepage line changed: "Each film takes 16 seconds." is now "Each film takes a few seconds."
@@ -15,16 +15,18 @@ Titles, descriptions, H1 wording, canonicals, routes and existing FAQ text.
 ## Please check (example content inside films)
 | Where | What it shows | Basis |
 |---|---|---|
-| campaigns, campaigns/s3 | 3 orders, 7,257 rupees | 3 x 2,419 (example product price), not a customer result |
-| optin | wheel slices 5% off, 10% off, gift, shipping, shirt | example prizes; 10% and WELCOME10 are on the site |
-| profit | sales block losing costs, no rupee figures | slice sizes are illustrative |
-| profit/s1 | this month higher than last month | illustrative |
-| warranty/h | 4-digit WhatsApp code | real code length not confirmed |
-| flow/t3 | Packed, Shipped, Delivered | order states |
-| meta/t1 | "Wrong category" as a rejection reason | from the FAQ on the page |
-| intent films | "kab aayega?", "order kidhar?", "parcel kab aayega?" | sample phrases, please check the Hinglish |
-| identity, pixel | masked numbers such as 98... ..210 | invented and masked |
-| pixel/s3 | a tap brings tracking back after it drops | the page only promises that you can see the state |
+| campaigns, campaigns/s3, t3 | 4,820 sent, 48,230 rupees revenue, 4,160 rupees message fees, 44,070 left | example campaign; fee is 4,820 x 0.8631 rupees; not a customer result |
+| brain/s1, t2 | Gemini prices per message (0.025, 0.10, 0.45 rupees, estimates) | read from the app screenshot, please confirm they are current |
+| flow, intent, crm films | order #1042, Priya Sharma, Baner Pune, priya@example.com, example phone numbers | invented |
+| cod | Rahul Verma, Karan Mehta and their orders | example names |
+| intent films | "Order kab aayega?", "Mera order kaha hai?", 96% and 94% match | sample phrases and scores, please check the Hinglish |
+| journeys | reminders at 25 min, 4 h, 36 h | the playbook in the app |
+| meta/s3 | QR code | opens topedgeai.com |
+| optin | wheel prizes and codes | example prizes |
+| warranty | code 482913, serial UT10-7QD | invented |
+
+## Title logos
+WhatsApp, Shopify, Meta and AI provider logos sit in front of those words in feature, service, customer, template and tool page titles. The title words are unchanged.
 
 ## Owner decision
 /partners shows 799.80 rupees as an example commission. That is 20% of the price including GST, while the page says commission is before GST (about 678 rupees). This was there before; it was not changed.
