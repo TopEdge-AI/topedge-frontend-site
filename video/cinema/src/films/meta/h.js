@@ -24,7 +24,7 @@ export default film({
     [5.9, { yaw: -0.26, pitch: 0.08, dist: 3.0, at: [0.13, 0.18, 0.15], open: 0.032, roll: -0.02 }, 1.5],
     [7.75, { yaw: 0.05, pitch: 0.04, dist: 3.9, at: [0, 0, 0], open: 0.02 }, 1.3],
     [9.15, { yaw: -0.22, pitch: 0.06, dist: 3.9, at: [0, 0, 0], open: 0.02 }, 0.1],
-    [10.85, { yaw: 0.16, pitch: 0.04, dist: 2.85, at: [0.04, 0.12, 0.05], open: 0.024 }, 2.4],
+    [10.85, { yaw: 0.16, pitch: 0.04, dist: 3.2, at: [0.02, 0.06, 0.05], open: 0.024 }, 2.4],
     [13.2, { yaw: 0.36, pitch: 0.16, dist: 3.1, at: [0, 0.1, 0.1], open: 0.03, roll: 0.03 }, 0.8],
   ],
   build(s) {
@@ -86,9 +86,9 @@ export default film({
       green.position.set(0.2, 0.2, -0.85); green.set(0.55 * prog(t, STAMP, STAMP + 0.35) * (1 - gone));
       // delivered
       const ph = show(t, 10.75, 13.95, { dur: 1.3, bounce: 0.06, leave: 0.75 });
-      s.put(phone, { y: -0.26 - (1 - ph) * 1.8, z: 0.02, ry: -0.12 + (1 - clamp(ph)) * 0.7 + 0.02 * wave(2), rx: -0.02, s: ph > 0.002 ? 1.32 : 0 });
+      s.put(phone, { y: -0.16 - (1 - ph) * 1.8, z: 0.02, ry: -0.12 + (1 - clamp(ph)) * 0.7 + 0.02 * wave(2), rx: -0.02, s: ph > 0.002 ? 1.32 : 0 });
       const c = show(t, MSG + 0.55, 13.55, { dur: 1.1, bounce: 0.2, leave: 0.5 });
-      s.put(ok, { x: 0.58 - (1 - clamp(c)) * 0.3, y: 0.3, z: 0.3, ry: -0.2 - (1 - clamp(c)) * 1.1, rz: -0.02, s: c });
+      s.put(ok, { x: 0.16 - (1 - clamp(c)) * 0.3, y: -0.45, z: 0.3, ry: -0.1 - (1 - clamp(c)) * 1.1, rz: -0.02, s: c });
     };
   },
 });

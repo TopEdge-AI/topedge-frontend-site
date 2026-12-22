@@ -10,19 +10,19 @@ const K = 0.0028, TAP = 0.95, DROP = 2.0, FLY = 3.15, ADD = 3.75, FEE = 4.6, BAC
 export default film({
   tone: 'amber', dur: 8, start: 0.1, still: 5.7, bloom: 1, fov: 24, room: silk('amber'),
   cam: [
-    [0, { yaw: 0.26, pitch: 0.14, dist: 3.75, at: [0, 0, 0], open: 0.024, roll: 0.02 }],
-    [0.8, { yaw: 0.1, pitch: 0.1, dist: 3.5, at: [0, -0.02, 0], open: 0.028 }, 1.2],
-    [2.0, { yaw: -0.3, pitch: 0.12, dist: 3.2, at: [0, -0.1, 0.1], open: 0.034, roll: -0.025 }, 1.5],
-    [3.7, { yaw: 0.14, pitch: 0.07, dist: 3.25, at: [0, 0.02, 0.1], open: 0.026, roll: 0.01 }, 1.6],
-    [6.4, { yaw: 0.26, pitch: 0.14, dist: 3.75, at: [0, 0, 0], open: 0.024, roll: 0.02 }, 1.5],
+    [0, { yaw: 0.26, pitch: 0.14, dist: 3.4, at: [0, 0, 0], open: 0.024, roll: 0.02 }],
+    [0.8, { yaw: 0.1, pitch: 0.1, dist: 3.4, at: [0, 0, 0], open: 0.028 }, 1.2],
+    [2.0, { yaw: -0.3, pitch: 0.12, dist: 3.5, at: [0, -0.01, 0.05], open: 0.034, roll: -0.025 }, 1.5],
+    [3.7, { yaw: 0.14, pitch: 0.07, dist: 3.4, at: [0, 0.03, 0.05], open: 0.026, roll: 0.01 }, 1.6],
+    [6.4, { yaw: 0.26, pitch: 0.14, dist: 3.4, at: [0, 0, 0], open: 0.024, roll: 0.02 }, 1.5],
   ],
   build(s) {
     const st = s.studio, { art } = s, home = (t) => prog(t, BACK, BACK + 0.75, E.move), W = 540;
     const open = (t) => prog(t, TAP + 0.05, TAP + 0.95, E.move) * (1 - home(t)), sum = (t) => prog(t, ADD, ADD + 0.7) * (1 - home(t));
     const row = (name, sub, status, fg, bg) => (c, t) => { c.drawImage(art.whatsapp, 22, 26, 54, 54); text(c, name, 94, 51, 27, { w: 640, track: -0.03 }); text(c, sub, 94, 81, 21, { fill: '#6d6878' }); c.font = '600 20px Geist'; const w = c.measureText(status).width + 52; box(c, W - 22 - w, 32, w, 44, 22, bg); c.beginPath(); c.arc(W - w - 1, 54, 5, 0, 7); c.fillStyle = fg; c.fill(); text(c, status, W - 40, 61, 20, { w: 600, align: 'right', fill: fg }); };
     const top = st.piece({ w: W, h: 108, r: 28, k: K, d: 0.04, res: 2.8, draw: (c, t) => { rim(c, W, 108, 28, open(t)); row('Diwali flash sale', '4,820 sent', 'Completed', GREENFG, GREENBG)(c, t); } });
-    const next = st.piece({ w: W, h: 108, r: 28, k: K, d: 0.04, res: 2.8, draw: (c, t) => { rim(c, W, 108, 28); row('Cart recovery nudge (Oct)', '1,200 sent', 'Sending', DEEP, LILAC)(c, t); } });
-    const last = st.piece({ w: W, h: 108, r: 28, k: K, d: 0.04, res: 2.8, draw: (c, t) => { rim(c, W, 108, 28); row('New arrivals: festive kurtas', '2 Nov, 4:00 PM', 'Scheduled', DEEP, LILAC)(c, t); } });
+    const next = st.piece({ w: W, h: 108, r: 28, k: K, d: 0.04, res: 2.8, draw: (c, t) => { rim(c, W, 108, 28); row('Cart recovery nudge', '1,200 sent', 'Sending', DEEP, LILAC)(c, t); } });
+    const last = st.piece({ w: W, h: 108, r: 28, k: K, d: 0.04, res: 2.8, draw: (c, t) => { rim(c, W, 108, 28); row('New arrivals', '2 Nov, 4:00 PM', 'Scheduled', DEEP, LILAC)(c, t); } });
     const drawer = st.piece({ w: W - 24, h: 344, r: 30, k: K, d: 0.034, res: 2.8, bg: '#f7f5fa', draw: (c, t) => {
       text(c, 'Attributed orders', 26, 206, 23, { w: 560, fill: '#6d6878' }); c.setLineDash([9, 8]); c.strokeStyle = '#d3c9e4'; c.lineWidth = 2.4; c.beginPath(); c.roundRect(24, 222, W - 72, 98, 24); c.stroke(); c.setLineDash([]);
     } });
@@ -34,7 +34,7 @@ export default film({
     const coin = st.piece({ w: 190, h: 70, r: 35, k: K, d: 0.034, res: 3, bg: '#16a45c', draw: (c) => { text(c, '+₹2,419', 95, 47, 33, { w: 650, align: 'center', fill: '#fff', track: -0.035 }); } });
     const spill = st.halo({ size: 3.6, color: '#28e88c' }), f = s.finger({ size: 0.12 });
     return (t, wave) => {
-      const o = open(t), g = home(t), press = tapAt(t, TAP), y0 = lerp(0.36, 0.52, o) + 0.005 * wave(1), HH = 108 * K;
+      const o = open(t), g = home(t), press = tapAt(t, TAP), y0 = lerp(0.36, 0.5, o) + 0.005 * wave(1), HH = 108 * K;
       s.put(top, { y: y0, z: 0.08 - 0.03 * press });
       const dh = 344 * K; s.put(drawer, { y: y0 - HH / 2 - lerp(-dh / 2 + 0.02, dh / 2 + 0.014, o), z: lerp(-0.12, 0.05, o), s: o > 0.01 ? 1 : 0 });
       const n = y0 - 0.36 - (dh + 0.05) * o; s.put(next, { y: n, z: 0.08 - 0.1 * o }); s.put(last, { y: n - 0.36, z: 0.08 - 0.1 * o });

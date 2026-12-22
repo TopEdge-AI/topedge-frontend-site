@@ -52,7 +52,7 @@ export default film({
 
       // the finger that almost pays, then the one that does
       const near = show(t, 2.5, SHY + 0.65, { bounce: 0, dur: 0.9, leave: 0.55 }), b = spot(215, 735);
-      const t2 = show(t, 9.25, 11.95, { bounce: 0, dur: 0.6 }), a2 = spot(180, 535), go = prog(t, OPEN + 0.3, PAY - 0.25, E.move), b2 = spot(215, 735);
+      const t2 = show(t, 9.25, 11.95, { bounce: 0, dur: 0.6 }), a2 = spot(180, 512), go = prog(t, OPEN + 0.3, PAY - 0.25, E.move), b2 = spot(215, 735);
       if (one) f.set(b[0] + (1 - clamp(near)) * 0.45, b[1] - (1 - clamp(near)) * 0.4, b[2] + 0.02, 0.45 * prog(t, 3.0, 3.3) * (1 - prog(t, SHY, SHY + 0.3)), clamp(near));
       else f.set(lerp(a2[0], b2[0], go) + (1 - clamp(t2)) * 0.4, lerp(a2[1], b2[1], go) - (1 - clamp(t2)) * 0.4, b2[2], Math.max(tap, pay), clamp(t2));
 

@@ -2,7 +2,7 @@
  * Warranty, 14.5 s. The three convincing seconds: the code in the WhatsApp message comes apart and its digits fill the registration page.
  *  0.0 words: Register it on WhatsApp.
  *  2.1 the buyer's mobile page. Send code. The WhatsApp message drops in, its six digits fly into the boxes. Register. The page turns green.
- *  8.4 words: Tied to her order.
+ *  8.4 words: Tied to the order.
  * 10.1 the warranty hub: Priya's record slides into the list and order #UT1840 plugs into it. Active.
  */
 import { film, show, tapAt, onPhone, PT } from '../../kit';
@@ -15,7 +15,7 @@ const arrive = (i) => FLYAT + i * 0.1 + 0.62;
 
 export default film({
   tone: 'emerald', dur: 14.5, start: 0.95, still: 5.55, bloom: 1, fov: 24, room: silk('emerald'),
-  words: [{ at: 0, to: 2.15, lines: ['Register it', 'on WhatsApp.'] }, { at: W2, to: HUB, lines: ['Tied to', 'her order.'] }],
+  words: [{ at: 0, to: 2.15, lines: ['Register it', 'on WhatsApp.'] }, { at: W2, to: HUB, lines: ['Tied to', 'the order.'] }],
   cam: [
     [0, { yaw: 0.4, pitch: 0.16, dist: 3.7, at: [0, 0, 0], open: 0.03, roll: 0.03 }],
     [2.15, { yaw: -0.2, pitch: 0.05, dist: 3.0, at: [0, 0.1, 0], open: 0.026, roll: -0.015 }, 1.8],

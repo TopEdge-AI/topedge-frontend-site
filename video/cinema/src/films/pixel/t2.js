@@ -35,7 +35,7 @@ export default film({
       cards.forEach((g, i) => {
         const tt = t > 7.35 ? t - 8 : t, u = IN[i], come = show(tt, u - 1.25, 1e9, { dur: 1.0, bounce: 0.08 }), k = prog(tt, u, u + 0.45, E.exit), at = node.at(X(i) + CW / 2, 28 + CH / 2), leave = tt > 0 ? prog(tt, BACK - 0.1 + i * 0.06, BACK + 0.4 + i * 0.06, E.exit) : 0;
         const beat = Math.sin(prog(t, RUN - 0.35 + i * 0.1, RUN + 0.2 + i * 0.1, E.linear) * Math.PI);
-        s.put(g, { x: at[0] * lerp(1.0, 1, k), y: lerp(0.8 + (1 - come) * 0.9, y + at[1], k) + leave * 1.6, z: lerp(0.62, 0.06, k) + 0.09 * beat + leave * 0.4, rx: lerp(-0.45, 0, k) - leave * 0.8, rz: lerp((i - 1) * -0.06, 0, k), s: tt > u - 1.25 && leave < 1 ? 1 : 0 });
+        s.put(g, { x: at[0] * lerp(0.86, 1, k), y: lerp(0.8 + (1 - come) * 0.9, y + at[1], k) + leave * 1.6, z: lerp(0.62, 0.06, k) + 0.09 * beat + leave * 0.4, rx: lerp(-0.45, 0, k) - leave * 0.8, rz: lerp((i - 1) * -0.06, 0, k), s: tt > u - 1.25 && leave < 1 ? 1 : 0 });
       });
       const out = prog(t, SAY, SAY + 1.0, E.move) * (1 - prog(t, BACK - 0.1, BACK + 0.55, E.move)), done = spring(t, SAY + 0.75, 0.9, 0.12) * (1 - prog(t, BACK - 0.35, BACK, E.move));
       s.put(msg, { y: lerp(0.3, -0.45, out), z: lerp(-0.08, 0.1, clamp(done)), rx: 0.03 * clamp(done), s: out > 0.001 ? 1 : 0 });

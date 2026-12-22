@@ -30,7 +30,7 @@ export default film({
     const chats = CHATS.map(([a, w, b, , side, slot]) => {
       const wa = tw(a, FS), ww = tw(w, FS, 640) + 24;
       const m = st.piece({ w: MW, h: MH, r: 34, k: PK, d: 0.03, res: 3, draw: (c, t) => {
-        c.drawImage(s.art.whatsapp, 28, 38, 56, 56); const i = chats.indexOf(m), k = prog(t, T0 + i * LEG + 0.35, T0 + i * LEG + 0.75), x = 106;
+        c.drawImage(s.art.whatsapp, 28, 38, 56, 56); const i = chats.indexOf(m), k = prog(t, T0 + i * LEG + 0.35, T0 + i * LEG + 0.75) * (1 - prog(t, END, END + 0.6, E.move)), x = 106;
         text(c, a, x, 80, FS); box(c, x + wa, 38, ww * k, 58, 15, '#ffd04d'); text(c, w, x + wa + 12 * k, 80, FS, { w: k > 0.4 ? 640 : 400, fill: k > 0.4 ? '#3d2300' : INK }); text(c, b, x + wa + lerp(tw(w, FS), ww, k), 80, FS);
       } });
       return m;

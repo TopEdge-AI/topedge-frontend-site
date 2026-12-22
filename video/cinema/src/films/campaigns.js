@@ -15,8 +15,8 @@ export default film({
   words: [{ at: 0, to: 2.25, lines: ['One message.', 'The right people.'] }, { at: 7.35, to: 9.1, lines: ['Count rupees,', 'not sends.'] }],
   cam: [
     [0, { yaw: 0.4, pitch: 0.14, dist: 3.3, at: [0, 0.05, 0.05], open: 0.03, roll: 0.03 }],
-    [2.3, { yaw: -0.24, pitch: 0.08, dist: 3.65, at: [0, 0.03, 0.05], open: 0.026, roll: -0.015 }, 2.0],
-    [4.4, { yaw: 0.1, pitch: 0.04, dist: 3.9, at: [0, 0, 0.2], open: 0.026 }, 1.6],
+    [2.3, { yaw: -0.24, pitch: 0.08, dist: 4.0, at: [0, 0.01, 0.05], open: 0.026, roll: -0.015 }, 2.0],
+    [4.4, { yaw: 0.1, pitch: 0.04, dist: 3.75, at: [0, 0.04, 0.2], open: 0.026 }, 1.6],
     [7.35, { yaw: -0.36, pitch: 0.1, dist: 3.4, at: [0, 0.0, 0], open: 0.026, roll: -0.02 }, 0.1],
     [9.15, { yaw: 0.2, pitch: 0.08, dist: 3.55, at: [0, 0, 0.05], open: 0.026, roll: 0.01 }, 2.2],
     [11.3, { yaw: -0.08, pitch: 0.05, dist: 3.1, at: [0, 0.14, 0.1], open: 0.024 }, 1.6],
@@ -50,9 +50,9 @@ export default film({
     const spill = st.halo({ size: 4, color: '#22e08a' }), f = s.finger({ size: 0.13 });
 
     return (t, wave) => {
-      const inn = show(t, 2.2, 7.3, { dur: 1.2, bounce: 0.05, leave: 0.6 }), press = tapAt(t, SEND), fade = prog(t, ONE - 0.05, ONE + 0.9, E.move), up = prog(t, 6.75, 7.35, E.exit);
-      s.put(p, { y: 0.01 - (1 - inn) * 1.9 * (t < 4 ? 1 : 0) + 2.2 * up, z: -0.5 * fade, ry: 0.0, rx: 0.12 * fade, s: t > 2.15 && up < 0.99 ? 1 : 0 }); p.open(0.4, { go: -0.05 * press });
-      const dock = (m, at, y, h, dir, gone = 0) => { const k = spring(t, at, 1.05, 0.12), q = p.at(260, y + h / 2); s.put(m, { x: dir * 1.7 * (1 - k), y: p.position.y + q[1], z: p.position.z + 0.05 + 0.4 * (1 - clamp(k)), ry: dir * -0.9 * (1 - clamp(k)), rz: dir * 0.06 * (1 - k), rx: p.rotation.x, s: t > at && up < 0.99 && !gone ? 1 : 0 }); };
+      const inn = show(t, 2.2, 7.3, { dur: 1.2, bounce: 0.05, leave: 0.6 }), press = tapAt(t, SEND), fade = prog(t, ONE - 0.05, ONE + 0.9, E.move), up = prog(t, 6.75, 7.35, E.exit), lift = prog(t, 5.55, 6.4, E.move);
+      s.put(p, { y: 0.01 - (1 - inn) * 1.9 * (t < 4 ? 1 : 0) + 2.2 * lift, z: -0.5 * fade, ry: 0.0, rx: 0.12 * fade, s: t > 2.15 && lift < 0.99 ? 1 : 0 }); p.open(0.4, { go: -0.05 * press });
+      const dock = (m, at, y, h, dir, gone = 0) => { const k = spring(t, at, 1.05, 0.12), q = p.at(260, y + h / 2); s.put(m, { x: dir * 1.7 * (1 - k), y: p.position.y + q[1], z: p.position.z + 0.05 + 0.4 * (1 - clamp(k)), ry: dir * -0.9 * (1 - clamp(k)), rz: dir * 0.06 * (1 - k), rx: p.rotation.x, s: t > at && lift < 0.99 && !gone ? 1 : 0 }); };
       dock(aud, AUD, 84, 88, 1); dock(first, MSG, 188, 290, -1);
       const from = p.at(260, 333);
       copies.forEach((m, i) => { const a = ONE - 0.15 + i * 0.13, k = prog(t, a, a + 1.15, E.exit), dir = i % 2 ? 1 : -1; s.put(m, { x: dir * (0.25 + 2.4 * k * (1 + 0.1 * i)) * Math.min(1, k * 4), y: from[1] + (0.25 + 0.5 * ((i * 0.37) % 1)) * k * (i % 3 ? 1 : -0.5), z: p.position.z + 0.1 + 1.1 * k, ry: dir * 0.8 * k, rz: -dir * 0.15 * k, s: t > a && k < 0.98 ? 0.95 : 0 }); });

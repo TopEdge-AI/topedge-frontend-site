@@ -1,9 +1,9 @@
 /**
- * COD confirmation, 14 s. The three convincing seconds: the order row leaves the table, becomes the WhatsApp question, and her tap turns that same row green.
+ * COD confirmation, 14 s. The three convincing seconds: the order row leaves the table, becomes the WhatsApp question, and one tap turns that same row green.
  *  0.0 words: Is this COD order real?
  *  2.1 the store's order list. Row #1042 lifts out: cash on delivery, Awaiting reply.
- *  4.5 the row turns over in the air and lands in Priya's chat as the confirm message. She taps Confirm order.
- *  8.7 words: She said yes. Now it ships.
+ *  4.5 the row turns over in the air and lands in Priya's chat as the confirm message. Confirm order is tapped.
+ *  8.7 words: Priya said yes. Now it ships.
  * 10.4 the same row: Awaiting reply turns to Confirmed, Unfulfilled turns to In transit, and the carton leaves.
  */
 import { film, show, tapAt, thread, onPhone, tag, image, PT } from '../kit';
@@ -16,14 +16,14 @@ const AMBER = ['#fff3d6', '#8a5200'], ORANGE = { bg: '#ffeedd', fg: '#b4500b' };
 
 export default film({
   tone: 'sand', dur: 14, start: 0.95, still: 11.9, bloom: 1, fov: 24, room: silk('sand'),
-  words: [{ at: 0, to: 2.15, lines: ['Is this COD', 'order real?'] }, { at: W2, to: BACK, lines: ['She said yes.', 'Now it ships.'] }],
+  words: [{ at: 0, to: 2.15, lines: ['Is this COD', 'order real?'] }, { at: W2, to: BACK, lines: ['Priya said yes.', 'Now it ships.'] }],
   cam: [
     [0, { yaw: 0.34, pitch: 0.2, dist: 4.1, at: [0, 0, 0], open: 0.03, roll: 0.03 }],
     [2.15, { yaw: -0.3, pitch: 0.12, dist: 2.75, at: [-0.1, -0.03, 0.2], open: 0.036, roll: -0.025 }, 1.9],
     [4.45, { yaw: 0.14, pitch: 0.05, dist: 3.0, at: [0, 0.12, 0], open: 0.024 }, 1.6],
     [6.2, { yaw: -0.16, pitch: 0.02, dist: 2.55, at: [0, 0.0, 0.05], open: 0.026, roll: -0.01 }, 2.2],
     [W2, { yaw: 0.36, pitch: 0.1, dist: 2.7, at: [-0.05, 0.3, 0], open: 0.032, roll: 0.02 }, 0.1],
-    [BACK + 1.0, { yaw: -0.24, pitch: 0.11, dist: 4.15, at: [0, -0.03, 0], open: 0.024 }, 1.25],
+    [BACK + 1.0, { yaw: -0.24, pitch: 0.11, dist: 3.75, at: [0, 0, 0], open: 0.024 }, 1.25],
   ],
   build(s) {
     const { art } = s, st = s.studio;
@@ -85,7 +85,7 @@ export default film({
         ry: -Math.PI * prog(t, FLY, FLY + 0.62, E.move) - 0.03 * up * (1 - fly), rx: fly > 0 ? 0.1 * arc : in0 * -0.6, s: t > 2.1 && t < LAND + 0.06 ? lerp(lerp(1, 0.5, in0), (300 * PT * PS) / (RW * K1), fly) : 0,
       }); else s.put(row, { y: 0.46 + (1 - clamp(bk)) * 0.4 + 0.006 * wave(2), z: 0.2 - (1 - clamp(bk)) * 0.6, rx: (1 - clamp(bk)) * 0.7, s: bk });
       wa.visible = !late && fly > 0;
-      row.open(late ? 0.6 : 0.75 * up * (1 - prog(t, FLY - 0.1, FLY + 0.25, E.move)));
+      row.open(late ? 0.35 : 0.75 * up * (1 - prog(t, FLY - 0.1, FLY + 0.25, E.move)));
       row.part.ask.rotation.x = late ? Math.PI * flip : 0; row.part.ship.rotation.x = late ? Math.PI * sent : 0;
       if (late) { row.part.ask.position.z += 0.2 * Math.sin(prog(t, YES, YES + 0.7, E.linear) * Math.PI); row.part.ship.position.z += 0.2 * Math.sin(prog(t, SHIP, SHIP + 0.7, E.linear) * Math.PI); }
 
@@ -97,7 +97,7 @@ export default film({
       const yes = prog(t, TAP + 0.05, TAP + 0.5) * (1 - prog(t, W2 - 0.6, W2, E.move)), yes2 = prog(t, YES + 0.15, YES + 0.6) * (1 - prog(t, 13.4, 13.95, E.move));
       spill.position.set(late ? -0.1 : 0, late ? 0.35 : 0, -0.8); spill.set(0.4 * yes + 0.5 * yes2);
 
-      const cr = show(t, BACK + 0.15, 99, { dur: 1.3, bounce: 0.05 }), lean = prog(t, GO - 0.28, GO, E.move) * (1 - prog(t, GO, GO + 0.3, E.move)), go = prog(t, GO, 13.75, E.exit);
+      const cr = show(t, BACK + 0.15, 99, { dur: 1.3, bounce: 0.05 }), lean = prog(t, GO - 0.28, GO, E.move) * (1 - prog(t, GO, GO + 0.3, E.move)), go = clamp((t - GO) / 1.4) ** 2.3;
       s.put(crate, { x: 0.02 - 0.05 * lean + 3.2 * go, y: -0.4 - (1 - clamp(cr)) * 0.7, z: -0.05 - (1 - clamp(cr)) * 0.4, rx: 0.1, ry: -0.24 + 0.1 * (1 - clamp(cr)) + 0.2 * go, rz: 0.03 * lean - 0.03 * go, s: t > W2 && t < 13.9 ? 0.86 * clamp(cr) : 0 });
     };
   },

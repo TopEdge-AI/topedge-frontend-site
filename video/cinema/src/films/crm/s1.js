@@ -11,7 +11,7 @@ const ITEM = [
   ['A', (c, art) => { image(c, art.photo, 0, 0, 100, H, 0, 0.3); text(c, 'Order #1042', 122, 44, 28, { w: 640, track: -0.03 }); text(c, 'Sky Linen Shirt', 122, 76, 23, { fill: MUTE }); }],
   ['B', (c) => { box(c, 0, 0, W, H, 0, '#d6f7c6'); text(c, 'Has my order shipped?', 26, 59, 30, { w: 500, track: -0.02 }); }],
   ['A', (c) => { box(c, 0, 0, W, H, 0, '#d6f7c6'); text(c, 'It is a gift, thank you', 26, 59, 30, { w: 500, track: -0.02 }); }],
-  ['B', (c) => { text(c, 'priya.sharma@gmail.com', 76, 59, 27, { w: 550, track: -0.02 }); icon(c, 'mail', 24, 32, 32, VIOLET, 2.1); }],
+  ['B', (c) => { text(c, 'priya@example.com', 76, 59, 27, { w: 550, track: -0.02 }); icon(c, 'mail', 24, 32, 32, VIOLET, 2.1); }],
 ];
 export default film({
   tone: 'sky', dur: 8, start: 0.1, still: 5.4, bloom: 1, fov: 24, room: silk('sky'),

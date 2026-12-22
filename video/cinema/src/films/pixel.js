@@ -16,8 +16,8 @@ export default film({
   words: [{ at: 0, to: 2.2, lines: ['See who', 'is browsing.'] }, { at: 8.45, to: 10.05, lines: ['Then', 'message them.'] }],
   cam: [
     [0, { yaw: -0.38, pitch: 0.1, dist: 4.0, at: [0, 0.06, 0.05], open: 0.034, roll: -0.03 }],
-    [3.6, { yaw: 0.26, pitch: 0.12, dist: 4.15, at: [0, -0.08, 0.1], open: 0.03, roll: 0.025 }, 1.5],
-    [5.0, { yaw: 0.16, pitch: 0.05, dist: 4.2, at: [0, -0.06, 0.1], open: 0.028, roll: 0.01 }, 1.4],
+    [3.6, { yaw: 0.26, pitch: 0.12, dist: 4.35, at: [0, -0.08, 0.1], open: 0.03, roll: 0.025 }, 1.5],
+    [5.0, { yaw: 0.16, pitch: 0.05, dist: 4.4, at: [0, -0.06, 0.1], open: 0.028, roll: 0.01 }, 1.4],
     [6.35, { yaw: -0.16, pitch: 0.08, dist: 3.35, at: [-0.14, -0.36, 0.2], open: 0.032, roll: -0.015 }, 1.3],
     [8.5, { yaw: 0.22, pitch: 0.03, dist: 3.7, at: [0, 0.06, 0.1], open: 0.024, roll: 0.015 }, 0.5],
     [10.5, { yaw: -0.05, pitch: 0.03, dist: 3.3, at: [0, 0.06, 0.1], open: 0.024 }, 2.4],

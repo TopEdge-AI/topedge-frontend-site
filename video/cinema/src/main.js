@@ -32,5 +32,6 @@ const w = Number(q.get('w') ?? 1600), h = Number(q.get('h') ?? 900);
   window.start = play.start ?? 0;
   window.still = (((play.still - play.start) % play.duration) + play.duration) % play.duration;
   window.engine = engine; window.play = play;
+  engine.render(play.duration * 0.5, 1, play); engine.render(play.duration * 0.5, 1, play); // the first glass pass has no light yet
   window.ready = true;
 })();

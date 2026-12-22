@@ -41,7 +41,7 @@ export default film({
       s.put(right, { x: 0.72, y: 0.005 * wave(1, 1), z: 0.05, ry: -0.06 }); right.open(0.35, { all: -0.03 * press });
       rows.forEach((r, i) => {
         const a = POUR + i * 0.2, go = prog(t, a, a + 0.95, E.move) * (1 - prog(t, BACK + i * 0.05, BACK + 0.7 + i * 0.05, E.move)), arc = Math.sin(go * Math.PI);
-        s.put(r, { x: lerp(-0.68, 0.72, go), y: lerp(0.2, (250 - 106 - 47 - i * 104) * K, go) + 0.16 * arc, z: lerp(0.0, 0.1, go) + 0.42 * arc, ry: lerp(0.1, -0.06, go) + 0.35 * arc, rz: -0.06 * arc, s: go > 0.02 ? lerp(0.82, 1, go) : 0 });
+        s.put(r, { x: lerp(-0.68, 0.72, go), y: lerp(0.067, (250 - 106 - 47 - i * 104) * K, go) + 0.16 * arc, z: lerp(0.0, 0.1, go) + 0.42 * arc, ry: lerp(0.1, -0.06, go) + 0.35 * arc, rz: -0.06 * arc, s: go > 0.02 ? lerp(0.82, 1, go) : 0 });
       });
       const seen = show(t, 0.25, 1.6, { bounce: 0, dur: 0.55 }) + show(t, 3.0, 4.35, { bounce: 0, dur: 0.55 }), a = left.at(56, 226), b = right.at(396, 54), one = t < 2;
       f.set((one ? -0.68 + a[0] : 0.72 + b[0]) + (1 - clamp(seen)) * 0.35, (one ? a[1] : b[1]) - 0.02 - (1 - clamp(seen)) * 0.35, one ? 0.14 : 0.2, Math.max(tapAt(t, PICK), press), clamp(seen));
