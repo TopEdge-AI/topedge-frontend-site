@@ -8,7 +8,7 @@ import { silk, studio, box, text, icon, INK, VIOLET, BODY, MUTE, HAIR, OK, clamp
 const PK = 0.00262, TRY = 0.75, SCAN = 1.7, SCANNED = 3.15, YES = 3.25, OPEN = 4.25, GO = 5.0, BACK = 7.0;
 export default film({
   tone: 'violet', dur: 8, start: 0.15, still: 6, bloom: 1, fov: 24,
-  room: silk('violet'),
+  room: silk('indigo'),
   light: (t) => ({ hot: [0.5 + 0.14 * Math.sin((t / 8) * Math.PI * 2), 0.6], room: 1 }),
   cam: [
     [0, { yaw: -0.3, pitch: 0.1, dist: 4.55, at: [0, 0, 0], open: 0.026, roll: -0.02 }],

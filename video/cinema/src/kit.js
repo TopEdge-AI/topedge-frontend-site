@@ -71,7 +71,7 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vAt; uniform sampler2D gobo; uniform vec2 sway; uniform float lit;')
         .replace('#include <map_fragment>', 'vec2 g = vec2(vAt.x + .28 * vAt.y, vAt.y + .3 * vAt.x - .55 * (vAt.z + 1.15)) / vec2(5.6, 4.) + .5 + sway; diffuseColor.rgb *= mix(vec3(1.), mix(vec3(.80, .74, .80), vec3(1.07, 1.05, 1.03), texture2D(gobo, g).r), lit);');
     };
-    if (silkRoom) { scene.add(camera); camera.add(silkRoom); engine.finMat.uniforms.bloom.value = bloom; engine.finMat.uniforms.vignette.value = 0.34; }
+    if (silkRoom) { scene.add(camera); camera.add(silkRoom); engine.finMat.uniforms.bloom.value = bloom; engine.finMat.uniforms.vignette.value = 0.07; }
     else scene.add(room);
     const air = new THREE.HemisphereLight(0xffffff, T.wall, 1);
     scene.add(air);
@@ -232,7 +232,7 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
         return m;
       },
     };
-    Object.assign(s, { engine, Group: THREE.Group });
+    Object.assign(s, { engine, room: silkRoom, Group: THREE.Group });
     if (silkRoom) s.studio = studio(engine, s);
     const place = await build(s);
 
@@ -304,7 +304,7 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
         draw(c) {
           const size = (w.size ?? (silkRoom ? 128 : 104)) * g, lead = size * 1.06, n = w.lines.length;
           const gone = prog(t, w.to - 0.34, w.to - 0.04, E.exit);
-          c.font = `600 ${size}px Geist`; c.letterSpacing = `${-0.05 * size}px`; c.textAlign = 'left'; c.fillStyle = w.fill ?? (dusk && dusk(w.at + 0.5) > 0.5 ? '#fff6ef' : silkRoom ? '#ffffff' : T.ink);
+          c.font = `600 ${size}px Geist`; c.letterSpacing = `${-0.05 * size}px`; c.textAlign = 'left'; c.fillStyle = w.fill ?? (dusk && dusk(w.at + 0.5) > 0.5 ? '#fff6ef' : silkRoom ? silkRoom.ink : T.ink);
           const space = c.measureText(' ').width;
           let i = 0;
           w.lines.forEach((line, l) => {

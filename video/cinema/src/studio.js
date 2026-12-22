@@ -7,37 +7,41 @@ import { clamp, lerp, prog, spring, E } from '../../src/lib/time';
 import { surface, box, text, icon, INK } from './ui';
 import { slab, face, block, paper } from './objects';
 
-/** deep, mid, bright, spark: the light in the room. */
+/** shade, body, glow, warm edge, far hue: five colours of light per room, two families meeting in each. */
 export const SILK = {
-  violet: ['#160638', '#4a17b8', '#8e5bff', '#ff9ad5'],
-  sky: ['#04163a', '#0c4fc4', '#5aa8ff', '#a8f0ff'],
-  emerald: ['#02231a', '#087a52', '#3fd69a', '#d8ff9e'],
-  coral: ['#3a0b12', '#c93a2a', '#ff8a5c', '#ffd98a'],
-  amber: ['#331300', '#c56a00', '#ffb638', '#fff0a8'],
-  rose: ['#34061f', '#b81f5c', '#ff6f9c', '#ffc2a8'],
-  teal: ['#02262a', '#077a80', '#36cfc4', '#c9ffd8'],
+  violet: ['#2b1a78', '#6a4bf0', '#b79bff', '#ffb3c7', '#3f7bff'],
+  indigo: ['#1b2475', '#4b63f2', '#9cb4ff', '#f3b8ff', '#22b8e6'],
+  sky: ['#0b3f86', '#2f8cf0', '#a5d6ff', '#ffe0c2', '#6a63f5'],
+  teal: ['#064a55', '#12a3a0', '#8fe9d8', '#ffe9b0', '#2f7fe0'],
+  emerald: ['#0a5140', '#1fae78', '#a4efc0', '#fff0ae', '#1590a8'],
+  amber: ['#a3480a', '#f59a23', '#ffd684', '#ffb6a0', '#ef5d4a'],
+  coral: ['#94263a', '#f4694c', '#ffb48f', '#ffe0a6', '#d9488f'],
+  rose: ['#8a1f58', '#ec5a8c', '#ffb0c4', '#ffd9b0', '#8a5cf0'],
+  sand: ['#7a4a26', '#d99a5b', '#f6d3a3', '#ffc4a8', '#b5653f'],
 };
 
 export function silk(name) {
   const c = SILK[name].map((h) => new THREE.Color(h));
-  const u = { T: { value: 0 }, asp: { value: 1.78 }, hot: { value: new THREE.Vector2(0.55, 0.62) }, power: { value: 1 }, c0: { value: c[0] }, c1: { value: c[1] }, c2: { value: c[2] }, c3: { value: c[3] } };
+  const u = { T: { value: 0 }, asp: { value: 1.78 }, hot: { value: new THREE.Vector2(0.55, 0.62) }, power: { value: 1 }, c0: { value: c[0] }, c1: { value: c[1] }, c2: { value: c[2] }, c3: { value: c[3] }, c4: { value: c[4] } };
   const mesh = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.ShaderMaterial({
     uniforms: u, depthWrite: false,
     vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
-    fragmentShader: `varying vec2 vUv; uniform float T, asp, power; uniform vec2 hot; uniform vec3 c0, c1, c2, c3;
+    fragmentShader: `varying vec2 vUv; uniform float T, asp, power; uniform vec2 hot; uniform vec3 c0, c1, c2, c3, c4;
       void main(){
-        vec2 p = (vUv - .5) * vec2(asp, 1.) * 2.; float a = -.5; p = mat2(cos(a), -sin(a), sin(a), cos(a)) * p;
-        float w = p.y * 1.25 + .55 * sin(p.x * 1.1 + T) + .22 * sin(p.x * 2.3 - T + 1.7) + .16 * sin(p.y * 2.1 + T);
-        float fold = .5 + .5 * sin(w * 2.6); fold = pow(fold, 1.7);
-        float edge = pow(max(0., 1. - abs(sin(w * 1.3 + .55))), 9.);
-        vec2 h = (vUv - hot) * vec2(asp, 1.); float glow = exp(-dot(h, h) * 2.3);
-        vec3 c = mix(c0, c1, .16 + .84 * fold * (.35 + .8 * glow));
-        c += c2 * (.16 * edge + .62 * glow * (.35 + .65 * fold)); c += c3 * edge * glow * .3;
+        vec2 p = (vUv - .5) * vec2(asp, 1.) * 2., q = p;
+        q += .34 * vec2(sin(q.y * 1.5 + T), cos(q.x * 1.3 - T)); q += .2 * vec2(sin(q.y * 2.6 - T + 1.), cos(q.x * 2.3 + T + 2.));
+        // broad colour: far hue top right, body in the middle, warm light low left
+        float d = q.x * .55 + q.y * .5; vec3 c = mix(c1, c4, smoothstep(.1, 1.35, d)); c = mix(c, c0, smoothstep(.35, 1.9, length(q * vec2(.62, .8) + vec2(-.35, .1))) * .85);
+        // folds of light
+        float w = q.y * 1.1 - q.x * .75, fold = pow(.5 + .5 * sin(w * 2.7 + .4), 2.2); c = mix(c, c2, fold * .5);
+        vec2 h = (vUv - hot) * vec2(asp, 1.); float glow = exp(-dot(h, h) * 2.6); c = mix(c, c2, glow * .62);
+        float warm = exp(-pow(length((p - vec2(-asp * .85, -.95)) * vec2(.62, .9)), 2.) * 1.5); c = mix(c, c3, warm * .8);
+        float edge = pow(max(0., 1. - abs(sin(w * 1.35 + .2))), 14.); c += c3 * edge * .16;
         gl_FragColor = vec4(c * power, 1.);
       }`,
   }));
   mesh.renderOrder = -10; mesh.frustumCulled = false; mesh.userData.cast = false;
-  return Object.assign(mesh, { u, tones: c });
+  return Object.assign(mesh, { u, tones: [c[0], c[1], c[1], c[3]], ink: ['violet', 'indigo'].includes(name) ? '#ffffff' : '#' + c[0].clone().multiplyScalar(0.3).getHexString() });
 }
 
 export function studio(engine, s) {
@@ -61,6 +65,16 @@ export function studio(engine, s) {
     return g;
   };
 
+  /** The soft shadow a floating thing throws on the air behind it. w, h in world units. */
+  const shade = ({ w, h, r = 0.1, soft = 0.34, o = 0.42, parent }) => {
+    const W = w + soft * 4, H = h + soft * 4, tone = s.room.u.c0.value.clone().multiplyScalar(0.35);
+    const mat = new THREE.ShaderMaterial({ uniforms: { b: { value: new THREE.Vector2(w / 2 - r, h / 2 - r) }, sz: { value: new THREE.Vector2(W, H) }, r: { value: r }, soft: { value: soft }, o: { value: o }, c: { value: tone } }, transparent: true, depthWrite: false,
+      vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+      fragmentShader: 'varying vec2 vUv; uniform vec2 b, sz; uniform float r, soft, o; uniform vec3 c; void main(){ vec2 q = abs((vUv - .5) * sz) - b; float d = length(max(q, 0.)) + min(max(q.x, q.y), 0.) - r; float a = 1. - smoothstep(-soft, soft * 1.7, d); gl_FragColor = vec4(c, a * a * o); }' });
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(W, H), mat); m.renderOrder = -4; m.position.set(0.06, -0.16, -0.22); m.userData.cast = false; parent.add(m);
+    return Object.assign(m, { set: (v) => { mat.uniforms.o.value = v; } });
+  };
+
   /**
    * A panel of the product, built from separate pieces. parts: { id: { x, y, w, h, z, ...piece } } in panel points.
    * panel.open(0..1) lifts every piece off the base by its own z; panel.part.id is the piece.
@@ -73,8 +87,9 @@ export function studio(engine, s) {
       m.userData.home = [(p.x + p.w / 2 - w / 2) * k, (h / 2 - p.y - p.h / 2) * k, d / 2 + (p.d ?? 0.016) / 2 + 0.002];
       m.userData.lift = p.z ?? 0.2; m.position.set(...m.userData.home); part[id] = m;
     }
+    const under = shade({ w: w * k, h: h * k, r: r * k, parent: g });
     (parent ?? s.stage).add(g);
-    return Object.assign(g, { body, part, k,
+    return Object.assign(g, { body, part, k, under,
       /** Local position of a panel point. */
       at: (x, y, z = 0) => [(x - w / 2) * k, (h / 2 - y) * k, d / 2 + z],
       open(o, extra = {}) { for (const [id, m] of Object.entries(part)) { const [x, y, z] = m.userData.home, e = typeof o === 'function' ? o(id) : o; m.position.set(x * (1 + 0.1 * e), y * (1 + 0.1 * e), z + m.userData.lift * e + (extra[id] ?? 0)); } },
@@ -120,7 +135,7 @@ export function studio(engine, s) {
     const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), mat); m.renderOrder = -5; (parent ?? s.stage).add(m);
     return Object.assign(m, { set: (o) => { mat.uniforms.o.value = o; m.visible = o > 0.003; } });
   };
-  return { piece, panel, pane, decal, halo, edgeMat };
+  return { shade, piece, panel, pane, decal, halo, edgeMat };
 }
 
 // ---- interface parts, drawn the way the product draws them -----------------------------

@@ -43,7 +43,7 @@ const PAGE_TONE: Record<ProductPageId, DitherTone> = {
   'opt-in-tools': 'amber',
   campaigns: 'coral',
   'audience-crm': 'sky',
-  journeys: 'violet',
+  journeys: 'indigo',
   'tracking-pixel': 'teal',
   'ai-brain': 'violet',
   'meta-manager': 'sky',

@@ -20,7 +20,7 @@ export default film({
   room: silk('violet'),
   light: (t) => {
     const on = prog(t, TAP, TAP + 0.4) * (1 - prog(t, FOLD, FOLD + 0.9, E.move));
-    return { room: lerp(0.86, 1.08, prog(t, 6.6, 8.2, E.move) * (1 - prog(t, 9, 9.8, E.move))), hot: [lerp(0.62, 0.5, prog(t, 5.8, 7.2, E.move)), lerp(0.66, 0.52, prog(t, 5.8, 7.2, E.move))], sunK: 2.15 + 0.25 * on };
+    return { room: lerp(1, 1.06, prog(t, 6.6, 8.2, E.move) * (1 - prog(t, 9, 9.8, E.move))), hot: [lerp(0.62, 0.5, prog(t, 5.8, 7.2, E.move)), lerp(0.66, 0.52, prog(t, 5.8, 7.2, E.move))], sunK: 2.15 + 0.25 * on };
   },
   words: [{ at: 0, to: 2.25, lines: ['Bring your', 'own key.'] }, { at: 9.35, to: 11.05, lines: ['It answers from', 'your store.'] }],
   cam: [
@@ -95,8 +95,9 @@ export default film({
       const n = Math.floor(clamp((t - A) / 0.95) * ANSWER.length);
       thread(c, t, [{ at: Q, me: true, text: 'If M is tight, can I exchange it?' }, { at: A, typing: 0.5, text: ANSWER.slice(0, Math.max(3, n)) }], { size: 25, time: '9:12' });
     });
-    const PS = 1.32;
     const source = st.piece({ w: 330, h: 104, r: 30, k: 0.0021, d: 0.024, res: 3, draw: (c) => { box(c, 20, 20, 64, 64, 20, '#f2ecff'); icon(c, 'undo-2', 37, 37, 30, VIOLET, 2.2); text(c, 'From', 102, 46, 18, { fill: MUTE }); text(c, 'Returns policy', 102, 74, 25, { w: 620, track: -0.03 }); } });
+
+    const PS = 1.32; st.shade({ w: 0.72, h: 1.5, r: 0.12, parent: phone }); docs.forEach((d) => st.shade({ w: 0.95, h: 0.66, r: 0.06, soft: 0.22, o: 0.34, parent: d })); st.shade({ w: 0.98, h: 0.98, r: 0.27, parent: brain }); st.shade({ w: 0.69, h: 0.22, r: 0.06, soft: 0.14, o: 0.34, parent: source });
 
     return (t, wave) => {
       // the screen arrives in pieces, works, then folds away
