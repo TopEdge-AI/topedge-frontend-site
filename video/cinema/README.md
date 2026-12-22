@@ -8,7 +8,7 @@ Every product film on the site, except the long homepage hero, is made here: rea
 3. Cause and effect in one continuous shot: a tap, what it changes, what the shopper gets. Things turn into the next thing, they do not pop in and out of an empty room.
 4. Heroes: words alone (two short lines), then the picture. Clips have no word cards, the page prints the sentence beside them.
 5. The moment that matters gets the close-up and at least 0.8 s of stillness.
-6. Light tells the story: green spills when something succeeds. Silk room in the page's colour.
+6. Light tells the story: green spills when something succeeds. The room is a matte wall in one soft colour with window light; `src/rooms.js` gives every clip on a page its own colour.
 7. Only facts that are on the site. Store Urban Thread, shopper Priya Sharma, Sky Linen Shirt, 2,419 rupees, order #1042.
 8. The loop closes: the last frame leads into the first.
 

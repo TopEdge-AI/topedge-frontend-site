@@ -24,6 +24,7 @@ export const TONES = {
   emerald: { wall: 0x98d5af, ink: '#0a4227', deep: '#128a58' },
   rose: { wall: 0xf2a7bb, ink: '#611c33', deep: '#d23f6b' },
   sky: { wall: 0x9fc6f0, ink: '#0f355e', deep: '#2b74c9' },
+  indigo: { wall: 0xaab6f7, ink: '#1c2468', deep: '#4353d8' },
   violet: { wall: 0xc2aef8, ink: '#31157a', deep: '#6d28d9' },
 };
 const V = (x, y, z) => new THREE.Vector3(x, y, z), col = (h) => new THREE.Color(h);
@@ -57,8 +58,8 @@ export const tapAt = (t, at) => prog(t, at - 0.14, at, E.move) * (1 - prog(t, at
 export const inr = (n) => `₹${Math.round(n).toLocaleString('en-IN')}`;
 
 export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [], cam = [[0, {}]], props = 'none', shade = true, dusk, room: silkRoom, light, bloom = 0, fov = 26, wordSize, build }) {
-  const T = TONES[tone];
   const play = async (engine, art) => {
+    const T = TONES[engine.room ?? silkRoom?.name ?? tone];
     const { scene, camera, sun, sky } = engine;
     const env = engine.studio([
       { at: [-7, 3, 5], size: [3, 9], power: 5 }, { at: [6, 5, 4], size: [2.2, 7], power: 3.5 },
@@ -71,8 +72,8 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vAt; uniform sampler2D gobo; uniform vec2 sway; uniform float lit;')
         .replace('#include <map_fragment>', 'vec2 g = vec2(vAt.x + .28 * vAt.y, vAt.y + .3 * vAt.x - .55 * (vAt.z + 1.15)) / vec2(5.6, 4.) + .5 + sway; diffuseColor.rgb *= mix(vec3(1.), mix(vec3(.80, .74, .80), vec3(1.07, 1.05, 1.03), texture2D(gobo, g).r), lit);');
     };
-    if (silkRoom) { scene.add(camera); camera.add(silkRoom); engine.finMat.uniforms.bloom.value = bloom; engine.finMat.uniforms.vignette.value = 0.07; }
-    else scene.add(room);
+    scene.add(room);
+    if (silkRoom) engine.finMat.uniforms.bloom.value = bloom;
     const air = new THREE.HemisphereLight(0xffffff, T.wall, 1);
     scene.add(air);
     const tint = col(T.wall).lerp(col(0xffffff), 0.7);
@@ -261,15 +262,6 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       sky.color.copy(tint).lerp(col(0x9d86ff), n * 0.85); air.color.setHex(0xffffff).lerp(col(0xa99bff), n); sky.intensity = lerp(DAY.skyK, DUSK.skyK, n); air.intensity = lerp(DAY.air, DUSK.air, n);
       sway.value.set(0.006 * wave(1) * (plate ? 0 : calm(t)), 0);
       lit.value = shade ? lerp(1, 0.55, n) : 0;
-      if (silkRoom) {
-        const D = 14, hh = Math.tan((fov * Math.PI) / 360) * D * 2.06, u = silkRoom.u;
-        silkRoom.position.set(0, 0, -D); silkRoom.scale.set(hh * (engine.w / engine.h), hh, 1);
-        u.T.value = (t / dur) * Math.PI * 2; u.asp.value = engine.w / engine.h;
-        const L = light?.(t) ?? {};
-        u.power.value = L.room ?? 1; u.hot.value.set(...(L.hot ?? [0.5, 0.55]));
-        out.sunDir.set(...(L.dir ?? [-1.6, 2.2, 3.2])); out.sunSize = 0.09; sun.color.set(L.sun ?? '#fff4ea'); sun.intensity = L.sunK ?? 2.1;
-        sky.color.copy(silkRoom.tones[2]).lerp(col(0xffffff), 0.62); sky.intensity = L.skyK ?? 1.35; air.color.set('#ffffff'); air.groundColor.copy(silkRoom.tones[1]); air.intensity = L.air ?? 0.75;
-      }
       stage.visible = !plate;
       if (!plate) place(t, wave);
       const c = hold(t), k = plate ? 0 : calm(t) * k0;
@@ -304,7 +296,7 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
         draw(c) {
           const size = (w.size ?? (silkRoom ? 128 : 104)) * g, lead = size * 1.06, n = w.lines.length;
           const gone = prog(t, w.to - 0.34, w.to - 0.04, E.exit);
-          c.font = `600 ${size}px Geist`; c.letterSpacing = `${-0.05 * size}px`; c.textAlign = 'left'; c.fillStyle = w.fill ?? (dusk && dusk(w.at + 0.5) > 0.5 ? '#fff6ef' : silkRoom ? silkRoom.ink : T.ink);
+          c.font = `600 ${size}px Geist`; c.letterSpacing = `${-0.05 * size}px`; c.textAlign = 'left'; c.fillStyle = w.fill ?? (dusk && dusk(w.at + 0.5) > 0.5 ? '#fff6ef' : T.ink);
           const space = c.measureText(' ').width;
           let i = 0;
           w.lines.forEach((line, l) => {

@@ -1,6 +1,7 @@
 import './type.css';
 import { Engine } from './engine';
 import { loadArt } from './ui';
+import { ROOMS } from './rooms';
 
 const all = import.meta.glob('./films/**/*.js');
 const q = new URLSearchParams(location.search);
@@ -11,6 +12,7 @@ const w = Number(q.get('w') ?? 1600), h = Number(q.get('h') ?? 900);
 (async () => {
   await Promise.all([400, 500, 600, 700].flatMap((n) => ['Aa', '₹'].map((s) => document.fonts.load(`${n} 20px Geist`, s))));
   const engine = new Engine(w, h, { fps: Number(q.get('fps') ?? 24) });
+  engine.room = ROOMS[name];
   const play = await (await all[`./films/${name}.js`]()).default(engine, await loadArt());
   const canvas = engine.renderer.domElement;
   const flat = new OffscreenCanvas(w, h), pen = flat.getContext('2d');

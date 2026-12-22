@@ -7,42 +7,11 @@ import { clamp, lerp, prog, spring, E } from '../../src/lib/time';
 import { surface, box, text, icon, INK } from './ui';
 import { slab, face, block, paper } from './objects';
 
-/** shade, body, glow, warm edge, far hue: five colours of light per room, two families meeting in each. */
-export const SILK = {
-  violet: ['#2b1a78', '#6a4bf0', '#b79bff', '#ffb3c7', '#3f7bff'],
-  indigo: ['#1b2475', '#4b63f2', '#9cb4ff', '#f3b8ff', '#22b8e6'],
-  sky: ['#0b3f86', '#2f8cf0', '#a5d6ff', '#ffe0c2', '#6a63f5'],
-  teal: ['#064a55', '#12a3a0', '#8fe9d8', '#ffe9b0', '#2f7fe0'],
-  emerald: ['#0a5140', '#1fae78', '#a4efc0', '#fff0ae', '#1590a8'],
-  amber: ['#a3480a', '#f59a23', '#ffd684', '#ffb6a0', '#ef5d4a'],
-  coral: ['#94263a', '#f4694c', '#ffb48f', '#ffe0a6', '#d9488f'],
-  rose: ['#8a1f58', '#ec5a8c', '#ffb0c4', '#ffd9b0', '#8a5cf0'],
-  sand: ['#7a4a26', '#d99a5b', '#f6d3a3', '#ffc4a8', '#b5653f'],
-};
-
-export function silk(name) {
-  const c = SILK[name].map((h) => new THREE.Color(h));
-  const u = { T: { value: 0 }, asp: { value: 1.78 }, hot: { value: new THREE.Vector2(0.55, 0.62) }, power: { value: 1 }, c0: { value: c[0] }, c1: { value: c[1] }, c2: { value: c[2] }, c3: { value: c[3] }, c4: { value: c[4] } };
-  const mesh = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), new THREE.ShaderMaterial({
-    uniforms: u, depthWrite: false,
-    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
-    fragmentShader: `varying vec2 vUv; uniform float T, asp, power; uniform vec2 hot; uniform vec3 c0, c1, c2, c3, c4;
-      void main(){
-        vec2 p = (vUv - .5) * vec2(asp, 1.) * 2., q = p;
-        q += .34 * vec2(sin(q.y * 1.5 + T), cos(q.x * 1.3 - T)); q += .2 * vec2(sin(q.y * 2.6 - T + 1.), cos(q.x * 2.3 + T + 2.));
-        // broad colour: far hue top right, body in the middle, warm light low left
-        float d = q.x * .55 + q.y * .5; vec3 c = mix(c1, c4, smoothstep(.1, 1.35, d)); c = mix(c, c0, smoothstep(.35, 1.9, length(q * vec2(.62, .8) + vec2(-.35, .1))) * .85);
-        // folds of light
-        float w = q.y * 1.1 - q.x * .75, fold = pow(.5 + .5 * sin(w * 2.7 + .4), 2.2); c = mix(c, c2, fold * .5);
-        vec2 h = (vUv - hot) * vec2(asp, 1.); float glow = exp(-dot(h, h) * 2.6); c = mix(c, c2, glow * .62);
-        float warm = exp(-pow(length((p - vec2(-asp * .85, -.95)) * vec2(.62, .9)), 2.) * 1.5); c = mix(c, c3, warm * .8);
-        float edge = pow(max(0., 1. - abs(sin(w * 1.35 + .2))), 14.); c += c3 * edge * .16;
-        gl_FragColor = vec4(c * power, 1.);
-      }`,
-  }));
-  mesh.renderOrder = -10; mesh.frustumCulled = false; mesh.userData.cast = false;
-  return Object.assign(mesh, { u, tones: [c[0], c[1], c[1], c[3]], ink: ['violet', 'indigo'].includes(name) ? '#ffffff' : '#' + c[0].clone().multiplyScalar(0.3).getHexString() });
-}
+/**
+ * The room a film is shot in: a matte wall in one soft colour with window light across it (owner's choice, 22 Dec 2026).
+ * The colour can be overridden per film in rooms.js, so neighbours on a page never share one.
+ */
+export const silk = (name) => ({ name });
 
 export function studio(engine, s) {
   const { env } = s;
@@ -66,13 +35,14 @@ export function studio(engine, s) {
   };
 
   /** The soft shadow a floating thing throws on the air behind it. w, h in world units. */
-  const shade = ({ w, h, r = 0.1, soft = 0.34, o = 0.42, parent }) => {
-    const W = w + soft * 4, H = h + soft * 4, tone = s.room.u.c0.value.clone().multiplyScalar(0.35);
+  const shade = ({ w, h, r = 0.1, soft = 0.34, o: _asked = 0.42, parent }) => {
+    const o = 0; // the wall catches real shadows now; kept so films need no change
+    const W = w + soft * 4, H = h + soft * 4, tone = new THREE.Color(s.tone.ink);
     const mat = new THREE.ShaderMaterial({ uniforms: { b: { value: new THREE.Vector2(w / 2 - r, h / 2 - r) }, sz: { value: new THREE.Vector2(W, H) }, r: { value: r }, soft: { value: soft }, o: { value: o }, c: { value: tone } }, transparent: true, depthWrite: false,
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
       fragmentShader: 'varying vec2 vUv; uniform vec2 b, sz; uniform float r, soft, o; uniform vec3 c; void main(){ vec2 q = abs((vUv - .5) * sz) - b; float d = length(max(q, 0.)) + min(max(q.x, q.y), 0.) - r; float a = 1. - smoothstep(-soft, soft * 1.7, d); gl_FragColor = vec4(c, a * a * o); }' });
-    const m = new THREE.Mesh(new THREE.PlaneGeometry(W, H), mat); m.renderOrder = -4; m.position.set(0.06, -0.16, -0.22); m.userData.cast = false; parent.add(m);
-    return Object.assign(m, { set: (v) => { mat.uniforms.o.value = v; } });
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(W, H), mat); m.renderOrder = -4; m.position.set(0.06, -0.16, -0.22); m.userData.cast = false; m.visible = false; parent.add(m);
+    return Object.assign(m, { set: () => {} });
   };
 
   /**
@@ -108,7 +78,7 @@ export function studio(engine, s) {
           float f = pow(1. - max(dot(n, v), 0.), 3.); vec3 l = normalize(vec3(-.45, .75, .5)), m = normalize(vec3(.8, -.35, .4)); vec3 rf = reflect(-v, n);
           float rim = smoothstep(.0, 1., f) * .9 + pow(max(dot(rf, l), 0.), 26.) * 1.5 + pow(max(dot(rf, m), 0.), 18.) * .55;
           vec2 g = vP.xy / half_; float sheen = smoothstep(-.9, 1.1, g.y * .7 - g.x * .55) * .55 + .45;
-          c = mix(c, c * tint * tint, .55) * 1.05 + tint * wash * sheen + vec3(1.) * rim; gl_FragColor = vec4(c, 1.);
+          c = mix(c, c * tint * tint, .8) * 1.02 + tint * wash * sheen + vec3(1.) * rim; gl_FragColor = vec4(c, 1.);
         }`,
     });
     const g = new THREE.Group(), m = new THREE.Mesh(block(w, h, d, r, Math.min(d * 0.46, 0.035)), mat);
@@ -133,7 +103,7 @@ export function studio(engine, s) {
       vertexShader: 'varying vec2 vUv; void main(){ vUv = uv - .5; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
       fragmentShader: 'varying vec2 vUv; uniform vec3 c; uniform float o; void main(){ float d = length(vUv) * 2.; gl_FragColor = vec4(c * o * pow(max(0., 1. - d), 2.2), 1.); }' });
     const m = new THREE.Mesh(new THREE.PlaneGeometry(size, size), mat); m.renderOrder = -5; (parent ?? s.stage).add(m);
-    return Object.assign(m, { set: (o) => { mat.uniforms.o.value = o; m.visible = o > 0.003; } });
+    return Object.assign(m, { set: (o) => { mat.uniforms.o.value = o * 0.5; m.visible = o > 0.003; } });
   };
   return { shade, piece, panel, pane, decal, halo, edgeMat };
 }
