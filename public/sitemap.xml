@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://topedgeai.com/</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://topedgeai.com/pricing</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://topedgeai.com/pricing/meta-rates</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/features</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://topedgeai.com/services</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/integrations</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/customers</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://topedgeai.com/pricing</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://topedgeai.com/pricing/meta-rates</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/features</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://topedgeai.com/services</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/integrations</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/customers</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/watch/topedge-ai-demo</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
     <video:video>
       <video:thumbnail_loc>https://topedgeai.com/marketing/demos/topedge-launch-poster-v6.webp</video:thumbnail_loc>
@@ -19,195 +19,192 @@
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/compare</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/compare/topedge-vs-wati-vs-aisensy</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/about</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/contact</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/compare</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/compare/topedge-vs-wati-vs-aisensy</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/about</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/contact</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/blog</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/blog/page/2</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/page/3</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/page/4</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/page/4</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/page/5</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/category/comparisons</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/category/automation</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/category/cod-rto</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/category/meta-templates</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/category/ai-and-inbox</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/category/ai-and-inbox</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/category/growth</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/features/journeys</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.95</priority>
+  <url><loc>https://topedgeai.com/features/journeys</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/journeys/h4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/journeys/h7-result.jpg</video:thumbnail_loc>
       <video:title>Shopify WhatsApp journeys for carts and COD</video:title>
-      <video:description>A silent film of TopEdge AI journeys: an abandoned cart taking its timed WhatsApp reminders, and the journey stopping once the order is paid.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/journeys/h4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI journeys: an abandoned cart moves through a trigger, a WhatsApp message and a wait, and the remaining steps are cancelled when the shopper replies.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/journeys/h7.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/flow-builder</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/flow-builder</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/flow4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/flow7-result.jpg</video:thumbnail_loc>
       <video:title>The TopEdge AI WhatsApp flow builder for Shopify</video:title>
-      <video:description>A silent film of TopEdge AI flow builder: the same order question asked again and again, one reply flow drawn once, and the WhatsApp answer it sends with the real order.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/home/flow4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI flow builder: a reply path drawn once on the canvas, connected to Shopify, then used by a shopper who taps Track my order and gets her own order back on WhatsApp.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/home/flow7.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/ai-brain</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/ai-brain</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/brain/h4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/brain/h7-result.jpg</video:thumbnail_loc>
       <video:title>A WhatsApp AI agent for Shopify, on your own keys</video:title>
-      <video:description>A silent film of TopEdge AI agent: a shopper question answered from the store documents, then handed to a person when a teammate steps in.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/brain/h4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI Brain: an API key is added and connected, the store policies load as knowledge, and a shopper question is answered on WhatsApp from the returns policy.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/brain/h7.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/campaigns</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/campaigns</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/campaigns4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/campaigns7-result.jpg</video:thumbnail_loc>
       <video:title>WhatsApp broadcast campaigns for Shopify, measured in rupees</video:title>
-      <video:description>A silent film of TopEdge AI campaigns: a segment picked, the Meta cost shown before sending, the message landing on WhatsApp, and the orders that come back.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/home/campaigns4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI campaigns: an audience and a message are put together and sent, the message reaches one shopper on WhatsApp, and campaign revenue adds up in rupees.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/home/campaigns7.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/analytics</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/analytics</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/pixel5-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/pixel7-result.jpg</video:thumbnail_loc>
       <video:title>The Shopify visitor tracking pixel in TopEdge AI</video:title>
-      <video:description>A silent film of TopEdge AI tracking pixel: live visitors on a map of India, state by state, then one shopper followed from product view to checkout and messaged on WhatsApp.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/home/pixel5.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI tracking pixel: an anonymous visitor views a shirt and adds it to cart, a WhatsApp number at checkout identifies her, and a message about that shirt arrives.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/home/pixel7.mp4</video:content_loc>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/meta-manager</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/meta-manager</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/meta/h4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/meta/h7-result.jpg</video:thumbnail_loc>
       <video:title>WhatsApp template approval inside TopEdge AI</video:title>
-      <video:description>A silent film of TopEdge AI Meta manager: a WhatsApp template written, reviewed by Meta, approved, and sent on real orders.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/meta/h4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI Meta manager: a WhatsApp template is written with a first name variable, submitted, approved by Meta, and delivered with the shopper name filled in.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/meta/h7.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/audience-crm</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/audience-crm</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/identity4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/identity7-result.jpg</video:thumbnail_loc>
       <video:title>The WhatsApp CRM for Shopify: one shopper, every order</video:title>
-      <video:description>A silent film of TopEdge AI audience CRM: a Shopify order, a WhatsApp chat, an email and a store visit joining into one shopper profile.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/home/identity4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI audience CRM: two contacts with different phone numbers merge into one shopper profile, their orders and spend added together.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/home/identity7.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/chat-rules</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/chat-rules</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/rules/h4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/rules/h7-result.jpg</video:thumbnail_loc>
       <video:title>WhatsApp chat routing rules for a Shopify support team</video:title>
-      <video:description>A silent film of TopEdge AI chat rules: incoming WhatsApp chats sent by rule to the right teammate, with the bot going quiet when a person joins.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/rules/h4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI chat rules: the word exchange in a WhatsApp message matches a rule, the chat is assigned to the right teammate, and she replies.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/rules/h7.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/warranty</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/warranty</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/warranty/h4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/warranty/h7-result.jpg</video:thumbnail_loc>
       <video:title>Shopify warranty registration on WhatsApp</video:title>
-      <video:description>A silent film of TopEdge AI warranty registration: a buyer registering a product with a WhatsApp code, and the warranty records the store sees.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/warranty/h4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI warranty registration: a buyer registers a product with a code sent on WhatsApp, and the record appears in the warranty hub tied to the order.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/warranty/h7.mp4</video:content_loc>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/opt-in-tools</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/opt-in-tools</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/optin4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/optin7-result.jpg</video:thumbnail_loc>
       <video:title>WhatsApp opt-in popups for a Shopify store</video:title>
-      <video:description>A silent film of TopEdge AI opt-in tools: a shopper spins a wheel and scratches a card on a Shopify store, leaves a WhatsApp number with consent, and becomes a named contact.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/home/optin4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI opt-in tools: a shopper fills the welcome popup on a Shopify store, ticks the WhatsApp consent box, and becomes a time-stamped row in the subscriber list.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/home/optin7.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/profit-loss</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/profit-loss</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/profit4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/profit7-result.jpg</video:thumbnail_loc>
       <video:title>Shopify profit and loss for India in TopEdge AI</video:title>
-      <video:description>A silent film of TopEdge AI profit and costs: Shopify sales with product, shipping, return, fee and ad costs taken off, down to the profit kept.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/home/profit4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI profit and costs: revenue with product, delivery, marketing, return and fee costs taken off one by one, down to the net profit.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/home/profit7.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/intent-detection</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
+  <url><loc>https://topedgeai.com/features/intent-detection</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority>
     <video:video>
-      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/intent4-poster.jpg</video:thumbnail_loc>
+      <video:thumbnail_loc>https://topedgeai.com/marketing/feature-clips/home/intent7-result.jpg</video:thumbnail_loc>
       <video:title>WhatsApp intent detection before the AI spends tokens</video:title>
-      <video:description>A silent film of TopEdge AI intent detection: six ways of asking for an order read as one intent, and answered on WhatsApp in Hindi and English.</video:description>
-      <video:content_loc>https://dsro5nvuyd11z.cloudfront.net/marketing/feature-clips/home/intent4.mp4</video:content_loc>
-      <video:duration>16</video:duration>
-      <video:publication_date>2026-12-07</video:publication_date>
+      <video:description>A silent film of TopEdge AI intent detection: a Hinglish order question is matched and answered by a flow with no AI tokens, then a product question is answered by the AI.</video:description>
+      <video:content_loc>https://topedgeai.com/marketing/feature-clips/home/intent7.mp4</video:content_loc>
+      <video:publication_date>2026-12-22</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
     </video:video>
   </url>
-  <url><loc>https://topedgeai.com/features/cod-confirmation</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/features/cod-confirmation</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/wati</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/aisensy</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/interakt</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/bitespeed</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/zoko</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/compare/getgabs</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/compare/kanal</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/compare/getgabs</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/compare/kanal</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/dondy</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/compare/updatrr</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/compare/updatrr</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/gupshup</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/shopify-messaging</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/compare/alternatives</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/tools</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/tools/best-whatsapp-tool-for-shopify</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/tools/rto-cost-calculator</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/tools/cart-recovery-calculator</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://topedgeai.com/tools/whatsapp-link-generator</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-templates</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/compare/alternatives</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/tools</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/tools/best-whatsapp-tool-for-shopify</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/tools/rto-cost-calculator</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/tools/cart-recovery-calculator</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://topedgeai.com/tools/whatsapp-link-generator</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-templates</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/whatsapp-festival-templates</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/whatsapp-festival-templates/new-year</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-festival-templates/makar-sankranti-pongal</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-festival-templates/diwali</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-festival-templates/makar-sankranti-pongal</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-festival-templates/diwali</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/whatsapp-festival-templates/christmas</loc><lastmod>2026-12-09</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-journey-examples</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-journey-examples/cod-confirmation</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-journey-examples/cod-to-prepaid</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-journey-examples/order-status-updates</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-journey-examples</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-journey-examples/cod-confirmation</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-journey-examples/cod-to-prepaid</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-journey-examples/order-status-updates</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify</loc><lastmod>2026-12-05</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
   <url><loc>https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
@@ -219,7 +216,7 @@
   <url><loc>https://topedgeai.com/blog/shopify-automation-checklist-whatsapp-cart-recovery</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
   <url><loc>https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/what-is-ecommerce-automation-shopify-whatsapp</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/zoko-alternative-shopify-india</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -309,12 +306,12 @@
   <url><loc>https://topedgeai.com/docs/platform/conversation-pricing</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/docs/platform/limits-and-quotas</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/docs/troubleshooting</loc><lastmod>2026-11-11</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/partners</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-app-for-shopify</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/whatsapp-abandoned-cart-recovery-app</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://topedgeai.com/shopify-whatsapp-order-notifications</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/rto-reduction-shopify</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/shopify-whatsapp-integration</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/partners</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-app-for-shopify</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/whatsapp-abandoned-cart-recovery-app</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://topedgeai.com/shopify-whatsapp-order-notifications</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/rto-reduction-shopify</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/shopify-whatsapp-integration</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/privacy</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://topedgeai.com/terms</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
 </urlset>

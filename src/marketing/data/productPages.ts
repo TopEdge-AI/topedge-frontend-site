@@ -2014,7 +2014,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
         ['TopEdge AI plan with COD confirmation', 'From ₹1,999/mo incl. GST, or $19/mo on the App Store'],
       ],
       emphasise: [1, 2],
-      note: 'Meta’s India utility rate from its WhatsApp pricing documentation, re-read 16 November 2026. Parcel cost lines from Amazon Shipping India and ClickPost, read 21 October 2026: national indicative ranges, not customer results. Website plans are billed in INR; App Store plans are billed by Shopify in USD.',
+      note: 'Meta’s India utility rate from its WhatsApp pricing documentation, read 23 December 2026. Parcel cost from Amazon Shipping India, read 23 December 2026: national indicative ranges, not customer results. Website plans are billed in INR; App Store plans are billed by Shopify in USD.',
     },
     stepsTitle: 'How it',
     stepsAccent: 'goes live',

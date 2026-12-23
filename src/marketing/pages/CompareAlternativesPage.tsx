@@ -23,9 +23,9 @@ const ALT_TABLE_COLS =
 const PATH = '/compare/alternatives';
 const TITLE = 'Top 10 WhatsApp Alternatives for Shopify India (2027)';
 const DESCRIPTION =
-  '10 WhatsApp tools for Shopify India read 25 to 28 Nov 2026: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.';
+  '10 WhatsApp tools for Shopify India read 25 Nov to 23 Dec 2026: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.';
 /** The day this index was last re-checked against every vendor's own board. */
-const MODIFIED_ISO = '2026-11-28';
+const MODIFIED_ISO = '2026-12-23';
 
 /** "2026-11-28" → "28 Nov", for the table's Read column. */
 function shortDate(iso: string): string {
@@ -225,7 +225,7 @@ export default function CompareAlternativesPage() {
           </div>
 
           <p className="mkt-spec__footnote">
-            Each row was read on the date shown, in November 2026, on the vendor&rsquo;s own
+            Each row was read on the date shown, in November or December 2026, on the vendor&rsquo;s own
             pricing page or Shopify App Store listing, the same reading as its board.
             &ldquo;Not published&rdquo; means the vendor does not state a figure publicly, not that
             it is free. Markup percentages are our arithmetic against Meta&rsquo;s rates. Meta&rsquo;s own India rates are ₹0.8631
@@ -303,7 +303,7 @@ export default function CompareAlternativesPage() {
                   Meta charges every platform the same India rates: ₹0.8631 per delivered
                   marketing message, ₹0.1150 per utility or authentication message. Some platforms
                   pass those straight through, some publish their own higher rate card. Read
-                  between 27 and 28 November 2026, WATI Growth lists ₹0.1495 per India utility
+                  on 23 December 2026, WATI Growth lists ₹0.1495 per India utility
                   message, Interakt Growth ₹0.150 and AiSensy ₹0.145. At 20,000 utility messages a month that is
                   ₹600 to ₹700 more than Meta&rsquo;s own ₹2,300, which can exceed the difference
                   between two plan tiers. Ask for the all-in cost at your real volume, not the

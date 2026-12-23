@@ -47,6 +47,10 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 42 | https://topedgeai.com/ | not shipped | `2026-12-22/review/home-redesign.md` | not checked |  | Home page redesign, on a branch. Sign before it is merged |
 | 44 | https://topedgeai.com/ (every page) | 2026-12-22 | `2026-12-22/review/one-brand-and-3d-films.md` | design and films |  | One brand on every page, 85 new 3D films. Example content in films needs a read. |
 | 43 | https://topedgeai.com/ and seven /features/ pages (listed in the file) | 2026-12-22 | `2026-12-22/review/phone-section-and-cart-film.md` | phone section and new cart film |  | On a branch, not live until the owner approves |
+| 45 | https://topedgeai.com/compare/getgabs | 2026-12-23 | `2026-12-23/review/getgabs.md` | not checked |  | Day 36 facts: Shopify plans and prices, COD to prepaid on Business, per-message wording, three card headings |
+| 46 | https://topedgeai.com/compare/kanal | 2026-12-23 | `2026-12-23/review/kanal.md` | not checked |  | Day 36 facts: extra-market fee gone, 158 reviews |
+| 47 | https://topedgeai.com/compare/updatrr | 2026-12-23 | `2026-12-23/review/updatrr.md` | not checked |  | Day 36 facts: 30-day trial, 50 reviews |
+| 48 | https://topedgeai.com/compare/alternatives | 2026-12-23 | `2026-12-23/review/alternatives.md` | not checked |  | Day 36 facts: Updatrr trial, Kanal fee, Getgabs COD to prepaid. Cited in a Google AI Overview today |
 
 ### Tier 2: quick batch clear
 
@@ -64,3 +68,4 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 28 | https://topedgeai.com/blog/facebook-ads-cost-india-by-category | 2026-12-02 | `2026-12-02/review/facebook-ads-cost-india-by-category.md` | not in the top-50 export |  |  |
 | 34 | https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india | 2026-11-30 | `2026-11-30/review/ai-whatsapp-chatbot-for-shopify-india.md` | not in the top-50 export |  |  |
 | 37 | https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify | 2026-12-21 | `2026-12-21/review/cart-recovery-messaging-limit.md` | one sentence |  | Day 34: Meta changed its messaging limit page on 17 Dec |
+| 49 | https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india | 2026-12-23 | `2026-12-23/review/ai-whatsapp-chatbot-for-shopify-india.md` | not checked |  | Day 36: ₹8,500 corrected to ₹9,400, Zoko AI fee added. Signing this also clears row 34 |

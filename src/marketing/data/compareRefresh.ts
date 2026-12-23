@@ -142,7 +142,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     heroSub:
       'Built for Shopify orders, not support seats: COD confirmation on every plan and Meta’s rates at 0% markup.',
     verdict:
-      'For a Shopify D2C store in India, TopEdge AI is the closer fit: ₹1,999 a month on monthly billing, COD confirmation on every plan and no markup on Meta’s rates. WATI is the better pick for a multi-agent support desk across WhatsApp, Instagram, TikTok and calling. Prices read 24 November 2026.',
+      'For a Shopify D2C store in India, TopEdge AI is the closer fit: ₹1,999 a month on monthly billing, COD confirmation on every plan and no markup on Meta’s rates. WATI is the better pick for a multi-agent support desk across WhatsApp, Instagram, TikTok and calling. Prices read 23 December 2026.',
     switchReasons: [
       {
         title: 'Built around Shopify orders, not seats',
@@ -196,7 +196,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'Is TopEdge AI cheaper than WATI?',
         answer:
-          'On monthly billing, yes at entry level: TopEdge AI Launch is ₹1,999 a month including GST and WATI Growth ₹2,999 (24 November 2026). WATI is cheaper billed annually at ₹2,199, but adds ₹1,299 to ₹2,199 per extra user and charges ₹1.0357 per India marketing message against Meta’s ₹0.8631.',
+          'On monthly billing, yes at entry level: TopEdge AI Launch is ₹1,999 a month including GST and WATI Growth ₹2,999 (23 December 2026). WATI is cheaper billed annually at ₹2,199, but adds ₹1,299 to ₹2,199 per extra user and charges ₹1.0357 per India marketing message against Meta’s ₹0.8631.',
       },
       {
         question: 'Does WATI charge per user?',
@@ -563,11 +563,11 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   updatrr: {
-    updated: '2026-12-20',
+    updated: '2026-12-23',
     heroSub:
       'Rupee plans from ₹1,999 with a 14-day trial, against Updatrr’s USD plans that keep AI replies and voice calls on the $99.99 tier.',
     verdict:
-      'Both pass Meta’s message rates through with no markup, so the bill comes down to the plan. TopEdge AI costs less at each tier: ₹1,999 a month including GST or $19 on the App Store, against Updatrr’s $29.99, and $65 against $99.99 at the top. Updatrr is the better pick when you want AI voice calls to confirm COD orders, a longer free trial, or an app with App Store reviews (4.9 from 51). Prices read 26 November and again 20 December 2026, unchanged.',
+      'Both pass Meta’s message rates through with no markup, so the bill comes down to the plan. TopEdge AI costs less at each tier: ₹1,999 a month including GST or $19 on the App Store, against Updatrr’s $29.99, and $65 against $99.99 at the top. Updatrr is the better pick when you want AI voice calls to confirm COD orders, a longer free trial, or an app with App Store reviews (4.9 from 50). Prices read 23 December 2026, unchanged since November.',
     switchReasons: [
       {
         title: 'Less at every tier',
@@ -575,7 +575,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       },
       {
         title: 'More of the store in one plan',
-        body: 'TopEdge AI is all-in-one D2C software for Shopify stores: a tracking pixel, profit reporting and a warranty hub sit beside cart recovery and COD confirmation. Updatrr’s pricing page lists none of those three (read 26 November 2026).',
+        body: 'TopEdge AI is all-in-one D2C software for Shopify stores: a tracking pixel, profit reporting and a warranty hub sit beside cart recovery and COD confirmation. Updatrr’s pricing page lists none of those three (read 23 December 2026).',
       },
     ],
     fallsShort: [
@@ -594,8 +594,8 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     ],
     betterPick: [
       'You want an AI voice call to confirm COD orders or chase abandoned carts: Updatrr Pro AI includes AI voice calling, and TopEdge AI does not make calls.',
-      'You want a longer trial: Updatrr gives 30 days free on every plan, no card needed (its pricing page and Shopify listing, 20 December 2026). TopEdge AI’s trial is 14 days with 20 orders and 200 sends.',
-      'Review history matters to you: Updatrr is rated 4.9 from 51 reviews on the Shopify App Store (20 December 2026), and TopEdge AI has none yet.',
+      'You want a longer trial: Updatrr gives 30 days free on every plan, no card needed (its pricing page and Shopify listing, 23 December 2026). TopEdge AI’s trial is 14 days with 20 orders and 200 sends.',
+      'Review history matters to you: Updatrr is rated 4.9 from 50 reviews on the Shopify App Store (23 December 2026), and TopEdge AI has none yet.',
     ],
     priceRows: [
       { label: 'Entry plan', topedge: 'Launch ₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Growth $29.99/mo, billed in USD' },
@@ -603,7 +603,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       { label: 'Top plan', topedge: 'Scale ₹6,499/mo incl. GST, or $65', competitor: 'Pro AI $99.99/mo' },
       { label: 'AI replies', topedge: 'Bring your own AI key, every plan', competitor: 'AI chatbot with human handover on Pro AI' },
       { label: 'Meta message fees', topedge: 'Meta’s rate, 0% markup', competitor: 'Meta’s rate, no markup (Updatrr’s pricing FAQ)' },
-      { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: '30 days on every plan, no card (20 Dec 2026)' },
+      { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: '30 days on every plan, no card (23 Dec 2026)' },
       { label: 'Billed yearly', topedge: '₹1,599/mo billed yearly', competitor: 'On request' },
     ],
     priceNote:
@@ -618,7 +618,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'How much does Updatrr cost?',
         answer:
-          'Updatrr’s plans were Growth $29.99, Pro $49.99 and Pro AI $99.99 a month on 26 November 2026, billed in USD through Shopify, with annual pricing on request. TopEdge AI is ₹1,999 a month including GST, or $19 on the App Store. Our Updatrr alternatives guide compares more tools.',
+          'Updatrr’s plans were Growth $29.99, Pro $49.99 and Pro AI $99.99 a month on 23 December 2026, billed in USD through Shopify, with annual pricing on request. TopEdge AI is ₹1,999 a month including GST, or $19 on the App Store. Our Updatrr alternatives guide compares more tools.',
       },
       {
         question: 'Does Updatrr add a markup on WhatsApp messages?',
@@ -628,12 +628,12 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'Does Updatrr have a free trial?',
         answer:
-          'Yes, 30 days on every plan with no card, on its website and its Shopify listing (read 20 December 2026). That is longer than TopEdge AI’s 14-day trial with 20 orders and 200 sends.',
+          'Yes, 30 days on every plan with no card, on its website and its Shopify listing (read 23 December 2026). That is longer than TopEdge AI’s 14-day trial with 20 orders and 200 sends.',
       },
       {
         question: 'What do Shopify merchants rate Updatrr?',
         answer:
-          'Updatrr WhatsApp AI Automation was rated 4.9 from 51 reviews on the Shopify App Store on 20 December 2026. TopEdge AI had no App Store reviews yet that day.',
+          'Updatrr WhatsApp AI Automation was rated 4.9 from 50 reviews on the Shopify App Store on 23 December 2026. TopEdge AI had no App Store reviews yet that day.',
       },
       {
         question: 'Is Updatrr or TopEdge AI better for COD orders?',
@@ -646,19 +646,19 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   getgabs: {
-    updated: '2026-12-03',
+    updated: '2026-12-23',
     heroSub:
       'COD confirmation on every plan at a published price, against a ₹699 broadcast plan whose plan table names no COD flow.',
     verdict:
-      'For a Shopify store that ships COD, TopEdge AI is the closer fit when you want the COD flows priced in plain sight: COD confirmation on every plan from ₹1,999 a month including GST, and COD to prepaid from Growth. Getgabs is cheaper to start at ₹699 and suits broadcast-heavy teams. Its Shopify listing, read 3 December 2026, names COD confirmation and COD to prepaid but not the plan that includes them. Both add 0% to Meta’s rates.',
+      'For a Shopify store that ships COD, TopEdge AI is the closer fit when you want the COD flows priced in plain sight: COD confirmation on every plan from ₹1,999 a month including GST, and COD to prepaid from Growth. Getgabs is cheaper to start at ₹699 and suits broadcast-heavy teams. Its Shopify listing, read 23 December 2026, puts COD to prepaid on Business at about ₹2,679 a month and names COD confirmation without a plan. Both add 0% to Meta’s rates.',
     switchReasons: [
       {
         title: 'COD confirmation from the first plan',
-        body: 'TopEdge AI Launch, ₹1,999 a month including GST, confirms every COD order on WhatsApp before dispatch. Getgabs’s plan table lists order updates and abandoned checkout reminders from Plus, and has no COD confirmation row (read 3 December 2026). Its Shopify listing names COD confirmations without saying which plan carries them.',
+        body: 'TopEdge AI Launch, ₹1,999 a month including GST, confirms every COD order on WhatsApp before dispatch. Getgabs’s plan table lists order updates and abandoned checkout reminders from Plus, and has no COD confirmation row (read 23 December 2026). Its Shopify listing names COD confirmations without saying which plan carries them.',
       },
       {
-        title: 'One price list, whichever door you use',
-        body: 'Getgabs sells two different plan sets. getgabs.com lists Plus ₹1,499 with 10 users and Business ₹2,999 with 20. Its Shopify listing sells Plus at about ₹1,018 with 3 inbox agents and Pro at about ₹5,462 with 10 (all read 3 December 2026). TopEdge AI sells the same three plans on topedgeai.com in INR and on the App Store at $19, $39 and $65.',
+        title: 'The same three plans at both doors',
+        body: 'getgabs.com lists four plans from Basic at ₹699. Its Shopify listing sells two, Plus at about ₹1,478 and Business at about ₹2,679 a month, with a different feature list (read 23 December 2026). TopEdge AI sells the same three plans on topedgeai.com in INR and on the App Store at $19, $39 and $65.',
       },
       {
         title: 'Priced by orders, not broadcasts',
@@ -668,36 +668,36 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     fallsShort: [
       {
         title: 'Basic leaves Shopify out',
-        body: 'On the ₹699 Basic plan the Shopify app is an add-on, and order updates and abandoned checkout reminders start on Plus at ₹1,499 (read 3 December 2026). TopEdge AI includes Shopify cart recovery and COD confirmation on Launch.',
+        body: 'The ₹699 Basic plan has no Shopify app. Order updates and abandoned checkout reminders start on Plus at ₹1,499, where the Shopify app is an add-on until Business (read 23 December 2026). TopEdge AI includes Shopify cart recovery and COD confirmation on Launch.',
       },
       {
-        title: 'COD flows not tied to a plan',
-        body: 'Getgabs’s Shopify listing names COD confirmations and COD to prepaid, but neither the listing’s plans nor getgabs.com’s plan table says which plan includes them (read 3 December 2026). TopEdge AI confirms COD on every plan and adds COD to prepaid from Growth.',
+        title: 'COD confirmation not tied to a plan',
+        body: 'Getgabs’s Shopify listing names COD confirmations, but no plan there or on getgabs.com lists them; the closest line is a “Reduce RTO Automation Trigger” on Plus (read 23 December 2026). TopEdge AI confirms COD on every plan.',
       },
       {
-        title: 'Budget per message, not per conversation',
-        body: 'Getgabs’s pricing page still says Meta charges “on a per-conversation basis” (read 3 December 2026). Meta has billed per delivered message since 1 July 2025, at ₹0.8631 marketing and ₹0.1150 utility in India, which is how TopEdge AI shows the cost.',
+        title: 'Shopify contacts sync from Business',
+        body: 'getgabs.com ticks auto-sync of Shopify contacts only on Business at ₹2,999 a month and on Enterprise (read 23 December 2026). TopEdge AI connects to your Shopify store on every plan, from ₹1,999 a month including GST.',
       },
     ],
     betterPick: [
       'You mainly send broadcasts on a tight budget: Basic is ₹699 a month with 30,000 broadcasts, under TopEdge AI’s ₹1,999 entry.',
-      'A large team works the inbox and you buy on getgabs.com: Plus includes 10 users and Business 20 there (the Shopify listing’s Plus has 3 agents).',
+      'A large team works the inbox and you buy on getgabs.com: Plus includes 10 users and Business 20 there.',
       'You run Instagram automation rules next to WhatsApp, from 30 rules on Basic to 500 on Business.',
     ],
     priceRows: [
       { label: 'Entry plan', topedge: 'Launch ₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Basic ₹699/mo on getgabs.com, admin only' },
-      { label: 'First plan with Shopify automation', topedge: 'Launch, ₹1,999/mo', competitor: 'Plus ₹1,499/mo on getgabs.com' },
+      { label: 'First plan with Shopify automation', topedge: 'Launch, ₹1,999/mo', competitor: 'Plus ₹1,499/mo on getgabs.com; the Shopify app is an add-on there' },
       { label: 'Top self-serve plan', topedge: 'Scale ₹6,499/mo incl. GST', competitor: 'Business ₹2,999/mo on getgabs.com' },
       { label: 'Billed yearly', topedge: '₹1,599/mo billed yearly', competitor: '₹6,990, ₹14,990 or ₹29,990 a year on getgabs.com' },
       { label: 'What the plan is sized by', topedge: 'Shopify orders: 100, 800 or 1,500 a month', competitor: 'Broadcasts: 30,000, 5,00,000 or 15,00,000 a month' },
       { label: 'Meta markup', topedge: '0%', competitor: '0%' },
       { label: 'COD confirmation', topedge: 'Every plan', competitor: 'Named on its Shopify listing; plan not stated' },
-      { label: 'Shopify App Store', topedge: '$19, $39 or $65 a month; 0 reviews on 3 Dec 2026', competitor: 'Plus about ₹1,018/mo, Pro about ₹5,462/mo (INR estimate); 4.4 from 16 reviews' },
+      { label: 'Shopify App Store', topedge: '$19, $39 or $65 a month; 0 reviews on 23 Dec 2026', competitor: 'Plus about ₹1,478/mo, Business about ₹2,679/mo (INR estimate); 4.4 from 16 reviews' },
     ],
     priceNote:
-      'Sources, read 3 December 2026 from India: getgabs.com/pricing on the monthly and annual views, and Getgabs’s Shopify App Store listing, which shows INR estimates and bills in your store’s currency. TopEdge AI prices include 18% GST on our site.',
+      'Sources, read 23 December 2026 from India: getgabs.com/pricing on the monthly and annual views, and Getgabs’s Shopify App Store listing, which shows INR estimates and bills in your store’s currency. TopEdge AI prices include 18% GST on our site.',
     switchSteps: [
-      { title: 'Check which Getgabs plan you are on', body: 'Note whether you pay through its Shopify listing or on getgabs.com, since the two sell different plans and agent counts, and which order events reach it today.' },
+      { title: 'Check which Getgabs plan you are on', body: 'Note whether you pay through its Shopify listing or on getgabs.com, since the two sell different plans and feature lists, and which order events reach it today.' },
       { title: 'Export contacts with their opt-in', body: 'Take your broadcast lists out with the opt-in source for each number. Meta requires opt-in before you message anyone, on any tool.' },
       { title: 'Connect your WhatsApp Business Account', body: 'Your approved templates sit in your own WhatsApp Business Account. Connect it to TopEdge AI and Meta keeps billing that account directly.' },
       { title: 'Start with COD confirmation and order updates', body: 'Turn on COD confirmation and order updates first, watch a COD order get confirmed, then move your campaigns across.' },
@@ -706,27 +706,27 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'How much does Getgabs cost?',
         answer:
-          'Getgabs listed Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month on getgabs.com on 3 December 2026, or ₹6,990, ₹14,990 and ₹29,990 a year, with Enterprise on request. Through its Shopify listing, Plus is about ₹1,018 and Pro about ₹5,462 a month. TopEdge AI is ₹1,999 a month including GST.',
+          'Getgabs listed Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month on getgabs.com on 23 December 2026, or ₹6,990, ₹14,990 and ₹29,990 a year, with Enterprise on request. Through its Shopify listing, Plus is about ₹1,478 and Business about ₹2,679 a month. TopEdge AI is ₹1,999 a month including GST.',
       },
       {
         question: 'Does Getgabs add a markup on WhatsApp messages?',
         answer:
-          'No. Every Getgabs plan is labelled 0% markup and lists Meta’s India rates of ₹0.8631 marketing and ₹0.115 utility (read 3 December 2026). TopEdge AI also adds 0%, so the difference is in plans and COD features, not message cost.',
+          'No. Every Getgabs plan is labelled 0% markup and lists Meta’s India rates of ₹0.8631 marketing and ₹0.115 utility (read 23 December 2026). TopEdge AI also adds 0%, so the difference is in plans and COD features, not message cost.',
       },
       {
         question: 'Is Getgabs on the Shopify App Store?',
         answer:
-          'Yes. On 3 December 2026 its listing “Getgabs: WhatsApp API” was live, rated 4.4 from 16 reviews and free to install, with a paid plan needed to unlock features. TopEdge AI installs from the App Store at $19 a month and had 0 reviews that day.',
+          'Yes. On 23 December 2026 its listing “Getgabs: WhatsApp API” was live, rated 4.4 from 16 reviews and free to install, with a paid plan needed to unlock features. TopEdge AI installs from the App Store at $19 a month and had 0 reviews that day.',
       },
       {
         question: 'Does Getgabs confirm COD orders?',
         answer:
-          'Its Shopify listing says it does: it names COD confirmations and COD to prepaid, read 3 December 2026. Its getgabs.com plan table lists no COD row, so ask which plan includes them. TopEdge AI confirms COD orders on every plan and adds COD to prepaid from Growth.',
+          'Its Shopify listing says it does, but no plan names COD confirmation, so ask which one includes it (read 23 December 2026). COD to prepaid is on that listing’s Business plan, about ₹2,679 a month. TopEdge AI confirms COD orders on every plan and adds COD to prepaid from Growth at ₹3,999.',
       },
       {
         question: 'How many team members does Getgabs include?',
         answer:
-          'It depends on where you buy. On getgabs.com, Basic is admin only, Plus includes 10 users and Business 20. On its Shopify listing, Plus includes 3 inbox agents and Pro 10 (all read 3 December 2026). Check the seat count on the door you plan to pay through.',
+          'On getgabs.com, Basic is admin only, Plus includes 10 users and Business 20 (read 23 December 2026). Its Shopify listing no longer shows an agent count for either plan, so ask before you pay through Shopify.',
       },
       {
         question: 'What is the best Getgabs alternative for a Shopify COD store?',
@@ -744,11 +744,11 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   kanal: {
-    updated: '2026-11-26',
+    updated: '2026-12-23',
     heroSub:
       'Rupee plans built for Indian COD orders, against Kanal’s euro plans built for European Shopify brands.',
     verdict:
-      'For an Indian Shopify store that ships COD, TopEdge AI costs less and does more of the COD work: ₹1,999 a month including GST, or $19 on the App Store against Kanal’s $89, with COD to prepaid from Growth. Kanal suits brands selling across Europe that want EU hosting, RCS and iMessage, or a team to run their flows. Read 26 November 2026.',
+      'For an Indian Shopify store that ships COD, TopEdge AI costs less and does more of the COD work: ₹1,999 a month including GST, or $19 on the App Store against Kanal’s $89, with COD to prepaid from Growth. Kanal suits brands selling across Europe that want EU hosting, RCS and iMessage, or a team to run their flows. Read 23 December 2026.',
     switchReasons: [
       {
         title: 'A fifth of the entry price',
@@ -774,20 +774,20 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       },
       {
         title: 'Priced in euros or dollars',
-        body: 'Kanal bills in EUR on its site and in USD through Shopify, where each extra market adds $50 a month. TopEdge AI bills Indian stores in INR with a GST invoice.',
+        body: 'Kanal bills in EUR on its site and in USD through Shopify. TopEdge AI bills Indian stores in INR with a GST invoice.',
       },
     ],
     betterPick: [
       'You sell across Europe and want EU hosting and GDPR, with the app in French, Spanish, Italian, German or Portuguese.',
       'You want RCS, iMessage and SMS campaigns next to WhatsApp, or Kanal’s experts to build and run your flows on Business at €350 a month.',
-      'Review history matters to you: Kanal is rated 5.0 from 153 reviews on the Shopify App Store (26 November 2026), and TopEdge AI has none yet.',
+      'Review history matters to you: Kanal is rated 5.0 from 158 reviews on the Shopify App Store (23 December 2026), and TopEdge AI has none yet.',
     ],
     priceRows: [
       { label: 'Entry plan', topedge: 'Launch ₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Pro €89/mo, or $89 on the App Store' },
       { label: 'AI agent', topedge: 'Bring your own AI key, every plan', competitor: 'Scale €149/mo, or $149' },
       { label: 'India message rate', topedge: '₹0.8631 marketing, ₹0.1150 utility, 0% markup', competitor: 'Not published on its pricing page' },
       { label: 'Billing currency', topedge: 'INR with GST, or USD through Shopify', competitor: 'EUR on its site, USD through Shopify' },
-      { label: 'Selling in more countries', topedge: 'Same plan', competitor: '+$50/mo per market on its Shopify listing' },
+      { label: 'Selling in more countries', topedge: 'Same plan', competitor: 'No extra-market fee shown (23 Dec 2026)' },
       { label: 'Free option', topedge: '14-day trial, 20 orders, 200 sends', competitor: 'Free demo plan on its Shopify listing' },
     ],
     priceNote:
@@ -802,7 +802,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'How much does Kanal cost?',
         answer:
-          'Kanal listed Pro €89, Scale €149, Business €350 and Agency €1,900 a month on 26 November 2026, with no commitment; its Shopify listing bills Pro and Scale at $89 and $149. TopEdge AI is ₹1,999 a month including GST, or $19 on the App Store.',
+          'Kanal listed Pro €89, Scale €149, Business €350 and Agency €1,900 a month on 23 December 2026, with no commitment; its Shopify listing bills Pro and Scale at $89 and $149. TopEdge AI is ₹1,999 a month including GST, or $19 on the App Store.',
       },
       {
         question: 'Is Kanal free?',
@@ -817,7 +817,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'What do Shopify merchants rate Kanal?',
         answer:
-          'Kanal was rated 5.0 from 153 reviews on the Shopify App Store on 26 November 2026. TopEdge AI had no App Store reviews yet that day.',
+          'Kanal was rated 5.0 from 158 reviews on the Shopify App Store on 23 December 2026. TopEdge AI had no App Store reviews yet that day.',
       },
       {
         question: 'Is Kanal or TopEdge AI better for an Indian COD store?',

@@ -15,7 +15,7 @@ const THREE_WAY_FAQS = [
   {
     question: 'How does TopEdge AI differ from WATI and AiSensy on Meta markup?',
     answer:
-      'TopEdge AI publishes 0% platform markup: Meta bills your own Business Account, so you pay ₹0.8631 per marketing template and ₹0.1150 per utility template at Meta’s India card. WATI’s own Growth-plan rate card, dated 1 October 2026, lists ₹1.0357 and ₹0.1495 for the same two messages, which is 20% and 30% above Meta. AiSensy lists ₹1.09 and ₹0.145, about 26% above on both. Both vendors’ figures were read again off their own pricing pages on 27 November 2026. Open the pairwise pages for the full rows.',
+      'TopEdge AI publishes 0% platform markup: Meta bills your own Business Account, so you pay ₹0.8631 per marketing template and ₹0.1150 per utility template at Meta’s India card. WATI’s own Growth-plan rate card, dated 1 October 2026, lists ₹1.0357 and ₹0.1495 for the same two messages, which is 20% and 30% above Meta. AiSensy lists ₹1.09 and ₹0.145, about 26% above on both. Both vendors’ figures were read again off their own pricing pages on 23 December 2026. Open the pairwise pages for the full rows.',
   },
   {
     question: 'Who should pick TopEdge AI in this three-way shortlist?',
@@ -38,7 +38,7 @@ const FOUR_WAY_FAQS = [
   {
     question: 'Which of WATI, Interakt and AiSensy charges a markup over Meta?',
     answer:
-      'All three publish India per-message rates above Meta’s own card on the plans compared here. On a marketing template, where Meta charges ₹0.8631: WATI Growth ₹1.0357 (20% more), Interakt Growth ₹0.958 (11% more), AiSensy ₹1.09 (26% more). On a utility template, where Meta charges ₹0.1150: WATI Growth ₹0.1495, Interakt Growth ₹0.150 and AiSensy ₹0.145, all 26% to 30% more. WATI’s Pro and Business cards and Interakt’s Advanced plan are a little cheaper, and Interakt lists no markup only on Enterprise. TopEdge AI passes Meta through at 0% and bills the platform separately: in INR on topedgeai.com, or in USD through the Shopify App Store. All three were read off their own pricing pages on 7 November 2026; read your own rate card in Meta Business Manager before you take any vendor number, including ours.',
+      'All three publish India per-message rates above Meta’s own card on the plans compared here. On a marketing template, where Meta charges ₹0.8631: WATI Growth ₹1.0357 (20% more), Interakt Growth ₹0.958 (11% more), AiSensy ₹1.09 (26% more). On a utility template, where Meta charges ₹0.1150: WATI Growth ₹0.1495, Interakt Growth ₹0.150 and AiSensy ₹0.145, all 26% to 30% more. WATI’s Pro and Business cards and Interakt’s Advanced plan are a little cheaper, and Interakt lists no markup only on Enterprise. TopEdge AI passes Meta through at 0% and bills the platform separately: in INR on topedgeai.com, or in USD through the Shopify App Store. All three were read off their own pricing pages on 23 December 2026; read your own rate card in Meta Business Manager before you take any vendor number, including ours.',
   },
   {
     question: 'What does Meta itself charge in India in 2026?',
@@ -70,9 +70,9 @@ const FOUR_WAY_FAQS = [
 const THREE_WAY_REFRESH: MultiWayRefresh<'wati' | 'aisensy'> = {
   updated: '2026-11-27',
   heroSub:
-    'Three WhatsApp tools for Shopify India on one board: entry plans, India message rates and COD work, read 27 November 2026.',
+    'Three WhatsApp tools for Shopify India on one board: entry plans, India message rates and COD work, read 23 December 2026.',
   verdict:
-    'WATI and AiSensy start cheaper on plan price; TopEdge AI is the one built around COD orders and the one that adds nothing to Meta’s rates. Read 27 November 2026: an India marketing message costs ₹1.0357 on WATI Growth and ₹1.09 on AiSensy, against Meta’s ₹0.8631 through TopEdge AI. Pick WATI for a many-channel inbox, AiSensy for broadcasts, TopEdge AI for a COD store.',
+    'WATI and AiSensy start cheaper on plan price; TopEdge AI is the one built around COD orders and the one that adds nothing to Meta’s rates. Read 23 December 2026: an India marketing message costs ₹1.0357 on WATI Growth and ₹1.09 on AiSensy, against Meta’s ₹0.8631 through TopEdge AI. Pick WATI for a many-channel inbox, AiSensy for broadcasts, TopEdge AI for a COD store.',
   priceRows: [
     { label: 'Entry plan with WhatsApp, billed monthly', topedge: 'Launch ₹1,999 incl. GST', wati: 'Growth ₹2,999', aisensy: 'Basic ₹1,500' },
     { label: 'Same plan, billed yearly (a month)', topedge: '₹1,599 incl. GST', wati: '₹2,199', aisensy: '₹1,350' },
@@ -81,7 +81,7 @@ const THREE_WAY_REFRESH: MultiWayRefresh<'wati' | 'aisensy'> = {
     { label: 'Shopify connection', topedge: 'Included on every plan', wati: 'USD 4.99 a month add-on', aisensy: 'Included from Basic' },
   ],
   priceNote:
-    'Read 27 November 2026 on wati.io/pricing (monthly, quarterly and annual tabs) and its Growth INR rate card dated 1 October 2026, and on aisensy.com/pricing (monthly, quarterly and yearly views). Competitor plan prices and every message rate exclude GST; TopEdge AI plan prices include 18% GST. TopEdge AI Launch covers 100 orders a month; 500 orders needs Growth at ₹3,999.',
+    'Read 23 December 2026 on wati.io/pricing (monthly, quarterly and annual tabs) and its Growth INR rate card dated 1 October 2026, and on aisensy.com/pricing (monthly, quarterly and yearly views). Competitor plan prices and every message rate exclude GST; TopEdge AI plan prices include 18% GST. TopEdge AI Launch covers 100 orders a month; 500 orders needs Growth at ₹3,999.',
   fits: [
     { name: 'TopEdge AI', body: 'A Shopify store in India that ships COD: confirmation on every plan, COD to prepaid from Growth, Meta’s rates at 0% markup.' },
     { name: 'WATI', body: 'A support team that wants WhatsApp, Instagram, Facebook, TikTok, calling and webchat in one inbox, with AI agent credits in the plan.' },
@@ -93,9 +93,9 @@ const THREE_WAY_REFRESH: MultiWayRefresh<'wati' | 'aisensy'> = {
 const FOUR_WAY_REFRESH: MultiWayRefresh<'wati' | 'interakt' | 'aisensy'> = {
   updated: '2026-11-27',
   heroSub:
-    'The four names on most Indian WhatsApp shortlists, on one board for Shopify stores, read 27 November 2026.',
+    'The four names on most Indian WhatsApp shortlists, on one board for Shopify stores, read 23 December 2026.',
   verdict:
-    'All three of WATI, Interakt and AiSensy charge above Meta per India message; TopEdge AI adds nothing. Read 27 November 2026, a marketing message costs ₹1.0357 on WATI Growth, ₹0.958 on Interakt Growth and ₹1.09 on AiSensy, against Meta’s ₹0.8631. AiSensy has the lowest entry plan, Interakt pairs WhatsApp with Instagram, WATI has the widest inbox, and TopEdge AI is the one built around COD orders.',
+    'All three of WATI, Interakt and AiSensy charge above Meta per India message; TopEdge AI adds nothing. Read 23 December 2026, a marketing message costs ₹1.0357 on WATI Growth, ₹0.958 on Interakt Growth and ₹1.09 on AiSensy, against Meta’s ₹0.8631. AiSensy has the lowest entry plan, Interakt pairs WhatsApp with Instagram, WATI has the widest inbox, and TopEdge AI is the one built around COD orders.',
   priceRows: [
     { label: 'Entry plan with WhatsApp, billed monthly', topedge: 'Launch ₹1,999 incl. GST', wati: 'Growth ₹2,999', interakt: 'Growth ₹2,799 (web)', aisensy: 'Basic ₹1,500' },
     { label: 'India marketing message', topedge: '₹0.8631, Meta’s rate', wati: '₹1.0357', interakt: '₹0.958', aisensy: '₹1.09' },
@@ -104,7 +104,7 @@ const FOUR_WAY_REFRESH: MultiWayRefresh<'wati' | 'interakt' | 'aisensy'> = {
     { label: 'Shopify connection', topedge: 'Included on every plan', wati: 'USD 4.99 a month add-on', interakt: 'Only on its Shopify App Store plans', aisensy: 'Included from Basic' },
   ],
   priceNote:
-    'Read 27 November 2026 on wati.io/pricing (three tabs) and its Growth INR rate card dated 1 October 2026, interakt.shop/pricing (monthly and quarterly views; the yearly toggle did not respond that day) and aisensy.com/pricing (three views). Interakt’s Shopify integration note is from its pricing table. Competitor plan prices and every message rate exclude GST; TopEdge AI plan prices include 18% GST.',
+    'Read 23 December 2026 on wati.io/pricing (three tabs) and its Growth INR rate card dated 1 October 2026, interakt.shop/pricing (monthly, quarterly and yearly views) and aisensy.com/pricing (three views). Interakt’s Shopify integration note is from its pricing table. Competitor plan prices and every message rate exclude GST; TopEdge AI plan prices include 18% GST.',
   fits: [
     { name: 'TopEdge AI', body: 'A Shopify store in India that ships COD: confirmation on every plan, COD to prepaid from Growth, Meta’s rates at 0% markup.' },
     { name: 'WATI', body: 'A support team that wants one inbox across WhatsApp, Instagram, Facebook, TikTok, calling and webchat.' },
@@ -119,7 +119,7 @@ export function threeWayConfig(modifiedIso: string): MultiWayConfig<'wati' | 'ai
     path: THREE_WAY_PATH,
     title: 'TopEdge AI vs WATI vs AiSensy (2027): Shopify India',
     description:
-      'TopEdge AI vs WATI vs AiSensy for Shopify India, read 27 Nov 2026: entry plans from ₹1,500, India message rates up to 30% above Meta’s, and COD work.',
+      'TopEdge AI vs WATI vs AiSensy for Shopify India, read 23 Dec 2026: entry plans from ₹1,500, India message rates up to 30% above Meta’s, and COD work.',
     keywords:
       'TopEdge AI vs WATI vs AiSensy, wati vs aisensy, WhatsApp automation comparison India, WhatsApp template markup, COD prepaid WhatsApp comparison',
     ways: '3-way',
@@ -143,7 +143,7 @@ export function fourWayConfig(
     path: FOUR_WAY_PATH,
     title: 'TopEdge AI vs WATI vs Interakt vs AiSensy (2027)',
     description:
-      'WATI, Interakt, AiSensy and TopEdge AI on one board for Shopify India, read 27 Nov 2026: marketing rates from ₹0.8631 to ₹1.09 and who fits which store.',
+      'WATI, Interakt, AiSensy and TopEdge AI on one board for Shopify India, read 23 Dec 2026: marketing rates from ₹0.8631 to ₹1.09 and who fits which store.',
     keywords:
       'wati vs aisensy vs interakt, wati vs interakt, interakt vs aisensy, WhatsApp automation comparison Shopify India, WhatsApp API platform comparison India, best WhatsApp platform India',
     ways: '4-way',

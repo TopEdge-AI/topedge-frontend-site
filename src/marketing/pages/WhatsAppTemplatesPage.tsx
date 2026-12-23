@@ -132,7 +132,7 @@ const BLOCKS: TopicBlock[] = [
       },
     ],
     footnote:
-      'Meta’s published India rates, read 16 November 2026, before 18% GST. Meta bills your WhatsApp Business account. TopEdge AI adds no markup.',
+      'Meta’s published India rates, read 23 December 2026, before 18% GST. Meta bills your WhatsApp Business account. TopEdge AI adds no markup.',
   },
   {
     kind: 'specTable',
@@ -148,7 +148,7 @@ const BLOCKS: TopicBlock[] = [
       { label: '1,500', cells: ['₹690', '₹5,179'] },
     ],
     footnote:
-      'Estimate: assumes every order gets all four messages. Meta India rates read 16 November 2026, before 18% GST.',
+      'Estimate: assumes every order gets all four messages. Meta India rates read 23 December 2026, before 18% GST.',
   },
   {
     kind: 'specTable',

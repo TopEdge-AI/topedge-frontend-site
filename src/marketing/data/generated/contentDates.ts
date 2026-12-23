@@ -4,17 +4,17 @@
  */
 export const CONTENT_DATES = {
   /** Last edit of compare competitor data (+ feature matrix). */
-  compareTwoWay: '2026-12-20',
+  compareTwoWay: '2026-12-23',
   /** Last edit of 3-way compare page (+ feature matrix). */
-  compareThreeWay: '2026-12-03',
+  compareThreeWay: '2026-12-23',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-22',
+  blogPosts: '2026-12-23',
   /** Last edit of feature / product page content. */
-  featurePages: '2026-12-07',
+  featurePages: '2026-12-23',
   /** Last edit of published plan catalog (pricing Offers). */
-  pricing: '2026-12-20',
+  pricing: '2026-12-23',
   /** Last edit of the /pricing/meta-rates page. */
-  metaRates: '2026-12-12',
+  metaRates: '2026-12-22',
 } as const;
 
 export const BLOG_DATES_BY_SLUG = {
@@ -25,7 +25,7 @@ export const BLOG_DATES_BY_SLUG = {
   "shopify-automation-checklist-whatsapp-cart-recovery": "2026-10-21",
   "how-to-reduce-rto-with-whatsapp-cod-confirmation": "2026-11-26",
   "what-is-ecommerce-automation-shopify-whatsapp": "2026-10-21",
-  "ai-whatsapp-chatbot-for-shopify-india": "2026-10-21",
+  "ai-whatsapp-chatbot-for-shopify-india": "2026-12-23",
   "zoko-alternative-shopify-india": "2026-12-03",
   "getgabs-alternative-shopify-whatsapp": "2026-12-22",
   "kanal-whatsapp-alternative-shopify": "2026-12-22",

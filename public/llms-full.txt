@@ -594,12 +594,12 @@ Most problems are one of four things: a journey left in Draft, a template not Ap
 
 https://topedgeai.com/compare/wati
 
-TopEdge AI vs WATI for Shopify India, read 24 Nov 2026: ₹1,999/mo with 0% Meta markup vs WATI’s ₹2,999 Growth, per-user fees and a 20% marketing markup.
+TopEdge AI vs WATI for Shopify India, read 23 Dec 2026: ₹1,999/mo with 0% Meta markup vs WATI’s ₹2,999 Growth, per-user fees and a 20% marketing markup.
 
-Sourcing: Prices and rates read 24 Nov 2026 on wati.io/pricing (monthly, quarterly and annual views) and WATI’s Growth INR rate card: Growth ₹2,999 / ₹2,699 / ₹2,199, Pro ₹6,499 / ₹5,799 / ₹4,899, Business ₹18,499 / ₹16,799 / ₹14,799; 3 users on Growth, 5 on Pro and Business, then ₹1,299 and ₹2,199 per user; 1,000, 2,000 and 5,000 free automation triggers; Shopify features need a $4.99/mo add-on. Meta’s India card is ₹0.8631 per marketing and ₹0.1150 per utility message.
+Sourcing: Prices and rates read 23 Dec 2026 on wati.io/pricing (monthly, quarterly and annual views) and WATI’s Growth INR rate card: Growth ₹2,999 / ₹2,699 / ₹2,199, Pro ₹6,499 / ₹5,799 / ₹4,899, Business ₹18,499 / ₹16,799 / ₹14,799; 3 users on Growth, 5 on Pro and Business, then ₹1,299 and ₹2,199 per user; 1,000, 2,000 and 5,000 free automation triggers; Shopify features need a $4.99/mo add-on. Meta’s India card is ₹0.8631 per marketing and ₹0.1150 per utility message.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
-- WATI: 7-day free trial, then ₹2,699, ₹5,799 or ₹16,799 a month billed quarterly (₹2,999, ₹6,499, ₹18,499 billed monthly). Pro and Business include 5 users, then ₹1,299 or ₹2,199 per extra user. Read 7 Nov 2026
+- WATI: 7-day free trial, then ₹2,699, ₹5,799 or ₹16,799 a month billed quarterly (₹2,999, ₹6,499, ₹18,499 billed monthly). Pro and Business include 5 users, then ₹1,299 or ₹2,199 per extra user. Read 23 Dec 2026
 
 ### TopEdge AI vs AiSensy
 
@@ -621,7 +621,7 @@ TopEdge AI vs Interakt for Shopify India, read 24 Nov 2026: INR plans with COD c
 Sourcing: Read 24 Nov 2026 on interakt.shop/pricing (monthly and quarterly views) and apps.shopify.com/interakt-marketing: web Starter ₹999 a month (Instagram only on monthly billing), Growth ₹2,799, Advanced ₹3,799, plus taxes; Growth rates ₹0.958 marketing and ₹0.150 utility; AI agents ₹3,000/mo add-on with 100 free AI messages, then ₹0.50. Shopify app: $21, $41, $51 and $99 a month in USD, 4.3 from 236 reviews; popup number capture, cart reminders to those numbers, Shopify workflow actions and AI agents listed only on Premier.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
-- Interakt: 14-day free trial. Its Shopify integration is only on its Shopify App Store plans, from ₹1,973.48 a month as Shopify’s INR estimate. Web plans: Growth ₹2,799 a month; ₹999 Starter is Instagram only on monthly billing, WhatsApp or Instagram on quarterly (₹3,499) or yearly (₹11,999) billing. Read 9 Nov 2026
+- Interakt: 14-day free trial. Its Shopify integration is only on its Shopify App Store plans, from ₹1,939.99 a month as Shopify’s INR estimate. Web plans: Growth ₹2,799 a month; ₹999 Starter is Instagram only on monthly billing, WhatsApp or Instagram on quarterly (₹3,499) or yearly (₹11,999) billing. Read 23 Dec 2026
 
 ### TopEdge AI vs Bitespeed
 
@@ -649,23 +649,23 @@ Sourcing: Read off zoko.io/pricing and apps.shopify.com/whatsapp-button-chat on 
 
 https://topedgeai.com/compare/getgabs
 
-TopEdge AI vs Getgabs for Shopify India, read 3 Dec 2026: COD confirmation on every plan from ₹1,999 vs Getgabs’s ₹699 broadcast plans.
+TopEdge AI vs Getgabs for Shopify India, read 23 Dec 2026: COD confirmation on every plan from ₹1,999 vs Getgabs’s ₹699 broadcast plans.
 
-Sourcing: Getgabs pricing read 3 December 2026 from India: getgabs.com lists Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month (₹6,990, ₹14,990 and ₹29,990 a year), each labelled 0% Meta markup; the Shopify app is an add-on on Basic. Its Shopify App Store listing, now “Getgabs: WhatsApp API” (rated 4.4 from 16 reviews), is free to install and sells Plus at about ₹1,018 and Pro at about ₹5,462 a month, billed by Shopify.
+Sourcing: Getgabs pricing read 23 December 2026 from India: getgabs.com lists Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month (₹6,990, ₹14,990 and ₹29,990 a year), each labelled 0% Meta markup; the Shopify app is absent on Basic, an add-on on Plus and included from Business. Its Shopify App Store listing, now “Getgabs: WhatsApp API” (rated 4.4 from 16 reviews), is free to install and sells Plus at about ₹1,478 and Business at about ₹2,679 a month, billed by Shopify, with COD to prepaid on Business.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
-- Getgabs: Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month on getgabs.com; its Shopify App Store listing is free to install with Plus about ₹1,018 and Pro about ₹5,462 a month (both read 3 Dec 2026)
+- Getgabs: Basic ₹699 · Plus ₹1,499 · Business ₹2,999 a month on getgabs.com; its Shopify App Store listing is free to install with Plus about ₹1,478 and Business about ₹2,679 a month (both read 23 Dec 2026)
 
 ### TopEdge AI vs Kanal
 
 https://topedgeai.com/compare/kanal
 
-TopEdge AI vs Kanal for Shopify India, read 26 Nov 2026: INR plans from ₹1,999 with COD to prepaid vs Kanal’s €89 and €149 plans built for Europe.
+TopEdge AI vs Kanal for Shopify India, read 23 Dec 2026: INR plans from ₹1,999 with COD to prepaid vs Kanal’s €89 and €149 plans built for Europe.
 
-Sourcing: Kanal plans read 26 November 2026 on getkanal.com/pricing: Pro €89 · Scale €149 · Business €350 · Agency €1,900 a month, no commitment. Its Shopify App Store listing (apps.shopify.com/kanal-marketing-ai) shows a free Demo plan, Pro $89 and Scale $149 billed in USD, +$50 a month per extra market, and 5.0 from 153 reviews that day. Currency differs by surface, so verify on the surface you buy from.
+Sourcing: Kanal plans read 23 December 2026 on getkanal.com/pricing: Pro €89 · Scale €149 · Business €350 · Agency €1,900 a month, no commitment. Its Shopify App Store listing (apps.shopify.com/kanal-marketing-ai) shows a free Demo plan, Pro $89 and Scale $149 billed in USD, and 5.0 from 158 reviews that day. Currency differs by surface, so verify on the surface you buy from.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
-- Kanal: Pro €89 · Scale €149 · Business €350 · Agency €1,900 per month (26 Nov 2026), billed in EUR on its site or $89 / $149 in USD through Shopify, so the India cost moves with the exchange rate
+- Kanal: Pro €89 · Scale €149 · Business €350 · Agency €1,900 per month (23 Dec 2026), billed in EUR on its site or $89 / $149 in USD through Shopify, so the India cost moves with the exchange rate
 
 ### TopEdge AI vs Dondy
 
@@ -682,12 +682,12 @@ Sourcing: Checked 25 Nov 2026: Shopify listing apps.shopify.com/dondy-marketing-
 
 https://topedgeai.com/compare/updatrr
 
-TopEdge AI vs Updatrr for Shopify India, read 26 Nov 2026: ₹1,999 INR plans and a 14-day trial vs Updatrr’s $29.99 USD plans, with AI on $99.99.
+TopEdge AI vs Updatrr for Shopify India, read 23 Dec 2026: ₹1,999 INR plans and a 14-day trial vs Updatrr’s $29.99 USD plans, with AI on $99.99.
 
-Sourcing: Read off updatrr.com/pricing on 26 Nov 2026: Growth $29.99/mo, Pro $49.99/mo, Pro AI $99.99/mo (unchanged on 20 Dec 2026), a no-card trial that was 7 days then and is 30 days on every plan on 20 Dec 2026, country-wise prices inside its dashboard, annual pricing on request, and its pricing FAQ says Updatrr adds no markup on Meta’s fees (so the Meta line matches ours). Its Shopify listing (apps.shopify.com/prizma-updatrr) bills in USD, showed 5.0 from 45 reviews that day and 4.9 from 51 on 20 Dec 2026. Capability rows reflect its publicly described Shopify-app surface, not its roadmap.
+Sourcing: Read off updatrr.com/pricing on 23 Dec 2026: Growth $29.99/mo, Pro $49.99/mo, Pro AI $99.99/mo, a 30-day no-card trial on every plan, country-wise prices inside its dashboard, annual pricing on request, and its pricing FAQ says Updatrr adds no markup on Meta’s fees (so the Meta line matches ours). Its Shopify listing (apps.shopify.com/prizma-updatrr) bills in USD, showed 4.9 from 50 reviews that day. Capability rows reflect its publicly described Shopify-app surface, not its roadmap.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
-- Updatrr: 7-day free trial with no card, then $29.99, $49.99 or $99.99 a month (updatrr.com/pricing, read 26 Nov 2026; country-wise prices show inside its dashboard, and its Shopify listing shows a 15-day trial on ProAI)
+- Updatrr: 30-day free trial on every plan with no card, then $29.99, $49.99 or $99.99 a month (updatrr.com/pricing, read 23 Dec 2026; country-wise prices show inside its dashboard)
 
 ### TopEdge AI vs Gupshup
 
@@ -1040,12 +1040,12 @@ The best Updatrr alternative for Shopify India depends on currency and AI, not m
 
 https://topedgeai.com/blog/wati-alternative-shopify-india · published 2026-10-08 · updated 2026-12-13 · by Moksh Patel
 
-The best WATI alternative in India for a Shopify store is a Shopify-native tool that passes Meta’s rates through. WATI’s Growth rate card, checked 13 December 2026, lists India messages 20% to 30% above Meta, ₹1,726 a month extra at 10,000 marketing messages. TopEdge AI, our own app, adds 0% and builds in cart recovery and COD confirmation . For a large multi-agent support desk, stay on WATI.
+The best WATI alternative in India for a Shopify store is a Shopify-native tool that passes Meta’s rates through. WATI’s Growth rate card, checked 23 December 2026, lists India messages 20% to 30% above Meta, ₹1,726 a month extra at 10,000 marketing messages. TopEdge AI, our own app, adds 0% and builds in cart recovery and COD confirmation . For a large multi-agent support desk, stay on WATI.
 
 - **What is the best WATI alternative for a Shopify store in India?** For a Shopify store in India, the closest fit is a Shopify-native tool with flat order-based pricing and built-in COD journeys, such as TopEdge AI. That holds when WATI works for support but the message markup, AI credits or COD setup is the problem. If you need a large multi-agent support desk across many channels, stay with a support-first tool and add cart recovery separately.
 - **Will my approved WhatsApp templates move if I leave WATI?** Yes, if the new platform connects to the same WhatsApp Business Account. Templates belong to your WABA, not to the provider, so approved templates come with it. Check which WABA the new tool has bound before assuming anything was lost.
 - **Can I run WATI and a new tool at the same time while I test?** Not on the same number: one WhatsApp number can only be connected to one platform at a time. Test on a development store or a separate phone number instead. Plan a short cutover window and keep your cart and COD journeys paused on the old tool until the new ones are confirmed on a real phone.
-- **Does switching from WATI change my Meta message costs?** Yes, it can. On 13 December 2026, WATI’s Growth rate card lists ₹1.0357 per India marketing message and ₹0.1495 per utility message, against Meta’s ₹0.8631 and ₹0.1150, with Pro and Business slightly lower. A tool that passes Meta through, as TopEdge AI does, bills you Meta’s card directly, so compare message cost plus platform fee at your real monthly volume.
+- **Does switching from WATI change my Meta message costs?** Yes, it can. On 23 December 2026, WATI’s Growth rate card lists ₹1.0357 per India marketing message and ₹0.1495 per utility message, against Meta’s ₹0.8631 and ₹0.1150, with Pro and Business slightly lower. A tool that passes Meta through, as TopEdge AI does, bills you Meta’s card directly, so compare message cost plus platform fee at your real monthly volume.
 
 ### AiSensy Alternative (2027): AI Replies, Cost, Gallabox
 
@@ -1298,7 +1298,7 @@ WhatsApp Business API pricing in India, checked 12 December 2026: Meta charges �
 
 ### AI WhatsApp Chatbot for Shopify India
 
-https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india · published 2026-09-11 · updated 2026-10-21 · by Moksh Patel
+https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india · published 2026-09-11 · updated 2026-12-23 · by Moksh Patel
 
 An AI WhatsApp chatbot for Shopify India should answer from live catalog data (SKUs, sizes, ₹ prices) then hand off to humans when intent is purchase risk, COD doubt, or complaint. Hallucinated inventory destroys trust faster than slow replies.
 

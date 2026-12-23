@@ -25,7 +25,7 @@ const WATI_FAQS: Faq[] = [
   {
     question: 'Does switching from WATI change my Meta message costs?',
     answer:
-      'Yes, it can. On 13 December 2026, WATI’s Growth rate card lists ₹1.0357 per India marketing message and ₹0.1495 per utility message, against Meta’s ₹0.8631 and ₹0.1150, with Pro and Business slightly lower. A tool that passes Meta through, as TopEdge AI does, bills you Meta’s card directly, so compare message cost plus platform fee at your real monthly volume.',
+      'Yes, it can. On 23 December 2026, WATI’s Growth rate card lists ₹1.0357 per India marketing message and ₹0.1495 per utility message, against Meta’s ₹0.8631 and ₹0.1150, with Pro and Business slightly lower. A tool that passes Meta through, as TopEdge AI does, bills you Meta’s card directly, so compare message cost plus platform fee at your real monthly volume.',
   },
 ];
 
@@ -888,10 +888,10 @@ export const blogPostsQ4: BlogPost[] = [
     id: 27,
     title: 'WATI Alternative India (2027): Shopify Cost and Switching',
     description:
-      'WATI alternative India guide for Shopify stores: WATI rates read 13 Dec 2026, a worked month at 500 orders, and how to switch without losing your number.',
+      'WATI alternative India guide for Shopify stores: WATI rates read 23 Dec 2026, a worked month at 500 orders, and how to switch without losing your number.',
     summary: [
       'Compare a worked month, 500 Shopify orders and 10,000 marketing messages, rather than the plan price.',
-      'WATI’s own Growth rate card, dated 1 October 2026 and checked 13 December 2026, lists India messages 20% (marketing) to 30% (utility) above Meta’s rates. At 10,000 marketing messages that is ₹1,726 a month on top of Meta.',
+      'WATI’s own Growth rate card, dated 1 October 2026 and checked 23 December 2026, lists India messages 20% (marketing) to 30% (utility) above Meta’s rates. At 10,000 marketing messages that is ₹1,726 a month on top of Meta.',
       'On one worked month (500 orders, 10,000 marketing messages) WATI Growth comes to ₹13,856.25 and TopEdge AI Growth to ₹12,422.50 before GST.',
       'You cannot port the number from WATI under Meta’s current account model. You share the WhatsApp account that owns it with the new provider, so check who owns that account first.',
     ],
@@ -931,16 +931,16 @@ export const blogPostsQ4: BlogPost[] = [
       },
     ],
     content: `
-${verdict(`<p><strong>The best WATI alternative in India for a Shopify store is a Shopify-native tool that passes Meta’s rates through.</strong> WATI’s Growth rate card, checked 13 December 2026, lists India messages 20% to 30% above Meta, ₹1,726 a month extra at 10,000 marketing messages. TopEdge AI, our own app, adds 0% and builds in <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> and <a href="/features/cod-confirmation">COD confirmation</a>. For a large multi-agent support desk, stay on WATI.</p>`)}
+${verdict(`<p><strong>The best WATI alternative in India for a Shopify store is a Shopify-native tool that passes Meta’s rates through.</strong> WATI’s Growth rate card, checked 23 December 2026, lists India messages 20% to 30% above Meta, ₹1,726 a month extra at 10,000 marketing messages. TopEdge AI, our own app, adds 0% and builds in <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> and <a href="/features/cod-confirmation">COD confirmation</a>. For a large multi-agent support desk, stay on WATI.</p>`)}
 
 <p>WATI is a well-known WhatsApp platform with a strong shared inbox. Many Shopify brands start there. This guide is for the point where support is fine but commerce automation feels bolted on. For WATI beside nine other platforms on one table, see <a href="/compare/alternatives">entry price and Meta markup for 10 tools</a>.</p>
 
 <h2>Why do Shopify India teams look for a WATI alternative?</h2>
 <p>The reasons we hear are practical, not ideological.</p>
 <ul>
-<li><strong>Per-message rates above Meta.</strong> <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth-plan rate card</a> lists ₹1.0357 per India marketing message against Meta’s ₹0.8631, and ₹0.1495 per utility message against ₹0.1150. On 13 December 2026, that is 20% and 30% on top.</li>
-<li><strong>AI is metered in credits.</strong> On 13 December 2026, WATI Growth includes 1 Astra AI agent and 2,000 Wati AI credits a month, and Pro 2 agents and 5,000 credits. More credits are a paid add-on, so a busy catalogue bot can outgrow the plan.</li>
-<li><strong>No webhooks on Growth.</strong> WATI lists Growth with “10k API calls/month: No webhooks” and puts “third-party webhooks” on Pro (checked 13 December 2026). A COD to prepaid flow that sends each order its own payment link therefore means Pro, or your own developer.</li>
+<li><strong>Per-message rates above Meta.</strong> <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth-plan rate card</a> lists ₹1.0357 per India marketing message against Meta’s ₹0.8631, and ₹0.1495 per utility message against ₹0.1150. On 23 December 2026, that is 20% and 30% on top.</li>
+<li><strong>AI is metered in credits.</strong> On 23 December 2026, WATI Growth includes 1 Astra AI agent and 2,000 Wati AI credits a month, and Pro 2 agents and 5,000 credits. More credits are a paid add-on, so a busy catalogue bot can outgrow the plan.</li>
+<li><strong>No webhooks on Growth.</strong> WATI lists Growth with “10k API calls/month: No webhooks” and puts “third-party webhooks” on Pro (checked 23 December 2026). A COD to prepaid flow that sends each order its own payment link therefore means Pro, or your own developer.</li>
 </ul>
 <p>Tradeoff: a support-first tool is often better for pure helpdesk volume. If most of your WhatsApp traffic is inbound questions rather than outbound commerce flows, switching may not pay off.</p>
 
@@ -956,7 +956,7 @@ ${verdict(`<p><strong>The best WATI alternative in India for a Shopify store is 
 </tbody>
 </table>
 <p>Add one more requirement that the table cannot express, because it is about cost shape rather than capability: <strong>a pricing model that does not charge you per person.</strong></p>
-<p>This is one reason WATI stops fitting an Indian D2C store as it grows. <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI’s India pricing</a>, checked 13 December 2026 on the monthly and quarterly views, runs Growth at ₹2,699, Pro at ₹5,799 and Business at ₹16,799 a month billed quarterly (₹2,999, ₹6,499 and ₹18,499 billed monthly). Growth includes 3 users and cannot add more, so a fourth person forces Pro. Pro and Business include 5 users, then charge ₹1,299 and ₹2,199 per extra user, so a seven-person desk on Pro is ₹8,397 a month billed quarterly before a single message is sent. That is a normal helpdesk price and a poor match for a store whose shape is one or two people answering alongside a lot of automated sending. Our <a href="/blog/wati-pricing-india">WATI pricing breakdown</a> has all three billing cycles and a worked bill at 100, 500 and 1,500 orders.</p>
+<p>This is one reason WATI stops fitting an Indian D2C store as it grows. <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI’s India pricing</a>, checked 23 December 2026 on the monthly and quarterly views, runs Growth at ₹2,699, Pro at ₹5,799 and Business at ₹16,799 a month billed quarterly (₹2,999, ₹6,499 and ₹18,499 billed monthly). Growth includes 3 users and cannot add more, so a fourth person forces Pro. Pro and Business include 5 users, then charge ₹1,299 and ₹2,199 per extra user, so a seven-person desk on Pro is ₹8,397 a month billed quarterly before a single message is sent. That is a normal helpdesk price and a poor match for a store whose shape is one or two people answering alongside a lot of automated sending. Our <a href="/blog/wati-pricing-india">WATI pricing breakdown</a> has all three billing cycles and a worked bill at 100, 500 and 1,500 orders.</p>
 <p><strong>Be fair about what WATI gets right, though.</strong> It publishes its per-message rate card for every plan, which plenty of vendors do not, and the bigger plans are cheaper per message: Business lists ₹0.9667 per marketing message, 12% over Meta rather than 20%. Its inbox also covers more channels than ours, including calling, Instagram, Facebook, TikTok and webchat. An earlier version of this guide said WATI passes Meta’s rates through at no markup. WATI’s pricing page says “Standard rates”, but its own rate cards show the rates above, so that line was wrong and we have corrected it.</p>
 
 <h2>A worked month: 500 Shopify orders and 10,000 messages</h2>
@@ -980,7 +980,7 @@ ${verdict(`<p><strong>The best WATI alternative in India for a Shopify store is 
 <li><strong>Your marketing sends are 96% of the Meta side.</strong> Order and COD confirmations cost ₹172.50, and service replies add ₹230. The discipline that saves real money is list hygiene and frequency capping, not switching vendors over the utility rate.</li>
 </ul>
 <h3>The same month on WATI Growth</h3>
-<p>Now price the identical volume on <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth-plan rate card</a>, checked 13 December 2026 and still dated 1 October 2026. WATI Growth mostly fits this store: 15,000 broadcasts a month and 3 users. It includes 1,000 free automation triggers a month, which cart and COD flows on 500 orders may outgrow, and extra triggers are a paid add-on.</p>
+<p>Now price the identical volume on <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth-plan rate card</a>, checked 23 December 2026 and still dated 1 October 2026. WATI Growth mostly fits this store: 15,000 broadcasts a month and 3 users. It includes 1,000 free automation triggers a month, which cart and COD flows on 500 orders may outgrow, and extra triggers are a paid add-on.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Line</th><th>Volume</th><th>WATI Growth rate</th><th>Cost</th></tr></thead>
@@ -1002,7 +1002,7 @@ ${verdict(`<p><strong>The best WATI alternative in India for a Shopify store is 
 <p>See the line-by-line board on <a href="/compare/wati">TopEdge AI vs WATI</a> and plan details on <a href="/pricing">a flat plan with 0 percent Meta markup</a>.</p>
 
 <h2>Can you keep your WhatsApp number when you leave WATI?</h2>
-<p>Yes, but not by porting it. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/support/migrating-phone-numbers-among-solution-partners-via-embedded-signup" target="_blank" rel="noopener noreferrer">Meta’s documentation</a> (updated 21 May 2026, checked 13 December 2026) says phone number migration “isn’t supported for accounts on the new WhatsApp account model”. What still works is sharing: the WhatsApp account that owns your number is shared with the new provider, which gives it access.</p>
+<p>Yes, but not by porting it. <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/solution-providers/support/migrating-phone-numbers-among-solution-partners-via-embedded-signup" target="_blank" rel="noopener noreferrer">Meta’s documentation</a> (updated 21 May 2026, checked 23 December 2026) says phone number migration “isn’t supported for accounts on the new WhatsApp account model”. What still works is sharing: the WhatsApp account that owns your number is shared with the new provider, which gives it access.</p>
 <p>Several guides that rank for this search still describe porting a number in 24 to 72 hours. That was the old model. Before you switch, do three checks:</p>
 <ol>
 <li><strong>Who owns the WhatsApp account?</strong> Open Meta Business Suite and see whether the WhatsApp account sits in your own business portfolio or in WATI’s. If it is WATI’s, ask WATI how they release it before you cancel.</li>
@@ -1035,10 +1035,10 @@ ${verdict(`<p><strong>The best WATI alternative in India for a Shopify store is 
 <table>
 <thead><tr><th>Tool</th><th>What it costs, as read</th><th>Pick it if</th></tr></thead>
 <tbody>
-<tr><td><strong>Updatrr</strong></td><td>Growth ₹2,770.90, Pro ₹4,618.78 and ProAI ₹9,238.49 a month as Shopify’s INR estimates, rated 4.9 from 49 reviews (checked 13 Dec 2026)</td><td>You want the lowest bill on Shopify and can live with one team member on the entry plan. <a href="/blog/updatrr-alternative-shopify-india">Our Updatrr comparison</a></td></tr>
-<tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,940.28 a month, India message rates 10% to 39% above Meta (checked 13 Dec 2026)</td><td>You want WhatsApp and Instagram together and unlimited agents. <a href="/blog/interakt-pricing-india">Interakt pricing</a></td></tr>
-<tr><td><strong>AiSensy</strong></td><td>Basic ₹1,500 and Pro ₹3,200 a month, marketing ₹1.09 per message, about 26% above Meta (checked 13 Dec 2026)</td><td>You run broadcast campaigns first and store automation second. <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternatives</a></td></tr>
-<tr><td><strong>Zoko</strong></td><td>Starter $49.99, Plus $79.99 and Elite $139.99 a month, in US dollars (checked 13 Dec 2026)</td><td>You want to sell inside the chat. <a href="/blog/zoko-alternative-shopify-india">Zoko alternatives</a></td></tr>
+<tr><td><strong>Updatrr</strong></td><td>Growth ₹2,770.49, Pro ₹4,618.10 and ProAI ₹9,237.12 a month as Shopify’s INR estimates, rated 4.9 from 50 reviews (checked 23 Dec 2026)</td><td>You want the lowest bill on Shopify and can live with one team member on the entry plan. <a href="/blog/updatrr-alternative-shopify-india">Our Updatrr comparison</a></td></tr>
+<tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,939.99 a month, India message rates 10% to 39% above Meta (checked 23 Dec 2026)</td><td>You want WhatsApp and Instagram together and unlimited agents. <a href="/blog/interakt-pricing-india">Interakt pricing</a></td></tr>
+<tr><td><strong>AiSensy</strong></td><td>Basic ₹1,500 and Pro ₹3,200 a month, marketing ₹1.09 per message, about 26% above Meta (checked 23 Dec 2026)</td><td>You run broadcast campaigns first and store automation second. <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternatives</a></td></tr>
+<tr><td><strong>Zoko</strong></td><td>Starter $49.99, Plus $79.99 and Elite $139.99 a month, in US dollars (checked 23 Dec 2026)</td><td>You want to sell inside the chat. <a href="/blog/zoko-alternative-shopify-india">Zoko alternatives</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -1058,7 +1058,7 @@ ${faqHtml(WATI_FAQS)}
 <p>Also compare: <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a>, <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a> and <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternative</a>.</p>
 
 <p>Related: <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">how to choose a WhatsApp app</a>, <a href="/compare/alternatives">all alternatives</a>.</p>
-<p class="mkt-blog-footnote">WATI prices, user limits and per-message rates were read off wati.io/pricing and WATI’s INR rate cards (dated 1 October 2026) on 7 November 2026 and again on 13 December 2026, unchanged. Other WATI feature statements reflect public listings and our September 2026 research. Confirm on wati.io before you buy. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
+<p class="mkt-blog-footnote">WATI prices, user limits and per-message rates were read off wati.io/pricing and WATI’s INR rate cards (dated 1 October 2026) on 7 November 2026 and again on 23 December 2026, unchanged. Other WATI feature statements reflect public listings and our September 2026 research. Confirm on wati.io before you buy. Per-message rates, categories and volume tiers: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>. Template categories, review and the reasons templates get rejected: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview" target="_blank" rel="noopener noreferrer">Meta’s message template guidelines</a>.</p>
 `,
   },
   {
