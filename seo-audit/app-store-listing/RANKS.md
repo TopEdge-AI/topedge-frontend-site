@@ -13,5 +13,5 @@
 | 2026-12-22 | cod confirmation | not read | same blank page |
 | 2026-12-22 | abandoned cart whatsapp | not on page 1 | 5,835 apps; Rly, DoubleTick, Attribuly, Uppush, Wiz AI, WhatsApp among the first results |
 | 2026-12-23 | whatsapp | not on page 1 | 1,365 apps, 28 cards with 4 ads; organic top 3 WhatsApp 4.4 (1,044), Dondy 4.9 (837), EAZE 4.8 (136) |
-| 2026-12-23 | cod confirmation | not read | the results page stayed blank in the built-in browser; no position recorded |
-| 2026-12-23 | abandoned cart whatsapp | not read | same blank page |
+| 2026-12-23 | cod confirmation | not on page 1 | read in Chrome after the built-in browser stayed blank; 6,849 apps, 4 ads; organic top 3 Courierify 5.0 (64), Wa 4.7 (66), OrderPilot 5.0 (3); AiSensy 4.1 (54), Spur, YCloud, Confirmify on it |
+| 2026-12-23 | abandoned cart whatsapp | not on page 1 | read in Chrome; 5,902 apps, 4 ads; organic top 3 CA 5.0 (91), Rly 4.6 (58), AR 5.0 (3); DoubleTick, Wiz AI, WhatsApp 4.4 (1,044) on it |

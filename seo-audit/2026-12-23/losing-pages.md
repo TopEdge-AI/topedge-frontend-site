@@ -1,6 +1,6 @@
 # Day 36 (23 Dec 2026): losing pages and working pages (DAILY-PROMPT 11a)
 
-Source: Search Console through OpenSEO (free), all countries. 7-day view: 14 to 20 Dec against 7 to 13 Dec. Site total: 49 clicks and 5,678 impressions against 75 and 7,734. 21 Dec (7 clicks, 874) and 22 Dec (5, 644) are partial. The 28-day view was not re-run today; the reading of 22 Dec stands (`../2026-12-22/losing-pages.md`).
+Source: Search Console through OpenSEO (free), all countries. 7-day view: 14 to 20 Dec against 7 to 13 Dec. Site total: 49 clicks and 5,678 impressions against 75 and 7,734. 21 Dec (7 clicks, 874) and 22 Dec (5, 644) are partial. 28-day view: section at the end.
 Google status (23 Dec): no update running. December core update finished 18 Dec, 5 days ago: list losers, no ranking edits. The earlier week sits inside the rollout, so this compare is not fair. Fair compare: 19 to 25 Dec against 15 to 21 Nov, judged 29 Dec.
 
 ## Buyer pages that meet the losing rule (at least 50 impressions before)
@@ -29,3 +29,9 @@ zoko-alternative 882/0; gokwik-pricing 579/4; aisensy-pricing 284/0; interakt-pr
 
 ## Reading
 Many pages fell together with no edit of ours on that date, and the earlier week is the rollout peak. That is not evidence of a page problem. No ranking edits made.
+
+## 28 days: 23 Nov to 20 Dec against 26 Oct to 22 Nov (impressions / position / clicks, before to after)
+- Up: aisensy-pricing 365 to 917, clicks 2 to 9; aisensy-alternative 154 to 547, clicks 0 to 7; wati-pricing 87 to 325; whatsapp-business-api-pricing 38 to 369; best-cart-app 90 to 314; christmas templates 42 to 412, clicks 1 to 9; 3-way board 19 to 93, clicks 0 to 4.
+- Lost visibility: kanal-alternative 987 to 40, 2.5 to 10.5, clicks 4 to 0; interakt-alternative 169 to 61; /compare/kanal 73 to 19; getgabs-alternative 68 to 34, 8.6 to 35.8.
+- Down in clicks: home 26 to 18 (plus 6 on the http address before); best-whatsapp-apps 10 to 3 on the same impressions (243 to 244).
+- Same picture as 22 Dec. The core update sits inside this window, so nothing is judged before 29 Dec.
