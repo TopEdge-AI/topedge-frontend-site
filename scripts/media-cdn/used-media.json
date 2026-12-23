@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:25:36.343Z",
+  "generated": "2026-12-23T02:48:27.162Z",
   "files": [
     {
       "path": "/marketing/demos/cod-prepaid-poster.jpg",
@@ -38,28 +38,28 @@
       "bytes": 23025445
     },
     {
-      "path": "/marketing/feature-clips/brain/h6-m-poster.jpg",
-      "bytes": 22334
+      "path": "/marketing/feature-clips/brain/h7-m-poster.jpg",
+      "bytes": 24486
     },
     {
-      "path": "/marketing/feature-clips/brain/h6-m-result.jpg",
-      "bytes": 37546
+      "path": "/marketing/feature-clips/brain/h7-m-result.jpg",
+      "bytes": 38867
     },
     {
-      "path": "/marketing/feature-clips/brain/h6-m.mp4",
-      "bytes": 739708
+      "path": "/marketing/feature-clips/brain/h7-m.mp4",
+      "bytes": 790878
     },
     {
-      "path": "/marketing/feature-clips/brain/h6-poster.jpg",
-      "bytes": 29479
+      "path": "/marketing/feature-clips/brain/h7-poster.jpg",
+      "bytes": 30664
     },
     {
-      "path": "/marketing/feature-clips/brain/h6-result.jpg",
-      "bytes": 69288
+      "path": "/marketing/feature-clips/brain/h7-result.jpg",
+      "bytes": 71435
     },
     {
-      "path": "/marketing/feature-clips/brain/h6.mp4",
-      "bytes": 1776931
+      "path": "/marketing/feature-clips/brain/h7.mp4",
+      "bytes": 1680367
     },
     {
       "path": "/marketing/feature-clips/brain/s1-3d-poster.jpg",
@@ -494,164 +494,164 @@
       "bytes": 433213
     },
     {
-      "path": "/marketing/feature-clips/home/campaigns6-mobile-poster.jpg",
-      "bytes": 30539
+      "path": "/marketing/feature-clips/home/campaigns7-mobile-poster.jpg",
+      "bytes": 26163
     },
     {
-      "path": "/marketing/feature-clips/home/campaigns6-mobile.mp4",
-      "bytes": 757977
+      "path": "/marketing/feature-clips/home/campaigns7-mobile.mp4",
+      "bytes": 776801
     },
     {
-      "path": "/marketing/feature-clips/home/campaigns6-poster.jpg",
-      "bytes": 42862
+      "path": "/marketing/feature-clips/home/campaigns7-poster.jpg",
+      "bytes": 43959
     },
     {
-      "path": "/marketing/feature-clips/home/campaigns6.mp4",
-      "bytes": 1608920
+      "path": "/marketing/feature-clips/home/campaigns7.mp4",
+      "bytes": 1508486
     },
     {
-      "path": "/marketing/feature-clips/home/cart6-mobile-poster.jpg",
-      "bytes": 25153
+      "path": "/marketing/feature-clips/home/cart7-mobile-poster.jpg",
+      "bytes": 25808
     },
     {
-      "path": "/marketing/feature-clips/home/cart6-mobile.mp4",
-      "bytes": 774400
+      "path": "/marketing/feature-clips/home/cart7-mobile.mp4",
+      "bytes": 927623
     },
     {
-      "path": "/marketing/feature-clips/home/cart6-poster.jpg",
-      "bytes": 32802
+      "path": "/marketing/feature-clips/home/cart7-poster.jpg",
+      "bytes": 32977
     },
     {
-      "path": "/marketing/feature-clips/home/cart6.mp4",
-      "bytes": 1507787
+      "path": "/marketing/feature-clips/home/cart7.mp4",
+      "bytes": 1554418
     },
     {
-      "path": "/marketing/feature-clips/home/cod6-mobile-poster.jpg",
-      "bytes": 26440
+      "path": "/marketing/feature-clips/home/cod7-mobile-poster.jpg",
+      "bytes": 27996
     },
     {
-      "path": "/marketing/feature-clips/home/cod6-mobile.mp4",
-      "bytes": 800902
+      "path": "/marketing/feature-clips/home/cod7-mobile.mp4",
+      "bytes": 820677
     },
     {
-      "path": "/marketing/feature-clips/home/cod6-poster.jpg",
-      "bytes": 34407
+      "path": "/marketing/feature-clips/home/cod7-poster.jpg",
+      "bytes": 36005
     },
     {
-      "path": "/marketing/feature-clips/home/cod6.mp4",
-      "bytes": 1644921
+      "path": "/marketing/feature-clips/home/cod7.mp4",
+      "bytes": 1639073
     },
     {
-      "path": "/marketing/feature-clips/home/flow6-mobile-poster.jpg",
-      "bytes": 21941
+      "path": "/marketing/feature-clips/home/flow7-mobile-poster.jpg",
+      "bytes": 20637
     },
     {
-      "path": "/marketing/feature-clips/home/flow6-mobile.mp4",
-      "bytes": 854131
+      "path": "/marketing/feature-clips/home/flow7-mobile.mp4",
+      "bytes": 929901
     },
     {
-      "path": "/marketing/feature-clips/home/flow6-poster.jpg",
-      "bytes": 30755
+      "path": "/marketing/feature-clips/home/flow7-poster.jpg",
+      "bytes": 30836
     },
     {
-      "path": "/marketing/feature-clips/home/flow6.mp4",
-      "bytes": 1780338
+      "path": "/marketing/feature-clips/home/flow7.mp4",
+      "bytes": 1745681
     },
     {
-      "path": "/marketing/feature-clips/home/identity6-mobile-poster.jpg",
-      "bytes": 26138
+      "path": "/marketing/feature-clips/home/identity7-mobile-poster.jpg",
+      "bytes": 23042
     },
     {
-      "path": "/marketing/feature-clips/home/identity6-mobile.mp4",
-      "bytes": 758652
+      "path": "/marketing/feature-clips/home/identity7-mobile.mp4",
+      "bytes": 842199
     },
     {
-      "path": "/marketing/feature-clips/home/identity6-poster.jpg",
-      "bytes": 34767
+      "path": "/marketing/feature-clips/home/identity7-poster.jpg",
+      "bytes": 36173
     },
     {
-      "path": "/marketing/feature-clips/home/identity6.mp4",
-      "bytes": 1518471
+      "path": "/marketing/feature-clips/home/identity7.mp4",
+      "bytes": 1554653
     },
     {
-      "path": "/marketing/feature-clips/home/intent6-mobile-poster.jpg",
-      "bytes": 24660
+      "path": "/marketing/feature-clips/home/intent7-mobile-poster.jpg",
+      "bytes": 25552
     },
     {
-      "path": "/marketing/feature-clips/home/intent6-mobile.mp4",
-      "bytes": 712175
+      "path": "/marketing/feature-clips/home/intent7-mobile.mp4",
+      "bytes": 778167
     },
     {
-      "path": "/marketing/feature-clips/home/intent6-poster.jpg",
-      "bytes": 32045
+      "path": "/marketing/feature-clips/home/intent7-poster.jpg",
+      "bytes": 32453
     },
     {
-      "path": "/marketing/feature-clips/home/intent6.mp4",
-      "bytes": 1317843
+      "path": "/marketing/feature-clips/home/intent7.mp4",
+      "bytes": 1334522
     },
     {
-      "path": "/marketing/feature-clips/home/optin6-mobile-poster.jpg",
-      "bytes": 25525
+      "path": "/marketing/feature-clips/home/optin7-mobile-poster.jpg",
+      "bytes": 27061
     },
     {
-      "path": "/marketing/feature-clips/home/optin6-mobile.mp4",
-      "bytes": 774625
+      "path": "/marketing/feature-clips/home/optin7-mobile.mp4",
+      "bytes": 784369
     },
     {
-      "path": "/marketing/feature-clips/home/optin6-poster.jpg",
-      "bytes": 33911
+      "path": "/marketing/feature-clips/home/optin7-poster.jpg",
+      "bytes": 34756
     },
     {
-      "path": "/marketing/feature-clips/home/optin6.mp4",
-      "bytes": 1490440
+      "path": "/marketing/feature-clips/home/optin7.mp4",
+      "bytes": 1414529
     },
     {
-      "path": "/marketing/feature-clips/home/pixel6-mobile-poster.jpg",
-      "bytes": 25187
+      "path": "/marketing/feature-clips/home/pixel7-mobile-poster.jpg",
+      "bytes": 25300
     },
     {
-      "path": "/marketing/feature-clips/home/pixel6-mobile.mp4",
-      "bytes": 786482
+      "path": "/marketing/feature-clips/home/pixel7-mobile.mp4",
+      "bytes": 721927
     },
     {
-      "path": "/marketing/feature-clips/home/pixel6-poster.jpg",
-      "bytes": 33192
+      "path": "/marketing/feature-clips/home/pixel7-poster.jpg",
+      "bytes": 35459
     },
     {
-      "path": "/marketing/feature-clips/home/pixel6.mp4",
-      "bytes": 1513660
+      "path": "/marketing/feature-clips/home/pixel7.mp4",
+      "bytes": 1309061
     },
     {
-      "path": "/marketing/feature-clips/home/profit6-mobile-poster.jpg",
-      "bytes": 28980
+      "path": "/marketing/feature-clips/home/profit7-mobile-poster.jpg",
+      "bytes": 25277
     },
     {
-      "path": "/marketing/feature-clips/home/profit6-mobile.mp4",
-      "bytes": 715865
+      "path": "/marketing/feature-clips/home/profit7-mobile.mp4",
+      "bytes": 778343
     },
     {
-      "path": "/marketing/feature-clips/home/profit6-poster.jpg",
-      "bytes": 39107
+      "path": "/marketing/feature-clips/home/profit7-poster.jpg",
+      "bytes": 38890
     },
     {
-      "path": "/marketing/feature-clips/home/profit6.mp4",
-      "bytes": 1406608
+      "path": "/marketing/feature-clips/home/profit7.mp4",
+      "bytes": 1739560
     },
     {
-      "path": "/marketing/feature-clips/home/segments6-mobile-poster.jpg",
-      "bytes": 26259
+      "path": "/marketing/feature-clips/home/segments7-mobile-poster.jpg",
+      "bytes": 23562
     },
     {
-      "path": "/marketing/feature-clips/home/segments6-mobile.mp4",
-      "bytes": 750616
+      "path": "/marketing/feature-clips/home/segments7-mobile.mp4",
+      "bytes": 781580
     },
     {
-      "path": "/marketing/feature-clips/home/segments6-poster.jpg",
-      "bytes": 35169
+      "path": "/marketing/feature-clips/home/segments7-poster.jpg",
+      "bytes": 38095
     },
     {
-      "path": "/marketing/feature-clips/home/segments6.mp4",
-      "bytes": 1519596
+      "path": "/marketing/feature-clips/home/segments7.mp4",
+      "bytes": 1593352
     },
     {
       "path": "/marketing/feature-clips/intent/s1-3d-poster.jpg",
@@ -762,28 +762,28 @@
       "bytes": 411428
     },
     {
-      "path": "/marketing/feature-clips/journeys/h6-m-poster.jpg",
-      "bytes": 26611
+      "path": "/marketing/feature-clips/journeys/h7-m-poster.jpg",
+      "bytes": 24375
     },
     {
-      "path": "/marketing/feature-clips/journeys/h6-m-result.jpg",
-      "bytes": 49138
+      "path": "/marketing/feature-clips/journeys/h7-m-result.jpg",
+      "bytes": 54631
     },
     {
-      "path": "/marketing/feature-clips/journeys/h6-m.mp4",
-      "bytes": 805771
+      "path": "/marketing/feature-clips/journeys/h7-m.mp4",
+      "bytes": 807902
     },
     {
-      "path": "/marketing/feature-clips/journeys/h6-poster.jpg",
-      "bytes": 41039
+      "path": "/marketing/feature-clips/journeys/h7-poster.jpg",
+      "bytes": 41555
     },
     {
-      "path": "/marketing/feature-clips/journeys/h6-result.jpg",
-      "bytes": 80608
+      "path": "/marketing/feature-clips/journeys/h7-result.jpg",
+      "bytes": 84001
     },
     {
-      "path": "/marketing/feature-clips/journeys/h6.mp4",
-      "bytes": 1797245
+      "path": "/marketing/feature-clips/journeys/h7.mp4",
+      "bytes": 1936890
     },
     {
       "path": "/marketing/feature-clips/journeys/s1-3d-poster.jpg",
@@ -894,28 +894,28 @@
       "bytes": 588977
     },
     {
-      "path": "/marketing/feature-clips/meta/h6-m-poster.jpg",
-      "bytes": 22140
+      "path": "/marketing/feature-clips/meta/h7-m-poster.jpg",
+      "bytes": 20634
     },
     {
-      "path": "/marketing/feature-clips/meta/h6-m-result.jpg",
-      "bytes": 33065
+      "path": "/marketing/feature-clips/meta/h7-m-result.jpg",
+      "bytes": 40406
     },
     {
-      "path": "/marketing/feature-clips/meta/h6-m.mp4",
-      "bytes": 766816
+      "path": "/marketing/feature-clips/meta/h7-m.mp4",
+      "bytes": 723048
     },
     {
-      "path": "/marketing/feature-clips/meta/h6-poster.jpg",
-      "bytes": 31600
+      "path": "/marketing/feature-clips/meta/h7-poster.jpg",
+      "bytes": 33522
     },
     {
-      "path": "/marketing/feature-clips/meta/h6-result.jpg",
-      "bytes": 70919
+      "path": "/marketing/feature-clips/meta/h7-result.jpg",
+      "bytes": 74090
     },
     {
-      "path": "/marketing/feature-clips/meta/h6.mp4",
-      "bytes": 1676363
+      "path": "/marketing/feature-clips/meta/h7.mp4",
+      "bytes": 1470496
     },
     {
       "path": "/marketing/feature-clips/meta/s1-3d-poster.jpg",
@@ -1374,28 +1374,28 @@
       "bytes": 577267
     },
     {
-      "path": "/marketing/feature-clips/rules/h6-m-poster.jpg",
-      "bytes": 25645
+      "path": "/marketing/feature-clips/rules/h7-m-poster.jpg",
+      "bytes": 25594
     },
     {
-      "path": "/marketing/feature-clips/rules/h6-m-result.jpg",
-      "bytes": 59377
+      "path": "/marketing/feature-clips/rules/h7-m-result.jpg",
+      "bytes": 47538
     },
     {
-      "path": "/marketing/feature-clips/rules/h6-m.mp4",
-      "bytes": 724294
+      "path": "/marketing/feature-clips/rules/h7-m.mp4",
+      "bytes": 652006
     },
     {
-      "path": "/marketing/feature-clips/rules/h6-poster.jpg",
-      "bytes": 32978
+      "path": "/marketing/feature-clips/rules/h7-poster.jpg",
+      "bytes": 35948
     },
     {
-      "path": "/marketing/feature-clips/rules/h6-result.jpg",
-      "bytes": 90342
+      "path": "/marketing/feature-clips/rules/h7-result.jpg",
+      "bytes": 85338
     },
     {
-      "path": "/marketing/feature-clips/rules/h6.mp4",
-      "bytes": 1542803
+      "path": "/marketing/feature-clips/rules/h7.mp4",
+      "bytes": 1409585
     },
     {
       "path": "/marketing/feature-clips/rules/s1-3d-poster.jpg",
@@ -1506,28 +1506,28 @@
       "bytes": 519169
     },
     {
-      "path": "/marketing/feature-clips/warranty/h6-m-poster.jpg",
-      "bytes": 27929
+      "path": "/marketing/feature-clips/warranty/h7-m-poster.jpg",
+      "bytes": 24632
     },
     {
-      "path": "/marketing/feature-clips/warranty/h6-m-result.jpg",
-      "bytes": 38791
+      "path": "/marketing/feature-clips/warranty/h7-m-result.jpg",
+      "bytes": 48577
     },
     {
-      "path": "/marketing/feature-clips/warranty/h6-m.mp4",
-      "bytes": 828960
+      "path": "/marketing/feature-clips/warranty/h7-m.mp4",
+      "bytes": 785547
     },
     {
-      "path": "/marketing/feature-clips/warranty/h6-poster.jpg",
-      "bytes": 36812
+      "path": "/marketing/feature-clips/warranty/h7-poster.jpg",
+      "bytes": 37670
     },
     {
-      "path": "/marketing/feature-clips/warranty/h6-result.jpg",
-      "bytes": 55380
+      "path": "/marketing/feature-clips/warranty/h7-result.jpg",
+      "bytes": 60620
     },
     {
-      "path": "/marketing/feature-clips/warranty/h6.mp4",
-      "bytes": 1643059
+      "path": "/marketing/feature-clips/warranty/h7.mp4",
+      "bytes": 1485869
     },
     {
       "path": "/marketing/feature-clips/warranty/s1-3d-poster.jpg",
