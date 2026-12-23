@@ -7,7 +7,7 @@ import { film } from '../../kit';
 import { silk, field, box, text, icon, image, tag, INK, VIOLET, MUTE, OK, clamp, lerp, prog, spring, E } from './base.mjs';
 import { hand, grad, tick, PI, SOFT } from './parts.mjs';
 
-const OUT = 0.75, PICK = 2.55, FLIP = 3.2, COUNT = 3.85, BACK = 6.75, K = 0.0026, W = 470, H = 230;
+const OUT = 0.2, PICK = 2.55, FLIP = 3.2, COUNT = 3.85, BACK = 7.0, K = 0.0026, W = 470, H = 230;
 const MODELS = [['Gemini 2.5 Flash-Lite', 'Suggested', '₹0.025'], ['Gemini 2.5 Flash', 'Balanced', '₹0.10'], ['Gemini 2.5 Pro', 'Premium', '₹0.45']];
 export default film({
   tone: 'violet', dur: 8, start: 1.95, still: 5.6, bloom: 1, fov: 24, room: silk('emerald'),

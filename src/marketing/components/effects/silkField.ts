@@ -38,7 +38,7 @@ float silk(vec2 p){
   return .5 + .33 * sin(p.x * 1.5 + p.y * .8) + .17 * sin(p.y * 1.9 - p.x * .6 + 1.3);
 }
 float bias(vec2 uv, float h){
-  if (shape == 1) return .08 + uv.y * .6 + (h - .5) * .62;
+  if (shape == 1) return .06 + uv.y * .6 + (h - .5) * (.3 + .4 * smoothstep(.35, .85, uv.y));
   if (shape == 2) {
     bool narrow = size.x < 640.;
     float k = clamp(narrow ? (uv.y - .28) / .34 : (uv.x - .3) / .5, 0., 1.);
@@ -72,7 +72,7 @@ void main(){
   vec3 n = normalize(vec3(-slope * .75, 1.));
   float lamp = dot(n, normalize(vec3(-.55, -.7, .75)));
   float shine = pow(clamp(dot(n, normalize(vec3(-.5, -.62, 1.35))), 0., 1.), 26.);
-  float body = shape == 1 ? smoothstep(.1, .5, uv.y) : shape == 2 ? smoothstep(.1, .5, v) : 1.;
+  float body = shape == 1 ? smoothstep(.35, .85, uv.y) : shape == 2 ? smoothstep(.1, .5, v) : 1.;
   vec3 light = shape == 2 ? mix(ramp[3], ramp[4], .75) : mix(ramp[0], vec3(1.), .5);
   // Shade towards the deeper dye, never towards grey.
   float dark = clamp((.62 - lamp) * 1.5, 0., 1.) * body;

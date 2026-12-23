@@ -18,7 +18,9 @@ Reference films: `src/films/brain/h.js` (hero) and `src/films/journeys/t3.js` (c
 - `src/kit.js`: the API (`film({...})`, cards, phone, tiles, coins, parcel, finger, words, camera).
 - `src/studio.js`: the look. `panel` (a product screen in liftable pieces), `piece`, `pane` (frosted glass), `decal`, `halo`, `silk` (the room).
 - `src/films/<name>.js`: home films. `src/films/<page>/{h,t1..,s1..}.js`: feature page films.
-- `src/engine.js`: averages 12 renders per frame, each with its own moment, lens point, sun and sky direction. That gives motion blur, depth of field, soft shadows and smooth edges.
+- `src/direct.js`: applied to every film. Depth of the interface is drawn at 42% (`DEPTH` in the kit), props fade in instead of popping, tilts are a hint, and the camera steps back until every screen is whole, in each frame shape. Phones get their own shot, never a crop.
+- `src/motion.js`: springs with almost no bounce.
+- `src/engine.js`: averages 10 or more renders per frame, each with its own moment, lens point, sun and sky direction. That gives motion blur, depth of field, soft shadows and smooth edges.
 
 ## Use
 ```bash
@@ -27,4 +29,4 @@ npx vite                                             # preview server on 5195, n
 node scripts/stills.cjs journeys/t3 sheet.png 4 0 1 2 3 4 5
 node scripts/queue.cjs /tmp/frames journeys/t3       # frames, then every encode the site uses
 ```
-A changed film needs a new file name (`6` in `home/cart6`, `-3d` in `t1-3d`), or caches keep showing the old one.
+A changed film needs a new file name (`7` in `home/cart7`, `-v7` in `t1-v7`; `ED` in queue.cjs), or caches keep showing the old one.

@@ -88,7 +88,7 @@ export default film({
       const ph = show(t, 10.75, 13.95, { dur: 1.3, bounce: 0.06, leave: 0.75 });
       s.put(phone, { y: -0.16 - (1 - ph) * 1.8, z: 0.02, ry: -0.12 + (1 - clamp(ph)) * 0.7 + 0.02 * wave(2), rx: -0.02, s: ph > 0.002 ? 1.32 : 0 });
       const c = show(t, MSG + 0.55, 13.55, { dur: 1.1, bounce: 0.2, leave: 0.5 });
-      s.put(ok, { x: 0.16 - (1 - clamp(c)) * 0.3, y: -0.45, z: 0.3, ry: -0.1 - (1 - clamp(c)) * 1.1, rz: -0.02, s: c });
+      s.put(ok, { x: 0.2 - (1 - clamp(c)) * 0.3, y: -0.63, z: 0.3, ry: -0.1 - (1 - clamp(c)) * 1.1, rz: -0.02, s: c });
     };
   },
 });

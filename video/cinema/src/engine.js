@@ -24,7 +24,7 @@ const FINISH = /* glsl */ `
   varying vec2 vUv; uniform sampler2D map, glow; uniform float seed, vignette, bloom; uniform vec2 size;
   // Khronos PBR Neutral: keeps UI whites and brand colours where they were set.
   vec3 neutral(vec3 c){
-    float s = .8 - .04, d = .15; float x = min(c.r, min(c.g, c.b));
+    float s = .91 - .04, d = .15; float x = min(c.r, min(c.g, c.b));
     float o = x < .08 ? x - 6.25 * x * x : .04; c -= o; float p = max(c.r, max(c.g, c.b));
     if (p < s) return c; float dd = 1. - s; float np = 1. - dd * dd / (p + dd - s); c *= np / p;
     float g = 1. - 1. / (d * (p - np) + 1.); return mix(c, np * vec3(1.), g);
@@ -52,7 +52,7 @@ THREE.ShaderChunk.shadowmap_pars_fragment = THREE.ShaderChunk.shadowmap_pars_fra
 );
 
 export class Engine {
-  constructor(w, h, { fps = 30, shutter = 0.5 } = {}) {
+  constructor(w, h, { fps = 30, shutter = 0.28 } = {}) {
     Object.assign(this, { w, h, fps, shutter });
     const r = (this.renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' }));
     r.setPixelRatio(1);
@@ -128,6 +128,7 @@ export class Engine {
    */
   render(t, samples, { pose, paint }) {
     const { renderer: r, camera, sun, sky } = this;
+    this.u = 0; // everything that will show, however faintly, gets painted
     paint?.(t);
     const panes = this.glass.filter((m) => m.visible);
     if (panes.length) {
@@ -144,6 +145,7 @@ export class Engine {
     for (let i = 0; i < samples; i++) {
       const s = i + 1;
       const dt = samples > 1 ? ((halton(s, 2) - 0.5) * this.shutter) / this.fps : 0;
+      this.u = (i + 0.5) / samples; // decides which samples a fading prop is in
       const look = pose(t + dt);
       camera.updateProjectionMatrix();
       camera.updateMatrixWorld(true);

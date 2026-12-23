@@ -52,12 +52,12 @@ export function clipFor(pageId: string, slot: string): Clip | null {
       const base = `${DIR}/home/${p.film}${homeEdition(p.film)}`;
       return { base, phone: `${base}-mobile` };
     }
-    const base = `${DIR}/${p.dir}/h${filmPending(`${p.dir}/h`) ? 4 : 6}`;
+    const base = `${DIR}/${p.dir}/h${filmPending(`${p.dir}/h`) ? 6 : 7}`;
     return { base, phone: `${base}-m` };
   }
   const n = Number(slot.slice(1));
   if (n < 1 || n > (slot[0] === 't' ? p.tiles : p.shows)) return null;
-  return { base: `${DIR}/${p.dir}/${slot}${filmPending(`${p.dir}/${slot}`) ? '' : '-3d'}`, square: slot[0] === 's' };
+  return { base: `${DIR}/${p.dir}/${slot}${filmPending(`${p.dir}/${slot}`) ? '-3d' : '-v7'}`, square: slot[0] === 's' };
 }
 
 /**

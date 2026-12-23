@@ -53,7 +53,7 @@ export default film({
       spill.position.set(0, 0, -0.6); spill.set(0.55 * prog(t, CUT + 0.8, CUT + 1.5) * (1 - prog(t, OUT, OUT + 0.6)));
       const ph = show(t, 9.2, 12.45, { dur: 1.3, bounce: 0.06, leave: 0.75 });
       s.put(phone, { x: -0.02, y: -0.16 - (1 - ph) * 1.9, ry: 0.1 - (1 - clamp(ph)) * 0.7, rx: -0.02, s: ph > 0.002 ? 1.3 : 0 });
-      const w = show(t, SAY + 0.3, 11.8, { dur: 1.1, bounce: 0.2, leave: 0.5 }); s.put(tagp, { x: 0.45 - (1 - clamp(w)) * 0.3, y: 0.5, z: 0.3, ry: -0.18 - (1 - clamp(w)) * 1.1, s: w });
+      const w = show(t, SAY + 0.3, 11.8, { dur: 1.1, bounce: 0.2, leave: 0.5 }); s.put(tagp, { x: (s.tall ? 0.2 : 0.36) - (1 - clamp(w)) * 0.3, y: 0.5, z: 0.3, ry: -0.18 - (1 - clamp(w)) * 1.1, s: w });
       const a = show(t, 3.0, 4.3, { bounce: 0, dur: 0.6 }), b = show(t, GO - 0.6, GO + 0.55, { bounce: 0, dur: 0.5 }), q = b > 0 ? b : a, o = onPhone(210, 478);
       if (b > 0) f.set(-0.02 + o[0] * 1.3, -0.16 + o[1] * 1.3 - 0.3 * (1 - clamp(b)), 0.07, tapAt(t, GO), clamp(b)); else f.set(0.08 + (1 - clamp(a)) * 0.3, 0.6 - (1 - clamp(a)) * 0.3, 0.24, tapAt(t, TAP), clamp(q));
     };

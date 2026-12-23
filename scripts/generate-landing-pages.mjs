@@ -848,7 +848,7 @@ function pathsHtml(slug) {
 /** Home films. The number is the edition (see homeFeatureMedia.ts). */
 const FILMS_PENDING = JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/filmsPending.json'), 'utf8'));
 const homeFilm = (name) => {
-  const ed = FILMS_PENDING.includes(name) ? (name === 'pixel' ? 5 : 4) : 6;
+  const ed = FILMS_PENDING.includes(name) ? 6 : 7;
   const base = `/marketing/feature-clips/home/${name}${ed}`;
   if (!fs.existsSync(path.join(root, 'public', `${base}.mp4`))) throw new Error(`no home film ${base}.mp4`);
   return {

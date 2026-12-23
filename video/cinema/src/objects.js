@@ -79,7 +79,7 @@ export function phone(screenMap, env) {
   // The display is its own light source, yet still catches the shadows of cards floating over it.
   const display = new THREE.Mesh(
     face(PHONE.screenW, PHONE.screenH, 0.099),
-    new THREE.MeshLambertMaterial({ map: screenMap, color: 0x4a4a4a, emissive: 0xffffff, emissiveMap: screenMap, emissiveIntensity: 0.76 }),
+    new THREE.MeshLambertMaterial({ map: screenMap, color: 0x5a5a5a, emissive: 0xffffff, emissiveMap: screenMap, emissiveIntensity: 0.9 }),
   );
   display.position.z = PHONE.d / 2 + 0.0012;
   display.receiveShadow = true;

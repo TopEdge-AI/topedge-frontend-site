@@ -3,7 +3,7 @@ const { chromium } = require('playwright');
 const { execFileSync } = require('child_process');
 const fs = require('fs'), os = require('os'), path = require('path');
 const [film, out, cols, ...ts] = process.argv.slice(2);
-const [w, h] = /\/t\d$/.test(film) ? [640, 640] : /\/s\d$/.test(film) ? [960, 600] : [1120, 630];
+const [w, h] = process.env.SIZE ? process.env.SIZE.split('x').map(Number) : /\/t\d$/.test(film) ? [640, 640] : /\/s\d$/.test(film) ? [960, 600] : [1120, 630];
 (async () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'stills-'));
   const b = await chromium.launch({ executablePath: process.env.CHROME || '/opt/pw-browsers/chromium', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });

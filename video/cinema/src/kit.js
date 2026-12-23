@@ -6,7 +6,9 @@
  * inside x -0.8..0.8, y -0.85..0.85, because phones see a centre crop. Props sit at z 0..0.6.
  */
 import * as THREE from 'three';
-import { clamp, lerp, prog, spring, keys, E } from '../../src/lib/time';
+import { clamp, lerp, prog, keys, E } from '../../src/lib/time';
+import { spring } from './motion';
+import { calm as soften, fitCamera } from './direct';
 import { studio } from './studio';
 import { PHONE, phone, plasterSet, slab, block } from './objects';
 import { surface, box, text, icon, image, INK, MUTED, LINE, GREEN } from './ui';
@@ -27,6 +29,8 @@ export const TONES = {
   indigo: { wall: 0xaab6f7, ink: '#1c2468', deep: '#4353d8' },
   violet: { wall: 0xc2aef8, ink: '#31157a', deep: '#6d28d9' },
 };
+/** Depth of the interface: lifts, tilts and thickness are drawn at this share, so screens read as screens. The phone keeps its full body. */
+export const DEPTH = 0.42;
 const V = (x, y, z) => new THREE.Vector3(x, y, z), col = (h) => new THREE.Color(h);
 const DAY = { dir: V(-1.5, 2.05, 2.5), sun: col(0xffecd6), sunK: 2.35, skyK: 1.75, air: 1.15 };
 const DUSK = { dir: V(2.3, 1.3, 2.4), sun: col(0xffb08a), sunK: 0.75, skyK: 0.95, air: 0.85 };
@@ -72,13 +76,13 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       sh.fragmentShader = sh.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vAt; uniform sampler2D gobo; uniform vec2 sway; uniform float lit;')
         .replace('#include <map_fragment>', 'vec2 g = vec2(vAt.x + .28 * vAt.y, vAt.y + .3 * vAt.x - .55 * (vAt.z + 1.15)) / vec2(5.6, 4.) + .5 + sway; diffuseColor.rgb *= mix(vec3(1.), mix(vec3(.80, .74, .80), vec3(1.07, 1.05, 1.03), texture2D(gobo, g).r), lit);');
     };
-    scene.add(room);
+    scene.add(room); room.position.z = 0.42;
     if (silkRoom) engine.finMat.uniforms.bloom.value = bloom;
     const air = new THREE.HemisphereLight(0xffffff, T.wall, 1);
     scene.add(air);
     const tint = col(T.wall).lerp(col(0xffffff), 0.7);
     const stage = new THREE.Group(); // every prop; hidden while words are up
-    scene.add(stage);
+    scene.add(stage); stage.scale.z = DEPTH;
     const painted = []; // canvases to refresh
 
     const std = (o) => new THREE.MeshLambertMaterial(o);
@@ -112,7 +116,8 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       /** The phone; draw(c, t) paints its 393 x 852 screen. */
       phone(draw, parent) {
         const g = new THREE.Group();
-        g.add(phone(canvas(393, 852, clamp(engine.h / 330, 2, 3), draw.length < 2 ? (c, _t) => draw(c) : draw, g), env));
+        const body = phone(canvas(393, 852, clamp(engine.h / 330, 2, 3), draw.length < 2 ? (c, _t) => draw(c) : draw, g), env);
+        body.scale.z = 1 / DEPTH; g.add(body); g.userData.phone = [PHONE.w ?? 0.8, PHONE.h ?? 1.7];
         parent = parent ?? stage; parent.add(g);
         return g;
       },
@@ -221,24 +226,26 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       },
       /** The one finger: finger.set(x, y, z of the surface, press 0..1, opacity 0..1). */
       finger({ size = 0.09, parent } = {}) {
-        const mat = std({ color: 0xb9b2ba, emissive: 0xffffff, emissiveIntensity: 0.14, transparent: true, opacity: 0.6 });
-        const m = new THREE.Mesh(new THREE.SphereGeometry(size / 2, 36, 22), mat);
-        m.castShadow = true; m.visible = false; m.renderOrder = 4;
+        const mat = new THREE.ShaderMaterial({ uniforms: { o: { value: 0 }, p: { value: 0 } }, transparent: true, depthWrite: false, depthTest: false,
+          vertexShader: 'varying vec2 vUv; void main(){ vUv = uv * 2. - 1.; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+          fragmentShader: 'varying vec2 vUv; uniform float o, p; void main(){ float r = length(vUv) * 1.7; float disc = 1. - smoothstep(.72, .8, r), rim = smoothstep(.62, .74, r) * (1. - smoothstep(.76, .82, r)), wave = p * (1. - smoothstep(0., .5, abs(r - .8 - p * .7) * 6.)) * (1. - p * .3); vec3 c = mix(vec3(.13, .1, .2), vec3(1.), rim * .8); gl_FragColor = vec4(c, (disc * (.3 + .16 * p) + rim * .6 + wave * .3) * o); }' });
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(size * 1.7, size * 1.7), mat);
+        m.visible = false; m.renderOrder = 9; m.userData.cast = false;
         (parent ?? stage).add(m);
         m.set = (x, y, z, press = 0, o = 1) => {
-          m.visible = o > 0.02; mat.opacity = 0.66 * o;
-          m.position.set(x, y, z + lerp(0.1, 0.018, press));
-          m.scale.set(1, 1, 0.24).multiplyScalar(lerp(1.14, 0.94, press));
+          m.visible = o > 0.02; mat.uniforms.o.value = o; mat.uniforms.p.value = press;
+          m.position.set(x, y, z + 0.03); m.scale.setScalar(lerp(1, 0.86, press));
         };
         return m;
       },
     };
     Object.assign(s, { engine, room: silkRoom, Group: THREE.Group });
     if (silkRoom) s.studio = studio(engine, s);
-    const place = await build(s);
+    const script = await build(s), soft = soften(stage, script, dur), place = (t, wave) => soft(t, wave, engine.u);
 
     // ---- camera
-    const holds = cam.map(([t, h, d = 1.3]) => ({ t, d, at: V(...(h.at ?? [0, 0, 0])), yaw: h.yaw ?? 0, pitch: h.pitch ?? 0.04, dist: h.dist ?? 4.4, open: h.open ?? 0.02, roll: h.roll ?? 0, focus: h.focus ?? 0.12 }));
+    const holds = cam.map(([t, h, d = 1.3]) => ({ t, d, at: V(...(h.at ?? [0, 0, 0])), yaw: (h.yaw ?? 0) * 0.42, pitch: (h.pitch ?? 0.04) * 0.6, dist: h.dist ?? 4.4, open: (h.open ?? 0.02) * 0.55, roll: (h.roll ?? 0) * 0.25, focus: h.focus ?? 0.12 }));
+    fitCamera({ holds, stage, soft, dur, fov, aspect: engine.w / engine.h, words });
     const cur = { at: V(0, 0, 0) };
     const hold = (t) => {
       let a = holds[0]; Object.assign(cur, a, { at: cur.at.copy(a.at) });
@@ -294,7 +301,9 @@ export function film({ tone = 'violet', dur = 6, start = 0, still = 0, words = [
       return {
         plate: (plates[w.at] ??= (() => { engine.render(w.at, 64, { pose: (x) => pose(w.at + 0.0001 * (x - w.at), true) }); return createImageBitmap(engine.renderer.domElement); })()),
         draw(c) {
-          const size = (w.size ?? (silkRoom ? 128 : 104)) * g, lead = size * 1.06, n = w.lines.length;
+          let size = (w.size ?? (silkRoom ? 128 : 104)) * g; c.font = `600 ${size}px Geist`; c.letterSpacing = `${-0.05 * size}px`;
+          size *= Math.min(1, (engine.w * 0.84) / Math.max(...w.lines.map((x) => c.measureText(x).width))); // tall frames: the line has to fit
+          const lead = size * 1.06, n = w.lines.length;
           const gone = prog(t, w.to - 0.34, w.to - 0.04, E.exit);
           c.font = `600 ${size}px Geist`; c.letterSpacing = `${-0.05 * size}px`; c.textAlign = 'left'; c.fillStyle = w.fill ?? (dusk && dusk(w.at + 0.5) > 0.5 ? '#fff6ef' : T.ink);
           const space = c.measureText(' ').width;
@@ -348,56 +357,85 @@ const statusLine = (c, time) => {
   c.beginPath(); c.arc(333, 33.6, 2, 0, 7); c.fillStyle = INK; c.fill();
   box(c, 348, 23, 24, 12, 3.8, null, INK, 1.1); box(c, 350, 25, 17, 8, 2, INK);
 };
+/** The faint doodle paper behind a WhatsApp chat, drawn once. */
+let doodle;
+function wallpaper(c) {
+  if (!doodle) {
+    doodle = new OffscreenCanvas(393, 852); const d = doodle.getContext('2d');
+    d.fillStyle = '#f1eae0'; d.fillRect(0, 0, 393, 852); d.globalAlpha = 0.075;
+    const names = ['shopping-bag', 'message-circle', 'heart', 'camera', 'gift', 'star', 'music', 'phone', 'smile', 'map-pin', 'coffee', 'package'];
+    for (let y = 0, n = 0; y < 15; y++) for (let x = 0; x < 7; x++, n++) {
+      d.save(); d.translate(18 + x * 61 + (y % 2) * 28, 14 + y * 59); d.rotate(((n * 37) % 80 - 40) / 90);
+      try { icon(d, names[(n * 5 + y) % names.length], -13, -13, 26, '#5b4630', 1.6); } catch { /* an icon this set does not have */ } d.restore();
+    }
+  }
+  c.drawImage(doodle, 0, 0);
+}
+const ticksAt = (c, x, y, read) => { c.strokeStyle = read ? '#2f9be8' : '#8a9a86'; c.lineWidth = 1.9; c.lineCap = c.lineJoin = 'round'; for (const o of [0, 5.5]) { c.beginPath(); c.moveTo(x + o, y - 4); c.lineTo(x + 4 + o, y); c.lineTo(x + 12 + o, y - 9); c.stroke(); } };
+/** Hours and minutes a few beats after the clock on the phone. */
+const later = (time, n) => { const [h, m] = time.split(':').map(Number), v = h * 60 + m + n; return `${Math.floor(v / 60) % 24}:${String(v % 60).padStart(2, '0')}`; };
 /**
- * A WhatsApp chat that plays. beats: { at, me?, text?, title?, photo?: art image, buttons?: [..], typing?: seconds, tap?: { i, at } }
+ * A WhatsApp chat that plays, drawn the way WhatsApp draws it. beats: { at, me?, text?, title?, photo?: art image, buttons?: [..], typing?: seconds, tap?: { i, at } }
  * Text is large on purpose: these films are often seen 340 px wide.
  */
 export function thread(c, t, beats, { name = 'Urban Thread', time = '8:09', size = 21 } = {}) {
-  box(c, 0, 0, 393, 852, 0, '#efe7dc');
-  const W = 300, pad = 15, lead = size * 1.32;
-  const laid = beats.filter((b) => t >= b.at - (b.typing ?? 0)).map((b) => {
+  wallpaper(c);
+  const W = 306, pad = 14, lead = size * 1.3, small = 13.5;
+  const laid = beats.filter((b) => t >= b.at - (b.typing ?? 0)).map((b, n) => {
     c.font = `400 ${size}px Geist`; c.letterSpacing = `${-0.011 * size}px`;
     const rows = b.text ? wrapText(c, b.text, W - pad * 2) : [];
     c.font = `650 ${size * 1.04}px Geist`; const head = b.title ? wrapText(c, b.title, W - pad * 2) : [];
     c.font = `400 ${size}px Geist`;
-    const wide = b.photo || b.buttons || b.title ? W : Math.min(W, Math.max(64, ...rows.map((r) => c.measureText(r).width)) + pad * 2 + (b.me ? 24 : 4));
-    const body = (b.photo ? 190 : 0) + (head.length + rows.length) * lead + pad * 1.35 + 4, h = body + (b.buttons?.length ?? 0) * 54;
-    return { b, rows, head, wide, body, h, k: spring(t, b.at - (b.typing ?? 0), 0.7, 0.12) };
+    const meta = b.me ? 62 : 40, last = rows.length ? c.measureText(rows[rows.length - 1]).width : 0, full = b.photo || b.buttons || b.title;
+    const wide = full ? W : Math.min(W, Math.max(74, last + meta + 8, ...rows.map((r) => c.measureText(r).width)) + pad * 2);
+    const own = last + meta + 10 > wide - pad * 2; // the time needs its own line
+    const body = (b.photo ? 188 : 0) + (head.length + rows.length) * lead + pad * 1.15 + (own ? small + 3 : 2), h = body + (b.buttons?.length ?? 0) * 50;
+    return { b, rows, head, wide, body, h, stamp: later(time, Math.min(n, 2)), k: prog(t, b.at - (b.typing ?? 0), b.at - (b.typing ?? 0) + 0.42) };
   });
-  const H = laid.reduce((a, l) => a + (l.h + 12) * clamp(l.k), 0), room = 852 - 118 - 100;
-  let y = 134 - Math.max(0, H - room);
-  for (const { b, rows, head, wide, body, h, k } of laid) {
-    const typing = t < b.at, x = b.me ? 393 - 14 - wide : 14, kk = clamp(k);
-    c.save(); c.globalAlpha = clamp(k * 2);
-    c.translate(b.me ? 393 - 14 : 14, y + h); c.scale(lerp(0.7, 1, k), lerp(0.7, 1, k)); c.translate(-(b.me ? 393 - 14 : 14), -(y + h));
+  const H = laid.reduce((a, l) => a + (l.h + 9) * l.k, 0), room = 852 - 116 - 88 - 54;
+  let y = 170 - Math.max(0, H - room);
+  c.globalAlpha = clamp((y - 118) / 40); box(c, 160, y - 41, 73, 27, 9, '#fffdf9'); text(c, 'Today', 196.5, y - 22.5, 14, { w: 550, align: 'center', fill: '#6d655b' }); c.globalAlpha = 1;
+  for (const { b, rows, head, wide, body, h, k, stamp } of laid) {
+    const typing = t < b.at, x = b.me ? 393 - 13 - wide : 13;
+    c.save(); c.globalAlpha = clamp(k * 1.4); c.translate(0, (1 - k) * 26);
     if (typing) {
-      box(c, x, y + h - 46, 82, 44, 20, '#fff');
-      for (let i = 0; i < 3; i++) { c.beginPath(); c.arc(x + 24 + i * 17, y + h - 24 - 3 * Math.max(0, Math.sin(t * 9 - i * 0.9)), 5, 0, 7); c.fillStyle = '#a7a1ad'; c.fill(); }
+      c.save(); c.shadowColor = 'rgba(60,40,20,.12)'; c.shadowBlur = 2.5; c.shadowOffsetY = 1; box(c, x, y, 76, 42, 14, '#fff'); c.restore();
+      for (let i = 0; i < 3; i++) { c.beginPath(); c.arc(x + 23 + i * 15, y + 21, 4.4, 0, 7); c.fillStyle = `rgba(112,106,120,${0.35 + 0.5 * Math.max(0, Math.sin(t * 7 - i * 0.9))})`; c.fill(); }
     } else {
-      c.save(); c.shadowColor = 'rgba(60,40,20,.13)'; c.shadowBlur = 6; c.shadowOffsetY = 2; box(c, x, y, wide, h, 18, b.me ? '#d6f7c6' : '#fff'); c.restore();
-      let ty = y + pad * 0.7;
-      if (b.photo) { image(c, b.photo, x + 6, y + 6, wide - 12, 184, 13, 0.35); ty = y + 190 + pad * 0.7; }
-      for (const r of head) { ty += lead; text(c, r, x + pad, ty - size * 0.3, size * 1.04, { w: 650, track: -0.02 }); }
-      for (const r of rows) { ty += lead; text(c, r, x + pad, ty - size * 0.3, size); }
-      if (b.me) { const read = t > b.at + 0.7; c.strokeStyle = read ? '#2f9be8' : '#8fae83'; c.lineWidth = 2; for (const o of [0, 5]) { c.beginPath(); c.moveTo(x + wide - 26 + o, y + h - 13); c.lineTo(x + wide - 22 + o, y + h - 9); c.lineTo(x + wide - 14 + o, y + h - 18); c.stroke(); } }
+      const skin = b.me ? '#d9fdd3' : '#fff';
+      c.save(); c.shadowColor = 'rgba(60,40,20,.16)'; c.shadowBlur = 2.5; c.shadowOffsetY = 1.2; c.fillStyle = skin;
+      c.beginPath(); c.roundRect(x, y, wide, h, b.me ? [13, 3, 13, 13] : [3, 13, 13, 13]);
+      if (b.me) { c.moveTo(x + wide - 4, y); c.lineTo(x + wide + 8, y); c.quadraticCurveTo(x + wide + 7, y + 4, x + wide - 1, y + 13); } else { c.moveTo(x + 4, y); c.lineTo(x - 8, y); c.quadraticCurveTo(x - 7, y + 4, x + 1, y + 13); }
+      c.fill(); c.restore();
+      let ty = y + pad * 0.42;
+      if (b.photo) { image(c, b.photo, x + 5, y + 5, wide - 10, 182, 10, 0.35); ty = y + 188 + pad * 0.42; }
+      for (const r of head) { ty += lead; text(c, r, x + pad, ty - size * 0.24, size * 1.04, { w: 650, track: -0.02 }); }
+      for (const r of rows) { ty += lead; text(c, r, x + pad, ty - size * 0.24, size); }
+      const by0 = y + body - 9; text(c, stamp, x + wide - pad + 2 - (b.me ? 21 : 0), by0, small, { w: 450, align: 'right', fill: b.me ? '#6f8a69' : '#8d8792' });
+      if (b.me) ticksAt(c, x + wide - pad - 15, by0 - 0.5, t > b.at + 0.7);
       b.buttons?.forEach((label, i) => {
-        const by = y + body + i * 54, on = b.tap?.i === i ? tapAt(t, b.tap.at) + 0.45 * prog(t, b.tap.at, b.tap.at + 0.1) : 0;
-        c.fillStyle = '#ebe8ee'; c.fillRect(x, by, wide, 1);
-        if (on) { c.save(); c.beginPath(); c.roundRect(x, y, wide, h, 18); c.clip(); c.fillStyle = `rgba(18,137,76,${0.2 * on})`; c.fillRect(x, by, wide, 54); c.restore(); }
-        text(c, label, x + wide / 2, by + 35, size, { w: 600, align: 'center', fill: GREEN });
+        const by = y + body + i * 50, on = b.tap?.i === i ? tapAt(t, b.tap.at) * 0.7 + 0.3 * prog(t, b.tap.at, b.tap.at + 0.1) : 0;
+        c.fillStyle = '#ece9ee'; c.fillRect(x, by, wide, 1);
+        if (on) { c.save(); c.beginPath(); c.roundRect(x, y, wide, h, 13); c.clip(); c.fillStyle = `rgba(0,138,94,${0.16 * on})`; c.fillRect(x, by, wide, 50); c.restore(); }
+        c.font = `550 ${size * 0.95}px Geist`; c.letterSpacing = `${-0.011 * size}px`; const lw = c.measureText(label).width, go = /checkout|cart|view|track|shop|pay|order|open/i.test(label);
+        icon(c, go ? 'external-link' : 'reply', x + wide / 2 - lw / 2 - 25, by + 15.5, 19, '#0a7d58', 2.1);
+        text(c, label, x + wide / 2 + 4, by + 32.5, size * 0.95, { w: 550, align: 'center', fill: '#0a7d58' });
       });
     }
     c.restore();
-    y += (h + 12) * kk;
+    y += (h + 9) * k;
   }
-  box(c, 0, 0, 393, 118, 0, '#fbfaf8'); c.fillStyle = '#e3dfd9'; c.fillRect(0, 117, 393, 1);
+  box(c, 0, 0, 393, 116, 0, '#fdfcfb'); c.fillStyle = '#e6e1da'; c.fillRect(0, 115.4, 393, 0.8);
   statusLine(c, time);
-  icon(c, 'back', 6, 69, 30, INK, 2.2);
-  c.beginPath(); c.arc(64, 84, 22, 0, 7); c.fillStyle = '#35527a'; c.fill();
-  text(c, name[0], 64, 91.5, 21, { w: 600, align: 'center', fill: '#fff' });
-  text(c, name, 97, 92, 21, { w: 600 });
-  box(c, 0, 768, 393, 84, 0, '#f6f3ee'); box(c, 16, 778, 306, 42, 21, '#fff', '#e2ddd5', 1);
-  c.beginPath(); c.arc(354, 799, 21, 0, 7); c.fillStyle = '#1daa61'; c.fill(); icon(c, 'mic', 343, 788, 22, '#fff', 2);
+  icon(c, 'chevron-left', 4, 69, 31, INK, 2.1);
+  c.beginPath(); c.arc(60, 84, 21, 0, 7); c.fillStyle = '#1d2f4d'; c.fill();
+  text(c, name.split(' ').map((w) => w[0]).slice(0, 2).join(''), 60, 90, 16.5, { w: 600, align: 'center', fill: '#fff' });
+  text(c, name, 91, 82, 19, { w: 620, track: -0.025 }); c.font = '620 19px Geist'; c.letterSpacing = '-0.475px'; const nw = c.measureText(name).width;
+  c.beginPath(); c.arc(91 + nw + 15, 75.5, 8, 0, 7); c.fillStyle = '#1d9bf0'; c.fill(); c.strokeStyle = '#fff'; c.lineWidth = 1.9; c.lineCap = c.lineJoin = 'round'; c.beginPath(); c.moveTo(91 + nw + 11.4, 75.8); c.lineTo(91 + nw + 14, 78.4); c.lineTo(91 + nw + 18.8, 73); c.stroke();
+  text(c, 'Business account', 91, 101, 14.5, { fill: '#7b7580' });
+  icon(c, 'video', 305, 72, 25, INK, 1.8); icon(c, 'phone', 349, 73, 22, INK, 1.8);
+  box(c, 0, 776, 393, 76, 0, '#f6f2ec'); icon(c, 'plus', 11, 785, 27, '#4d4852', 1.9); box(c, 46, 780, 258, 38, 19, '#fff', '#e4ded5', 1);
+  text(c, 'Message', 62, 805, 17, { fill: '#a19ba6' }); icon(c, 'camera', 315, 787, 24, '#4d4852', 1.8); icon(c, 'mic', 354, 787, 24, '#4d4852', 1.8);
   box(c, 127, 838, 139, 5, 2.5, '#000');
 }
 /** Where a beat's button sits on the screen is easiest to find by eye: phone(x, y) converts points to phone-local units. */

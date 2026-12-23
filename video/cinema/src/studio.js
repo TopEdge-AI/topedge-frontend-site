@@ -3,7 +3,8 @@
  * Built on film() from the kit. A film passes `room: silk(...)`; props come from studio(s).
  */
 import * as THREE from 'three';
-import { clamp, lerp, prog, spring, E } from '../../src/lib/time';
+import { clamp, lerp, prog, E } from '../../src/lib/time';
+import { spring } from './motion';
 import { surface, box, text, icon, INK } from './ui';
 import { slab, face, block, paper } from './objects';
 
@@ -22,7 +23,7 @@ export function studio(engine, s) {
    * A piece of interface. `draw(c, t)` paints w x h points. Pieces cast real shadows on each other.
    * glow > 1 makes light colours spill.
    */
-  const piece = ({ w, h, r = 16, d = 0.016, k, draw, back, bg = '#ffffff', edge = bg, lit = 0.8, res = 3, parent }) => {
+  const piece = ({ w, h, r = 16, d = 0.016, k, draw, back, bg = '#ffffff', edge = bg, lit = 0.93, res = 3, parent }) => {
     const g = new THREE.Group();
     const paintBg = (c) => { c.fillStyle = bg; c.fillRect(0, 0, w, h); };
     const map = canvas(w, h, res, draw.length < 2 ? (c) => { paintBg(c); draw(c); } : (c, t) => { paintBg(c); draw(c, t); }, g);
@@ -62,7 +63,7 @@ export function studio(engine, s) {
     return Object.assign(g, { body, part, k, under,
       /** Local position of a panel point. */
       at: (x, y, z = 0) => [(x - w / 2) * k, (h / 2 - y) * k, d / 2 + z],
-      open(o, extra = {}) { for (const [id, m] of Object.entries(part)) { const [x, y, z] = m.userData.home, e = typeof o === 'function' ? o(id) : o; m.position.set(x * (1 + 0.1 * e), y * (1 + 0.1 * e), z + m.userData.lift * e + (extra[id] ?? 0)); } },
+      open(o, extra = {}) { for (const [id, m] of Object.entries(part)) { const [x, y, z] = m.userData.home, e = typeof o === 'function' ? o(id) : o; m.position.set(x * (1 + 0.012 * e), y * (1 + 0.012 * e), z + m.userData.lift * e + (extra[id] ?? 0)); } },
     });
   };
 
@@ -83,6 +84,7 @@ export function studio(engine, s) {
     });
     const g = new THREE.Group(), m = new THREE.Mesh(block(w, h, d, r, Math.min(d * 0.46, 0.035)), mat);
     m.castShadow = true; g.add(m); engine.glass.push(m); (parent ?? s.stage).add(g);
+    g.userData.pane = [w, h];
     return Object.assign(g, { mat, d });
   };
 

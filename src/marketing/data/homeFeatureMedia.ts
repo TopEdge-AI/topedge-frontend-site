@@ -6,7 +6,7 @@ import pending from './filmsPending.json';
 
 /** Films whose new render is not finished yet: their slot keeps the previous film. */
 export const filmPending = (name: string) => (pending as string[]).includes(name);
-export const homeEdition = (name: string) => (filmPending(name) ? (name === 'pixel' ? 5 : 4) : 6);
+export const homeEdition = (name: string) => (filmPending(name) ? 6 : 7);
 
 export type DemoVideo = {
   src: string;
@@ -44,7 +44,7 @@ export const HOME_FILMS = {
 
 /** Hero films of the feature pages that have no home film. */
 const pageFilm = (dir: string): DemoVideo => {
-  const ed = filmPending(`${dir}/h`) ? 4 : 6;
+  const ed = filmPending(`${dir}/h`) ? 6 : 7;
   return {
     src: `/marketing/feature-clips/${dir}/h${ed}.mp4`,
     mobileSrc: `/marketing/feature-clips/${dir}/h${ed}-m.mp4`,
