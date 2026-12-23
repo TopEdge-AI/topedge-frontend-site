@@ -1,386 +1,6 @@
-/* Review wall ported from the dashboard sign-in panel (chatbot-dashboard-frontend, AuthProofWall), 22 Nov 2026. */
-.mkt-pwall {
-  position: relative;
-}
-
-.mkt-pwall__grid {
-  display: grid;
-  grid-template-columns: repeat(8, minmax(0, 1fr));
-  grid-auto-flow: dense;
-  grid-auto-rows: clamp(4.75rem, 9vw, 7rem);
-  gap: 10px;
-  margin: 0;
-  padding: 4px 0;
-  list-style: none;
-}
-
-.mkt-pwall__grid > li {
-  min-width: 0;
-}
-
-.mkt-pwall__grid > li.mkt-pwall__cell--wide {
-  grid-column: span 2;
-}
-
-.mkt-pwall-tile {
-  position: relative;
-  display: flex;
-  width: 100%;
-  height: 100%;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  border: 1px solid rgba(226, 232, 240, 0.95);
-  border-radius: 16px;
-  background: #fff;
-  color: inherit;
-  cursor: pointer;
-  transition:
-    transform var(--motion-med, 250ms) var(--ease-out-quint, cubic-bezier(0.16, 1, 0.3, 1)),
-    box-shadow var(--motion-med, 250ms) ease,
-    opacity var(--motion-med, 250ms) ease,
-    border-color var(--motion-fast, 150ms) ease;
-}
-
-.mkt-pwall-tile--filler {
-  background: rgba(241, 245, 249, 0.75);
-  border-color: transparent;
-  cursor: default;
-}
-
-.mkt-pwall-tile--customer {
-  padding: 0 10px;
-}
-
-.mkt-pwall-tile--customer img {
-  display: block;
-  max-width: 100%;
-  max-height: 30px;
-  object-fit: contain;
-  /* Merchant logos come in white and black variants; one ink keeps the row a set. */
-  filter: brightness(0) opacity(0.62);
-}
-
-.mkt-pwall-tile__initials {
-  font-size: 20px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
-
-.mkt-pwall-tile__badge {
-  position: absolute;
-  right: -4px;
-  bottom: -4px;
-  display: inline-flex;
-  width: 16px;
-  height: 16px;
-  align-items: center;
-  justify-content: center;
-  border: 1.5px solid #fff;
-  border-radius: 9999px;
-  background: #fff;
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.12);
-}
-
-.mkt-pwall-tile--violet {
-  border-color: #e9e3fd;
-  background: #f3effe;
-  color: #6d28d9;
-}
-
-.mkt-pwall-tile--peach {
-  border-color: #fde3d6;
-  background: #fff1ea;
-  color: #c2410c;
-}
-
-.mkt-pwall-tile--mint {
-  border-color: #cdf2e3;
-  background: #ecfbf4;
-  color: #047857;
-}
-
-.mkt-pwall-tile--tp {
-  border-color: #00b67a;
-  background: #00b67a;
-}
-
-.mkt-pwall--focus .mkt-pwall-tile:not(.mkt-pwall-tile--filler):not(.is-on) {
-  opacity: 0.55;
-}
-
-.mkt-pwall-tile.is-on,
-.mkt-pwall-tile:focus-visible {
-  z-index: 1;
-  transform: translateY(-2px) scale(1.08);
-  border-color: #c4b5fd;
-  box-shadow: 0 10px 22px -10px rgba(76, 29, 149, 0.45);
-  opacity: 1;
-  outline: none;
-}
-
-.mkt-pwall-card {
-  position: absolute;
-  z-index: 5;
-  width: 264px;
-  padding: 0.75rem 0.85rem 0.8rem;
-  border: 1px solid #ede9fe;
-  border-radius: 14px;
-  background: #fff;
-  box-shadow:
-    0 1px 2px rgba(15, 23, 42, 0.05),
-    0 18px 40px -16px rgba(76, 29, 149, 0.35);
-  pointer-events: none;
-  animation: mkt-pwall-card-in 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-
-.mkt-pwall-card::before {
-  content: '';
-  position: absolute;
-  left: calc(var(--arrow-x, 50%) - 6px);
-  width: 12px;
-  height: 12px;
-  border: 1px solid #ede9fe;
-  background: #fff;
-  transform: rotate(45deg);
-}
-
-.mkt-pwall-card.is-below::before {
-  top: -7px;
-  border-right: 0;
-  border-bottom: 0;
-}
-
-.mkt-pwall-card.is-above::before {
-  bottom: -7px;
-  border-top: 0;
-  border-left: 0;
-}
-
-.mkt-pwall-card.is-below {
-  --card-from: -4px;
-}
-
-.mkt-pwall-card.is-above {
-  --card-from: 4px;
-}
-
-@keyframes mkt-pwall-card-in {
-  from {
-    opacity: 0;
-    transform: translateY(var(--card-from, 4px)) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-.mkt-pwall-card__head {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-}
-
-.mkt-pwall-card__avatar,
-.mkt-pwall-card__logo {
-  display: inline-flex;
-  width: 30px;
-  height: 30px;
-  flex-shrink: 0;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #e2e8f0;
-  border-radius: 9px;
-  background: #fff;
-  font-size: 11px;
-  font-weight: 600;
-}
-
-.mkt-pwall-card__logo img {
-  max-width: 24px;
-  max-height: 16px;
-  object-fit: contain;
-  filter: brightness(0) opacity(0.62);
-}
-
-.mkt-pwall-card__name {
-  margin: 0;
-  font-size: 12.5px;
-  font-weight: 600;
-  color: #0f172a;
-}
-
-.mkt-pwall-card__src {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  margin: 0.1rem 0 0;
-  font-size: 11px;
-  color: #64748b;
-}
-
-.mkt-pwall-card__quote {
-  margin: 0.55rem 0 0;
-  font-size: 12px;
-  line-height: 1.5;
-  color: #334155;
-}
-
-.mkt-pwall-badges {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.mkt-pwall-badges img {
-  display: block;
-  height: 28px;
-  width: auto;
-  border-radius: 6px;
-  opacity: 0.92;
-  transition: opacity var(--motion-fast, 150ms) ease;
-}
-
-.mkt-pwall-badges img:hover {
-  opacity: 1;
-}
-
-@media (prefers-reduced-motion: reduce) {
-.mkt-pwall-tile,
-  .mkt-pwall-card {
-    transition: none;
-    animation: none;
-  }
-.mkt-pwall-tile.is-on,
-  .mkt-pwall-tile:focus-visible {
-    transform: none;
-  }
-}
-
-@media (max-height: 820px) {
-.mkt-pwall-badges {
-    display: none;
-  }
-}
-
-@media (max-height: 700px) {
-.mkt-pwall__grid > li:nth-child(n + 36) {
-    display: none;
-  }
-}
-
-.mkt-pwall-tile--platform svg {
-  width: 28px;
-  height: 28px;
-}
-
-.mkt-pwall-tile__badge svg {
-  width: 10px;
-  height: 10px;
-}
-
-.auth-brand__foot .mkt-pwall-badges img {
-  height: 26px;
-}
-
-@media (max-height: 820px) {
-.auth-brand__foot .mkt-pwall-badges {
-    display: flex;
-  }
-}
-
-@media (max-height: 720px) {
-.auth-brand__foot .mkt-pwall-badges {
-    display: none;
-  }
-}
-
-.mkt-pwall-card__quote {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 7;
-  overflow: hidden;
-}
-
-.mkt-pwall-tile--review,
-.mkt-pwall-tile--review.mkt-pwall-tile--violet,
-.mkt-pwall-tile--review.mkt-pwall-tile--peach,
-.mkt-pwall-tile--review.mkt-pwall-tile--mint {
-  overflow: visible;
-  border-color: rgba(226, 232, 240, 0.95);
-  background: #fff;
-}
-
-.mkt-pwall .mkt-pwall-card {
-  top: 0;
-  left: 0;
-  bottom: auto;
-  opacity: 0;
-  visibility: hidden;
-  animation: none;
-  transition:
-    transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
-    opacity 180ms ease,
-    visibility 0s linear 180ms;
-}
-
-.mkt-pwall .mkt-pwall-card.is-shown {
-  opacity: 1;
-  visibility: visible;
-  transition:
-    transform 320ms cubic-bezier(0.16, 1, 0.3, 1),
-    opacity 180ms ease,
-    visibility 0s;
-}
-
-.mkt-pwall .mkt-pwall-card::before {
-  transition: left 320ms cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.mkt-pwall-tile.mkt-pwall-tile--review,
-.mkt-pwall-tile.mkt-pwall-tile--review.is-on,
-.mkt-pwall-tile.mkt-pwall-tile--review:focus-visible {
-  border-color: transparent;
-  background: transparent;
-  box-shadow: none;
-}
-
-.mkt-pwall-tile.mkt-pwall-tile--review.is-on > div,
-.mkt-pwall-tile.mkt-pwall-tile--review:focus-visible > div {
-  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #c4b5fd, 0 10px 22px -10px rgba(76, 29, 149, 0.45);
-}
-
-@media (prefers-reduced-motion: reduce) {
-.mkt-pwall .mkt-pwall-card,
-  .mkt-pwall .mkt-pwall-card.is-shown {
-    transition: opacity 120ms ease, visibility 0s;
-  }
-}
-
-.mkt-pwall-tile--customer img,
-.mkt-pwall-card__logo img {
-  filter: none;
-}
-
-.mkt-pwall-tile--customer img[src*='delitech-color'] {
-  max-height: 40px;
-  border-radius: 10px;
-}
-
-.mkt-pwall-tile--customer img[src*='apex-color'] {
-  max-height: 42px;
-}
-
-/* Section wrapper on marketing pages (owner, 22 Nov 2026): smaller wall,
-   centred light title with the theme highlight, like the pricing heads. */
+/* Review wall: three columns of uneven cards that drift and fade out at both ends (owner, 23 Dec 2026). */
 .mkt-pwall-section {
-  width: min(100% - 2rem, 40rem);
+  width: min(100% - 2rem, 70rem);
   margin: 4rem auto 3rem;
   text-align: center;
 }
@@ -426,23 +46,52 @@
     gap: 5px;
   }
 }
+.fr .mkt-pwall-section { width: min(100%, 70rem); }
 
-/* Owner, 22 Dec 2026: a full wall. Every logo we have, larger and in its own colour, and
-   the review source sits on the face it belongs to, not in the corner of the cell. */
-.mkt-pwall-tile--customer img { max-width: 78%; max-height: 52px; }
-.mkt-pwall-tile--customer img[src*='ecom'] { max-height: 40px; border-radius: 9px; }
-.mkt-pwall-tile.mkt-pwall-tile--review { background: #f8f7fa; }
-.mkt-pwall-tile--review .mkt-pwall-tile__badge { right: calc(50% - 34px); bottom: calc(50% - 32px); width: 22px; height: 22px; }
-.mkt-pwall-tile--review .mkt-pwall-tile__badge svg { width: 13px; height: 13px; }
-.mkt-pwall-card__logo:has(img) { width: 64px; height: 40px; }
-.mkt-pwall-card__logo img { max-width: 54px; max-height: 32px; }
-.mkt-pwall-card__name { font-size: 0.9375rem; letter-spacing: -0.025em; }
-.mkt-pwall-card__src { font-size: 0.8125rem; }
-.mkt-pwall-card__quote { font-size: 0.875rem; }
-.mkt-pwall-section, .fr .mkt-pwall-section { width: min(100% - 2rem, 62rem); }
-@media (max-width: 767px) {
-  .mkt-pwall__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
-  .mkt-pwall-tile--filler { display: none; }
+.pw {
+  display: grid;
+  grid-template-columns: repeat(var(--pw-cols, 3), minmax(0, 1fr));
+  gap: 1rem;
+  height: 41rem;
+  margin-top: 2.25rem;
+  overflow: hidden;
+  text-align: left;
+  -webkit-mask-image: linear-gradient(#0000, #000 20%, #000 78%, #0000);
+  mask-image: linear-gradient(#0000, #000 20%, #000 78%, #0000);
 }
+/* The columns start at different heights, so no two cards ever line up. */
+.pw-col:nth-child(1) { margin-top: -3.5rem; }
+.pw-col:nth-child(3) { margin-top: -6.5rem; }
+.pw.is-live .pw-track { animation: pw-drift var(--pw-time) linear infinite; }
+.pw.is-live .pw-col:nth-child(2) .pw-track { animation-direction: reverse; }
+.pw:hover .pw-track { animation-play-state: paused; }
+.pw-set { display: grid; gap: 1rem; padding-bottom: 1rem; }
+@keyframes pw-drift { to { transform: translateY(-50%); } }
 
-.mkt-pwall-tile--platform > svg { width: 34px; height: 34px; }
+.pw-card {
+  margin: 0;
+  padding: 1.5rem;
+  border: 1px solid #e9e7ed;
+  border-radius: 20px;
+  background: #fff;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.pw-card:hover { border-color: #cdbdf9; box-shadow: 0 22px 40px -28px rgb(60 20 140 / 0.5); }
+.pw-card blockquote { margin: 0; color: #17131f; font-size: 1.0625rem; font-weight: 450; line-height: 1.5; letter-spacing: -0.02em; }
+.pw-card figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.25rem; }
+.pw-who { display: grid; font-size: 0.9375rem; line-height: 1.35; letter-spacing: -0.02em; color: #625e6b; }
+.pw-who b { font-weight: 600; color: #17131f; }
+.pw-card figcaption > svg { flex: none; }
+.pw-from { flex: none; width: auto; height: 34px; }
+.pw-card--logo { display: grid; place-items: center; height: 6.5rem; background: #faf9fb; }
+.pw-card--logo img { width: auto; max-width: 62%; height: auto; max-height: 48px; }
+
+@media (max-width: 700px) {
+  .pw { height: 34rem; }
+  .pw-col:nth-child(n) { margin-top: 0; }
+  .pw-card { padding: 1.2rem; }
+}
+/* No motion: the reader scrolls the wall. */
+@media (prefers-reduced-motion: reduce) {
+  .pw { overflow-y: auto; }
+}

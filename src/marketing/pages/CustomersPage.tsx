@@ -282,7 +282,7 @@ export default function CustomersPage() {
             <ProofWall
               title="More orders from WhatsApp."
               highlight="Fewer carts left behind."
-              sub="Hover any face or logo to read the published review or the brand behind it."
+              sub="Published reviews, word for word, beside the brands that use TopEdge AI."
             />
           </div>
 

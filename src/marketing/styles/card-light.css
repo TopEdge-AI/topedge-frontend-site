@@ -1,0 +1,6 @@
+/* Light that follows the pointer across a card (lib/cardLight.ts). */
+@media (hover: hover) and (pointer: fine) {
+  .is-lit:is(.fx-cells > *, .mkt-pf__cells > *, .hp-card, .hp-crm__tile, .pw-card) {
+    background-image: radial-gradient(26rem circle at var(--lx, 50%) var(--ly, 50%), rgb(139 92 246 / 0.13), rgb(139 92 246 / 0.04) 45%, transparent 70%) !important;
+  }
+}

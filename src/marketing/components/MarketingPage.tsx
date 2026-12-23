@@ -1,5 +1,7 @@
-import { ReactNode } from 'react';
+import { ReactNode, useEffect } from 'react';
 import { cn } from '@/lib/utils';
+import { lightCards } from '../lib/cardLight';
+import '../styles/card-light.css';
 
 export default function MarketingPage({
   children,
@@ -10,6 +12,7 @@ export default function MarketingPage({
   className?: string;
   fillHeight?: boolean;
 }) {
+  useEffect(lightCards, []);
   return (
     <div
       className={cn(

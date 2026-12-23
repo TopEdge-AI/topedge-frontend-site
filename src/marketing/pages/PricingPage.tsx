@@ -148,7 +148,7 @@ export default function PricingPage() {
             <ProofWall
               title="What merchants say."
               highlight="Reviews from Shopify brands, as written."
-              sub="Hover any face or logo to read the published Trustpilot or Product Hunt review behind it."
+              sub="From Trustpilot, Product Hunt and our customers, word for word."
             />
           </div>
 
