@@ -4,7 +4,7 @@ Status: waiting for review. Claude does not sign.
 
 ## What changed
 - Every page: Geist type, ink, buttons, grey closing phrase in titles, side rails, closing card with live dither.
-- 85 new 3D films replace the old feature films and clips. They go live as they finish rendering; `src/marketing/data/filmsPending.json` lists the ones still to come. The long homepage hero film is unchanged.
+- 85 new 3D films replace the old feature films and clips. The long homepage hero film is unchanged.
 - WhatsApp phone section added to warranty and chat rules.
 - Pricing: orders slider that points to the matching plan, and a Meta bill slider.
 - Homepage line changed: "Each film takes 16 seconds." is now "Each film takes a few seconds."

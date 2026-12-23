@@ -74,18 +74,18 @@
     },
     "chat-rules": {
       "page": "/features/chat-rules",
-      "src": "/marketing/feature-clips/rules/h4.mp4",
-      "poster": "/marketing/feature-clips/rules/h4-poster.jpg",
-      "duration": "PT16S",
+      "src": "/marketing/feature-clips/rules/h6.mp4",
+      "poster": "/marketing/feature-clips/rules/h6-result.jpg",
+      "duration": "PT14S",
       "uploadDate": "2026-12-22",
       "name": "WhatsApp chat routing rules for a Shopify support team",
       "description": "A silent film of TopEdge AI chat rules: the word exchange in a WhatsApp message matches a rule, the chat is assigned to the right teammate, and she replies."
     },
     "warranty": {
       "page": "/features/warranty",
-      "src": "/marketing/feature-clips/warranty/h4.mp4",
-      "poster": "/marketing/feature-clips/warranty/h4-poster.jpg",
-      "duration": "PT16S",
+      "src": "/marketing/feature-clips/warranty/h6.mp4",
+      "poster": "/marketing/feature-clips/warranty/h6-result.jpg",
+      "duration": "PT14.5S",
       "uploadDate": "2026-12-22",
       "name": "Shopify warranty registration on WhatsApp",
       "description": "A silent film of TopEdge AI warranty registration: a buyer registers a product with a code sent on WhatsApp, and the record appears in the warranty hub tied to the order."
