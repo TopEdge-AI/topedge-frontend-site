@@ -40,3 +40,10 @@ WhatsApp, Shopify, Meta and AI provider logos sit in front of those words in fea
 | Home product panels | drawn in code; people, orders and stock counts are examples |
 | Products menu | one-line descriptions, Meta Manager added |
 | Titles on every page and blog post | logos or one subject icon; words unchanged |
+
+## 23 December: backdrop, review wall, films edition 7
+| Change | Check |
+|---|---|
+| Animated silk backdrop with a pointer trail on every page | try on a laptop and a phone |
+| Review wall: 10 published reviews and 2 customer quotes in full, 12 logos, no faces; the anonymous "Consumer" review is shown as "Trustpilot reviewer" | names and quotes match socialProof.json |
+| All 85 films rendered again, calmer, with separate phone versions; same example content as the table above | watch a few on a phone |
