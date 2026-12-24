@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Sign-off: /whatsapp-app-for-shopify (Track B, Day 19, 6 Dec 2026)
 
 Findings addressed: **H10** (wrong page type for its query), **H8** (inbound links), **M19**

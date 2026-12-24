@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/whatsapp-business-api-pricing-india (Day 27, 14 Dec 2026)
 
 Type: Fix (rewrite of the pricing sections, date moved). Build: build-2.log exit 0.

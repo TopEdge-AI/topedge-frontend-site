@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/how-to-increase-repeat-customers-shopify (Day 31, New, 18 Dec 2026)
 
 - Title (50; the site adds " | TopEdge AI" only when the whole fits in 60, so no suffix here): How to Increase Repeat Customers on Shopify (2027)

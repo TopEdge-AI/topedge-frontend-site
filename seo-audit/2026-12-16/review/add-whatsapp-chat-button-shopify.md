@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/add-whatsapp-chat-button-shopify (Day 29, Fix, 16 Dec 2026)
 
 Working page. Search Console, 28 days (16 Nov to 13 Dec): 6 clicks, 269 impressions, position 8.9; 109 impressions in Google's AI features.

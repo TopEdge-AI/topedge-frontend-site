@@ -1,4 +1,4 @@
-Reviewed: ______ (name) ______ (date)   <- write this, then commit. Unsigned after 48 hours means the change is reverted.
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
 
 # Sign-off: https://topedgeai.com/pricing/meta-rates
 

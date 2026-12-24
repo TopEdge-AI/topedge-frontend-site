@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: one corrected fact on /blog/whatsapp-abandoned-cart-recovery-shopify (21 Dec 2026)
 
 Live URL: https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify
@@ -10,4 +12,4 @@ Live URL: https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify
 - Gates 5, 7 and 8: Pass.
 
 ## Owner sign-off
-Signed: ________  Date: ________
+Owner sign-off: see the first line of this file.

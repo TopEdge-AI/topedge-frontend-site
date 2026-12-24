@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/cod-to-prepaid-whatsapp-shopify-india (Day 34 Fix, 21 Dec 2026)
 
 Live URL: https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india
@@ -59,4 +61,4 @@ Build exit 0, 0 failure lines. people-first 0 flags before and after. content_qu
 10. Next step: Pass, unchanged.
 
 ## Owner sign-off
-Signed: ________  Date: ________
+Owner sign-off: see the first line of this file.

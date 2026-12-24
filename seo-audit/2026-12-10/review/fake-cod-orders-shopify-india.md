@@ -1,6 +1,8 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/how-to-stop-fake-cod-orders-shopify (new, Day 23, 10 Dec 2026; first live as /blog/fake-cod-orders-shopify-india, renamed the same day with a 301)
 
-Owner sign-off: [ ] Reviewed <name> <date>
+Owner sign-off: see the first line of this file.
 
 ## Metadata
 - Title: How to Stop Fake COD Orders on Shopify (2027) (45 characters). Renamed at the owner's request to the searched question.

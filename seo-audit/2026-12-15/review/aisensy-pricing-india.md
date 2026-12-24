@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/aisensy-pricing-india (Day 28, Fix, 15 Dec 2026)
 
 Working page (8 clicks, 1,160 impressions, position 7.1 in 28 days): small edits only.

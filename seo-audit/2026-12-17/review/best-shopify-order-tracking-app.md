@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/best-shopify-order-tracking-app (Day 30, New, 17 Dec 2026)
 
 - Title (47 + suffix = 60): Best Shopify Order Tracking App (2027): 7 Picks | TopEdge AI

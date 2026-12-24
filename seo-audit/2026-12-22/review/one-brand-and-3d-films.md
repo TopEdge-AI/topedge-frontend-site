@@ -1,6 +1,8 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: one brand on every page, new 3D films
 
-Status: waiting for review. Claude does not sign.
+Owner sign-off: see the first line of this file.
 
 ## What changed
 - Every page: Geist type, ink, buttons, grey closing phrase in titles, side rails, closing card with live dither.

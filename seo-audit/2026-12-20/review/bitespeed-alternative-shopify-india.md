@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/bitespeed-alternative-shopify-india (Day 33 Fix, 20 Dec 2026)
 
 Live URL: https://topedgeai.com/blog/bitespeed-alternative-shopify-india
@@ -59,4 +61,4 @@ fact-check.mjs on the built page: before 80 traced to sources.ts, 3 to our catal
 10. Next step: **Pass.** Start-free and App Store links tracked by the te-track loader (unchanged); /pricing linked once.
 
 ## Owner sign-off
-Signed: ________  Date: ________
+Owner sign-off: see the first line of this file.

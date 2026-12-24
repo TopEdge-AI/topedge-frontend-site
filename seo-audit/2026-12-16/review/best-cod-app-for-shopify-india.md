@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/best-cod-app-for-shopify-india (Day 29, New, 16 Dec 2026)
 
 - Title (46 + suffix = 59): Best COD App for Shopify India (2027): 7 Picks | TopEdge AI

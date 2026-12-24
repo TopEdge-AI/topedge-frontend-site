@@ -1,6 +1,8 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Sign-off: /blog/cod-to-prepaid-whatsapp-shopify-india (Day 17, 4 Dec 2026)
 
-Reviewed ______________  Date ____________
+Owner sign-off: see the first line of this file.
 
 Owner asked in chat for a post on COD to prepaid, naming updatrr.com/cod-to-prepaid-conversion
 and getgabs.com/blogs/convert-cod-orders-to-prepaid-on-whatsapp/.

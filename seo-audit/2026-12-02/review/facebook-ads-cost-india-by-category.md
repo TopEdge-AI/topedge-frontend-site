@@ -1,4 +1,4 @@
-Reviewed: ________ (name, date). Sign within 24 hours of the deploy.
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
 
 # Review: /blog/facebook-ads-cost-india-by-category (new, 2 Dec 2026, owner request)
 

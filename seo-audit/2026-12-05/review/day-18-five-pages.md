@@ -1,6 +1,8 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Day 18 sign-off, 5 December 2026
 
-Owner signs within 24 hours. Unsigned after 48 hours, revert (gate step 8).
+Owner sign-off: see the first line of this file.
 
 Volume cap: **exceeded at the owner's request in chat** ("do complete all end to end" plus the
 best-apps refine). Two rewritten posts and three smaller edits in one day instead of one.

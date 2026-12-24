@@ -1,6 +1,8 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/wati-alternative-shopify-india (Fix, Day 26, 13 Dec 2026)
 
-Owner sign-off: [ ] Reviewed <name> <date>
+Owner sign-off: see the first line of this file.
 
 ## What changed
 - Title "WATI Alternative India (2027): Shopify Cost and Switching" (57); description opens "WATI alternative India" (153). Slug kept.

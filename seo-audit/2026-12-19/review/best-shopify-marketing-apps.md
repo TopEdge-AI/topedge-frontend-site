@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/best-shopify-marketing-apps (Day 32 New, 19 Dec 2026)
 
 Calendar row 35 (rows 33 and 34 failed the gate, see questions.md). Slug from the query words, not the calendar's -india (not in the query). id 79, Comparisons, Moksh Patel.

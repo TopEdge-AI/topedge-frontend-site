@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/best-whatsapp-apps-for-shopify (Day 31, Fix, 18 Dec 2026)
 
 Fix row 32 ran today because 9.4 row 31 said "Free: ask the owner". Core update (December 2026, started 2 Dec) is still rolling out, so title, slug, H1 and the list stay as they are. Changes are facts re-read today plus the owner's #1 rule (16 Dec).

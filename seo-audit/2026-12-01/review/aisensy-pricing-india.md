@@ -1,4 +1,4 @@
-Reviewed: ________ (name, date). Sign within 24 hours of the deploy; unsigned after 48 hours means revert to the 30 Nov version (commit b01c762).
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
 
 # Review: /blog/aisensy-pricing-india (Day 14, 1 Dec 2026)
 

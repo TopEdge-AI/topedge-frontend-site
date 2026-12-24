@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Gate check: /blog/wati-pricing-india (Fix, Day 20)
 
 - Title and H1: Wati Pricing India 2027: Plans and Message Costs

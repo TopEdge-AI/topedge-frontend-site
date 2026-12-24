@@ -1,4 +1,4 @@
-Reviewed: ________ (name, date). Sign within 24 hours of the deploy; unsigned after 48 hours means remove the post (revert the Day 15 commit for blogPostsQ4.ts, sources.ts, marketing-urls.mjs and the three inbound links).
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
 
 # Review: /blog/gokwik-pricing-india (Day 15, 2 Dec 2026, new post)
 

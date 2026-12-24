@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/whatsapp-template-rejected-meta-shopify-fix (Day 32 Fix, 19 Dec 2026)
 
 Fix row 33. Page: 257 impressions @ 18.5, 0 clicks (28 days to 16 Dec). Last change 21 Oct, so the 14-day rule allows it. December 2026 core update ended about 18 Dec: title, H1 and slug kept (no ranking edit inside a week of the end); content added only where the rival read and Meta's docs show a gap.

@@ -1,7 +1,9 @@
+Approved: Moksh Patel (owner), 24 December 2026, in chat, as one approval for all 54 rows of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /pricing/meta-rates (Day 25, Fix), 12 Dec 2026
 
 Live URL: https://topedgeai.com/pricing/meta-rates
-Sign-off (owner): Reviewed ______ ______
+Owner sign-off: see the first line of this file.
 
 ## What changed
 - Title: "Meta WhatsApp Rates India 2026: ₹0.8631 & ₹0.115" → **"Meta WhatsApp Rates India & API Cost Calculator"** (47 characters, noSuffix).
