@@ -903,7 +903,7 @@ export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
     competitor:
-      'Free widget, Pro $6.99, Power Automation $79.99, Elite $159.99 per month (25 Nov 2026), in USD, on top of a per-message India rate of $0.01888',
+      'Free widget, Pro $6.99, Power Automation $79.99, Elite $159.99 per month (24 Dec 2026), in USD, on top of a per-message India rate of $0.01888',
   },
   {
     id: 'template-markup',
@@ -911,7 +911,7 @@ export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description: 'What you pay versus Meta’s own marketing rate.',
     topedge: '0% markup; Meta pass-through on flat order-based plans',
     competitor:
-      'Published rate table is 60% above Meta marketing rates (India $0.01888/msg on dondy.net, read 25 Nov 2026, against $0.0118 on Meta’s USD card, read 8 Nov 2026)',
+      'Published rate table is 60% above Meta marketing rates (India $0.01888/msg on dondy.net against $0.0118 on Meta’s USD card, both read 24 Dec 2026)',
   },
   {
     id: 'ai-llm',
@@ -961,7 +961,7 @@ export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     label: 'India / INR positioning',
     description: 'Built for Indian D2C operators.',
     topedge: 'India-first: INR pricing on topedgeai.com, COD, Meta gating',
-    competitor: 'USD plans; public languages are EN/ES/IT/PT-BR/FR/TR, not India-specific (25 Nov 2026)',
+    competitor: 'USD plans; public languages are EN/ES/IT/PT-BR/FR/TR, not India-specific (24 Dec 2026)',
   },
   {
     id: 'flow-cap',

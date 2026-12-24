@@ -53,11 +53,11 @@ const TE_PRICE = '₹1,999, ₹3,999 or ₹6,499 a month incl. GST on topedgeai.
 
 export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   interakt: {
-    updated: '2026-11-24',
+    updated: '2026-12-24',
     heroSub:
       'INR plans, COD confirmation on every plan and Meta’s rates at 0% markup, against Interakt’s USD app plans.',
     verdict:
-      'For a Shopify store in India that ships COD, TopEdge AI is the closer fit: COD confirmation on every plan from ₹1,999 a month, and Meta’s ₹0.8631 marketing rate with nothing added. Interakt suits brands that want Instagram DMs and WhatsApp in one inbox, and it has 236 App Store reviews to our none. Prices read 24 November 2026.',
+      'For a Shopify store in India that ships COD, TopEdge AI is the closer fit: COD confirmation on every plan from ₹1,999 a month, and Meta’s ₹0.8631 marketing rate with nothing added. Interakt suits brands that want Instagram DMs and WhatsApp in one inbox, and it has 246 App Store reviews to our none. Prices read 24 December 2026.',
     switchReasons: [
       {
         title: 'Rupee billing instead of dollars',
@@ -88,7 +88,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     ],
     betterPick: [
       'You want Instagram DMs and WhatsApp in one inbox: Interakt’s Growth plan includes both channels.',
-      'You want an app other Shopify merchants have already reviewed: Interakt is rated 4.3 from 236 reviews on the Shopify App Store; TopEdge AI had no reviews yet on 24 November 2026.',
+      'You want an app other Shopify merchants have already reviewed: Interakt is rated 4.3 from 246 reviews on the Shopify App Store; TopEdge AI had no reviews yet on 24 December 2026.',
       'You already run campaigns on Interakt and your COD share is small, so confirmation and COD to prepaid matter less than broadcasts.',
     ],
     priceRows: [
@@ -98,7 +98,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       { label: 'India marketing message', topedge: '₹0.8631, Meta’s rate', competitor: '₹0.958 (web Growth)' },
       { label: 'India utility message', topedge: '₹0.1150, Meta’s rate', competitor: '₹0.150 (web Growth)' },
       { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: '14 days on App Store plans' },
-      { label: 'Shopify App Store rating', topedge: 'No reviews yet', competitor: '4.3 from 236 reviews' },
+      { label: 'Shopify App Store rating', topedge: 'No reviews yet', competitor: '4.3 from 246 reviews' },
     ],
     priceNote:
       'Sources: interakt.shop/pricing (monthly and quarterly views) and apps.shopify.com/interakt-marketing. Interakt web prices are plus taxes; TopEdge AI prices include 18% GST on our site.',
@@ -117,7 +117,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'How much does Interakt cost in India?',
         answer:
-          'On 24 November 2026 Interakt’s web plans were ₹999 (Instagram only on monthly billing), ₹2,799 and ₹3,799 a month plus taxes, and its Shopify app plans were $21, $41, $51 and $99 a month in USD. Our Interakt pricing guide shows the full bill at three order volumes.',
+          'On 24 December 2026 Interakt’s web plans were ₹999 (Instagram only on monthly billing), ₹2,799 and ₹3,799 a month plus taxes, and its Shopify app plans were $21, $41, $51 and $99 a month in USD. Our Interakt pricing guide shows the full bill at three order volumes.',
       },
       {
         question: 'Does Interakt add a markup on WhatsApp messages?',
@@ -127,7 +127,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'What do Shopify merchants rate Interakt?',
         answer:
-          'Interakt was rated 4.3 from 236 reviews on the Shopify App Store on 24 November 2026. TopEdge AI had no App Store reviews yet that day, so judge it on a 14-day trial with your own orders.',
+          'Interakt was rated 4.3 from 246 reviews on the Shopify App Store on 24 December 2026. TopEdge AI had no App Store reviews yet that day, so judge it on a 14-day trial with your own orders.',
       },
       {
         question: 'Which is better for COD orders, Interakt or TopEdge AI?',
@@ -222,11 +222,11 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   aisensy: {
-    updated: '2026-11-24',
+    updated: '2026-12-24',
     heroSub:
       'Meta’s rates at 0% markup and COD confirmation on every plan, against AiSensy’s rates about 26% above Meta.',
     verdict:
-      'For a Shopify store in India that ships COD, TopEdge AI is the closer fit: Meta’s rates with nothing added, COD confirmation on every plan and COD to prepaid from Growth at ₹3,999. AiSensy is cheaper to start at ₹1,500 a month and suits broadcast-led marketing with ads built in. Prices read 24 November 2026.',
+      'For a Shopify store in India that ships COD, TopEdge AI is the closer fit: Meta’s rates with nothing added, COD confirmation on every plan and COD to prepaid from Growth at ₹3,999. AiSensy is cheaper to start at ₹1,500 a month and suits broadcast-led marketing with ads built in. Prices read 24 December 2026.',
     switchReasons: [
       {
         title: '0% markup instead of about 26%',
@@ -258,7 +258,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     betterPick: [
       'You want the lowest entry price: AiSensy Basic is ₹1,500 a month with five agent logins.',
       'Marketing is the job: AiSensy runs Click-to-WhatsApp, lead form, website traffic and sales ads from inside the product.',
-      'You want an app with reviews: AiSensy is rated 4.1 from 56 reviews on the Shopify App Store; TopEdge AI had none yet on 24 November 2026.',
+      'You want an app with reviews: AiSensy is rated 4.1 from 54 reviews on the Shopify App Store; TopEdge AI had none yet on 24 December 2026.',
     ],
     priceRows: [
       { label: 'Entry price, monthly', topedge: '₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Basic ₹1,500/mo' },
@@ -266,7 +266,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       { label: 'India marketing message', topedge: '₹0.8631, Meta’s rate', competitor: '₹1.09' },
       { label: 'India utility message', topedge: '₹0.1150, Meta’s rate', competitor: '₹0.145' },
       { label: 'Shopify', topedge: 'Shopify app, from $19/mo', competitor: 'Integration on Basic; App Store listing $1 one-time' },
-      { label: 'Shopify App Store rating', topedge: 'No reviews yet', competitor: '4.1 from 56 reviews' },
+      { label: 'Shopify App Store rating', topedge: 'No reviews yet', competitor: '4.1 from 54 reviews' },
     ],
     priceNote:
       'Sources: aisensy.com/pricing (monthly view) and apps.shopify.com/aisensy-whatsapp-marketing. TopEdge AI prices include 18% GST on our site.',
@@ -280,7 +280,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'How much does AiSensy cost per month?',
         answer:
-          'On 24 November 2026 AiSensy’s monthly plans were Basic ₹1,500, Pro ₹3,200, Premium ₹9,100 and Unlimited ₹45,000. Chatbot Flows are ₹2,500 a month extra, AI is ₹1,350 a month per 1,000 AI messages, and extra agents ₹750 each. Our AiSensy pricing guide has the full bill.',
+          'On 24 December 2026 AiSensy’s monthly plans were Basic ₹1,500, Pro ₹3,200, Premium ₹9,100 and Unlimited ₹45,000. Chatbot Flows are ₹2,500 a month extra, AI is ₹1,350 a month per 1,000 AI messages, and extra agents ₹750 each. Our AiSensy pricing guide has the full bill.',
       },
       {
         question: 'Does AiSensy mark up WhatsApp message rates?',
@@ -295,7 +295,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'What do Shopify merchants say about AiSensy?',
         answer:
-          'AiSensy was rated 4.1 from 56 reviews on the Shopify App Store on 24 November 2026: 31 five-star and 13 one-star. TopEdge AI had no App Store reviews yet, so test both on your own orders.',
+          'AiSensy was rated 4.1 from 54 reviews on the Shopify App Store on 24 December 2026: 30 five-star and 13 one-star. TopEdge AI had no App Store reviews yet, so test both on your own orders.',
       },
       {
         question: 'Is AiSensy or TopEdge AI better for COD orders?',
@@ -479,11 +479,11 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   dondy: {
-    updated: '2026-11-25',
+    updated: '2026-12-24',
     heroSub:
       'Meta’s own India rates at 0% markup against a single per-message rate 1.6 times Meta’s USD card, with plans in rupees.',
     verdict:
-      'For an Indian Shopify store that sends real message volume, TopEdge AI costs less to run: ₹1,999 a month including GST, with Meta’s ₹0.8631 marketing rate passed through at 0% markup. Dondy’s published India rate is $0.01888 a message, 1.6 times the $0.0118 on Meta’s USD card, and its automated cart recovery starts on the $79.99 Power Automation plan. Dondy is the better pick for a free WhatsApp chat button or a store that sells mainly outside India. Read 25 November 2026.',
+      'For an Indian Shopify store that sends real message volume, TopEdge AI costs less to run: ₹1,999 a month including GST, with Meta’s ₹0.8631 marketing rate passed through at 0% markup. Dondy’s published India rate is $0.01888 a message, 1.6 times the $0.0118 on Meta’s USD card, and its automated cart recovery starts on the $79.99 Power Automation plan. Dondy is the better pick for a free WhatsApp chat button or a store that sells mainly outside India. Read 24 December 2026.',
     switchReasons: [
       {
         title: 'Meta’s rate, not 1.6 times it',
@@ -491,7 +491,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       },
       {
         title: 'Automation from ₹1,999, not $79.99',
-        body: 'Dondy’s automated WhatsApp cart recovery starts on Power Automation at $79.99 a month, about ₹7,432 on its listing. TopEdge AI Launch, at ₹1,999 including GST, includes cart recovery and COD confirmation journeys.',
+        body: 'Dondy’s automated WhatsApp cart recovery starts on Power Automation at $79.99 a month, about ₹7,420 on its listing. TopEdge AI Launch, at ₹1,999 including GST, includes cart recovery and COD confirmation journeys.',
       },
       {
         title: 'Billed in rupees',
@@ -515,10 +515,10 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     betterPick: [
       'You only want a WhatsApp chat button: Dondy’s free plan has one, with unlimited conversations and prefilled messages.',
       'You sell in several countries and want the app in Spanish, Italian, Portuguese, French or Turkish.',
-      'Review history matters to you: Dondy is rated 4.9 from 828 reviews with the Built for Shopify badge (25 November 2026), and TopEdge AI has none yet.',
+      'Review history matters to you: Dondy is rated 4.9 from 839 reviews with the Built for Shopify badge (24 December 2026), and TopEdge AI has none yet.',
     ],
     priceRows: [
-      { label: 'First plan with automated cart recovery', topedge: 'Launch ₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Power Automation $79.99/mo (about ₹7,432)' },
+      { label: 'First plan with automated cart recovery', topedge: 'Launch ₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Power Automation $79.99/mo (about ₹7,420)' },
       { label: 'Low tier', topedge: 'Launch includes COD confirmation', competitor: 'Pro $6.99/mo, manual recovery only' },
       { label: 'India message rate', topedge: '₹0.8631 marketing, ₹0.1150 utility (Meta’s rates)', competitor: '$0.01888 a message, one rate' },
       { label: '10,000 marketing messages', topedge: '$118 on Meta’s USD card, or ₹8,631 on its INR card', competitor: '$188.80' },
@@ -526,7 +526,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: '7 days on paid plans' },
     ],
     priceNote:
-      'Sources: dondy.net/dondy-pricing (plans and the per-market rate table) and Dondy’s Shopify App Store listing, whose rupee figures are Shopify’s estimates. Meta’s USD card rate of $0.0118 was read on 8 November 2026. TopEdge AI prices include 18% GST on our site.',
+      'Sources: dondy.net/dondy-pricing (plans and the per-market rate table) and Dondy’s Shopify App Store listing, whose rupee figures are Shopify’s estimates. Meta’s USD card rate of $0.0118 was read on 24 December 2026. TopEdge AI prices include 18% GST on our site.',
     switchSteps: [
       { title: 'Price last month’s messages both ways', body: 'Take your message count from Dondy and multiply it by $0.01888 and by Meta’s rate. The gap is what the switch saves before plan prices.' },
       { title: 'Keep Dondy’s free button while you test', body: 'Dondy’s free plan keeps the chat button live, so the widget stays up while your journeys move to TopEdge AI.' },
@@ -537,7 +537,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'How much does Dondy cost?',
         answer:
-          'Dondy listed Free, Pro $6.99, Power Automation $79.99, Elite $159.99 and Ultimate $299 a month in US dollars on dondy.net on 25 November 2026, plus a per-message rate of $0.01888 in India. Automated abandoned cart recovery starts on Power Automation.',
+          'Dondy listed Free, Pro $6.99, Power Automation $79.99, Elite $159.99 and Ultimate $299 a month in US dollars on dondy.net on 24 December 2026, plus a per-message rate of $0.01888 in India. Automated abandoned cart recovery starts on Power Automation.',
       },
       {
         question: 'Is Dondy free?',
@@ -552,7 +552,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'What do Shopify merchants rate Dondy?',
         answer:
-          'Dondy was rated 4.9 from 828 reviews on the Shopify App Store on 25 November 2026, with the Built for Shopify badge. TopEdge AI had no App Store reviews yet that day.',
+          'Dondy was rated 4.9 from 839 reviews on the Shopify App Store on 24 December 2026, with the Built for Shopify badge. TopEdge AI had no App Store reviews yet that day.',
       },
       {
         question: 'Which is better for an Indian Shopify store, Dondy or TopEdge AI?',

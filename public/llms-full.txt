@@ -605,9 +605,9 @@ Sourcing: Prices and rates read 23 Dec 2026 on wati.io/pricing (monthly, quarter
 
 https://topedgeai.com/compare/aisensy
 
-TopEdge AI vs AiSensy for Shopify India, read 24 Nov 2026: COD confirmation and 0% Meta markup vs AiSensy’s ₹1,500 Basic and rates about 26% above Meta.
+TopEdge AI vs AiSensy for Shopify India, read 24 Dec 2026: COD confirmation and 0% Meta markup vs AiSensy’s ₹1,500 Basic and rates about 26% above Meta.
 
-Sourcing: Read 24 Nov 2026 on aisensy.com/pricing (monthly view): Basic ₹1,500, Pro ₹3,200, Premium ₹9,100, Unlimited ₹45,000; Chatbot Flows ₹2,500/mo extra; AI ₹1,350/mo per 1,000 AI messages; marketing ₹1.09, utility and service ₹0.145 (after 1,000 free service messages), about 26% above Meta’s ₹0.8631 and ₹0.1150. Shopify App Store listing: 4.1 from 56 reviews, $1 one-time charge.
+Sourcing: Read 24 Dec 2026 on aisensy.com/pricing (monthly view): Basic ₹1,500, Pro ₹3,200, Premium ₹9,100, Unlimited ₹45,000; Chatbot Flows ₹2,500/mo extra; AI ₹1,350/mo per 1,000 AI messages; marketing ₹1.09, utility and service ₹0.145 (after 1,000 free service messages), about 26% above Meta’s ₹0.8631 and ₹0.1150. Shopify App Store listing: 4.1 from 54 reviews, $1 one-time charge.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
 - AiSensy: Platform plan plus Meta conversation charges and metered AI credits; confirm the current India tier on aisensy.com, which is not fixed per order volume
@@ -616,9 +616,9 @@ Sourcing: Read 24 Nov 2026 on aisensy.com/pricing (monthly view): Basic ₹1,500
 
 https://topedgeai.com/compare/interakt
 
-TopEdge AI vs Interakt for Shopify India, read 24 Nov 2026: INR plans with COD confirmation and 0% Meta markup vs Interakt’s USD app plans and markups.
+TopEdge AI vs Interakt for Shopify India, read 24 Dec 2026: INR plans with COD confirmation and 0% Meta markup vs Interakt’s USD app plans and markups.
 
-Sourcing: Read 24 Nov 2026 on interakt.shop/pricing (monthly and quarterly views) and apps.shopify.com/interakt-marketing: web Starter ₹999 a month (Instagram only on monthly billing), Growth ₹2,799, Advanced ₹3,799, plus taxes; Growth rates ₹0.958 marketing and ₹0.150 utility; AI agents ₹3,000/mo add-on with 100 free AI messages, then ₹0.50. Shopify app: $21, $41, $51 and $99 a month in USD, 4.3 from 236 reviews; popup number capture, cart reminders to those numbers, Shopify workflow actions and AI agents listed only on Premier.
+Sourcing: Read 24 Dec 2026 on interakt.shop/pricing (monthly and quarterly views) and apps.shopify.com/interakt-marketing: web Starter ₹999 a month (Instagram only on monthly billing), Growth ₹2,799, Advanced ₹3,799, plus taxes; Growth rates ₹0.958 marketing and ₹0.150 utility; AI agents ₹3,000/mo add-on with 100 free AI messages, then ₹0.50. Shopify app: $21, $41, $51 and $99 a month in USD, 4.3 from 246 reviews; popup number capture, cart reminders to those numbers, Shopify workflow actions and AI agents listed only on Premier.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
 - Interakt: 14-day free trial. Its Shopify integration is only on its Shopify App Store plans, from ₹1,939.99 a month as Shopify’s INR estimate. Web plans: Growth ₹2,799 a month; ₹999 Starter is Instagram only on monthly billing, WhatsApp or Instagram on quarterly (₹3,499) or yearly (₹11,999) billing. Read 23 Dec 2026
@@ -671,12 +671,12 @@ Sourcing: Kanal plans read 23 December 2026 on getkanal.com/pricing: Pro €89 �
 
 https://topedgeai.com/compare/dondy
 
-TopEdge AI vs Dondy for Shopify India, read 25 Nov 2026: Meta’s ₹0.8631 rate at 0% markup vs Dondy’s $0.01888 India rate and $79.99 automation.
+TopEdge AI vs Dondy for Shopify India, read 24 Dec 2026: Meta’s ₹0.8631 rate at 0% markup vs Dondy’s $0.01888 India rate and $79.99 automation.
 
-Sourcing: Checked 25 Nov 2026: Shopify listing apps.shopify.com/dondy-marketing-ai shows Built for Shopify, 4.9★ / 828 reviews, Free widget, Pro $6.99, Power Automation $79.99 (about ₹7,432 a month as Shopify’s estimate), Elite $159.99. dondy.net/dondy-pricing also lists Advanced $14.99 and Ultimate $299 tiers and the per-market rate table (India $0.01888, 1.6× the $0.0118 on Meta’s USD rate card effective 1 Oct 2026). Surfaces disagree on agent seats (listing: 5 on Elite; site: unlimited) and on the US floor (“from $0.0158” on the listing vs North America $0.04 on the table). Dondy bills in dollars: at ₹93.92 to the dollar (ECB reference rate, 6 Nov 2026) that India row is about ₹1.77 a message against Meta’s ₹0.8631 INR rate, about ₹0.91 extra per send, or about ₹9,100 on 10,000 marketing messages. Verify both before purchase.
+Sourcing: Checked 24 Dec 2026: Shopify listing apps.shopify.com/dondy-marketing-ai shows Built for Shopify, 4.9★ / 839 reviews, Free widget, Pro $6.99, Power Automation $79.99 (about ₹7,420 a month as Shopify’s estimate), Elite $159.99. dondy.net/dondy-pricing also lists an Ultimate $299 tier and the per-market rate table (India $0.01888, 1.6× the $0.0118 on Meta’s USD rate card effective 1 Oct 2026). Surfaces disagree on agent seats (listing: 5 on Elite; site: unlimited) and on the US floor (“from $0.0158” on the listing vs North America $0.04 on the table). Dondy bills in dollars: at ₹93.92 to the dollar (ECB reference rate, 6 Nov 2026) that India row is about ₹1.77 a message against Meta’s ₹0.8631 INR rate, about ₹0.91 extra per send, or about ₹9,100 on 10,000 marketing messages. Verify both before purchase.
 
 - TopEdge AI: 14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store
-- Dondy: Free widget, Pro $6.99, Power Automation $79.99, Elite $159.99 per month (25 Nov 2026), in USD, on top of a per-message India rate of $0.01888
+- Dondy: Free widget, Pro $6.99, Power Automation $79.99, Elite $159.99 per month (24 Dec 2026), in USD, on top of a per-message India rate of $0.01888
 
 ### TopEdge AI vs Updatrr
 
@@ -1193,7 +1193,7 @@ Organic vs. paid ecommerce marketing in 2026 is not an either/or choice. Paid is
 
 ### Best WhatsApp Apps for Shopify in 2027, Priced
 
-https://topedgeai.com/blog/best-whatsapp-apps-for-shopify · published 2026-09-22 · updated 2026-12-18 · by Smit Tilva
+https://topedgeai.com/blog/best-whatsapp-apps-for-shopify · published 2026-09-22 · updated 2026-12-24 · by Smit Tilva
 
 The best WhatsApp app for Shopify depends on the job you hire it for.
 
@@ -1209,16 +1209,16 @@ The best WhatsApp app for Shopify depends on the job you hire it for.
 
 ### Best Dondy Alternative for Shopify India (2026)
 
-https://topedgeai.com/blog/dondy-alternative-shopify-india · published 2026-09-21 · updated 2026-11-08 · by Moksh Patel
+https://topedgeai.com/blog/dondy-alternative-shopify-india · published 2026-09-21 · updated 2026-12-24 · by Moksh Patel
 
-The case for a Dondy alternative is the message rate: Dondy’s published rate table charges 60% more than Meta’s own. On dondy.net (checked 8 Nov 2026) India is $0.01888 per message, 1.6× the $0.0118 on Meta’s USD rate card. In rupees that is about ₹1.77 a message at ₹93.92 to the dollar, roughly twice Meta’s ₹0.8631 INR rate. TopEdge AI is our own app: pick it if you want 0% markup, flat plans, and COD → prepaid. Full board: TopEdge AI vs Dondy .
+The case for a Dondy alternative is the message rate: Dondy’s published rate table charges 60% more than Meta’s own. On dondy.net (checked 24 Dec 2026) India is $0.01888 per message, 1.6× the $0.0118 on Meta’s USD rate card. In rupees that is about ₹1.77 a message at ₹93.92 to the dollar, roughly twice Meta’s ₹0.8631 INR rate. TopEdge AI is our own app: pick it if you want 0% markup, flat plans, and COD → prepaid. Full board: TopEdge AI vs Dondy .
 
-- **Does Dondy charge more than Meta’s own rate?** Yes. Its rate table at dondy.net/dondy-pricing lists India at $0.01888 per message against $0.0118 on Meta’s own USD rate card effective 1 October 2026, exactly 60% more, both read 8 November 2026. The same 1.6 multiple holds on the other rows we checked, such as Rest of Central & Eastern Europe at $0.1376 against Meta’s $0.086.
+- **Does Dondy charge more than Meta’s own rate?** Yes. Its rate table at dondy.net/dondy-pricing lists India at $0.01888 per message against $0.0118 on Meta’s own USD rate card effective 1 October 2026, exactly 60% more, both read 24 December 2026. The same 1.6 multiple holds on the other rows we checked, such as Rest of Central & Eastern Europe at $0.1376 against Meta’s $0.086.
 - **What do 1,000 India messages cost on Dondy’s card?** 1,000 × $0.01888 is $18.88, against $11.80 on Meta’s USD card, $7.08 more. In rupees at ₹93.92 to the dollar that is about ₹1,773, against ₹863 on Meta’s INR card, about ₹910 more, before the $79.99 Power Automation or $159.99 Elite subscription. Those plans include 1,000 one-click messages every 30 days; confirm whether that allowance replaces the rate-card charge.
 - **When is TopEdge AI the better Dondy alternative for Shopify India?** When you want 0% Meta markup, flat order-based plans and native COD to prepaid. Keep Dondy if the free widget, Klaviyo and Elite AI matter more than the rate-card markup.
-- **Is Dondy free for a Shopify store?** Partly. The free plan is a WhatsApp chat button, not messaging. Manual cart recovery and manual order confirmations start on Pro, and automated recovery with the official WhatsApp Business API starts at $79.99 a month, with the AI chatbot at $159.99. Read 25 November 2026.
-- **Does Dondy do COD confirmation for Indian stores?** Its Shopify listing names COD verification among the chat features, read 5 December 2026. What the listing does not publish is an India message rate: it shows United States rates only. Get the India figure in writing before you build a COD flow on it, because the per-message cost is the part that scales with your orders.
-- **How does Dondy's rating compare with the other WhatsApp apps for Shopify?** Dondy is rated 4.9 from 835 reviews on the Shopify App Store, 767 of them five-star, with the Built for Shopify badge, re-read 5 December 2026. That is the second-largest review count of the apps we track, behind Meta's own app at 1,021. A high score on a chat-button app is not evidence about its automation tier, which is a different product at $79.99 a month.
+- **Is Dondy free for a Shopify store?** Partly. The free plan is a WhatsApp chat button, and Dondy’s website adds 10 manual cart reminders and 10 manual order confirmations to it. More manual sending starts on Pro, and automated recovery with the official WhatsApp Business API starts at $79.99 a month, with the AI chatbot at $159.99. Read 24 December 2026.
+- **Does Dondy do COD confirmation for Indian stores?** Its Shopify listing names COD verification among the chat features, read 24 December 2026. What the listing does not publish is an India message rate: it shows United States rates only. Get the India figure in writing before you build a COD flow on it, because the per-message cost is the part that scales with your orders.
+- **How does Dondy's rating compare with the other WhatsApp apps for Shopify?** Dondy is rated 4.9 from 839 reviews on the Shopify App Store, 772 of them five-star, with the Built for Shopify badge, re-read 24 December 2026. That is the second-largest review count of the apps we track, behind Meta's own app at 1,045. A high score on a chat-button app is not evidence about its automation tier, which is a different product at $79.99 a month.
 
 ### Shopify WhatsApp Automation: India Guide (2027)
 

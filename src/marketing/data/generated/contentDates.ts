@@ -4,11 +4,11 @@
  */
 export const CONTENT_DATES = {
   /** Last edit of compare competitor data (+ feature matrix). */
-  compareTwoWay: '2026-12-23',
+  compareTwoWay: '2026-12-24',
   /** Last edit of 3-way compare page (+ feature matrix). */
-  compareThreeWay: '2026-12-23',
+  compareThreeWay: '2026-12-24',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-23',
+  blogPosts: '2026-12-24',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-23',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -31,9 +31,9 @@ export const BLOG_DATES_BY_SLUG = {
   "kanal-whatsapp-alternative-shopify": "2026-12-22",
   "how-to-choose-whatsapp-app-shopify-app-store": "2026-11-07",
   "whatsapp-business-api-pricing-india": "2026-12-14",
-  "dondy-alternative-shopify-india": "2026-11-08",
+  "dondy-alternative-shopify-india": "2026-12-24",
   "whatsapp-automation-for-shopify": "2026-12-19",
-  "best-whatsapp-apps-for-shopify": "2026-12-18",
+  "best-whatsapp-apps-for-shopify": "2026-12-24",
   "organic-vs-paid-ecommerce-marketing-2026": "2026-10-21",
   "cod-rto-benchmark-india-2026": "2026-11-29",
   "profitable-ecommerce-business-india": "2026-12-06",

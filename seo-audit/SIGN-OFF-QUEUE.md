@@ -51,6 +51,11 @@ Backlog on 19 Dec 2026: none of the review files since 30 Nov is signed. One row
 | 46 | https://topedgeai.com/compare/kanal | 2026-12-23 | `2026-12-23/review/kanal.md` | not checked |  | Day 36 facts: extra-market fee gone, 158 reviews |
 | 47 | https://topedgeai.com/compare/updatrr | 2026-12-23 | `2026-12-23/review/updatrr.md` | not checked |  | Day 36 facts: 30-day trial, 50 reviews |
 | 48 | https://topedgeai.com/compare/alternatives | 2026-12-23 | `2026-12-23/review/alternatives.md` | not checked |  | Day 36 facts: Updatrr trial, Kanal fee, Getgabs COD to prepaid. Cited in a Google AI Overview today |
+| 50 | https://topedgeai.com/compare/dondy | 2026-12-24 | `2026-12-24/review/dondy.md` | 25 (28 days) |  | Day 37: rating, rupee estimate, one withdrawn plan |
+| 51 | https://topedgeai.com/compare/interakt | 2026-12-24 | `2026-12-24/review/interakt.md` | 17 (28 days) |  | Day 37: review count only |
+| 52 | https://topedgeai.com/compare/aisensy | 2026-12-24 | `2026-12-24/review/aisensy.md` | 16 (28 days) |  | Day 37: review counts only |
+| 53 | https://topedgeai.com/blog/dondy-alternative-shopify-india | 2026-12-24 | `2026-12-24/review/dondy-alternative-shopify-india.md` | 24 (28 days) |  | Day 37: wrong claim about where Dondy is based, corrected; Interakt price fixed |
+| 54 | https://topedgeai.com/blog/best-whatsapp-apps-for-shopify | 2026-12-24 | `2026-12-24/review/best-whatsapp-apps-for-shopify.md` | 616 |  | Day 37: WATI 3.6 from 119, Getgabs plan split. Signing this also clears row 4 |
 
 ### Tier 2: quick batch clear
 

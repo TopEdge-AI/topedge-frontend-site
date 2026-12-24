@@ -26,7 +26,7 @@ const FAQS = [
   {
     question: 'Where do I find my abandoned checkouts?',
     answer:
-      'In your Shopify admin, under Orders, then Abandoned checkouts. Shopify counts a checkout as abandoned once it has been left incomplete for more than ten minutes after the customer gave their contact details.',
+      'In your Shopify admin, under Orders, then Abandoned checkouts. Shopify counts a checkout as abandoned once it has been left incomplete for more than ten minutes after the customer gave their email.',
   },
 ];
 

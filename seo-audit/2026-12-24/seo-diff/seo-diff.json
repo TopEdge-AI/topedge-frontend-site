@@ -1,0 +1,96 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-24",
+ "results": [
+  {
+   "route": "/compare/aisensy",
+   "hard": [
+    "description: \"TopEdge AI vs AiSensy for Shopify India, read 24 Nov 2026: COD confirmation and 0% Meta markup vs AiSensy’s ₹1,500 Basic and rates about 26% above Meta.\" → \"TopEdge AI vs AiSensy for Shopify India, read 24 Dec 2026: COD confirmation and 0% Meta markup vs AiSensy’s ₹1,500 Basic and rates about 26% above Meta.\"",
+    "h1: \"TopEdge AIvsAiSensy\" → \"TopEdge AI vs AiSensy\""
+   ],
+   "soft": [],
+   "words": [
+    1862,
+    1864
+   ]
+  },
+  {
+   "route": "/compare/interakt",
+   "hard": [
+    "description: \"TopEdge AI vs Interakt for Shopify India, read 24 Nov 2026: INR plans with COD confirmation and 0% Meta markup vs Interakt’s USD app plans and markups.\" → \"TopEdge AI vs Interakt for Shopify India, read 24 Dec 2026: INR plans with COD confirmation and 0% Meta markup vs Interakt’s USD app plans and markups.\"",
+    "h1: \"TopEdge AIvsInterakt\" → \"TopEdge AI vs Interakt\""
+   ],
+   "soft": [],
+   "words": [
+    2167,
+    2169
+   ]
+  },
+  {
+   "route": "/compare/dondy",
+   "hard": [
+    "description: \"TopEdge AI vs Dondy for Shopify India, read 25 Nov 2026: Meta’s ₹0.8631 rate at 0% markup vs Dondy’s $0.01888 India rate and $79.99 automation.\" → \"TopEdge AI vs Dondy for Shopify India, read 24 Dec 2026: Meta’s ₹0.8631 rate at 0% markup vs Dondy’s $0.01888 India rate and $79.99 automation.\"",
+    "h1: \"TopEdge AIvsDondy\" → \"TopEdge AI vs Dondy\""
+   ],
+   "soft": [],
+   "words": [
+    1839,
+    1836
+   ]
+  },
+  {
+   "route": "/tools/cart-recovery-calculator",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1050,
+    1049
+   ]
+  },
+  {
+   "route": "/blog/best-whatsapp-apps-for-shopify",
+   "hard": [],
+   "soft": [],
+   "words": [
+    6041,
+    6054
+   ]
+  },
+  {
+   "route": "/blog/dondy-alternative-shopify-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2022,
+    2058
+   ]
+  },
+  {
+   "route": "/whatsapp-abandoned-cart-recovery-app",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1262,
+    1262
+   ]
+  },
+  {
+   "route": "/shopify-whatsapp-order-notifications",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1824,
+    1824
+   ]
+  },
+  {
+   "route": "/shopify-whatsapp-integration",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1529,
+    1529
+   ]
+  }
+ ]
+}

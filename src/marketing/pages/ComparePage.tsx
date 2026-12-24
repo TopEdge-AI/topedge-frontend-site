@@ -239,7 +239,9 @@ export default function ComparePage({ competitor: competitorProp }: Props) {
                 TopEdge <span>AI</span>
               </span>
             </span>
-            <span className="mkt-cmp__h1-vs">vs</span>
+            {/* Real spaces, so the H1 reads "TopEdge AI vs X" as text; the flex row does not draw them. */}
+            {' '}
+            <span className="mkt-cmp__h1-vs">vs</span>{' '}
             <span className="mkt-cmp__h1-peer">
               <img src={data.logo} alt={data.logoAlt} width={28} height={28} decoding="async" />
               <span className="mkt-cmp__h1-peer-name">{data.name}</span>

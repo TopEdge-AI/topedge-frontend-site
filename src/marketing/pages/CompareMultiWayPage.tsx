@@ -151,7 +151,9 @@ export default function CompareMultiWayPage<K extends string>({
             </span>
             {peers.map((peer) => (
               <span className="mkt-cmp__h1-group" key={peer.key}>
-                <span className="mkt-cmp__h1-vs">vs</span>
+                {/* Real spaces, so the H1 reads "TopEdge AI vs X vs Y" as text; the flex row does not draw them. */}
+                {' '}
+                <span className="mkt-cmp__h1-vs">vs</span>{' '}
                 <span className="mkt-cmp__h1-peer">
                   <img src={peer.logo} alt={peer.name} width={28} height={28} decoding="async" />
                   <span className="mkt-cmp__h1-peer-name">{peer.name}</span>
