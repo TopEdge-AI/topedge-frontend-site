@@ -19,6 +19,7 @@ Read before every New page (DAILY-PROMPT 11b D3 and 12 step 7a). Add a row the d
 | rto meaning / full form | /blog/rto-meaning-ecommerce | /blog/category/cod-rto |
 | <rival> alternative (wati, aisensy, interakt, bitespeed, zoko, getgabs, kanal, dondy, updatrr, shiprocket engage) | /blog/<rival>-alternative-... | /compare/<rival> (owns "<rival> vs TopEdge AI" only; never "alternative" in its title or H1) |
 | <rival> pricing (wati, aisensy, interakt, bitespeed, gallabox, gokwik) | /blog/<rival>-pricing-india | /compare/<rival>, the rival's alternative post |
+| aisensy vs gallabox (152 impressions, 7 clicks at position 20.4, 24 Nov to 21 Dec: our best non-brand query by clicks with "aisensy pricing"; keep the comparison section accurate, add no second page) | /blog/aisensy-alternative-shopify-india | /blog/gallabox-pricing-india, /blog/aisensy-pricing-india |
 | aisensy vs wati | /compare/topedge-vs-wati-vs-aisensy | /compare/topedge-vs-wati-vs-interakt-vs-aisensy |
 | aisensy vs interakt; wati vs interakt | /compare/topedge-vs-wati-vs-interakt-vs-aisensy | /compare/topedge-vs-wati-vs-aisensy |
 | whatsapp business api pricing india | /blog/whatsapp-business-api-pricing-india | /pricing/meta-rates |

@@ -37,6 +37,7 @@ update, and at least every 3 months. Then update the "Checked" date in section 0
 
 | Source | What it gave | Checked |
 |---|---|---|
+| Spam policies, helpful content, AI features guide, AI content, core updates, and the new ranking and attribution pages (Google) | Section 20; watched daily by `tools/google-watch.mjs` | 24 Dec 2026 |
 | developers.google.com/search/docs/fundamentals/seo-starter-guide and the 183 pages it links to (two levels) | All Google rules below | 19 Dec 2026 |
 | developers.google.com/search/docs/fundamentals/ai-optimization-guide (same page as /appearance/ai-features) | Google's own AEO/GEO guidance | 19 Dec 2026 |
 | Search Central blog, 28 Aug 2026: site reputation policy update | EEA split of manual actions, from 30 Aug 2026 | 19 Dec 2026 |
@@ -792,3 +793,23 @@ Social posts are leads, not sources. Each idea was checked against Google, the s
 - **Google's AI reports** (developers.google.com/search/blog/2026/12/search-generative-ai-insights, 1 Dec 2026): clicks and CTR for AI features, AI query groups in Insights (rolling out).
 - **Not needed for Google's AI features:** llms.txt, chunking, special schema (section 2, unchanged).
 - **Not traced, do not quote:** "declarative openings +14%", "85% of mentions come from other sites", "Shopify AI orders +197%".
+
+## 20. Three more reels, Google's newest pages and the writing tools (read 24 Dec 2026)
+
+Rules that came out of this: DAILY-PROMPT v27 (sections 7a, 7.10, 11) and blog SOP Phase 9.
+
+| Reel | What it teaches | Verdict |
+|---|---|---|
+| ryandoesaiseo, instagram.com/p/DhOJu5khesi | 11 AI search terms | Already studied on 22 Dec (section 19). Now also written in plain terms in SOP 9.8 |
+| lawrenceaiseo, instagram.com/p/DhEroRokxV2 | Predictions for 2027: copied content stops working, buyers check other places, reports hide AI visits, brand and tools matter more | **Took four:** the copycat test, a monthly brand + "reviews" check, AI visits read on Mondays, tools before longer posts. **Rejected:** its example of an invented business that ranked itself first and got recommended by AI. That is manipulation |
+| build_andlift, instagram.com/p/DgsY_L_yGjK | Install a watermark remover and a humanizer skill, or build one from the StoryScope paper | **Installed two skills** for editing: `humanizer-v5` and `clean-user-facing-text`. **Not installed:** `remove-ai-marks` (strips the origin label from images) and the "rewrite everything through another model" step. The guide's own test found 0 hidden characters, and a detector still read 100% AI after both tools |
+
+### Google pages read in full
+- **Attribution and factuality in AI answers** (new, 24 Nov): answers start from ranked results, run related searches, then cite pages that support a statement. Keep important facts in text, source them, keep them current; report wrong answers with the Feedback link.
+- **Guide to AI features:** AEO and GEO are still SEO; first-hand, non-commodity content matters most; good images and video help; pages per query variation are scaled content abuse; ignore llms.txt, chunking and bought mentions.
+- **Helpful content:** effort, originality, talent or skill, and accuracy; a source link does not replace effort; moving dates or trimming content to look fresh are warning signs.
+- **Spam policies:** now also name attempts to manipulate AI answers. Products or places exchanged for links, and heavy link swaps, are link spam. Scripted rank checking breaks the policy.
+- **Ranking updates:** Google announces them on the Status Dashboard, the Search Central blog and the documentation changelog. All three have feeds; `seo-audit/tools/google-watch.mjs` reads the dashboard and the changelog.
+
+### Claude's text watermark
+Anthropic, 14 Aug 2026 (anthropic.com/news/claude-text-watermark): a pattern in word choice, no hidden characters, weaker on factual text; light edits do not remove it; the checking tool is private. Nothing found says Google uses it for ranking.
