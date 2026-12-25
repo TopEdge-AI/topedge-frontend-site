@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 25 December 2026, in chat, as one approval for rows 55 to 61 of the sign-off queue. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/best-shopify-app-for-abandoned-cart-recovery-india (25 December 2026)
 
 Factual fix in re-read batch 4 (Day 38). Only stated facts changed: no title, heading, section or link. Previous date: 22 December 2026. What each vendor page said is in `src/data/sources.ts`.
