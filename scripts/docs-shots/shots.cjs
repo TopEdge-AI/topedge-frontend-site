@@ -81,12 +81,11 @@ module.exports = {
     act: async (p) => {
       await click(btn('Create Meta template'))(p);
       await p.getByPlaceholder('Order confirmed').fill('Restock news');
-      await p.getByPlaceholder('order_confirmed').fill('restock_news').catch(() => {});
       await p.locator('textarea').first().fill('Hi {{1}}, the linen throw you looked at is back. We kept a few aside for you.');
     },
     view: [1440, 1000],
     clip: 'body',
-    marks: [(p) => p.getByPlaceholder('Order confirmed'), (p) => seen(p.locator('button, [role=combobox], select').filter({ hasText: /^Marketing/ })), 'textarea', (p) => p.getByRole('button', { name: 'Submit for review' })],
+    marks: [(p) => p.getByPlaceholder('Order confirmed'), '.mtm-kinds', '.mtm-editor', (p) => p.getByRole('button', { name: 'Submit for review' })],
   },
 
   // Campaigns
@@ -116,7 +115,11 @@ module.exports = {
   'chats-thread': { url: '/conversations', act: click(text('Rohan Iyer')), height: 900, marks: [btn('Filter'), (p) => p.locator('.app-dashboard-main button:visible').filter({ hasText: /^Reply myself$/ }).last(), (p) => p.getByPlaceholder(/Bot is replying/)] },
   'chats-reply': { url: '/conversations', act: click(text('Rohan Iyer'), 'JS:.lc-compose-takeover', 2000), height: 900, marks: [holds('Mark as done'), holds('Give back to bot'), (p) => p.getByPlaceholder(/Type a message/)] },
 
+  'chats-panel': { url: '/conversations?conversation=6b2a9e2bad02f65e50fffa96', act: click('.lc-chat-header__avatar-wrap', 1500), clip: '.lc-details', marks: ['.lc-acts', '.lc-facts__tiles', '.lc-tags', '.lc-secs'] },
+
   // Customers
+  'customer-profile': { url: '/conversations?conversation=6b2a9e2bad02f65e50fffa96', act: click('.lc-chat-header__avatar-wrap', 1200, '.lc-acts button', 2500), clip: '.c360-drawer-shell', marks: [(p) => p.getByRole('button', { name: 'Open chat' }), '.c360-summary__metrics', '.c360-caps'] },
+  'customers-consent': { url: '/audience-hub/customers', act: click(btn('Marketing Consent'), 2500), view: [1440, 1000], height: 940, marks: ['.mc-reach', '.mc-health', '.mc-words >> nth=0', '.mc-chat__you >> nth=0'] },
   'customers-list': { url: '/audience-hub/customers', height: 520, marks: [btn('Import'), btn('Marketing Consent'), btn('Filter'), btn('Columns')] },
   'customers-import': { url: '/audience-hub/customers', act: click(btn('Import')), clip: D, marks: [dboxOf('New list', 2), dboxOf('Existing list', 2)] },
   'groups-list': { url: '/audience-hub/segments', height: 520, marks: [btn('New customer group'), btn('Send campaign')] },

@@ -4099,6 +4099,10 @@
           "text": "Inside a journey"
         },
         {
+          "kind": "p",
+          "text": "New here? Press **How this page works** at the top. It plays the four moves you need, then points them out on your own journey."
+        },
+        {
           "kind": "image",
           "shot": "journey-canvas",
           "alt": "A cart recovery journey on the canvas with the list of steps on the right",
@@ -4422,6 +4426,10 @@
           "kind": "h2",
           "id": "canvas",
           "text": "The canvas"
+        },
+        {
+          "kind": "p",
+          "text": "New here? Press the **?** at the top. It plays the four moves you need, then points them out on your own flow."
         },
         {
           "kind": "image",
@@ -4754,7 +4762,30 @@
         },
         {
           "kind": "p",
-          "text": "Open it with the button at the top right. It shows their orders, carts, warranties, tags, notes and permission. Notes are for your team only."
+          "text": "Open it with the button at the top right. Notes are for your team only."
+        },
+        {
+          "kind": "image",
+          "shot": "chats-panel",
+          "alt": "A chat with the customer panel open beside it",
+          "marks": [
+            {
+              "label": "Do something",
+              "text": "Open their profile, send an email or a product, or edit their details."
+            },
+            {
+              "label": "Score and spending",
+              "text": "How likely they are to buy, and what they have spent."
+            },
+            {
+              "label": "Tags",
+              "text": "Add your own to find them later."
+            },
+            {
+              "label": "Everything else",
+              "text": "Orders, notes, journeys, campaigns, warranty and when they opted in."
+            }
+          ]
         },
         {
           "kind": "h2",
@@ -5118,7 +5149,24 @@
         },
         {
           "kind": "p",
-          "text": "Click a row to see everything: orders, carts, chats, messages, tags, and the date and place they agreed. **This is your proof if anyone asks.** You can also opt them out here."
+          "text": "Click a row to see everything that happened with that person, newest first."
+        },
+        {
+          "kind": "image",
+          "shot": "customer-profile",
+          "alt": "One customer with their orders, spending and a day by day list of what happened",
+          "marks": [
+            {
+              "label": "Open their chat"
+            },
+            {
+              "label": "In numbers"
+            },
+            {
+              "label": "More about them",
+              "text": "Orders, carts, journeys, campaigns and opt-in. **Opt-in** shows when and where they agreed. This is your proof if anyone asks."
+            }
+          ]
         },
         {
           "kind": "p",
@@ -5157,6 +5205,37 @@
             {
               "title": "Check and confirm",
               "body": "You see who will be added and who is left out, with the reason. Tick that they agreed to hear from you."
+            }
+          ]
+        },
+        {
+          "kind": "h3",
+          "id": "consent",
+          "text": "Marketing consent"
+        },
+        {
+          "kind": "p",
+          "text": "Open **Marketing Consent** to see how many people you can send offers to, and to write what they get back when they send STOP or START."
+        },
+        {
+          "kind": "image",
+          "shot": "customers-consent",
+          "alt": "Marketing Consent tab with the number of people you can send offers to and the STOP and START replies",
+          "marks": [
+            {
+              "label": "Who you can reach"
+            },
+            {
+              "label": "Keep chats in step",
+              "text": "If a chat and the block list disagree, press **Fix now**."
+            },
+            {
+              "label": "Words that stop offers",
+              "text": "Add your own, such as a word in your language."
+            },
+            {
+              "label": "Your reply",
+              "text": "Click the green bubble to change it."
             }
           ]
         },
@@ -5849,7 +5928,7 @@
             },
             {
               "label": "Message",
-              "text": "Press **+ Add variable** for a name, order number or amount."
+              "text": "Press **Customer detail** for a name, order number or amount."
             },
             {
               "label": "Submit",
@@ -9120,8 +9199,8 @@
             },
             {
               "title": "Name it and choose the category",
-              "body": "The name is for you. Choose **Utility** for messages about an order. Choose **Marketing** for offers and news.",
-              "note": "It starts on Marketing. Change it for order messages, or they cost more and need permission.",
+              "body": "The name is for you. Choose **Order updates** for messages about an order, which Meta calls Utility. Choose **Selling** for offers and news, which Meta calls Marketing.",
+              "note": "It starts on Selling. Change it for order messages, or they cost more and need permission.",
               "shot": "template-new",
               "alt": "New WhatsApp template form with a name, category, message and a phone preview",
               "marks": [
@@ -9145,7 +9224,7 @@
             },
             {
               "title": "Write the message",
-              "body": "For anything that changes, like a name or an order number, press **+ Add variable**. It shows as `{{1}}`. Then pick what fills it, and give Meta an example."
+              "body": "For anything that changes, like a name or an order number, press **Customer detail**. It shows as `{{1}}`. Then choose what fills it, and the example for Meta fills itself."
             },
             {
               "title": "Add buttons",

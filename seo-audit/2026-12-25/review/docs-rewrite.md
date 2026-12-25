@@ -2,7 +2,7 @@
 
 Owner request in chat, 25 December: new screenshots with marks, simpler words and steps, full width, and the same text in the dashboard's help window. No page was added or removed and no address changed. Every page's text really changed, so all 38 carry 25 December as their updated date.
 
-- What only we can say: 74 new screenshots of the current dashboard, taken on a sample store (no real customer in them), and steps followed in the product itself.
+- What only we can say: 77 new screenshots of the current dashboard, taken on a sample store (no real customer in them), and steps followed in the product itself.
 - Checked against: the dashboard page docs in the internal docs repo, and the running dashboard.
 - Numbers: `fact-check.mjs` over all 38 built pages found 0 untraced. Meta's India rates (₹0.8631, ₹0.1150) match the reading of 24 December in `sources.ts`.
 - Removed because the product no longer shows them: manual WhatsApp credentials, exit conditions, the old rules engine, team performance, delivery and RTO tables.
