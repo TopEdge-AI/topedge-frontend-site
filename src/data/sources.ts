@@ -189,7 +189,7 @@ export const SOURCES = {
   },
   wittelsbachMetaBenchmarks: {
     id: 'wittelsbachMetaBenchmarks',
-    url: 'https://www.wittelsbach.ai/post/meta-ads-benchmarks-for-indian-e-commerce-brands-2026',
+    url: 'https://www.wittelsbach.ai/blog/meta-ads-benchmarks-for-e-commerce-brands-2026/',
     label: 'Bach.ai’s Meta ads benchmarks for Indian ecommerce',
     publisher: 'Bach.ai',
     claim:
@@ -468,7 +468,7 @@ export const SOURCES = {
   },
   watiBillingHelp: {
     id: 'watiBillingHelp',
-    url: 'https://support.wati.io/en/articles/13168017',
+    url: 'https://support.wati.io/en/articles/13168017-how-to-update-your-company-billing-information-in-wati',
     label: 'Wati’s help centre on billing and GST',
     publisher: 'WATI',
     claim:
@@ -549,7 +549,7 @@ export const SOURCES = {
   },
   quickreplyBitespeedPricing: {
     id: 'quickreplyBitespeedPricing',
-    url: 'https://www.quickreply.ai/others/bitespeed-pricing',
+    url: 'https://www.quickreply.ai/blog/whatsapp/bitespeed-pricing',
     label: 'QuickReply’s page on Bitespeed pricing',
     publisher: 'QuickReply (a competing WhatsApp vendor)',
     claim:
@@ -1072,7 +1072,7 @@ export const SOURCES = {
     label: 'Shopify’s checkout.liquid reference',
     publisher: 'Shopify',
     claim:
-      'States "checkout.liquid is now unsupported for the Information, Shipping, and Payment checkout steps" and "checkout.liquid and additional scripts were sunset for the Thank you and Order status pages on August 28, 2025". On script tags: "Script tags were sunset on those pages on August 28, 2025 for Plus stores" and "are sunset for non-Plus stores on August 26, 2026".',
+      'States "checkout.liquid is now unsupported for the Information, Shipping, and Payment checkout steps" and "checkout.liquid and additional scripts were sunset for the Thank you and Order status pages on August 28, 2025". On script tags: "Script tags were sunset on those pages on August 28, 2025 for Plus stores" and "are sunset for non-Plus stores on August 26, 2026". WITHDRAWN 25 December 2026: this address now redirects to shopify.dev/docs/apps/build/checkout, which does not mention checkout.liquid.',
     verified: '2026-11-03',
   },
   shopifyThankYouUpgrade: {
@@ -1081,7 +1081,7 @@ export const SOURCES = {
     label: 'Shopify’s Thank you and Order status upgrade guide',
     publisher: 'Shopify',
     claim:
-      'Written in the past tense as of this reading: "August 26, 2026 was the deadline for stores on a non-Plus Shopify subscription plan to upgrade" their Thank you and Order status pages. Also states "As of August 28, 2025, the additional scripts section in the Checkout settings is view-only" and that stores on the Pause and Build plan are upgraded automatically. Mentions neither upsell apps nor post-purchase offers. On 1 December 2026 the URL 307s to the parent checkout-upgrade guide, which no longer carries these sentences; the post now cites the 3 November reading and links the parent guide.',
+      'Written in the past tense as of this reading: "August 26, 2026 was the deadline for stores on a non-Plus Shopify subscription plan to upgrade" their Thank you and Order status pages. Also states "As of August 28, 2025, the additional scripts section in the Checkout settings is view-only" and that stores on the Pause and Build plan are upgraded automatically. Mentions neither upsell apps nor post-purchase offers. On 1 December 2026 the URL 307s to the parent checkout-upgrade guide, which no longer carries these sentences; the post now cites the 3 November reading and links the parent guide. WITHDRAWN 25 December 2026: the parent guide now redirects to the general “Customizing checkout and accounts pages”, which carries none of these sentences.',
     verified: '2026-11-03',
   },
   shopifyCheckoutExtensions: {

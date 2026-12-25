@@ -2546,7 +2546,6 @@ html .mkt-nav__actions .mkt-nav__cta {
 .mkt-brandmark--shopify { width: 0.98em; height: 0.98em; margin-right: 0.1em; vertical-align: -0.12em; }
 .mkt-brandmark--meta { object-fit: contain; }
 .mkt-brandmark--app { border-radius: 24%; box-shadow: 0 0 0 1px rgb(11 9 16 / 0.08); object-fit: cover; }
-.mkt-brandmark--glyph svg { display: block; width: 100%; height: 100%; }
 /* Subject icon for a title that names no brand: a small glossy app tile. */
 .mkt-brandtile {
   display: inline-grid;
@@ -2559,7 +2558,7 @@ html .mkt-nav__actions .mkt-nav__cta {
   color: #fff;
   box-shadow: inset 0 0.03em 0 rgb(255 255 255 / 0.45), 0 0.08em 0.2em rgb(11 9 16 / 0.2);
 }
-.mkt-brandtile svg { width: 62%; height: 62%; }
+.mkt-brandtile img { display: block; width: 62%; height: 62%; max-width: none; }
 .mkt-brandtile--violet { background: linear-gradient(160deg, #a07bfa, #6424dc); }
 .mkt-brandtile--green { background: linear-gradient(160deg, #3fd68c, #0b8f56); }
 .mkt-brandtile--coral { background: linear-gradient(160deg, #ff9472, #e0492a); }

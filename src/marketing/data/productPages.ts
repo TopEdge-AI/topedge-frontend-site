@@ -286,7 +286,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       { label: 'Live Chat handoff', href: '/features' },
       { label: 'Intent detection', href: '/features/intent-detection' },
       { label: 'Chat rules', href: '/features/chat-rules' },
-      { label: 'What to automate first', href: '/blog/shopify-whatsapp-automation-what-to-automate-first' },
+      { label: 'What to automate first', href: '/blog/whatsapp-automation-for-shopify' },
     ],
     ctaTitle: 'Build your first Shopify-aware WhatsApp flow',
     ctaSub: 'Draft on a canvas that already speaks orders, SKUs, and Live Chat handoff.',

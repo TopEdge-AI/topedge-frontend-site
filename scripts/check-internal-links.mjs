@@ -104,8 +104,9 @@ function main() {
       });
     }
 
-    // href="/x" and to="/x" — internal, root-relative links only.
-    const re = /(?:href|to)=["'](\/[^"'#?\s]*)["']/g;
+    // href="/x", to="/x" and the data form href: '/x' (missed until 25 Dec 2026, when Ahrefs
+    // found a feature page linking a redirect). Internal, root-relative links only.
+    const re = /\b(?:href|to)["']?\s*[=:]\s*["'](\/[^"'#?\s]*)[^"'\s]*["']/g;
     let m;
     while ((m = re.exec(src))) {
       const url = m[1];

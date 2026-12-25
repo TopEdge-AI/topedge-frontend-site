@@ -65,6 +65,12 @@ for (const route of routes) {
   if (!fs.existsSync(f)) continue;
   const html = fs.readFileSync(f, 'utf8');
   must(/<h1[\s>]/i.test(html) || route === '/404', `${route}: prerendered file has no <h1>, so it rendered empty`);
+  // Ahrefs stops reading an H1 at the first inline <svg>: 28 pages were reported as having an
+  // empty H1 on 24 Dec 2026. Icons in a title are <img> (src/marketing/components/BrandText.tsx).
+  for (const [, inner] of html.matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi)) {
+    must(!/<svg[\s>]/i.test(inner), `${route}: inline <svg> inside the <h1>; use an <img> so crawlers read the whole title`);
+    must(inner.replace(/<[^>]+>/g, '').trim() !== '', `${route}: the <h1> has no text`);
+  }
 }
 
 // --- The catch-all target must exist -------------------------------------------

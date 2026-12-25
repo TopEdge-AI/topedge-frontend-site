@@ -3512,8 +3512,8 @@ ${faqHtml(INTERAKT_PRICING_FAQS, 'Frequently asked questions about Interakt pric
 
 <h2>GST, payment and wallet rules on Wati’s INR plans</h2>
 <ul>
-<li><strong>GST:</strong> add your GSTIN and <a href="https://support.wati.io/en/articles/13168017" target="_blank" rel="noopener noreferrer">Wati does not collect GST</a>. You pay it yourself under reverse charge. Without a GSTIN, Wati adds it to the invoice.</li>
-<li><strong>Payment:</strong> rupee plans are <a href="https://support.wati.io/en/articles/11463403-understand-payment-methods-accepted-at-wati" target="_blank" rel="noopener noreferrer">paid by credit card</a>. Wati warns that debit card renewals can fail. A bank transfer has to be made in dollars.</li>
+<li><strong>GST:</strong> add your GSTIN and <a href="https://support.wati.io/en/articles/13168017-how-to-update-your-company-billing-information-in-wati" target="_blank" rel="noopener noreferrer">Wati does not collect GST</a>. You pay it yourself under reverse charge. Without a GSTIN, Wati adds it to the invoice.</li>
+<li><strong>Payment:</strong> rupee plans are <a href="https://support.wati.io/en/articles/11463403-understanding-accepted-payment-methods-for-wati" target="_blank" rel="noopener noreferrer">paid by credit card</a>. Wati warns that debit card renewals can fail. A bank transfer has to be made in dollars.</li>
 <li><strong>Wallet:</strong> Wati asks Indian accounts to <a href="https://support.wati.io/en/articles/11462999-how-to-top-up-or-add-credits-in-wati" target="_blank" rel="noopener noreferrer">keep at least ₹500 in credits</a>. When credits run out, campaigns and automated messages stop.</li>
 <li><strong>Broadcast cap:</strong> Growth stops at 15,000 a month. Pro and Business list no limit.</li>
 <li><strong>Extra numbers:</strong> ₹2,499 a month each, on Business only.</li>
@@ -4346,7 +4346,7 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 </tbody>
 </table>
 </div>
-<p>A 3x ROAS is profitable at a 40% margin and loses money at 30%. <a href="https://www.wittelsbach.ai/post/meta-ads-benchmarks-for-indian-e-commerce-brands-2026" target="_blank" rel="noopener noreferrer">Bach.ai’s worked example</a> makes the same point: 2.4x loses money at a 35% margin.</p>
+<p>A 3x ROAS is profitable at a 40% margin and loses money at 30%. <a href="https://www.wittelsbach.ai/blog/meta-ads-benchmarks-for-e-commerce-brands-2026/" target="_blank" rel="noopener noreferrer">Bach.ai’s worked example</a> makes the same point: 2.4x loses money at a 35% margin.</p>
 <p>Use ROAS on delivered orders, not on orders placed. On a COD-heavy store the gap between the two can be a fifth of revenue or more.</p>
 
 <h2>COD-Adjusted Customer Acquisition Cost by Category in India</h2>
@@ -4390,7 +4390,7 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 
 ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cost in India')}
 
-<p class="mkt-blog-footnote">Checked 2 December 2026: <a href="https://www.facebook.com/business/ads/pricing" target="_blank" rel="noopener noreferrer">Meta’s ads pricing page</a>; <a href="https://adssarthi.com/blog/d2c-performance-marketing-benchmarks-india-2026.html" target="_blank" rel="noopener noreferrer">AdsSarthi</a> (13 May 2026); <a href="https://www.nicodigital.com/performance-marketing/meta-ads-cost-in-india-cpm-cpc-benchmarks/" target="_blank" rel="noopener noreferrer">Nico Digital</a> (13 November 2026, compiling Paid Media World, upGrowth, Vgraple and Scalify Labs); <a href="https://localiq.com/blog/facebook-advertising-benchmarks/" target="_blank" rel="noopener noreferrer">LocaliQ and WordStream</a> (23 September 2026); <a href="https://www.wittelsbach.ai/post/meta-ads-benchmarks-for-indian-e-commerce-brands-2026" target="_blank" rel="noopener noreferrer">Bach.ai</a> (2 October 2026). Dollar to rupee at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> reference rate of ₹93.92 for 6 November 2026. All benchmark ranges are third-party estimates, not TopEdge AI data.</p>
+<p class="mkt-blog-footnote">Checked 2 December 2026: <a href="https://www.facebook.com/business/ads/pricing" target="_blank" rel="noopener noreferrer">Meta’s ads pricing page</a>; <a href="https://adssarthi.com/blog/d2c-performance-marketing-benchmarks-india-2026.html" target="_blank" rel="noopener noreferrer">AdsSarthi</a> (13 May 2026); <a href="https://www.nicodigital.com/performance-marketing/meta-ads-cost-in-india-cpm-cpc-benchmarks/" target="_blank" rel="noopener noreferrer">Nico Digital</a> (13 November 2026, compiling Paid Media World, upGrowth, Vgraple and Scalify Labs); <a href="https://localiq.com/blog/facebook-advertising-benchmarks/" target="_blank" rel="noopener noreferrer">LocaliQ and WordStream</a> (23 September 2026); <a href="https://www.wittelsbach.ai/blog/meta-ads-benchmarks-for-e-commerce-brands-2026/" target="_blank" rel="noopener noreferrer">Bach.ai</a> (2 October 2026). Dollar to rupee at the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> reference rate of ₹93.92 for 6 November 2026. All benchmark ranges are third-party estimates, not TopEdge AI data.</p>
 `,
   },
   {
@@ -4748,7 +4748,7 @@ ${faqHtml(GALLABOX_PRICING_FAQS, 'Frequently asked questions about Gallabox pric
 <tr><td><strong><a href="https://apps.shopify.com/bitespeed-fb-messenger-chatbot" target="_blank" rel="noopener noreferrer">Shopify App Store</a></strong></td><td>Free to install, extra charges not listed</td><td>Yes</td></tr>
 <tr><td><strong><a href="https://www.heltar.com/blogs/bitespeed-pricing-explained-is-it-worth-it-2025-update" target="_blank" rel="noopener noreferrer">Heltar</a></strong>, September 2025</td><td>$250, $350 and $500 a month</td><td>No, a competitor</td></tr>
 <tr><td><strong><a href="https://chatmitra.com/chatmitra-vs-bitespeed/" target="_blank" rel="noopener noreferrer">ChatMitra</a></strong>, August 2026</td><td>$250 to $500 a month, AI add-ons $100 each</td><td>No, a competitor</td></tr>
-<tr><td><strong><a href="https://www.quickreply.ai/others/bitespeed-pricing" target="_blank" rel="noopener noreferrer">QuickReply</a></strong>, January 2026</td><td>$249.99 and $499.99 a month</td><td>No, a competitor</td></tr>
+<tr><td><strong><a href="https://www.quickreply.ai/blog/whatsapp/bitespeed-pricing" target="_blank" rel="noopener noreferrer">QuickReply</a></strong>, January 2026</td><td>$249.99 and $499.99 a month</td><td>No, a competitor</td></tr>
 <tr><td><strong><a href="https://www.trustradius.com/products/bitespeed/pricing" target="_blank" rel="noopener noreferrer">TrustRadius</a></strong>, undated</td><td>$249.99 and $499.99 a month</td><td>No, a directory</td></tr>
 </tbody>
 </table>

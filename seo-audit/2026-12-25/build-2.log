@@ -1,0 +1,424 @@
+
+> topedge-frontend@1.0.0 build:netlify
+> npm run check:pricing && npm run check:partner-offer && npm run check:decks && npm run check:blog && npm run check:festivals && npm run check:links && npm run check:crops && node scripts/generate-content-dates.mjs && node scripts/check-tracking.mjs && node scripts/build-static-tracker.mjs && node scripts/generate-landing-pages.mjs && node scripts/generate-sitemap.mjs && node scripts/generate-llms.mjs && node scripts/generate-partner-destinations.mjs && node scripts/generate-redirects.mjs && vite build && node build-static.js && node scripts/prerender-marketing.mjs && node scripts/stamp-date-modified.mjs && node scripts/retain-old-assets.mjs && node scripts/check-dist.mjs && node scripts/check-chunk-failure.mjs && node scripts/check-head-survives.mjs && node scripts/check-image-weight.mjs && node scripts/check-structured-data.mjs && node scripts/check-video-markup.mjs && node scripts/check-llms.mjs && node scripts/check-partner-offer.mjs --dist && node scripts/check-decks.mjs --dist
+
+
+> topedge-frontend@1.0.0 check:pricing
+> node scripts/check-catalog-drift.mjs && node scripts/check-llms-pricing.mjs
+
+✓ catalog drift check passed — FALLBACK_CATALOG prices, limits, plan names and feature flags all match https://api.topedgeai.com/api/billing/catalog
+✓ llms.txt pricing check passed — every value matches the billing catalog
+
+> topedge-frontend@1.0.0 check:partner-offer
+> node scripts/check-partner-offer.mjs
+
+✅ partner offer check passed — 20% from 1, 30% from 5, 40% from 10; 7-day check period; paid on day 1; matches live policy v1; 10 file(s) free of refund wording and emoji
+
+> topedge-frontend@1.0.0 check:decks
+> node scripts/check-decks.mjs
+
+  public · partner-program: 16 slides, PDF 4.7 MB
+  public · agency-proposal: 11 slides, PDF 3.3 MB
+✓ decks: 2 decks, slides and PDFs all present and within budget
+
+> topedge-frontend@1.0.0 check:blog
+> node scripts/check-blog-slugs.mjs && node scripts/check-blog-links.mjs && node scripts/check-blog-sources.mjs
+
+✅ BLOG_SLUGS matches the blog data (52 posts)
+✓ blog content check passed — 52 posts, budgets and internal links clean
+✓ blog source check passed — 52 posts, 97 external hosts, 222 registered primary sources, 0 em dashes
+
+> topedge-frontend@1.0.0 check:festivals
+> node scripts/check-festival-templates.mjs
+
+✓ festival templates check passed — 25 festivals, 100 templates, budgets and routes clean
+
+> topedge-frontend@1.0.0 check:links
+> node scripts/check-internal-links.mjs
+
+✅ internal links: 1641 checked (site source + docs content) — none hit a redirect, a trailing slash, the old dashboard docs host, or a missing doc page/anchor
+
+> topedge-frontend@1.0.0 check:crops
+> node scripts/make-mobile-crops.mjs --check
+
+✓ mobile crop check passed — 8 crops present and current
+✅ Wrote /Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/src/marketing/data/generated/contentDates.ts
+✅ Wrote /Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/src/marketing/data/generated/contentDates.json (52 blog lastmods)
+   compareTwoWay=2026-12-25  compareThreeWay=2026-12-25  blogPosts=2026-12-25  featurePages=2026-12-23  pricing=2026-12-23
+✅ tracking: 29 events in the catalogue, all sends match
+✅ public/te-track.js (17.1 KB, 6.9 KB gzipped)
+✅ public/whatsapp-app-for-shopify/index.html (97.5 KB)
+✅ public/whatsapp-abandoned-cart-recovery-app/index.html (80.8 KB)
+✅ public/shopify-whatsapp-order-notifications/index.html (87.1 KB)
+✅ public/rto-reduction-shopify/index.html (81.6 KB)
+✅ public/shopify-whatsapp-integration/index.html (83.8 KB)
+✅ public/lp/suite/index.html (71.7 KB)
+✅ Wrote /Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/public/sitemap.xml (163 URLs, 14 with video, truthful lastmod)
+✅ public/llms.txt (42.2 KB, 163 canonical URLs) and public/llms-full.txt (212.6 KB, 13 features, 11 boards, 52 posts, 38 docs)
+✅ public/partner-destinations.json (76 destinations: main 3, features 14, tools 6, blog 53)
+✅ Updated /Users/patelmoksh/Downloads/topedge netlify final/topedge-frontend-site-update-pricing/public/_redirects (SPA shells + soft-404; no slash 301s)
+vite v4.5.13 building for production...
+transforming...
+✓ 8005 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                                             3.22 kB │ gzip:  1.46 kB
+dist/assets/auth-redirect-320602d6.css                                                      0.43 kB │ gzip:  0.28 kB
+dist/assets/FaqAccordion-030574cc.css                                                       1.32 kB │ gzip:  0.59 kB
+dist/assets/NotFoundPage-49f003cb.css                                                       1.47 kB │ gzip:  0.66 kB
+dist/assets/BlogPost-a8345933.css                                                           1.49 kB │ gzip:  0.64 kB
+dist/assets/WatchPage-71d440af.css                                                          1.76 kB │ gzip:  0.73 kB
+dist/assets/ProofWall-a4de27f9.css                                                          2.37 kB │ gzip:  0.99 kB
+dist/assets/PartnersTermsPage-7ccad458.css                                                  2.40 kB │ gzip:  0.78 kB
+dist/assets/ServicesPage-e04bc59b.css                                                       2.54 kB │ gzip:  0.85 kB
+dist/assets/Contact-d73daea2.css                                                            2.99 kB │ gzip:  1.03 kB
+dist/assets/FeaturesPage-2d42efca.css                                                       3.44 kB │ gzip:  1.19 kB
+dist/assets/HomeCrmSurface-810ea6e4.css                                                     3.66 kB │ gzip:  1.23 kB
+dist/assets/framed-page-0103fc82.css                                                        3.85 kB │ gzip:  1.38 kB
+dist/assets/CustomersPage-294fda31.css                                                      4.28 kB │ gzip:  1.37 kB
+dist/assets/PhoneMock-86e9b3a4.css                                                          4.56 kB │ gzip:  1.45 kB
+dist/assets/calculator-f88e6cfc.css                                                         5.12 kB │ gzip:  1.52 kB
+dist/assets/MetaRatesPage-c1a7e2a8.css                                                      5.18 kB │ gzip:  1.38 kB
+dist/assets/legal-page-07dfa16f.css                                                         5.70 kB │ gzip:  1.58 kB
+dist/assets/About-f25db77e.css                                                              6.13 kB │ gzip:  2.05 kB
+dist/assets/phone-scenarios-2ac53b07.css                                                   10.03 kB │ gzip:  2.91 kB
+dist/assets/product-feature-04a0153b.css                                                   11.39 kB │ gzip:  2.91 kB
+dist/assets/pricing-42495986.css                                                           15.07 kB │ gzip:  3.57 kB
+dist/assets/IntegrationsPage-93fbb703.css                                                  15.75 kB │ gzip:  3.62 kB
+dist/assets/topic-blocks-18689af7.css                                                      17.22 kB │ gzip:  3.37 kB
+dist/assets/PartnersPage-3d85c270.css                                                      19.79 kB │ gzip:  4.62 kB
+dist/assets/TrustBand-b88a46fe.css                                                         31.41 kB │ gzip:  5.78 kB
+dist/assets/festival-templates-cb2f7020.css                                                31.94 kB │ gzip:  5.91 kB
+dist/assets/blog-85cad494.css                                                              32.67 kB │ gzip:  6.46 kB
+dist/assets/DocsPage-99f7451a.css                                                          38.41 kB │ gzip:  7.17 kB
+dist/assets/ToolFrame-563a01d4.css                                                         41.94 kB │ gzip:  7.40 kB
+dist/assets/compare-495cd8be.css                                                           59.33 kB │ gzip:  9.75 kB
+dist/assets/index-a5f089a4.css                                                            112.14 kB │ gzip: 22.22 kB
+dist/assets/chevron-left-a0811d4f.js                                                        0.13 kB │ gzip:  0.14 kB
+dist/assets/check-02df4057.js                                                               0.13 kB │ gzip:  0.14 kB
+dist/assets/play-013f5f2a.js                                                                0.13 kB │ gzip:  0.14 kB
+dist/assets/arrow-left-75b5a750.js                                                          0.16 kB │ gzip:  0.16 kB
+dist/assets/arrow-right-b09cf391.js                                                         0.16 kB │ gzip:  0.16 kB
+dist/assets/arrow-up-right-947d3b67.js                                                      0.16 kB │ gzip:  0.16 kB
+dist/assets/megaphone-83413456.js                                                           0.19 kB │ gzip:  0.18 kB
+dist/assets/pause-7c4ce582.js                                                               0.20 kB │ gzip:  0.16 kB
+dist/assets/shield-check-0221fad5.js                                                        0.20 kB │ gzip:  0.18 kB
+dist/assets/lock-4df6e670.js                                                                0.20 kB │ gzip:  0.18 kB
+dist/assets/link-2-b0cec4c9.js                                                              0.24 kB │ gzip:  0.20 kB
+dist/assets/wallet-e2e1a88e.js                                                              0.25 kB │ gzip:  0.19 kB
+dist/assets/download-d6a6b06a.js                                                            0.26 kB │ gzip:  0.21 kB
+dist/assets/workflow-a177e234.js                                                            0.26 kB │ gzip:  0.20 kB
+dist/assets/alert-triangle-7c876a5f.js                                                      0.26 kB │ gzip:  0.21 kB
+dist/assets/external-link-99073a94.js                                                       0.28 kB │ gzip:  0.23 kB
+dist/assets/shopping-cart-79a94c75.js                                                       0.28 kB │ gzip:  0.22 kB
+dist/assets/users-a8253b8a.js                                                               0.30 kB │ gzip:  0.22 kB
+dist/assets/mouse-pointer-click-6f6cb2e6.js                                                 0.31 kB │ gzip:  0.23 kB
+dist/assets/badge-check-c474b3f2.js                                                         0.31 kB │ gzip:  0.21 kB
+dist/assets/refresh-cw-5a669eb2.js                                                          0.32 kB │ gzip:  0.22 kB
+dist/assets/HomeTestimonials-0960d1e5.js                                                    0.40 kB │ gzip:  0.30 kB
+dist/assets/BrandWord-c786aa11.js                                                           0.42 kB │ gzip:  0.30 kB
+dist/assets/LoopFilm-52708a44.js                                                            0.48 kB │ gzip:  0.34 kB
+dist/assets/maximize-2-0c02fd23.js                                                          0.51 kB │ gzip:  0.31 kB
+dist/assets/CostCalculator-790a42ff.js                                                      0.53 kB │ gzip:  0.35 kB
+dist/assets/highlight-7fc885a2.js                                                           0.66 kB │ gzip:  0.40 kB
+dist/assets/HomeFilm-4d66342f.js                                                            0.76 kB │ gzip:  0.48 kB
+dist/assets/charts-c2550fdd.js                                                              0.79 kB │ gzip:  0.53 kB
+dist/assets/contentDates-52a8a793.js                                                        0.81 kB │ gzip:  0.37 kB
+dist/assets/CodConfirmationPage-ee49f70b.js                                                 0.85 kB │ gzip:  0.46 kB
+dist/assets/HomePhone-40c02bc4.js                                                           1.00 kB │ gzip:  0.51 kB
+dist/assets/FeatureDetailPage-78bedfbd.js                                                   1.12 kB │ gzip:  0.61 kB
+dist/assets/LoginRedirect-9ba97c38.js                                                       1.13 kB │ gzip:  0.62 kB
+dist/assets/partners-e297a7b7.js                                                            1.13 kB │ gzip:  0.61 kB
+dist/assets/ToolPageLayout-85f93ff7.js                                                      1.21 kB │ gzip:  0.60 kB
+dist/assets/HowItWorks-4135af23.js                                                          1.22 kB │ gzip:  0.61 kB
+dist/assets/PricingSalesCta-da23d28e.js                                                     1.23 kB │ gzip:  0.65 kB
+dist/assets/FaqAccordion-654e3c3f.js                                                        1.28 kB │ gzip:  0.66 kB
+dist/assets/homeFeatureMedia-43c62a95.js                                                    1.29 kB │ gzip:  0.57 kB
+dist/assets/SignupRedirect-9ab9b30c.js                                                      1.40 kB │ gzip:  0.75 kB
+dist/assets/NotFoundPage-a3f39fdc.js                                                        1.51 kB │ gzip:  0.78 kB
+dist/assets/HomeFeatureGrid-2901a20f.js                                                     1.57 kB │ gzip:  0.67 kB
+dist/assets/TrustBand-43b41c58.js                                                           1.67 kB │ gzip:  0.75 kB
+dist/assets/HomeClose-edc9e0cf.js                                                           1.90 kB │ gzip:  0.84 kB
+dist/assets/PriceRoll-ce186e04.js                                                           2.09 kB │ gzip:  0.95 kB
+dist/assets/blog-408bea4c.js                                                                2.36 kB │ gzip:  1.20 kB
+dist/assets/ToolsIndexPage-4dfc4fda.js                                                      2.60 kB │ gzip:  1.20 kB
+dist/assets/MarketingCtaBand-e6125be3.js                                                    2.69 kB │ gzip:  0.93 kB
+dist/assets/HomeVideos-a94ded31.js                                                          2.72 kB │ gzip:  1.14 kB
+dist/assets/compare-932a1dd9.js                                                             2.82 kB │ gzip:  1.04 kB
+dist/assets/BrandText-bc3270e7.js                                                           2.92 kB │ gzip:  1.32 kB
+dist/assets/ProofWall-412845a3.js                                                           3.44 kB │ gzip:  1.49 kB
+dist/assets/HomeShowcase-274c3a1d.js                                                        3.44 kB │ gzip:  1.51 kB
+dist/assets/PhoneMock-8331ece9.js                                                           3.54 kB │ gzip:  1.13 kB
+dist/assets/DeckViewer-6222c470.js                                                          4.91 kB │ gzip:  1.93 kB
+dist/assets/homeShowcase-5fc2906a.js                                                        4.95 kB │ gzip:  2.19 kB
+dist/assets/CompareStage-e2d3881b.js                                                        5.12 kB │ gzip:  2.01 kB
+dist/assets/WatchPage-a54bffd5.js                                                           5.28 kB │ gzip:  2.18 kB
+dist/assets/phone-scenarios-74df9b38.js                                                     5.28 kB │ gzip:  2.05 kB
+dist/assets/RtoCalculatorPage-ac16369e.js                                                   5.29 kB │ gzip:  2.30 kB
+dist/assets/HomeCrmSurface-10fb56be.js                                                      5.42 kB │ gzip:  1.79 kB
+dist/assets/featureFilms-1c0f0907.js                                                        5.68 kB │ gzip:  1.66 kB
+dist/assets/legal-page-3828f984.js                                                          5.86 kB │ gzip:  1.87 kB
+dist/assets/CartRecoveryCalculatorPage-939afe3c.js                                          6.01 kB │ gzip:  2.55 kB
+dist/assets/JourneyExamplePage-baa5a7a6.js                                                  6.09 kB │ gzip:  2.33 kB
+dist/assets/Contact-f2dc8aeb.js                                                             6.29 kB │ gzip:  2.56 kB
+dist/assets/JourneyExamplesIndexPage-acd232a9.js                                            6.63 kB │ gzip:  2.78 kB
+dist/assets/whatsappTemplates-f7de899b.js                                                   6.73 kB │ gzip:  2.31 kB
+dist/assets/features-36834c51.js                                                            6.91 kB │ gzip:  2.85 kB
+dist/assets/FestivalTemplatePage-b40bc522.js                                                7.81 kB │ gzip:  2.99 kB
+dist/assets/About-ce320287.js                                                               8.05 kB │ gzip:  3.05 kB
+dist/assets/CustomersPage-b18fd84b.js                                                       8.34 kB │ gzip:  3.04 kB
+dist/assets/CompareIndexPage-08076e7b.js                                                    8.53 kB │ gzip:  3.06 kB
+dist/assets/FramedBlocks-888e1d98.js                                                        8.54 kB │ gzip:  2.58 kB
+dist/assets/Blog-7943d064.js                                                                9.21 kB │ gzip:  2.89 kB
+dist/assets/ecommerce-automation-whatsapp-vs-email-india-bd7212f2.js                        9.45 kB │ gzip:  4.06 kB
+dist/assets/whatsapp-opt-in-shopify-india-9f57c5bf.js                                       9.50 kB │ gzip:  3.38 kB
+dist/assets/meta-whatsapp-cloud-api-shopify-templates-45dd5c36.js                           9.70 kB │ gzip:  4.04 kB
+dist/assets/PartnersTermsPage-ab9dc33f.js                                                   9.82 kB │ gzip:  3.86 kB
+dist/assets/what-is-ecommerce-automation-shopify-whatsapp-4abc7891.js                      10.04 kB │ gzip:  4.09 kB
+dist/assets/IntegrationsPage-9c89d15c.js                                                   10.31 kB │ gzip:  3.22 kB
+dist/assets/shopify-automation-checklist-whatsapp-cart-recovery-8b652dab.js                11.62 kB │ gzip:  4.84 kB
+dist/assets/calculator-11495f0d.js                                                         11.77 kB │ gzip:  4.48 kB
+dist/assets/MetaRatesPage-2c3ca3a9.js                                                      11.88 kB │ gzip:  3.94 kB
+dist/assets/getgabs-alternative-shopify-whatsapp-10ffc3f3.js                               12.36 kB │ gzip:  4.53 kB
+dist/assets/FeaturesPage-40c85f5f.js                                                       12.79 kB │ gzip:  4.68 kB
+dist/assets/whatsapp-shared-inbox-shopify-order-context-e54a4ec2.js                        13.06 kB │ gzip:  5.45 kB
+dist/assets/bitespeed-pricing-india-153e9aae.js                                            13.46 kB │ gzip:  4.62 kB
+dist/assets/ServicesPage-77b47c7a.js                                                       13.60 kB │ gzip:  5.04 kB
+dist/assets/add-whatsapp-chat-button-shopify-2eb1932e.js                                   14.02 kB │ gzip:  4.39 kB
+dist/assets/whatsapp-template-rejected-meta-shopify-fix-5613854f.js                        14.50 kB │ gzip:  5.02 kB
+dist/assets/shiprocket-engage-alternative-d8509e50.js                                      14.66 kB │ gzip:  4.55 kB
+dist/assets/kanal-whatsapp-alternative-shopify-551515b9.js                                 15.27 kB │ gzip:  5.67 kB
+dist/assets/how-to-choose-whatsapp-app-shopify-app-store-48383483.js                       15.67 kB │ gzip:  6.38 kB
+dist/assets/WhatsAppLinkGeneratorPage-026992bd.js                                          15.68 kB │ gzip:  6.00 kB
+dist/assets/rto-meaning-ecommerce-9ac684e0.js                                              15.78 kB │ gzip:  4.70 kB
+dist/assets/WhatsAppTemplatesPage-75f930fe.js                                              15.86 kB │ gzip:  5.78 kB
+dist/assets/PhoneScenarios-486b414a.js                                                     15.94 kB │ gzip:  5.92 kB
+dist/assets/ToolFinderPage-83c14c75.js                                                     16.21 kB │ gzip:  6.01 kB
+dist/assets/gallabox-pricing-india-39700ec1.js                                             16.74 kB │ gzip:  4.67 kB
+dist/assets/dondy-alternative-shopify-india-150777d7.js                                    16.75 kB │ gzip:  5.22 kB
+dist/assets/how-to-stop-fake-cod-orders-shopify-5fe6565f.js                                17.10 kB │ gzip:  5.64 kB
+dist/assets/CompareAlternativesPage-450a0148.js                                            17.52 kB │ gzip:  5.31 kB
+dist/assets/ai-whatsapp-chatbot-for-shopify-india-3a07effa.js                              18.06 kB │ gzip:  7.09 kB
+dist/assets/cod-rto-benchmark-india-2026-d3762128.js                                       18.23 kB │ gzip:  6.42 kB
+dist/assets/interakt-alternative-shopify-india-f38bf251.js                                 18.57 kB │ gzip:  5.69 kB
+dist/assets/CompareThreeWayPage-0975619f.js                                                18.58 kB │ gzip:  5.62 kB
+dist/assets/trending-products-to-sell-online-india-2026-4c983ad5.js                        18.66 kB │ gzip:  7.35 kB
+dist/assets/bitespeed-alternative-shopify-india-3b9ebb54.js                                19.32 kB │ gzip:  5.44 kB
+dist/assets/whatsapp-business-app-vs-api-shopify-75f94b86.js                               19.62 kB │ gzip:  6.06 kB
+dist/assets/facebook-ads-cost-india-by-category-5f3e0194.js                                19.75 kB │ gzip:  5.79 kB
+dist/assets/gokwik-pricing-india-9a809121.js                                               20.08 kB │ gzip:  5.85 kB
+dist/assets/organic-ecommerce-leads-short-form-video-134645cb.js                           20.09 kB │ gzip:  7.71 kB
+dist/assets/how-to-automate-ecommerce-store-india-9ae93b8a.js                              20.70 kB │ gzip:  7.76 kB
+dist/assets/FestivalTemplatesPage-15e834dd.js                                              20.86 kB │ gzip:  7.46 kB
+dist/assets/wati-alternative-shopify-india-1d77f861.js                                     20.92 kB │ gzip:  6.89 kB
+dist/assets/how-to-increase-repeat-customers-shopify-786b0381.js                           21.16 kB │ gzip:  6.33 kB
+dist/assets/wati-pricing-india-8117d2ca.js                                                 21.39 kB │ gzip:  6.49 kB
+dist/assets/interakt-pricing-india-0bea1ce1.js                                             21.59 kB │ gzip:  5.95 kB
+dist/assets/aisensy-pricing-india-f0e1a7e3.js                                              21.60 kB │ gzip:  6.46 kB
+dist/assets/zoko-alternative-shopify-india-c9cd0b7d.js                                     21.91 kB │ gzip:  7.01 kB
+dist/assets/updatrr-alternative-shopify-india-be887c21.js                                  21.98 kB │ gzip:  6.84 kB
+dist/assets/best-shopify-marketing-apps-7a726822.js                                        22.71 kB │ gzip:  6.18 kB
+dist/assets/PrivacyPolicy-8fa27f06.js                                                      23.04 kB │ gzip:  7.89 kB
+dist/assets/TermsPage-665c37bc.js                                                          23.06 kB │ gzip:  8.43 kB
+dist/assets/ComparePage-6e737bfe.js                                                        23.41 kB │ gzip:  5.83 kB
+dist/assets/organic-vs-paid-ecommerce-marketing-2026-ecb6e6f0.js                           26.59 kB │ gzip: 10.09 kB
+dist/assets/PricingPage-2fd35eb0.js                                                        26.89 kB │ gzip: 10.00 kB
+dist/assets/whatsapp-business-api-pricing-india-8de553a8.js                                27.11 kB │ gzip:  8.86 kB
+dist/assets/best-shopify-order-tracking-app-1c0a2aee.js                                    28.18 kB │ gzip:  7.24 kB
+dist/assets/best-cod-app-for-shopify-india-826b3fdc.js                                     28.92 kB │ gzip:  7.61 kB
+dist/assets/BlogPost-f93f8cca.js                                                           29.64 kB │ gzip: 10.38 kB
+dist/assets/PartnersPage-a08b5178.js                                                       29.76 kB │ gzip: 10.31 kB
+dist/assets/best-shipping-aggregators-logistics-tools-india-c5bb0830.js                    32.30 kB │ gzip:  9.08 kB
+dist/assets/JourneyCard-3b97fa05.js                                                        33.48 kB │ gzip: 10.60 kB
+dist/assets/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution-e2fa481e.js   33.54 kB │ gzip: 10.46 kB
+dist/assets/how-to-reduce-rto-with-whatsapp-cod-confirmation-d5f72289.js                   34.45 kB │ gzip: 11.73 kB
+dist/assets/profitable-ecommerce-business-india-f2630354.js                                36.61 kB │ gzip: 12.98 kB
+dist/assets/best-shopify-development-companies-india-2151d9bd.js                           36.88 kB │ gzip:  9.38 kB
+dist/assets/whatsapp-automation-for-shopify-d8aef14a.js                                    39.64 kB │ gzip: 12.25 kB
+dist/assets/ToolFrame-7e563594.js                                                          40.87 kB │ gzip: 13.89 kB
+dist/assets/cod-to-prepaid-whatsapp-shopify-india-40b26a3c.js                              42.92 kB │ gzip: 12.66 kB
+dist/assets/best-whatsapp-apps-for-shopify-860f5a09.js                                     44.79 kB │ gzip: 13.18 kB
+dist/assets/aisensy-alternative-shopify-india-777b2705.js                                  45.33 kB │ gzip: 12.73 kB
+dist/assets/shopify-seo-experts-89d3fb22.js                                                49.13 kB │ gzip: 14.24 kB
+dist/assets/whatsapp-abandoned-cart-recovery-shopify-41dffaa1.js                           50.42 kB │ gzip: 16.13 kB
+dist/assets/blogContent-10777c14.js                                                        54.46 kB │ gzip: 13.12 kB
+dist/assets/compareFeatureMatrix-cfc09b8e.js                                               55.62 kB │ gzip: 11.73 kB
+dist/assets/best-shopify-upsell-apps-d1e0a51a.js                                           68.17 kB │ gzip: 19.03 kB
+dist/assets/best-shopify-app-for-abandoned-cart-recovery-india-659424de.js                 74.59 kB │ gzip: 22.25 kB
+dist/assets/compareRefresh-ccc29a3d.js                                                     85.67 kB │ gzip: 21.53 kB
+dist/assets/ProductFeaturePage-7c765b41.js                                                 90.69 kB │ gzip: 26.49 kB
+dist/assets/animations-770f36b9.js                                                        102.61 kB │ gzip: 33.48 kB
+dist/assets/festival-templates-51cec2cf.js                                                150.24 kB │ gzip: 34.11 kB
+dist/assets/vendor-01e7466e.js                                                            189.01 kB │ gzip: 61.93 kB
+dist/assets/sources-f171c626.js                                                           213.58 kB │ gzip: 61.38 kB
+dist/assets/index-aa075f45.js                                                             229.28 kB │ gzip: 63.22 kB
+dist/assets/DocsPage-25a7dc10.js                                                          266.57 kB │ gzip: 79.14 kB
+✓ built in 11.79s
+✅ dist/signup.html created (noindex, follow · h1 + description)
+✅ dist/login.html created (noindex, follow · h1 + description)
+✅ dist/dev.html created (noindex, follow)
+✅ dist/404.html created (noindex baseline; prerender overwrites it)
+
+🔎 Prerendering 158 marketing URLs on :4179…
+   ↳ live catalog fetched for prerender (3 plans)
+  ✓ /  (h1=yes, ld=yes, head=clean)
+  ✓ /pricing  (h1=yes, ld=yes, head=clean)
+  ✓ /pricing/meta-rates  (h1=yes, ld=yes, head=clean)
+  ✓ /features  (h1=yes, ld=yes, head=clean)
+  ✓ /services  (h1=yes, ld=yes, head=clean)
+  ✓ /integrations  (h1=yes, ld=yes, head=clean)
+  ✓ /customers  (h1=yes, ld=yes, head=clean)
+  ✓ /watch/topedge-ai-demo  (h1=yes, ld=yes, head=clean)
+  ✓ /compare  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/topedge-vs-wati-vs-aisensy  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/topedge-vs-wati-vs-interakt-vs-aisensy  (h1=yes, ld=yes, head=clean)
+  ✓ /about  (h1=yes, ld=yes, head=clean)
+  ✗ /contact: SEO head img-empty-alt×1
+  ✓ /blog  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/page/2  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/page/3  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/page/4  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/page/5  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/category/comparisons: SEO head img-empty-alt×1
+  ✗ /blog/category/automation: SEO head img-empty-alt×1
+  ✗ /blog/category/cod-rto: SEO head img-empty-alt×1
+  ✓ /blog/category/meta-templates  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/category/ai-and-inbox: SEO head img-empty-alt×1
+  ✗ /blog/category/growth: SEO head img-empty-alt×1
+  ✓ /features/journeys  (h1=yes, ld=yes, head=clean)
+  ✓ /features/flow-builder  (h1=yes, ld=yes, head=clean)
+  ✓ /features/ai-brain  (h1=yes, ld=yes, head=clean)
+  ✓ /features/campaigns  (h1=yes, ld=yes, head=clean)
+  ✓ /features/analytics  (h1=yes, ld=yes, head=clean)
+  ✓ /features/meta-manager  (h1=yes, ld=yes, head=clean)
+  ✓ /features/audience-crm  (h1=yes, ld=yes, head=clean)
+  ✓ /features/chat-rules  (h1=yes, ld=yes, head=clean)
+  ✓ /features/warranty  (h1=yes, ld=yes, head=clean)
+  ✓ /features/opt-in-tools  (h1=yes, ld=yes, head=clean)
+  ✓ /features/profit-loss  (h1=yes, ld=yes, head=clean)
+  ✓ /features/intent-detection  (h1=yes, ld=yes, head=clean)
+  ✓ /features/cod-confirmation  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/wati  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/aisensy  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/interakt  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/bitespeed  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/zoko  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/getgabs  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/kanal  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/dondy  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/updatrr  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/gupshup  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/shopify-messaging  (h1=yes, ld=yes, head=clean)
+  ✓ /compare/alternatives  (h1=yes, ld=yes, head=clean)
+  ✓ /tools  (h1=yes, ld=yes, head=clean)
+  ✓ /tools/best-whatsapp-tool-for-shopify  (h1=yes, ld=yes, head=clean)
+  ✓ /tools/rto-cost-calculator  (h1=yes, ld=yes, head=clean)
+  ✗ /tools/cart-recovery-calculator: SEO head img-empty-alt×1
+  ✓ /tools/whatsapp-link-generator  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-templates  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-festival-templates  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-festival-templates/new-year  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-festival-templates/makar-sankranti-pongal  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-festival-templates/diwali  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-festival-templates/christmas  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-journey-examples  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-journey-examples/abandoned-cart-recovery  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-journey-examples/cod-confirmation  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-journey-examples/cod-to-prepaid  (h1=yes, ld=yes, head=clean)
+  ✓ /whatsapp-journey-examples/order-status-updates  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution: SEO head img-empty-alt×1
+  ✓ /blog/whatsapp-abandoned-cart-recovery-shopify  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/best-shopify-app-for-abandoned-cart-recovery-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/whatsapp-automation-for-shopify  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/best-whatsapp-apps-for-shopify  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/ecommerce-automation-whatsapp-vs-email-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/meta-whatsapp-cloud-api-shopify-templates  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/whatsapp-shared-inbox-shopify-order-context  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/shopify-automation-checklist-whatsapp-cart-recovery  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/how-to-reduce-rto-with-whatsapp-cod-confirmation: SEO head img-empty-alt×1
+  ✓ /blog/what-is-ecommerce-automation-shopify-whatsapp  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/ai-whatsapp-chatbot-for-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/zoko-alternative-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/getgabs-alternative-shopify-whatsapp  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/kanal-whatsapp-alternative-shopify  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/how-to-choose-whatsapp-app-shopify-app-store  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/whatsapp-business-api-pricing-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/dondy-alternative-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/organic-vs-paid-ecommerce-marketing-2026: SEO head img-empty-alt×1
+  ✗ /blog/cod-rto-benchmark-india-2026: SEO head img-empty-alt×1
+  ✗ /blog/profitable-ecommerce-business-india: SEO head img-empty-alt×1
+  ✓ /blog/how-to-automate-ecommerce-store-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/organic-ecommerce-leads-short-form-video  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/trending-products-to-sell-online-india-2026: SEO head img-empty-alt×1
+  ✓ /blog/wati-alternative-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/aisensy-alternative-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/interakt-alternative-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/interakt-pricing-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/wati-pricing-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/aisensy-pricing-india  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/gokwik-pricing-india: SEO head img-empty-alt×1
+  ✗ /blog/gallabox-pricing-india: SEO head img-empty-alt×1
+  ✓ /blog/bitespeed-pricing-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/how-to-stop-fake-cod-orders-shopify  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/shiprocket-engage-alternative  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/whatsapp-business-app-vs-api-shopify  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/best-cod-app-for-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/best-shopify-order-tracking-app  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/how-to-increase-repeat-customers-shopify  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/best-shopify-marketing-apps  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/facebook-ads-cost-india-by-category  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/bitespeed-alternative-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/whatsapp-template-rejected-meta-shopify-fix  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/whatsapp-opt-in-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/updatrr-alternative-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/cod-to-prepaid-whatsapp-shopify-india  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/best-shopify-upsell-apps  (h1=yes, ld=yes, head=clean)
+  ✓ /blog/shopify-seo-experts  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/rto-meaning-ecommerce: SEO head img-empty-alt×1
+  ✓ /blog/add-whatsapp-chat-button-shopify  (h1=yes, ld=yes, head=clean)
+  ✗ /blog/best-shipping-aggregators-logistics-tools-india: SEO head img-empty-alt×1
+  ✓ /blog/best-shopify-development-companies-india  (h1=yes, ld=yes, head=clean)
+  ✓ /docs  (h1=yes, ld=yes, head=clean)
+  ✗ /docs/quickstart: SEO head img-empty-alt×1
+  ✓ /docs/connect-whatsapp  (h1=yes, ld=yes, head=clean)
+  ✓ /docs/connect-shopify  (h1=yes, ld=yes, head=clean)
+  ✗ /docs/go-live-checklist: SEO head img-empty-alt×1
+  ✗ /docs/guides/abandoned-cart-recovery: SEO head img-empty-alt×1
+  ✓ /docs/guides/cod-confirmation  (h1=yes, ld=yes, head=clean)
+  ✓ /docs/guides/order-status-updates  (h1=yes, ld=yes, head=clean)
+  ✗ /docs/guides/turn-journeys-on-off: SEO head img-empty-alt×1
+  ✓ /docs/guides/create-whatsapp-template  (h1=yes, ld=yes, head=clean)
+  ✓ /docs/guides/whatsapp-broadcast  (h1=yes, ld=yes, head=clean)
+  ✓ /docs/guides/website-opt-in  (h1=yes, ld=yes, head=clean)
+  ✗ /docs/guides/shared-inbox-handover: SEO head img-empty-alt×1
+  ✗ /docs/guides/build-your-first-flow: SEO head img-empty-alt×1
+  ✗ /docs/guides/train-your-ai-brain: SEO head img-empty-alt×1
+  ✗ /docs/guides/segment-your-customers: SEO head img-empty-alt×1
+  ✗ /docs/guides/warranty-registration: SEO head img-empty-alt×1
+  ✗ /docs/reference/journeys: SEO head img-empty-alt×1
+  ✗ /docs/reference/flow-builder: SEO head img-empty-alt×1
+  ✗ /docs/reference/live-chat: SEO head img-empty-alt×1
+  ✗ /docs/reference/orders: SEO head img-empty-alt×1
+  ✗ /docs/reference/audience-crm: SEO head img-empty-alt×1
+  ✗ /docs/reference/campaigns: SEO head img-empty-alt×1
+  ✗ /docs/reference/email: SEO head img-empty-alt×1
+  ✓ /docs/reference/meta-manager  (h1=yes, ld=yes, head=clean)
+  ✗ /docs/reference/opt-in-tools: SEO head img-empty-alt×1
+  ✗ /docs/reference/ai-brain: SEO head img-empty-alt×1
+  ✗ /docs/reference/chat-rules: SEO head img-empty-alt×1
+  ✗ /docs/reference/analytics: SEO head img-empty-alt×1
+  ✗ /docs/reference/store-growth: SEO head img-empty-alt×1
+  ✓ /docs/reference/commerce  (h1=yes, ld=yes, head=clean)
+  ✗ /docs/reference/warranty-hub: SEO head img-empty-alt×1
+  ✗ /docs/reference/settings-billing: SEO head img-empty-alt×1
+  ✗ /docs/platform/whatsapp-service-window: SEO head img-empty-alt×1
+  ✗ /docs/platform/message-templates: SEO head img-empty-alt×1
+  ✗ /docs/platform/conversation-pricing: SEO head img-empty-alt×1
+  ✗ /docs/platform/limits-and-quotas: SEO head img-empty-alt×1
+  ✗ /docs/troubleshooting: SEO head img-empty-alt×1
+  ✓ /partners  (h1=yes, ld=yes, head=clean)
+  ✓ /partners/terms  (h1=yes, ld=no, head=clean)
+  ✓ /404  (h1=yes, ld=no, head=clean)
+   Critical CSS inlined on 143 pages: median 60.5 KB, max 88.6 KB
+
+✅ Prerender done: 113 ok, 45 failed

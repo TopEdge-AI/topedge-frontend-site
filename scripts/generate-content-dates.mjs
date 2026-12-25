@@ -82,7 +82,10 @@ const blogPosts = maxIso(
   isoDateFromMtime('src/data/blogPostsQ4.ts'),
 );
 const features = isoDateFromMtime('src/marketing/data/features.ts');
-const productPages = isoDateFromMtime('src/marketing/data/productPages.ts');
+// Fixed date (25 Dec 2026): this one file holds about 30 pages, so correcting one link moved
+// the date of all of them. A page whose copy changes gets its own `updated` in productPages.ts;
+// move this only when the shared copy of every feature page changes.
+const productPages = '2026-12-23';
 const billingCatalog = isoDateFromMtime('src/marketing/lib/billingCatalog.ts');
 // The published Offers and the page that presents them change independently.
 // lastmod is about the page a crawler fetches, so it follows the later of the two.
