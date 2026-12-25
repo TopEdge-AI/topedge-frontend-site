@@ -1,95 +1,38 @@
-import { useEffect, useId, useMemo, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Search, X } from 'lucide-react';
+import { Search } from 'lucide-react';
 import { cn } from '@/lib/utils';
-import { DOC_NAV, docPathFor, getDocGroup, searchDocs } from '../registry';
-import { track } from '../../lib/tracking';
+import { DOC_NAV, docPathFor } from '../registry';
 
 /**
  * Full docs tree, always in the HTML, so every page links to every other page
- * and the whole set is one crawl hop from any entry point. The search box
- * filters titles and keywords on the client; the mobile sheet reuses this.
+ * and the whole set is one crawl hop from any entry point. The phone sheet
+ * reuses it.
  */
-export default function DocsSidebar({
-  onNavigate,
-  autoFocusSearch = false,
-}: {
-  onNavigate?: () => void;
-  autoFocusSearch?: boolean;
-}) {
-  const { pathname } = useLocation();
+export default function DocsSidebar({ onNavigate, onSearch }: { onNavigate?: () => void; onSearch: () => void }) {
+  const { pathname, hash } = useLocation();
   const current = pathname.replace(/\/+$/, '') || '/docs';
-  const [query, setQuery] = useState('');
-  const results = useMemo(() => searchDocs(query, 10), [query]);
-  const inputId = useId();
-  const searching = query.trim().length > 0;
+  const tree = useRef<HTMLElement>(null);
 
-  // docs_search once the query has settled for a second, so typing is one event.
+  // Keep the open page in view inside the sidebar's own scroll.
   useEffect(() => {
-    const q = query.trim();
-    if (q.length < 2) return undefined;
-    const t = window.setTimeout(() => track('docs_search', { query: q.slice(0, 80), results_count: results.length }), 1000);
-    return () => window.clearTimeout(t);
-  }, [query, results.length]);
+    const link = tree.current?.querySelector<HTMLElement>('[aria-current="page"]');
+    const box = link?.closest<HTMLElement>('[data-docs-scroll]');
+    if (!link || !box) return;
+    const a = link.getBoundingClientRect();
+    const b = box.getBoundingClientRect();
+    if (a.top < b.top + 120 || a.bottom > b.bottom - 40) box.scrollTop += a.top - b.top - b.height / 3;
+  }, [current]);
 
   return (
     <div className="docs-nav">
-      <div className="docs-search" role="search">
-        <label htmlFor={inputId} className="docs-search__label">
-          Search docs
-        </label>
-        <Search size={15} className="docs-search__icon" aria-hidden />
-        <input
-          id={inputId}
-          type="search"
-          className="docs-search__input"
-          placeholder="Search docs"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Escape') setQuery('');
-          }}
-          autoComplete="off"
-          spellCheck={false}
-          autoFocus={autoFocusSearch}
-        />
-        {searching ? (
-          <button type="button" className="docs-search__clear" onClick={() => setQuery('')} aria-label="Clear search">
-            <X size={14} aria-hidden />
-          </button>
-        ) : null}
-      </div>
+      <button type="button" className="docs-search" onClick={onSearch}>
+        <Search size={15} aria-hidden />
+        <span>Search the docs</span>
+        <kbd aria-hidden>/</kbd>
+      </button>
 
-      {searching ? (
-        <div className="docs-search__results" aria-live="polite">
-          {results.length ? (
-            <ul>
-              {results.map((article) => {
-                const href = docPathFor(article.slug);
-                return (
-                  <li key={href}>
-                    <Link
-                      to={href}
-                      className="docs-search__hit"
-                      onClick={() => {
-                        setQuery('');
-                        onNavigate?.();
-                      }}
-                    >
-                      <span className="docs-search__hit-title">{article.navLabel}</span>
-                      <span className="docs-search__hit-group">{getDocGroup(article.group)?.label}</span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          ) : (
-            <p className="docs-search__empty">No pages match “{query.trim()}”.</p>
-          )}
-        </div>
-      ) : null}
-
-      <nav className={cn('docs-nav__tree', searching && 'is-hidden')} aria-label="Documentation">
+      <nav className="docs-nav__tree" aria-label="Documentation" ref={tree}>
         {DOC_NAV.map((group) => (
           <section key={group.id} className="docs-nav__group">
             <p className="docs-nav__label">{group.label}</p>
@@ -107,6 +50,21 @@ export default function DocsSidebar({
                     >
                       {article.navLabel}
                     </Link>
+                    {article.sections?.length ? (
+                      <ul className="docs-nav__sub">
+                        {article.sections.map((s) => (
+                          <li key={s.id}>
+                            <Link
+                              to={`${href}#${s.id}`}
+                              onClick={onNavigate}
+                              className={cn('docs-nav__link', active && hash === `#${s.id}` && 'is-here')}
+                            >
+                              {s.label}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
                   </li>
                 );
               })}

@@ -61,44 +61,44 @@ Setup guides and screen-by-screen reference, written for the person running the 
 ### Get started
 
 - [TopEdge AI Documentation: Setup Guides and Reference](https://topedgeai.com/docs): Guides and reference for running WhatsApp automation on Shopify with TopEdge AI, setup, journeys, cart recovery, COD confirmation, templates and billing.
-- [Quickstart: WhatsApp automation for Shopify](https://topedgeai.com/docs/quickstart): Go live with TopEdge AI in about 30 minutes: connect Shopify and WhatsApp, approve an order template, publish one journey and send yourself a test message.
-- [Connect WhatsApp Cloud API to TopEdge AI](https://topedgeai.com/docs/connect-whatsapp): Connect your WhatsApp Business Account to TopEdge AI: embedded Meta signup, the messages webhook, permanent access tokens and fixing a dropped channel.
-- [Connect Shopify to TopEdge AI](https://topedgeai.com/docs/connect-shopify): Install the TopEdge AI Shopify app, understand the permissions it asks for, verify that orders sync, and fix a store stuck on Reconnect.
+- [Quickstart: WhatsApp automation for Shopify](https://topedgeai.com/docs/quickstart): Go live with TopEdge AI in about 30 minutes: connect Shopify and WhatsApp, get one order template approved, publish a journey and send yourself a test.
+- [Connect WhatsApp Cloud API to TopEdge AI](https://topedgeai.com/docs/connect-whatsapp): Connect your WhatsApp Business number to TopEdge AI: sign in with Meta, keep using the app on the same number, test it, and fix a dropped connection.
+- [Connect Shopify to TopEdge AI](https://topedgeai.com/docs/connect-shopify): Install the TopEdge AI Shopify app, see what each permission is for, check that orders and products come in, and fix a store that asks to reconnect.
 - [Go-live checklist before real customers](https://topedgeai.com/docs/go-live-checklist): The checks to run before TopEdge AI messages real customers: connections, approved templates, live journeys, consent, tracking and an end-to-end test.
 
 ### How-to guides
 
-- [Set up WhatsApp abandoned cart recovery](https://topedgeai.com/docs/guides/abandoned-cart-recovery): Turn on WhatsApp abandoned cart recovery for your Shopify store: check carts arrive with a phone number, approve three templates and publish the journey.
-- [Confirm COD orders on WhatsApp to cut RTO](https://topedgeai.com/docs/guides/cod-confirmation): Confirm cash-on-delivery orders on WhatsApp with button replies, cancel unconfirmed ones, and offer a prepaid switch to cut return-to-origin losses.
-- [Send Shopify order updates on WhatsApp](https://topedgeai.com/docs/guides/order-status-updates): Automate order confirmed, shipped, out for delivery and delivered messages on WhatsApp, and understand which Shopify event maps to which journey trigger.
-- [Turn a WhatsApp journey on or off](https://topedgeai.com/docs/guides/turn-journeys-on-off): How to publish a journey in TopEdge AI so it starts sending, check that it is live, stop it with the Live switch, and edit a journey that is running.
+- [Set up WhatsApp abandoned cart recovery](https://topedgeai.com/docs/guides/abandoned-cart-recovery): Turn on WhatsApp abandoned cart recovery for your Shopify store: check that carts arrive with a phone number, get three templates approved and publish.
+- [Confirm COD orders on WhatsApp to cut RTO](https://topedgeai.com/docs/guides/cod-confirmation): Confirm cash on delivery orders on WhatsApp with one tap, hold the order until they answer, cancel the ones nobody wants and offer online payment.
+- [Send Shopify order updates on WhatsApp](https://topedgeai.com/docs/guides/order-status-updates): Send order confirmed, shipped, out for delivery and delivered messages on WhatsApp by themselves, and see which Shopify event starts which journey.
+- [Turn a WhatsApp journey on or off](https://topedgeai.com/docs/guides/turn-journeys-on-off): How to turn a WhatsApp journey on or off in TopEdge AI: publish it once, then use the Live switch to stop it and start it again. What drafts do.
 - [Create a WhatsApp template and get it approved](https://topedgeai.com/docs/guides/create-whatsapp-template): Create a WhatsApp message template in TopEdge AI, choose the right category, add variables and buttons, submit it to Meta and fix a rejection.
-- [Send a WhatsApp broadcast that is Meta-safe](https://topedgeai.com/docs/guides/whatsapp-broadcast): Send a promotional WhatsApp broadcast to a consented segment: pick the audience, use an approved Marketing template, pass preflight, and read the results.
-- [Collect WhatsApp opt-in on your storefront](https://topedgeai.com/docs/guides/website-opt-in): Add a popup, spin wheel or WhatsApp widget to your Shopify store, write consent wording that holds up, and confirm leads land in Audience.
-- [Run a shared WhatsApp inbox with your team](https://topedgeai.com/docs/guides/shared-inbox-handover): Work a shared WhatsApp inbox: take a conversation over from the bot, reply inside and outside the 24-hour window, assign to a teammate and release it back.
-- [Build a WhatsApp welcome menu with Flow Builder](https://topedgeai.com/docs/guides/build-your-first-flow): Build and publish a WhatsApp bot menu that answers order, shipping and returns questions, and hands over to a human agent when it cannot help.
-- [Train the AI to answer customer questions](https://topedgeai.com/docs/guides/train-your-ai-brain): Add your own AI key, load store knowledge, train intents on real customer phrases, and test confidence before letting the AI reply to customers.
-- [Segment Shopify customers for WhatsApp](https://topedgeai.com/docs/guides/segment-your-customers): Build dynamic customer segments from order history, spend, tags and consent, then launch a WhatsApp or email campaign straight from the segment.
-- [Run digital warranty registration on WhatsApp](https://topedgeai.com/docs/guides/warranty-registration): Set up warranty batches, share a mobile registration portal with WhatsApp OTP, and move claims through approved, shipped or rejected with auto updates.
+- [Send a WhatsApp broadcast that is Meta-safe](https://topedgeai.com/docs/guides/whatsapp-broadcast): Send a WhatsApp broadcast to customers who agreed to it: choose the group, pick an approved Marketing template, check the cost, send it and read the results.
+- [Collect WhatsApp opt-in on your storefront](https://topedgeai.com/docs/guides/website-opt-in): Add a popup, spin wheel or WhatsApp button to your Shopify store, word the permission clearly, switch it on in your theme and see new contacts arrive.
+- [Run a shared WhatsApp inbox with your team](https://topedgeai.com/docs/guides/shared-inbox-handover): Answer customers from one WhatsApp inbox: take a chat over from the bot, reply inside the 24-hour window, assign it to a teammate and hand it back.
+- [Build a WhatsApp welcome menu with Flow Builder](https://topedgeai.com/docs/guides/build-your-first-flow): Build a WhatsApp menu that answers order, return and product questions, passes the hard ones to your team, and goes live after a test on your phone.
+- [Train the AI to answer customer questions](https://topedgeai.com/docs/guides/train-your-ai-brain): Teach the WhatsApp AI about your store: add your own AI key, let it read your website, add policies and saved answers, then test it before it replies.
+- [Segment Shopify customers for WhatsApp](https://topedgeai.com/docs/guides/segment-your-customers): Build a customer group from orders, spending, tags and permission, watch the count as you add rules, and send a WhatsApp or email campaign to it.
+- [Set up digital warranty for a Shopify store](https://topedgeai.com/docs/guides/warranty-registration): Give every order a digital warranty: choose the products and months once, new orders get cover on their own, and customers get a WhatsApp confirmation.
 
-### Reference
+### Every page
 
-- [Journeys reference: triggers, nodes, publishing](https://topedgeai.com/docs/reference/journeys): Complete reference for TopEdge AI Journeys, every trigger type, trigger filter, node type, wait behaviour, publishing rule and revenue attribution window.
-- [Flow Builder reference: nodes and publishing](https://topedgeai.com/docs/reference/flow-builder): Reference for Flow Builder, the canvas, every node type, the simulator, publish validation, and how a published flow handles inbound WhatsApp messages.
-- [Chats reference: the shared WhatsApp inbox](https://topedgeai.com/docs/reference/live-chat): Reference for the TopEdge AI shared WhatsApp inbox, conversation list, composer rules, agent takeover, assignment, customer context and inbox filters.
-- [Orders reference: status, activity, actions](https://topedgeai.com/docs/reference/orders): Reference for the Orders screen, syncing from Shopify, changing status, reading per-order WhatsApp activity, and understanding skip reasons.
-- [Audience reference: customers, segments, scores](https://topedgeai.com/docs/reference/audience-crm): Reference for Audience, the customer table, Customer 360, dynamic segment conditions, lead scoring, consent records and bulk actions.
-- [Campaigns reference: broadcasts and preflight](https://topedgeai.com/docs/reference/campaigns): Reference for Campaigns: audience sources, template selection, preflight checks, batching and pacing, scheduling, and delivery metrics per campaign.
-- [Email reference: Gmail sending and templates](https://topedgeai.com/docs/reference/email): Reference for the TopEdge AI email channel, connecting Gmail, the template studio, merge variables, and sending email alongside WhatsApp in journeys.
-- [Meta Manager reference: templates and catalog](https://topedgeai.com/docs/reference/meta-manager): Reference for Meta Manager: creating WhatsApp templates, journey blueprints, submitting for approval, syncing from Meta, the product catalog and QR codes.
-- [Opt-in tools reference: popups and widgets](https://topedgeai.com/docs/reference/opt-in-tools): Reference for opt-in tools: popup, spin wheel, mystery discount and WhatsApp widget, their display rules, publishing, app embed install and reports.
-- [AI and intents reference: knowledge and persona](https://topedgeai.com/docs/reference/ai-brain): Reference for the AI brain: your own Gemini or OpenAI key, store knowledge, bot persona, intent training, intent actions and the confidence test tool.
-- [Chat rules reference: routing and escalation](https://topedgeai.com/docs/reference/chat-rules): Reference for Automation Hub, routing conversations to agents, escalation conditions, and the smart rules engine where it is enabled on your workspace.
-- [Analytics reference: revenue, team, delivery](https://topedgeai.com/docs/reference/analytics): Reference for Insights, revenue and recovery analytics, team performance, delivery and RTO reporting, and how attribution windows change the numbers.
-- [Abandoned carts and website tracking reference](https://topedgeai.com/docs/reference/store-growth): Reference for website tracking, the abandoned carts list, product insights, stock, and how to connect a third-party checkout to TopEdge AI.
-- [Shopify suite: products, profit and discount codes](https://topedgeai.com/docs/reference/commerce): Reference for the commerce hub, product catalogue sync, store economics with cost of goods and RTO, and Shopify discount codes used in automations.
-- [Warranty hub reference: batches and claims](https://topedgeai.com/docs/reference/warranty-hub): Reference for the warranty hub, product batches and coverage rules, the public registration portal with WhatsApp OTP, and the claim status workflow.
-- [Settings reference: connections, team, billing](https://topedgeai.com/docs/reference/settings-billing): Reference for Settings, workspace and brand identity, channel connections, team access, account security, GST invoices and changing your plan or cycle.
+- [Chats reference: the shared WhatsApp inbox](https://topedgeai.com/docs/reference/live-chat): Everything on the Chats page: the conversation list, the customer panel, what you can send, taking over from the bot, and finding a chat with filters.
+- [Analytics and product reports for Shopify stores](https://topedgeai.com/docs/reference/analytics): What each number in TopEdge AI Analytics and Product insights means, how WhatsApp sales are credited, and why your totals can differ from Shopify.
+- [Flow Builder reference: nodes and publishing](https://topedgeai.com/docs/reference/flow-builder): Everything in Flow Builder: the flow list, the canvas, each step you can add, testing a flow, fixing issues, and what happens when you publish one.
+- [Journeys reference: triggers, nodes, publishing](https://topedgeai.com/docs/reference/journeys): Everything on the Journeys page: ready-made journeys, triggers, conditions, every step you can add, how to publish, and how sales are credited.
+- [AI and intents reference: knowledge and persona](https://topedgeai.com/docs/reference/ai-brain): The AI & API key page and intents: your own Gemini or OpenAI key, what the AI knows, how it talks, what it costs, and what happens for each question.
+- [Who answers a WhatsApp chat: bot, AI or team](https://topedgeai.com/docs/reference/chat-rules): How TopEdge AI decides who answers a WhatsApp chat: your flow, the AI or a person, how a chat reaches your team, and how to assign it to a teammate.
+- [Audience reference: customers, segments, scores](https://topedgeai.com/docs/reference/audience-crm): All customers, customer groups and scoring: who your customers are, what they bought, whether you may message them, importing contacts and groups.
+- [Campaigns reference: broadcasts and preflight](https://topedgeai.com/docs/reference/campaigns): Everything on the Campaigns page: choosing who gets a message, the template and its blanks, cost and checks, sending and scheduling, and the results.
+- [Email reference: Gmail sending and templates](https://topedgeai.com/docs/reference/email): Send email from your own Gmail address: connect it, write and design templates, send to one person or a group, read replies and see what was opened.
+- [Opt-in tools reference: popups and widgets](https://topedgeai.com/docs/reference/opt-in-tools): Everything on the Opt-in tools page: the five types, the editor, when a tool shows, A/B tests, the performance report and switching it on in Shopify.
+- [Orders reference: status, activity, actions](https://topedgeai.com/docs/reference/orders): Everything on the Orders page: bringing orders in from Shopify, finding one, changing its status, and seeing which WhatsApp messages were sent for it.
+- [Products, stock, profit and discount codes](https://topedgeai.com/docs/reference/commerce): The Shopify suite in TopEdge AI: products and stock, ordering from suppliers on WhatsApp, real profit after costs and returns, and discount codes.
+- [Warranty page: records, batches and status](https://topedgeai.com/docs/reference/warranty-hub): Everything on the Warranty page: each customer’s cover and end date, product batches, orders without a warranty, adding one by hand, and what a status means.
+- [Abandoned carts and website tracking reference](https://topedgeai.com/docs/reference/store-growth): Abandoned carts and website tracking: what each number means, who left what in their cart, live visitors on a map, and how to connect a checkout app.
+- [Meta Manager reference: templates and catalog](https://topedgeai.com/docs/reference/meta-manager): WhatsApp templates and QR codes: create a message, use ready-made sets, see what Meta approved or rejected, and print a QR code that opens a chat.
+- [Settings reference: connections, team, billing](https://topedgeai.com/docs/reference/settings-billing): Settings in TopEdge AI: your brand, alert contacts, sending limits, team access, connections, your plan and usage, GST invoices and how to cancel.
 
 ### WhatsApp rules
 
@@ -327,21 +327,21 @@ All 163 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/docs/guides/train-your-ai-brain
 - https://topedgeai.com/docs/guides/segment-your-customers
 - https://topedgeai.com/docs/guides/warranty-registration
-- https://topedgeai.com/docs/reference/journeys
-- https://topedgeai.com/docs/reference/flow-builder
 - https://topedgeai.com/docs/reference/live-chat
-- https://topedgeai.com/docs/reference/orders
+- https://topedgeai.com/docs/reference/analytics
+- https://topedgeai.com/docs/reference/flow-builder
+- https://topedgeai.com/docs/reference/journeys
+- https://topedgeai.com/docs/reference/ai-brain
+- https://topedgeai.com/docs/reference/chat-rules
 - https://topedgeai.com/docs/reference/audience-crm
 - https://topedgeai.com/docs/reference/campaigns
 - https://topedgeai.com/docs/reference/email
-- https://topedgeai.com/docs/reference/meta-manager
 - https://topedgeai.com/docs/reference/opt-in-tools
-- https://topedgeai.com/docs/reference/ai-brain
-- https://topedgeai.com/docs/reference/chat-rules
-- https://topedgeai.com/docs/reference/analytics
-- https://topedgeai.com/docs/reference/store-growth
+- https://topedgeai.com/docs/reference/orders
 - https://topedgeai.com/docs/reference/commerce
 - https://topedgeai.com/docs/reference/warranty-hub
+- https://topedgeai.com/docs/reference/store-growth
+- https://topedgeai.com/docs/reference/meta-manager
 - https://topedgeai.com/docs/reference/settings-billing
 - https://topedgeai.com/docs/platform/whatsapp-service-window
 - https://topedgeai.com/docs/platform/message-templates

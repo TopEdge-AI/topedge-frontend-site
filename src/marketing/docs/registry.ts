@@ -65,31 +65,3 @@ export function docPageTitle(article: DocArticle): string {
   const full = `${article.title} | TopEdge AI Docs`;
   return [...full].length <= 60 ? full : article.title;
 }
-
-type SearchHit = { article: DocArticle; score: number };
-
-/** Client-side search over nav labels, titles, keywords and descriptions. */
-export function searchDocs(query: string, limit = 8): DocArticle[] {
-  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
-  if (!terms.length) return [];
-  const hits: SearchHit[] = [];
-  for (const article of DOC_ARTICLES) {
-    const label = `${article.navLabel} ${article.title}`.toLowerCase();
-    const keys = article.keywords.join(' ').toLowerCase();
-    const body = `${article.description} ${article.slug}`.toLowerCase();
-    let score = 0;
-    let all = true;
-    for (const t of terms) {
-      // Word-start match, so "cod" finds COD and not "barcode".
-      const re = new RegExp(`(^|[^a-z0-9])${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`);
-      const s = re.test(label) ? 3 : re.test(keys) ? 2 : re.test(body) ? 1 : 0;
-      if (!s) all = false;
-      score += s;
-    }
-    if (all) hits.push({ article, score });
-  }
-  return hits
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map((h) => h.article);
-}

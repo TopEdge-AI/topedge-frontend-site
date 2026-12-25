@@ -2,7 +2,9 @@ import { Link } from 'react-router-dom';
 import { AlertTriangle, ArrowRight, CheckCircle2, ChevronRight, Info, Lightbulb, Wrench } from 'lucide-react';
 import type { DocBlock, DocCalloutTone } from '../types';
 import { FALLBACK_CATALOG, TRIAL } from '../../lib/billingCatalog';
-import { isExternalHref } from '../inline';
+import { cn } from '@/lib/utils';
+import { isExternalHref, plainText } from '../inline';
+import { shotFor } from '../shots';
 import DocInline from './DocInline';
 import DocDiagram from './DocDiagram';
 import DocImage from './DocImage';
@@ -35,7 +37,6 @@ function AnchoredHeading({ level, id, text }: { level: 2 | 3; id: string; text: 
 }
 
 const fmt = (n: number) => Number(n).toLocaleString('en-IN');
-const plainTitle = (t: string) => t.replace(/\*\*|`/g, '');
 const priorityLabel = (p: string) => (p ? p.charAt(0).toUpperCase() + p.slice(1) : 'Standard');
 
 /**
@@ -150,7 +151,11 @@ export function DocBlockView({ block, stepIds = false }: { block: DocBlock; step
           ) : null}
           <ol className="docs-steps">
             {block.steps.map((step, i) => (
-              <li key={i} className="docs-steps__item" id={stepIds ? `step-${i + 1}` : undefined}>
+              <li
+                key={i}
+                className={cn('docs-steps__item', step.shot && shotFor(step.shot) && 'has-shot')}
+                id={stepIds ? `step-${i + 1}` : undefined}
+              >
                 <span className="docs-steps__num" aria-hidden>
                   {i + 1}
                 </span>
@@ -166,10 +171,10 @@ export function DocBlockView({ block, stepIds = false }: { block: DocBlock; step
                       <DocInline text={step.note} />
                     </p>
                   ) : null}
-                  {step.shot ? (
-                    <DocImage shot={step.shot} alt={step.alt || plainTitle(step.title)} marks={step.marks} inStep />
-                  ) : null}
                 </div>
+                {step.shot ? (
+                  <DocImage shot={step.shot} alt={step.alt || plainText(step.title)} marks={step.marks} inStep />
+                ) : null}
               </li>
             ))}
           </ol>

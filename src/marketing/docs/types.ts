@@ -15,20 +15,18 @@ export type DocGroupId = 'start' | 'guides' | 'reference' | 'platform' | 'help';
 export type DocCalloutTone = 'info' | 'tip' | 'warning' | 'success';
 
 /**
- * A highlight drawn over a screenshot. All four numbers are percentages of the
- * image, so a mark stays on its target at every width. With `w` and `h` it is a
- * box around a control; without them it is a pin at a point. Marks are numbered
- * in order, and each `label` is repeated in the list under the image.
+ * A highlight on a screenshot. Where it sits is measured when the picture is
+ * taken (scripts/docs-shots) and stored in public/docs/img/shots.json, in the
+ * same order, so words live here and positions never have to be typed by hand.
  */
 export type DocMark = {
-  x: number;
-  y: number;
-  w?: number;
-  h?: number;
+  /** Short words written on the picture, 24 characters at most. */
   label: string;
-  /** Where the tag sits against the box. Default 'top'. */
-  place?: 'top' | 'bottom';
-  /** Which edge of the box the tag lines up with. Default 'left'. */
+  /** One sentence for the numbered list beside or under the picture. */
+  text?: string;
+  /** Where the words sit against the ring. Default 'top'. */
+  place?: 'top' | 'bottom' | 'left' | 'right';
+  /** For top and bottom: the edge of the ring the words line up with. Default 'left'. */
   align?: 'left' | 'right';
 };
 
@@ -104,6 +102,8 @@ export type DocArticle = {
   /** Dashboard deep link; the renderer prefixes https://dash.topedgeai.com. */
   dashboard?: { route: string; label: string };
   faqs?: DocFaq[];
+  /** Dashboard pages covered here, listed under the article in the sidebar. */
+  sections?: { label: string; id: string }[];
   blocks: DocBlock[];
 };
 

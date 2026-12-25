@@ -1,13 +1,14 @@
 import BrandText from '../components/BrandText';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, ChevronDown, ChevronRight, ExternalLink, Menu, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronDown, ChevronRight, ExternalLink, Menu, Search, X } from 'lucide-react';
 import MarketingPage from '../components/MarketingPage';
 import MarketingSEO from '../components/MarketingSEO';
 import MarketingCtaBand from '../components/MarketingCtaBand';
 import NotFoundPage from './NotFoundPage';
 import DocBlocks from '../docs/components/DocBlocks';
 import DocInline from '../docs/components/DocInline';
+import DocsSearch from '../docs/components/DocsSearch';
 import DocsSidebar from '../docs/components/DocsSidebar';
 import DocsToc, { type TocEntry } from '../docs/components/DocsToc';
 import {
@@ -37,45 +38,47 @@ function formatUpdated(iso: string): string {
   return `${d} ${MONTHS[m - 1]} ${y}`;
 }
 
-type DocNavGroup = (typeof DOC_NAV)[number];
-
-/**
- * Docs home index: the groups in their nav order, split once into two columns
- * of about the same number of links. The columns share one frame and one
- * hairline, so a short group never leaves a hole beside a long one.
- */
-function splitIndexColumns(groups: DocNavGroup[]): DocNavGroup[][] {
-  const size = (g: DocNavGroup) => g.articles.filter((a) => a.slug).length + 2;
-  const total = groups.reduce((n, g) => n + size(g), 0);
-  let run = 0;
-  let cut = groups.length;
-  for (let i = 0; i < groups.length; i += 1) {
-    if (run + size(groups[i]) > total / 2 && i > 0) {
-      cut = i;
-      break;
-    }
-    run += size(groups[i]);
-  }
-  return [groups.slice(0, cut), groups.slice(cut)].filter((col) => col.length);
-}
-
-const INDEX_COLUMNS = splitIndexColumns(DOC_NAV.filter((g) => g.articles.some((a) => a.slug)));
+/** Docs home index: every group that has pages of its own. */
+const INDEX_GROUPS = DOC_NAV.map((g) => ({ ...g, articles: g.articles.filter((a) => a.slug) })).filter(
+  (g) => g.articles.length,
+);
 
 export default function DocsPage() {
   const { pathname, hash } = useLocation();
   const article = getDocArticleByPath(pathname);
   const [sheetOpen, setSheetOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const openSearch = () => {
+    setSheetOpen(false);
+    setSearchOpen(true);
+  };
 
   useEffect(() => {
     setSheetOpen(false);
   }, [pathname]);
+
+  // "/" or Ctrl/Cmd+K opens search, unless the reader is typing somewhere.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement | null;
+      const typing = Boolean(el?.closest('input, textarea, select, [contenteditable="true"]'));
+      const combo = (e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k';
+      if (!combo && (e.key !== '/' || typing || e.metaKey || e.ctrlKey || e.altKey)) return;
+      e.preventDefault();
+      setSearchOpen(true);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
 
   // Deep links (#section) on a client-side navigation: the target only exists
   // after this route renders, so scroll to it once it does.
   useEffect(() => {
     if (!hash) return;
     const t = window.setTimeout(() => {
-      document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView({ block: 'start' });
+      const target = document.getElementById(decodeURIComponent(hash.slice(1)));
+      if (target instanceof HTMLDetailsElement) target.open = true;
+      target?.scrollIntoView({ block: 'start' });
     }, 60);
     return () => window.clearTimeout(t);
   }, [pathname, hash]);
@@ -133,14 +136,10 @@ export default function DocsPage() {
         jsonLd={jsonLd}
       />
 
-      <div className="fx-shell docs-frame">
       <div className="docs-layout">
         <aside className="docs-sidebar" aria-label="Documentation navigation">
-          <div className="docs-sidebar__inner">
-            <Link to="/docs" className="docs-sidebar__home">
-              TopEdge AI <span>Docs</span>
-            </Link>
-            <DocsSidebar />
+          <div className="docs-sidebar__inner" data-docs-scroll>
+            <DocsSidebar onSearch={openSearch} />
           </div>
         </aside>
 
@@ -177,15 +176,25 @@ export default function DocsPage() {
                 </>
               )}
             </nav>
+            <button type="button" className="docs-topbar__search" onClick={openSearch} aria-label="Search the docs">
+              <Search size={17} aria-hidden />
+            </button>
           </div>
 
-          <article className="docs-article">
+          <article className={isHome ? 'docs-article is-home' : 'docs-article'}>
             <header className="docs-head">
               {!isHome && group ? <p className="docs-eyebrow">{group.label}</p> : null}
               <h1 className="docs-h1"><BrandText>{article.h1}</BrandText></h1>
               <p className="docs-lead">
                 <DocInline text={article.lead} />
               </p>
+              {isHome ? (
+                <button type="button" className="docs-hero-search" onClick={openSearch}>
+                  <Search size={18} aria-hidden />
+                  <span>What do you need help with?</span>
+                  <kbd aria-hidden>/</kbd>
+                </button>
+              ) : null}
               <div className="docs-meta">
                 {/* Visible freshness signal, matched by dateModified in the JSON-LD. */}
                 <time dateTime={article.updated} className="docs-meta__date">
@@ -208,28 +217,24 @@ export default function DocsPage() {
                   <h2 id="browse" className="docs-h2">
                     Browse the docs
                   </h2>
-                  <div className="docs-index__grid">
-                    {INDEX_COLUMNS.map((column, ci) => (
-                      <div key={ci} className="docs-index__col">
-                        {column.map((navGroup) => (
-                          <section key={navGroup.id} id={navGroup.id} className="docs-index__card">
-                            <h3 className="docs-index__title">{navGroup.label}</h3>
-                            <p className="docs-index__blurb">{navGroup.blurb}</p>
-                            <ul className="docs-index__list">
-                              {navGroup.articles
-                                .filter((entry) => entry.slug)
-                                .map((entry) => (
-                                  <li key={entry.slug}>
-                                    <Link to={docPathFor(entry.slug)} className="docs-index__link">
-                                      <span>{entry.navLabel}</span>
-                                      <ArrowRight size={14} aria-hidden />
-                                    </Link>
-                                  </li>
-                                ))}
-                            </ul>
-                          </section>
-                        ))}
-                      </div>
+                  <div className="docs-index__rows">
+                    {INDEX_GROUPS.map((navGroup) => (
+                      <section key={navGroup.id} id={navGroup.id} className="docs-index__row">
+                        <div className="docs-index__about">
+                          <h3 className="docs-index__title">{navGroup.label}</h3>
+                          <p className="docs-index__blurb">{navGroup.blurb}</p>
+                        </div>
+                        <ul className="docs-index__list">
+                          {navGroup.articles.map((entry) => (
+                            <li key={entry.slug}>
+                              <Link to={docPathFor(entry.slug)} className="docs-index__link">
+                                <span>{entry.navLabel}</span>
+                                <ArrowRight size={14} aria-hidden />
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </section>
                     ))}
                   </div>
                 </section>
@@ -246,7 +251,7 @@ export default function DocsPage() {
                   <div className="docs-faq__list">
                     {article.faqs.map((faq, i) => (
                       // Native disclosure: every answer stays in the HTML, open or not.
-                      <details key={i} className="docs-faq__row" open={i === 0}>
+                      <details key={i} id={`faq-${i + 1}`} className="docs-faq__row" open={i === 0}>
                         <summary>
                           <span>
                             <DocInline text={faq.question} />
@@ -308,16 +313,19 @@ export default function DocsPage() {
         </aside>
       </div>
 
-      <MarketingCtaBand
-        title="Run these automations on your own store"
-        highlight="your own store"
-        subtitle="Connect Shopify and WhatsApp in one sitting. Compare plans on the pricing page, or see every feature first."
-        primaryLabel="Start free"
-        primaryTo="/signup"
-        secondaryLabel="See pricing"
-        secondaryTo="/pricing"
-      />
+      <div className="fx-shell docs-cta">
+        <MarketingCtaBand
+          title="Run these automations on your own store"
+          highlight="your own store"
+          subtitle="Connect Shopify and WhatsApp in one sitting. Compare plans on the pricing page, or see every feature first."
+          primaryLabel="Start free"
+          primaryTo="/signup"
+          secondaryLabel="See pricing"
+          secondaryTo="/pricing"
+        />
       </div>
+
+      <DocsSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
 
       {sheetOpen ? (
         <div className="docs-sheet" id="docs-sheet" role="dialog" aria-modal="true" aria-label="Documentation menu">
@@ -327,7 +335,7 @@ export default function DocsPage() {
             aria-label="Close menu"
             onClick={() => setSheetOpen(false)}
           />
-          <div className="docs-sheet__panel">
+          <div className="docs-sheet__panel" data-docs-scroll>
             <div className="docs-sheet__head">
               <Link to="/docs" className="docs-sidebar__home" onClick={() => setSheetOpen(false)}>
                 TopEdge AI <span>Docs</span>
@@ -336,7 +344,7 @@ export default function DocsPage() {
                 <X size={18} aria-hidden />
               </button>
             </div>
-            <DocsSidebar onNavigate={() => setSheetOpen(false)} />
+            <DocsSidebar onNavigate={() => setSheetOpen(false)} onSearch={openSearch} />
           </div>
         </div>
       ) : null}
