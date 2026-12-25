@@ -7,7 +7,7 @@ Rule (owner, 19 Dec 2026; replaces the old "revert after 48 hours" rule, which w
 - **While more than 3 Tier 1 rows wait, no New page ships** (DAILY-PROMPT section 0). Fix rows still run.
 - If a page is wrong, the owner writes what to change in the Notes column; the next session fixes it first.
 
-**24 Dec 2026: all 54 rows approved.** The owner wrote in chat "founder no 54 review row do it i agree signed in", and Claude recorded it here and in each review file. This was one approval for these 54 rows, given together; it does not say that each page was opened and read. New rows start unsigned, and Claude still never signs for the owner without the owner's own words for those rows. Waiting now: 0 Tier 1, 0 Tier 2.
+**24 Dec 2026: all 54 rows approved.** The owner wrote in chat "founder no 54 review row do it i agree signed in", and Claude recorded it here and in each review file. This was one approval for these 54 rows, given together; it does not say that each page was opened and read. New rows start unsigned, and Claude still never signs for the owner without the owner's own words for those rows. Waiting now (25 Dec): 6 Tier 1 (rows 55 to 60), 1 Tier 2 (row 61).
 
 **Approved, but these facts still need an answer from the owner** (an approval cannot make them true):
 
@@ -18,7 +18,7 @@ Rule (owner, 19 Dec 2026; replaces the old "revert after 48 hours" rule, which w
 | Two AI brain films (row 44) | Are the Gemini prices per message (₹0.025, ₹0.10, ₹0.45) still current? |
 | Intent films (row 44) | Do the Hinglish phrases read naturally? |
 
-Not questions, our own mistakes found while recording this, both fixed on Day 38 (PLAN-AND-LOG 9.4): /partners shows ₹799.80 as an example commission although commission is paid before GST, and the AiSensy pricing cover calls AiSensy's markup "Meta Markup". The approval does not settle the open decisions in DAILY-PROMPT section 3 (Getgabs, Candy Rack, Rahul, the two WATI and AiSensy boards) or the frozen H1 of /pricing/meta-rates.
+Not questions, our own mistakes found while recording this, both fixed on Day 38, 25 Dec (PLAN-AND-LOG 9.4): /partners shows ₹799.80 as an example commission although commission is paid before GST, and the AiSensy pricing cover calls AiSensy's markup "Meta Markup". The approval does not settle the open decisions in DAILY-PROMPT section 3 (Getgabs, Candy Rack, Rahul, the two WATI and AiSensy boards) or the frozen H1 of /pricing/meta-rates.
 
 **Tiers (owner, 20 Dec 2026).** Tier 1 rows are buyer pages or pages that state prices and rank rivals: the owner must read and sign each one, highest impressions first. Tier 2 rows are smaller technical, factual or non-buyer changes: the owner can clear them as a batch after a quick look. Claude never signs either tier. Impressions are Search Console, 17 Sep to 17 Dec 2026 (3 months, final data, top 50 pages by clicks); "not in the top-50 export" means the page was outside that export, not that it has none. The home page leads Tier 1 because it carries prices and the suite claims.
 
@@ -67,6 +67,12 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 52 | https://topedgeai.com/compare/aisensy | 2026-12-24 | `2026-12-24/review/aisensy.md` | 16 (28 days) | Approved, Moksh Patel, 24 Dec 2026 (chat) | Day 37: review counts only |
 | 53 | https://topedgeai.com/blog/dondy-alternative-shopify-india | 2026-12-24 | `2026-12-24/review/dondy-alternative-shopify-india.md` | 24 (28 days) | Approved, Moksh Patel, 24 Dec 2026 (chat) | Day 37: wrong claim about where Dondy is based, corrected; Interakt price fixed |
 | 54 | https://topedgeai.com/blog/best-whatsapp-apps-for-shopify | 2026-12-24 | `2026-12-24/review/best-whatsapp-apps-for-shopify.md` | 616 | Approved, Moksh Patel, 24 Dec 2026 (chat) | Day 37: WATI 3.6 from 119, Getgabs plan split. Signing this also clears row 4 |
+| 55 | https://topedgeai.com/blog/aisensy-alternative-shopify-india | 2026-12-25 | `2026-12-25/review/aisensy-alternative-shopify-india.md` | not checked |  | Day 38: AiSensy reviews 54, not 55 |
+| 56 | https://topedgeai.com/blog/updatrr-alternative-shopify-india | 2026-12-25 | `2026-12-25/review/updatrr-alternative-shopify-india.md` | not checked |  | Day 38: wrong claim that Updatrr cannot reach shoppers before checkout, corrected |
+| 57 | https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store | 2026-12-25 | `2026-12-25/review/how-to-choose-whatsapp-app-shopify-app-store.md` | not checked |  | Day 38: Interakt App Store prices; WATI figures marked as quarterly billing |
+| 58 | https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india | 2026-12-25 | `2026-12-25/review/best-shopify-app-for-abandoned-cart-recovery-india.md` | not checked |  | Day 38: one Updatrr sentence corrected |
+| 59 | https://topedgeai.com/compare/updatrr | 2026-12-25 | `2026-12-25/review/updatrr.md` | not checked |  | Day 38: three cells corrected in Updatrr’s favour |
+| 60 | https://topedgeai.com/partners | 2026-12-25 | `2026-12-25/review/partners.md` | not checked |  | Day 38: our own mistake: example commission now before GST, ₹677.80 not ₹799.80 |
 
 ### Tier 2: quick batch clear
 
@@ -85,3 +91,4 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 34 | https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india | 2026-11-30 | `2026-11-30/review/ai-whatsapp-chatbot-for-shopify-india.md` | not in the top-50 export | Approved, Moksh Patel, 24 Dec 2026 (chat) |  |
 | 37 | https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify | 2026-12-21 | `2026-12-21/review/cart-recovery-messaging-limit.md` | one sentence | Approved, Moksh Patel, 24 Dec 2026 (chat) | Day 34: Meta changed its messaging limit page on 17 Dec |
 | 49 | https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india | 2026-12-23 | `2026-12-23/review/ai-whatsapp-chatbot-for-shopify-india.md` | not checked | Approved, Moksh Patel, 24 Dec 2026 (chat) | Day 36: ₹8,500 corrected to ₹9,400, Zoko AI fee added. Signing this also clears row 34 |
+| 61 | https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify | 2026-12-25 | `2026-12-25/review/whatsapp-business-app-vs-api-shopify.md` | not checked |  | Day 38: wrong “last updated” date for WhatsApp’s policy removed |

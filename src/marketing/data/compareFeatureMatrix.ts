@@ -1009,7 +1009,8 @@ export const UPDATRR_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description:
       'Store pixel that identifies visitor contact information and tracks product views, visitor activity and checkout sessions without shopper store account sign-in.',
     topedge: '1-Click Install Visitor Identity Pixel for advanced pre-checkout capture',
-    competitor: 'Relies on standard Shopify abandoned checkout triggers.',
+    competitor:
+      'No pixel of its own; identifies anonymous visitors through partner tools (Nitro, FlexyPass, ShopPass), with browse reminders from the $49.99 Pro plan (updatrr.com, read 25 Dec 2026)',
   },
   {
     id: 'unified-identity',
@@ -1063,7 +1064,7 @@ export const UPDATRR_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
       'Automated WhatsApp chat flow allowing buyers to edit shipping addresses or cancel orders securely before dispatch.',
     topedge: 'Native order modification backed by fulfillment status and time locks',
     competitor:
-      'Not supported, Order modifications generally require routing to a live agent',
+      'Buyers can cancel a COD order and update the delivery address on WhatsApp (updatrr.com, read 25 Dec 2026)',
   },
   {
     id: 'journey-builder',
@@ -1073,7 +1074,7 @@ export const UPDATRR_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       'Advanced multi-stage journey builder integrated with deduplication enrollment filters',
     competitor:
-      'Standard automated sequences (Drip campaigns and abandoned cart reminders triggered by Shopify events only)',
+      'Standard automated sequences (broadcasts, cart and browse reminders) triggered by Shopify, checkout and partner-tool events (updatrr.com, read 25 Dec 2026)',
   },
   {
     id: 'flow-cap',

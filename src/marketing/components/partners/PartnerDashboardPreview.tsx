@@ -1,10 +1,10 @@
 import { inrAmountFromLabel, type CatalogPlan } from '../../lib/billingCatalog';
-import { PARTNER_TIERS, formatInr } from '../../data/partners';
+import { formatInr, monthlyCommission } from '../../data/partners';
 
 /**
  * A static picture of the partner portal, drawn in HTML and CSS from the data
  * below. Every business name is made up and every amount is derived from the
- * catalog price at the first-tier rate. It carries a visible "Example figures"
+ * catalog price before GST at the first-tier rate. It carries a visible "Example figures"
  * pill because none of it is a real partner's account.
  */
 const PREVIEW = {
@@ -23,10 +23,9 @@ const PREVIEW = {
 } as const;
 
 export default function PartnerDashboardPreview({ plans }: { plans: CatalogPlan[] }) {
-  const rateBp = PARTNER_TIERS[0].rateBp;
   const commissionFor = (slug: string) => {
     const p = plans.find((x) => x.slug === slug);
-    return ((Number(inrAmountFromLabel(p?.monthlyPriceLabel || '')) || 0) * rateBp) / 10000;
+    return monthlyCommission(1, Number(inrAmountFromLabel(p?.monthlyPriceLabel || '')) || 0);
   };
   const planName = (slug: string) => plans.find((x) => x.slug === slug)?.displayName ?? slug;
 

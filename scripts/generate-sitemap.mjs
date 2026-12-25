@@ -162,7 +162,9 @@ function lastmodFor(p) {
   if (p === '/partners/terms') return dates.partnersTerms || dates.featurePages;
   // Both multi-vendor boards are built from the same approved cells, so they
   // share one content date.
-  if (p.startsWith('/compare/topedge-vs-')) return dates.compareThreeWay;
+  // Fixed date (25 Dec 2026): compareFeatureMatrix.ts also holds the two-way
+  // boards, so an Updatrr-only edit moved these. Move it when their cells change.
+  if (p.startsWith('/compare/topedge-vs-')) return '2026-12-24';
   if (p === '/compare/alternatives') return dates.compareAlternatives || dates.compareTwoWay;
   if (p.startsWith('/compare/')) return dates.compareTwoWay;
   if (p.startsWith('/blog/')) {
@@ -171,7 +173,7 @@ function lastmodFor(p) {
   }
   if (p.startsWith('/features/') || p === '/features') return dates.featurePages;
   if (p === '/blog') return dates.blogPosts;
-  if (p === '/compare') return dates.compareTwoWay;
+  if (p === '/compare') return '2026-12-24'; // same reason as the boards above
   return dates.featurePages;
 }
 

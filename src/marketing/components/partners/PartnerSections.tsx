@@ -9,6 +9,7 @@ import {
   PARTNER_HOLD_DAYS,
   PARTNER_TIERS,
   formatInr,
+  monthlyCommission,
   pct,
   tierRangeLabel,
 } from '../../data/partners';
@@ -283,7 +284,8 @@ const shortDate = (d: Date) =>
 export function PartnerPayouts({ plans }: { plans: CatalogPlan[] }) {
   const growth = plans.find((p) => p.slug === 'growth') ?? plans[0];
   const price = Number(inrAmountFromLabel(growth?.monthlyPriceLabel || '')) || 0;
-  const commission = (price * PARTNER_TIERS[0].rateBp) / 10000;
+  // Same sum as the calculator: commission is on the price before GST.
+  const commission = monthlyCommission(1, price);
   // A fixed worked example: paid on 12 Nov, approved after the check period, paid out on the next 1st.
   const paid = new Date(Date.UTC(2026, 10, 12));
   const approved = new Date(paid.getTime() + PARTNER_HOLD_DAYS * 86400000);

@@ -138,6 +138,8 @@ const contact = maxIso(
  */
 const partners = maxIso(
   isoDateFromMtime('src/marketing/pages/PartnersPage.tsx'),
+  isoDateFromMtime('src/marketing/components/partners/PartnerSections.tsx'),
+  isoDateFromMtime('src/marketing/components/partners/PartnerDashboardPreview.tsx'),
   isoDateFromMtime('src/marketing/data/partners.ts'),
   isoDateFromMtime('src/marketing/data/decks.ts'),
   isoDateFromMtime('src/marketing/styles/partners.css'),

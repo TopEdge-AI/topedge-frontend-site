@@ -563,7 +563,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   updatrr: {
-    updated: '2026-12-23',
+    updated: '2026-12-25',
     heroSub:
       'Rupee plans from ₹1,999 with a 14-day trial, against Updatrr’s USD plans that keep AI replies and voice calls on the $99.99 tier.',
     verdict:

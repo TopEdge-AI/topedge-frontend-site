@@ -33,7 +33,7 @@ const UPDATRR_FAQS: Faq[] = [
   {
     question: 'What is the best Updatrr alternative for Shopify stores in India?',
     answer:
-      'TopEdge AI is the closest Updatrr alternative when you want rupee billing, AI with human handover on your entry plan instead of the $99.99 tier, or pre-checkout visitor identity, unified multi-number profiles and warranty management. Rupee billing means signing up on topedgeai.com, because App Store installs are billed by Shopify in USD. Updatrr itself is a capable Shopify-only app at $29.99, $49.99 and $99.99 a month that states it adds no markup on Meta conversation fees.',
+      'TopEdge AI is the closest Updatrr alternative when you want rupee billing, AI with human handover on your entry plan instead of the $99.99 tier, or a built-in visitor pixel, unified multi-number profiles and warranty management. Rupee billing means signing up on topedgeai.com, because App Store installs are billed by Shopify in USD. Updatrr itself is a capable Shopify-only app at $29.99, $49.99 and $99.99 a month that states it adds no markup on Meta conversation fees.',
   },
   {
     question: 'Does Updatrr mark up Meta WhatsApp rates?',
@@ -48,7 +48,7 @@ const UPDATRR_FAQS: Faq[] = [
   {
     question: 'What does Updatrr not do that matters for Indian D2C?',
     answer:
-      'Three things, on our reading of its public product surface: no pre-checkout visitor identity pixel, no unified profile across a buyer’s multiple phone numbers, and no native warranty hub. So recovery starts at the abandoned checkout, the same customer can appear twice, and electronics and appliance brands need another tool. Verify each against updatrr.com before you decide, because products change.',
+      'Three things, on our reading of its website on 25 December 2026: no visitor pixel of its own, no unified profile across a buyer’s multiple phone numbers, and no native warranty hub. Updatrr can message shoppers who only browse, but it identifies them through partner tools such as Nitro and FlexyPass. The same customer can still appear twice, and electronics and appliance brands need another tool. Verify each against updatrr.com before you decide, because products change.',
   },
   {
     question: 'How long are the Updatrr and TopEdge AI free trials?',
@@ -239,7 +239,7 @@ const APP_VS_API_FAQS: Faq[] = [
   {
     question: 'Can a WhatsApp API number get banned?',
     answer:
-      'Yes. WhatsApp’s business policy, last updated 23 September 2026, says it may limit or remove access after significant negative feedback or a policy violation. The API does not protect you from that. Message only people who opted in, keep promotions rare, and make it easy to reach a person.',
+      'Yes. WhatsApp’s business policy, read on 25 December 2026, says it may limit or remove access after significant negative feedback or a policy violation. The API does not protect you from that. Message only people who opted in, keep promotions rare, and make it easy to reach a person.',
   },
   {
     question: 'Do I need a developer to use the WhatsApp Business API with Shopify?',
@@ -1075,7 +1075,7 @@ ${faqHtml(WATI_FAQS)}
     ],
     slug: 'aisensy-alternative-shopify-india',
     date: '2026-10-08',
-    updated: '2026-12-09',
+    updated: '2026-12-25',
     readTime: '17 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -1271,7 +1271,7 @@ ${faqHtml(WATI_FAQS)}
 <tr><td>People on the entry plan</td><td>1 owner and 5 agents; ₹750 per extra agent</td><td>3 users, a hard cap; Essential has 6, then ₹1,200 per user</td></tr>
 <tr><td>Chatbot flow builder</td><td>Add-on, ₹2,500 a month</td><td>Included, with basic branching on Basic</td></tr>
 <tr><td>AI</td><td>Add-on, ₹1,350 a month for 1,000 AI messages</td><td>500 AI credits a month on Basic for web AI agents; AI agents on WhatsApp start on Essential, with 2,000 credits</td></tr>
-<tr><td>Shopify</td><td>Shopify app, $1 one-time (₹92.74 on its listing), rated 4.1 from 55 reviews: abandoned cart, COD confirmation, order and shipping updates</td><td>Shopify add-on, $5 a month on its pricing page (₹463.70 a month on its Shopify listing); its Shopify page names cart reminders, order updates including COD, and COD to prepaid</td></tr>
+<tr><td>Shopify</td><td>Shopify app, $1 one-time (₹92.86 on its listing), rated 4.1 from 54 reviews on 25 December 2026: abandoned cart, COD confirmation, order and shipping updates</td><td>Shopify add-on, $5 a month on its pricing page (₹463.70 a month on its Shopify listing); its Shopify page names cart reminders, order updates including COD, and COD to prepaid</td></tr>
 <tr><td>Channels</td><td>WhatsApp</td><td>WhatsApp, Instagram and a website chat widget</td></tr>
 </tbody>
 </table>
@@ -1313,7 +1313,7 @@ ${faqHtml(WATI_FAQS)}
 <li>You want to pay monthly and stop any month. Gallabox bills quarterly at the shortest.</li>
 <li>More than three people answer your WhatsApp. AiSensy Basic includes an owner and five agents; Gallabox Basic stops at three users.</li>
 <li>You mostly broadcast and do not need flows. At low volume ₹1,500 beats Gallabox’s ₹2,999 floor.</li>
-<li>You want a Shopify app with reviews behind it: 4.1 from 55 on the Shopify App Store.</li>
+<li>You want a Shopify app with reviews behind it: 4.1 from 54 on the Shopify App Store (25 December 2026).</li>
 </ul>
 <p>Neither is built only for Shopify. If your WhatsApp is mostly cart recovery, <a href="/features/cod-confirmation">COD confirmation</a> and <a href="/shopify-whatsapp-order-notifications">order updates</a> on a Shopify store, TopEdge AI, our own app, is the better pick than either: Meta’s rates with no markup, COD confirmation on every plan and COD to prepaid from Growth, built only for Shopify. It is rated 4.3 on Trustpilot and 5.0 on Product Hunt. Plans are on our <a href="/pricing">pricing page</a>.</p>
 
@@ -1897,7 +1897,7 @@ ${faqHtml(OPTIN_FAQS)}
     ],
     slug: 'updatrr-alternative-shopify-india',
     date: '2026-10-21',
-    updated: '2026-12-17',
+    updated: '2026-12-25',
     readTime: '9 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -1981,13 +1981,13 @@ ${verdict(`<p><strong>The best Updatrr alternative for Shopify India depends on 
 <p>The honest trade: bring-your-own-key means you hold the model account and watch that bill yourself. It is cheaper at volume and it is one more thing to own. If you would rather a vendor absorb that entirely, Pro AI is a reasonable thing to buy. The full arithmetic is in <a href="/blog/ai-whatsapp-chatbot-for-shopify-india">AI WhatsApp chatbots for Shopify India</a>.</p>
 
 <h3>3. Where each product starts watching the customer</h3>
-<p>Updatrr is a Shopify app, and that scope is a design choice rather than a shortcoming. It also sets a boundary. On our reading of its public product surface, three things sit outside it:</p>
+<p>Updatrr is a Shopify app, and that scope is a design choice rather than a shortcoming. It also sets a boundary. On our reading of its website on 25 December 2026, three things sit outside it:</p>
 <ul>
-<li><strong>Pre-checkout visitor identity.</strong> A Shopify app sees the abandoned checkout. A 1-click visitor pixel sees the session before the checkout exists, which is where browse abandonment and most first-touch identity live.</li>
+<li><strong>A visitor pixel of its own.</strong> Updatrr does reach shoppers before checkout: browse reminders start on Pro at $49.99, and partner tools such as Nitro and FlexyPass put a phone number to an anonymous visit. That is a second tool to connect. The TopEdge AI visitor pixel is part of the product.</li>
 <li><strong>Unified multi-number profiles.</strong> Indian buyers routinely order on one number and chat from another. Without deduplication the same customer is two contacts with two histories, and your agent sees half the story.</li>
 <li><strong>Warranty management.</strong> No native warranty hub. For electronics, appliance and smart-home brands, warranty registration and claim status are a real WhatsApp workload, and the usual answer is an external CRM. TopEdge AI handles this with <a href="/features/warranty">WhatsApp warranty registration on Shopify</a>.</li>
 </ul>
-<p>Verify each of those on updatrr.com before you decide. Products change, and a feature gap found in October may be shipped by January.</p>
+<p>Verify each of those on updatrr.com before you decide. Products change, and a feature gap found in December may be shipped by March.</p>
 
 <h2>Side by side</h2>
 <div class="mkt-blog-table-wrap">
@@ -2000,7 +2000,7 @@ ${verdict(`<p><strong>The best Updatrr alternative for Shopify India depends on 
 <tr><td>AI</td><td>Bring your own key, on every plan</td><td>No-code chatbot on Pro at $49.99/mo; AI with human handover on Pro AI at $99.99/mo</td></tr>
 <tr><td>Order limit</td><td>100, 800 or 1,500 a month by plan</td><td>None published</td></tr>
 <tr><td>Free trial</td><td>14 days</td><td>30 days, no card</td></tr>
-<tr><td>Pre-checkout visitor pixel</td><td>1-click pixel</td><td>Not on the public product surface</td></tr>
+<tr><td>Pre-checkout visitor pixel</td><td>1-click pixel</td><td>None of its own; works with Nitro, FlexyPass and ShopPass</td></tr>
 <tr><td>Multi-number customer identity</td><td>Unified across numbers and orders</td><td>Contact per phone number</td></tr>
 <tr><td>Warranty workflows</td><td>Built in on all plans</td><td>External CRM</td></tr>
 <tr><td>COD to prepaid</td><td>Native journey on Growth and Scale</td><td>Supported in a Shopify-app scope</td></tr>
@@ -2039,7 +2039,7 @@ ${verdict(`<p><strong>The best Updatrr alternative for Shopify India depends on 
 
 <h2>Other Updatrr alternatives</h2>
 <ol>
-<li><strong>Interakt, Shopify plans.</strong> From ₹1,973.48 a month, with Instagram and unlimited agents, but message rates 10% to 39% above Meta (read 9 Nov 2026). See <a href="/blog/interakt-pricing-india">Interakt pricing</a>.</li>
+<li><strong>Interakt, Shopify plans.</strong> From ₹1,950.02 a month, with Instagram and unlimited agents, but message rates 10% to 39% above Meta (read 25 Dec 2026). See <a href="/blog/interakt-pricing-india">Interakt pricing</a>.</li>
 <li><strong>Getgabs.</strong> Basic ₹699, Plus ₹1,499 and Business ₹2,999 a month with 0% markup listed (read 22 Dec 2026). The cheapest entry in this group. See <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternatives</a>.</li>
 <li><strong>WATI.</strong> Growth ₹2,999 a month, with a multi-channel inbox and rate cards 12% to 30% above Meta (read 10 Nov 2026). See <a href="/blog/wati-pricing-india">WATI pricing</a>.</li>
 </ol>
@@ -2049,7 +2049,7 @@ ${faqHtml(UPDATRR_FAQS)}
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a> and <a href="/blog/dondy-alternative-shopify-india">Dondy alternative</a>.</p>
 
 <p>Related: <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">COD confirmation on WhatsApp</a>, <a href="/features/analytics">analytics and the visitor pixel</a>, <a href="/compare/alternatives">all alternatives</a>.</p>
-<p class="mkt-blog-footnote">Updatrr plan prices ($29.99 Growth, $49.99 Pro, $99.99 Pro AI), what each plan includes, the absence of a published order limit, the no-card trial and the statement that Updatrr does not add a markup on Meta's conversation fees were read off <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr's own pricing page</a> on 8 November 2026; on 17 December 2026 the same page showed the trial at 30 days. Rupee figures use ₹93.92 to the dollar, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026. Feature gaps reflect our reading of its public product surface on 21 October 2026 and are not a claim about its roadmap: confirm on updatrr.com before purchase. Meta's India rates, the 1,000 free service messages a month effective 1 October 2026 and the 31 December 2026 INR billing deadline: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing documentation</a>. Rupee conversions of USD prices are indicative and move with the exchange rate. The ₹0.10 to ₹0.30 per AI reply range is our own estimate of model token cost, not a published price.</p>
+<p class="mkt-blog-footnote">Updatrr plan prices ($29.99 Growth, $49.99 Pro, $99.99 Pro AI), what each plan includes, the absence of a published order limit, the no-card trial and the statement that Updatrr does not add a markup on Meta's conversation fees were read off <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr's own pricing page</a> on 8 November 2026; on 17 December 2026 the same page showed the trial at 30 days. Rupee figures use ₹93.92 to the dollar, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026. Feature gaps reflect our reading of its website on 25 December 2026 and are not a claim about its roadmap: confirm on updatrr.com before purchase. Meta's India rates, the 1,000 free service messages a month effective 1 October 2026 and the 31 December 2026 INR billing deadline: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing documentation</a>. Rupee conversions of USD prices are indicative and move with the exchange rate. The ₹0.10 to ₹0.30 per AI reply range is our own estimate of model token cost, not a published price.</p>
 `,
   },
   {
@@ -2407,7 +2407,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid con
     ],
     slug: 'best-shopify-app-for-abandoned-cart-recovery-india',
     date: '2026-10-30',
-    updated: '2026-12-22',
+    updated: '2026-12-25',
     readTime: '18 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -2789,7 +2789,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid con
 <p>Updatrr is the closest thing on this list to a straight Shopify-native competitor, and it does the two things that matter most on this page correctly: it is built around Shopify events rather than a generic API, and <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">it states plainly on its pricing page</a> that it does not add a markup on Meta's conversation fees. On the fourth test it passes, and it says so without being asked, which is more than most.</p>
 <p>Two things follow from that pricing shape. The first is currency: at about ₹92 to the dollar (21 December 2026), Growth is about ₹2,770 and Pro AI about ₹9,240, and the rupee figure moves every month regardless of what your store did. The second is where AI sits. The AI chatbot with human handover is on the $99.99 top tier only, so an assistant answering recovery replies costs about ₹9,240 a month in platform fees before Meta's charges.</p>
 <p><strong>Thirty days is plenty for recovery and tight for COD.</strong> The trial is long enough to test a cart sequence, because carts abandon continuously and you will see twenty of them in a week. A COD programme needs most of the month. COD confirmation only proves itself when you can compare the RTO rate on confirmed orders against unconfirmed ones, and that needs a full delivery cycle, including re-attempts and the return trip. Start the COD test in the first week, so the first returns are back before the trial ends.</p>
-<p><strong>Watch-out:</strong> a Shopify-only app does not reach pre-checkout visitor identity, unified profiles across several phone numbers, or warranty and post-purchase workflows. Detail: <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternatives for Shopify India</a>.</p>
+<p><strong>Watch-out:</strong> Updatrr has no visitor pixel of its own, so putting a number to an anonymous visitor needs a partner tool such as Nitro. Its website does not mention joining a buyer’s several phone numbers into one profile, or warranty workflows (read 25 December 2026). Detail: <a href="/blog/updatrr-alternative-shopify-india">Updatrr alternatives for Shopify India</a>.</p>
 
 <h3>10. Dondy: best for testing WhatsApp with a free chat button</h3>
 <p><strong>Best for:</strong> stores that want to start on a free plan and find out whether WhatsApp recovery works for them at all.</p>
@@ -3554,10 +3554,10 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
     readTime: '8 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
-    image: '/blog/aisensy-pricing-india-v2.jpg',
-    imageWebp: '/blog/aisensy-pricing-india-v2.webp',
+    image: '/blog/aisensy-pricing-india-v3.jpg',
+    imageWebp: '/blog/aisensy-pricing-india-v3.webp',
     imageAlt:
-      'AiSensy Pricing in India cover with cards for 50,000 monthly messages, a ₹0.115 Meta rate and a +26% markup',
+      'AiSensy Pricing in India cover with cards for 50,000 monthly messages, a ₹0.115 Meta rate and an AiSensy markup of +26%, beside a man in a dark sweater',
     keywords: [
       'aisensy pricing',
       'aisensy pricing india',
@@ -5110,6 +5110,7 @@ ${faqHtml(SHIPROCKET_ENGAGE_FAQS, 'Frequently asked questions about Shiprocket E
     ],
     slug: 'whatsapp-business-app-vs-api-shopify',
     date: '2026-12-15',
+    updated: '2026-12-25',
     readTime: '9 min',
     category: 'Guides',
     author: 'Moksh Patel',

@@ -2242,7 +2242,7 @@ export const blogPosts: BlogPost[] = [
     ],
     slug: 'how-to-choose-whatsapp-app-shopify-app-store',
     date: '2026-09-20',
-    updated: '2026-11-07',
+    updated: '2026-12-25',
     readTime: '12 min',
     category: 'Guides',
     author: 'Smit Tilva',
@@ -2312,7 +2312,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Revenue share.</strong> Rarer, and worth isolating because it behaves unlike the other two. Zoko publishes an add-on at $24.99 a month plus 3% of order value. On ₹10 lakh of attributed monthly orders that is ₹30,000, and unlike a subscription it has no ceiling.</li>
 </ul>
 <p>Neither of the first two is morally better. The wrong one for your traffic shape is expensive, and the shape that decides it is your ratio of messages to orders. A store sending 40 messages per order because it runs support on WhatsApp should avoid metering. A store sending four should avoid paying for seats it does not fill.</p>
-<p><strong>Watch the seat line specifically,</strong> because it is where flat pricing stops being flat. WATI Growth stops at 3 users, and Pro and Business include 5 users, then charge ₹1,299 and ₹2,199 per extra user a month, so a seven-person desk on Pro is ₹8,397 rather than the ₹5,799 headline (read 7 November 2026). DelightChat meters support instead, at $10 per extra 100 tickets. Both are reasonable ways to price a helpdesk and both punish the Indian D2C shape, which is usually one or two people answering a lot of automated sending.</p>
+<p><strong>Watch the seat line specifically,</strong> because it is where flat pricing stops being flat. WATI Growth stops at 3 users, and Pro and Business include 5 users, then charge ₹1,299 and ₹2,199 per extra user a month, so a seven-person desk on Pro is ₹8,397 rather than the ₹5,799 headline, both on quarterly billing (read 25 December 2026). DelightChat meters support instead, at $10 per extra 100 tickets. Both are reasonable ways to price a helpdesk and both punish the Indian D2C shape, which is usually one or two people answering a lot of automated sending.</p>
 <p><strong>Do the arithmetic once, at peak.</strong> Take your worst week of last year, multiply out messages by category at Meta’s rates, add the plan, add seats or credits, and compare that single number across the shortlist. The cheapest plan at average volume is frequently not the cheapest in October.</p>
 
 <h2>What stays gated after “free to install”?</h2>
@@ -2320,8 +2320,8 @@ export const blogPosts: BlogPost[] = [
 <ol>
 <li><strong>The subscription,</strong> which starts the moment you do anything useful. Free tiers on messaging apps are normally bounded by message volume rather than features, so you discover the ceiling mid-campaign.</li>
 <li><strong>Meta’s per-message fees,</strong> billed to your own WhatsApp Business Account, which no app includes and none can waive.</li>
-<li><strong>AI as an add-on.</strong> This is the one that surprises people. Interakt sells WhatsApp AI Agents at ₹3,000 a month on top of its ₹2,799 web Growth plan, with 100 free AI messages and ₹0.50 each after. On its Shopify app plans, AI agents come with Premier at ₹9,303.55 a month. Updatrr puts its AI chatbot with human handover on its $99.99 top tier only, roughly ₹9,400 a month at about ₹94 to the dollar. Same word on two listings, an order of magnitude apart in cost.</li>
-<li><strong>Tier gating on the workflow you actually came for.</strong> Interakt’s cheapest published plan is ₹999, and on monthly billing it is Instagram only, so it cannot send WhatsApp. For a Shopify store the real entry price is Interakt’s Shopify App Store Starter at ₹1,973.48 a month, Shopify’s rupee estimate read 9 November 2026.</li>
+<li><strong>AI as an add-on.</strong> This is the one that surprises people. Interakt sells WhatsApp AI Agents at ₹3,000 a month on top of its ₹2,799 web Growth plan, with 100 free AI messages and ₹0.50 each after. On its Shopify app plans, AI agents come with Premier at ₹9,192.97 a month. Updatrr puts its AI chatbot with human handover on its $99.99 top tier only, roughly ₹9,400 a month at about ₹94 to the dollar. Same word on two listings, an order of magnitude apart in cost.</li>
+<li><strong>Tier gating on the workflow you actually came for.</strong> Interakt’s cheapest published plan is ₹999, and on monthly billing it is Instagram only, so it cannot send WhatsApp. For a Shopify store the real entry price is Interakt’s Shopify App Store Starter at ₹1,950.02 a month, Shopify’s rupee estimate read 25 December 2026.</li>
 </ol>
 <p><strong>Price the tier that unlocks your workflow, not the tier on the listing card.</strong> Write down the three journeys you are buying this for, usually cart recovery, COD confirmation and order updates, then ask the vendor to point at the cheapest plan that runs all three, in writing. That number is your comparison figure. Every shortlist that ranks apps on their lowest published plan has ranked them on plans that cannot do the job.</p>
 

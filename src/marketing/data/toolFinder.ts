@@ -69,7 +69,7 @@ export const VENDORS: Record<VendorId, Vendor> = {
     comparePath: '/compare/interakt',
     website: 'https://www.interakt.shop',
     pickIf: 'Instagram is as important to you as WhatsApp and you want both on one plan.',
-    price: 'Shopify app plans from ₹1,973 a month',
+    price: 'Shopify app plans from ₹1,950 a month',
     caveat: 'Its Shopify integration is only on its Shopify App Store plans. On the web plans, ₹999 Starter is Instagram only when billed monthly.',
   },
   aisensy: {
@@ -341,7 +341,7 @@ export const QUESTIONS: Question[] = [
         reasons: {
           topedge: 'Starts at ₹1,999 a month, with a 14-day free trial.',
           aisensy: 'Basic is ₹1,500 a month billed monthly, the lowest entry price here (read 7 Nov 2026).',
-          interakt: 'Its Shopify App Store plans start at ₹1,973 a month, plus its own message rates (read 9 Nov 2026).',
+          interakt: 'Its Shopify App Store plans start at ₹1,950 a month, plus its own message rates (read 25 Dec 2026).',
         },
         cautions: { bitespeed: 'Publishes no prices; its pricing page redirects to a demo request.' },
       },
