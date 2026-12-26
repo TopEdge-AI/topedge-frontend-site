@@ -75,6 +75,7 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 58 | https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india | 2026-12-25 | `2026-12-25/review/best-shopify-app-for-abandoned-cart-recovery-india.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: one Updatrr sentence corrected |
 | 59 | https://topedgeai.com/compare/updatrr | 2026-12-25 | `2026-12-25/review/updatrr.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: three cells corrected in Updatrr’s favour |
 | 60 | https://topedgeai.com/partners | 2026-12-25 | `2026-12-25/review/partners.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: our own mistake: example commission now before GST, ₹677.80 not ₹799.80 |
+| 64 | https://topedgeai.com/blog/cod-rto-benchmark-india-2026 | 2026-12-26 | `2026-12-26/review/cod-rto-benchmark-india-2026.md` | 377 impressions, 4 clicks (28 days) | Waiting | Day 39: new title and H1, category table on ClickPost’s COD data, four wrong statements of ours corrected, one real screen, calculator block out |
 
 ### Tier 2: quick batch clear
 
@@ -95,4 +96,4 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 49 | https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india | 2026-12-23 | `2026-12-23/review/ai-whatsapp-chatbot-for-shopify-india.md` | not checked | Approved, Moksh Patel, 24 Dec 2026 (chat) | Day 36: ₹8,500 corrected to ₹9,400, Zoko AI fee added. Signing this also clears row 34 |
 | 61 | https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify | 2026-12-25 | `2026-12-25/review/whatsapp-business-app-vs-api-shopify.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: wrong “last updated” date for WhatsApp’s policy removed |
 | 62 | https://topedgeai.com/features/flow-builder and three source-link posts (listed in the file) | 2026-12-25 | `2026-12-25/review/title-icons-and-flow-builder-link.md` | not checked | Waiting | Day 38b: title icons became image files, 5 link addresses changed; no visible words changed |
-| 63 | https://topedgeai.com/docs and its 37 pages (listed in the file) | not live yet | `2026-12-25/review/docs-rewrite.md` | not checked | Waiting | Full rewrite with new screenshots, on branch `claude/youthful-bell-ltnz0d` |
+| 63 | https://topedgeai.com/docs and its 37 pages (listed in the file) | 2026-12-25 | `2026-12-25/review/docs-rewrite.md` | not checked | Waiting | Full rewrite with new screenshots. Live since the evening of 25 Dec (7f2c6cd, d27ebde); this row said "not live yet" until 26 Dec |

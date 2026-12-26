@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "baseline_id": 217,
+  "url": "https://topedgeai.com/docs/quickstart",
+  "timestamp": "2026-12-26T01:30:02.915668+00:00",
+  "summary": {
+    "title": "Quickstart: WhatsApp automation for Shopify",
+    "meta_description": "Go live with TopEdge AI in about 30 minutes: connect Shopify and WhatsApp, get o...",
+    "canonical": "https://topedgeai.com/docs/quickstart",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1": "Quickstart",
+    "h2_count": 4,
+    "h3_count": 0,
+    "schema_count": 5,
+    "og_tag_count": 11,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "0a0043f0c2fd..."
+  }
+}

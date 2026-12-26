@@ -103,8 +103,8 @@ export const SOURCES = {
     label: 'Unicommerce’s India D2C Report 2026',
     publisher: 'Unicommerce',
     claim:
-      'RTO of 39.2% at the November 2025 festive peak falling to 25.6% in January 2026 and 21.0% by March 2026 among brands running prepaid incentives, pincode-level courier routing and pre-dispatch address verification, built from 410M+ shipments across 6,000+ brands. Festive-quarter COD returns around 58% against under 15% for prepaid. Tier-2 and Tier-3 cities drove 66% of incremental order volume in FY26. Re-read 26 November 2026: 6,000+ brands, 410M+ shipments, FY2026; RTO 39.2% at the November 2025 festive peak, 25.6% January, 21.0% March 2026 for brands running all three changes (prepaid incentive at checkout, pin-code-level courier routing on delivery performance, address verification before dispatch); “During the festive quarter, COD orders returned at 58%. Prepaid orders? Under 15%.”; a prepaid incentive “converts 20 to 30% of COD intenders”; “66% of your next wave of customers lives outside a metro” (the Tier 2 and 3 finding itself is behind the report download). Re-read 29 November 2026: unchanged; the page frames 39% as where some brands still were (“21% RTO some brands reached by March. Others were still at 39%.”) and cites one brand that went from 39% in November to 21% in March, so 39.2% is not labelled a national average. Re-read 21 December 2026: 58% against under 15%, and “20 to 30% of COD intenders”, unchanged.',
-    verified: '2026-12-21',
+      'RTO of 39.2% at the November 2025 festive peak falling to 25.6% in January 2026 and 21.0% by March 2026 among brands running prepaid incentives, pincode-level courier routing and pre-dispatch address verification, built from 410M+ shipments across 6,000+ brands. Festive-quarter COD returns around 58% against under 15% for prepaid. Tier-2 and Tier-3 cities drove 66% of incremental order volume in FY26. Re-read 26 November 2026: 6,000+ brands, 410M+ shipments, FY2026; RTO 39.2% at the November 2025 festive peak, 25.6% January, 21.0% March 2026 for brands running all three changes (prepaid incentive at checkout, pin-code-level courier routing on delivery performance, address verification before dispatch); “During the festive quarter, COD orders returned at 58%. Prepaid orders? Under 15%.”; a prepaid incentive “converts 20 to 30% of COD intenders”; “66% of your next wave of customers lives outside a metro” (the Tier 2 and 3 finding itself is behind the report download). Re-read 29 November 2026: unchanged; the page frames 39% as where some brands still were (“21% RTO some brands reached by March. Others were still at 39%.”) and cites one brand that went from 39% in November to 21% in March, so 39.2% is not labelled a national average. Re-read 21 December 2026: 58% against under 15%, and “20 to 30% of COD intenders”, unchanged. Re-read 26 December 2026: unchanged on 39.2%, 25.6%, 21.0%, 58% against under 15%, 410M+ shipments, 6,000+ brands; the open text says Tier 2 and 3 cities “drove 66% of incremental order volumes in FY26”.',
+    verified: '2026-12-26',
   },
   amazonShippingRto: {
     id: 'amazonShippingRto',
@@ -112,8 +112,8 @@ export const SOURCES = {
     label: 'Amazon Shipping India’s RTO cost breakdown',
     publisher: 'Amazon Shipping India',
     claim:
-      'One RTO parcel costs ₹180 to ₹240 in direct logistics: forward shipping ₹60 to ₹100, reverse logistics ₹50 to ₹80, repackaging and quality check ₹20 to ₹40, inventory holding in transit ₹10 to ₹20. That total excludes acquisition cost, and the page notes ₹450 to ₹680 spent acquiring a customer who then refuses at the door. Orders attempted within 1 to 2 days had 22% RTO, rising to 35% when attempted after 5+ days. Vadodara recorded the lowest city RTO at 18%. Re-read 26 November 2026: ₹180 to ₹240 logistics-only cost per RTO (forward, reverse, handling), labelled an illustrative industry estimate from bepragma.ai 2025; ₹450 to ₹680 acquisition cost for a buyer who refuses at the door; Shipway ShipNotes FY25: about 26% RTO on COD and non-prepaid orders against under 2% prepaid, as high as about 35% in some cohorts and cities; orders attempted within 1 to 2 days 22% RTO, 35% after 5+ days (Shipway). The Vadodara 18% line is no longer on the page. Re-read 29 November 2026 (page dated 12 June 2026): unchanged, and the Vadodara 18% line is in the FAQ answer “Which cities in India have the highest RTO rates?” with Patna, Srinagar, Jaipur, Varanasi, Ranchi, Jammu, Meerut, Guwahati, Visakhapatnam and Nashik among the higher rates (Shipway ShipNotes FY25). Also: orders of ₹500 to ₹1,000 see the highest RTO, 28%, against 25% below ₹500 and 24% above ₹1,000 (Shipway ShipNotes FY25); overall RTO rate = RTO orders ÷ shipped orders, tracked separately for COD and prepaid; an overall RTO persistently around 20% or more is a signal to review checkout, verification, first-attempt performance and NDR follow-up. Re-read 21 December 2026: 25%, 28%, 24%, 22% against 35% and ₹180 to ₹240 unchanged.',
-    verified: '2026-12-21',
+      'One RTO parcel costs ₹180 to ₹240 in direct logistics: forward shipping ₹60 to ₹100, reverse logistics ₹50 to ₹80, repackaging and quality check ₹20 to ₹40, inventory holding in transit ₹10 to ₹20. That total excludes acquisition cost, and the page notes ₹450 to ₹680 spent acquiring a customer who then refuses at the door. Orders attempted within 1 to 2 days had 22% RTO, rising to 35% when attempted after 5+ days. Vadodara recorded the lowest city RTO at 18%. Re-read 26 November 2026: ₹180 to ₹240 logistics-only cost per RTO (forward, reverse, handling), labelled an illustrative industry estimate from bepragma.ai 2025; ₹450 to ₹680 acquisition cost for a buyer who refuses at the door; Shipway ShipNotes FY25: about 26% RTO on COD and non-prepaid orders against under 2% prepaid, as high as about 35% in some cohorts and cities; orders attempted within 1 to 2 days 22% RTO, 35% after 5+ days (Shipway). The Vadodara 18% line is no longer on the page. Re-read 29 November 2026 (page dated 12 June 2026): unchanged, and the Vadodara 18% line is in the FAQ answer “Which cities in India have the highest RTO rates?” with Patna, Srinagar, Jaipur, Varanasi, Ranchi, Jammu, Meerut, Guwahati, Visakhapatnam and Nashik among the higher rates (Shipway ShipNotes FY25). Also: orders of ₹500 to ₹1,000 see the highest RTO, 28%, against 25% below ₹500 and 24% above ₹1,000 (Shipway ShipNotes FY25); overall RTO rate = RTO orders ÷ shipped orders, tracked separately for COD and prepaid; an overall RTO persistently around 20% or more is a signal to review checkout, verification, first-attempt performance and NDR follow-up. Re-read 21 December 2026: 25%, 28%, 24%, 22% against 35% and ₹180 to ₹240 unchanged. Re-read 26 December 2026: (updated 15 June 2026) unchanged on every figure above, including the ₹180 to ₹240 total, order-value bands (25%, 28%, 24%) and the ~20%+ warning line.',
+    verified: '2026-12-26',
   },
   amazonShippingTrueCost: {
     id: 'amazonShippingTrueCost',
@@ -130,8 +130,8 @@ export const SOURCES = {
     label: 'Amazon Shipping India’s NDR resolution guide',
     publisher: 'Amazon Shipping India',
     claim:
-      'Nearly every failed delivery not resolved within 36 hours of the NDR being raised ends in cancellation and RTO. Indian courier SLAs typically allow 24 to 48 hours between delivery attempts, most couriers make two to three attempts, and the page advises contacting the buyer within 2 to 4 hours of the NDR. Re-read 26 November 2026: the 36-hour rule is now attributed to ClickPost’s NDR and RTO guide; contact the buyer within 2 to 4 hours; most couriers make two to three attempts; 24 to 48 hours between attempts. Re-read 29 November 2026 (page dated 13 August 2026): unchanged.',
-    verified: '2026-11-29',
+      'Nearly every failed delivery not resolved within 36 hours of the NDR being raised ends in cancellation and RTO. Indian courier SLAs typically allow 24 to 48 hours between delivery attempts, most couriers make two to three attempts, and the page advises contacting the buyer within 2 to 4 hours of the NDR. Re-read 26 November 2026: the 36-hour rule is now attributed to ClickPost’s NDR and RTO guide; contact the buyer within 2 to 4 hours; most couriers make two to three attempts; 24 to 48 hours between attempts. Re-read 29 November 2026 (page dated 13 August 2026): unchanged. Re-read 26 December 2026: (updated 17 August 2026) unchanged on 36 hours, two to three attempts and 24 to 48 hours between attempts.',
+    verified: '2026-12-26',
   },
   firstResortReturns: {
     id: 'firstResortReturns',
@@ -139,8 +139,35 @@ export const SOURCES = {
     label: 'First Resort’s 2026 India fashion returns and RTO research',
     publisher: 'First Resort',
     claim:
-      'Citing ClickPost: ₹150 to ₹300 direct logistics per RTO parcel and ₹450 to ₹900 fully loaded once written-off acquisition spend is counted. Category RTO bands: fashion and apparel 25% to 40%, beauty and personal care 18% to 25%, furniture and large goods 15% to 20%, electronics 10% to 15%, FMCG and consumables 8% to 12%. Citing GoKwik: COD RTO near 26% against prepaid under 2%, with 60% to 70% of RTOs stemming from low buying intent rather than logistics failure. Re-read 26 November 2026: GoKwik attributes 60-70% of RTOs to low buying intent and only 20-25% to genuine logistics issues; GoKwik puts India’s average RTO at 23.18% across 180M+ shoppers; COD RTO near 26%, prepaid under 2%; ClickPost estimates 58-65% of Indian e-commerce orders are still cash-paid; ClickPost ₹150-300 direct and ₹450-900 fully loaded per RTO parcel. Re-read 29 November 2026 (published 15 August 2026): unchanged; also Unicommerce FY23 COD returns 20.9% against 5.8% prepaid.',
-    verified: '2026-11-29',
+      'Citing ClickPost: ₹150 to ₹300 direct logistics per RTO parcel and ₹450 to ₹900 fully loaded once written-off acquisition spend is counted. Category RTO bands: fashion and apparel 25% to 40%, beauty and personal care 18% to 25%, furniture and large goods 15% to 20%, electronics 10% to 15%, FMCG and consumables 8% to 12%. Citing GoKwik: COD RTO near 26% against prepaid under 2%, with 60% to 70% of RTOs stemming from low buying intent rather than logistics failure. Re-read 26 November 2026: GoKwik attributes 60-70% of RTOs to low buying intent and only 20-25% to genuine logistics issues; GoKwik puts India’s average RTO at 23.18% across 180M+ shoppers; COD RTO near 26%, prepaid under 2%; ClickPost estimates 58-65% of Indian e-commerce orders are still cash-paid; ClickPost ₹150-300 direct and ₹450-900 fully loaded per RTO parcel. Re-read 29 November 2026 (published 15 August 2026): unchanged; also Unicommerce FY23 COD returns 20.9% against 5.8% prepaid. Re-read 26 December 2026: unchanged (15 August 2026). Its category bands and ₹450 to ₹900 come from ClickPost’s guide to RTO tools, which calls the bands “commonly reported industry figures” and directional, not its own data. It does not say which payment methods they cover.',
+    verified: '2026-12-26',
+  },
+  clickpostRtoStats: {
+    id: 'clickpostRtoStats',
+    url: 'https://www.clickpost.ai/blog/ecommerce-rto-statistics-india',
+    label: 'ClickPost’s Ecommerce RTO Statistics India 2026',
+    publisher: 'ClickPost',
+    claim:
+      'Read 26 December 2026 (updated 9 November 2026). ClickPost FY2026 D2C network, brands with 1,000+ COD shipments: COD RTO 37.51%, prepaid 5.28%. COD RTO bands by category: fashion and apparel 21% to 32% (top quartile below 21%), health, wellness and nutraceuticals 18% to 29% (below 18%), beauty and personal care 18% to 27% (below 18%), home and lifestyle 16% to 25% (no top quartile given). All payment modes, October and November 2025, 35.8 million orders: metro 6.6%, Tier 1 8.1%, Tier 2 11.5%, Tier 3 12.0%. Loaded cost of one RTO about ₹350 on a ₹1,200 order, range ₹285 to ₹490. 41% of orders prepaid in 2025. No band for electronics, furniture or FMCG. The network COD average is above every category band and the page does not explain it.',
+    verified: '2026-12-26',
+  },
+  clickpostRtoTools: {
+    id: 'clickpostRtoTools',
+    url: 'https://www.clickpost.ai/blog/rto-reduction-tools',
+    label: 'ClickPost’s guide to RTO reduction tools',
+    publisher: 'ClickPost',
+    claim:
+      'Read 26 December 2026 (updated 20 November 2026). “The ranges below reflect commonly reported industry figures for 2026”, to be treated as directional: fashion and apparel 25% to 40%, beauty 18% to 25%, electronics 10% to 15%, FMCG 8% to 12%, furniture and large goods 15% to 20%. Direct logistics ₹150 to ₹300 per RTO, ₹450 to ₹900 with acquisition cost on a ₹1,000 order. Cash is roughly 58% to 65% of Indian ecommerce orders.',
+    verified: '2026-12-26',
+  },
+  baseRtoCategories: {
+    id: 'baseRtoCategories',
+    url: 'https://base.com/en-IN/blog/rto-rate-by-product-category-india/',
+    label: 'Base.com’s RTO rates by product category in India',
+    publisher: 'Base.com',
+    claim:
+      'Read 26 December 2026 (published 3 December 2026). COD RTO by category: beauty and personal care 8% to 14%, branded fashion 20% to 30%, value fashion 30% to 40%, electronics 10% to 18%, FMCG 4% to 8%. Says the ranges are derived from Shipway FY25, Unicommerce, TrackVid/IBEF and Pragma, without saying which number came from which.',
+    verified: '2026-12-26',
   },
   gokwikRto: {
     id: 'gokwikRto',
@@ -148,8 +175,8 @@ export const SOURCES = {
     label: 'GoKwik’s guide to RTO in ecommerce',
     publisher: 'GoKwik',
     claim:
-      'Read 29 November 2026 (page dated 7 June 2026, by GoKwik’s Director of Product Program): “India’s average RTO rate is about 23.18%, according to GoKwik’s analysis and internal data (based on 180 Mn+ shoppers), tier III cities contribute to the maximum number of returns to origins. On a state level, shoppers from Bihar cause the highest number of RTOs, at about 34.06% annually.” Also: 60-70% of RTOs stem from low buying intent and only 20-25% from logistics issues. GoKwik sells a COD and RTO product suite, so these are vendor network figures.',
-    verified: '2026-11-29',
+      'Read 29 November 2026 (page dated 7 June 2026, by GoKwik’s Director of Product Program): “India’s average RTO rate is about 23.18%, according to GoKwik’s analysis and internal data (based on 180 Mn+ shoppers), tier III cities contribute to the maximum number of returns to origins. On a state level, shoppers from Bihar cause the highest number of RTOs, at about 34.06% annually.” Also: 60-70% of RTOs stem from low buying intent and only 20-25% from logistics issues. GoKwik sells a COD and RTO product suite, so these are vendor network figures. Re-read 26 December 2026: (page now dated 24 December 2026) unchanged: 23.18%, 180 Mn+ shoppers, Bihar about 34.06%, 60-70% low intent, 20-25% logistics.',
+    verified: '2026-12-26',
   },
   adssarthiD2cBenchmarks: {
     id: 'adssarthiD2cBenchmarks',

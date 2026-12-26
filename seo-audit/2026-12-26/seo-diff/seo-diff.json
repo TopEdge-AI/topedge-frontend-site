@@ -1,0 +1,65 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-26",
+ "results": [
+  {
+   "route": "/blog/page/3",
+   "hard": [],
+   "soft": [
+    "h2 removed (1): RTO Rate in India by Category: COD Benchmark",
+    "h2 added (1): RTO Rate by Product Category in India: COD Data"
+   ],
+   "words": [
+    580,
+    584
+   ]
+  },
+  {
+   "route": "/blog/category/cod-rto",
+   "hard": [],
+   "soft": [
+    "h2 removed (1): RTO Rate in India by Category: COD Benchmark",
+    "h2 added (1): RTO Rate by Product Category in India: COD Data"
+   ],
+   "words": [
+    344,
+    348
+   ]
+  },
+  {
+   "route": "/tools/rto-cost-calculator",
+   "hard": [],
+   "soft": [],
+   "words": [
+    964,
+    964
+   ]
+  },
+  {
+   "route": "/blog/cod-rto-benchmark-india-2026",
+   "hard": [
+    "title: \"RTO Rate in India by Category: COD Benchmark | TopEdge AI\" → \"RTO Rate by Product Category in India: COD Data | TopEdge AI\"",
+    "description: \"RTO rate in India by category: fashion 25% to 40%, FMCG 8% to 12%, and 58% of festive COD orders returned against under 15% prepaid.\" → \"RTO rate by product category in India: fashion 21% to 32% of COD orders, beauty 18% to 27%, and what each band means at your store’s COD share.\"",
+    "h1: \"RTO Rate in India by Category: COD Benchmark\" → \"RTO Rate by Product Category in India: COD Data\""
+   ],
+   "soft": [
+    "ogTitle: \"RTO Rate in India by Category: COD Benchmark | TopEdge AI\" → \"RTO Rate by Product Category in India: COD Data | TopEdge AI\"",
+    "h2 removed (1): RTO rate by category in India",
+    "h2 added (1): What is the RTO rate by product category in India?"
+   ],
+   "words": [
+    2797,
+    2897
+   ]
+  },
+  {
+   "route": "/blog/rto-meaning-ecommerce",
+   "hard": [],
+   "soft": [],
+   "words": [
+    1922,
+    1923
+   ]
+  }
+ ]
+}

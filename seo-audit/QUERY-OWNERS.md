@@ -29,7 +29,7 @@ Read before every New page (DAILY-PROMPT 11b D3 and 12 step 7a). Add a row the d
 | best shopify marketing apps | /blog/best-shopify-marketing-apps | none |
 | repeat customers shopify | /blog/how-to-increase-repeat-customers-shopify | none |
 | whatsapp template rejected; meta template approval | /blog/whatsapp-template-rejected-meta-shopify-fix | meta-whatsapp-cloud-api-shopify-templates, /features/meta-manager, docs template guides |
-| rto rate by category; rto benchmark india | /blog/cod-rto-benchmark-india-2026 | how-to-reduce-rto-with-whatsapp-cod-confirmation (links only; drop the pasted calculator block) |
+| rto rate by product category india (and rto rate by category; the short form is read by Google as vehicle transport offices); average rto rate in india; rto benchmark india | /blog/cod-rto-benchmark-india-2026 | how-to-reduce-rto-with-whatsapp-cod-confirmation (links only; drop the pasted calculator block) |
 | whatsapp festival templates; diwali / christmas / new year whatsapp messages | /whatsapp-festival-templates (hub) | only 4 festival pages remain (new-year, makar-sankranti-pongal, diwali, christmas); every other festival is answered on the hub (brief table + library #templates-<slug>). Never re-create a festival page (19 Dec 2026) |
 | shopify customer segmentation (whatsapp) | /features/audience-crm | docs/guides/segment-your-customers |
 | whatsapp broadcast from shopify | /features/campaigns | docs/guides/whatsapp-broadcast |
