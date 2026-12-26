@@ -1,3 +1,5 @@
+Approved: Moksh Patel (owner), 26 December 2026, in chat, for row 64 of the sign-off queue only. Recorded by Claude on the owner's instruction.
+
 # Review: /blog/cod-rto-benchmark-india-2026 (26 December 2026)
 
 Fix page for Day 39. Named fault: 19% of its passages repeated on other posts and it had no picture. Reading the sources again also found four wrong statements of our own. Previous date: 29 November 2026 (27 days ago, so the 14-day rule is met). The December core update finished on 18 December.

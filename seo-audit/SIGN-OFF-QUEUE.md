@@ -11,6 +11,8 @@ Rule (owner, 19 Dec 2026; replaces the old "revert after 48 hours" rule, which w
 
 **25 Dec 2026: rows 55 to 61 approved.** The owner wrote in chat "Approve all 7", and Claude recorded it here and in each review file. One approval for the seven pages changed on Day 38; it does not say that each page was opened and read. Waiting now (25 Dec): none. The four questions below stay open.
 
+**26 Dec 2026: row 64 approved.** The owner wrote in chat "Approve row 64", and Claude recorded it here and in the review file. It covers that row only and does not say that the page was opened and read. Waiting now (26 Dec): rows 62 and 63, both Tier 2.
+
 **Approved, but these facts still need an answer from the owner** (an approval cannot make them true):
 
 | Where | Question |
@@ -75,7 +77,7 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 58 | https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india | 2026-12-25 | `2026-12-25/review/best-shopify-app-for-abandoned-cart-recovery-india.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: one Updatrr sentence corrected |
 | 59 | https://topedgeai.com/compare/updatrr | 2026-12-25 | `2026-12-25/review/updatrr.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: three cells corrected in Updatrr’s favour |
 | 60 | https://topedgeai.com/partners | 2026-12-25 | `2026-12-25/review/partners.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: our own mistake: example commission now before GST, ₹677.80 not ₹799.80 |
-| 64 | https://topedgeai.com/blog/cod-rto-benchmark-india-2026 | 2026-12-26 | `2026-12-26/review/cod-rto-benchmark-india-2026.md` | 377 impressions, 4 clicks (28 days) | Waiting | Day 39: new title and H1, category table on ClickPost’s COD data, four wrong statements of ours corrected, one real screen, calculator block out |
+| 64 | https://topedgeai.com/blog/cod-rto-benchmark-india-2026 | 2026-12-26 | `2026-12-26/review/cod-rto-benchmark-india-2026.md` | 377 impressions, 4 clicks (28 days) | Approved, Moksh Patel, 26 Dec 2026 (chat) | Day 39: new title and H1, category table on ClickPost’s COD data, four wrong statements of ours corrected, one real screen, calculator block out |
 
 ### Tier 2: quick batch clear
 
