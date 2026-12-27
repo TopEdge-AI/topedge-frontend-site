@@ -1,0 +1,4987 @@
+{
+  "meta": {
+    "start_url": "https://topedgeai.com/",
+    "canonical_host": "topedgeai.com",
+    "pages_crawled": 169,
+    "max_pages": 250,
+    "robots_skipped": 0,
+    "robots_status": "ok",
+    "robots_http_status": 200,
+    "robots_error": null,
+    "crawl_blocked_reason": null,
+    "errors_count": 0,
+    "sitemap_urls_count": 163,
+    "depth_limited": false,
+    "rate_limited": false,
+    "truncated": false,
+    "crawl_complete": true
+  },
+  "summary": {
+    "status_counts": {
+      "200": 169
+    },
+    "duplicate_titles": [
+      {
+        "title": "Opening signup | TopEdge",
+        "urls": [
+          "https://topedgeai.com/signup",
+          "https://topedgeai.com/signup?cycle=yearly&plan=growth",
+          "https://topedgeai.com/signup?cycle=yearly&plan=launch",
+          "https://topedgeai.com/signup?cycle=yearly&plan=scale"
+        ]
+      }
+    ],
+    "duplicate_descriptions": [
+      {
+        "meta_description": "Create a TopEdge account to connect your Shopify store and start WhatsApp cart recovery and COD confirmation. Opens the dashboard to finish signup.",
+        "urls": [
+          "https://topedgeai.com/signup",
+          "https://topedgeai.com/signup?cycle=yearly&plan=growth",
+          "https://topedgeai.com/signup?cycle=yearly&plan=launch",
+          "https://topedgeai.com/signup?cycle=yearly&plan=scale"
+        ]
+      }
+    ],
+    "duplicate_h1s": [
+      {
+        "h1": "Create your account",
+        "urls": [
+          "https://topedgeai.com/signup",
+          "https://topedgeai.com/signup?cycle=yearly&plan=growth",
+          "https://topedgeai.com/signup?cycle=yearly&plan=launch",
+          "https://topedgeai.com/signup?cycle=yearly&plan=scale"
+        ]
+      },
+      {
+        "h1": "Shopify India operator guides for WhatsApp growth",
+        "urls": [
+          "https://topedgeai.com/blog",
+          "https://topedgeai.com/blog/page/2",
+          "https://topedgeai.com/blog/page/3",
+          "https://topedgeai.com/blog/page/4",
+          "https://topedgeai.com/blog/page/5"
+        ]
+      }
+    ],
+    "missing_titles": [],
+    "missing_descriptions": [],
+    "thin_pages_under_300w": [
+      "https://topedgeai.com/about",
+      "https://topedgeai.com/blog/category/ai-and-inbox",
+      "https://topedgeai.com/blog/category/automation",
+      "https://topedgeai.com/blog/category/meta-templates",
+      "https://topedgeai.com/blog/page/5",
+      "https://topedgeai.com/contact",
+      "https://topedgeai.com/login",
+      "https://topedgeai.com/signup",
+      "https://topedgeai.com/signup?cycle=yearly&plan=growth",
+      "https://topedgeai.com/signup?cycle=yearly&plan=launch",
+      "https://topedgeai.com/signup?cycle=yearly&plan=scale"
+    ],
+    "redirect_chains": [],
+    "broken_internal_links": [],
+    "orphan_urls": [],
+    "orphans_verified": true,
+    "unverified_orphan_candidates": [],
+    "uncrawled_sitemap_urls": [],
+    "ai_directive_pages": [],
+    "top_linked_pages": [
+      {
+        "url": "https://topedgeai.com/contact",
+        "inlinks": 166
+      },
+      {
+        "url": "https://topedgeai.com/features",
+        "inlinks": 166
+      },
+      {
+        "url": "https://topedgeai.com/pricing",
+        "inlinks": 166
+      },
+      {
+        "url": "https://topedgeai.com/",
+        "inlinks": 163
+      },
+      {
+        "url": "https://topedgeai.com/privacy",
+        "inlinks": 163
+      },
+      {
+        "url": "https://topedgeai.com/terms",
+        "inlinks": 163
+      },
+      {
+        "url": "https://topedgeai.com/login",
+        "inlinks": 162
+      },
+      {
+        "url": "https://topedgeai.com/about",
+        "inlinks": 161
+      },
+      {
+        "url": "https://topedgeai.com/blog",
+        "inlinks": 161
+      },
+      {
+        "url": "https://topedgeai.com/customers",
+        "inlinks": 161
+      }
+    ],
+    "least_linked_pages": [
+      {
+        "url": "https://topedgeai.com/partners/terms",
+        "inlinks": 1
+      },
+      {
+        "url": "https://topedgeai.com/signup?cycle=yearly&plan=growth",
+        "inlinks": 1
+      },
+      {
+        "url": "https://topedgeai.com/signup?cycle=yearly&plan=launch",
+        "inlinks": 1
+      },
+      {
+        "url": "https://topedgeai.com/signup?cycle=yearly&plan=scale",
+        "inlinks": 1
+      },
+      {
+        "url": "https://topedgeai.com/blog/page/2",
+        "inlinks": 4
+      },
+      {
+        "url": "https://topedgeai.com/blog/page/3",
+        "inlinks": 4
+      },
+      {
+        "url": "https://topedgeai.com/blog/page/4",
+        "inlinks": 4
+      },
+      {
+        "url": "https://topedgeai.com/blog/page/5",
+        "inlinks": 4
+      },
+      {
+        "url": "https://topedgeai.com/whatsapp-festival-templates/christmas",
+        "inlinks": 4
+      },
+      {
+        "url": "https://topedgeai.com/whatsapp-festival-templates/diwali",
+        "inlinks": 4
+      }
+    ]
+  },
+  "pages": [
+    {
+      "url": "https://topedgeai.com/",
+      "final_url": "https://topedgeai.com/",
+      "status": 200,
+      "depth": 0,
+      "redirect_hops": 0,
+      "title": "WhatsApp App for Shopify India: Cart, COD & RTO | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "TopEdge AI is all-in-one D2C software for Shopify stores: WhatsApp, cart recovery, COD, CRM and profit in one suite. From \u20b91,999/mo, 14-day trial.",
+      "desc_len": 146,
+      "h1": [
+        "Recover carts. Confirm COD orders. The WhatsApp app for Shopify India."
+      ],
+      "h1_count": 1,
+      "word_count": 1393,
+      "canonical": "https://topedgeai.com/",
+      "inlinks": 163,
+      "outlinks": 66,
+      "images_total": 65,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Organization",
+        "SoftwareApplication",
+        "WebPage",
+        "WebSite"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/about",
+      "final_url": "https://topedgeai.com/about",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "About TopEdge AI: Founders Moksh Patel & Smit Tilva",
+      "title_len": 51,
+      "meta_description": "TopEdge AI founders Moksh Patel and Smit Tilva built all-in-one D2C software for Shopify stores, one suite for growing a brand, in Ahmedabad in 2024.",
+      "desc_len": 149,
+      "h1": [
+        "Built in Ahmedabad, for Shopify brands."
+      ],
+      "h1_count": 1,
+      "word_count": 218,
+      "canonical": "https://topedgeai.com/about",
+      "inlinks": 161,
+      "outlinks": 65,
+      "images_total": 14,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "AboutPage",
+        "BreadcrumbList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog",
+      "final_url": "https://topedgeai.com/blog",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Blog: Shopify WhatsApp, COD & RTO Playbooks",
+      "title_len": 54,
+      "meta_description": "The TopEdge AI blog: operator guides for Indian Shopify brands on WhatsApp cart recovery, COD confirmation to cut RTO, Meta templates and P&L math.",
+      "desc_len": 147,
+      "h1": [
+        "Shopify India operator guides for WhatsApp growth"
+      ],
+      "h1_count": 1,
+      "word_count": 570,
+      "canonical": "https://topedgeai.com/blog",
+      "inlinks": 161,
+      "outlinks": 84,
+      "images_total": 24,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/add-whatsapp-chat-button-shopify",
+      "final_url": "https://topedgeai.com/blog/add-whatsapp-chat-button-shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Add a WhatsApp Chat Button to Shopify (3 Ways) | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "Add a WhatsApp chat button to your Shopify store three ways: a free wa.me link, a theme code snippet or an app widget. Steps, code and a comparison.",
+      "desc_len": 148,
+      "h1": [
+        "Add a WhatsApp Chat Button to Shopify (3 Ways)"
+      ],
+      "h1_count": 1,
+      "word_count": 1760,
+      "canonical": "https://topedgeai.com/blog/add-whatsapp-chat-button-shopify",
+      "inlinks": 7,
+      "outlinks": 72,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india",
+      "final_url": "https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "AI WhatsApp Chatbot for Shopify India | TopEdge AI",
+      "title_len": 50,
+      "meta_description": "What a good AI WhatsApp chatbot for Shopify looks like in India: live SKUs, \u20b9 prices, COD FAQs, Meta-safe behavior, and clean handoff to humans.",
+      "desc_len": 144,
+      "h1": [
+        "AI WhatsApp Chatbot for Shopify India"
+      ],
+      "h1_count": 1,
+      "word_count": 2720,
+      "canonical": "https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india",
+      "inlinks": 10,
+      "outlinks": 73,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/aisensy-alternative-shopify-india",
+      "final_url": "https://topedgeai.com/blog/aisensy-alternative-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "AiSensy Alternative (2027): AI Replies, Cost, Gallabox",
+      "title_len": 54,
+      "meta_description": "AiSensy alternative for Shopify India: which tools include AI replies, what 1,000 AI replies cost on each, and AiSensy vs Gallabox at 100 to 1,500 orders.",
+      "desc_len": 154,
+      "h1": [
+        "AiSensy Alternative (2027): AI Replies, Cost, Gallabox"
+      ],
+      "h1_count": 1,
+      "word_count": 5662,
+      "canonical": "https://topedgeai.com/blog/aisensy-alternative-shopify-india",
+      "inlinks": 17,
+      "outlinks": 79,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/aisensy-pricing-india",
+      "final_url": "https://topedgeai.com/blog/aisensy-pricing-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "AiSensy Pricing India (2027): Plans and Rates | TopEdge AI",
+      "title_len": 58,
+      "meta_description": "AiSensy pricing in India, read 15 Dec 2026: plans from \u20b91,500 a month plus GST, \u20b91.09 per marketing message, and a worked bill for a Shopify store.",
+      "desc_len": 147,
+      "h1": [
+        "AiSensy Pricing India (2027): Plans and Rates"
+      ],
+      "h1_count": 1,
+      "word_count": 2735,
+      "canonical": "https://topedgeai.com/blog/aisensy-pricing-india",
+      "inlinks": 156,
+      "outlinks": 67,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/best-cod-app-for-shopify-india",
+      "final_url": "https://topedgeai.com/blog/best-cod-app-for-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Best COD App for Shopify India (2027): 7 Picks | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "Best COD app for Shopify India: TopEdge AI, COD King, Releasit, GoKwik, CODFIRM, Hillteck and Razorpay compared on price, partial COD and OTP.",
+      "desc_len": 142,
+      "h1": [
+        "Best COD App for Shopify India (2027): 7 Picks"
+      ],
+      "h1_count": 1,
+      "word_count": 3396,
+      "canonical": "https://topedgeai.com/blog/best-cod-app-for-shopify-india",
+      "inlinks": 9,
+      "outlinks": 73,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/best-shipping-aggregators-logistics-tools-india",
+      "final_url": "https://topedgeai.com/blog/best-shipping-aggregators-logistics-tools-india",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "10 Best Shipping Aggregators & Logistics Tools in India 2027",
+      "title_len": 60,
+      "meta_description": "The 10 best shipping aggregators and logistics tools for Indian D2C brands in 2027: Shiprocket, ClickPost and 8 more, with prices checked in November.",
+      "desc_len": 150,
+      "h1": [
+        "10 Best Shipping Aggregators & Logistics Tools in India 2027"
+      ],
+      "h1_count": 1,
+      "word_count": 3644,
+      "canonical": "https://topedgeai.com/blog/best-shipping-aggregators-logistics-tools-india",
+      "inlinks": 7,
+      "outlinks": 73,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india",
+      "final_url": "https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Best Shopify App for Abandoned Cart Recovery India (2027)",
+      "title_len": 57,
+      "meta_description": "The best Shopify abandoned cart app for India: 10 WhatsApp and email apps ranked on Meta markup, COD and price, with ratings re-read 22 Dec 2026.",
+      "desc_len": 145,
+      "h1": [
+        "Best Shopify App for Abandoned Cart Recovery India (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 9797,
+      "canonical": "https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india",
+      "inlinks": 157,
+      "outlinks": 85,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/best-shopify-development-companies-india",
+      "final_url": "https://topedgeai.com/blog/best-shopify-development-companies-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Shopify Development Companies in India (2027) | TopEdge AI",
+      "title_len": 58,
+      "meta_description": "A shortlist of 10 Shopify development companies in India, checked on Shopify\u2019s Partner Directory on 22 Nov 2026, with tier, city, team size and costs.",
+      "desc_len": 150,
+      "h1": [
+        "Shopify Development Companies in India (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 3913,
+      "canonical": "https://topedgeai.com/blog/best-shopify-development-companies-india",
+      "inlinks": 9,
+      "outlinks": 74,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/best-shopify-marketing-apps",
+      "final_url": "https://topedgeai.com/blog/best-shopify-marketing-apps",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Best Shopify Marketing Apps for India (2027): 7 Picks",
+      "title_len": 53,
+      "meta_description": "Best Shopify marketing apps for Indian stores: TopEdge AI, Shopify Messaging, Klaviyo, Omnisend, Judge.me, Smile and PushOwl, priced in rupees.",
+      "desc_len": 143,
+      "h1": [
+        "Best Shopify Marketing Apps for India (2027): 7 Picks"
+      ],
+      "h1_count": 1,
+      "word_count": 2608,
+      "canonical": "https://topedgeai.com/blog/best-shopify-marketing-apps",
+      "inlinks": 9,
+      "outlinks": 73,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/best-shopify-order-tracking-app",
+      "final_url": "https://topedgeai.com/blog/best-shopify-order-tracking-app",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Best Shopify Order Tracking App (2027): 7 Picks | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "Best Shopify order tracking app for India: TopEdge AI, CWILL, Track123, 17TRACK, AfterShip, ClickPost and Shop, on rupee price and Indian couriers.",
+      "desc_len": 147,
+      "h1": [
+        "Best Shopify Order Tracking App (2027): 7 Picks"
+      ],
+      "h1_count": 1,
+      "word_count": 3040,
+      "canonical": "https://topedgeai.com/blog/best-shopify-order-tracking-app",
+      "inlinks": 8,
+      "outlinks": 75,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/best-shopify-upsell-apps",
+      "final_url": "https://topedgeai.com/blog/best-shopify-upsell-apps",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Top 10 Best Shopify Upsell Apps for 2027 | TopEdge AI",
+      "title_len": 53,
+      "meta_description": "The 10 best Shopify upsell apps for 2027, ranked by where the offer appears, with App Store ratings, launch dates and rupee prices read 3 November 2026.",
+      "desc_len": 152,
+      "h1": [
+        "Top 10 Best Shopify Upsell Apps for 2027"
+      ],
+      "h1_count": 1,
+      "word_count": 8088,
+      "canonical": "https://topedgeai.com/blog/best-shopify-upsell-apps",
+      "inlinks": 9,
+      "outlinks": 74,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/best-whatsapp-apps-for-shopify",
+      "final_url": "https://topedgeai.com/blog/best-whatsapp-apps-for-shopify",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Best WhatsApp Apps for Shopify in 2027, Priced | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "The best WhatsApp app for Shopify, by job: 11 apps with plan prices, India message rates and App Store ratings, every listing re-read 18 Dec 2026.",
+      "desc_len": 146,
+      "h1": [
+        "Best WhatsApp Apps for Shopify in 2027, Priced"
+      ],
+      "h1_count": 1,
+      "word_count": 6266,
+      "canonical": "https://topedgeai.com/blog/best-whatsapp-apps-for-shopify",
+      "inlinks": 156,
+      "outlinks": 80,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/bitespeed-alternative-shopify-india",
+      "final_url": "https://topedgeai.com/blog/bitespeed-alternative-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Bitespeed Alternative for Shopify India (2027) | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "Bitespeed alternative for Shopify India, read 20 Dec 2026: Bitespeed publishes no price, so here are four apps that do, from \u20b91,999 or $19 a month.",
+      "desc_len": 147,
+      "h1": [
+        "Bitespeed Alternative for Shopify India (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 2204,
+      "canonical": "https://topedgeai.com/blog/bitespeed-alternative-shopify-india",
+      "inlinks": 16,
+      "outlinks": 78,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/bitespeed-pricing-india",
+      "final_url": "https://topedgeai.com/blog/bitespeed-pricing-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Bitespeed Pricing India 2027: Cost and Lock-in | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "Bitespeed pricing in India: the $250 to $500 a month others report, the 1-year lock-in in its terms, and six questions to ask before you pay.",
+      "desc_len": 141,
+      "h1": [
+        "Bitespeed Pricing India 2027: Cost and Lock-in"
+      ],
+      "h1_count": 1,
+      "word_count": 1582,
+      "canonical": "https://topedgeai.com/blog/bitespeed-pricing-india",
+      "inlinks": 156,
+      "outlinks": 67,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/category/ai-and-inbox",
+      "final_url": "https://topedgeai.com/blog/category/ai-and-inbox",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "AI & inbox: Shopify WhatsApp Guides India | TopEdge AI",
+      "title_len": 54,
+      "meta_description": "AI that reads the order rather than guessing at it, and a shared inbox that carries Shopify context into every thread.",
+      "desc_len": 118,
+      "h1": [
+        "AI & inbox"
+      ],
+      "h1_count": 1,
+      "word_count": 128,
+      "canonical": "https://topedgeai.com/blog/category/ai-and-inbox",
+      "inlinks": 12,
+      "outlinks": 73,
+      "images_total": 13,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/category/automation",
+      "final_url": "https://topedgeai.com/blog/category/automation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Automation: Shopify WhatsApp Guides India | TopEdge AI",
+      "title_len": 54,
+      "meta_description": "What to automate on Shopify WhatsApp, in what order, and how to get the first cart recovery journey live without breaking anything.",
+      "desc_len": 131,
+      "h1": [
+        "Automation"
+      ],
+      "h1_count": 1,
+      "word_count": 254,
+      "canonical": "https://topedgeai.com/blog/category/automation",
+      "inlinks": 15,
+      "outlinks": 76,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/category/cod-rto",
+      "final_url": "https://topedgeai.com/blog/category/cod-rto",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "COD & RTO: Shopify WhatsApp Guides India | TopEdge AI",
+      "title_len": 53,
+      "meta_description": "Cash on Delivery confirmation, the prepaid switch, and the published Indian RTO figures the whole argument rests on.",
+      "desc_len": 116,
+      "h1": [
+        "COD & RTO"
+      ],
+      "h1_count": 1,
+      "word_count": 327,
+      "canonical": "https://topedgeai.com/blog/category/cod-rto",
+      "inlinks": 16,
+      "outlinks": 77,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/category/comparisons",
+      "final_url": "https://topedgeai.com/blog/category/comparisons",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Comparisons: Shopify WhatsApp Guides India | TopEdge AI",
+      "title_len": 55,
+      "meta_description": "Platform by platform, on published pricing: what each WhatsApp tool charges an Indian Shopify store, and what it adds on top of Meta\u2019s own fees.",
+      "desc_len": 144,
+      "h1": [
+        "Comparisons"
+      ],
+      "h1_count": 1,
+      "word_count": 991,
+      "canonical": "https://topedgeai.com/blog/category/comparisons",
+      "inlinks": 32,
+      "outlinks": 85,
+      "images_total": 33,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/category/growth",
+      "final_url": "https://topedgeai.com/blog/category/growth",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Growth: Shopify WhatsApp Guides India | TopEdge AI",
+      "title_len": 50,
+      "meta_description": "Organic against paid, what a profitable Indian D2C store actually looks like, and where short-form video fits.",
+      "desc_len": 110,
+      "h1": [
+        "Growth"
+      ],
+      "h1_count": 1,
+      "word_count": 601,
+      "canonical": "https://topedgeai.com/blog/category/growth",
+      "inlinks": 23,
+      "outlinks": 84,
+      "images_total": 24,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/category/meta-templates",
+      "final_url": "https://topedgeai.com/blog/category/meta-templates",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Meta & templates: Shopify WhatsApp Guides India | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "Message categories, template approval, opt-in and quality rating: Meta\u2019s rules, and what they cost you per delivered message in India.",
+      "desc_len": 134,
+      "h1": [
+        "Meta & templates"
+      ],
+      "h1_count": 1,
+      "word_count": 221,
+      "canonical": "https://topedgeai.com/blog/category/meta-templates",
+      "inlinks": 14,
+      "outlinks": 74,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/cod-rto-benchmark-india-2026",
+      "final_url": "https://topedgeai.com/blog/cod-rto-benchmark-india-2026",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "RTO Rate by Product Category in India: COD Data | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "RTO rate by product category in India: fashion 21% to 32% of COD orders, beauty 18% to 27%, and what each band means at your store\u2019s COD share.",
+      "desc_len": 143,
+      "h1": [
+        "RTO Rate by Product Category in India: COD Data"
+      ],
+      "h1_count": 1,
+      "word_count": 2828,
+      "canonical": "https://topedgeai.com/blog/cod-rto-benchmark-india-2026",
+      "inlinks": 15,
+      "outlinks": 74,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india",
+      "final_url": "https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "How to Convert COD to Prepaid on Shopify (2027) | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "How to convert COD orders to prepaid on Shopify with WhatsApp: the two-message flow, the \u20b968 each converted order saves, and the Meta limit that blocks offers.",
+      "desc_len": 159,
+      "h1": [
+        "How to Convert COD to Prepaid on Shopify (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 5629,
+      "canonical": "https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india",
+      "inlinks": 17,
+      "outlinks": 76,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "VideoObject"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/dondy-alternative-shopify-india",
+      "final_url": "https://topedgeai.com/blog/dondy-alternative-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Best Dondy Alternative for Shopify India (2026) | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "A Dondy alternative for Shopify India: Dondy\u2019s rate table sits 60% above Meta\u2019s marketing rate. When that math matters, and when Dondy still fits.",
+      "desc_len": 146,
+      "h1": [
+        "Best Dondy Alternative for Shopify India (2026)"
+      ],
+      "h1_count": 1,
+      "word_count": 2120,
+      "canonical": "https://topedgeai.com/blog/dondy-alternative-shopify-india",
+      "inlinks": 17,
+      "outlinks": 76,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/ecommerce-automation-whatsapp-vs-email-india",
+      "final_url": "https://topedgeai.com/blog/ecommerce-automation-whatsapp-vs-email-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp vs Email Marketing for D2C India | TopEdge AI",
+      "title_len": 54,
+      "meta_description": "WhatsApp vs email marketing for D2C India: which channel owns cart recovery, COD checks and order updates, what email keeps, and how to sequence both.",
+      "desc_len": 150,
+      "h1": [
+        "WhatsApp vs Email Marketing for D2C India"
+      ],
+      "h1_count": 1,
+      "word_count": 1539,
+      "canonical": "https://topedgeai.com/blog/ecommerce-automation-whatsapp-vs-email-india",
+      "inlinks": 9,
+      "outlinks": 73,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution",
+      "final_url": "https://topedgeai.com/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Ecommerce Funnel Drop-Off Benchmarks (2026) & Identity Guide",
+      "title_len": 60,
+      "meta_description": "Ecommerce funnel benchmarks from 436 Shopify stores: add to cart, checkout and conversion by industry, and how visitor identity resolution works.",
+      "desc_len": 145,
+      "h1": [
+        "Ecommerce Funnel Drop-Off Benchmarks (2026) & Identity Guide"
+      ],
+      "h1_count": 1,
+      "word_count": 4391,
+      "canonical": "https://topedgeai.com/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution",
+      "inlinks": 6,
+      "outlinks": 74,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/facebook-ads-cost-india-by-category",
+      "final_url": "https://topedgeai.com/blog/facebook-ads-cost-india-by-category",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Facebook Ads Cost in India by Category (2027): CPM and ROAS",
+      "title_len": 59,
+      "meta_description": "Facebook ads cost in India by category, read 2 Dec 2026: published CPM, CPC, ROAS and CAC ranges for fashion, beauty, food and more, plus COD-adjusted CAC.",
+      "desc_len": 155,
+      "h1": [
+        "Facebook Ads Cost in India by Category (2027): CPM and ROAS"
+      ],
+      "h1_count": 1,
+      "word_count": 2294,
+      "canonical": "https://topedgeai.com/blog/facebook-ads-cost-india-by-category",
+      "inlinks": 9,
+      "outlinks": 74,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/gallabox-pricing-india",
+      "final_url": "https://topedgeai.com/blog/gallabox-pricing-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Gallabox Pricing in India (2027): Plans, Rates | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "Gallabox pricing read 3 Dec 2026: quarterly and yearly plans, a 15% message markup, and the real bill at 100 to 1,500 Shopify orders.",
+      "desc_len": 133,
+      "h1": [
+        "Gallabox Pricing in India (2027): Plans, Rates"
+      ],
+      "h1_count": 1,
+      "word_count": 1935,
+      "canonical": "https://topedgeai.com/blog/gallabox-pricing-india",
+      "inlinks": 156,
+      "outlinks": 67,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp",
+      "final_url": "https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Best Getgabs Alternative for Shopify India 2026 | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "A Getgabs alternative for Shopify India: Getgabs wins on entry price, so this is about when teams outgrow free-to-install WhatsApp apps, not a price fight.",
+      "desc_len": 155,
+      "h1": [
+        "Best Getgabs Alternative for Shopify India 2026"
+      ],
+      "h1_count": 1,
+      "word_count": 1751,
+      "canonical": "https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp",
+      "inlinks": 15,
+      "outlinks": 77,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/gokwik-pricing-india",
+      "final_url": "https://topedgeai.com/blog/gokwik-pricing-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "GoKwik Pricing and Charges (2027): Checkout, Engage",
+      "title_len": 51,
+      "meta_description": "GoKwik pricing and charges, read 2 Dec 2026: Kwik Checkout from \u20b93,000 a month plus a 3.5% line, Kwik Engage from \u20b93.8K plus usage, and all seven price cards.",
+      "desc_len": 158,
+      "h1": [
+        "GoKwik Pricing and Charges (2027): Checkout, Engage"
+      ],
+      "h1_count": 1,
+      "word_count": 2586,
+      "canonical": "https://topedgeai.com/blog/gokwik-pricing-india",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/how-to-automate-ecommerce-store-india",
+      "final_url": "https://topedgeai.com/blog/how-to-automate-ecommerce-store-india",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "How to Automate a Shopify Store in India (2026) | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "A step-by-step guide to automating an Indian Shopify store: order processing, inventory, support, WhatsApp and email workflows, and the tool stack to use.",
+      "desc_len": 154,
+      "h1": [
+        "How to Automate a Shopify Store in India (2026)"
+      ],
+      "h1_count": 1,
+      "word_count": 2928,
+      "canonical": "https://topedgeai.com/blog/how-to-automate-ecommerce-store-india",
+      "inlinks": 13,
+      "outlinks": 80,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store",
+      "final_url": "https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "How to Choose a WhatsApp App on Shopify | TopEdge AI",
+      "title_len": 52,
+      "meta_description": "Pre-install checklist: Meta markup, COD depth, conversation metering vs flat pricing, free-to-install vs gated features, and reviews that matter.",
+      "desc_len": 145,
+      "h1": [
+        "How to Choose a WhatsApp App on Shopify"
+      ],
+      "h1_count": 1,
+      "word_count": 2554,
+      "canonical": "https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store",
+      "inlinks": 12,
+      "outlinks": 76,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify",
+      "final_url": "https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "How to Increase Repeat Customers on Shopify (2027)",
+      "title_len": 50,
+      "meta_description": "How to increase repeat customers on Shopify: find your reorder window in Shopify reports, then remind buyers on WhatsApp before it closes, at \u20b90.8631 a message.",
+      "desc_len": 160,
+      "h1": [
+        "How to Increase Repeat Customers on Shopify (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 2541,
+      "canonical": "https://topedgeai.com/blog/how-to-increase-repeat-customers-shopify",
+      "inlinks": 9,
+      "outlinks": 78,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation",
+      "final_url": "https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "How to Reduce RTO in Ecommerce (2027): COD SOP | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "How to reduce RTO in ecommerce: confirm COD orders on WhatsApp at \u20b90.1150, hold silent ones, push prepaid and act on failed deliveries in 36 hours.",
+      "desc_len": 147,
+      "h1": [
+        "How to Reduce RTO in Ecommerce (2027): COD SOP"
+      ],
+      "h1_count": 1,
+      "word_count": 4971,
+      "canonical": "https://topedgeai.com/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation",
+      "inlinks": 34,
+      "outlinks": 75,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify",
+      "final_url": "https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "How to Stop Fake COD Orders on Shopify (2027) | TopEdge AI",
+      "title_len": 58,
+      "meta_description": "How to stop fake COD orders on Shopify: confirm each one on WhatsApp for \u20b90.115 before you ship, see why Shopify\u2019s fraud check skips COD, and the costs.",
+      "desc_len": 152,
+      "h1": [
+        "How to Stop Fake COD Orders on Shopify (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 2092,
+      "canonical": "https://topedgeai.com/blog/how-to-stop-fake-cod-orders-shopify",
+      "inlinks": 11,
+      "outlinks": 74,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/interakt-alternative-shopify-india",
+      "final_url": "https://topedgeai.com/blog/interakt-alternative-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Interakt Alternative for Shopify India (2027) | TopEdge AI",
+      "title_len": 58,
+      "meta_description": "Best Interakt alternative for Shopify India: TopEdge AI, Updatrr, WATI and AiSensy with prices read 11 Dec 2026, AI reply costs and when to stay.",
+      "desc_len": 145,
+      "h1": [
+        "Interakt Alternative for Shopify India (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 2426,
+      "canonical": "https://topedgeai.com/blog/interakt-alternative-shopify-india",
+      "inlinks": 18,
+      "outlinks": 75,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/interakt-pricing-india",
+      "final_url": "https://topedgeai.com/blog/interakt-pricing-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Interakt Pricing in India (2027): Monthly Cost | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "Interakt pricing checked 17 Dec 2026: web plans, the separate Shopify plans, message rates above Meta, and the bill at 100, 500 and 1,500 orders.",
+      "desc_len": 145,
+      "h1": [
+        "Interakt Pricing in India (2027): Monthly Cost"
+      ],
+      "h1_count": 1,
+      "word_count": 2643,
+      "canonical": "https://topedgeai.com/blog/interakt-pricing-india",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify",
+      "final_url": "https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Kanal Alternative for Shopify India: INR vs EUR | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "Kanal is strong for global WhatsApp + Klaviyo stacks. When India COD and INR pricing matter more than an EUR floor, here is how to evaluate alternatives.",
+      "desc_len": 153,
+      "h1": [
+        "Kanal Alternative for Shopify India: INR vs EUR"
+      ],
+      "h1_count": 1,
+      "word_count": 2196,
+      "canonical": "https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify",
+      "inlinks": 12,
+      "outlinks": 75,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates",
+      "final_url": "https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Meta WhatsApp Cloud API Templates for Shopify | TopEdge AI",
+      "title_len": 58,
+      "meta_description": "A plain-English guide to Meta WhatsApp Cloud API templates for Shopify ecommerce: categories, approval tips, journey gating, and transparent rates.",
+      "desc_len": 147,
+      "h1": [
+        "Meta WhatsApp Cloud API Templates for Shopify"
+      ],
+      "h1_count": 1,
+      "word_count": 1438,
+      "canonical": "https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates",
+      "inlinks": 14,
+      "outlinks": 71,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/organic-ecommerce-leads-short-form-video",
+      "final_url": "https://topedgeai.com/blog/organic-ecommerce-leads-short-form-video",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Turn Instagram Reels & YouTube Shorts into Ecommerce Leads",
+      "title_len": 58,
+      "meta_description": "How to turn Instagram Reels and YouTube Shorts into trackable ecommerce leads in 2026: hooks, posting cadence, comment-to-DM capture, UTMs and follow-up.",
+      "desc_len": 153,
+      "h1": [
+        "Turn Instagram Reels & YouTube Shorts into Ecommerce Leads"
+      ],
+      "h1_count": 1,
+      "word_count": 3191,
+      "canonical": "https://topedgeai.com/blog/organic-ecommerce-leads-short-form-video",
+      "inlinks": 9,
+      "outlinks": 76,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/organic-vs-paid-ecommerce-marketing-2026",
+      "final_url": "https://topedgeai.com/blog/organic-vs-paid-ecommerce-marketing-2026",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Organic vs Paid Ecommerce Marketing in India: 2026 Guide",
+      "title_len": 56,
+      "meta_description": "Phased ecommerce playbook: validate without ad spend, build organic momentum, deploy paid ads, and recover lost sales with TopEdge AI WhatsApp automation.",
+      "desc_len": 154,
+      "h1": [
+        "Organic vs Paid Ecommerce Marketing in India: 2026 Guide"
+      ],
+      "h1_count": 1,
+      "word_count": 3826,
+      "canonical": "https://topedgeai.com/blog/organic-vs-paid-ecommerce-marketing-2026",
+      "inlinks": 9,
+      "outlinks": 76,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/page/2",
+      "final_url": "https://topedgeai.com/blog/page/2",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Blog, Page 2: Shopify WhatsApp Playbooks",
+      "title_len": 51,
+      "meta_description": "Page 2 of the TopEdge AI playbooks: Shopify WhatsApp cart recovery, COD confirmation, Meta template and pricing guides for Indian D2C brands.",
+      "desc_len": 141,
+      "h1": [
+        "Shopify India operator guides for WhatsApp growth"
+      ],
+      "h1_count": 1,
+      "word_count": 580,
+      "canonical": "https://topedgeai.com/blog/page/2",
+      "inlinks": 4,
+      "outlinks": 83,
+      "images_total": 24,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/page/3",
+      "final_url": "https://topedgeai.com/blog/page/3",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Blog, Page 3: Shopify WhatsApp Playbooks",
+      "title_len": 51,
+      "meta_description": "Page 3 of the TopEdge AI playbooks: Shopify WhatsApp cart recovery, COD confirmation, Meta template and pricing guides for Indian D2C brands.",
+      "desc_len": 141,
+      "h1": [
+        "Shopify India operator guides for WhatsApp growth"
+      ],
+      "h1_count": 1,
+      "word_count": 567,
+      "canonical": "https://topedgeai.com/blog/page/3",
+      "inlinks": 4,
+      "outlinks": 87,
+      "images_total": 24,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/page/4",
+      "final_url": "https://topedgeai.com/blog/page/4",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Blog, Page 4: Shopify WhatsApp Playbooks",
+      "title_len": 51,
+      "meta_description": "Page 4 of the TopEdge AI playbooks: Shopify WhatsApp cart recovery, COD confirmation, Meta template and pricing guides for Indian D2C brands.",
+      "desc_len": 141,
+      "h1": [
+        "Shopify India operator guides for WhatsApp growth"
+      ],
+      "h1_count": 1,
+      "word_count": 550,
+      "canonical": "https://topedgeai.com/blog/page/4",
+      "inlinks": 4,
+      "outlinks": 85,
+      "images_total": 24,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/page/5",
+      "final_url": "https://topedgeai.com/blog/page/5",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Blog, Page 5: Shopify WhatsApp Playbooks",
+      "title_len": 51,
+      "meta_description": "Page 5 of the TopEdge AI playbooks: Shopify WhatsApp cart recovery, COD confirmation, Meta template and pricing guides for Indian D2C brands.",
+      "desc_len": 141,
+      "h1": [
+        "Shopify India operator guides for WhatsApp growth"
+      ],
+      "h1_count": 1,
+      "word_count": 206,
+      "canonical": "https://topedgeai.com/blog/page/5",
+      "inlinks": 4,
+      "outlinks": 79,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Blog",
+        "BreadcrumbList",
+        "CollectionPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/profitable-ecommerce-business-india",
+      "final_url": "https://topedgeai.com/blog/profitable-ecommerce-business-india",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Is Ecommerce Profitable in India? 2027 Margins, CAC, RTO",
+      "title_len": 56,
+      "meta_description": "Is ecommerce profitable in India? Yes, on the right numbers. 2027 net margins, what kills them, and the arithmetic on one \u20b9799 order.",
+      "desc_len": 133,
+      "h1": [
+        "Is Ecommerce Profitable in India? 2027 Margins, CAC, RTO"
+      ],
+      "h1_count": 1,
+      "word_count": 5281,
+      "canonical": "https://topedgeai.com/blog/profitable-ecommerce-business-india",
+      "inlinks": 15,
+      "outlinks": 82,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/rto-meaning-ecommerce",
+      "final_url": "https://topedgeai.com/blog/rto-meaning-ecommerce",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "RTO in Ecommerce: Meaning, Full Form and Cost | TopEdge AI",
+      "title_len": 58,
+      "meta_description": "RTO in ecommerce means Return to Origin: a parcel the buyer never accepts comes back to you. What one RTO costs, RTO vs NDR, and 5 ways to cut it.",
+      "desc_len": 146,
+      "h1": [
+        "RTO in Ecommerce: Meaning, Full Form and Cost"
+      ],
+      "h1_count": 1,
+      "word_count": 1873,
+      "canonical": "https://topedgeai.com/blog/rto-meaning-ecommerce",
+      "inlinks": 8,
+      "outlinks": 74,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/shiprocket-engage-alternative",
+      "final_url": "https://topedgeai.com/blog/shiprocket-engage-alternative",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Shiprocket Engage Alternative for Shopify Stores (2027)",
+      "title_len": 55,
+      "meta_description": "Shiprocket Engage alternative for Shopify: the Engage app has left the App Store and Shiprocket publishes no price. What to use for COD confirmation now.",
+      "desc_len": 153,
+      "h1": [
+        "Shiprocket Engage Alternative for Shopify Stores (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 1712,
+      "canonical": "https://topedgeai.com/blog/shiprocket-engage-alternative",
+      "inlinks": 6,
+      "outlinks": 75,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/shopify-automation-checklist-whatsapp-cart-recovery",
+      "final_url": "https://topedgeai.com/blog/shopify-automation-checklist-whatsapp-cart-recovery",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp Cart Recovery Go-Live Checklist for Shopify India",
+      "title_len": 58,
+      "meta_description": "A fast Shopify automation checklist to connect WhatsApp, approve Meta templates, publish cart recovery, turn on COD paths, and open a shared inbox.",
+      "desc_len": 147,
+      "h1": [
+        "WhatsApp Cart Recovery Go-Live Checklist for Shopify India"
+      ],
+      "h1_count": 1,
+      "word_count": 1702,
+      "canonical": "https://topedgeai.com/blog/shopify-automation-checklist-whatsapp-cart-recovery",
+      "inlinks": 9,
+      "outlinks": 74,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/shopify-seo-experts",
+      "final_url": "https://topedgeai.com/blog/shopify-seo-experts",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Top 10 Shopify SEO Experts & Resources for 2027 | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "The 10 Shopify SEO experts and resources worth your time, plus five Shopify-specific questions that tell you in a minute whether a consultant is real.",
+      "desc_len": 150,
+      "h1": [
+        "Top 10 Shopify SEO Experts & Resources for 2027"
+      ],
+      "h1_count": 1,
+      "word_count": 5431,
+      "canonical": "https://topedgeai.com/blog/shopify-seo-experts",
+      "inlinks": 10,
+      "outlinks": 74,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/trending-products-to-sell-online-india-2026",
+      "final_url": "https://topedgeai.com/blog/trending-products-to-sell-online-india-2026",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "Top 5 Product Categories to Sell Online in India 2026",
+      "title_len": 53,
+      "meta_description": "The five highest-demand ecommerce categories for 2026 with realistic margins: smart home, eco-friendly, health and wellness, pet care and athleisure.",
+      "desc_len": 149,
+      "h1": [
+        "Top 5 Product Categories to Sell Online in India 2026"
+      ],
+      "h1_count": 1,
+      "word_count": 2819,
+      "canonical": "https://topedgeai.com/blog/trending-products-to-sell-online-india-2026",
+      "inlinks": 9,
+      "outlinks": 77,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/updatrr-alternative-shopify-india",
+      "final_url": "https://topedgeai.com/blog/updatrr-alternative-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Best Updatrr Alternative for Shopify India 2026 | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "Updatrr alternative for Shopify India: plans from \u20b91,999/mo, a 14-day trial and BYOK AI on every plan, against USD tiers with AI handover at $99.99.",
+      "desc_len": 148,
+      "h1": [
+        "Best Updatrr Alternative for Shopify India 2026"
+      ],
+      "h1_count": 1,
+      "word_count": 2873,
+      "canonical": "https://topedgeai.com/blog/updatrr-alternative-shopify-india",
+      "inlinks": 16,
+      "outlinks": 76,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/wati-alternative-shopify-india",
+      "final_url": "https://topedgeai.com/blog/wati-alternative-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WATI Alternative India (2027): Shopify Cost and Switching",
+      "title_len": 57,
+      "meta_description": "WATI alternative India guide for Shopify stores: WATI rates read 23 Dec 2026, a worked month at 500 orders, and how to switch without losing your number.",
+      "desc_len": 153,
+      "h1": [
+        "WATI Alternative India (2027): Shopify Cost and Switching"
+      ],
+      "h1_count": 1,
+      "word_count": 2707,
+      "canonical": "https://topedgeai.com/blog/wati-alternative-shopify-india",
+      "inlinks": 16,
+      "outlinks": 76,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/wati-pricing-india",
+      "final_url": "https://topedgeai.com/blog/wati-pricing-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Wati Pricing India 2027: Plans and Message Costs",
+      "title_len": 48,
+      "meta_description": "Wati pricing in India, read 7 Dec 2026: \u20b92,999 to \u20b918,499 a month, the cost per message, and the wrong prices to ignore.",
+      "desc_len": 120,
+      "h1": [
+        "Wati Pricing India 2027: Plans and Message Costs"
+      ],
+      "h1_count": 1,
+      "word_count": 2645,
+      "canonical": "https://topedgeai.com/blog/wati-pricing-india",
+      "inlinks": 156,
+      "outlinks": 67,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/what-is-ecommerce-automation-shopify-whatsapp",
+      "final_url": "https://topedgeai.com/blog/what-is-ecommerce-automation-shopify-whatsapp",
+      "status": 200,
+      "depth": 3,
+      "redirect_hops": 0,
+      "title": "What Is WhatsApp Ecommerce Automation on Shopify?",
+      "title_len": 49,
+      "meta_description": "WhatsApp ecommerce automation on Shopify, defined: carts, COD, order updates, campaigns and the inbox, and what an Indian store should automate first.",
+      "desc_len": 150,
+      "h1": [
+        "What Is WhatsApp Ecommerce Automation on Shopify?"
+      ],
+      "h1_count": 1,
+      "word_count": 1517,
+      "canonical": "https://topedgeai.com/blog/what-is-ecommerce-automation-shopify-whatsapp",
+      "inlinks": 6,
+      "outlinks": 76,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify",
+      "final_url": "https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp Abandoned Cart Recovery: Shopify India | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "How WhatsApp abandoned cart recovery works on Shopify in India: events, timing, opt-in, templates, and why 3 reminders cost \u20b92.59 at most.",
+      "desc_len": 138,
+      "h1": [
+        "WhatsApp Abandoned Cart Recovery: Shopify India"
+      ],
+      "h1_count": 1,
+      "word_count": 6399,
+      "canonical": "https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify",
+      "inlinks": 22,
+      "outlinks": 77,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/whatsapp-automation-for-shopify",
+      "final_url": "https://topedgeai.com/blog/whatsapp-automation-for-shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Shopify WhatsApp Automation: India Guide (2027) | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "Shopify WhatsApp automation in India: what to automate first, the rupee cost per order, and what Shopify Messaging\u2019s new WhatsApp does not cover.",
+      "desc_len": 145,
+      "h1": [
+        "Shopify WhatsApp Automation: India Guide (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 5068,
+      "canonical": "https://topedgeai.com/blog/whatsapp-automation-for-shopify",
+      "inlinks": 17,
+      "outlinks": 82,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/whatsapp-business-api-pricing-india",
+      "final_url": "https://topedgeai.com/blog/whatsapp-business-api-pricing-india",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Business API Pricing in India (2027) | TopEdge AI",
+      "title_len": 58,
+      "meta_description": "WhatsApp Business API pricing in India: Meta charges \u20b90.8631 a marketing and \u20b90.115 a utility message, unchanged on 1 Jan 2027. 5 resellers compared.",
+      "desc_len": 149,
+      "h1": [
+        "WhatsApp Business API Pricing in India (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 4169,
+      "canonical": "https://topedgeai.com/blog/whatsapp-business-api-pricing-india",
+      "inlinks": 156,
+      "outlinks": 74,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify",
+      "final_url": "https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp Business App vs API for Shopify | TopEdge AI",
+      "title_len": 53,
+      "meta_description": "WhatsApp Business app vs API for a Shopify store: what each can send, when to move, using both on one number, and the monthly cost in rupees.",
+      "desc_len": 141,
+      "h1": [
+        "WhatsApp Business App vs API for Shopify"
+      ],
+      "h1_count": 1,
+      "word_count": 2304,
+      "canonical": "https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify",
+      "inlinks": 8,
+      "outlinks": 77,
+      "images_total": 20,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/whatsapp-opt-in-shopify-india",
+      "final_url": "https://topedgeai.com/blog/whatsapp-opt-in-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp Opt-In for Shopify India: Checkout, Popups & DPDP",
+      "title_len": 58,
+      "meta_description": "WhatsApp opt-in on Shopify in India: collect it at checkout, in popups, by QR and in chat, what to record, and how to keep your quality rating healthy.",
+      "desc_len": 151,
+      "h1": [
+        "WhatsApp Opt-In for Shopify India: Checkout, Popups & DPDP"
+      ],
+      "h1_count": 1,
+      "word_count": 1261,
+      "canonical": "https://topedgeai.com/blog/whatsapp-opt-in-shopify-india",
+      "inlinks": 20,
+      "outlinks": 74,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/whatsapp-shared-inbox-shopify-order-context",
+      "final_url": "https://topedgeai.com/blog/whatsapp-shared-inbox-shopify-order-context",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp Shared Inbox with Shopify Orders | TopEdge AI",
+      "title_len": 54,
+      "meta_description": "Why ecommerce teams need a WhatsApp shared inbox with Shopify order context: assignment, AI handoff, tags, and Instagram in one place.",
+      "desc_len": 134,
+      "h1": [
+        "WhatsApp Shared Inbox with Shopify Orders"
+      ],
+      "h1_count": 1,
+      "word_count": 2028,
+      "canonical": "https://topedgeai.com/blog/whatsapp-shared-inbox-shopify-order-context",
+      "inlinks": 9,
+      "outlinks": 75,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix",
+      "final_url": "https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp Message Template Rejected? Fix It on Shopify",
+      "title_len": 53,
+      "meta_description": "WhatsApp template rejected by Meta? The six common causes, where to read the reason, how to appeal, and order, cart and COD rewrites for Shopify.",
+      "desc_len": 145,
+      "h1": [
+        "WhatsApp Message Template Rejected? Fix It on Shopify"
+      ],
+      "h1_count": 1,
+      "word_count": 1932,
+      "canonical": "https://topedgeai.com/blog/whatsapp-template-rejected-meta-shopify-fix",
+      "inlinks": 15,
+      "outlinks": 71,
+      "images_total": 18,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/blog/zoko-alternative-shopify-india",
+      "final_url": "https://topedgeai.com/blog/zoko-alternative-shopify-india",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Best Zoko Alternative for Shopify India (2027) | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "Best Zoko alternative for Shopify India (2027): Zoko\u2019s USD plans read 3 Dec 2026, its rupee bill at three volumes, and 7 tools compared.",
+      "desc_len": 136,
+      "h1": [
+        "Best Zoko Alternative for Shopify India (2027)"
+      ],
+      "h1_count": 1,
+      "word_count": 3018,
+      "canonical": "https://topedgeai.com/blog/zoko-alternative-shopify-india",
+      "inlinks": 14,
+      "outlinks": 75,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BlogPosting",
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare",
+      "final_url": "https://topedgeai.com/compare",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Tools for Shopify Compared: WATI, AiSensy & More",
+      "title_len": 57,
+      "meta_description": "WhatsApp tools for Shopify compared for India: TopEdge AI vs WATI, Interakt, AiSensy, Bitespeed, Zoko, Gupshup, Dondy, Kanal, Getgabs and Updatrr.",
+      "desc_len": 146,
+      "h1": [
+        "TopEdge AI vs WhatsApp tools for Shopify India"
+      ],
+      "h1_count": 1,
+      "word_count": 507,
+      "canonical": "https://topedgeai.com/compare",
+      "inlinks": 156,
+      "outlinks": 65,
+      "images_total": 36,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/aisensy",
+      "final_url": "https://topedgeai.com/compare/aisensy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs AiSensy (2027): Shopify COD & Message Markup",
+      "title_len": 58,
+      "meta_description": "TopEdge AI vs AiSensy for Shopify India, read 24 Dec 2026: COD confirmation and 0% Meta markup vs AiSensy\u2019s \u20b91,500 Basic and rates about 26% above Meta.",
+      "desc_len": 152,
+      "h1": [
+        "TopEdge AI vs AiSensy"
+      ],
+      "h1_count": 1,
+      "word_count": 2003,
+      "canonical": "https://topedgeai.com/compare/aisensy",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 50,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/alternatives",
+      "final_url": "https://topedgeai.com/compare/alternatives",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Top 10 WhatsApp Alternatives for Shopify India (2027)",
+      "title_len": 53,
+      "meta_description": "10 WhatsApp tools for Shopify India read 25 Nov to 23 Dec 2026: entry price, markup on Meta\u2019s rates and billing currency for WATI, Interakt, Zoko and more.",
+      "desc_len": 155,
+      "h1": [
+        "TopEdge AI\u00b7All 10 Shopify India alternatives"
+      ],
+      "h1_count": 1,
+      "word_count": 1330,
+      "canonical": "https://topedgeai.com/compare/alternatives",
+      "inlinks": 156,
+      "outlinks": 74,
+      "images_total": 34,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "ItemList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/bitespeed",
+      "final_url": "https://topedgeai.com/compare/bitespeed",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Bitespeed (2027): Public Prices vs Demo Quote",
+      "title_len": 59,
+      "meta_description": "TopEdge AI vs Bitespeed for Shopify India, read 25 Nov 2026: plans from \u20b91,999/mo incl. GST and 0% Meta markup vs no published Bitespeed prices.",
+      "desc_len": 144,
+      "h1": [
+        "TopEdge AI vs Bitespeed"
+      ],
+      "h1_count": 1,
+      "word_count": 2172,
+      "canonical": "https://topedgeai.com/compare/bitespeed",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 48,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/dondy",
+      "final_url": "https://topedgeai.com/compare/dondy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Dondy (2027): 0% Markup vs a 1.6x Message Rate",
+      "title_len": 60,
+      "meta_description": "TopEdge AI vs Dondy for Shopify India, read 24 Dec 2026: Meta\u2019s \u20b90.8631 rate at 0% markup vs Dondy\u2019s $0.01888 India rate and $79.99 automation.",
+      "desc_len": 143,
+      "h1": [
+        "TopEdge AI vs Dondy"
+      ],
+      "h1_count": 1,
+      "word_count": 1967,
+      "canonical": "https://topedgeai.com/compare/dondy",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 42,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/getgabs",
+      "final_url": "https://topedgeai.com/compare/getgabs",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Getgabs (2027): COD Flows vs \u20b9699 Broadcasts",
+      "title_len": 58,
+      "meta_description": "TopEdge AI vs Getgabs for Shopify India, read 23 Dec 2026: COD confirmation on every plan from \u20b91,999 vs Getgabs\u2019s \u20b9699 broadcast plans.",
+      "desc_len": 136,
+      "h1": [
+        "TopEdge AI vs Getgabs"
+      ],
+      "h1_count": 1,
+      "word_count": 2138,
+      "canonical": "https://topedgeai.com/compare/getgabs",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 42,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/gupshup",
+      "final_url": "https://topedgeai.com/compare/gupshup",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Gupshup (2027): COD Suite vs Message Wallet",
+      "title_len": 57,
+      "meta_description": "TopEdge AI vs Gupshup for Shopify India, read 27 Nov 2026: COD journeys at Meta\u2019s rates against a \u20b90 wallet charging \u20b91.15 a marketing message.",
+      "desc_len": 143,
+      "h1": [
+        "TopEdge AI vs Gupshup"
+      ],
+      "h1_count": 1,
+      "word_count": 2228,
+      "canonical": "https://topedgeai.com/compare/gupshup",
+      "inlinks": 156,
+      "outlinks": 65,
+      "images_total": 44,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/interakt",
+      "final_url": "https://topedgeai.com/compare/interakt",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Interakt (2027): Shopify COD, Pricing & Markup",
+      "title_len": 60,
+      "meta_description": "TopEdge AI vs Interakt for Shopify India, read 24 Dec 2026: INR plans with COD confirmation and 0% Meta markup vs Interakt\u2019s USD app plans and markups.",
+      "desc_len": 151,
+      "h1": [
+        "TopEdge AI vs Interakt"
+      ],
+      "h1_count": 1,
+      "word_count": 2289,
+      "canonical": "https://topedgeai.com/compare/interakt",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 50,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/kanal",
+      "final_url": "https://topedgeai.com/compare/kanal",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Kanal (2027): \u20b91,999 INR vs \u20ac89 EUR Plans",
+      "title_len": 55,
+      "meta_description": "TopEdge AI vs Kanal for Shopify India, read 23 Dec 2026: INR plans from \u20b91,999 with COD to prepaid vs Kanal\u2019s \u20ac89 and \u20ac149 plans built for Europe.",
+      "desc_len": 146,
+      "h1": [
+        "TopEdge AI vs Kanal"
+      ],
+      "h1_count": 1,
+      "word_count": 1758,
+      "canonical": "https://topedgeai.com/compare/kanal",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 42,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/shopify-messaging",
+      "final_url": "https://topedgeai.com/compare/shopify-messaging",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Shopify Messaging (2027): WhatsApp, COD & Cost",
+      "title_len": 60,
+      "meta_description": "TopEdge AI vs Shopify Messaging for Indian stores, read 7 Dec 2026: $0.024 a WhatsApp message with no app fee, or Meta\u2019s rate plus COD confirmation.",
+      "desc_len": 148,
+      "h1": [
+        "TopEdge AI vs Shopify Messaging"
+      ],
+      "h1_count": 1,
+      "word_count": 1709,
+      "canonical": "https://topedgeai.com/compare/shopify-messaging",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 38,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/topedge-vs-wati-vs-aisensy",
+      "final_url": "https://topedgeai.com/compare/topedge-vs-wati-vs-aisensy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs WATI vs AiSensy (2027): Shopify India",
+      "title_len": 51,
+      "meta_description": "TopEdge AI vs WATI vs AiSensy for Shopify India, read 23 Dec 2026: entry plans from \u20b91,500, India message rates up to 30% above Meta\u2019s, and COD work.",
+      "desc_len": 149,
+      "h1": [
+        "TopEdge AI vs WATI vs AiSensy"
+      ],
+      "h1_count": 1,
+      "word_count": 1543,
+      "canonical": "https://topedgeai.com/compare/topedge-vs-wati-vs-aisensy",
+      "inlinks": 156,
+      "outlinks": 65,
+      "images_total": 61,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy",
+      "final_url": "https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs WATI vs Interakt vs AiSensy (2027)",
+      "title_len": 48,
+      "meta_description": "WATI, Interakt, AiSensy and TopEdge AI on one board for Shopify India, read 23 Dec 2026: marketing rates from \u20b90.8631 to \u20b91.09 and who fits which store.",
+      "desc_len": 152,
+      "h1": [
+        "TopEdge AI vs WATI vs Interakt vs AiSensy"
+      ],
+      "h1_count": 1,
+      "word_count": 1992,
+      "canonical": "https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy",
+      "inlinks": 156,
+      "outlinks": 65,
+      "images_total": 77,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/updatrr",
+      "final_url": "https://topedgeai.com/compare/updatrr",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Updatrr (2027): \u20b91,999 INR vs $29.99 USD",
+      "title_len": 54,
+      "meta_description": "TopEdge AI vs Updatrr for Shopify India, read 23 Dec 2026: \u20b91,999 INR plans and a 14-day trial vs Updatrr\u2019s $29.99 USD plans, with AI on $99.99.",
+      "desc_len": 144,
+      "h1": [
+        "TopEdge AI vs Updatrr"
+      ],
+      "h1_count": 1,
+      "word_count": 2262,
+      "canonical": "https://topedgeai.com/compare/updatrr",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 50,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/wati",
+      "final_url": "https://topedgeai.com/compare/wati",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs WATI (2027): Shopify COD, Seats & Meta Markup",
+      "title_len": 59,
+      "meta_description": "TopEdge AI vs WATI for Shopify India, read 23 Dec 2026: \u20b91,999/mo with 0% Meta markup vs WATI\u2019s \u20b92,999 Growth, per-user fees and a 20% marketing markup.",
+      "desc_len": 152,
+      "h1": [
+        "TopEdge AI vs WATI"
+      ],
+      "h1_count": 1,
+      "word_count": 2029,
+      "canonical": "https://topedgeai.com/compare/wati",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 50,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/compare/zoko",
+      "final_url": "https://topedgeai.com/compare/zoko",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI vs Zoko (2027): Flat INR vs USD Conversation Fees",
+      "title_len": 60,
+      "meta_description": "TopEdge AI vs Zoko for Shopify India, read 25 Nov 2026: \u20b91,999/mo incl. GST, sized by orders, vs Zoko\u2019s $49.99+ USD plans and $0.015 per conversation.",
+      "desc_len": 150,
+      "h1": [
+        "TopEdge AI vs Zoko"
+      ],
+      "h1_count": 1,
+      "word_count": 2083,
+      "canonical": "https://topedgeai.com/compare/zoko",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 44,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/contact",
+      "final_url": "https://topedgeai.com/contact",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Contact TopEdge AI: Shopify WhatsApp Onboarding, India",
+      "title_len": 54,
+      "meta_description": "Message us on WhatsApp or Instagram about Shopify WhatsApp automation, cart recovery and COD confirmation. No form, Ahmedabad team, same-day replies.",
+      "desc_len": 149,
+      "h1": [
+        "Message us where you already message everyone"
+      ],
+      "h1_count": 1,
+      "word_count": 135,
+      "canonical": "https://topedgeai.com/contact",
+      "inlinks": 166,
+      "outlinks": 65,
+      "images_total": 7,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/customers",
+      "final_url": "https://topedgeai.com/customers",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Reviews & Shopify WhatsApp Case Studies",
+      "title_len": 50,
+      "meta_description": "TopEdge AI reviews and case studies: how Indian Shopify brands like Delitech and Apex Light run WhatsApp cart recovery, COD confirmation and one inbox.",
+      "desc_len": 151,
+      "h1": [
+        "How Indian Shopify brands recover carts and confirm COD on WhatsApp"
+      ],
+      "h1_count": 1,
+      "word_count": 858,
+      "canonical": "https://topedgeai.com/customers",
+      "inlinks": 161,
+      "outlinks": 65,
+      "images_total": 50,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs",
+      "final_url": "https://topedgeai.com/docs",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Documentation: Setup Guides and Reference",
+      "title_len": 52,
+      "meta_description": "Guides and reference for running WhatsApp automation on Shopify with TopEdge AI, setup, journeys, cart recovery, COD confirmation, templates and billing.",
+      "desc_len": 153,
+      "h1": [
+        "TopEdge AI documentation"
+      ],
+      "h1_count": 1,
+      "word_count": 815,
+      "canonical": "https://topedgeai.com/docs",
+      "inlinks": 161,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/connect-shopify",
+      "final_url": "https://topedgeai.com/docs/connect-shopify",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Connect Shopify to TopEdge AI | TopEdge AI Docs",
+      "title_len": 47,
+      "meta_description": "Install the TopEdge AI Shopify app, see what each permission is for, check that orders and products come in, and fix a store that asks to reconnect.",
+      "desc_len": 148,
+      "h1": [
+        "Connect Shopify"
+      ],
+      "h1_count": 1,
+      "word_count": 717,
+      "canonical": "https://topedgeai.com/docs/connect-shopify",
+      "inlinks": 37,
+      "outlinks": 102,
+      "images_total": 13,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/connect-whatsapp",
+      "final_url": "https://topedgeai.com/docs/connect-whatsapp",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Connect WhatsApp Cloud API to TopEdge AI | TopEdge AI Docs",
+      "title_len": 58,
+      "meta_description": "Connect your WhatsApp Business number to TopEdge AI: sign in with Meta, keep using the app on the same number, test it, and fix a dropped connection.",
+      "desc_len": 149,
+      "h1": [
+        "Connect WhatsApp"
+      ],
+      "h1_count": 1,
+      "word_count": 789,
+      "canonical": "https://topedgeai.com/docs/connect-whatsapp",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 13,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/go-live-checklist",
+      "final_url": "https://topedgeai.com/docs/go-live-checklist",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Go-live checklist before real customers | TopEdge AI Docs",
+      "title_len": 57,
+      "meta_description": "The checks to run before TopEdge AI messages real customers: connections, approved templates, live journeys, consent, tracking and an end-to-end test.",
+      "desc_len": 150,
+      "h1": [
+        "Go-live checklist"
+      ],
+      "h1_count": 1,
+      "word_count": 867,
+      "canonical": "https://topedgeai.com/docs/go-live-checklist",
+      "inlinks": 40,
+      "outlinks": 102,
+      "images_total": 14,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/abandoned-cart-recovery",
+      "final_url": "https://topedgeai.com/docs/guides/abandoned-cart-recovery",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Set up WhatsApp abandoned cart recovery | TopEdge AI Docs",
+      "title_len": 57,
+      "meta_description": "Turn on WhatsApp abandoned cart recovery for your Shopify store: check that carts arrive with a phone number, get three templates approved and publish.",
+      "desc_len": 151,
+      "h1": [
+        "How to turn on abandoned cart recovery"
+      ],
+      "h1_count": 1,
+      "word_count": 1421,
+      "canonical": "https://topedgeai.com/docs/guides/abandoned-cart-recovery",
+      "inlinks": 39,
+      "outlinks": 103,
+      "images_total": 19,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/build-your-first-flow",
+      "final_url": "https://topedgeai.com/docs/guides/build-your-first-flow",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Build a WhatsApp welcome menu with Flow Builder",
+      "title_len": 47,
+      "meta_description": "Build a WhatsApp menu that answers order, return and product questions, passes the hard ones to your team, and goes live after a test on your phone.",
+      "desc_len": 148,
+      "h1": [
+        "How to build a welcome flow"
+      ],
+      "h1_count": 1,
+      "word_count": 854,
+      "canonical": "https://topedgeai.com/docs/guides/build-your-first-flow",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 14,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/cod-confirmation",
+      "final_url": "https://topedgeai.com/docs/guides/cod-confirmation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Confirm COD orders on WhatsApp to cut RTO | TopEdge AI Docs",
+      "title_len": 59,
+      "meta_description": "Confirm cash on delivery orders on WhatsApp with one tap, hold the order until they answer, cancel the ones nobody wants and offer online payment.",
+      "desc_len": 146,
+      "h1": [
+        "How to confirm COD orders on WhatsApp"
+      ],
+      "h1_count": 1,
+      "word_count": 842,
+      "canonical": "https://topedgeai.com/docs/guides/cod-confirmation",
+      "inlinks": 43,
+      "outlinks": 103,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/create-whatsapp-template",
+      "final_url": "https://topedgeai.com/docs/guides/create-whatsapp-template",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Create a WhatsApp template and get it approved",
+      "title_len": 46,
+      "meta_description": "Create a WhatsApp message template in TopEdge AI, choose the right category, add variables and buttons, submit it to Meta and fix a rejection.",
+      "desc_len": 142,
+      "h1": [
+        "How to create a WhatsApp template"
+      ],
+      "h1_count": 1,
+      "word_count": 669,
+      "canonical": "https://topedgeai.com/docs/guides/create-whatsapp-template",
+      "inlinks": 37,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/order-status-updates",
+      "final_url": "https://topedgeai.com/docs/guides/order-status-updates",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Send Shopify order updates on WhatsApp | TopEdge AI Docs",
+      "title_len": 56,
+      "meta_description": "Send order confirmed, shipped, out for delivery and delivered messages on WhatsApp by themselves, and see which Shopify event starts which journey.",
+      "desc_len": 147,
+      "h1": [
+        "How to send order updates on WhatsApp"
+      ],
+      "h1_count": 1,
+      "word_count": 759,
+      "canonical": "https://topedgeai.com/docs/guides/order-status-updates",
+      "inlinks": 40,
+      "outlinks": 103,
+      "images_total": 14,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/segment-your-customers",
+      "final_url": "https://topedgeai.com/docs/guides/segment-your-customers",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Segment Shopify customers for WhatsApp | TopEdge AI Docs",
+      "title_len": 56,
+      "meta_description": "Build a customer group from orders, spending, tags and permission, watch the count as you add rules, and send a WhatsApp or email campaign to it.",
+      "desc_len": 145,
+      "h1": [
+        "How to build a customer segment"
+      ],
+      "h1_count": 1,
+      "word_count": 568,
+      "canonical": "https://topedgeai.com/docs/guides/segment-your-customers",
+      "inlinks": 40,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/shared-inbox-handover",
+      "final_url": "https://topedgeai.com/docs/guides/shared-inbox-handover",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Run a shared WhatsApp inbox with your team | TopEdge AI Docs",
+      "title_len": 60,
+      "meta_description": "Answer customers from one WhatsApp inbox: take a chat over from the bot, reply inside the 24-hour window, assign it to a teammate and hand it back.",
+      "desc_len": 147,
+      "h1": [
+        "How to reply to customers and take over from the bot"
+      ],
+      "h1_count": 1,
+      "word_count": 681,
+      "canonical": "https://topedgeai.com/docs/guides/shared-inbox-handover",
+      "inlinks": 37,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/train-your-ai-brain",
+      "final_url": "https://topedgeai.com/docs/guides/train-your-ai-brain",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Train the AI to answer customer questions | TopEdge AI Docs",
+      "title_len": 59,
+      "meta_description": "Teach the WhatsApp AI about your store: add your own AI key, let it read your website, add policies and saved answers, then test it before it replies.",
+      "desc_len": 150,
+      "h1": [
+        "How to train the AI to answer customers"
+      ],
+      "h1_count": 1,
+      "word_count": 736,
+      "canonical": "https://topedgeai.com/docs/guides/train-your-ai-brain",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 14,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/turn-journeys-on-off",
+      "final_url": "https://topedgeai.com/docs/guides/turn-journeys-on-off",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Turn a WhatsApp journey on or off | TopEdge AI Docs",
+      "title_len": 51,
+      "meta_description": "How to turn a WhatsApp journey on or off in TopEdge AI: publish it once, then use the Live switch to stop it and start it again. What drafts do.",
+      "desc_len": 144,
+      "h1": [
+        "How to turn a journey on or off"
+      ],
+      "h1_count": 1,
+      "word_count": 447,
+      "canonical": "https://topedgeai.com/docs/guides/turn-journeys-on-off",
+      "inlinks": 37,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/warranty-registration",
+      "final_url": "https://topedgeai.com/docs/guides/warranty-registration",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Set up digital warranty for a Shopify store",
+      "title_len": 43,
+      "meta_description": "Give every order a digital warranty: choose the products and months once, new orders get cover on their own, and customers get a WhatsApp confirmation.",
+      "desc_len": 151,
+      "h1": [
+        "How to set up product warranty"
+      ],
+      "h1_count": 1,
+      "word_count": 514,
+      "canonical": "https://topedgeai.com/docs/guides/warranty-registration",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 13,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/website-opt-in",
+      "final_url": "https://topedgeai.com/docs/guides/website-opt-in",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Collect WhatsApp opt-in on your storefront | TopEdge AI Docs",
+      "title_len": 60,
+      "meta_description": "Add a popup, spin wheel or WhatsApp button to your Shopify store, word the permission clearly, switch it on in your theme and see new contacts arrive.",
+      "desc_len": 150,
+      "h1": [
+        "How to collect WhatsApp opt-ins on your store"
+      ],
+      "h1_count": 1,
+      "word_count": 816,
+      "canonical": "https://topedgeai.com/docs/guides/website-opt-in",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/guides/whatsapp-broadcast",
+      "final_url": "https://topedgeai.com/docs/guides/whatsapp-broadcast",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Send a WhatsApp broadcast that is Meta-safe",
+      "title_len": 43,
+      "meta_description": "Send a WhatsApp broadcast to customers who agreed to it: choose the group, pick an approved Marketing template, check the cost, send it and read the results.",
+      "desc_len": 157,
+      "h1": [
+        "How to send a WhatsApp broadcast"
+      ],
+      "h1_count": 1,
+      "word_count": 822,
+      "canonical": "https://topedgeai.com/docs/guides/whatsapp-broadcast",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 14,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/platform/conversation-pricing",
+      "final_url": "https://topedgeai.com/docs/platform/conversation-pricing",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "What WhatsApp automation actually costs | TopEdge AI Docs",
+      "title_len": 57,
+      "meta_description": "The two bills behind WhatsApp automation: your TopEdge AI subscription and Meta\u2019s per-message fees, plus what drives volume and how to keep costs down.",
+      "desc_len": 151,
+      "h1": [
+        "What it costs"
+      ],
+      "h1_count": 1,
+      "word_count": 521,
+      "canonical": "https://topedgeai.com/docs/platform/conversation-pricing",
+      "inlinks": 37,
+      "outlinks": 102,
+      "images_total": 10,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/platform/limits-and-quotas",
+      "final_url": "https://topedgeai.com/docs/platform/limits-and-quotas",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Plan limits, send caps and messaging tiers | TopEdge AI Docs",
+      "title_len": 60,
+      "meta_description": "The limits that apply to WhatsApp automation, TopEdge AI order and send caps per cycle, plan-gated features, Meta messaging tiers and quality rating.",
+      "desc_len": 149,
+      "h1": [
+        "Limits and quotas"
+      ],
+      "h1_count": 1,
+      "word_count": 685,
+      "canonical": "https://topedgeai.com/docs/platform/limits-and-quotas",
+      "inlinks": 37,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/platform/message-templates",
+      "final_url": "https://topedgeai.com/docs/platform/message-templates",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp message template categories and rules",
+      "title_len": 46,
+      "meta_description": "How WhatsApp message templates work, Utility, Marketing and Authentication categories, variables, buttons, approval, and the most common rejection reasons.",
+      "desc_len": 155,
+      "h1": [
+        "Message templates"
+      ],
+      "h1_count": 1,
+      "word_count": 595,
+      "canonical": "https://topedgeai.com/docs/platform/message-templates",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 11,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/platform/whatsapp-service-window",
+      "final_url": "https://topedgeai.com/docs/platform/whatsapp-service-window",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "The WhatsApp 24-hour service window | TopEdge AI Docs",
+      "title_len": 53,
+      "meta_description": "What the WhatsApp 24-hour customer service window is, when you can send free-form messages, when a template is required, and how the window reopens.",
+      "desc_len": 148,
+      "h1": [
+        "The 24-hour service window"
+      ],
+      "h1_count": 1,
+      "word_count": 490,
+      "canonical": "https://topedgeai.com/docs/platform/whatsapp-service-window",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 10,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/quickstart",
+      "final_url": "https://topedgeai.com/docs/quickstart",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Quickstart: WhatsApp automation for Shopify",
+      "title_len": 43,
+      "meta_description": "Go live with TopEdge AI in about 30 minutes: connect Shopify and WhatsApp, get one order template approved, publish a journey and send yourself a test.",
+      "desc_len": 151,
+      "h1": [
+        "Quickstart"
+      ],
+      "h1_count": 1,
+      "word_count": 784,
+      "canonical": "https://topedgeai.com/docs/quickstart",
+      "inlinks": 41,
+      "outlinks": 102,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/ai-brain",
+      "final_url": "https://topedgeai.com/docs/reference/ai-brain",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "AI and intents reference: knowledge and persona",
+      "title_len": 47,
+      "meta_description": "The AI & API key page and intents: your own Gemini or OpenAI key, what the AI knows, how it talks, what it costs, and what happens for each question.",
+      "desc_len": 149,
+      "h1": [
+        "AI and intents"
+      ],
+      "h1_count": 1,
+      "word_count": 521,
+      "canonical": "https://topedgeai.com/docs/reference/ai-brain",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/analytics",
+      "final_url": "https://topedgeai.com/docs/reference/analytics",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Analytics and product reports for Shopify stores",
+      "title_len": 48,
+      "meta_description": "What each number in TopEdge AI Analytics and Product insights means, how WhatsApp sales are credited, and why your totals can differ from Shopify.",
+      "desc_len": 146,
+      "h1": [
+        "Reports"
+      ],
+      "h1_count": 1,
+      "word_count": 470,
+      "canonical": "https://topedgeai.com/docs/reference/analytics",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 13,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/audience-crm",
+      "final_url": "https://topedgeai.com/docs/reference/audience-crm",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Audience reference: customers, segments, scores",
+      "title_len": 47,
+      "meta_description": "All customers, customer groups and scoring: who your customers are, what they bought, whether you may message them, importing contacts and groups.",
+      "desc_len": 146,
+      "h1": [
+        "Customers and groups"
+      ],
+      "h1_count": 1,
+      "word_count": 742,
+      "canonical": "https://topedgeai.com/docs/reference/audience-crm",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/campaigns",
+      "final_url": "https://topedgeai.com/docs/reference/campaigns",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Campaigns reference: broadcasts and preflight",
+      "title_len": 45,
+      "meta_description": "Everything on the Campaigns page: choosing who gets a message, the template and its blanks, cost and checks, sending and scheduling, and the results.",
+      "desc_len": 149,
+      "h1": [
+        "Campaigns"
+      ],
+      "h1_count": 1,
+      "word_count": 507,
+      "canonical": "https://topedgeai.com/docs/reference/campaigns",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 13,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/chat-rules",
+      "final_url": "https://topedgeai.com/docs/reference/chat-rules",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Who answers a WhatsApp chat: bot, AI or team",
+      "title_len": 44,
+      "meta_description": "How TopEdge AI decides who answers a WhatsApp chat: your flow, the AI or a person, how a chat reaches your team, and how to assign it to a teammate.",
+      "desc_len": 148,
+      "h1": [
+        "Who answers a chat"
+      ],
+      "h1_count": 1,
+      "word_count": 439,
+      "canonical": "https://topedgeai.com/docs/reference/chat-rules",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 11,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/commerce",
+      "final_url": "https://topedgeai.com/docs/reference/commerce",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Products, stock, profit and discount codes | TopEdge AI Docs",
+      "title_len": 60,
+      "meta_description": "The Shopify suite in TopEdge AI: products and stock, ordering from suppliers on WhatsApp, real profit after costs and returns, and discount codes.",
+      "desc_len": 146,
+      "h1": [
+        "Shopify suite"
+      ],
+      "h1_count": 1,
+      "word_count": 558,
+      "canonical": "https://topedgeai.com/docs/reference/commerce",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 17,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/email",
+      "final_url": "https://topedgeai.com/docs/reference/email",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Email reference: Gmail sending and templates",
+      "title_len": 44,
+      "meta_description": "Send email from your own Gmail address: connect it, write and design templates, send to one person or a group, read replies and see what was opened.",
+      "desc_len": 148,
+      "h1": [
+        "Email"
+      ],
+      "h1_count": 1,
+      "word_count": 530,
+      "canonical": "https://topedgeai.com/docs/reference/email",
+      "inlinks": 37,
+      "outlinks": 102,
+      "images_total": 14,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/flow-builder",
+      "final_url": "https://topedgeai.com/docs/reference/flow-builder",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Flow Builder reference: nodes and publishing",
+      "title_len": 44,
+      "meta_description": "Everything in Flow Builder: the flow list, the canvas, each step you can add, testing a flow, fixing issues, and what happens when you publish one.",
+      "desc_len": 147,
+      "h1": [
+        "Flow Builder"
+      ],
+      "h1_count": 1,
+      "word_count": 632,
+      "canonical": "https://topedgeai.com/docs/reference/flow-builder",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/journeys",
+      "final_url": "https://topedgeai.com/docs/reference/journeys",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Journeys reference: triggers, nodes, publishing",
+      "title_len": 47,
+      "meta_description": "Everything on the Journeys page: ready-made journeys, triggers, conditions, every step you can add, how to publish, and how sales are credited.",
+      "desc_len": 143,
+      "h1": [
+        "Journeys"
+      ],
+      "h1_count": 1,
+      "word_count": 1035,
+      "canonical": "https://topedgeai.com/docs/reference/journeys",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/live-chat",
+      "final_url": "https://topedgeai.com/docs/reference/live-chat",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Chats reference: the shared WhatsApp inbox | TopEdge AI Docs",
+      "title_len": 60,
+      "meta_description": "Everything on the Chats page: the conversation list, the customer panel, what you can send, taking over from the bot, and finding a chat with filters.",
+      "desc_len": 150,
+      "h1": [
+        "Chats"
+      ],
+      "h1_count": 1,
+      "word_count": 544,
+      "canonical": "https://topedgeai.com/docs/reference/live-chat",
+      "inlinks": 37,
+      "outlinks": 102,
+      "images_total": 13,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/meta-manager",
+      "final_url": "https://topedgeai.com/docs/reference/meta-manager",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Meta Manager reference: templates and catalog",
+      "title_len": 45,
+      "meta_description": "WhatsApp templates and QR codes: create a message, use ready-made sets, see what Meta approved or rejected, and print a QR code that opens a chat.",
+      "desc_len": 146,
+      "h1": [
+        "Meta Manager"
+      ],
+      "h1_count": 1,
+      "word_count": 703,
+      "canonical": "https://topedgeai.com/docs/reference/meta-manager",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/opt-in-tools",
+      "final_url": "https://topedgeai.com/docs/reference/opt-in-tools",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Opt-in tools reference: popups and widgets | TopEdge AI Docs",
+      "title_len": 60,
+      "meta_description": "Everything on the Opt-in tools page: the five types, the editor, when a tool shows, A/B tests, the performance report and switching it on in Shopify.",
+      "desc_len": 149,
+      "h1": [
+        "Opt-in tools"
+      ],
+      "h1_count": 1,
+      "word_count": 502,
+      "canonical": "https://topedgeai.com/docs/reference/opt-in-tools",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/orders",
+      "final_url": "https://topedgeai.com/docs/reference/orders",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Orders reference: status, activity, actions",
+      "title_len": 43,
+      "meta_description": "Everything on the Orders page: bringing orders in from Shopify, finding one, changing its status, and seeing which WhatsApp messages were sent for it.",
+      "desc_len": 150,
+      "h1": [
+        "Orders"
+      ],
+      "h1_count": 1,
+      "word_count": 465,
+      "canonical": "https://topedgeai.com/docs/reference/orders",
+      "inlinks": 39,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/settings-billing",
+      "final_url": "https://topedgeai.com/docs/reference/settings-billing",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Settings reference: connections, team, billing",
+      "title_len": 46,
+      "meta_description": "Settings in TopEdge AI: your brand, alert contacts, sending limits, team access, connections, your plan and usage, GST invoices and how to cancel.",
+      "desc_len": 146,
+      "h1": [
+        "Settings and billing"
+      ],
+      "h1_count": 1,
+      "word_count": 625,
+      "canonical": "https://topedgeai.com/docs/reference/settings-billing",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 14,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/store-growth",
+      "final_url": "https://topedgeai.com/docs/reference/store-growth",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Abandoned carts and website tracking reference",
+      "title_len": 46,
+      "meta_description": "Abandoned carts and website tracking: what each number means, who left what in their cart, live visitors on a map, and how to connect a checkout app.",
+      "desc_len": 149,
+      "h1": [
+        "Abandoned carts and website tracking"
+      ],
+      "h1_count": 1,
+      "word_count": 657,
+      "canonical": "https://topedgeai.com/docs/reference/store-growth",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/reference/warranty-hub",
+      "final_url": "https://topedgeai.com/docs/reference/warranty-hub",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Warranty page: records, batches and status | TopEdge AI Docs",
+      "title_len": 60,
+      "meta_description": "Everything on the Warranty page: each customer\u2019s cover and end date, product batches, orders without a warranty, adding one by hand, and what a status means.",
+      "desc_len": 157,
+      "h1": [
+        "Warranty"
+      ],
+      "h1_count": 1,
+      "word_count": 340,
+      "canonical": "https://topedgeai.com/docs/reference/warranty-hub",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 12,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/docs/troubleshooting",
+      "final_url": "https://topedgeai.com/docs/troubleshooting",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Troubleshooting WhatsApp automation | TopEdge AI Docs",
+      "title_len": 53,
+      "meta_description": "Find the symptom and fix: messages not sending, empty inbox, rejected templates, carts without phone numbers, blocked broadcasts and connection errors.",
+      "desc_len": 151,
+      "h1": [
+        "Troubleshooting"
+      ],
+      "h1_count": 1,
+      "word_count": 995,
+      "canonical": "https://topedgeai.com/docs/troubleshooting",
+      "inlinks": 38,
+      "outlinks": 102,
+      "images_total": 11,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "TechArticle"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features",
+      "final_url": "https://topedgeai.com/features",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Features: Carts, COD, Support & Profit",
+      "title_len": 49,
+      "meta_description": "TopEdge AI features for Shopify stores in India, grouped by job: recover carts, confirm COD orders, support customers and track net profit. From \u20b91,999/mo.",
+      "desc_len": 155,
+      "h1": [
+        "TopEdge AI features for Shopify brands on WhatsApp, by job"
+      ],
+      "h1_count": 1,
+      "word_count": 594,
+      "canonical": "https://topedgeai.com/features",
+      "inlinks": 166,
+      "outlinks": 68,
+      "images_total": 42,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/ai-brain",
+      "final_url": "https://topedgeai.com/features/ai-brain",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp AI Agent for Shopify: Bring Your Own Key",
+      "title_len": 49,
+      "meta_description": "A WhatsApp AI agent for Shopify India on your own OpenAI, Claude or Gemini key: answers from your catalog, hands off to agents, no per-message AI fee.",
+      "desc_len": 150,
+      "h1": [
+        "A WhatsApp AI agent for Shopify on your own keys"
+      ],
+      "h1_count": 1,
+      "word_count": 587,
+      "canonical": "https://topedgeai.com/features/ai-brain",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 35,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/analytics",
+      "final_url": "https://topedgeai.com/features/analytics",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify WhatsApp Visitor Identity Tracking Pixel",
+      "title_len": 48,
+      "meta_description": "One-click Shopify theme app embed that matches live product views, add-to-cart and browse drop-offs to consented WhatsApp numbers for retargeting journeys.",
+      "desc_len": 155,
+      "h1": [
+        "Shopify visitor tracking pixel: see who browses, then message them"
+      ],
+      "h1_count": 1,
+      "word_count": 394,
+      "canonical": "https://topedgeai.com/features/analytics",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 29,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/audience-crm",
+      "final_url": "https://topedgeai.com/features/audience-crm",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp CRM for Shopify India: Segments & Profiles",
+      "title_len": 51,
+      "meta_description": "A WhatsApp CRM for Shopify India: one timeline per shopper with orders and chats, lead scores and segments for campaigns. Unlimited profiles on every plan.",
+      "desc_len": 155,
+      "h1": [
+        "The WhatsApp CRM for Shopify: one shopper, every order"
+      ],
+      "h1_count": 1,
+      "word_count": 374,
+      "canonical": "https://topedgeai.com/features/audience-crm",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 30,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/campaigns",
+      "final_url": "https://topedgeai.com/features/campaigns",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Broadcast Campaigns for Shopify India",
+      "title_len": 46,
+      "meta_description": "WhatsApp broadcast campaigns for Shopify India: Meta-approved templates to behaviour segments, with orders after Meta fees. 3,000 to 30,000 sends a month.",
+      "desc_len": 154,
+      "h1": [
+        "WhatsApp broadcast campaigns for Shopify, measured in \u20b9"
+      ],
+      "h1_count": 1,
+      "word_count": 509,
+      "canonical": "https://topedgeai.com/features/campaigns",
+      "inlinks": 156,
+      "outlinks": 67,
+      "images_total": 32,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/chat-rules",
+      "final_url": "https://topedgeai.com/features/chat-rules",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Chat Routing Rules for Shopify Teams",
+      "title_len": 45,
+      "meta_description": "WhatsApp chat routing rules for Shopify: match COD, refund and VIP keywords or intents, then assign or escalate to the right agent. On every plan.",
+      "desc_len": 146,
+      "h1": [
+        "WhatsApp chat routing rules for Shopify support teams"
+      ],
+      "h1_count": 1,
+      "word_count": 522,
+      "canonical": "https://topedgeai.com/features/chat-rules",
+      "inlinks": 6,
+      "outlinks": 70,
+      "images_total": 31,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/cod-confirmation",
+      "final_url": "https://topedgeai.com/features/cod-confirmation",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify COD App: Confirm COD Orders on WhatsApp | TopEdge AI",
+      "title_len": 60,
+      "meta_description": "Shopify COD app that confirms every cash on delivery order on WhatsApp before dispatch, at \u20b90.115 a message against \u20b9180 to \u20b9240 lost per RTO.",
+      "desc_len": 142,
+      "h1": [
+        "Shopify COD app that confirms orders on WhatsApp"
+      ],
+      "h1_count": 1,
+      "word_count": 621,
+      "canonical": "https://topedgeai.com/features/cod-confirmation",
+      "inlinks": 161,
+      "outlinks": 68,
+      "images_total": 32,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/flow-builder",
+      "final_url": "https://topedgeai.com/features/flow-builder",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Flow Builder for Shopify: No-Code Chat Menus",
+      "title_len": 53,
+      "meta_description": "A no-code WhatsApp flow builder for Shopify: menus that look up orders, fix addresses and hand off to an agent with the order attached. On every plan.",
+      "desc_len": 150,
+      "h1": [
+        "WhatsApp flow builder for Shopify that reads every order"
+      ],
+      "h1_count": 1,
+      "word_count": 579,
+      "canonical": "https://topedgeai.com/features/flow-builder",
+      "inlinks": 156,
+      "outlinks": 69,
+      "images_total": 31,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/intent-detection",
+      "final_url": "https://topedgeai.com/features/intent-detection",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Intent Detection for Shopify Support",
+      "title_len": 45,
+      "meta_description": "WhatsApp intent detection for Shopify: route shipping, returns, COD and handoff chats to the right flow or agent before you spend any AI tokens.",
+      "desc_len": 144,
+      "h1": [
+        "WhatsApp intent detection that routes chats before AI spends tokens"
+      ],
+      "h1_count": 1,
+      "word_count": 522,
+      "canonical": "https://topedgeai.com/features/intent-detection",
+      "inlinks": 156,
+      "outlinks": 69,
+      "images_total": 30,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/journeys",
+      "final_url": "https://topedgeai.com/features/journeys",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify WhatsApp Journey Builder for Cart & COD",
+      "title_len": 47,
+      "meta_description": "A Shopify WhatsApp journey builder for India: pre-built cart recovery, COD confirmation and shipping journeys on Meta-approved templates. From \u20b91,999/mo.",
+      "desc_len": 153,
+      "h1": [
+        "Shopify WhatsApp journey builder for carts and COD"
+      ],
+      "h1_count": 1,
+      "word_count": 637,
+      "canonical": "https://topedgeai.com/features/journeys",
+      "inlinks": 156,
+      "outlinks": 69,
+      "images_total": 32,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/meta-manager",
+      "final_url": "https://topedgeai.com/features/meta-manager",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify WhatsApp Template Approvals | Meta Manager",
+      "title_len": 50,
+      "meta_description": "Submit, track and approve Meta WhatsApp templates for Shopify India: utility and marketing categories, cart and COD blueprints, catalog and wa.me QR codes.",
+      "desc_len": 155,
+      "h1": [
+        "WhatsApp template approval for Shopify: nothing sends until Meta approves"
+      ],
+      "h1_count": 1,
+      "word_count": 472,
+      "canonical": "https://topedgeai.com/features/meta-manager",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 31,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/opt-in-tools",
+      "final_url": "https://topedgeai.com/features/opt-in-tools",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Opt-in Popup for Shopify: Spin Wheel & Widget",
+      "title_len": 54,
+      "meta_description": "WhatsApp opt-in popup, spin wheel and chat widget for Shopify: capture consented numbers with a timestamp, then message only subscribers. On every plan.",
+      "desc_len": 152,
+      "h1": [
+        "WhatsApp opt-in popups for Shopify that build a consented list"
+      ],
+      "h1_count": 1,
+      "word_count": 542,
+      "canonical": "https://topedgeai.com/features/opt-in-tools",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 32,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/profit-loss",
+      "final_url": "https://topedgeai.com/features/profit-loss",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify Profit and Loss App India: Net Profit After RTO",
+      "title_len": 55,
+      "meta_description": "A Shopify profit and loss app for India: net profit after COGS, \u20b912 to \u20b924 packaging, \u20b930 COD fees, \u20b9180 to \u20b9240 RTO losses and ad spend, in one waterfall.",
+      "desc_len": 155,
+      "h1": [
+        "Shopify profit and loss for India: what did you actually keep?"
+      ],
+      "h1_count": 1,
+      "word_count": 944,
+      "canonical": "https://topedgeai.com/features/profit-loss",
+      "inlinks": 156,
+      "outlinks": 69,
+      "images_total": 29,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/features/warranty",
+      "final_url": "https://topedgeai.com/features/warranty",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify Warranty Registration on WhatsApp with OTP",
+      "title_len": 50,
+      "meta_description": "Shopify warranty registration on WhatsApp: buyers register with an OTP, claims tie to the order and your team assigns each one. On every plan.",
+      "desc_len": 142,
+      "h1": [
+        "Shopify warranty registration on WhatsApp, without the spreadsheet"
+      ],
+      "h1_count": 1,
+      "word_count": 600,
+      "canonical": "https://topedgeai.com/features/warranty",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 31,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/integrations",
+      "final_url": "https://topedgeai.com/integrations",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Integrations: Shopify & Meta WhatsApp API",
+      "title_len": 52,
+      "meta_description": "TopEdge AI integrations: Shopify by OAuth and the Meta WhatsApp Cloud API on your own account. Carts, orders and catalog sync in about 30 minutes of setup.",
+      "desc_len": 155,
+      "h1": [
+        "Connect Shopify and WhatsApp in one workspace"
+      ],
+      "h1_count": 1,
+      "word_count": 371,
+      "canonical": "https://topedgeai.com/integrations",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/login",
+      "final_url": "https://topedgeai.com/login",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Signing in | TopEdge",
+      "title_len": 20,
+      "meta_description": "Sign in to your TopEdge dashboard to manage WhatsApp journeys, campaigns, templates and Shopify orders. Opens the dashboard to complete sign-in.",
+      "desc_len": 144,
+      "h1": [
+        "Sign in"
+      ],
+      "h1_count": 1,
+      "word_count": 16,
+      "canonical": null,
+      "inlinks": 162,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/partners",
+      "final_url": "https://topedgeai.com/partners",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Partner Program: 20% to 40% Recurring Commission",
+      "title_len": 59,
+      "meta_description": "Earn 20% to 40% recurring commission on every TopEdge AI client you refer. Free to join, paid on the 1st of each month by UPI or bank, no minimum payout.",
+      "desc_len": 153,
+      "h1": [
+        "Recommend TopEdge AI. Earn 20% to 40%, every month."
+      ],
+      "h1_count": 1,
+      "word_count": 1024,
+      "canonical": "https://topedgeai.com/partners",
+      "inlinks": 161,
+      "outlinks": 66,
+      "images_total": 19,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/partners/terms",
+      "final_url": "https://topedgeai.com/partners/terms",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Partner Terms: draft under legal review",
+      "title_len": 50,
+      "meta_description": "Draft terms for the TopEdge AI Partner Program: referral tracking, commission tiers, the check period, payouts, taxes and promotion rules.",
+      "desc_len": 138,
+      "h1": [
+        "Partner Terms"
+      ],
+      "h1_count": 1,
+      "word_count": 1189,
+      "canonical": "https://topedgeai.com/partners/terms",
+      "inlinks": 1,
+      "outlinks": 66,
+      "images_total": 6,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/pricing",
+      "final_url": "https://topedgeai.com/pricing",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Pricing: Plans from \u20b91,999/mo, 0% Meta Markup",
+      "title_len": 56,
+      "meta_description": "TopEdge AI pricing: \u20b91,999 to \u20b96,499/mo incl. GST by order volume, or from $19 on Shopify. 0% markup on Meta rates of \u20b90.8631 and \u20b90.115. 14-day free trial.",
+      "desc_len": 156,
+      "h1": [
+        "TopEdge AI pricing, by the orders you ship, with 0% Meta markup."
+      ],
+      "h1_count": 1,
+      "word_count": 1647,
+      "canonical": "https://topedgeai.com/pricing",
+      "inlinks": 166,
+      "outlinks": 68,
+      "images_total": 48,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/pricing/meta-rates",
+      "final_url": "https://topedgeai.com/pricing/meta-rates",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Meta WhatsApp Rates India & API Cost Calculator",
+      "title_len": 47,
+      "meta_description": "WhatsApp API cost calculator on Meta\u2019s India rate card: \u20b90.8631 a marketing and \u20b90.115 a utility message, unchanged on 1 Jan 2027. See what a markup adds.",
+      "desc_len": 154,
+      "h1": [
+        "Meta WhatsApp rates for India. We add \u20b90."
+      ],
+      "h1_count": 1,
+      "word_count": 1126,
+      "canonical": "https://topedgeai.com/pricing/meta-rates",
+      "inlinks": 161,
+      "outlinks": 65,
+      "images_total": 11,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "Article",
+        "BreadcrumbList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/privacy",
+      "final_url": "https://topedgeai.com/privacy",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Privacy Policy | TopEdge AI",
+      "title_len": 27,
+      "meta_description": "How TopEdge AI collects, uses and protects your data across the Shopify and Meta WhatsApp integrations, including retention and deletion requests.",
+      "desc_len": 146,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h1_count": 1,
+      "word_count": 1711,
+      "canonical": "https://topedgeai.com/privacy",
+      "inlinks": 163,
+      "outlinks": 2,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/rto-reduction-shopify",
+      "final_url": "https://topedgeai.com/rto-reduction-shopify",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "RTO Reduction for Shopify: Cut COD Returns | TopEdge AI",
+      "title_len": 55,
+      "meta_description": "RTO reduction for Shopify stores in India: confirm every COD order on WhatsApp at \u20b90.1150, remind silent buyers and offer prepaid. 14-day free trial.",
+      "desc_len": 149,
+      "h1": [
+        "RTO Reduction for Shopify Stores"
+      ],
+      "h1_count": 1,
+      "word_count": 1509,
+      "canonical": "https://topedgeai.com/rto-reduction-shopify",
+      "inlinks": 161,
+      "outlinks": 22,
+      "images_total": 30,
+      "images_missing_alt": 8,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/services",
+      "final_url": "https://topedgeai.com/services",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Automation Services for Shopify India | TopEdge AI",
+      "title_len": 59,
+      "meta_description": "WhatsApp automation services for Shopify stores in India: cart and COD recovery, Meta template approval, opt-in, campaigns and migration. 0% Meta markup.",
+      "desc_len": 153,
+      "h1": [
+        "WhatsApp automation services for Shopify stores in India"
+      ],
+      "h1_count": 1,
+      "word_count": 1286,
+      "canonical": "https://topedgeai.com/services",
+      "inlinks": 156,
+      "outlinks": 68,
+      "images_total": 22,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/shopify-whatsapp-integration",
+      "final_url": "https://topedgeai.com/shopify-whatsapp-integration",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify WhatsApp Integration India | Meta Cloud API",
+      "title_len": 51,
+      "meta_description": "A Shopify WhatsApp integration connects your store by OAuth and the Meta Cloud API, syncing carts, orders and the COD flag. India rates at 0% markup.",
+      "desc_len": 149,
+      "h1": [
+        "Shopify WhatsApp Integration for Indian D2C Stores"
+      ],
+      "h1_count": 1,
+      "word_count": 1628,
+      "canonical": "https://topedgeai.com/shopify-whatsapp-integration",
+      "inlinks": 161,
+      "outlinks": 22,
+      "images_total": 30,
+      "images_missing_alt": 8,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/shopify-whatsapp-order-notifications",
+      "final_url": "https://topedgeai.com/shopify-whatsapp-order-notifications",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Shopify WhatsApp Order Notifications (India) | TopEdge AI",
+      "title_len": 57,
+      "meta_description": "Shopify WhatsApp order notifications for Indian stores: confirmed, shipped and delivered updates as utility messages at Meta\u2019s \u20b90.1150, 0% markup.",
+      "desc_len": 146,
+      "h1": [
+        "Shopify WhatsApp Order Notifications"
+      ],
+      "h1_count": 1,
+      "word_count": 1958,
+      "canonical": "https://topedgeai.com/shopify-whatsapp-order-notifications",
+      "inlinks": 161,
+      "outlinks": 21,
+      "images_total": 30,
+      "images_missing_alt": 8,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/signup",
+      "final_url": "https://topedgeai.com/signup",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Opening signup | TopEdge",
+      "title_len": 24,
+      "meta_description": "Create a TopEdge account to connect your Shopify store and start WhatsApp cart recovery and COD confirmation. Opens the dashboard to finish signup.",
+      "desc_len": 147,
+      "h1": [
+        "Create your account"
+      ],
+      "h1_count": 1,
+      "word_count": 17,
+      "canonical": null,
+      "inlinks": 157,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/signup?cycle=yearly&plan=growth",
+      "final_url": "https://topedgeai.com/signup?cycle=yearly&plan=growth",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Opening signup | TopEdge",
+      "title_len": 24,
+      "meta_description": "Create a TopEdge account to connect your Shopify store and start WhatsApp cart recovery and COD confirmation. Opens the dashboard to finish signup.",
+      "desc_len": 147,
+      "h1": [
+        "Create your account"
+      ],
+      "h1_count": 1,
+      "word_count": 17,
+      "canonical": null,
+      "inlinks": 1,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/signup?cycle=yearly&plan=launch",
+      "final_url": "https://topedgeai.com/signup?cycle=yearly&plan=launch",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Opening signup | TopEdge",
+      "title_len": 24,
+      "meta_description": "Create a TopEdge account to connect your Shopify store and start WhatsApp cart recovery and COD confirmation. Opens the dashboard to finish signup.",
+      "desc_len": 147,
+      "h1": [
+        "Create your account"
+      ],
+      "h1_count": 1,
+      "word_count": 17,
+      "canonical": null,
+      "inlinks": 1,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/signup?cycle=yearly&plan=scale",
+      "final_url": "https://topedgeai.com/signup?cycle=yearly&plan=scale",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Opening signup | TopEdge",
+      "title_len": 24,
+      "meta_description": "Create a TopEdge account to connect your Shopify store and start WhatsApp cart recovery and COD confirmation. Opens the dashboard to finish signup.",
+      "desc_len": 147,
+      "h1": [
+        "Create your account"
+      ],
+      "h1_count": 1,
+      "word_count": 17,
+      "canonical": null,
+      "inlinks": 1,
+      "outlinks": 4,
+      "images_total": 0,
+      "images_missing_alt": 0,
+      "schema_types": [],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/terms",
+      "final_url": "https://topedgeai.com/terms",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Terms of Service | TopEdge AI",
+      "title_len": 29,
+      "meta_description": "The terms for using TopEdge AI: plans and billing in INR, acceptable use of the Shopify and Meta WhatsApp integrations, data handling, and cancellation.",
+      "desc_len": 152,
+      "h1": [
+        "Terms of Service"
+      ],
+      "h1_count": 1,
+      "word_count": 945,
+      "canonical": "https://topedgeai.com/terms",
+      "inlinks": 163,
+      "outlinks": 2,
+      "images_total": 1,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/tools",
+      "final_url": "https://topedgeai.com/tools",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Free Tools for Shopify Stores in India | TopEdge AI",
+      "title_len": 51,
+      "meta_description": "Free tools for Shopify stores in India: a WhatsApp tool quiz, RTO and cart recovery calculators, and a WhatsApp link and QR code generator.",
+      "desc_len": 139,
+      "h1": [
+        "Free tools for Shopify stores"
+      ],
+      "h1_count": 1,
+      "word_count": 391,
+      "canonical": "https://topedgeai.com/tools",
+      "inlinks": 161,
+      "outlinks": 65,
+      "images_total": 20,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "ItemList",
+        "Organization",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/tools/best-whatsapp-tool-for-shopify",
+      "final_url": "https://topedgeai.com/tools/best-whatsapp-tool-for-shopify",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Which WhatsApp Tool for Shopify? Free 2-Minute Quiz",
+      "title_len": 51,
+      "meta_description": "Answer six questions and get an honest shortlist of WhatsApp tools for your Shopify store: TopEdge AI, WATI, Interakt, AiSensy and Bitespeed.",
+      "desc_len": 141,
+      "h1": [
+        "Help me find the best WhatsApp tool for my Shopify store"
+      ],
+      "h1_count": 1,
+      "word_count": 749,
+      "canonical": "https://topedgeai.com/tools/best-whatsapp-tool-for-shopify",
+      "inlinks": 156,
+      "outlinks": 65,
+      "images_total": 16,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/tools/cart-recovery-calculator",
+      "final_url": "https://topedgeai.com/tools/cart-recovery-calculator",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "Abandoned Cart Recovery Calculator for Shopify India",
+      "title_len": 52,
+      "meta_description": "A free abandoned cart recovery calculator for Shopify India: estimate the revenue WhatsApp reminders win back and what the messages cost in Meta fees.",
+      "desc_len": 150,
+      "h1": [
+        "Cart recovery revenue calculator"
+      ],
+      "h1_count": 1,
+      "word_count": 1080,
+      "canonical": "https://topedgeai.com/tools/cart-recovery-calculator",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/tools/rto-cost-calculator",
+      "final_url": "https://topedgeai.com/tools/rto-cost-calculator",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "RTO Cost Calculator for Ecommerce and Shopify India",
+      "title_len": 51,
+      "meta_description": "Free RTO cost calculator for Indian Shopify stores: see what returned COD parcels cost you each month, and what WhatsApp COD confirmation costs instead.",
+      "desc_len": 152,
+      "h1": [
+        "RTO cost calculator for Shopify stores"
+      ],
+      "h1_count": 1,
+      "word_count": 990,
+      "canonical": "https://topedgeai.com/tools/rto-cost-calculator",
+      "inlinks": 158,
+      "outlinks": 69,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/tools/whatsapp-link-generator",
+      "final_url": "https://topedgeai.com/tools/whatsapp-link-generator",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Link Generator: Free wa.me Link & QR Code",
+      "title_len": 50,
+      "meta_description": "Free WhatsApp link generator: create a wa.me click-to-chat link and QR code with a pre-filled message, plus a Shopify chat button. No sign-up.",
+      "desc_len": 142,
+      "h1": [
+        "WhatsApp link generator with free QR code"
+      ],
+      "h1_count": 1,
+      "word_count": 1719,
+      "canonical": "https://topedgeai.com/tools/whatsapp-link-generator",
+      "inlinks": 156,
+      "outlinks": 66,
+      "images_total": 15,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/watch/topedge-ai-demo",
+      "final_url": "https://topedgeai.com/watch/topedge-ai-demo",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "TopEdge AI Demo Video: Shopify Cart to Repeat Order",
+      "title_len": 51,
+      "meta_description": "Watch the 99-second TopEdge AI demo: a Shopify shopper leaves her cart, comes back on WhatsApp, pays before dispatch and orders again.",
+      "desc_len": 134,
+      "h1": [
+        "TopEdge AI demo: from a lost cart to a repeat order"
+      ],
+      "h1_count": 1,
+      "word_count": 363,
+      "canonical": "https://topedgeai.com/watch/topedge-ai-demo",
+      "inlinks": 156,
+      "outlinks": 73,
+      "images_total": 10,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "Organization",
+        "VideoObject",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-abandoned-cart-recovery-app",
+      "final_url": "https://topedgeai.com/whatsapp-abandoned-cart-recovery-app",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Abandoned Cart Recovery App for Shopify",
+      "title_len": 48,
+      "meta_description": "WhatsApp abandoned cart recovery app for Shopify India: 3 reminders at 25 min, 4 h and 36 h, stopped on purchase, \u20b90.8631 per message at Meta\u2019s rate.",
+      "desc_len": 149,
+      "h1": [
+        "WhatsApp Abandoned Cart Recovery App for Shopify"
+      ],
+      "h1_count": 1,
+      "word_count": 1355,
+      "canonical": "https://topedgeai.com/whatsapp-abandoned-cart-recovery-app",
+      "inlinks": 161,
+      "outlinks": 22,
+      "images_total": 30,
+      "images_missing_alt": 8,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-app-for-shopify",
+      "final_url": "https://topedgeai.com/whatsapp-app-for-shopify",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp App for Shopify: Cart Recovery & COD | TopEdge AI",
+      "title_len": 58,
+      "meta_description": "WhatsApp app for Shopify India: recover carts, confirm COD orders and send order updates on WhatsApp. 0% Meta markup, 14-day free trial.",
+      "desc_len": 136,
+      "h1": [
+        "WhatsApp App for Shopify TopEdge AI"
+      ],
+      "h1_count": 1,
+      "word_count": 2067,
+      "canonical": "https://topedgeai.com/whatsapp-app-for-shopify",
+      "inlinks": 161,
+      "outlinks": 20,
+      "images_total": 34,
+      "images_missing_alt": 12,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-festival-templates",
+      "final_url": "https://topedgeai.com/whatsapp-festival-templates",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "100 Free WhatsApp Marketing Templates: Copy, Edit, Send",
+      "title_len": 55,
+      "meta_description": "100 free WhatsApp marketing message templates across 25 festivals. Copy the text, edit it, download the set and submit it to Meta from your own account.",
+      "desc_len": 152,
+      "h1": [
+        "Free WhatsApp marketing templates for every festival"
+      ],
+      "h1_count": 1,
+      "word_count": 6388,
+      "canonical": "https://topedgeai.com/whatsapp-festival-templates",
+      "inlinks": 156,
+      "outlinks": 71,
+      "images_total": 69,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-festival-templates/christmas",
+      "final_url": "https://topedgeai.com/whatsapp-festival-templates/christmas",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Christmas WhatsApp Templates: 4 Free Examples to Copy",
+      "title_len": 53,
+      "meta_description": "4 free Christmas WhatsApp message templates to copy, edit and send, with the December send plan, the shipping cut-off that decides it, and cost.",
+      "desc_len": 144,
+      "h1": [
+        "Christmas WhatsApp marketing templates"
+      ],
+      "h1_count": 1,
+      "word_count": 1311,
+      "canonical": "https://topedgeai.com/whatsapp-festival-templates/christmas",
+      "inlinks": 4,
+      "outlinks": 70,
+      "images_total": 26,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "ItemList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-festival-templates/diwali",
+      "final_url": "https://topedgeai.com/whatsapp-festival-templates/diwali",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Diwali WhatsApp Marketing Templates: 4 Free Examples",
+      "title_len": 52,
+      "meta_description": "4 free Diwali WhatsApp message templates to copy, edit and send: early access, gift picks, flash sale and greeting, with send dates and cost.",
+      "desc_len": 141,
+      "h1": [
+        "Diwali WhatsApp marketing templates"
+      ],
+      "h1_count": 1,
+      "word_count": 1334,
+      "canonical": "https://topedgeai.com/whatsapp-festival-templates/diwali",
+      "inlinks": 4,
+      "outlinks": 70,
+      "images_total": 26,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "ItemList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-festival-templates/makar-sankranti-pongal",
+      "final_url": "https://topedgeai.com/whatsapp-festival-templates/makar-sankranti-pongal",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Makar Sankranti WhatsApp Templates: 4 Free Examples",
+      "title_len": 51,
+      "meta_description": "4 free Makar Sankranti and Pongal WhatsApp message templates to copy and edit, with regional send windows, what sells and cost per message.",
+      "desc_len": 139,
+      "h1": [
+        "Makar Sankranti WhatsApp marketing templates"
+      ],
+      "h1_count": 1,
+      "word_count": 1305,
+      "canonical": "https://topedgeai.com/whatsapp-festival-templates/makar-sankranti-pongal",
+      "inlinks": 4,
+      "outlinks": 70,
+      "images_total": 26,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "ItemList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-festival-templates/new-year",
+      "final_url": "https://topedgeai.com/whatsapp-festival-templates/new-year",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "New Year WhatsApp Marketing Templates: 4 Free Examples",
+      "title_len": 54,
+      "meta_description": "4 free New Year WhatsApp message templates to copy, edit and send. Ready marketing copy with send dates, Meta category and cost per message.",
+      "desc_len": 140,
+      "h1": [
+        "New Year WhatsApp marketing templates"
+      ],
+      "h1_count": 1,
+      "word_count": 1339,
+      "canonical": "https://topedgeai.com/whatsapp-festival-templates/new-year",
+      "inlinks": 4,
+      "outlinks": 70,
+      "images_total": 26,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "HowTo",
+        "ItemList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-journey-examples",
+      "final_url": "https://topedgeai.com/whatsapp-journey-examples",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Journey Examples for Shopify India | TopEdge AI",
+      "title_len": 56,
+      "meta_description": "Worked WhatsApp journey examples for Shopify India: cart recovery, COD confirmation, COD to prepaid and order status, with triggers, timing and \u20b9 cost.",
+      "desc_len": 151,
+      "h1": [
+        "WhatsApp journey examples for Shopify stores"
+      ],
+      "h1_count": 1,
+      "word_count": 888,
+      "canonical": "https://topedgeai.com/whatsapp-journey-examples",
+      "inlinks": 161,
+      "outlinks": 69,
+      "images_total": 21,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "ItemList",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery",
+      "final_url": "https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "Abandoned Cart WhatsApp Message: 3-Step Shopify Journey",
+      "title_len": 55,
+      "meta_description": "Abandoned cart WhatsApp messages for Shopify India: the 3-step journey, its timing, Meta template categories and the \u20b9 cost per recovered cart.",
+      "desc_len": 143,
+      "h1": [
+        "Abandoned cart WhatsApp message journey"
+      ],
+      "h1_count": 1,
+      "word_count": 1376,
+      "canonical": "https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery",
+      "inlinks": 5,
+      "outlinks": 70,
+      "images_total": 22,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-journey-examples/cod-confirmation",
+      "final_url": "https://topedgeai.com/whatsapp-journey-examples/cod-confirmation",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "COD Confirmation WhatsApp Message for Shopify India",
+      "title_len": 51,
+      "meta_description": "COD confirmation WhatsApp message for Shopify India: the trigger, a utility template at \u20b90.1150, confirm and cancel branches and the warehouse hold rule.",
+      "desc_len": 153,
+      "h1": [
+        "COD confirmation WhatsApp message journey"
+      ],
+      "h1_count": 1,
+      "word_count": 1336,
+      "canonical": "https://topedgeai.com/whatsapp-journey-examples/cod-confirmation",
+      "inlinks": 6,
+      "outlinks": 71,
+      "images_total": 20,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-journey-examples/cod-to-prepaid",
+      "final_url": "https://topedgeai.com/whatsapp-journey-examples/cod-to-prepaid",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "COD to Prepaid WhatsApp Message for Shopify India",
+      "title_len": 49,
+      "meta_description": "COD to prepaid WhatsApp message for Shopify India: when the UPI nudge fires, why it is a second message, and what a prepaid order is worth.",
+      "desc_len": 139,
+      "h1": [
+        "COD to prepaid WhatsApp message journey"
+      ],
+      "h1_count": 1,
+      "word_count": 1235,
+      "canonical": "https://topedgeai.com/whatsapp-journey-examples/cod-to-prepaid",
+      "inlinks": 6,
+      "outlinks": 70,
+      "images_total": 21,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-journey-examples/order-status-updates",
+      "final_url": "https://topedgeai.com/whatsapp-journey-examples/order-status-updates",
+      "status": 200,
+      "depth": 2,
+      "redirect_hops": 0,
+      "title": "WhatsApp Order Update Messages for Shopify India",
+      "title_len": 48,
+      "meta_description": "WhatsApp order update messages for Shopify: confirmed, shipped with tracking, delivered and cancelled, each a utility template at \u20b90.1150 in India.",
+      "desc_len": 147,
+      "h1": [
+        "WhatsApp order update messages for Shopify"
+      ],
+      "h1_count": 1,
+      "word_count": 1207,
+      "canonical": "https://topedgeai.com/whatsapp-journey-examples/order-status-updates",
+      "inlinks": 7,
+      "outlinks": 71,
+      "images_total": 23,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    },
+    {
+      "url": "https://topedgeai.com/whatsapp-templates",
+      "final_url": "https://topedgeai.com/whatsapp-templates",
+      "status": 200,
+      "depth": 1,
+      "redirect_hops": 0,
+      "title": "WhatsApp Order Confirmation Templates for Shopify India",
+      "title_len": 55,
+      "meta_description": "WhatsApp order confirmation message templates for Shopify India, plus COD, cart and shipping copy: the 11 TopEdge AI ships, with Meta category and \u20b9 rate.",
+      "desc_len": 154,
+      "h1": [
+        "WhatsApp order confirmation templates and more for Shopify"
+      ],
+      "h1_count": 1,
+      "word_count": 2442,
+      "canonical": "https://topedgeai.com/whatsapp-templates",
+      "inlinks": 161,
+      "outlinks": 67,
+      "images_total": 28,
+      "images_missing_alt": 0,
+      "schema_types": [
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "SoftwareApplication",
+        "WebPage"
+      ],
+      "ai_directives_count": 0
+    }
+  ]
+}

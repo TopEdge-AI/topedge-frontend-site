@@ -1,0 +1,145 @@
+{
+  "url": "https://topedgeai.com",
+  "host": "topedgeai.com",
+  "tls": {
+    "host": "topedgeai.com",
+    "port": 443,
+    "connected_ip": "13.215.239.219",
+    "verified": true,
+    "verify_error": null,
+    "verify_code": null,
+    "certificate_read": true,
+    "subject": {
+      "common_name": "topedgeai.com",
+      "organization": null
+    },
+    "issuer": {
+      "common_name": "YE2",
+      "organization": "Let's Encrypt"
+    },
+    "not_before": "2026-12-15T04:07:26Z",
+    "not_after": "2027-03-15T04:07:25Z",
+    "days_until_expiry": 78,
+    "expired": false,
+    "not_yet_valid": false,
+    "san": [
+      "*.topedgeai.com",
+      "topedgeai.com"
+    ],
+    "san_count": 2,
+    "covers_host": true,
+    "sibling_host": "www.topedgeai.com",
+    "covers_sibling": true,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_128_GCM_SHA256",
+    "cipher_bits": 128
+  },
+  "headers": {
+    "url": "https://topedgeai.com/",
+    "status": 200,
+    "https": true,
+    "hsts": {
+      "present": true,
+      "value": "max-age=31536000",
+      "max_age": 31536000,
+      "include_subdomains": false,
+      "preload": false,
+      "meets_preload_requirements": false,
+      "preload_gaps": [
+        "includeSubDomains is missing.",
+        "The preload directive is missing."
+      ],
+      "preload_scope_note": "Covers the header directives, the certificate and the same-host HTTP redirect when those sections ran. Not checked: that every subdomain serves HTTPS, and that this host is the registrable domain the preload list requires.",
+      "issues": [
+        "includeSubDomains is not set."
+      ]
+    },
+    "csp": {
+      "present": true,
+      "report_only": false,
+      "policies": 1,
+      "issues": [
+        "No script-src or default-src, so script uses without a specific override are unrestricted.",
+        "No object-src restriction.",
+        "No base-uri restriction."
+      ]
+    },
+    "x_content_type_options": {
+      "present": true,
+      "value": "nosniff",
+      "ok": true
+    },
+    "framing": {
+      "x_frame_options": null,
+      "frame_ancestors": true,
+      "ok": true
+    },
+    "referrer_policy": {
+      "present": true,
+      "value": "strict-origin-when-cross-origin",
+      "ok": true
+    },
+    "permissions_policy": {
+      "present": true,
+      "feature_policy_present": false
+    },
+    "cookies": []
+  },
+  "redirects": {
+    "http_to_https": {
+      "checked_url": "http://topedgeai.com/",
+      "redirects_to_https": true,
+      "one_hop": true,
+      "first_hop_status": 301,
+      "first_hop_target": "https://topedgeai.com/",
+      "first_hop_same_host": true,
+      "permanent": true,
+      "hops": 1,
+      "final_url": "https://topedgeai.com/",
+      "error": null
+    },
+    "www": {
+      "host": "topedgeai.com",
+      "sibling_host": "www.topedgeai.com",
+      "host_final_url": "https://topedgeai.com/",
+      "sibling_final_url": "https://topedgeai.com/",
+      "sibling_resolves": true,
+      "sibling_tls_error": false,
+      "same_final_url": true,
+      "error": null
+    }
+  },
+  "findings": [
+    {
+      "id": "hsts-weak",
+      "severity": "Low",
+      "message": "The Strict-Transport-Security header is weak.",
+      "evidence": {
+        "value": "max-age=31536000",
+        "issues": [
+          "includeSubDomains is not set."
+        ]
+      }
+    },
+    {
+      "id": "csp-weak",
+      "severity": "Low",
+      "message": "The Content-Security-Policy has obvious gaps.",
+      "evidence": {
+        "issues": [
+          "No script-src or default-src, so script uses without a specific override are unrestricted.",
+          "No object-src restriction.",
+          "No base-uri restriction."
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 2,
+    "Info": 0,
+    "total": 2
+  }
+}

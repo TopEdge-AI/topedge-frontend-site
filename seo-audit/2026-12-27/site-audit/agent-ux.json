@@ -1,0 +1,27 @@
+{
+  "url": "https://topedgeai.com/",
+  "status_code": 200,
+  "render_error": null,
+  "html_findings": {
+    "real_buttons": 26,
+    "real_anchors": 128,
+    "div_onclick_widgets": 0,
+    "semantic_landmarks": 28,
+    "inputs_without_aria": 0,
+    "inputs_without_label": 0
+  },
+  "a11y_findings": {
+    "tree_present": true,
+    "total_nodes": 1737,
+    "interactive_nodes": 122,
+    "role_button": 12,
+    "role_link": 98,
+    "role_generic": 67,
+    "unnamed_interactive": 0
+  },
+  "score": 100,
+  "score_status": "complete",
+  "partial": false,
+  "partial_reasons": [],
+  "issues": []
+}
