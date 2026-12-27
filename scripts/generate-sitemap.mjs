@@ -160,11 +160,10 @@ function lastmodFor(p) {
   if (p === '/integrations') return dates.integrations || dates.featurePages;
   if (p === '/partners') return dates.partners || dates.featurePages;
   if (p === '/partners/terms') return dates.partnersTerms || dates.featurePages;
-  // Both multi-vendor boards are built from the same approved cells, so they
-  // share one content date.
   // Fixed date (25 Dec 2026): compareFeatureMatrix.ts also holds the two-way
-  // boards, so an Updatrr-only edit moved these. Move it when their cells change.
-  if (p.startsWith('/compare/topedge-vs-')) return '2026-12-24';
+  // boards, so an Updatrr-only edit moved these. Move it when its copy or
+  // cells change. 27 Dec 2026: the 3-way board was merged into it.
+  if (p.startsWith('/compare/topedge-vs-')) return '2026-12-27';
   if (p === '/compare/alternatives') return dates.compareAlternatives || dates.compareTwoWay;
   if (p.startsWith('/compare/')) return dates.compareTwoWay;
   if (p.startsWith('/blog/')) {

@@ -76,7 +76,6 @@ export const COMPARE_SLUGS = [
  * they live here rather than in COMPARE_SLUGS.
  */
 export const COMPARE_MULTIWAY_SLUGS = [
-  'topedge-vs-wati-vs-aisensy',
   'topedge-vs-wati-vs-interakt-vs-aisensy',
 ];
 

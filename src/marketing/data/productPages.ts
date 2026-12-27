@@ -580,7 +580,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
       { label: 'Meta Manager', href: '/features/meta-manager' },
       { label: 'Opt-in tools', href: '/features/opt-in-tools' },
       { label: 'API pricing India', href: '/blog/whatsapp-business-api-pricing-india' },
-      { label: 'TopEdge AI vs WATI vs AiSensy', href: '/compare/topedge-vs-wati-vs-aisensy' },
+      { label: 'WATI vs Interakt vs AiSensy', href: '/compare/topedge-vs-wati-vs-interakt-vs-aisensy' },
     ],
     ctaTitle: 'Launch a Meta-safe WhatsApp campaign',
     ctaSub: 'Segment, approve, send, and measure revenue against Shopify orders, after Meta fees.',

@@ -126,7 +126,6 @@ const columns: (FootGroup & { also?: FootGroup })[] = [
     links: [
       { label: 'TopEdge AI vs WATI', href: '/compare/wati' },
       { label: 'TopEdge AI vs AiSensy', href: '/compare/aisensy' },
-      { label: 'TopEdge AI vs WATI vs AiSensy', href: '/compare/topedge-vs-wati-vs-aisensy' },
       {
         label: 'WATI vs Interakt vs AiSensy',
         href: '/compare/topedge-vs-wati-vs-interakt-vs-aisensy',

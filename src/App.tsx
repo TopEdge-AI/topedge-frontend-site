@@ -80,10 +80,7 @@ const ComparePage = React.lazy(() => import('./marketing/pages/ComparePage'));
 const CompareAlternativesPage = React.lazy(
   () => import('./marketing/pages/CompareAlternativesPage'),
 );
-const CompareThreeWayPage = React.lazy(() => import('./marketing/pages/CompareThreeWayPage'));
-const CompareFourWayPage = React.lazy(() =>
-  import('./marketing/pages/CompareThreeWayPage').then((m) => ({ default: m.CompareFourWayPage })),
-);
+const CompareFourWayPage = React.lazy(() => import('./marketing/pages/CompareFourWayPage'));
 const JourneyExamplesIndexPage = React.lazy(
   () => import('./marketing/pages/JourneyExamplesIndexPage'),
 );
@@ -263,7 +260,6 @@ const AnimatedRoutes = () => {
           <Route path="/watch/topedge-ai-demo" element={<WatchPage />} />
           <Route path="/customers" element={<CustomersPage />} />
           <Route path="/compare" element={<CompareIndexPage />} />
-          <Route path="/compare/topedge-vs-wati-vs-aisensy" element={<CompareThreeWayPage />} />
           {/* Explicit, so it never falls through to /compare/:competitor. */}
           <Route
             path="/compare/topedge-vs-wati-vs-interakt-vs-aisensy"
