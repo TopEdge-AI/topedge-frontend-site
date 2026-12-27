@@ -1,0 +1,68 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-27",
+ "results": [
+  {
+   "route": "/compare",
+   "hard": [],
+   "soft": [
+    "h3 removed (1): TopEdge AI vs WATI vs AiSensy",
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    558,
+    536
+   ]
+  },
+  {
+   "route": "/compare/topedge-vs-wati-vs-interakt-vs-aisensy",
+   "hard": [
+    "description: \"WATI, Interakt, AiSensy and TopEdge AI on one board for Shopify India, read 23 Dec 2026: marketing rates from ₹0.8631 to ₹1.09 and who fits which store.\" → \"WATI, Interakt, AiSensy and TopEdge AI on one board for Shopify India, read 27 Dec 2026: marketing rates from ₹0.8631 to ₹1.09 and who fits which store.\""
+   ],
+   "soft": [
+    "h2 removed (1): What each one costs, read 27 November 2026",
+    "h2 added (1): What each one costs, read 27 December 2026",
+    "h3 added (1): WATI vs AiSensy: which one suits a Shopify store?",
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy",
+    "words: 1871 → 2031 (+160)"
+   ],
+   "words": [
+    1871,
+    2031
+   ]
+  },
+  {
+   "route": "/compare/wati",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    1891,
+    1890
+   ]
+  },
+  {
+   "route": "/compare/aisensy",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    1864,
+    1863
+   ]
+  },
+  {
+   "route": "/compare/alternatives",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    1283,
+    1286
+   ]
+  }
+ ]
+}

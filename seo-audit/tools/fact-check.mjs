@@ -82,10 +82,13 @@ for (const n of [19, 39, 65, 100, 800, 1500, 14, 20, 200, 0, 18, 1999, 3999, 649
 const isYear = (n) => Number.isInteger(n) && n >= 2015 && n <= 2030;
 const MONTHS = /(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)/;
 
-function mainText(html) {
+function mainText(html, route) {
   let s = html.replace(/<script\b[\s\S]*?<\/script>/gi, ' ').replace(/<style\b[\s\S]*?<\/style>/gi, ' ');
   s = s.replace(/<nav\b[\s\S]*?<\/nav>/gi, ' ').replace(/<footer\b[\s\S]*?<\/footer>/gi, ' ');
-  const article = s.match(/<article\b[\s\S]*<\/article>/i) || s.match(/<main\b[\s\S]*<\/main>/i);
+  // Only a blog post keeps its text in <article>. On compare and feature pages <article> is one
+  // review card, so until 27 Dec 2026 their prices were never read (MISTAKES-REGISTER A15).
+  const main = s.match(/<main\b[\s\S]*<\/main>/i);
+  const article = (route.startsWith('/blog/') && s.match(/<article\b[\s\S]*<\/article>/i)) || main;
   if (article) s = article[0];
   // Block-level tags become sentence breaks so table cells and list items stay separate.
   s = s.replace(/<\/(p|li|td|th|h[1-6]|div|tr|summary|figcaption)>/gi, '. ');
@@ -120,7 +123,7 @@ for (const route of routes) {
     continue;
   }
   const html = fs.readFileSync(file, 'utf8');
-  const text = `${headText(html)}. ${mainText(html)}`;
+  const text = `${headText(html)}. ${mainText(html, route)}`;
   const sentences = text.split(/(?<=[.!?])\s+(?=[A-Z₹$\[(0-9])/).map((x) => x.trim()).filter(Boolean);
   const rows = { SOURCE: 0, CATALOG: 0, UNTRACED: 0 };
   const untraced = [];

@@ -74,20 +74,24 @@ if (event === 'SessionStart') {
   const G = '\\bgit(?:\\s+-[cC]\\s+\\S+)*\\s+';
   const push = bare.search(new RegExp(`${G}push\\b(?![^;&|\\n]*--dry-run)`));
   const commit = bare.search(new RegExp(`${G}commit\\b`));
-  const writes = raw.search(/\bsed\s+-i|write_text\(|writeFileSync\(|npm run build/);
+  // Python open(..., 'w'), perl -i, tee, git mv and cat > into the repo were missed until 27 Dec 2026 (E21).
+  const writes = raw.search(/\bsed\s+-i|\bperl\s+-\w*i|write_text\(|write_bytes\(|writeFileSync\(|\bopen\([^\n]*,\s*(?:mode=)?['"][wax]b?\+?['"]|\bgit\s+(?:mv|rm|apply)\b|\btee\s|\bcat\s*>+|npm run build/);
   if (push < 0 && commit < 0 && writes < 0) process.exit(0);
   // Folder the command works in: the last cd or git -C before it, else the current folder.
   const plain = (s) => { const v = s.replace(/\u0001(\d+)\u0001/g, (_, i) => quoted[i]).replace(/\\ /g, ' ').replace(/^~/, homedir()); return isAbsolute(v) ? v : resolve(input.cwd || REPO, v); };
   const at = push >= 0 ? push : commit;
   const gitC = at >= 0 && bare.slice(at).match(/^git\s+-C\s+(\S+)/);
-  const cds = [...bare.slice(0, at >= 0 ? at : undefined).matchAll(/(?:^|[;&|\n(]\s*)cd\s+(\S+)/g)];
+  const cds = [...bare.slice(0, at >= 0 ? at : undefined).matchAll(/(?:^|[;&|\n(]\s*)cd\s+([^\s;&|)]+)/g)];
   const where = gitC ? plain(gitC[1]) : cds.length ? plain(cds[cds.length - 1][1]) : input.cwd || REPO;
-  if (!inRepo(where)) process.exit(0);
+  // Until 27 Dec 2026 `cd "folder";` kept the semicolon, so the folder was not found and nothing was checked (E22).
+  // A folder given as a shell variable cannot be resolved here, so it counts as this repo.
+  const unknown = where.includes('$');
+  if (!unknown && !inRepo(where)) process.exit(0);
   requireRead(RULES);
   if (push < 0) process.exit(0);
-  if (!/update-pricing/.test(raw) && git(where, 'branch', '--show-current') !== 'update-pricing') process.exit(0);
+  if (!/update-pricing/.test(raw) && git(unknown ? REPO : where, 'branch', '--show-current') !== 'update-pricing') process.exit(0);
   if (commit >= 0) block('Blocked by the SEO guard: commit first, then push in its own call, so the day gate can check exactly what is pushed.');
-  const r = spawnSync('node', ['seo-audit/tools/day-gate.mjs'], { cwd: where, encoding: 'utf8' });
+  const r = spawnSync('node', ['seo-audit/tools/day-gate.mjs'], { cwd: unknown ? REPO : where, encoding: 'utf8' });
   if (r.status !== 0) block(`Push blocked by the SEO guard.\n${r.stdout}${r.stderr}`);
   if (/\(site push/.test(r.stdout)) { mkdirSync(dirname(mark), { recursive: true }); writeFileSync(mark, new Date().toISOString()); }
 } else {

@@ -2,7 +2,7 @@
 
 Every main search we target has exactly one owner page. Other pages may mention the topic, but they link to the owner with the owner's words as anchor text. They never use the owner's query in their own title, H1, slug or first sentence.
 
-Read before every New page (DAILY-PROMPT 11b D3 and 12 step 7a). Add a row the day a new page ships. Rows added 19 Dec 2026 (foundation audit) cover groups that had no owner. Known conflicts still open for the owner: /features/cod-confirmation is titled "Shopify COD App" (best-cod-app owns that), /whatsapp-abandoned-cart-recovery-app carries both cart owners' words, /tools/best-whatsapp-tool-for-shopify has "best" in its H1, and the 3-way and 4-way AiSensy/WATI boards share 64.5% of their text (merge proposed). Evidence: Search Console query x page, 16 Sep to 16 Dec 2026 (`seo-audit/2026-12-19/CANNIBALIZATION.md`).
+Read before every New page (DAILY-PROMPT 11b D3 and 12 step 7a). Add a row the day a new page ships. Rows added 19 Dec 2026 (foundation audit) cover groups that had no owner. Known conflicts still open for the owner: /features/cod-confirmation is titled "Shopify COD App" (best-cod-app owns that), /whatsapp-abandoned-cart-recovery-app carries both cart owners' words, /tools/best-whatsapp-tool-for-shopify has "best" in its H1. The 3-way and 4-way AiSensy/WATI boards are being merged (owner's yes 27 Dec, ships 28 Dec). Evidence: Search Console query x page, 16 Sep to 16 Dec 2026 (`seo-audit/2026-12-19/CANNIBALIZATION.md`).
 
 | Main search (and close variants) | Owner page | Pages that must only link to it |
 |---|---|---|
@@ -20,8 +20,7 @@ Read before every New page (DAILY-PROMPT 11b D3 and 12 step 7a). Add a row the d
 | <rival> alternative (wati, aisensy, interakt, bitespeed, zoko, getgabs, kanal, dondy, updatrr, shiprocket engage) | /blog/<rival>-alternative-... | /compare/<rival> (owns "<rival> vs TopEdge AI" only; never "alternative" in its title or H1) |
 | <rival> pricing (wati, aisensy, interakt, bitespeed, gallabox, gokwik) | /blog/<rival>-pricing-india | /compare/<rival>, the rival's alternative post |
 | aisensy vs gallabox (152 impressions, 6 clicks at position 23.5, 28 Nov to 25 Dec; corrected 27 Dec: all 6 clicks fit the suspicious pattern in MISTAKES-REGISTER E20, so it is not a proven buyer search; keep the comparison section accurate, add no second page) | /blog/aisensy-alternative-shopify-india | /blog/gallabox-pricing-india, /blog/aisensy-pricing-india |
-| aisensy vs wati | /compare/topedge-vs-wati-vs-aisensy | /compare/topedge-vs-wati-vs-interakt-vs-aisensy |
-| aisensy vs interakt; wati vs interakt | /compare/topedge-vs-wati-vs-interakt-vs-aisensy | /compare/topedge-vs-wati-vs-aisensy |
+| aisensy vs wati; aisensy vs interakt; wati vs interakt | /compare/topedge-vs-wati-vs-interakt-vs-aisensy (sole owner once the 28 Dec deploy is live) | /compare/wati, /compare/aisensy, /compare/interakt |
 | whatsapp business api pricing india | /blog/whatsapp-business-api-pricing-india | /pricing/meta-rates |
 | whatsapp business app vs api | /blog/whatsapp-business-app-vs-api-shopify | none |
 | shopify order tracking app | /blog/best-shopify-order-tracking-app | none |
@@ -45,3 +44,4 @@ Read before every New page (DAILY-PROMPT 11b D3 and 12 step 7a). Add a row the d
 | 10 Dec 2026 | /blog/fake-cod-orders-shopify-india | /blog/how-to-stop-fake-cod-orders-shopify | slug changed to the searched words before indexing (not a merge) |
 | 3 Dec 2026 | /blog/shopify-whatsapp-automation-what-to-automate-first | /blog/whatsapp-automation-for-shopify | same query |
 | 19 Dec 2026 | /blog/best-whatsapp-automation-tools-shopify-india | /blog/best-whatsapp-apps-for-shopify | 3 posts split "best whatsapp app for shopify"; this one had 24 impressions and 0 clicks in 3 months |
+| 28 Dec 2026 (approved 27 Dec; check it is live) | /compare/topedge-vs-wati-vs-aisensy | /compare/topedge-vs-wati-vs-interakt-vs-aisensy | owner "Merge them"; same feature table, 64.5% shared text; 19 to 25 Dec: 33 impressions @ 30.1 and 59 @ 43.2, 0 clicks each |
