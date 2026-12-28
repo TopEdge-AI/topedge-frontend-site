@@ -8,9 +8,9 @@ Founders negotiate the first and skim the second. I think that is the wrong way 
 
 Take a published example. GoKwik's pricing page, which I read on 28 December 2026, lists its Kwik Checkout plan at ₹3,000 a month for up to 2,000 orders. Under that it prints "COD 3.5%" and the words "Applicable on all transactions". Its Shopify App Store listing describes the same 3.5% as "applicable on transactions by payment aggregator".
 
-Those two sentences may mean the same thing to the person who wrote them. To the person paying, they could be two different bills.
+So is it 3.5% of cash on delivery orders, as the label says, or of every order, as the note says? The person who wrote it knows. The person paying has to ask.
 
-Here is why. Say a store does 500 orders a month at ₹1,000 each. That is ₹5 lakh in sales, and in this example ₹3 lakh of it is cash on delivery.
+The answer matters. Say a store does 500 orders a month at ₹1,000 each. That is ₹5 lakh in sales, and in this example ₹3 lakh of it is cash on delivery.
 
 - 3.5% of everything is **₹17,500**
 - 3.5% of the COD part is **₹10,500**
@@ -68,11 +68,11 @@ I went through every GoKwik price card for this, and the full list is here: [wha
 - **Numbers and sources:** ₹3,000, 0 to 2,000 orders, "COD 3.5%", "Applicable on all transactions", "PA charges, as applicable": gokwik.co/pricing, read 28 Dec 2026. "3.5% applicable on transactions by payment aggregator": apps.shopify.com/kwikcheckout, read 28 Dec 2026. ₹5,00,000 x 3.5% = ₹17,500; ₹3,00,000 x 3.5% = ₹10,500; ₹60,000 x 3.5% = ₹2,100; ₹3,000 x 1.18 = ₹3,540. The store is an example, not a customer.
 - **LinkedIn post (under 120 words):**
 
-"3.5%, applicable on all transactions."
+"COD 3.5%. Applicable on all transactions."
 
-I read that line on a checkout pricing page today. The same company's Shopify listing words it differently.
+I read that on a checkout pricing page today. Is it a fee on COD orders, or on every order?
 
-On a store doing ₹5 lakh a month, with ₹3 lakh of it COD, the two readings are ₹17,500 and ₹10,500.
+On a store doing ₹5 lakh a month, with ₹3 lakh of it COD, that is ₹10,500 or ₹17,500 a month.
 
 Get three answers by email before you sign:
 1. What is the percentage taken from?
