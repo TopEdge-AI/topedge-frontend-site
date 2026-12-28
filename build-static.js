@@ -28,18 +28,18 @@ const SR_ONLY =
   'clip:rect(0 0 0 0);white-space:nowrap;border:0';
 const APP_SHELLS = {
   signup: {
-    title: 'Opening signup | TopEdge',
+    title: 'Opening signup | TopEdge AI',
     h1: 'Create your account',
     description:
-      'Create a TopEdge account to connect your Shopify store and start WhatsApp cart recovery and COD confirmation. Opens the dashboard to finish signup.',
+      'Create a TopEdge AI account to connect your Shopify store and start WhatsApp cart recovery and COD confirmation. Opens the dashboard to finish signup.',
   },
   login: {
-    title: 'Signing in | TopEdge',
+    title: 'Signing in | TopEdge AI',
     h1: 'Sign in',
     description:
-      'Sign in to your TopEdge dashboard to manage WhatsApp journeys, campaigns, templates and Shopify orders. Opens the dashboard to complete sign-in.',
+      'Sign in to your TopEdge AI dashboard to manage WhatsApp journeys, campaigns, templates and Shopify orders. Opens the dashboard to complete sign-in.',
   },
-  dev: { title: 'TopEdge' },
+  dev: { title: 'TopEdge AI' },
 };
 const bareShell = fs.readFileSync(indexPath, 'utf8');
 for (const [name, cfg] of Object.entries(APP_SHELLS)) {

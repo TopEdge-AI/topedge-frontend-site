@@ -335,7 +335,9 @@ export default function CompareAlternativesPage() {
                   Nine of the ten publish a price you can read today. Bitespeed does not: on
                   28 November 2026 its pricing page redirected to a demo request, so the only way
                   to compare it is a written quote. Ask for the plan fee and the India message
-                  rates as numbers before you spend a week evaluating.
+                  rates as numbers before you spend a week evaluating. Our{' '}
+                  <Link to="/blog/bitespeed-pricing-india">Bitespeed pricing in India</Link> page
+                  lists the questions to send.
                 </p>
               </div>
             </li>

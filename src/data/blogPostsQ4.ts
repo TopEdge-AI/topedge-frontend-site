@@ -664,27 +664,27 @@ const GOKWIK_PRICING_FAQS: Faq[] = [
   {
     question: 'Is GoKwik free?',
     answer:
-      'No. GoKwik’s checkout and WhatsApp products are paid: Kwik Checkout starts at ₹3,000 a month and Kwik Engage at ₹3.8K a month plus usage charges, checked 2 December 2026. Only two smaller products have free plans, Kwik Pass Basic with 5,000 login credits a month and Kwik AI Popups Starter.',
+      'No. GoKwik’s checkout and WhatsApp products are paid: Kwik Checkout starts at ₹3,000 a month and Kwik Engage at ₹3.8K a month plus usage charges, checked 28 December 2026. Only two smaller products have free plans, Kwik Pass Basic with 5,000 login credits a month and Kwik AI Popups Starter.',
   },
   {
     question: 'How much does GoKwik charge per order?',
     answer:
-      'GoKwik does not print a per-order fee for Kwik Checkout. Its pricing page shows a ₹3,000 monthly platform fee for 0 to 2,000 orders and a line reading “COD 3.5%, Applicable on all transactions”, plus payment-aggregator charges, checked 2 December 2026. The Shopify App Store listing words the same 3.5% as “applicable on transactions by payment aggregator”, so ask GoKwik in writing which orders it applies to.',
+      'GoKwik does not print a per-order fee for Kwik Checkout. Its pricing page shows a ₹3,000 monthly platform fee for 0 to 2,000 orders and a line reading “COD 3.5%, Applicable on all transactions”, plus payment-aggregator charges, checked 28 December 2026. The Shopify App Store listing words the same 3.5% as “applicable on transactions by payment aggregator”, so ask GoKwik in writing which orders it applies to.',
   },
   {
     question: 'How much does Kwik Engage cost?',
     answer:
-      'Kwik Engage costs from ₹3.8K a month on Growth and from ₹30K a month on Pro, each plus usage charges, with Enterprise on a custom quote, checked 2 December 2026. The KwikEngage Shopify App Store listing shows Growth - India at about ₹3,691.57 a month, which is Shopify’s estimate from a dollar price. GoKwik does not publish its per-message usage rates.',
+      'Kwik Engage costs from ₹3.8K a month on Growth and from ₹30K a month on Pro, each plus usage charges, with Enterprise on a custom quote, checked 28 December 2026. The KwikEngage Shopify App Store listing shows Growth - India at about ₹3,902.80 a month, which is Shopify’s estimate from a dollar price. GoKwik does not publish its per-message usage rates.',
   },
   {
     question: 'Does GoKwik pricing include GST?',
     answer:
-      'No. GoKwik’s Kwik Checkout terms say “All fees are exclusive of applicable taxes”, and its Kwik Engage terms make the merchant responsible for GST, checked 2 December 2026. With 18% GST, the ₹3,000 Kwik Checkout platform fee becomes ₹3,540 a month.',
+      'No. GoKwik’s Kwik Checkout terms say “All fees are exclusive of applicable taxes”, and its Kwik Engage terms make the merchant responsible for GST, checked 28 December 2026. With 18% GST, the ₹3,000 Kwik Checkout platform fee becomes ₹3,540 a month.',
   },
   {
     question: 'Is GoKwik on the Shopify App Store?',
     answer:
-      'Yes. Kwik COD & Checkout (from $35 a month, rated 4.7 from 397 reviews) and KwikEngage (Growth - India about ₹3,691.57 a month, rated 4.8 from 304 reviews) are both listed, checked 2 December 2026. Plans installed from the App Store are billed by Shopify, and GoKwik Cart has its own listing too.',
+      'Yes. Kwik COD & Checkout (from $35 a month, rated 4.6 from 383 reviews) and KwikEngage (Growth - India about ₹3,902.80 a month, rated 4.8 from 326 reviews) are both listed, checked 28 December 2026. Plans installed from the App Store are billed by Shopify.',
   },
   {
     question: 'Is there a cheaper GoKwik alternative for WhatsApp on Shopify?',
@@ -1510,7 +1510,7 @@ ${verdict(`<p><strong>The best Interakt alternative for Shopify India depends on
 <h2>Three other Interakt alternatives, and who each suits</h2>
 <ol>
 <li><strong>Updatrr.</strong> Growth is $29.99 a month and includes COD confirmation reminders, and its pricing FAQ says it adds no markup on Meta’s fees (checked 11 Dec 2026). It was the cheapest row in our 500 and 1,500 order bills. It suits a small team that wants a Shopify-only app. See <a href="/blog/updatrr-alternative-shopify-india">our Updatrr comparison</a>.</li>
-<li><strong>WATI.</strong> Growth is ₹2,999 a month billed monthly with 3 users (checked 11 Dec 2026), and its rate cards run 12% to 30% above Meta. It suits a support desk that needs many channels. See <a href="/blog/wati-alternative-shopify-india">WATI alternatives</a>.</li>
+<li><strong>WATI.</strong> Growth is ₹2,999 a month billed monthly with 3 users (checked 11 Dec 2026), and its rate cards run 12% to 30% above Meta. It suits a support desk that needs many channels. See <a href="/blog/wati-pricing-india">what WATI costs in India</a> and <a href="/blog/wati-alternative-shopify-india">WATI alternatives</a>.</li>
 <li><strong>AiSensy.</strong> Basic is ₹1,500 a month billed monthly (checked 11 Dec 2026), and its rates run about 26% above Meta. It suits broadcast-led marketing. See <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternatives</a>.</li>
 </ol>
 
@@ -4364,7 +4364,7 @@ ${faqHtml(SHIPPING_TOOLS_FAQS)}
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Our arithmetic: low CAC with low RTO, high CAC with high RTO. CAC from AdsSarthi (May 2026). RTO bands are ClickPost figures compiled by <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a> (August 2026), checked 29 November 2026; they cover all orders, and COD orders run higher.</p>
+<p class="mkt-blog-footnote">Our arithmetic: low CAC with low RTO, high CAC with high RTO. CAC from AdsSarthi (May 2026). RTO bands are ranges ClickPost calls commonly reported industry figures, compiled by <a href="https://www.firstresort.in/blogs/research/fashion-ecommerce-returns-rto-india-2026" target="_blank" rel="noopener noreferrer">First Resort</a> (August 2026), checked 29 November 2026; they cover all orders, and COD orders run higher.</p>
 <p>Fashion shows the biggest jump. At the top of its range, more than ₹300 of every acquisition is spent on parcels that come back.</p>
 <p>The fix is after the click, not in Ads Manager. Confirming each COD order on WhatsApp before dispatch filters out the low-intent buyers behind most RTO. Our <a href="/blog/cod-rto-benchmark-india-2026">COD and RTO benchmark for India</a> has the category data, and <a href="/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation">how to reduce RTO with WhatsApp COD confirmation</a> has the steps.</p>
 
@@ -4397,7 +4397,7 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
     id: 69,
     title: 'GoKwik Pricing and Charges (2027): Checkout, Engage',
     description:
-      'GoKwik pricing and charges, read 2 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.',
+      'GoKwik pricing and charges, read 28 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.',
     summary: [
       'GoKwik prices each product separately; Kwik Checkout starts at ₹3,000 a month for up to 2,000 orders.',
       'Kwik Checkout adds a 3.5% COD line and payment-aggregator charges on top of that fee.',
@@ -4407,6 +4407,7 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
     ],
     slug: 'gokwik-pricing-india',
     date: '2026-12-02',
+    updated: '2026-12-28',
     readTime: '9 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -4432,10 +4433,10 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
 <p>GoKwik pricing and charges are set product by product.</p>
 <p><strong>Kwik Checkout</strong> costs a <strong>₹3,000 monthly platform fee</strong> for up to 2,000 orders, plus “COD 3.5%” and payment-aggregator charges.</p>
 <p><strong>Kwik Engage</strong>, its WhatsApp tool, starts at <strong>₹3.8K a month plus usage charges</strong>.</p>
-<p>All fees are before GST. Checked <strong>2 December 2026</strong>.</p>
+<p>All fees are before GST. Checked <strong>28 December 2026</strong>.</p>
 </details>
 
-<p>Prices come from <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a> and its <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">terms</a>, checked 2 December 2026. <a href="/about">TopEdge AI</a> sells a competing WhatsApp suite and connects to GoKwik checkout. More tools are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
+<p>Prices come from <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a> and its <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">terms</a>, checked 28 December 2026. <a href="/about">TopEdge AI</a> sells a competing WhatsApp suite and connects to GoKwik checkout. More tools are in our <a href="/compare/alternatives">comparison of WhatsApp tools for Shopify India</a>.</p>
 
 <h2>How Much Does GoKwik Cost in India?</h2>
 <p>There is no single GoKwik price. Each of its seven products has its own card, and the two that Shopify brands ask about most cost from <strong>₹3,000 a month</strong> (Kwik Checkout) and <strong>₹3.8K a month plus usage</strong> (Kwik Engage).</p>
@@ -4453,7 +4454,7 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
 </tbody>
 </table>
 </div>
-<p>All figures are per month, before tax, as printed on 2 December 2026. GoKwik Cart is the only card priced in dollars.</p>
+<p>All figures are per month, before tax, as printed on 28 December 2026. GoKwik Cart is the only card priced in dollars.</p>
 
 <h2>What Is GoKwik?</h2>
 <p>GoKwik is an Indian company that sells checkout and growth software to D2C brands. Its best-known product is Kwik Checkout, a one-click checkout with COD controls, and it now sells WhatsApp marketing, returns, login, popups and ad management as separate products.</p>
@@ -4487,8 +4488,8 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
 </tbody>
 </table>
 </div>
-<p>On the <a href="https://apps.shopify.com/kwikengage" target="_blank" rel="noopener noreferrer">KwikEngage Shopify App Store listing</a>, Growth - India shows as <strong>₹3,691.57 a month</strong>, with a 14-day free trial and “Additional channel charges per usage”. That figure is Shopify’s rupee estimate of a dollar price, so it moves with the exchange rate: it read ₹3,718.16 on 1 December.</p>
-<p>GoKwik publishes no per-message rate for those usage charges. Meta’s own India rate, checked 30 November 2026, is ₹0.8631 per marketing message and ₹0.1150 per utility message (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>). Ask GoKwik for its rate per category and compare it with those two numbers. Our guide to <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a> explains each category.</p>
+<p>On the <a href="https://apps.shopify.com/kwikengage" target="_blank" rel="noopener noreferrer">KwikEngage Shopify App Store listing</a>, Growth - India shows as <strong>₹3,902.80 a month</strong>, with a 14-day free trial and “Additional channel charges per usage”. That figure is Shopify’s rupee estimate of a dollar price, so it moves: it read ₹3,691.57 on 2 December.</p>
+<p>GoKwik publishes no per-message rate for those usage charges. Meta’s own India rate, checked 28 December 2026, is ₹0.8631 per marketing message and ₹0.1150 per utility message (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing documentation</a>). Ask GoKwik for its rate per category and compare it with those two numbers. Our guide to <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a> explains each category.</p>
 
 <h2>GoKwik Cart, Kwik Pass, Return Prime and AI Popups Pricing</h2>
 <ul>
@@ -4525,7 +4526,7 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
 <h3>GoKwik Pricing Above 2,000 Orders a Month</h3>
 <p>Both Kwik Checkout and Kwik Engage move to a custom Enterprise quote. TopEdge AI’s largest published plan stops at 1,500 orders a month, so at that size both vendors need a conversation.</p>
 <h3>Kwik Engage Pricing for Stores Outside India</h3>
-<p>The KwikEngage listing has a separate “Pro - UK, EU, RoW” plan at about ₹24,918.09 a month. The Growth - India plan is for India businesses only.</p>
+<p>The KwikEngage listing has a separate “Pro - UK, EU, RoW” plan at about ₹30,200.25 a month, up from ₹24,918.09 on 2 December. The Growth - India plan is for India businesses only.</p>
 
 <h2>What GoKwik Does Not Publish About Its Pricing</h2>
 <ul>
@@ -4550,7 +4551,7 @@ ${faqHtml(META_ADS_COST_FAQS, 'Frequently asked questions about Facebook ads cos
 
 ${faqHtml(GOKWIK_PRICING_FAQS, 'Frequently asked questions about GoKwik pricing')}
 
-<p class="mkt-blog-footnote">What we read, and when. On 2 December 2026: <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a> on its Kwik Checkout, Kwik Engage, Kwik Ads, Kwik Pass, GoKwik Cart, Return Prime and Kwik AI Popups tabs, with every order and request band clicked; <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">GoKwik’s terms</a> for Kwik Checkout, Kwik Engage and the Kwik COD App; <a href="https://apps.shopify.com/kwikengage" target="_blank" rel="noopener noreferrer">KwikEngage</a> and <a href="https://apps.shopify.com/kwikcheckout" target="_blank" rel="noopener noreferrer">Kwik COD &amp; Checkout</a> on the Shopify App Store; and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. On 30 November 2026: Meta’s India rates in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>. This is a reading of published pages, not a hands-on test of GoKwik.</p>
+<p class="mkt-blog-footnote">What we read, and when. On 28 December 2026: <a href="https://www.gokwik.co/pricing" target="_blank" rel="noopener noreferrer">GoKwik’s pricing page</a> on its Kwik Checkout, Kwik Engage, Kwik Ads, Kwik Pass, GoKwik Cart, Return Prime and Kwik AI Popups tabs, with every order and request band clicked; <a href="https://www.gokwik.co/terms" target="_blank" rel="noopener noreferrer">GoKwik’s terms</a> for Kwik Checkout, Kwik Engage and the Kwik COD App; <a href="https://apps.shopify.com/kwikengage" target="_blank" rel="noopener noreferrer">KwikEngage</a> and <a href="https://apps.shopify.com/kwikcheckout" target="_blank" rel="noopener noreferrer">Kwik COD &amp; Checkout</a> on the Shopify App Store; and <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a>. The same day: Meta’s India rates in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>. This is a reading of published pages, not a hands-on test of GoKwik.</p>
 `,
   },
   {
@@ -4968,7 +4969,7 @@ ${faqHtml(BITESPEED_PRICING_FAQS, 'Frequently asked questions about Bitespeed pr
 <p>TopEdge AI confirms orders after they are placed. Choose a different tool when your problem starts earlier:</p>
 <ul>
 <li><strong>Bots place orders with fake numbers in bulk.</strong> An OTP or a COD form app stops them before the order exists. TopEdge AI does not add an OTP step to checkout.</li>
-<li><strong>You want an advance payment on COD.</strong> Partial COD needs a checkout app. TopEdge AI connects to GoKwik and Shiprocket but does not collect part payments.</li>
+<li><strong>You want an advance payment on COD.</strong> Partial COD needs a checkout app, such as Kwik Checkout (see <a href="/blog/gokwik-pricing-india">what GoKwik charges</a>). TopEdge AI connects to GoKwik and Shiprocket but does not collect part payments.</li>
 <li><strong>You want phone calls.</strong> TopEdge AI works on WhatsApp and does not call buyers.</li>
 <li><strong>Parcels fail after dispatch.</strong> Failed deliveries are handled by your courier’s NDR process, which TopEdge AI does not run.</li>
 <li><strong>You ship more than 1,500 orders a month.</strong> That is the limit of the largest plan.</li>

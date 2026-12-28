@@ -8,7 +8,7 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-27',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-27',
+  blogPosts: '2026-12-28',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-23',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -18,7 +18,7 @@ export const CONTENT_DATES = {
 } as const;
 
 export const BLOG_DATES_BY_SLUG = {
-  "whatsapp-abandoned-cart-recovery-shopify": "2026-12-05",
+  "whatsapp-abandoned-cart-recovery-shopify": "2026-12-28",
   "ecommerce-automation-whatsapp-vs-email-india": "2026-10-21",
   "meta-whatsapp-cloud-api-shopify-templates": "2026-10-21",
   "whatsapp-shared-inbox-shopify-order-context": "2026-10-21",
@@ -57,7 +57,7 @@ export const BLOG_DATES_BY_SLUG = {
   "add-whatsapp-chat-button-shopify": "2026-11-15",
   "best-shipping-aggregators-logistics-tools-india": "2026-11-17",
   "facebook-ads-cost-india-by-category": "2026-12-02",
-  "gokwik-pricing-india": "2026-12-02",
+  "gokwik-pricing-india": "2026-12-28",
   "gallabox-pricing-india": "2026-12-03",
   "bitespeed-pricing-india": "2026-12-08",
   "how-to-stop-fake-cod-orders-shopify": "2026-12-10",

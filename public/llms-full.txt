@@ -853,15 +853,15 @@ Facebook ads in India cost roughly ₹80 to ₹200 per 1,000 impressions for mos
 
 ### GoKwik Pricing and Charges (2027): Checkout, Engage
 
-https://topedgeai.com/blog/gokwik-pricing-india · published 2026-12-02 · by Moksh Patel
+https://topedgeai.com/blog/gokwik-pricing-india · published 2026-12-02 · updated 2026-12-28 · by Moksh Patel
 
 GoKwik pricing and charges are set product by product.
 
-- **Is GoKwik free?** No. GoKwik’s checkout and WhatsApp products are paid: Kwik Checkout starts at ₹3,000 a month and Kwik Engage at ₹3.8K a month plus usage charges, checked 2 December 2026. Only two smaller products have free plans, Kwik Pass Basic with 5,000 login credits a month and Kwik AI Popups Starter.
-- **How much does GoKwik charge per order?** GoKwik does not print a per-order fee for Kwik Checkout. Its pricing page shows a ₹3,000 monthly platform fee for 0 to 2,000 orders and a line reading “COD 3.5%, Applicable on all transactions”, plus payment-aggregator charges, checked 2 December 2026. The Shopify App Store listing words the same 3.5% as “applicable on transactions by payment aggregator”, so ask GoKwik in writing which orders it applies to.
-- **How much does Kwik Engage cost?** Kwik Engage costs from ₹3.8K a month on Growth and from ₹30K a month on Pro, each plus usage charges, with Enterprise on a custom quote, checked 2 December 2026. The KwikEngage Shopify App Store listing shows Growth - India at about ₹3,691.57 a month, which is Shopify’s estimate from a dollar price. GoKwik does not publish its per-message usage rates.
-- **Does GoKwik pricing include GST?** No. GoKwik’s Kwik Checkout terms say “All fees are exclusive of applicable taxes”, and its Kwik Engage terms make the merchant responsible for GST, checked 2 December 2026. With 18% GST, the ₹3,000 Kwik Checkout platform fee becomes ₹3,540 a month.
-- **Is GoKwik on the Shopify App Store?** Yes. Kwik COD & Checkout (from $35 a month, rated 4.7 from 397 reviews) and KwikEngage (Growth - India about ₹3,691.57 a month, rated 4.8 from 304 reviews) are both listed, checked 2 December 2026. Plans installed from the App Store are billed by Shopify, and GoKwik Cart has its own listing too.
+- **Is GoKwik free?** No. GoKwik’s checkout and WhatsApp products are paid: Kwik Checkout starts at ₹3,000 a month and Kwik Engage at ₹3.8K a month plus usage charges, checked 28 December 2026. Only two smaller products have free plans, Kwik Pass Basic with 5,000 login credits a month and Kwik AI Popups Starter.
+- **How much does GoKwik charge per order?** GoKwik does not print a per-order fee for Kwik Checkout. Its pricing page shows a ₹3,000 monthly platform fee for 0 to 2,000 orders and a line reading “COD 3.5%, Applicable on all transactions”, plus payment-aggregator charges, checked 28 December 2026. The Shopify App Store listing words the same 3.5% as “applicable on transactions by payment aggregator”, so ask GoKwik in writing which orders it applies to.
+- **How much does Kwik Engage cost?** Kwik Engage costs from ₹3.8K a month on Growth and from ₹30K a month on Pro, each plus usage charges, with Enterprise on a custom quote, checked 28 December 2026. The KwikEngage Shopify App Store listing shows Growth - India at about ₹3,902.80 a month, which is Shopify’s estimate from a dollar price. GoKwik does not publish its per-message usage rates.
+- **Does GoKwik pricing include GST?** No. GoKwik’s Kwik Checkout terms say “All fees are exclusive of applicable taxes”, and its Kwik Engage terms make the merchant responsible for GST, checked 28 December 2026. With 18% GST, the ₹3,000 Kwik Checkout platform fee becomes ₹3,540 a month.
+- **Is GoKwik on the Shopify App Store?** Yes. Kwik COD & Checkout (from $35 a month, rated 4.6 from 383 reviews) and KwikEngage (Growth - India about ₹3,902.80 a month, rated 4.8 from 326 reviews) are both listed, checked 28 December 2026. Plans installed from the App Store are billed by Shopify.
 - **Is there a cheaper GoKwik alternative for WhatsApp on Shopify?** Yes, for the WhatsApp side. TopEdge AI runs WhatsApp cart recovery and COD confirmation from ₹1,999 a month including GST (₹1,694 before it) with Meta’s message rates passed through at 0% markup, against Kwik Engage Growth from ₹3.8K plus tax and usage. TopEdge AI does not replace GoKwik’s checkout; it connects to it.
 
 ### Shopify Development Companies in India (2027)
@@ -1390,13 +1390,13 @@ Email is still useful for long-form storytelling and international buyers. For I
 
 ### WhatsApp Abandoned Cart Recovery: Shopify India
 
-https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify · published 2026-09-01 · updated 2026-12-05 · by Moksh Patel
+https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify · published 2026-09-01 · updated 2026-12-28 · by Moksh Patel
 
 WhatsApp abandoned cart recovery on Shopify sends timed reminders, each carrying a resume-checkout link, to shoppers who did not pay.
 
 - **How do I recover abandoned carts on Shopify?** Turn on Shopify’s own abandoned checkout reminder, then add a two- or three-step WhatsApp or email sequence with a resume link that stops when an order is placed. Fix checkout friction in parallel, because recovery cannot outrun surprise fees or payment failures.
 - **Can WhatsApp recover Shopify abandoned carts?** Yes, when you have a phone number, valid opt-in, an approved template, and a checkout/cart resume link. WhatsApp is especially useful when customers are likely to reply with product or payment questions.
-- **How do I automate WhatsApp abandoned cart reminders on Shopify without getting banned?** Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Checked 5 December 2026.
+- **How do I automate WhatsApp abandoned cart reminders on Shopify without getting banned?** Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Checked 28 December 2026.
 - **Is WhatsApp better than email for abandoned cart recovery?** It depends on opt-in coverage and reply handling. WhatsApp often wins on attention and conversation. Email still wins on rich layouts and reach when WhatsApp consent is missing. Most stores should use both with shared suppression.
 - **What should an abandoned cart WhatsApp message say?** The product the shopper left, one clear checkout button, a line of reassurance on shipping, returns or payment, and an invitation to reply. A discount is optional, not required.
 - **How much does WhatsApp abandoned cart recovery cost in India?** ₹0.8631 per delivered reminder, the marketing template rate on Meta’s India card before 18% GST, so a full three-step sequence costs ₹2.59 at most. Purchase suppression cancels the remaining messages when a shopper buys after the first nudge, so most recovered carts cost ₹0.8631.

@@ -1,0 +1,138 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-28",
+ "results": [
+  {
+   "route": "/compare",
+   "hard": [],
+   "soft": [
+    "h3 removed (1): TopEdge AI vs WATI vs AiSensy",
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    558,
+    536
+   ]
+  },
+  {
+   "route": "/compare/topedge-vs-wati-vs-interakt-vs-aisensy",
+   "hard": [
+    "description: \"WATI, Interakt, AiSensy and TopEdge AI on one board for Shopify India, read 23 Dec 2026: marketing rates from ₹0.8631 to ₹1.09 and who fits which store.\" → \"WATI, Interakt, AiSensy and TopEdge AI on one board for Shopify India, read 27 Dec 2026: marketing rates from ₹0.8631 to ₹1.09 and who fits which store.\""
+   ],
+   "soft": [
+    "h2 removed (1): What each one costs, read 27 November 2026",
+    "h2 added (1): What each one costs, read 27 December 2026",
+    "h3 added (1): WATI vs AiSensy: which one suits a Shopify store?",
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy",
+    "words: 1871 → 2031 (+160)"
+   ],
+   "words": [
+    1871,
+    2031
+   ]
+  },
+  {
+   "route": "/compare/alternatives",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    1283,
+    1297
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-abandoned-cart-recovery-shopify",
+   "hard": [
+    "description: \"How WhatsApp abandoned cart recovery works on Shopify in India: events, timing, opt-in, templates, and why 3 reminders cost ₹2.59 at most.\" → \"How to automate WhatsApp abandoned cart reminders on Shopify without getting banned: opt-in, templates, timing and Meta’s limits, from ₹0.8631 a message.\""
+   ],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    6457,
+    6507
+   ]
+  },
+  {
+   "route": "/blog/how-to-reduce-rto-with-whatsapp-cod-confirmation",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    5046,
+    5043
+   ]
+  },
+  {
+   "route": "/blog/how-to-choose-whatsapp-app-shopify-app-store",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    2586,
+    2598
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-business-api-pricing-india",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    4125,
+    4129
+   ]
+  },
+  {
+   "route": "/blog/interakt-alternative-shopify-india",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    2377,
+    2383
+   ]
+  },
+  {
+   "route": "/blog/gokwik-pricing-india",
+   "hard": [
+    "description: \"GoKwik pricing and charges, read 2 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.\" → \"GoKwik pricing and charges, read 28 Dec 2026: Kwik Checkout from ₹3,000 a month plus a 3.5% line, Kwik Engage from ₹3.8K plus usage, and all seven price cards.\""
+   ],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    2592,
+    2588
+   ]
+  },
+  {
+   "route": "/blog/how-to-stop-fake-cod-orders-shopify",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    2220,
+    2228
+   ]
+  },
+  {
+   "route": "/blog/facebook-ads-cost-india-by-category",
+   "hard": [],
+   "soft": [
+    "internal links removed (1): /compare/topedge-vs-wati-vs-aisensy"
+   ],
+   "words": [
+    2379,
+    2384
+   ]
+  }
+ ]
+}

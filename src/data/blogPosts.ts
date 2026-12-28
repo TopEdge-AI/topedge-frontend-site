@@ -11,7 +11,7 @@ export const blogPosts: BlogPost[] = [
     id: 1,
     title: 'WhatsApp Abandoned Cart Recovery: Shopify India',
     description:
-      'How WhatsApp abandoned cart recovery works on Shopify in India: events, timing, opt-in, templates, and why 3 reminders cost ₹2.59 at most.',
+      'How to automate WhatsApp abandoned cart reminders on Shopify without getting banned: opt-in, templates, timing and Meta’s limits, from ₹0.8631 a message.',
     summary: [
       'WhatsApp abandoned cart recovery on Shopify is a two- or three-step sequence of Meta-approved templates, triggered by the abandoned checkout event and cancelled the moment the shopper buys. With cart abandonment around 70% (Baymard Institute), it covers most of your traffic. TopEdge AI runs it as a Journey on Shopify’s checkout abandoned trigger.',
       "A reminder is a marketing template at ₹0.8631 per delivered message on Meta's India card, so a full three-step sequence costs ₹2.59 at most.",
@@ -19,7 +19,7 @@ export const blogPosts: BlogPost[] = [
     ],
     slug: 'whatsapp-abandoned-cart-recovery-shopify',
     date: '2026-09-01',
-    updated: '2026-12-05',
+    updated: '2026-12-28',
     readTime: '14 min',
     category: 'Cart recovery',
     author: 'Moksh Patel',
@@ -58,7 +58,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'How do I automate WhatsApp abandoned cart reminders on Shopify without getting banned?',
         answer:
-          'Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Checked 5 December 2026.',
+          'Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Checked 28 December 2026.',
       },
       {
         question: 'Is WhatsApp better than email for abandoned cart recovery?',
@@ -96,7 +96,7 @@ export const blogPosts: BlogPost[] = [
 <summary>Direct answer</summary>
 <p><strong>WhatsApp abandoned cart recovery</strong> on Shopify sends timed reminders, each carrying a resume-checkout link, to shoppers who did not pay.</p>
 <p>Four things have to line up. You detect the right abandonment event. You hold a logged opt-in. You send an approved marketing template. A completed order suppresses everything still queued.</p>
-<p>Cost in India: <strong>₹0.8631</strong> per delivered reminder on Meta’s marketing card, so a capped three-step sequence is <strong>₹2.59</strong> at most. Rates checked <strong>5 December 2026</strong>.</p>
+<p>Cost in India: <strong>₹0.8631</strong> per delivered reminder on Meta’s marketing card, so a capped three-step sequence is <strong>₹2.59</strong> at most. Rates checked <strong>28 December 2026</strong>.</p>
 <p>Nobody is banned for doing this correctly. The real risk is <a href="#automate-without-getting-banned">template pausing and a capped messaging limit</a>. Still choosing software? Start with the <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery India</a> shortlist.</p>
 </details>
 
@@ -135,7 +135,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2>How do I view abandoned carts on Shopify?</h2>
 <p>Before you automate anything, read what Shopify already records. In your admin, open <strong>Orders</strong>, then <strong>Abandoned checkouts</strong>. The list shows contact details, the items left behind, the cart value, and an <strong>Email status</strong> column telling you whether Shopify’s own recovery email went out. Click into one checkout to see its payment events.</p>
-<p>Two limits are worth knowing. Carts that never reached checkout are not in that list, because Shopify has no contact details to attach to them. And entries are cleared out over time, so export anything you want to analyse later.</p>
+<p>Two limits are worth knowing. Carts that never reached checkout are not in that list, because Shopify has no contact details to attach to them. And Shopify deletes abandoned checkouts after three months, so export anything you want to analyse later.</p>
 <p>Spend twenty minutes there first. If the payment events are full of failures, you have a checkout problem, and no sequence will fix it.</p>
 
 <h2>Why abandoned cart recovery matters for Shopify stores</h2>
@@ -160,7 +160,7 @@ export const blogPosts: BlogPost[] = [
 </ol>
 <h3>What Shopify’s native recovery covers</h3>
 <p>Shopify’s own recovery now includes WhatsApp. Since a <a href="https://changelog.shopify.com/posts/create-whatsapp-marketing-automations-in-shopify-messaging" target="_blank" rel="noopener noreferrer">Shopify Changelog post dated 28 October 2026</a>, Shopify Messaging can send WhatsApp reminders for abandoned browse, cart and checkout, alongside email and SMS. Abandoned checkout recovery emails also include a link back to the incomplete checkout, and Shopify documents cases where it does <strong>not</strong> send, for example when the customer completes a purchase first, products are unavailable, or a payment error occurred.</p>
-<p>The limits are in the detail, read on <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s Help Center</a> on 22 December 2026:</p>
+<p>The limits are in the detail, read on <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/create" target="_blank" rel="noopener noreferrer">Shopify’s Help Center</a> on 28 December 2026:</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Question</th><th>Shopify Messaging (WhatsApp)</th><th>A WhatsApp app on your own number</th></tr></thead>
@@ -171,7 +171,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Source for the price row: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing</a> (checked 22 December 2026) and <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s rate card</a> (checked 22 December 2026). At the 1 INR = 0.0108 USD rate Shopify used on our own listing on 22 December, $0.024 is about ₹2.22, so Shopify’s per-message price is roughly 2.6 times Meta’s (Estimate: the exchange rate moves).</p>
+<p>Source for the price row: <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Shopify’s WhatsApp pricing</a> (checked 28 December 2026) and <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s rate card</a> (checked 28 December 2026). At the 1 INR = 0.0108 USD rate the Shopify App Store showed on 28 December, $0.024 is about ₹2.22, so Shopify’s per-message price is roughly 2.6 times Meta’s (Estimate: the exchange rate moves).</p>
 <p><strong>When Shopify is enough:</strong> most of your buyers subscribe to marketing, you sell mostly prepaid, and you only need reminders. <strong>When it is not:</strong> COD is a large share of orders, you want <a href="/shopify-whatsapp-order-notifications">order updates on WhatsApp</a> from the same number, or many checkouts come from shoppers who never ticked the marketing box. The full costs are in <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a>.</p>
 
 <h2>How WhatsApp abandoned cart recovery works on Shopify</h2>
@@ -273,6 +273,10 @@ export const blogPosts: BlogPost[] = [
 </table>
 </div>
 <p>Variables: {{1}} first name, {{2}} product, {{3}} cart total. There is no discount in any step by default. The order and COD templates that follow a purchase are on the <a href="/whatsapp-templates">WhatsApp message templates</a> page.</p>
+<figure class="mkt-blog-figure">
+<img src="/docs/img/journey-cart-step.webp" alt="Cart recovery step in TopEdge AI: the first cart reminder is ready, first name, product name and cart total are matched to Shopify fields, and a phone preview shows the message with a Complete order button and a Reply STOP line" width="2048" height="1560" loading="lazy" decoding="async" />
+<figcaption>The cart reminder step in TopEdge AI, with sample store data. Each variable is matched to a Shopify field, and the message ends with a way to stop.</figcaption>
+</figure>
 <h3>Hypothetical example: beauty D2C</h3>
 <ol>
 <li><strong>Reminder:</strong> “Hi Priya, your Vitamin C Serum (30 ml) is still in your cart. Tap here to finish checkout. Reply if you want help choosing between 30 ml and 50 ml.”</li>
@@ -287,7 +291,7 @@ export const blogPosts: BlogPost[] = [
 
 <h2 id="automate-without-getting-banned">How do you automate WhatsApp abandoned cart reminders on Shopify without getting banned?</h2>
 <p>Message only shoppers who logged an opt-in, send a Meta-approved <strong>marketing</strong> template, and cap the sequence at two or three reminders that stop the moment an order is created.</p>
-<p>That is the whole answer. The rest of this section is what Meta actually does when you get it wrong, read from Meta’s own documentation on <strong>5 December 2026</strong>.</p>
+<p>That is the whole answer. The rest of this section is what Meta actually does when you get it wrong, read from Meta’s own documentation on <strong>28 December 2026</strong>.</p>
 <p>Start with the word itself. Nobody gets “banned” for sending cart reminders. Two slower things happen instead: individual templates get paused, and your whole business portfolio gets held at a low sending limit.</p>
 <ul>
 <li><strong>Quality is per template.</strong> <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-quality" target="_blank" rel="noopener noreferrer">Meta rates every template</a> GREEN, YELLOW, RED or UNKNOWN “based on usage, customer feedback, and engagement”. A new template starts at UNKNOWN. YELLOW means “negative feedback from multiple WhatsApp users, or low read-rates”.</li>
@@ -333,7 +337,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>How many WhatsApp messages can a Shopify store send per day?</h3>
 <p>A new business portfolio can message <strong>250</strong> unique people in a moving 24 hours, outside a customer service window.</p>
-<p>From there Meta’s published ladder is <strong>2,000</strong>, then <strong>10,000</strong>, then <strong>100,000</strong>, then unlimited. Checked 5 December 2026.</p>
+<p>From there Meta’s published ladder is <strong>2,000</strong>, then <strong>10,000</strong>, then <strong>100,000</strong>, then unlimited. Checked 28 December 2026.</p>
 <p>You reach 2,000 by one of three scaling paths: verify your business, have the partner who onboarded you verify it, or deliver 2,000 messages to unique numbers in a 30-day moving window “using templates with a high quality rating”.</p>
 <p>After 2,000, Meta raises the limit itself, based on your message quality and how much of the current limit you use. Meta’s page, updated 17 December 2026, no longer gives fixed conditions: it says requirements vary by business portfolio, and the Messaging limits tab in WhatsApp Manager shows yours.</p>
 <p>What this means for a store at our ICP size: at 100 to 1,500 orders a month, a capped cart sequence sits well inside 250 a day, so the limit is almost never your constraint. The constraint is the quality rating, because it gates the limit.</p>
@@ -344,7 +348,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Cap the sequence at two or three reminders</strong> and stop the moment an order is created.</li>
 <li><strong>Make the first message useful, not pushy:</strong> the product, the price, the resume link and a way to ask a question.</li>
 <li><strong>Keep a visible way to stop,</strong> so people opt out instead of reporting you.</li>
-<li><strong>Watch the rating weekly.</strong> If a template turns YELLOW, rewrite it before it turns RED. Our <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">template rejection guide</a> covers what Meta flags.</li>
+<li><strong>Watch the rating weekly.</strong> Look at four numbers together: reminders delivered, read, turned into orders, and opted out. If opt-outs rise, drop the last reminder first. If a template turns YELLOW, rewrite it before it turns RED. Our <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">template rejection guide</a> covers what Meta flags.</li>
 </ol>
 
 <h2>Email vs SMS vs WhatsApp for cart recovery</h2>
@@ -484,7 +488,7 @@ export const blogPosts: BlogPost[] = [
 </details>
 <details>
 <summary>How do I automate WhatsApp abandoned cart reminders on Shopify without getting banned?</summary>
-<p>Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Checked 5 December 2026.</p>
+<p>Message only shoppers who logged an opt-in, send a Meta-approved marketing template, and cap the sequence at two or three reminders that stop the moment an order is created. Meta does not ban a store for cart reminders. It pauses a low-quality template for 3 hours, then 6 hours, then disables it, and holds a new business portfolio at 250 unique recipients a day. Checked 28 December 2026.</p>
 </details>
 <details>
 <summary>Is WhatsApp better than email for abandoned cart recovery?</summary>
@@ -1261,7 +1265,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Shipping updates reduce refusals mainly by managing the gap.</strong> Doorstep refusal often comes down to the parcel arriving later than the buyer expected, when the purchase no longer feels current. Three accurate updates keep the order present in their mind, which is cheaper than arguing about it after the courier has been turned away.</p>
 
 <h2>Hinglish WhatsApp COD confirmation templates for Tier-2 and Tier-3 buyers</h2>
-<p>Most of your COD risk is not in the metros. <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce</a> says <strong>66%</strong> of the next wave of D2C customers lives outside a metro, which is where COD share is highest. If your buyer reads Hinglish faster than English, a Hinglish confirmation gets a reply and an English one gets ignored, and an ignored confirmation is an unverified order.</p>
+<p>Much of the growth in online orders is outside the metros. <a href="https://unicommerce.com/india-d2c-report-2026-april/" target="_blank" rel="noopener noreferrer">Unicommerce</a> says Tier 2 and 3 cities drove <strong>66%</strong> of the growth in order volume in FY26. If your buyer reads Hinglish faster than English, a Hinglish confirmation gets a reply and an English one gets ignored, and an ignored confirmation is an unverified order.</p>
 <p>Write the template in the language the buyer actually uses, keep it factual so it stays a utility template, and never bundle an offer into it. Approved-style copy, with Meta variables in place:</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -2295,7 +2299,7 @@ export const blogPosts: BlogPost[] = [
 <p>Almost everyone claims official WhatsApp or Cloud API. That claim is nearly meaningless, because it describes the pipe, not the price. The question that separates vendors is narrower: do you pay Meta’s rate card only, or Meta plus a platform margin on every conversation?</p>
 <p><strong>Know the reference numbers before you ask.</strong> In India, Meta charges ₹0.8631 per delivered marketing template and ₹0.1150 per utility or service message, and since 1 October 2026 every business number gets its first 1,000 service messages each month free. Those figures do not change by vendor. Anything above them is margin.</p>
 <p><strong>Ask it as a number, not a yes or no.</strong> “Do you mark up Meta rates?” invites a comfortable answer. “What do I pay per delivered India marketing template, in rupees, on this plan?” does not. A vendor who passes through will say ₹0.8631 without pausing. One who does not will reach for conversation credits, bundles or a rate card on another page, and that hesitation is the answer.</p>
-<p>It is checkable on published pages, too. Read on 7 November 2026, AiSensy lists Indian utility messages at ₹0.145 against Meta’s ₹0.1150, about 26% on top. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth rate card</a> lists ₹0.1495, 30% on top, and Interakt Growth ₹0.150. Updatrr states in writing that it adds no markup. BiteSpeed publishes nothing at all, because its pricing page redirects to a demo form.</p>
+<p>It is checkable on published pages, too. Read on 7 November 2026, AiSensy lists Indian utility messages at ₹0.145 against Meta’s ₹0.1150, about 26% on top. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth rate card</a> lists ₹0.1495, 30% on top, and Interakt Growth ₹0.150. Updatrr states in writing that it adds no markup. BiteSpeed publishes nothing at all, because its pricing page redirects to a demo form; our <a href="/blog/bitespeed-pricing-india">Bitespeed pricing notes</a> list what to ask for in the quote.</p>
 <p><strong>Markup is not automatically disqualifying.</strong> A vendor can add margin and still be the right buy if the product saves you more than it costs. What is disqualifying is not knowing, because the number compounds: ₹0.03 per service message is ₹1,500 a month at 50,000 messages, and that bill arrives in the month you grew. Model it at peak week, not at today’s average. Full rate card: <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>.</p>
 
 <h2>Does the app handle COD confirm vs COD → prepaid?</h2>
@@ -2528,7 +2532,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p class="mkt-blog-footnote">Our arithmetic on the rates in the provider table above, applied only to the lines each provider publishes. Dondy publishes one India rate and does not split utility from marketing, so only its marketing line is costed. Subscription fees are left out on purpose: this table isolates the Meta line, the only line a markup can hide in. The breakdowns are in <a href="/blog/dondy-alternative-shopify-india">the Dondy alternative post</a> and <a href="/blog/aisensy-pricing-india">AiSensy pricing in India</a>.</p>
+<p class="mkt-blog-footnote">Our arithmetic on the rates in the provider table above, applied only to the lines each provider publishes. Dondy publishes one India rate and does not split utility from marketing, so only its marketing line is costed. Subscription fees are left out on purpose: this table isolates the Meta line, the only line a markup can hide in. The breakdowns are in <a href="/blog/dondy-alternative-shopify-india">the Dondy alternative post</a>, <a href="/blog/wati-pricing-india">WATI pricing in India</a> and <a href="/blog/aisensy-pricing-india">AiSensy pricing in India</a>.</p>
 
 <h2 id="shopify-bill">What a Shopify store pays at 100, 500 and 1,500 orders a month</h2>
 <p>For most Shopify brands the order updates are the cheap part. Three utility messages per order (confirmed, shipped, delivered) at Meta’s rate, with 18% GST, plus the TopEdge AI plan that covers that order volume:</p>

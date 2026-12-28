@@ -78,6 +78,9 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 59 | https://topedgeai.com/compare/updatrr | 2026-12-25 | `2026-12-25/review/updatrr.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: three cells corrected in Updatrr’s favour |
 | 60 | https://topedgeai.com/partners | 2026-12-25 | `2026-12-25/review/partners.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: our own mistake: example commission now before GST, ₹677.80 not ₹799.80 |
 | 64 | https://topedgeai.com/blog/cod-rto-benchmark-india-2026 | 2026-12-26 | `2026-12-26/review/cod-rto-benchmark-india-2026.md` | 377 impressions, 4 clicks (28 days) | Approved, Moksh Patel, 26 Dec 2026 (chat) | Day 39: new title and H1, category table on ClickPost’s COD data, four wrong statements of ours corrected, one real screen, calculator block out |
+| 65 | https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy | 2026-12-28 | `2026-12-28/review/topedge-vs-wati-vs-interakt-vs-aisensy.md` | 59 impressions, 0 clicks (19 to 25 Dec) | Waiting | Day 41: the 3-way WATI and AiSensy board merged in; prices read 27 Dec |
+| 66 | https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify | 2026-12-28 | `2026-12-28/review/whatsapp-abandoned-cart-recovery-shopify.md` | 255 impressions, 1 click (28 days) | Waiting | Day 41: new description, one dashboard picture, one weekly habit, sources re-read |
+| 67 | https://topedgeai.com/blog/gokwik-pricing-india | 2026-12-28 | `2026-12-28/review/gokwik-pricing-india.md` | 712 impressions (28 days) | Waiting | Day 41: factual fix, App Store prices and ratings |
 
 ### Tier 2: quick batch clear
 
@@ -99,3 +102,4 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 61 | https://topedgeai.com/blog/whatsapp-business-app-vs-api-shopify | 2026-12-25 | `2026-12-25/review/whatsapp-business-app-vs-api-shopify.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: wrong “last updated” date for WhatsApp’s policy removed |
 | 62 | https://topedgeai.com/features/flow-builder and three source-link posts (listed in the file) | 2026-12-25 | `2026-12-25/review/title-icons-and-flow-builder-link.md` | not checked | Waiting | Day 38b: title icons became image files, 5 link addresses changed; no visible words changed |
 | 63 | https://topedgeai.com/docs and its 37 pages (listed in the file) | 2026-12-25 | `2026-12-25/review/docs-rewrite.md` | not checked | Waiting | Full rewrite with new screenshots. Live since the evening of 25 Dec (7f2c6cd, d27ebde); this row said "not live yet" until 26 Dec |
+| 68 | https://topedgeai.com/compare/alternatives and 6 posts (listed in the file) | 2026-12-28 | `2026-12-28/review/link-pass-and-small-fixes.md` | not checked | Waiting | Day 41: 5 internal links, 2 wording fixes, brand name on login and signup |
