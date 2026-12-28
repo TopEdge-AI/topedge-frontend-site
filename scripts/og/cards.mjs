@@ -105,7 +105,7 @@ export const CARDS = [
     alt: 'TopEdge AI demo film: from a Shopify cart to a repeat order on WhatsApp' },
 
   // ── Compare ──────────────────────────────────────────────────────────────────
-  { key: 'compare', paths: ['/compare', '/compare/topedge-vs-wati-vs-aisensy', '/compare/topedge-vs-wati-vs-interakt-vs-aisensy', '/compare/alternatives'],
+  { key: 'compare', paths: ['/compare', '/compare/topedge-vs-wati-vs-interakt-vs-aisensy', '/compare/alternatives'],
     layout: 'wide', tone: 'wwhite', tag: 'Compare', l1: 'WhatsApp tools for {shp},', l2: 'compared side by side', emoji: '🏆',
     visual: BAND('why'), alt: 'WhatsApp tools for Shopify compared: many separate tools against one TopEdge AI suite' },
   ...COMPARE.map(([slug, name]) => ({ key: `compare-${slug}`, paths: [`/compare/${slug}`], layout: 'wide', tone: 'wwhite', tag: 'Compare',

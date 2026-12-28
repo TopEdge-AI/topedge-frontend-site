@@ -28,18 +28,6 @@ const FEATURED = [
     tone: 'violet',
   },
   {
-    href: '/compare/topedge-vs-wati-vs-aisensy',
-    title: 'TopEdge AI vs WATI vs AiSensy',
-    body: 'Markup, AI cost, identity, COD to prepaid and chatflow caps on one board.',
-    logos: [
-      { src: '/logo.png', alt: 'TopEdge AI' },
-      { src: '/marketing/compare/compare-logo-wati.png', alt: 'WATI' },
-      { src: '/marketing/compare/compare-logo-aisensy.png', alt: 'AiSensy' },
-    ],
-    badge: '3-way board',
-    tone: 'sky',
-  },
-  {
     href: '/compare/alternatives',
     title: 'WhatsApp automation alternatives',
     body: 'Fair one-line index: WATI, AiSensy, Interakt, Bitespeed, Zoko, Getgabs, Kanal, Dondy, Updatrr, Gupshup.',

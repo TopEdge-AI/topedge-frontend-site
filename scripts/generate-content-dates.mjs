@@ -76,7 +76,7 @@ function blogDatesBySlug() {
 
 const compareCompetitors = isoDateFromMtime('src/marketing/data/compareCompetitors.ts');
 const compareFeatureMatrix = isoDateFromMtime('src/marketing/data/compareFeatureMatrix.ts');
-const compareThreeWayPage = isoDateFromMtime('src/marketing/pages/CompareThreeWayPage.tsx');
+const compareThreeWayPage = isoDateFromMtime('src/marketing/pages/CompareFourWayPage.tsx');
 const blogPosts = maxIso(
   isoDateFromMtime('src/data/blogPosts.ts'),
   isoDateFromMtime('src/data/blogPostsQ4.ts'),
@@ -96,10 +96,9 @@ const pricingPage = maxIso(
 );
 
 const compareTwoWay = maxIso(compareCompetitors, compareFeatureMatrix);
-const compareAlternatives = maxIso(
-  isoDateFromMtime('src/marketing/data/compareAlternatives.ts'),
-  isoDateFromMtime('src/marketing/pages/CompareAlternativesPage.tsx'),
-);
+// Fixed date (27 Dec 2026): repointing one link on the page moved its date. Move it when the
+// page's own copy or prices change.
+const compareAlternatives = '2026-12-23';
 const compareThreeWay = maxIso(compareThreeWayPage, compareFeatureMatrix);
 const featurePages = maxIso(features, productPages);
 const home = maxIso(

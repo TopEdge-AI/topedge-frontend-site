@@ -243,6 +243,15 @@ https://www.topedgeai.com/*  https://topedgeai.com/:splat  301!
 /whatsapp-festival-templates/chhath-puja  /whatsapp-festival-templates  301!
 /whatsapp-festival-templates/chhath-puja/  /whatsapp-festival-templates  301!
 
+# 27 Dec 2026 (owner approved in chat: "Merge them"): the 3-way board (WATI, AiSensy) folded
+#   into the 4-way board (WATI, Interakt, AiSensy). Both used the same capability table and
+#   shared 64.5% of their text (19 Dec audit); both showed for "wati vs aisensy". Search
+#   Console 19 to 25 Dec: 33 impressions @ 30.1 and 59 @ 43.2, 0 clicks each. Moved across: the
+#   yearly price row, the order-cap note and the WATI vs AiSensy answer.
+#   Retired copy: seo-audit/2026-12-27/merge-boards/retired-3-way-board.ts.txt.
+/compare/topedge-vs-wati-vs-aisensy  /compare/topedge-vs-wati-vs-interakt-vs-aisensy  301!
+/compare/topedge-vs-wati-vs-aisensy/  /compare/topedge-vs-wati-vs-interakt-vs-aisensy  301!
+
 # BEGIN GENERATED — do not edit (scripts/generate-redirects.mjs)
 # PostHog through our own domain (docs/tracking-plan.md, design 5.6). Ad blockers
 # drop requests to *.posthog.com; a first-party path keeps those visits counted.

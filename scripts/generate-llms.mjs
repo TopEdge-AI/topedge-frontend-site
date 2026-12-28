@@ -247,7 +247,6 @@ const COMPARE_ORDER = [
 function compareLines() {
   return [
     `- [All 10 alternatives](${url('/compare/alternatives')})`,
-    `- [TopEdge AI vs WATI vs AiSensy](${url('/compare/topedge-vs-wati-vs-aisensy')}): 3-way board`,
     `- [WATI vs Interakt vs AiSensy vs TopEdge AI](${url('/compare/topedge-vs-wati-vs-interakt-vs-aisensy')}): 4-way board`,
     ...COMPARE_ORDER.map((slug) => {
       const c = COMPARE_COMPETITORS[slug];

@@ -120,7 +120,6 @@ Setup guides and screen-by-screen reference, written for the person running the 
 ## Compare
 
 - [All 10 alternatives](https://topedgeai.com/compare/alternatives)
-- [TopEdge AI vs WATI vs AiSensy](https://topedgeai.com/compare/topedge-vs-wati-vs-aisensy): 3-way board
 - [WATI vs Interakt vs AiSensy vs TopEdge AI](https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy): 4-way board
 - [TopEdge AI vs WATI](https://topedgeai.com/compare/wati): TopEdge AI vs WATI for Shopify India, read 23 Dec 2026: ₹1,999/mo with 0% Meta markup vs WATI’s ₹2,999 Growth, per-user fees and a 20% marketing markup.
 - [TopEdge AI vs AiSensy](https://topedgeai.com/compare/aisensy): TopEdge AI vs AiSensy for Shopify India, read 24 Dec 2026: COD confirmation and 0% Meta markup vs AiSensy’s ₹1,500 Basic and rates about 26% above Meta.
@@ -191,7 +190,7 @@ Setup guides and screen-by-screen reference, written for the person running the 
 
 ## Canonical URL directory
 
-All 163 indexable URLs on this domain, no trailing slash except the root.
+All 162 indexable URLs on this domain, no trailing slash except the root.
 
 - https://topedgeai.com/
 - https://topedgeai.com/pricing
@@ -202,7 +201,6 @@ All 163 indexable URLs on this domain, no trailing slash except the root.
 - https://topedgeai.com/customers
 - https://topedgeai.com/watch/topedge-ai-demo
 - https://topedgeai.com/compare
-- https://topedgeai.com/compare/topedge-vs-wati-vs-aisensy
 - https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy
 - https://topedgeai.com/about
 - https://topedgeai.com/contact
