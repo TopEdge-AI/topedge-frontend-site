@@ -25,7 +25,7 @@ One article a week, on Mondays (owner, 20 Dec 2026, DAILY-PROMPT v25). From row 
 | 38 | 25 Dec | how-to-reduce-rto-with-whatsapp-cod-confirmation | Hinglish confirmation templates | Write COD messages the way your buyer talks | |
 | 39 | 26 Dec | whatsapp-template-rejected-meta-shopify-fix | Rewrite examples for Shopify | Four rejected WhatsApp templates, rewritten | |
 | 40 | 27 Dec | Review | | Keep, slow down or stop (rule below) | **Read 27 Dec (GA4, 29 Nov to 26 Dec):** 8 visits from Medium, 0 signup clicks. Recommendation: stop. Owner decides; weekly article continues until then |
-| 41 | 28 Dec | gokwik-pricing-india | Pick from its contents on the day | Questions to ask before you pay per order for checkout | |
+| 41 | 28 Dec | gokwik-pricing-india | Pick from its contents on the day | Questions to ask before you pay per order for checkout | Written 28 Dec: `2026-12-28-questions-before-checkout-fee.md`. Owner to post |
 | 42 | 29 Dec | whatsapp-abandoned-cart-recovery-shopify | How to measure recovery | Did WhatsApp win that order, or was it coming back anyway? | |
 | 43 | 30 Dec | whatsapp-automation-for-shopify | Common mistakes | WhatsApp automations I would switch off today | |
 | 44 | 31 Dec | cod-to-prepaid-whatsapp-shopify-india | Should you charge a COD fee instead? | Charge for COD, block it, or convert it? | |

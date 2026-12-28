@@ -74,7 +74,7 @@ I read that on a checkout pricing page today. Is it a fee on COD orders, or on e
 
 On a store doing ₹5 lakh a month, with ₹3 lakh of it COD, that is ₹10,500 or ₹17,500 a month.
 
-Get three answers by email before you sign:
+Get three answers by email first:
 1. What is the percentage taken from?
 2. Is it charged on placed orders or delivered ones?
 3. What sits outside the quote?
