@@ -1,6 +1,6 @@
 # Review: link pass 1 and small fixes (28 December 2026)
 
-None of these pages changes its date. Tier 2.
+None of these pages changes its date. Tier 2. Live and checked 28 December 2026.
 
 | Page | Change |
 |---|---|

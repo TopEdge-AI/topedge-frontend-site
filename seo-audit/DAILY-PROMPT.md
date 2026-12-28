@@ -107,7 +107,7 @@ Where a skill's advice conflicts with Google's documentation, Google wins. Repor
 - Unknown, never state: seats per plan, what happens above 30,000 sends. Write [NEEDS REAL DATA] and list it for me.
 - Founders: Moksh Patel and Smit Tilva (the only bylines).
 - **Getgabs on /blog/best-whatsapp-apps-for-shopify: OPEN OWNER DECISION (19 Dec 2026).** The 2 Dec rule kept Getgabs at #2 for a link exchange and said never mention why; gate 5 requires `rel="sponsored"` and disclosure for any place agreed for a link. Until the owner decides (rank it on merit, or disclose and mark the links sponsored), do not change its position or the post's ranking, re-read its prices when the post is touched, and list this as open in every Monday agenda.
-- **Other open owner decisions (19 Dec 2026), never settled by a session:** the link-swap posts /blog/best-shopify-upsell-apps (Candy Rack) and /blog/shopify-seo-experts (Rahul), same question as Getgabs. (The WATI/AiSensy compare boards were decided on 27 Dec 2026: the 3-way merges into the 4-way in the 28 Dec deploy.)
+- **Other open owner decisions (19 Dec 2026), never settled by a session:** the link-swap posts /blog/best-shopify-upsell-apps (Candy Rack) and /blog/shopify-seo-experts (Rahul), same question as Getgabs. (The WATI/AiSensy compare boards were decided on 27 Dec 2026: the 3-way was merged into the 4-way, live 28 Dec.)
 
 ## 4. TRUTH RULES AND PUBLISHING GATES
 
