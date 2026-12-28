@@ -29,6 +29,29 @@ function Star({ fill }: { fill: 'full' | 'half' | 'empty' }) {
   );
 }
 
+/** Trustpilot's plain green star, set beside its name. */
+export function TrustpilotMark({ size = 13 }: { size?: number }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} aria-hidden>
+      <path d={STAR_PATH} fill={TP_GREEN} />
+    </svg>
+  );
+}
+
+/** Five tiles drawn from the published score. */
+export function TrustpilotStars() {
+  const score = Number(TRUSTPILOT.score);
+  const whole = Math.floor(score);
+  const hasHalf = score % 1 >= 0.25 && score % 1 < 0.75;
+  return (
+    <span className="mkt-tp__stars" aria-hidden>
+      {Array.from({ length: 5 }, (_, i) => (
+        <Star key={i} fill={i < whole ? 'full' : i === whole && hasHalf ? 'half' : 'empty'} />
+      ))}
+    </span>
+  );
+}
+
 /**
  * The sourced TrustScore as a star row.
  *
@@ -44,15 +67,6 @@ export function TrustpilotScore({
   /** Mark, name and score only — no star row. Fits a narrow one-line strip. */
   brief?: boolean;
 }) {
-  const score = Number(TRUSTPILOT.score);
-  const whole = Math.floor(score);
-  const hasHalf = score % 1 >= 0.25 && score % 1 < 0.75;
-  const stars = Array.from({ length: 5 }, (_, i) => {
-    if (i < whole) return 'full' as const;
-    if (i === whole && hasHalf) return 'half' as const;
-    return 'empty' as const;
-  });
-
   if (brief) {
     return (
       <a
@@ -78,19 +92,13 @@ export function TrustpilotScore({
       target="_blank"
       rel="noopener noreferrer"
     >
-      <span className="mkt-tp__stars" aria-hidden>
-        {stars.map((fill, i) => (
-          <Star key={i} fill={fill} />
-        ))}
-      </span>
+      <TrustpilotStars />
       <span className="mkt-tp__score-text">
         {/* No "out of 5": the star row already says it, and spelling it out
             twice in one strip left no room for the review count. */}
         <b>{TRUSTPILOT.score}</b> on{' '}
         <span className="mkt-tp__word">
-          <svg viewBox="0 0 24 24" width="13" height="13" aria-hidden>
-            <path d={STAR_PATH} fill={TP_GREEN} />
-          </svg>
+          <TrustpilotMark />
           Trustpilot
         </span>
       </span>

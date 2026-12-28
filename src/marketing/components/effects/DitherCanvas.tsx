@@ -4,7 +4,7 @@ import { canDraw, join, leave, resize, ring, still, stir, wake, type FieldShape,
 
 type DitherCanvasProps = {
   tone: DitherTone;
-  /** corner: deep colour bottom-left. rise: dissolves towards the top. side: black on the left, light on the right (top to bottom on phones). */
+  /** corner: deep colour bottom-left. rise: dissolves towards the top. crown: rise, plus folds from the top corners around a light centre. side: black on the left, light on the right (top to bottom on phones). */
   shape?: FieldShape;
   /** The pointer drags the light with it. On unless switched off. */
   interactive?: boolean;
@@ -17,6 +17,11 @@ const toRgb = (tone: DitherTone) =>
 function resting(tone: DitherTone, shape: FieldShape): CSSProperties {
   const [a, b, c, d, e] = RAMPS[tone];
   if (shape === 'rise') return { background: `linear-gradient(180deg, transparent 8%, ${b} 45%, ${c} 72%, ${d})` };
+  if (shape === 'crown') {
+    return {
+      background: `radial-gradient(60% 34% at 50% 28%, transparent 45%, ${b}88), linear-gradient(180deg, transparent 20%, ${b} 52%, ${c} 76%, ${d})`,
+    };
+  }
   if (shape === 'side') return { background: `linear-gradient(90deg, ${a} 30%, ${c} 70%, ${d})` };
   return { background: `linear-gradient(35deg, ${e}, ${d} 30%, ${c} 68%, ${b})` };
 }

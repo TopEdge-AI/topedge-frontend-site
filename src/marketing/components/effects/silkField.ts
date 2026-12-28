@@ -9,7 +9,7 @@
  *   A slow machine is drawn smaller, and reduced motion gets one still frame.
  */
 
-export type FieldShape = 'corner' | 'rise' | 'side';
+export type FieldShape = 'corner' | 'rise' | 'side' | 'crown';
 
 const VERT = `#version 300 es
 in vec2 a; void main(){ gl_Position = vec4(a, 0., 1.); }`;
@@ -19,7 +19,7 @@ precision highp float;
 uniform vec2 size;      // CSS pixels
 uniform float scale;    // buffer pixels per CSS pixel
 uniform float t, seed, live;
-uniform int shape;      // 0 corner, 1 rise, 2 side
+uniform int shape;      // 0 corner, 1 rise, 2 side, 3 crown
 uniform vec3 ramp[5];
 uniform sampler2D flow; // rg push, b energy
 out vec4 outColor;
@@ -37,7 +37,18 @@ float silk(vec2 p){
   }
   return .5 + .33 * sin(p.x * 1.5 + p.y * .8) + .17 * sin(p.y * 1.9 - p.x * .6 + 1.3);
 }
+// Crown: rise, plus folds hanging from the top corners. 0 behind the headline, 1 out at the edges.
+float drape(vec2 px){
+  bool narrow = size.x < 640.;
+  vec2 reach = narrow ? vec2(size.x * .66, 330.) : vec2(min(size.x * .5, 760.), 330.);
+  float d = length((px - vec2(size.x * .5, narrow ? 370. : 345.)) / reach);
+  return smoothstep(.68, 1.22, d) * (1. - smoothstep(.45, .8, px.y / size.y));
+}
 float bias(vec2 uv, float h){
+  if (shape == 3) {
+    float y = clamp((uv.y - .16) / .84, 0., 1.);
+    return .06 + y * .6 + (h - .5) * (.3 + .4 * smoothstep(.35, .85, y)) + drape(uv * size) * (.3 + (h - .5) * .5);
+  }
   if (shape == 1) return .06 + uv.y * .6 + (h - .5) * (.3 + .4 * smoothstep(.35, .85, uv.y));
   if (shape == 2) {
     bool narrow = size.x < 640.;
@@ -72,7 +83,7 @@ void main(){
   vec3 n = normalize(vec3(-slope * .75, 1.));
   float lamp = dot(n, normalize(vec3(-.55, -.7, .75)));
   float shine = pow(clamp(dot(n, normalize(vec3(-.5, -.62, 1.35))), 0., 1.), 26.);
-  float body = shape == 1 ? smoothstep(.35, .85, uv.y) : shape == 2 ? smoothstep(.1, .5, v) : 1.;
+  float body = shape == 1 ? smoothstep(.35, .85, uv.y) : shape == 3 ? max(smoothstep(.45, .88, uv.y), drape(px) * .85) : shape == 2 ? smoothstep(.1, .5, v) : 1.;
   vec3 light = shape == 2 ? mix(ramp[3], ramp[4], .75) : mix(ramp[0], vec3(1.), .5);
   // Shade towards the deeper dye, never towards grey.
   float dark = clamp((.62 - lamp) * 1.5, 0., 1.) * body;
@@ -88,9 +99,11 @@ void main(){
   col = mix(col, ink, d * (.3 + .6 * heatM) * (shape == 2 ? smoothstep(.0, .25, v + heatM * .6) : 1.));
 
   float cover = 1.;
-  if (shape == 1) {
+  if (shape == 1 || shape == 3) {
+    float my = shape == 3 ? clamp((mu.y - .16) / .84, 0., 1.) : mu.y;
     // The top dissolves dot by dot, and the pointer can pull colour up into it.
-    float edge = mu.y * 2.1 + (hm - .5) * .62 * (1. - mu.y) - .14 + heatM * .6 * smoothstep(.1, .5, mu.y);
+    float edge = my * 2.1 + (hm - .5) * .62 * (1. - my) - .14 + heatM * .6 * smoothstep(.1, .5, my);
+    if (shape == 3) edge = max(edge, drape(mid) * 1.15 + (hm - .5) * .35 * drape(mid));
     float c = clamp(edge, 0., 1.); c = c * c * (3. - 2. * c);
     float R = cell * .62 * sqrt(c);
     float dots = 1. - smoothstep(R - aa, R + aa, r);
@@ -122,7 +135,7 @@ export type Surface = {
   dirty: boolean;
 };
 
-const SHAPES: Record<FieldShape, number> = { corner: 0, rise: 1, side: 2 };
+const SHAPES: Record<FieldShape, number> = { corner: 0, rise: 1, side: 2, crown: 3 };
 
 type Gpu = { gl: WebGL2RenderingContext; canvas: HTMLCanvasElement; u: Record<string, WebGLUniformLocation | null>; tex: WebGLTexture };
 

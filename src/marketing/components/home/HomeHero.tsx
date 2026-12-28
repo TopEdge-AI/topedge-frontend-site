@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom';
 import { COMPANY_SHOPIFY_APP_URL } from '../../legal/companyIdentity';
 import DitherCanvas from '../effects/DitherCanvas';
-import ProofBadges from '../ProofBadges';
 import BrandName from './BrandName';
 import HomeHeroVideo from './HomeHeroVideo';
+import HomeRatings from './HomeRatings';
 import HomeTrust from './HomeTrust';
 
 /**
@@ -15,7 +15,7 @@ export default function HomeHero() {
     <section className="hp-hero" data-section="home-hero">
       <div className="hp-hero__top">
         <div className="hp-hero__wash" aria-hidden>
-          <DitherCanvas tone="violet" shape="rise" interactive />
+          <DitherCanvas tone="violet" shape="crown" interactive />
         </div>
         <div className="hp-hero__copy">
           <h1 className="hp-hero__title">
@@ -44,7 +44,6 @@ export default function HomeHero() {
               Install on Shopify
             </a>
           </div>
-          <ProofBadges compact className="hp-hero__ratings" />
         </div>
         <div className="hp-hero__film">
           <HomeHeroVideo />
@@ -52,6 +51,7 @@ export default function HomeHero() {
       </div>
       <div className="hp-hero__trust">
         <HomeTrust />
+        <HomeRatings />
       </div>
     </section>
   );

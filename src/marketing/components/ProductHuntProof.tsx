@@ -28,7 +28,7 @@ export function ProductHuntMark({ size = 16 }: { size?: number }) {
   );
 }
 
-function Stars({ rating }: { rating: number }) {
+export function ProductHuntStars({ rating }: { rating: number }) {
   const whole = Math.floor(rating);
   const hasHalf = rating % 1 >= 0.25 && rating % 1 < 0.75;
   return (
@@ -136,7 +136,7 @@ export function ProductHuntBadge({
     >
       {rated ? (
         <>
-          <Stars rating={rating} />
+          <ProductHuntStars rating={rating} />
           <span className="mkt-ph__text">
             <b>{PRODUCT_HUNT.rating}</b> on{' '}
             <span className="mkt-ph__word">
@@ -189,7 +189,7 @@ export default function ProductHuntProof({
       <ul className="mkt-ph__list">
         {PRODUCT_HUNT_QUOTES.map((q) => (
           <li className="mkt-ph__item" key={q.author}>
-            {typeof q.rating === 'number' ? <Stars rating={q.rating} /> : null}
+            {typeof q.rating === 'number' ? <ProductHuntStars rating={q.rating} /> : null}
             <p className="mkt-ph__quote">{q.text}</p>
             <p className="mkt-ph__author">
               {q.author}

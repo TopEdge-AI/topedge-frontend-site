@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "baseline_id": 230,
+  "url": "https://topedgeai.com/",
+  "timestamp": "2026-12-28T06:23:22.479180+00:00",
+  "summary": {
+    "title": "WhatsApp App for Shopify India: Cart, COD & RTO | TopEdge AI",
+    "meta_description": "TopEdge AI is all-in-one D2C software for Shopify stores: WhatsApp, cart recover...",
+    "canonical": "https://topedgeai.com/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1": "Recover carts. Confirm COD orders. The WhatsApp app for Shopify India.",
+    "h2_count": 7,
+    "h3_count": 17,
+    "schema_count": 4,
+    "og_tag_count": 11,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "5fa61db9b7a7..."
+  }
+}
