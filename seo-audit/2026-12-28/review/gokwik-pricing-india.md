@@ -1,6 +1,8 @@
 # Review: /blog/gokwik-pricing-india (28 December 2026)
 
-Factual fix. Shopify App Store prices and ratings on this page were out of date. The page also gets one internal link today (link pass 1). 14-day rule: the last change was 2 December. Not signed: the owner reads the live page and signs.
+Approved, Moksh Patel, 29 Dec 2026, in chat ("Approve all five"). Recorded by Claude.
+
+Factual fix. Shopify App Store prices and ratings on this page were out of date. The page also gets one internal link today (link pass 1). 14-day rule: the last change was 2 December.
 
 - Live URL: https://topedgeai.com/blog/gokwik-pricing-india
 - Title and H1 (unchanged): GoKwik Pricing and Charges (2027): Checkout, Engage

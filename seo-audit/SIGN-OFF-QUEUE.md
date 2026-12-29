@@ -13,6 +13,8 @@ Rule (owner, 19 Dec 2026; replaces the old "revert after 48 hours" rule, which w
 
 **26 Dec 2026: row 64 approved.** The owner wrote in chat "Approve row 64", and Claude recorded it here and in the review file. It covers that row only and does not say that the page was opened and read. Waiting now (26 Dec): rows 62 and 63, both Tier 2.
 
+**29 Dec 2026: rows 65, 66, 67, 70 and 71 approved.** The owner wrote in chat "Approve all five", and Claude recorded it here and in each review file. It covers those five rows only and does not say that each page was opened and read. Waiting now (29 Dec): rows 62, 63, 68 and 69, all Tier 2.
+
 **Approved, but these facts still need an answer from the owner** (an approval cannot make them true):
 
 | Where | Question |
@@ -78,11 +80,11 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 59 | https://topedgeai.com/compare/updatrr | 2026-12-25 | `2026-12-25/review/updatrr.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: three cells corrected in Updatrr’s favour |
 | 60 | https://topedgeai.com/partners | 2026-12-25 | `2026-12-25/review/partners.md` | not checked | Approved, Moksh Patel, 25 Dec 2026 (chat) | Day 38: our own mistake: example commission now before GST, ₹677.80 not ₹799.80 |
 | 64 | https://topedgeai.com/blog/cod-rto-benchmark-india-2026 | 2026-12-26 | `2026-12-26/review/cod-rto-benchmark-india-2026.md` | 377 impressions, 4 clicks (28 days) | Approved, Moksh Patel, 26 Dec 2026 (chat) | Day 39: new title and H1, category table on ClickPost’s COD data, four wrong statements of ours corrected, one real screen, calculator block out |
-| 65 | https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy | 2026-12-28 | `2026-12-28/review/topedge-vs-wati-vs-interakt-vs-aisensy.md` | 59 impressions, 0 clicks (19 to 25 Dec) | Waiting | Day 41: the 3-way WATI and AiSensy board merged in; prices read 27 Dec |
-| 66 | https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify | 2026-12-28 | `2026-12-28/review/whatsapp-abandoned-cart-recovery-shopify.md` | 255 impressions, 1 click (28 days) | Waiting | Day 41: new description, one dashboard picture, one weekly habit, sources re-read |
-| 67 | https://topedgeai.com/blog/gokwik-pricing-india | 2026-12-28 | `2026-12-28/review/gokwik-pricing-india.md` | 712 impressions (28 days) | Waiting | Day 41: factual fix, App Store prices and ratings |
-| 70 | https://topedgeai.com/blog/zoko-alternative-shopify-india | 2026-12-29 | `2026-12-29/review/zoko-alternative-shopify-india.md` | 1127 impressions, 4 clicks (28 days) | Waiting | Day 42: prices re-read, two wrong facts fixed, Billing screen, new description and first sentence |
-| 71 | https://topedgeai.com/features/cod-confirmation | 2026-12-29 | `2026-12-29/review/cod-confirmation.md` | 98 impressions, 0 clicks (28 days) | Waiting | Day 42: title only |
+| 65 | https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy | 2026-12-28 | `2026-12-28/review/topedge-vs-wati-vs-interakt-vs-aisensy.md` | 59 impressions, 0 clicks (19 to 25 Dec) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 41: the 3-way WATI and AiSensy board merged in; prices read 27 Dec |
+| 66 | https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify | 2026-12-28 | `2026-12-28/review/whatsapp-abandoned-cart-recovery-shopify.md` | 255 impressions, 1 click (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 41: new description, one dashboard picture, one weekly habit, sources re-read |
+| 67 | https://topedgeai.com/blog/gokwik-pricing-india | 2026-12-28 | `2026-12-28/review/gokwik-pricing-india.md` | 712 impressions (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 41: factual fix, App Store prices and ratings |
+| 70 | https://topedgeai.com/blog/zoko-alternative-shopify-india | 2026-12-29 | `2026-12-29/review/zoko-alternative-shopify-india.md` | 1127 impressions, 4 clicks (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 42: prices re-read, two wrong facts fixed, Billing screen, new description and first sentence |
+| 71 | https://topedgeai.com/features/cod-confirmation | 2026-12-29 | `2026-12-29/review/cod-confirmation.md` | 98 impressions, 0 clicks (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 42: title only |
 
 ### Tier 2: quick batch clear
 

@@ -1,6 +1,8 @@
 # Review: /blog/zoko-alternative-shopify-india (29 December 2026)
 
-Facts re-read, one picture, a new description and first sentence. Last change was 3 December, so the 14-day rule passes. Not signed: the owner reads the live page and signs.
+Approved, Moksh Patel, 29 Dec 2026, in chat ("Approve all five"). Recorded by Claude.
+
+Facts re-read, one picture, a new description and first sentence. Last change was 3 December, so the 14-day rule passes.
 
 - Live URL: https://topedgeai.com/blog/zoko-alternative-shopify-india
 - Title (unchanged): Best Zoko Alternative for Shopify India (2027) | TopEdge AI

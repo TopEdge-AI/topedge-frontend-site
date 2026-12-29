@@ -1,6 +1,8 @@
 # Review: /compare/topedge-vs-wati-vs-interakt-vs-aisensy (built 27 December 2026, ships Monday 28 December 2026)
 
-The 3-way board /compare/topedge-vs-wati-vs-aisensy is merged into this page and redirects here. Owner, 27 December 2026, in chat: "Merge them. Move unique sections across, redirect the old address, ship in Monday's deploy". Not signed: the owner reads the live page and signs.
+Approved, Moksh Patel, 29 Dec 2026, in chat ("Approve all five"). Recorded by Claude.
+
+The 3-way board /compare/topedge-vs-wati-vs-aisensy is merged into this page and redirects here. Owner, 27 December 2026, in chat: "Merge them. Move unique sections across, redirect the old address, ship in Monday's deploy".
 
 - Live URL after the deploy: https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy
 - Title (unchanged): TopEdge AI vs WATI vs Interakt vs AiSensy (2027)

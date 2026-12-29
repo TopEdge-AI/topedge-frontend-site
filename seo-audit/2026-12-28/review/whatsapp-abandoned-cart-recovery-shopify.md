@@ -1,6 +1,8 @@
 # Review: /blog/whatsapp-abandoned-cart-recovery-shopify (28 December 2026)
 
-Fix page for Day 41. Named fault: position 4.1 and 66 impressions for "how to automate whatsapp abandoned cart reminders on shopify without getting banned" with 0 clicks, and no picture in the article. Last real rewrite: 5 December (23 days ago). The edits of 21 and 22 December were factual only, so the 14-day rule is met. Not signed: the owner reads the live page and signs.
+Approved, Moksh Patel, 29 Dec 2026, in chat ("Approve all five"). Recorded by Claude.
+
+Fix page for Day 41. Named fault: position 4.1 and 66 impressions for "how to automate whatsapp abandoned cart reminders on shopify without getting banned" with 0 clicks, and no picture in the article. Last real rewrite: 5 December (23 days ago). The edits of 21 and 22 December were factual only, so the 14-day rule is met.
 
 - Live URL: https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify
 - Title (unchanged): WhatsApp Abandoned Cart Recovery: Shopify India

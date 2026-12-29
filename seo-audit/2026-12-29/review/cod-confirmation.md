@@ -1,6 +1,8 @@
 # Review: /features/cod-confirmation (29 December 2026)
 
-Title only, as the plan row says (CTR sprint 1). Nothing else on the page changed. Not signed: the owner reads the live page and signs.
+Approved, Moksh Patel, 29 Dec 2026, in chat ("Approve all five"). Recorded by Claude.
+
+Title only, as the plan row says (CTR sprint 1). Nothing else on the page changed.
 
 - Live URL: https://topedgeai.com/features/cod-confirmation
 - Title was: Shopify COD App: Confirm COD Orders on WhatsApp | TopEdge AI
