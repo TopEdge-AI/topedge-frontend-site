@@ -2,7 +2,7 @@
 
 Every main search we target has exactly one owner page. Other pages may mention the topic, but they link to the owner with the owner's words as anchor text. They never use the owner's query in their own title, H1, slug or first sentence.
 
-Read before every New page (DAILY-PROMPT 11b D3 and 12 step 7a). Add a row the day a new page ships. Rows added 19 Dec 2026 (foundation audit) cover groups that had no owner. Known conflicts still open for the owner: /features/cod-confirmation is titled "Shopify COD App" (best-cod-app owns that), /whatsapp-abandoned-cart-recovery-app carries both cart owners' words, /tools/best-whatsapp-tool-for-shopify has "best" in its H1. The 3-way AiSensy/WATI board was merged into the 4-way (live 28 Dec 2026). Evidence: Search Console query x page, 16 Sep to 16 Dec 2026 (`seo-audit/2026-12-19/CANNIBALIZATION.md`).
+Read before every New page (DAILY-PROMPT 11b D3 and 12 step 7a). Add a row the day a new page ships. Rows added 19 Dec 2026 (foundation audit) cover groups that had no owner. Known conflicts still open for the owner: /features/cod-confirmation still says "Shopify COD app" in its H1 and description (best-cod-app owns that; the title was changed to "WhatsApp COD Order Confirmation for Shopify" on 29 Dec 2026), /whatsapp-abandoned-cart-recovery-app carries both cart owners' words, /tools/best-whatsapp-tool-for-shopify has "best" in its H1. The 3-way AiSensy/WATI board was merged into the 4-way (live 28 Dec 2026). Evidence: Search Console query x page, 16 Sep to 16 Dec 2026 (`seo-audit/2026-12-19/CANNIBALIZATION.md`).
 
 | Main search (and close variants) | Owner page | Pages that must only link to it |
 |---|---|---|

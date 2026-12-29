@@ -1980,7 +1980,7 @@ export const PRODUCT_PAGES: Record<ProductPageId, ProductPage> = {
           'COD confirmation is on every TopEdge AI plan, from ₹1,999 a month including GST on the website or $19 a month on the Shopify App Store. Meta bills its own message fee on your Meta account at 0% TopEdge AI markup: a confirmation is a utility template at ₹0.1150 per delivered message in India, so confirming 500 COD orders costs ₹57.50.',
       },
     ],
-    seoTitle: 'Shopify COD App: Confirm COD Orders on WhatsApp | TopEdge AI',
+    seoTitle: 'WhatsApp COD Order Confirmation for Shopify | TopEdge AI',
     seoDescription:
       'Shopify COD app that confirms every cash on delivery order on WhatsApp before dispatch, at ₹0.115 a message against ₹180 to ₹240 lost per RTO.',
     keywords:

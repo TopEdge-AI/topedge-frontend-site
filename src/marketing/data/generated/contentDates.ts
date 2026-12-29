@@ -8,7 +8,7 @@ export const CONTENT_DATES = {
   /** Last edit of 3-way compare page (+ feature matrix). */
   compareThreeWay: '2026-12-27',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-28',
+  blogPosts: '2026-12-29',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-23',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -26,7 +26,7 @@ export const BLOG_DATES_BY_SLUG = {
   "how-to-reduce-rto-with-whatsapp-cod-confirmation": "2026-11-26",
   "what-is-ecommerce-automation-shopify-whatsapp": "2026-10-21",
   "ai-whatsapp-chatbot-for-shopify-india": "2026-12-23",
-  "zoko-alternative-shopify-india": "2026-12-03",
+  "zoko-alternative-shopify-india": "2026-12-29",
   "getgabs-alternative-shopify-whatsapp": "2026-12-22",
   "kanal-whatsapp-alternative-shopify": "2026-12-22",
   "how-to-choose-whatsapp-app-shopify-app-store": "2026-12-25",

@@ -32,11 +32,11 @@ function inRepo(path) {
   return common !== '' && resolve(common) === join(REPO, '.git');
 }
 
-/** Files not yet read from first to last line. Rule files count only after the last summary. */
+/** Files not yet read from first to last line. Reads count only after the last summary (the blog SOP too since 29 Dec 2026, E23). */
 function unread(wanted) {
   const seen = new Map();
   for (const line of readFileSync(input.transcript_path, 'utf8').split('\n')) {
-    if (line.includes('"subtype":"compact_boundary"')) { for (const r of RULES) seen.delete(r); continue; }
+    if (line.includes('"subtype":"compact_boundary"')) { seen.clear(); continue; }
     if (!line.includes('"toolUseResult":{"type":"text","file"')) continue;
     const d = JSON.parse(line);
     const f = d.toolUseResult.file;
@@ -87,7 +87,8 @@ if (event === 'SessionStart') {
   // A folder given as a shell variable cannot be resolved here, so it counts as this repo.
   const unknown = where.includes('$');
   if (!unknown && !inRepo(where)) process.exit(0);
-  requireRead(RULES);
+  // A script that writes and names the blog post data needs the SOP, as an Edit there does (E23).
+  requireRead(writes >= 0 && /src\/data\/blog/.test(raw) ? [...RULES, realpathSync(SOP)] : RULES);
   if (push < 0) process.exit(0);
   if (!/update-pricing/.test(raw) && git(unknown ? REPO : where, 'branch', '--show-current') !== 'update-pricing') process.exit(0);
   if (commit >= 0) block('Blocked by the SEO guard: commit first, then push in its own call, so the day gate can check exactly what is pushed.');

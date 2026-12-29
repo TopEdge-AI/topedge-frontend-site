@@ -81,6 +81,8 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 65 | https://topedgeai.com/compare/topedge-vs-wati-vs-interakt-vs-aisensy | 2026-12-28 | `2026-12-28/review/topedge-vs-wati-vs-interakt-vs-aisensy.md` | 59 impressions, 0 clicks (19 to 25 Dec) | Waiting | Day 41: the 3-way WATI and AiSensy board merged in; prices read 27 Dec |
 | 66 | https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify | 2026-12-28 | `2026-12-28/review/whatsapp-abandoned-cart-recovery-shopify.md` | 255 impressions, 1 click (28 days) | Waiting | Day 41: new description, one dashboard picture, one weekly habit, sources re-read |
 | 67 | https://topedgeai.com/blog/gokwik-pricing-india | 2026-12-28 | `2026-12-28/review/gokwik-pricing-india.md` | 712 impressions (28 days) | Waiting | Day 41: factual fix, App Store prices and ratings |
+| 70 | https://topedgeai.com/blog/zoko-alternative-shopify-india | 2026-12-29 | `2026-12-29/review/zoko-alternative-shopify-india.md` | 1127 impressions, 4 clicks (28 days) | Waiting | Day 42: prices re-read, two wrong facts fixed, Billing screen, new description and first sentence |
+| 71 | https://topedgeai.com/features/cod-confirmation | 2026-12-29 | `2026-12-29/review/cod-confirmation.md` | 98 impressions, 0 clicks (28 days) | Waiting | Day 42: title only |
 
 ### Tier 2: quick batch clear
 
