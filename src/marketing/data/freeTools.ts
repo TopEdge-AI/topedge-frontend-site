@@ -17,7 +17,7 @@ export const FREE_TOOLS: FreeTool[] = [
   {
     slug: 'best-whatsapp-tool-for-shopify',
     href: '/tools/best-whatsapp-tool-for-shopify',
-    title: 'Find the best WhatsApp tool for your store',
+    title: 'Find the right WhatsApp tool for your store',
     short: 'WhatsApp tool finder',
     body: 'Answer six questions and get an honest shortlist of TopEdge AI, WATI, Interakt, AiSensy and Bitespeed, with the reasons.',
     tag: '2-minute quiz',

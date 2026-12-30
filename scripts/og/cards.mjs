@@ -115,8 +115,8 @@ export const CARDS = [
   // ── Free tools ───────────────────────────────────────────────────────────────
   { key: 'tools', paths: ['/tools'], layout: 'wide', tone: 'wwhite', tag: 'Free tools', l1: 'Free tools for', l2: '{shp} stores', emoji: '🧮',
     visual: BAND('stats'), alt: 'Free TopEdge AI tools for Shopify stores: tool finder, RTO and cart recovery calculators, link generator' },
-  { key: 'tool-finder', paths: ['/tools/best-whatsapp-tool-for-shopify'], layout: 'wide', tone: 'wwhite', tag: 'Free tool', l1: 'Find the best {wa}', l2: 'tool for your store', emoji: '🔍',
-    visual: BAND('why'), alt: 'Find the best WhatsApp tool for your Shopify store, a free TopEdge AI quiz' },
+  { key: 'tool-finder', paths: ['/tools/best-whatsapp-tool-for-shopify'], layout: 'wide', tone: 'wwhite', tag: 'Free tool', l1: 'Find the right {wa}', l2: 'tool for your store', emoji: '🔍',
+    visual: BAND('why'), alt: 'Find the right WhatsApp tool for your Shopify store, a free TopEdge AI quiz' },
   { key: 'tool-rto', paths: ['/tools/rto-cost-calculator'], layout: 'wide', tone: 'wwhite', tag: 'Free tool', l1: 'What RTO really', l2: 'costs your store', emoji: '🚚',
     visual: BAND('stats'), alt: 'Free RTO cost calculator for Shopify stores by TopEdge AI' },
   { key: 'tool-cart', paths: ['/tools/cart-recovery-calculator'], layout: 'wide', tag: 'Free tool', l1: 'What cart recovery', l2: 'could bring back', emoji: '🛒',

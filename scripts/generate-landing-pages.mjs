@@ -1349,7 +1349,7 @@ const CART = {
   hero: {
     lead: 'WhatsApp Abandoned Cart ',
     mark: 'Recovery App',
-    sub: 'Three timed WhatsApp reminders for every abandoned Shopify checkout, cancelled the moment the shopper buys. Built for Indian D2C brands.',
+    sub: 'Install it on Shopify and shoppers who leave checkout get up to three timed WhatsApp reminders, cancelled the moment they buy. Built for Indian D2C brands.',
   },
   film: {
     lg: homeFilm('cart').lg,
@@ -1737,7 +1737,7 @@ const PAGES = [
     index: true,
     title: 'WhatsApp Abandoned Cart Recovery App for Shopify',
     description:
-      'WhatsApp abandoned cart recovery app for Shopify India: 3 reminders at 25 min, 4 h and 36 h, stopped on purchase, ₹0.8631 per message at Meta’s rate.',
+      'WhatsApp abandoned cart recovery app for Shopify. Install it to send 3 timed reminders, stopped on purchase, at Meta’s ₹0.8631 each. 14-day free trial.',
     name: 'WhatsApp Abandoned Cart Recovery App for Shopify',
     hero: CART.hero,
     variants: {},

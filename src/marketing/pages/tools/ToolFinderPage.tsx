@@ -99,14 +99,14 @@ export default function ToolFinderPage() {
       <MarketingSEO
         title={TITLE}
         description={DESCRIPTION}
-        keywords="best WhatsApp tool for Shopify, best WhatsApp API for Shopify India, WATI vs Interakt vs AiSensy, WhatsApp marketing tool Shopify, cart recovery app Shopify India, COD confirmation app"
+        keywords="WhatsApp tool for Shopify, WhatsApp tool finder, WATI vs Interakt vs AiSensy, WhatsApp marketing tool Shopify, cart recovery app Shopify India, COD confirmation app"
         path={PATH}
         noSuffix
         faqSchema={FAQS}
         jsonLd={[
           organizationJsonLd(),
           softwareApplicationJsonLd(),
-          webPageJsonLd({ name: 'Find the best WhatsApp tool for your Shopify store', description: DESCRIPTION, path: PATH }),
+          webPageJsonLd({ name: 'Find the right WhatsApp tool for your Shopify store', description: DESCRIPTION, path: PATH }),
           breadcrumbJsonLd([
             { name: 'Home', path: '/' },
             { name: 'Free tools', path: '/tools' },
@@ -118,8 +118,8 @@ export default function ToolFinderPage() {
         <div className="fx-shell">
           <ToolHero
             crumbs={[{ name: 'Free tools', to: '/tools' }, { name: 'WhatsApp tool finder' }]}
-            title="Help me find the best WhatsApp tool for my Shopify store"
-            accent="best WhatsApp tool"
+            title="Help me find the right WhatsApp tool for my Shopify store"
+            accent="right WhatsApp tool"
             subtitle="A six-question quiz on which WhatsApp tool fits your Shopify store. You get a ranked shortlist, the reasons, and where each tool falls short."
           />
 
@@ -139,6 +139,7 @@ export default function ToolFinderPage() {
                 { label: 'TopEdge AI vs AiSensy', href: '/compare/aisensy' },
                 { label: 'TopEdge AI vs Bitespeed', href: '/compare/bitespeed' },
                 { label: '4-way comparison', href: '/compare/topedge-vs-wati-vs-interakt-vs-aisensy' },
+                { label: 'Best WhatsApp apps for Shopify', href: '/blog/best-whatsapp-apps-for-shopify' },
               ].map((r) => (
                 <li key={r.href}>
                   <Link to={r.href} className="fx-link">

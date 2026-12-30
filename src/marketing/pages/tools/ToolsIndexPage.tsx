@@ -23,7 +23,7 @@ export default function ToolsIndexPage() {
       <MarketingSEO
         title="Free Tools for Shopify Stores in India | TopEdge AI"
         description={DESCRIPTION}
-        keywords="free Shopify tools, RTO calculator, cart recovery calculator, WhatsApp link generator, best WhatsApp tool for Shopify, ecommerce tools India"
+        keywords="free Shopify tools, RTO calculator, cart recovery calculator, WhatsApp link generator, WhatsApp tool for Shopify, ecommerce tools India"
         path={TOOLS_PATH}
         noSuffix
         jsonLd={[

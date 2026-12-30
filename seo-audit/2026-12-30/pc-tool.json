@@ -1,0 +1,116 @@
+{
+  "url": "https://topedgeai.com/tools/best-whatsapp-tool-for-shopify",
+  "source": "file",
+  "status_code": null,
+  "headers_available": false,
+  "facts": {
+    "title": "Which WhatsApp Tool for Shopify? Free 2-Minute Quiz",
+    "title_length": 51,
+    "title_count": 1,
+    "meta_description": "Answer six questions and get an honest shortlist of WhatsApp tools for your Shopify store: TopEdge AI, WATI, Interakt, AiSensy and Bitespeed.",
+    "meta_description_length": 141,
+    "h1": [
+      "Help me find the right WhatsApp tool for my Shopify store"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://topedgeai.com/tools/best-whatsapp-tool-for-shopify",
+    "canonical_status": "self",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 2,
+    "lang": "en-IN",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": null,
+    "has_viewport": true,
+    "images": {
+      "total": 10,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 110,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 58,
+      "query_params": []
+    },
+    "html_bytes": 147468,
+    "dom": {
+      "nodes": 833,
+      "max_depth": 21,
+      "max_children": 68,
+      "widest_element": "head"
+    },
+    "open_graph": {
+      "og:type": "website",
+      "og:site_name": "TopEdge AI",
+      "og:locale": "en_IN",
+      "og:url": "https://topedgeai.com/tools/best-whatsapp-tool-for-shopify",
+      "og:title": "Which WhatsApp Tool for Shopify? Free 2-Minute Quiz",
+      "og:description": "Answer six questions and get an honest shortlist of WhatsApp tools for your Shopify store: TopEdge AI, WATI, Interakt, AiSensy and Bitespeed.",
+      "og:image": "https://topedgeai.com/share/tool-finder.jpg",
+      "og:image:alt": "Find the right WhatsApp tool for your Shopify store, a free TopEdge AI quiz",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/jpeg"
+    },
+    "jsonld_blocks": 5,
+    "jsonld_invalid": 0,
+    "word_count": 774,
+    "words_measured": true,
+    "title_relevance": 0.83,
+    "description_relevance": 0.86
+  },
+  "findings": [
+    {
+      "id": "wide-dom-node",
+      "severity": "Low",
+      "message": "One element has more than 60 direct children, which is slow to lay out (Lighthouse guidance).",
+      "evidence": "<head> has 68 direct children"
+    }
+  ],
+  "not_checked": [
+    {
+      "id": "noindex-header",
+      "reason": "no response headers were supplied"
+    },
+    {
+      "id": "charset-mismatch",
+      "reason": "no response headers were supplied"
+    }
+  ],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 0,
+    "Low": 1,
+    "total": 1,
+    "checks_run": 45
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2026-12-30",
+ "results": [
+  {
+   "route": "/tools/best-whatsapp-tool-for-shopify",
+   "hard": [
+    "h1: \"Help me find the best WhatsApp tool for my Shopify store\" → \"Help me find the right WhatsApp tool for my Shopify store\""
+   ],
+   "soft": [],
+   "words": [
+    758,
+    763
+   ]
+  },
+  {
+   "route": "/whatsapp-abandoned-cart-recovery-app",
+   "hard": [
+    "description: \"WhatsApp abandoned cart recovery app for Shopify India: 3 reminders at 25 min, 4 h and 36 h, stopped on purchase, ₹0.8631 per message at Meta’s rate.\" → \"WhatsApp abandoned cart recovery app for Shopify. Install it to send 3 timed reminders, stopped on purchase, at Meta’s ₹0.8631 each. 14-day free trial.\""
+   ],
+   "soft": [],
+   "words": [
+    1262,
+    1262
+   ]
+  }
+ ]
+}

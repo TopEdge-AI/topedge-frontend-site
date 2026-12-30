@@ -85,6 +85,7 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 67 | https://topedgeai.com/blog/gokwik-pricing-india | 2026-12-28 | `2026-12-28/review/gokwik-pricing-india.md` | 712 impressions (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 41: factual fix, App Store prices and ratings |
 | 70 | https://topedgeai.com/blog/zoko-alternative-shopify-india | 2026-12-29 | `2026-12-29/review/zoko-alternative-shopify-india.md` | 1127 impressions, 4 clicks (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 42: prices re-read, two wrong facts fixed, Billing screen, new description and first sentence |
 | 71 | https://topedgeai.com/features/cod-confirmation | 2026-12-29 | `2026-12-29/review/cod-confirmation.md` | 98 impressions, 0 clicks (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 42: title only |
+| 72 | https://topedgeai.com/whatsapp-abandoned-cart-recovery-app | 2026-12-30 | `2026-12-30/review/whatsapp-abandoned-cart-recovery-app.md` | 37 impressions, 0 clicks (28 days) | Waiting | Day 43: description and sub-line to app-install wording, Shopify facts re-read |
 
 ### Tier 2: quick batch clear
 
@@ -108,3 +109,4 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 63 | https://topedgeai.com/docs and its 37 pages (listed in the file) | 2026-12-25 | `2026-12-25/review/docs-rewrite.md` | not checked | Waiting | Full rewrite with new screenshots. Live since the evening of 25 Dec (7f2c6cd, d27ebde); this row said "not live yet" until 26 Dec |
 | 68 | https://topedgeai.com/compare/alternatives and 6 posts (listed in the file) | 2026-12-28 | `2026-12-28/review/link-pass-and-small-fixes.md` | not checked | Waiting | Day 41: 5 internal links, 2 wording fixes, brand name on login and signup |
 | 69 | https://topedgeai.com/ | 2026-12-28 | `2026-12-28/review/home.md` | not checked | Waiting | Second deploy, asked for in chat: ratings moved to the logo row, faster logos, purple at the hero top; no words changed |
+| 73 | https://topedgeai.com/tools/best-whatsapp-tool-for-shopify | 2026-12-30 | `2026-12-30/review/best-whatsapp-tool-for-shopify.md` | 9 impressions, 0 clicks (28 days) | Waiting | Day 43: "best" to "right" in the H1, card and share picture; one link to the best-apps post |
