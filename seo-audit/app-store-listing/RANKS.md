@@ -36,3 +36,6 @@
 | 2026-12-30 | whatsapp | not on page 1 | 1,404 apps, 28 cards with 4 ads (WhatsApp, KwikEngage 4.8 (330), Updatrr 4.9 (54), Zoko 4.9 (494)); organic top 3 WhatsApp 4.4 (1,052), Dondy 4.9 (832), EAZE 4.8 (134) |
 | 2026-12-30 | cod confirmation | not on page 1 | 7,091 apps, 28 cards with 4 ads (TxtCart, OrbitX, WASP, Socialwidget); organic top 3 Courierify 5.0 (66), Callnod 5.0 (10), Wa 4.7 (65); OrderPilot, AiSensy 4.1 (54) on it |
 | 2026-12-30 | abandoned cart whatsapp | not on page 1 | 6,049 apps, 28 cards with 4 ads (CheckoutShield, Bulk Order Form, Zapfy, WiseReviews); organic top 3 CA 5.0 (91), DoubleTick 3.0 (2), AR 5.0 (3); Uppush, Wiz AI 5.0 (240), WhatsApp on it |
+| 2026-12-31 | whatsapp | not on page 1 | 1,410 apps |
+| 2026-12-31 | cod confirmation | not on page 1 | 7,140 apps |
+| 2026-12-31 | abandoned cart whatsapp | not on page 1 | 6,062 apps |

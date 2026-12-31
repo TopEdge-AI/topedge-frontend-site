@@ -13,17 +13,17 @@ import '../styles/proof-wall.css';
  */
 
 type Card =
-  | { kind: 'quote'; text: string; name: string; role?: string; source?: 'trustpilot' | 'productHunt'; logo?: string }
-  | { kind: 'logo'; name: string; src: string };
+  | { kind: 'quote'; text: string; name: string; role?: string; source?: 'trustpilot' | 'productHunt'; logo?: string; logoW?: number }
+  | { kind: 'logo'; name: string; src: string; w: number; h: number };
 
 const STAR = 'M12 1.6l3.1 7.2 7.8.6-5.9 5.1 1.8 7.6L12 18l-6.8 4.1 1.8-7.6L1.1 9.4l7.8-.6z';
 
 /** Every brand logo on the site, then the merchants who are only on this wall. */
 const LOGOS = [
-  ...trustBrands.map((b) => ({ name: b.name, src: b.src })),
-  { name: 'ajeeb', src: '/trust/ajeeb-black.png' },
-  { name: 'Ecom', src: '/trust/ecom-black.png' },
-  { name: 'Oleez Online', src: '/trust/oleez-black.png' },
+  ...trustBrands.map((b) => ({ name: b.name, src: b.src, w: b.w, h: 112 })),
+  { name: 'ajeeb', src: '/trust/ajeeb-black.png', w: 177, h: 96 },
+  { name: 'Ecom', src: '/trust/ecom-black.png', w: 100, h: 96 },
+  { name: 'Oleez Online', src: '/trust/oleez-black.png', w: 291, h: 96 },
 ];
 
 const HEIGHT = (c: Card) => (c.kind === 'logo' ? 120 : 130 + c.text.length * 0.78);
@@ -36,6 +36,7 @@ function quotes(): Card[] {
       name: s.person,
       role: s.role,
       logo: trustBrands.find((b) => b.name === s.name)?.src,
+      logoW: trustBrands.find((b) => b.name === s.name)?.w,
     })),
     ...TRUSTPILOT_QUOTES.map((q) => ({ kind: 'quote' as const, text: q.text, name: q.author, source: 'trustpilot' as const })),
     ...raw.reviews.map((r) => ({
@@ -78,7 +79,7 @@ function Face({ card }: { card: Card }) {
   if (card.kind === 'logo') {
     return (
       <div className="pw-card pw-card--logo">
-        <img src={card.src} alt={card.name} loading="lazy" decoding="async" />
+        <img src={card.src} alt={card.name} width={card.w} height={card.h} loading="lazy" decoding="async" />
       </div>
     );
   }
@@ -91,7 +92,7 @@ function Face({ card }: { card: Card }) {
           {card.role ? <span>{card.role}</span> : null}
           {card.source ? <span>{card.source === 'trustpilot' ? 'on Trustpilot' : 'on Product Hunt'}</span> : null}
         </span>
-        {card.logo ? <img className="pw-from" src={card.logo} alt="" aria-hidden="true" loading="lazy" decoding="async" /> : null}
+        {card.logo ? <img className="pw-from" src={card.logo} alt="" aria-hidden="true" width={card.logoW} height={112} loading="lazy" decoding="async" /> : null}
         {card.source === 'productHunt' ? <ProductHuntMark size={26} /> : null}
         {card.source === 'trustpilot' ? (
           <svg viewBox="0 0 24 24" width={26} height={26} aria-hidden>

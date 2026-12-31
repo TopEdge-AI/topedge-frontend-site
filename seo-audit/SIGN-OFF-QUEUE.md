@@ -86,6 +86,7 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 70 | https://topedgeai.com/blog/zoko-alternative-shopify-india | 2026-12-29 | `2026-12-29/review/zoko-alternative-shopify-india.md` | 1127 impressions, 4 clicks (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 42: prices re-read, two wrong facts fixed, Billing screen, new description and first sentence |
 | 71 | https://topedgeai.com/features/cod-confirmation | 2026-12-29 | `2026-12-29/review/cod-confirmation.md` | 98 impressions, 0 clicks (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 42: title only |
 | 72 | https://topedgeai.com/whatsapp-abandoned-cart-recovery-app | 2026-12-30 | `2026-12-30/review/whatsapp-abandoned-cart-recovery-app.md` | 37 impressions, 0 clicks (28 days) | Waiting | Day 43: description and sub-line to app-install wording, Shopify facts re-read |
+| 74 | https://topedgeai.com/blog/best-shopify-order-tracking-app | 2026-12-31 | `2026-12-31/review/best-shopify-order-tracking-app.md` | 0 clicks, 59 impressions @ 7.9 (28 days) | Waiting | Day 44: TopEdge AI moved out of the ranking into its own disclosed section, all rival prices re-read, 7 picks to 6 |
 
 ### Tier 2: quick batch clear
 

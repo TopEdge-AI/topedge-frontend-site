@@ -89,3 +89,28 @@ Google does not penalise AI use. It names rewording and obfuscation at scale as 
 If the January update starts, all ranking edits stop until 7 days after it ends.
 
 Unchanged: no rewrite for Zoko; short searches past position 25 need links and App Store reviews; the off-target decision waits for the January update.
+
+## 9. Completed on 31 December 2026
+The owner asked to check this audit and finish it. What was open, and where it stands now.
+
+| Open item | Result | Severity |
+|---|---|---|
+| Ahrefs | Still not available: the plan gives 0 units. No figure is used | Data gap |
+| PageSpeed and CrUX | Still blocked by the daily quota. Measured in Chrome on this computer with a slow-phone profile instead (`seo-audit/tools/lab-check.mjs`). One machine, not real visitors | Data gap |
+| Images without width and height | Fixed for the review-wall logos on home, pricing and customers. Left: 3 badges on /customers (an edit would move that page's date) and the logos on the landing pages (size budget; shift measured there 0.0014 to 0.003) | Low |
+| First image lazy loaded on 4 landing pages | No fix needed: those images sit 1,312 to 10,981 px down the page | None |
+| Hidden text through stylesheets | 8 pages read, 2 to 32 hidden pieces each. The first 7 on each page are labels, closed tabs and plan switches. No keyword text in those; the rest were counted, not all read | None found |
+| Google's copy of our pages | 8 buyer pages inspected: all indexed, right canonical. Interakt pricing was last read on 15 December, so Google still has not seen the 17 December version | Watch |
+| Order tracking post ranked our own app first outside our category | Fixed today (Day 44) | Medium |
+
+**New findings**
+| Finding | Severity | Fix | Measured |
+|---|---|---|---|
+| /whatsapp-app-for-shopify: the headline jumps 36 px about 3.4 seconds into a slow load. Layout shift 0.1866 on both slow runs (good is 0.1 or less), 0.0074 on a fast one. Cause not proven | Medium | It is a hero, so nothing changes without the owner's yes | Lab, 31 Dec |
+| The site says "8 Trustpilot reviews"; Trustpilot shows 9 | Low | One number in `socialProof.json`, with the 2 January deploy | Browser, 31 Dec |
+
+Readings that did not repeat, so they are not findings: /customers 19.2 s then 3.3 s, shift 0.1658 then 0.002; the cart app page shift 0.1662 then 0.007. The cart app page also went the other way on load time, 3.2 s then 17.9 s, so its slow-phone time is not known.
+
+Lab load time (LCP), slow phone, single runs: home 2.1 s, pricing 3.0, order tracking post 2.8, RTO page 2.9, order notifications 3.3, /whatsapp-app-for-shopify 3.5 and 4.1. Google calls 2.5 s or less good, for real visitors.
+
+Section 8 is still not applied. It waits for the owner.

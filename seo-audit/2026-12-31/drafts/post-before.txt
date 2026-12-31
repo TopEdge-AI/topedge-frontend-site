@@ -1,0 +1,274 @@
+
+
+Direct answer
+
+The best Shopify order tracking app for Indian stores is TopEdge AI. It sends the order placed, shipped and delivered updates on WhatsApp, with a tracking button, from ₹1,999 a month. Meta charges ₹0.1150 per update at 0% markup, so 500 orders cost ₹172.50 in messages. For a branded tracking page on your store, add CWILL (4.9 from 3,229 reviews) or Track123 (4.9 from 1,763). Checked on 17 December 2026.
+
+TopEdge AI is our own app, and it is first on this list. It is not a tracking page, and we say below which page app to pair it with. For the messages themselves, see Shopify WhatsApp order notifications.
+
+What is the best app to track Shopify orders?
+
+For most Indian Shopify brands, TopEdge AI, because the update reaches the buyer on WhatsApp without them opening your site. Order tracking apps do one of two jobs, and the best stores cover both.
+
+Push the status to the buyer: a message when the order ships and when it is delivered.
+
+Give the buyer a page to check: a branded tracking page on your store, with the courier’s live events.
+
+Most lists that rank for this search compare page apps. None of the four we read on 17 December 2026 names an Indian courier or prices an app in rupees. The table does both.
+
+#
+App
+What it does
+Best for
+Entry price
+Rating
+
+1
+TopEdge AI (ours)
+WhatsApp updates: placed, shipped, delivered
+Best overall for Indian COD-heavy stores
+₹1,999 a month incl. GST, or $19 on the App Store
+4.3 Trustpilot (8), 5.0 Product Hunt (8)
+
+2
+CWILL Order Tracking
+Branded tracking page, shipping notifications
+A tracking page on your store
+Free to 20 orders; Essential ₹1,012.14 a month
+4.9 (3,229)
+
+3
+Track123
+Branded tracking page, order lookup
+The largest free plan
+Free to 50 orders; Growth ₹828.11 a month
+4.9 (1,763)
+
+4
+17TRACK
+Tracking page across 3,600+ carriers
+Many carriers and dropshipping
+Free to 50 shipments; Basic ₹828.11 a month
+4.9 (4,681)
+
+5
+AfterShip
+Tracking, returns and shipping as separate products
+Tracking and returns from one vendor
+Free to 50 shipments; Tracking from ₹1,012.14 a month
+4.6 (1,535)
+
+6
+ClickPost
+Multi-courier shipping, tracking, failed deliveries
+Large brands on several Indian couriers
+Custom quote
+Not on the App Store
+
+7
+Shop
+Shopify’s shopper app
+A free option for your buyers
+Free
+50M+ downloads on Google Play
+
+Plans, ratings and review counts from each app’s Shopify App Store listing, checked 17 December 2026 from India. Rupee figures are Shopify’s estimates at 1 INR = 0.0109 USD; the apps bill in US dollars. TopEdge AI joined the App Store on 30 September 2026 and has no App Store reviews yet, so its row shows Trustpilot and Product Hunt, checked the same day. ClickPost from its own site.
+
+Tracking page or WhatsApp updates: which does an Indian store need?
+
+Start with updates. A page only works when the buyer comes looking, and a buyer who has to come looking is already asking “where is my order?”.
+
+WhatsApp updates
+Tracking page
+
+Who starts it
+You, when Shopify marks the order shipped or delivered
+The buyer, when they visit your store
+
+What it needs
+A phone number on the order and an approved utility template
+A tracking number on the fulfilment and a page on your theme
+
+What it costs per order
+₹0.1150 per message to Meta, so ₹0.345 for three
+Plan fee by orders a month
+
+Who sends it here
+TopEdge AI
+CWILL, Track123, 17TRACK, AfterShip, ClickPost
+
+On a COD order there is one more reason to message. A buyer who knows the parcel is coming can plan to be home with the cash. Our guide to reducing RTO with WhatsApp covers the confirmation step that comes before dispatch.
+
+1. TopEdge AI: Best overall order tracking app for Indian Shopify brands
+
+TopEdge AI is our own app. It is all-in-one D2C software for Shopify stores, built as one suite. Its order updates run as one WhatsApp journey per stage, order placed, shipped and delivered, each an approved utility template with an image header and a tracking button. Shopify’s order and fulfilment events start them, as our order status updates guide shows.
+
+The Orders screen in TopEdge AI, shown with sample orders. Each row carries its fulfilment and delivery status, and opening an order lists every WhatsApp message sent for it.
+
+When your team marks an order out for delivery or delivered in TopEdge AI, that status is sent back to Shopify. Marking it fulfilled creates a real Shopify fulfilment. The same customer record carries COD confirmation before dispatch and cart recovery before the order.
+
+Best for: Indian Shopify brands at 100 to 1,500 orders a month that want buyers told on WhatsApp, not left to search for a page.
+
+Pair it with: a tracking page app such as CWILL or Track123, if you also want a branded page on your store. Let TopEdge AI send the messages and turn the page app’s own notifications off, so the buyer hears once.
+
+Pricing: Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including 18% GST, for 100, 800 and 1,500 orders. On the App Store it is $19, $39 and $65, billed in US dollars. Order updates are on every plan. Meta’s ₹0.1150 per update is passed through at 0% markup. See all plans.
+
+Rating: 4.3 out of 5 on Trustpilot from 8 reviews and 5.0 out of 5 on Product Hunt from 8 reviews, checked 17 December 2026.
+
+Verdict: The best pick for Indian Shopify brands. The update goes where the buyer already is, for a few paise an order, and the same number confirms COD orders and recovers carts.
+
+Start a 14-day trialSee on App Store
+
+2. CWILL Order Tracking: Best for a branded tracking page
+
+CWILL Order Tracking is the app many stores still know as Parcel Panel. It is Built for Shopify and adds a branded tracking page, a shipment dashboard and, from Essential, shipping notifications and delivery date estimates. Its carrier list includes Delhivery and Blue Dart.
+
+Best for: Stores that want a tracking page in their own colours, with product recommendations while the buyer waits.
+
+Skip if: You ship more than 200 orders a month and want a low bill. Professional, for 2,000 orders, is ₹5,428.73 a month.
+
+Pricing: Free for 20 orders a month. Essential ₹1,012.14 a month for 200 orders, Professional ₹5,428.73 for 2,000, Enterprise ₹44,073.94 for 25,000. Extra orders are $0.05 each.
+
+Rating: 4.9 out of 5 from 3,229 reviews.
+
+Verdict: The page app to pair with WhatsApp updates if you care how the page looks.
+
+See on App Store
+
+3. Track123: Best free plan for a tracking page
+
+Track123 Order Tracking gives the largest free plan here: 50 orders a month with a branded, multilingual tracking page, an order lookup and widgets for the order status page. It has its own Delhivery tracking page.
+
+Best for: New stores under 50 orders a month, and stores just over that on Growth.
+
+Skip if: You need its own shipping notifications on the free plan. Custom shipping notifications start on Growth.
+
+Pricing: Free for 50 orders. Growth ₹828.11 a month for 300 orders, Advanced ₹4,508.61 for 2,000. Extra orders are $0.05 each.
+
+Rating: 4.9 out of 5 from 1,763 reviews.
+
+Verdict: The cheapest way to put a tracking page on your store.
+
+See on App Store
+
+4. 17TRACK: Best for many carriers and dropshipping
+
+17TRACK Order Tracking has the most reviews on this list and covers 3,600+ carriers, with a dropshipping mode on the free plan. We could not confirm Indian courier coverage: its carrier list did not load for us on 17 December 2026, so check your courier before you install.
+
+Best for: Stores shipping across borders or from suppliers abroad.
+
+Skip if: You want its branding off the page cheaply. Removing it starts on Pro.
+
+Pricing: Free for 50 shipments a month. Basic ₹828.11 for 200, Pro ₹4,508.61 for 1,000, Premium ₹14,629.97 for 2,000.
+
+Rating: 4.9 out of 5 from 4,681 reviews.
+
+Verdict: The widest carrier net, best for international orders.
+
+See on App Store
+
+5. AfterShip: Best for tracking and returns from one vendor
+
+AfterShip Tracking & Returns sells tracking, returns and shipping as three products in one app. Tracking adds a branded page, email and SMS updates and delay alerts. Its carrier pages sat behind a security check when we tried on 17 December 2026, so we could not confirm its Indian couriers.
+
+Best for: Brands that want returns and exchanges handled by the same vendor as tracking.
+
+Skip if: You only need tracking. The page apps above start cheaper.
+
+Pricing: Free for 50 tracked shipments and 3 returns a month. Tracking from ₹1,012.14 a month ($11, 100 shipments). Returns from ₹5,428.73 a month.
+
+Rating: 4.6 out of 5 from 1,535 reviews.
+
+Verdict: Worth it when returns are as big a headache as tracking.
+
+See on App Store
+
+6. ClickPost: Best for large Indian brands on several couriers
+
+ClickPost is a shipping platform rather than a Shopify app on this list. It lists 700+ carriers, names Delhivery, Blue Dart, Xpressbees, Shadowfax and India Post among its integrations, and adds branded tracking, returns and failed delivery management.
+
+Best for: Brands at thousands of orders a month that split parcels across several Indian couriers and want one dashboard.
+
+Skip if: You want a published price. Its pricing page says it quotes by volume and module, not fixed tiers.
+
+Verdict: The heavy option, for when courier mix is the problem.
+
+See ClickPost
+
+7. Shop: Best free option for your buyers
+
+Shop is Shopify’s own app for shoppers. Its Google Play listing says it tracks every order from every store in one spot, and it has 50M+ downloads.
+
+Best for: Buyers who already use Shop. It costs you nothing.
+
+Skip if: You want to reach every buyer. Only buyers who install Shop see it, and that is their choice, not yours.
+
+Verdict: A free extra, not a plan.
+
+What does order tracking cost at 500 orders a month?
+
+Less than most stores guess. Here is our own sum for a store shipping 500 orders a month, with prices checked 17 December 2026 and dollars at Shopify’s rate of about ₹92.01.
+
+Setup
+Monthly cost
+How we got it
+
+WhatsApp updates on TopEdge AI
+₹172.50 in Meta fees, on top of the plan
+500 orders × 3 utility updates × ₹0.1150, before GST. Growth is ₹3,999 a month and also covers COD confirmation and cart recovery
+
+Track123 page
+About ₹1,748
+Growth ₹828.11 for 300 orders, plus 200 × $0.05 = $10, about ₹920
+
+CWILL page
+About ₹2,392
+Essential ₹1,012.14 for 200 orders, plus 300 × $0.05 = $15, about ₹1,380
+
+17TRACK page
+₹4,508.61
+Basic stops at 200 shipments, so Pro for 1,000
+
+TopEdge AI insight: the messages are the cheap part. ₹172.50 tells 500 buyers twice that their parcel moved, before they think to ask. Ask any page app what its overage costs in a sale month, when orders can double.
+
+Which tracking apps work with Indian couriers?
+
+Check your own courier before you install anything. Here is what we could confirm on 17 December 2026.
+
+CWILL: Delhivery and Blue Dart on its carrier page.
+
+Track123: a Delhivery tracking page.
+
+ClickPost: Delhivery, Blue Dart, Xpressbees, Shadowfax and India Post named on its home page.
+
+17TRACK and AfterShip: not confirmed; their carrier pages did not load for us.
+
+TopEdge AI: courier-neutral. It sends the tracking link your shipping app writes into the Shopify fulfilment, whichever courier that is. If you ship through an aggregator, our list of shipping aggregators in India covers the courier side.
+
+How to choose an order tracking app
+
+Decide who starts the update. If you want the buyer told, you need messages. If you want a page for buyers who look, you need a page app.
+
+Check your courier is supported, on the app’s own carrier list.
+
+Price your sale month, not your average month. Overage on page apps is $0.05 an order.
+
+Send each update once. Two apps that both notify the buyer will message them twice.
+
+Keep updates free of offers. Utility templates must read as order updates, or Meta can class them as marketing at a higher rate.
+
+What to add next to TopEdge AI
+
+TopEdge AI tells the buyer where the order is on WhatsApp, and keeps the same customer for COD confirmation and cart recovery. Add a second app only for a job it does not do.
+
+A branded tracking page: CWILL or Track123.
+
+Returns and exchanges: AfterShip.
+
+Several couriers and failed deliveries: ClickPost.
+
+The ready-made messages are in our order status update journey. Start a TopEdge AI trial: 14 days, 20 orders and 200 sends.
+
+Sources: each app’s Shopify App Store listing, checked 17 December 2026 from India; CWILL carriers; Track123 Delhivery tracking; ClickPost and its pricing page; Shop on Google Play; Meta’s WhatsApp pricing.
+
+Related: the best COD app for Shopify India, the best Shopify marketing apps, WhatsApp automation for Shopify and Shopify WhatsApp order notifications.

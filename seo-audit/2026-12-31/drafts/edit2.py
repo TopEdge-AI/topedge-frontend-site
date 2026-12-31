@@ -1,0 +1,18 @@
+P='src/data/blogPostsQ4.ts'; s=open(P,encoding='utf-8').read()
+def r(a,b):
+    global s
+    assert s.count(a)==1,(s.count(a),a[:80]); s=s.replace(a,b)
+r("Track123 costs less once you pass 200 orders a month. Before you choose, decide which of two jobs you need done.","Track123 costs less at any volume from 21 to 2,000 orders a month. Before you choose, decide which of two jobs you need done.")
+r("<p>The four lists we checked for this search on 31 December 2026 name no Indian courier and show no app price in rupees. Here are the rupee prices, and the couriers are further down.</p>","<p>The table shows each app’s price in rupees. The Indian couriers each one names are further down.</p>")
+r("You only need tracking. The page apps above start cheaper.","You only need tracking. The three page apps above give you at least 200 orders for the same price or less.")
+r("TopEdge AI has none. It also does not read courier scans itself or handle failed deliveries.","TopEdge AI has none, and it does not read courier scans or handle failed deliveries.")
+r("₹3,999 for Growth, plus ₹172.50 to Meta</td><td>500 orders × 3 utility updates × ₹0.1150, before GST. Growth also covers","₹3,999 for Growth, plus ₹172.50 to Meta before GST</td><td>500 orders × 3 utility updates × ₹0.1150. Growth also covers")
+r("with a dollar at about ₹93.46, the rate Shopify uses.</p>","with a dollar at about ₹93.46, the rate behind Shopify’s rupee estimates.</p>")
+open(P,'w',encoding='utf-8').write(s)
+P='src/marketing/components/ProofWall.tsx'; s=open(P,encoding='utf-8').read()
+r("  | { kind: 'quote'; text: string; name: string; role?: string; source?: 'trustpilot' | 'productHunt'; logo?: string }\n  | { kind: 'logo'; name: string; src: string };","  | { kind: 'quote'; text: string; name: string; role?: string; source?: 'trustpilot' | 'productHunt'; logo?: string; logoW?: number }\n  | { kind: 'logo'; name: string; src: string; w: number; h: number };")
+r("  ...trustBrands.map((b) => ({ name: b.name, src: b.src })),\n  { name: 'ajeeb', src: '/trust/ajeeb-black.png' },\n  { name: 'Ecom', src: '/trust/ecom-black.png' },\n  { name: 'Oleez Online', src: '/trust/oleez-black.png' },","  ...trustBrands.map((b) => ({ name: b.name, src: b.src, w: b.w, h: 112 })),\n  { name: 'ajeeb', src: '/trust/ajeeb-black.png', w: 177, h: 96 },\n  { name: 'Ecom', src: '/trust/ecom-black.png', w: 100, h: 96 },\n  { name: 'Oleez Online', src: '/trust/oleez-black.png', w: 291, h: 96 },")
+r("      logo: trustBrands.find((b) => b.name === s.name)?.src,","      logo: trustBrands.find((b) => b.name === s.name)?.src,\n      logoW: trustBrands.find((b) => b.name === s.name)?.w,")
+r("<img src={card.src} alt={card.name} loading","<img src={card.src} alt={card.name} width={card.w} height={card.h} loading")
+r('<img className="pw-from" src={card.logo} alt="" aria-hidden="true" loading','<img className="pw-from" src={card.logo} alt="" aria-hidden="true" width={card.logoW} height={112} loading')
+open(P,'w',encoding='utf-8').write(s)

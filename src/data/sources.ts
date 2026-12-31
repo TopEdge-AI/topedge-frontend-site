@@ -337,8 +337,8 @@ export const SOURCES = {
     label: 'TopEdge AI on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 9 November 2026 from India: Launch ₹1,785.53 a month or ₹17,103.49 a year, Growth ₹3,665.03 or ₹35,146.74, Scale ₹6,108.39 or ₹58,640.55, as Shopify’s INR estimates at 1 INR = 0.0106 USD, billed in the store’s billing currency. The Partner Dashboard prices behind them are $19, $39 and $65 a month and $182, $374 and $624 a year. Limits match the website plans: 100, 800 and 1,500 orders and 3,000, 15,000 and 30,000 campaign plus email sends per cycle; Journey Branch and COD to prepaid on Growth and Scale; 14-day free trial. 0 reviews. Re-read 1 December 2026 from India: Launch ₹1,766.13 a month (₹16,917.64 a year), Growth ₹3,625.21 (₹34,764.83), Scale ₹6,042.02 (₹58,003.35), Shopify’s estimates at 1 INR = 0.0108 USD; overall rating still 0. Re-read 3 December 2026: “TopEdge AI: WA COD & Cart”, from ₹1,758.97 a month as Shopify’s estimate at 1 INR = 0.0108 USD, free trial, rating 0.0 from 0 reviews; works with Checkout, Gmail, Google Gemini and OpenAI. Re-read 5 December 2026: the listing still shows 0 reviews (rating displayed as 0.0 out of 5 stars, no aggregateRating in its structured data). Re-read 16 December 2026 from India: TopEdge AI: WhatsApp Cart, COD, launched 30 September 2026, 0 reviews; Launch ₹1,751.49 ($19), Growth ₹3,595.17 ($39), Scale ₹5,991.94 ($65) a month as Shopify’s estimates; 14-day free trial; COD to prepaid from Growth. Re-read 17 December 2026 from India: Shopify’s INR estimates at 1 INR = 0.0109 USD: Launch ₹1,748.24 a month or ₹16,746.26 a year, Growth ₹3,588.48 or ₹34,412.64, Scale ₹5,980.81 or ₹57,415.74; 0 reviews counted.',
-    verified: '2026-12-17',
+      'Read 9 November 2026 from India: Launch ₹1,785.53 a month or ₹17,103.49 a year, Growth ₹3,665.03 or ₹35,146.74, Scale ₹6,108.39 or ₹58,640.55, as Shopify’s INR estimates at 1 INR = 0.0106 USD, billed in the store’s billing currency. The Partner Dashboard prices behind them are $19, $39 and $65 a month and $182, $374 and $624 a year. Limits match the website plans: 100, 800 and 1,500 orders and 3,000, 15,000 and 30,000 campaign plus email sends per cycle; Journey Branch and COD to prepaid on Growth and Scale; 14-day free trial. 0 reviews. Re-read 1 December 2026 from India: Launch ₹1,766.13 a month (₹16,917.64 a year), Growth ₹3,625.21 (₹34,764.83), Scale ₹6,042.02 (₹58,003.35), Shopify’s estimates at 1 INR = 0.0108 USD; overall rating still 0. Re-read 3 December 2026: “TopEdge AI: WA COD & Cart”, from ₹1,758.97 a month as Shopify’s estimate at 1 INR = 0.0108 USD, free trial, rating 0.0 from 0 reviews; works with Checkout, Gmail, Google Gemini and OpenAI. Re-read 5 December 2026: the listing still shows 0 reviews (rating displayed as 0.0 out of 5 stars, no aggregateRating in its structured data). Re-read 16 December 2026 from India: TopEdge AI: WhatsApp Cart, COD, launched 30 September 2026, 0 reviews; Launch ₹1,751.49 ($19), Growth ₹3,595.17 ($39), Scale ₹5,991.94 ($65) a month as Shopify’s estimates; 14-day free trial; COD to prepaid from Growth. Re-read 17 December 2026 from India: Shopify’s INR estimates at 1 INR = 0.0109 USD: Launch ₹1,748.24 a month or ₹16,746.26 a year, Growth ₹3,588.48 or ₹34,412.64, Scale ₹5,980.81 or ₹57,415.74; 0 reviews counted. Re-read 31 December 2026: Launch ₹1,778.01, Growth ₹3,649.60, Scale ₹6,082.67 a month as Shopify’s estimates at 1 INR = 0.0107 USD; rating 0.0, 0 reviews.',
+    verified: '2026-12-31',
   },
   shopifyAppPricingDocs: {
     id: 'shopifyAppPricingDocs',
@@ -1396,8 +1396,8 @@ export const SOURCES = {
     label: 'ClickPost',
     publisher: 'ClickPost',
     claim:
-      'Read 17 November 2026: “700+ carriers across 30+ countries”, “700+ carriers pre-integrated with a single API”, AI carrier allocation (“200B+ data points evaluate the best carrier per order”), Parth AI voice agents for NDR calling, a G2 badge reading 4.8, and “Trusted by 600+ brands”. Products listed: multi-carrier shipping, branded tracking, returns and exchanges, failed delivery (NDR) management, delivery date estimates, notifications. Re-read 17 December 2026 (curl): still 700+ carriers across 30+ countries; integrations named include Delhivery, Blue Dart, Shadowfax, Xpressbees and India Post, and a Shopify storefront integration; branded tracking, NDR management and AI voice agents still listed.',
-    verified: '2026-12-17',
+      'Read 17 November 2026: “700+ carriers across 30+ countries”, “700+ carriers pre-integrated with a single API”, AI carrier allocation (“200B+ data points evaluate the best carrier per order”), Parth AI voice agents for NDR calling, a G2 badge reading 4.8, and “Trusted by 600+ brands”. Products listed: multi-carrier shipping, branded tracking, returns and exchanges, failed delivery (NDR) management, delivery date estimates, notifications. Re-read 17 December 2026 (curl): still 700+ carriers across 30+ countries; integrations named include Delhivery, Blue Dart, Shadowfax, Xpressbees and India Post, and a Shopify storefront integration; branded tracking, NDR management and AI voice agents still listed. Re-read 31 December 2026: 700+ carriers across 30+ countries; Delhivery, Blue Dart, Xpressbees, Shadowfax and India Post named; branded tracking, returns and exchanges, failed delivery management.',
+    verified: '2026-12-31',
   },
   clickpostPricing: {
     id: 'clickpostPricing',
@@ -1405,8 +1405,8 @@ export const SOURCES = {
     label: 'ClickPost pricing',
     publisher: 'ClickPost',
     claim:
-      'Read 17 November 2026: every module ends in Contact Sales or Get Custom Quote. FAQ: “ClickPost typically provides custom pricing based on business needs, shipment volume, and the selected feature modules rather than fixed public tiers.” AI Voice Agents: “AI autonomously confirms orders before dispatch, resolves delivery exceptions.” Re-read 17 December 2026: still Contact Sales and Get Custom Quote, same custom-pricing FAQ.',
-    verified: '2026-12-17',
+      'Read 17 November 2026: every module ends in Contact Sales or Get Custom Quote. FAQ: “ClickPost typically provides custom pricing based on business needs, shipment volume, and the selected feature modules rather than fixed public tiers.” AI Voice Agents: “AI autonomously confirms orders before dispatch, resolves delivery exceptions.” Re-read 17 December 2026: still Contact Sales and Get Custom Quote, same custom-pricing FAQ. Re-read 31 December 2026: Still Contact Sales and Get Custom Quote, same custom-pricing FAQ.',
+    verified: '2026-12-31',
   },
   clickpostSnitch: {
     id: 'clickpostSnitch',
@@ -1908,8 +1908,8 @@ export const SOURCES = {
     label: 'TopEdge AI on Trustpilot',
     publisher: 'Trustpilot',
     claim:
-      'Read 16 December 2026 in the browser: TrustScore 4.3 out of 5, “Excellent”, from 8 reviews; claimed profile since September 2026. Trustpilot notes the company has not invited reviews recently. Re-read 17 December 2026: 4.3, Excellent, 8 reviews. Re-read 18 December 2026: 4.3, 8 reviews. Re-read 29 December 2026: 4.3 out of 5 from 9 reviews.',
-    verified: '2026-12-29',
+      'Read 16 December 2026 in the browser: TrustScore 4.3 out of 5, “Excellent”, from 8 reviews; claimed profile since September 2026. Trustpilot notes the company has not invited reviews recently. Re-read 17 December 2026: 4.3, Excellent, 8 reviews. Re-read 18 December 2026: 4.3, 8 reviews. Re-read 29 December 2026: 4.3 out of 5 from 9 reviews. Re-read 31 December 2026: 4.3 out of 5 from 9 reviews.',
+    verified: '2026-12-31',
   },
   shopifyMarketingAppListings: {
     id: 'shopifyMarketingAppListings',
@@ -1925,8 +1925,8 @@ export const SOURCES = {
     url: 'https://www.producthunt.com/products/topedge-ai/reviews',
     label: 'TopEdge AI reviews on Product Hunt',
     publisher: 'Product Hunt',
-    claim: 'Read 16 December 2026 in the browser: 5.0 out of 5 from 8 reviews. Re-read 17 December 2026: unchanged. Re-read 19 December 2026: 5.0, 8 reviews. Re-read 29 December 2026: 5.0 out of 5 from 8 reviews.',
-    verified: '2026-12-29',
+    claim: 'Read 16 December 2026 in the browser: 5.0 out of 5 from 8 reviews. Re-read 17 December 2026: unchanged. Re-read 19 December 2026: 5.0, 8 reviews. Re-read 29 December 2026: 5.0 out of 5 from 8 reviews. Re-read 31 December 2026: 5.0 out of 5 from 8 reviews.',
+    verified: '2026-12-31',
   },
   shopifyRepeatCustomersBlog: {
     id: 'shopifyRepeatCustomersBlog',
@@ -2015,16 +2015,16 @@ export const SOURCES = {
     label: 'CWILL Order Tracking (formerly Parcel Panel) on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 17 December 2026 from India. CWILL Order Tracking by CWILL INC, Built for Shopify, rated 4.9 from 3,229 reviews. Shopify’s INR estimates at 1 INR = 0.0109 USD: Free for 20 orders a month (1,600+ carriers, branded tracking page); Essential ₹1,012.14 a month or ₹9,937.34 a year for 200 orders (shipping notifications, post-purchase EDD, AI product recommendations); Professional ₹5,428.73 or ₹51,895.00 for 2,000 orders; Enterprise ₹44,073.94 or ₹418,472.41 for 25,000 orders; $0.05 per additional order; 7-day free trial.',
-    verified: '2026-12-17',
+      'Read 17 December 2026 from India. CWILL Order Tracking by CWILL INC, Built for Shopify, rated 4.9 from 3,229 reviews. Shopify’s INR estimates at 1 INR = 0.0109 USD: Free for 20 orders a month (1,600+ carriers, branded tracking page); Essential ₹1,012.14 a month or ₹9,937.34 a year for 200 orders (shipping notifications, post-purchase EDD, AI product recommendations); Professional ₹5,428.73 or ₹51,895.00 for 2,000 orders; Enterprise ₹44,073.94 or ₹418,472.41 for 25,000 orders; $0.05 per additional order; 7-day free trial. Re-read 31 December 2026: Rated 4.9 from 3,228 reviews. At 1 INR = 0.0107 USD: Free 20 orders; Essential ₹1,029.37 a month or ₹10,106.59 a year, 200 orders; Pro (named Professional on 17 December) ₹5,521.19 or ₹52,778.84, 2,000 orders; Enterprise ₹93,485.93 or ₹935,701.52, custom contract terms, no order count on its card; $0.05 per additional quota on each paid plan; 7-day free trial.',
+    verified: '2026-12-31',
   },
   cwillCarriers: {
     id: 'cwillCarriers',
     url: 'https://www.cwill.com/carriers/',
     label: 'CWILL supported carriers',
     publisher: 'CWILL',
-    claim: 'Read 17 December 2026: the carrier list includes Delhivery and Blue Dart.',
-    verified: '2026-12-17',
+    claim: 'Read 17 December 2026: the carrier list includes Delhivery and Blue Dart. Re-read 31 December 2026: The page names Delhivery, Blue Dart, DTDC, Ecom Express, Ekart, India Post, Shadowfax and XpressBees.',
+    verified: '2026-12-31',
   },
   track123AppStore: {
     id: 'track123AppStore',
@@ -2032,16 +2032,16 @@ export const SOURCES = {
     label: 'Track123 Order Tracking on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 17 December 2026 from India, rated 4.9 from 1,763 reviews. Starter free for 50 orders a month (branded multilingual tracking pages, Shopify native email notification, order status page widget); Growth ₹828.11 a month or ₹7,729.04 a year for 300 orders (custom shipping notifications); Advanced ₹4,508.61 or ₹43,061.80 for 2,000 orders; $0.05 per extra order; 7-day free trial.',
-    verified: '2026-12-17',
+      'Read 17 December 2026 from India, rated 4.9 from 1,763 reviews. Starter free for 50 orders a month (branded multilingual tracking pages, Shopify native email notification, order status page widget); Growth ₹828.11 a month or ₹7,729.04 a year for 300 orders (custom shipping notifications); Advanced ₹4,508.61 or ₹43,061.80 for 2,000 orders; $0.05 per extra order; 7-day free trial. Re-read 31 December 2026: Rated 4.9 from 1,764 reviews. At 1 INR = 0.0107 USD: Starter free for 50 orders; Growth ₹842.22 a month or ₹7,860.68 a year, 300 orders; Advanced ₹4,585.40 or ₹43,795.21, 2,000 orders; $0.05 per extra order; 7-day free trial.',
+    verified: '2026-12-31',
   },
   track123Delhivery: {
     id: 'track123Delhivery',
     url: 'https://www.track123.com/carriers/delhivery',
     label: 'Track123 Delhivery tracking page',
     publisher: 'Track123',
-    claim: 'Read 17 December 2026: Track123 publishes a Delhivery tracking page.',
-    verified: '2026-12-17',
+    claim: 'Read 17 December 2026: Track123 publishes a Delhivery tracking page. Re-read 31 December 2026: The Delhivery page is live. The carrier index showed no other Indian courier name.',
+    verified: '2026-12-31',
   },
   track17AppStore: {
     id: 'track17AppStore',
@@ -2049,8 +2049,8 @@ export const SOURCES = {
     label: '17TRACK Order Tracking on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 17 December 2026 from India, rated 4.9 from 4,681 reviews, 3,600+ carriers. Free for 50 shipments a month (branded tracking page, dropshipping mode); Basic ₹828.11 a month or ₹7,913.07 a year for 200 shipments; Pro ₹4,508.61 or ₹43,245.83 for 1,000 (remove 17TRACK branding); Premium ₹14,629.97 or ₹140,410.93 for 2,000. Its carrier directory at 17track.net/en/carriers did not show Indian couriers in our browser that day.',
-    verified: '2026-12-17',
+      'Read 17 December 2026 from India, rated 4.9 from 4,681 reviews, 3,600+ carriers. Free for 50 shipments a month (branded tracking page, dropshipping mode); Basic ₹828.11 a month or ₹7,913.07 a year for 200 shipments; Pro ₹4,508.61 or ₹43,245.83 for 1,000 (remove 17TRACK branding); Premium ₹14,629.97 or ₹140,410.93 for 2,000. Its carrier directory at 17track.net/en/carriers did not show Indian couriers in our browser that day. Re-read 31 December 2026: Rated 4.9 from 4,687 reviews, 3,600+ carriers. At 1 INR = 0.0107 USD: Free 50 shipments; Basic ₹842.22 a month or ₹8,047.84 a year, 200; Pro ₹4,585.40 or ₹43,982.37, 1,000 (removes 17TRACK branding); Premium ₹14,879.14 or ₹142,802.33, 2,000. Its carrier page opened and named no Indian courier.',
+    verified: '2026-12-31',
   },
   aftershipAppStore: {
     id: 'aftershipAppStore',
@@ -2058,16 +2058,16 @@ export const SOURCES = {
     label: 'AfterShip Tracking & Returns on the Shopify App Store',
     publisher: 'Shopify App Store',
     claim:
-      'Read 17 December 2026 from India, rated 4.6 from 1,535 reviews. Free: 50 tracked shipments, 3 returns and 10 shipping labels a month. Tracking from ₹1,012.14 a month (Essentials from $11, 100 shipments; Premium from $70, 500); Shipping from ₹1,012.14; Returns from ₹5,428.73 (Essentials from $59, 100 returns). Its courier pages returned a Cloudflare security check in our browser that day.',
-    verified: '2026-12-17',
+      'Read 17 December 2026 from India, rated 4.6 from 1,535 reviews. Free: 50 tracked shipments, 3 returns and 10 shipping labels a month. Tracking from ₹1,012.14 a month (Essentials from $11, 100 shipments; Premium from $70, 500); Shipping from ₹1,012.14; Returns from ₹5,428.73 (Essentials from $59, 100 returns). Its courier pages returned a Cloudflare security check in our browser that day. Re-read 31 December 2026: Rated 4.6 from 1,536 reviews. At 1 INR = 0.0107 USD: Free 50 tracked shipments, 3 returns, 10 shipping labels; Tracking from ₹1,029.37 a month (Essentials $11, 100 shipments; Premium $70, 500), extra shipments at 1.3 times the plan’s unit price; Shipping from ₹1,029.37; Returns from ₹5,521.19 ($59, 100 returns); 7-day free trial. Its carrier pages still returned a Cloudflare security check.',
+    verified: '2026-12-31',
   },
   shopAppPlay: {
     id: 'shopAppPlay',
     url: 'https://play.google.com/store/apps/details?id=com.shopify.arrive',
     label: 'Shop on Google Play',
     publisher: 'Google Play',
-    claim: 'Read 17 December 2026: “Shop: Track, Pay, Discover” by Shopify Inc., 50M+ downloads; the listing says “Track every order from every store, all in one spot.” The star rating differed by region that day (4.4 in Google’s India results, 3.5 on a direct fetch), so it is not quoted.',
-    verified: '2026-12-17',
+    claim: 'Read 17 December 2026: “Shop: Track, Pay, Discover” by Shopify Inc., 50M+ downloads; the listing says “Track every order from every store, all in one spot.” The star rating differed by region that day (4.4 in Google’s India results, 3.5 on a direct fetch), so it is not quoted. Re-read 31 December 2026: Shopify Inc., 50M+ downloads, “Track every order from every store, all in one spot.” Unchanged.',
+    verified: '2026-12-31',
   },
 } as const satisfies Record<string, Source>;
 
