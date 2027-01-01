@@ -1,6 +1,6 @@
 # Review: /blog/whatsapp-business-api-pricing-india (1 January 2027)
 
-Waiting for the owner. Claude never signs.
+Approved, Moksh Patel, 1 Jan 2027, in chat ("and i approve do it now all"). Recorded by Claude.
 
 What changed: Names TopEdge AI with a rupee figure in the answer box, adds one real templates screen and one tracked trial button after the order bill, puts 1 January in the past tense, and corrects Dondy’s rate and every sum made from it.
 

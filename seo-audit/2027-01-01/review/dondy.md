@@ -1,6 +1,6 @@
 # Review: /compare/dondy (1 January 2027)
 
-Waiting for the owner. Claude never signs.
+Approved, Moksh Patel, 1 Jan 2027, in chat ("and i approve do it now all"). Recorded by Claude.
 
 What changed: Dondy’s new India rate, its sums, review count and reading dates in the verdict, tables, FAQ and matrix.
 

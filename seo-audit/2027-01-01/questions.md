@@ -1,6 +1,6 @@
 # Questions, 1 January 2027
 
-Search Console's five patterns: **not read, not signed in.** No new page is planned from this file.
+Search Console: the morning note said not signed in. Later in the day one combined buyer filter was read in Chrome (340 searches, results in `tools-read.md`); the five separate patterns are due on Monday 4 January. No new page is planned from this file.
 
 From one Google search by hand (India, "whatsapp business api pricing india"):
 | Question | Source | Owner page | Answered |

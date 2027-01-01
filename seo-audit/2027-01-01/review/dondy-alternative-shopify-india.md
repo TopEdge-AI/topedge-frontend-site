@@ -1,6 +1,6 @@
 # Review: /blog/dondy-alternative-shopify-india (1 January 2027)
 
-Waiting for the owner. Claude never signs.
+Approved, Moksh Patel, 1 Jan 2027, in chat ("and i approve do it now all"). Recorded by Claude.
 
 What changed: Dondy cut its India rate from $0.01888 to $0.0144. Every rate, sum, rating and reading date on the page follows. The paragraph that explained the old, wider rupee gap now says what changed. The COD answer now gives Dondy’s published India rate and says what to ask.
 

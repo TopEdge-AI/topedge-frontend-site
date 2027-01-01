@@ -15,6 +15,8 @@ Rule (owner, 19 Dec 2026; replaces the old "revert after 48 hours" rule, which w
 
 **29 Dec 2026: rows 65, 66, 67, 70 and 71 approved.** The owner wrote in chat "Approve all five", and Claude recorded it here and in each review file. It covers those five rows only and does not say that each page was opened and read. Waiting now (29 Dec): rows 62, 63, 68 and 69, all Tier 2.
 
+**1 Jan 2027: rows 76, 77 and 78 approved.** The owner had been asked about these three pages and wrote in chat "and i approve do it now all". Claude recorded it here and in each review file. It covers those three rows only and does not say that each page was opened and read. Waiting now (1 Jan): rows 72 and 74 (Tier 1) and rows 62, 63, 68, 69, 73, 75 and 79 to 84 (Tier 2).
+
 **Approved, but these facts still need an answer from the owner** (an approval cannot make them true):
 
 | Where | Question |
@@ -24,7 +26,7 @@ Rule (owner, 19 Dec 2026; replaces the old "revert after 48 hours" rule, which w
 | Two AI brain films (row 44) | Are the Gemini prices per message (₹0.025, ₹0.10, ₹0.45) still current? |
 | Intent films (row 44) | Do the Hinglish phrases read naturally? |
 
-Not questions, our own mistakes found while recording this, both fixed on Day 38, 25 Dec (PLAN-AND-LOG 9.4): /partners shows ₹799.80 as an example commission although commission is paid before GST, and the AiSensy pricing cover calls AiSensy's markup "Meta Markup". The approval does not settle the open decisions in DAILY-PROMPT section 3 (Getgabs, Candy Rack, Rahul, the two WATI and AiSensy boards) or the frozen H1 of /pricing/meta-rates.
+Not questions, our own mistakes found while recording this, both fixed on Day 38, 25 Dec (PLAN-AND-LOG 9.4): /partners shows ₹799.80 as an example commission although commission is paid before GST, and the AiSensy pricing cover calls AiSensy's markup "Meta Markup". The link swaps (Getgabs, Candy Rack, Rahul) were decided on 1 Jan 2027 (DAILY-PROMPT section 3) and the WATI and AiSensy boards on 27 Dec. The approval does not settle the frozen H1 of /pricing/meta-rates.
 
 **Tiers (owner, 20 Dec 2026).** Tier 1 rows are buyer pages or pages that state prices and rank rivals: the owner must read and sign each one, highest impressions first. Tier 2 rows are smaller technical, factual or non-buyer changes: the owner can clear them as a batch after a quick look. Claude never signs either tier. Impressions are Search Console, 17 Sep to 17 Dec 2026 (3 months, final data, top 50 pages by clicks); "not in the top-50 export" means the page was outside that export, not that it has none. The home page leads Tier 1 because it carries prices and the suite claims.
 
@@ -87,9 +89,9 @@ Not questions, our own mistakes found while recording this, both fixed on Day 38
 | 71 | https://topedgeai.com/features/cod-confirmation | 2026-12-29 | `2026-12-29/review/cod-confirmation.md` | 98 impressions, 0 clicks (28 days) | Approved, Moksh Patel, 29 Dec 2026 (chat) | Day 42: title only |
 | 72 | https://topedgeai.com/whatsapp-abandoned-cart-recovery-app | 2026-12-30 | `2026-12-30/review/whatsapp-abandoned-cart-recovery-app.md` | 37 impressions, 0 clicks (28 days) | Waiting | Day 43: description and sub-line to app-install wording, Shopify facts re-read |
 | 74 | https://topedgeai.com/blog/best-shopify-order-tracking-app | 2026-12-31 | `2026-12-31/review/best-shopify-order-tracking-app.md` | 0 clicks, 59 impressions @ 7.9 (28 days) | Waiting | Day 44: TopEdge AI moved out of the ranking into its own disclosed section, all rival prices re-read, 7 picks to 6 |
-| 76 | https://topedgeai.com/blog/whatsapp-business-api-pricing-india | 2027-01-01 | `2027-01-01/review/whatsapp-business-api-pricing-india.md` | 514 impressions, 1 click @ 21.4 (28 days, read 30 Dec) | Waiting | Day 45: TopEdge AI named with a rupee price in the answer box, one templates screen, one trial button after the bill, 1 January in the past tense, Dondy’s new rate |
-| 77 | https://topedgeai.com/blog/dondy-alternative-shopify-india | 2027-01-01 | `2027-01-01/review/dondy-alternative-shopify-india.md` | 18 impressions, 1 click @ 10.4 (28 days, read 30 Dec) | Waiting | Day 45: Dondy cut its India rate to $0.0144; every rate, sum and rating follows |
-| 78 | https://topedgeai.com/compare/dondy | 2027-01-01 | `2027-01-01/review/dondy.md` | 24 impressions, 0 clicks @ 9.6 (28 days, read 30 Dec) | Waiting | Day 45: same Dondy facts |
+| 76 | https://topedgeai.com/blog/whatsapp-business-api-pricing-india | 2027-01-01 | `2027-01-01/review/whatsapp-business-api-pricing-india.md` | 514 impressions, 1 click @ 21.4 (28 days, read 30 Dec) | Approved, Moksh Patel, 1 Jan 2027 (chat) | Day 45: TopEdge AI named with a rupee price in the answer box, one templates screen, one trial button after the bill, 1 January in the past tense, Dondy’s new rate |
+| 77 | https://topedgeai.com/blog/dondy-alternative-shopify-india | 2027-01-01 | `2027-01-01/review/dondy-alternative-shopify-india.md` | 18 impressions, 1 click @ 10.4 (28 days, read 30 Dec) | Approved, Moksh Patel, 1 Jan 2027 (chat) | Day 45: Dondy cut its India rate to $0.0144; every rate, sum and rating follows |
+| 78 | https://topedgeai.com/compare/dondy | 2027-01-01 | `2027-01-01/review/dondy.md` | 24 impressions, 0 clicks @ 9.6 (28 days, read 30 Dec) | Approved, Moksh Patel, 1 Jan 2027 (chat) | Day 45: same Dondy facts |
 
 ### Tier 2: quick batch clear
 
