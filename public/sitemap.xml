@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://topedgeai.com/</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://topedgeai.com/pricing</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://topedgeai.com/pricing/meta-rates</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://topedgeai.com/pricing/meta-rates</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/features</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
   <url><loc>https://topedgeai.com/services</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/integrations</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -24,14 +24,14 @@
   <url><loc>https://topedgeai.com/about</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/contact</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/blog</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://topedgeai.com/blog/page/2</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/page/2</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/page/3</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/page/4</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/page/4</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/page/5</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/category/comparisons</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/category/automation</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/category/comparisons</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/category/automation</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/category/cod-rto</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/category/meta-templates</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/category/meta-templates</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/category/ai-and-inbox</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/category/growth</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/features/journeys</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.95</priority>
@@ -183,11 +183,11 @@
   <url><loc>https://topedgeai.com/compare/zoko</loc><lastmod>2026-11-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/getgabs</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/kanal</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/compare/dondy</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/compare/dondy</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/updatrr</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/gupshup</loc><lastmod>2026-11-27</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/compare/shopify-messaging</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/compare/alternatives</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/compare/alternatives</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/tools</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/tools/best-whatsapp-tool-for-shopify</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/tools/rto-cost-calculator</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -206,8 +206,8 @@
   <url><loc>https://topedgeai.com/whatsapp-journey-examples/order-status-updates</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://topedgeai.com/blog/ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution</loc><lastmod>2026-11-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/whatsapp-abandoned-cart-recovery-shopify</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://topedgeai.com/blog/whatsapp-automation-for-shopify</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://topedgeai.com/blog/whatsapp-automation-for-shopify</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/best-whatsapp-apps-for-shopify</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/ecommerce-automation-whatsapp-vs-email-india</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/meta-whatsapp-cloud-api-shopify-templates</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -217,11 +217,11 @@
   <url><loc>https://topedgeai.com/blog/what-is-ecommerce-automation-shopify-whatsapp</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/ai-whatsapp-chatbot-for-shopify-india</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/zoko-alternative-shopify-india</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/kanal-whatsapp-alternative-shopify</loc><lastmod>2026-12-22</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/how-to-choose-whatsapp-app-shopify-app-store</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/whatsapp-business-api-pricing-india</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/dondy-alternative-shopify-india</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/whatsapp-business-api-pricing-india</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/dondy-alternative-shopify-india</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/organic-vs-paid-ecommerce-marketing-2026</loc><lastmod>2026-10-21</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/cod-rto-benchmark-india-2026</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/profitable-ecommerce-business-india</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
@@ -233,7 +233,7 @@
   <url><loc>https://topedgeai.com/blog/interakt-alternative-shopify-india</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/interakt-pricing-india</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/wati-pricing-india</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://topedgeai.com/blog/aisensy-pricing-india</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://topedgeai.com/blog/aisensy-pricing-india</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/gokwik-pricing-india</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/gallabox-pricing-india</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://topedgeai.com/blog/bitespeed-pricing-india</loc><lastmod>2026-12-08</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>

@@ -903,7 +903,7 @@ export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
     competitor:
-      'Free widget, Pro $6.99, Power Automation $79.99, Elite $159.99 per month (24 Dec 2026), in USD, on top of a per-message India rate of $0.01888',
+      'Free widget, Pro $6.99, Power Automation $79.99, Elite $159.99 per month (1 Jan 2027), in USD, on top of a per-message India rate of $0.0144',
   },
   {
     id: 'template-markup',
@@ -911,7 +911,7 @@ export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description: 'What you pay versus Meta’s own marketing rate.',
     topedge: '0% markup; Meta pass-through on flat order-based plans',
     competitor:
-      'Published rate table is 60% above Meta marketing rates (India $0.01888/msg on dondy.net against $0.0118 on Meta’s USD card, both read 24 Dec 2026)',
+      'Published rate table is 60% above Meta marketing rates (India $0.0144/msg on dondy.net, read 1 Jan 2027, against $0.009 on Meta’s USD card effective that day)',
   },
   {
     id: 'ai-llm',
@@ -969,7 +969,7 @@ export const DONDYY_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     description: 'Concrete message-line math, before subscription.',
     topedge: '1,000 India marketing messages ≈ Meta’s own rate (0% platform markup)',
     competitor:
-      '1,000 × India table rate $0.01888 ≈ $18.88 vs ~$11.80 at Meta $0.0118, about $7.08 / 60% more on the message line',
+      '1,000 × India table rate $0.0144 = $14.40 vs $9.00 at Meta’s $0.009, $5.40 / 60% more on the message line',
   },
 ];
 

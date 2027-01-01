@@ -102,7 +102,7 @@ const MARKUPS: Markup[] = [
   {
     who: 'Dondy',
     line: 'India messages',
-    rate: '$0.01888 against Meta’s $0.0118 ($0.009 from 1 Jan 2027)',
+    rate: '$0.0144 against Meta’s $0.009 (January 2027 USD card)',
     delta: '+60%',
     tone: 'bad',
   },
@@ -205,8 +205,8 @@ export default function MetaRatesPage() {
               <p>
                 <b>₹0.8631 for each delivered marketing message and ₹0.115 for each utility,
                 authentication or service message, plus 18% GST.</b> That is Meta’s INR rate card,
-                read on 12 December 2026. Service replies are free for the first 1,000 a month on
-                each number. Meta’s card for 1 January 2027 keeps every India rate the same.
+                read on 1 January 2027. Service replies are free for the first 1,000 a month on
+                each number. Meta’s January 2027 card kept every India rate in rupees the same.
               </p>
               <p>
                 A platform’s subscription comes on top of this. A markup, where a platform adds one,
@@ -295,24 +295,24 @@ export default function MetaRatesPage() {
           <section className="mkt-rates__flush fx-sec" aria-labelledby="changes-2027">
             <PricingSectionHead
               id="changes-2027"
-              title="What changes on"
+              title="What changed on"
               highlight="1 January 2027"
-              sub="Meta published its 2027 rate sheets on its pricing page. We read them on 12 December 2026."
+              sub="From Meta’s rate sheets effective 1 January 2027, with the rupee rates checked again that day."
             />
             <ul className="mkt-rates__changes fx-cells">
               <li>
-                <b>Rupee rates for India stay the same.</b> ₹0.8631 marketing and ₹0.115 utility,
+                <b>Rupee rates for India stayed the same.</b> ₹0.8631 marketing and ₹0.115 utility,
                 authentication and service, on the INR sheet effective 1 January 2027.
               </li>
               <li>
-                <b>Dollar rates for India fall.</b> Marketing goes from $0.0118 to $0.009 and
-                utility from $0.0014 to $0.0012 on Meta’s USD sheet. Compare any dollar price per
-                message against the new figure, not the old one.
+                <b>Dollar rates for India fell.</b> Marketing went from $0.0118 to $0.009 and
+                utility from $0.0014 to $0.0012 on Meta’s USD sheet. Meta’s public price tool
+                still showed the old dollar rates early on 1 January, so go by the sheet.
               </li>
               <li>
-                <b>Rupee billing becomes compulsory.</b> Eligible Indian businesses must move every
-                WhatsApp account to INR billing by 31 December 2026. From 1 January 2027 Meta stops
-                delivering messages from accounts still billed in another currency.
+                <b>Rupee billing became compulsory.</b> Eligible Indian businesses had until
+                31 December 2026 to move every WhatsApp account to INR billing. Meta no longer
+                delivers messages from those accounts if they are still billed in another currency.
               </li>
             </ul>
           </section>
@@ -383,7 +383,7 @@ export default function MetaRatesPage() {
                   WhatsApp Business API pricing in India
                 </span>
                 <span className="mkt-rates__link-sub">
-                  The October 2026 changes, the 7.5x template trap and the INR billing deadline.
+                  The January 2027 rates, the 7.5x template trap and compulsory INR billing.
                 </span>
               </a>
             </div>
@@ -396,12 +396,11 @@ export default function MetaRatesPage() {
               >
                 Meta’s WhatsApp pricing documentation
               </a>{' '}
-              on 21 October 2026 and re-read unchanged on 12 December 2026, with the INR and USD
-              sheets effective 1 January 2027, before 18% GST. Competitor figures come from each
-              vendor’s own published pricing page, re-read unchanged on 12 December 2026. The
-              Dondy row compares dollars with dollars: $0.01888 against the $0.0118 on Meta’s USD
-              rate card, effective 1 October 2026, and $0.009 from 1 January 2027. Dondy bills in dollars, so in rupees, at the
-              ECB’s ₹93.92 to the dollar on 6 November 2026, that is about ₹1.77 a message
+              and its INR and USD sheets effective 1 January 2027, before 18% GST. Competitor figures come from each
+              vendor’s own published pricing page, checked 1 January 2027. The
+              Dondy row compares dollars with dollars: $0.0144 against the $0.009 on Meta’s
+              January 2027 USD card. Dondy bills in dollars, so in rupees, at the
+              ECB’s ₹93.92 to the dollar on 6 November 2026, that is about ₹1.35 a message
               against ₹0.8631 on Meta’s INR card. Meta can revise rates up to four times a
               year, and the card inside your own Business Manager is the number that will match
               your invoice.

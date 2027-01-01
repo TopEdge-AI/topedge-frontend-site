@@ -1,24 +1,24 @@
-# TopEdge AI SEO: plan and daily log (18 Nov 2026 onward; 30-day plan in section 8)
+# TopEdge AI SEO: plan and daily log (18 Nov 2026 onward; the live plan is section 10)
 
-**This file is the one plan and the one log.** From 24 Nov 2026 the plan runs to Day 37: section 8 holds the 30-day plan, the working method and the care list, written from the full audit in `2026-11-24/full-audit/`. It lives in the repo so every Claude account and session can read it. Every session reads it first and writes its day's log row at the end. It replaces the claude.ai docs (NNh35xPQKRDFbPQFoPyrEz and Rapg6dht2P14bug5nC7xH4) and `2026-11-15/00-AUDIT-AND-14-DAY-PLAN.md` from Day 1 below. Research from 15 Nov in `2026-11-15/` still stands.
+**This file is the one plan and the one log.** From 1 Jan 2027 the live plan is section 10 (90 days, to 31 March 2027). Sections 8 and 9 are the two plans before it, kept as history. It lives in the repo so every Claude account and session can read it. Every session reads it first and writes its day's log row at the end. It replaces the claude.ai docs (NNh35xPQKRDFbPQFoPyrEz and Rapg6dht2P14bug5nC7xH4) and `2026-11-15/00-AUDIT-AND-14-DAY-PLAN.md` from Day 1 below. Research from 15 Nov in `2026-11-15/` still stands.
 
 ## 0. Which file wins (read this first, added 5 December 2026)
 
 **`seo-audit/DAILY-PROMPT.md` is the one source of truth for the rules.** This file is the plan,
-the day rows and the log. **From Day 20 the live plan is section 9.** Where the two disagree on a rule, DAILY-PROMPT wins. Nothing here
+the day rows and the log. **From Day 45 (1 Jan 2027) the live plan is section 10.** Where the two disagree on a rule, DAILY-PROMPT wins. Nothing here
 should restate a rule from there; a restated rule drifts, which is exactly what happened to the
 "Meta Business Partner" badge on 5 December 2026.
 
 **Sections 1 to 4 below are superseded and kept only as history.** They are the 15-day plan that
-ran from 18 November. **Days 20 to 45 are in section 9 (7 Dec 2026).** Section 8 is history from Day 20, except 8.5, the rules in 8.7 and the rules in 8.8:
+ran from 18 November. **Section 9 (Days 20 to 44) is history from 1 Jan 2027.** Section 8 is history from Day 20, except 8.5, the rules in 8.7 and the rules in 8.8:
 
 | What you want | Where it is now | Superseded |
 |---|---|---|
 | The rules | `DAILY-PROMPT.md` | section 8.6 no longer restates them |
-| Today's page and track | **9.4** (Days 20 to 45) | 8.3 rows 20 to 37, the 8.7 queue and the 8.8 rows from 20 |
-| Targets | **9.2** (Days 27, 34, 40, 45) | 8.4 and section 4 |
+| Today's job | **10.4** (dated rows), then the ranked list in **10.5** | 9.4, 8.3 rows 20 to 37, the 8.7 queue and the 8.8 rows from 20 |
+| Targets | **10.2** (31 March 2027) | 9.2, 8.4 and section 4 |
 | How a session works | **8.5** | section 2 |
-| New blog post queue | **9.4**, with the 8.7 rules | the 8.7 queue table |
+| New blog post queue | `blog-engine/02-NEW-POST-CALENDAR-AND-BRIEFS.md`, first table | 9.4 and the 8.7 queue table |
 | The daily log | **section 5**, newest first. Still live, never delete a row | |
 | Landing page map | **3b**, still live | |
 | Compare board schedule | **3c**, all 13 done, accuracy refreshes only | |
@@ -31,7 +31,7 @@ Dated folders under `seo-audit/<date>/` are evidence, never rules.
 
 Move our ICP pages that already rank on Google pages 2 to 5 (average position 11 to 50) up to page 1. No new pages for impressions' sake.
 
-- **ICP only:** Indian Shopify D2C brands, 100 to 1,500 orders a month, heavy COD. Queries about WhatsApp for Shopify, cart recovery, COD, RTO, and named rivals (Interakt, WATI, AiSensy, Bitespeed, Zoko, Updatrr).
+- **ICP only (history: since 31 Dec 2026 stores in any country count, DAILY-PROMPT section 3):** Indian Shopify D2C brands, 100 to 1,500 orders a month, heavy COD. Queries about WhatsApp for Shopify, cart recovery, COD, RTO, and named rivals (Interakt, WATI, AiSensy, Bitespeed, Zoko, Updatrr).
 - **Ignore:** spa and salon queries (other businesses' listings), /blog/shopify-seo-experts and /blog/best-shopify-upsell-apps traffic, "getkanal alternatives" (non-India noise), consumer queries (whatsapp web, qr code download), Meta Flows ("whatsapp flows shopify"), and the traps in DAILY-PROMPT section 4.
 - **No ranking is promised.** Pages that reach page 1 usually need links and reviews as well as on-page work.
 
@@ -161,6 +161,9 @@ Stop rule (kept from 15 Nov): if India commercial impressions are flat two weeks
 
 | Day | Date | Page and what changed | Audit files | Off-page | Not done | Commit |
 |---|---|---|---|---|---|---|
+| 44 Ubersuggest | Thu 31 Dec (owner: "make it live push it", "use only this", "take decision do change in plan") | **Dashboard fix live; rules and plan changed; no site page changed, no site deploy.** (1) Sign-up count and form fix pushed to the dashboard repo (3cfc5f34) and running on dash.topedgeai.com: 21 targeted tests pass, the form is right at 375 and 1440 px, no page errors. (2) Every search with showings (1 to 28 Dec) matched with real volume in Ubersuggest; 10 money pages read. **Main finding:** price searches carry the demand; several searches that show us often have almost none. (3) DAILY-PROMPT v30: OpenSEO retired, Ubersuggest in, more traps, 5.9 and 5.10. (4) Section 10 reordered by demand: API pricing 1 Jan, AiSensy 5 Jan, GoKwik 12 Jan, Interakt 15 Jan, WATI 19 Jan, Gallabox 29 Jan; COD to prepaid 22 Jan; new posts: popup 8 Jan, then Gupshup 19 Feb and Zoko 19 Mar only if pricing posts start bringing sign-up clicks (2 people in 90 days so far). (5) 43 buyer searches added to rank tracking. **Corrections:** no "<rival> review" pages (suggested earlier the same day, wrong); the October results that made small sites look strong on API pricing no longer hold | `2026-12-31/ubersuggest/KEYWORD-DECISIONS.md` | none | Ubersuggest is not connected to Claude yet: read in Chrome. Refreshing results used 4 of 250 credits. A real new sign-up being counted is not proven yet. The dashboard's 15 older failing tests are unchanged | see git log |
+| 44 jobs | Thu 31 Dec (owner: "check it urself", "do fix sign up count", "save sign in file") | **No site page changed, no deploy.** (1) Read 31 Dec in Keyword Planner (Dec 2025 to Nov 2026, India / worldwide, searches a month): shopify popup app 10 to 100 / 100 to 1,000; shopify popup 10 to 100 / 100 to 1,000; best popup app for shopify 10 to 100 / 10 to 100; shopify opt in 10 to 100 / 10 to 100; no figure in either for spin wheel app shopify, whatsapp popup shopify, best opt in tools for shopify. Demand is small but real, and it is for popup words, so the page is named after those. (2) Sign-up count: cause found, fixed on a branch of the dashboard repo with 7 new tests, then live the same day (see the row above). (3) Search Console sign-in file saved outside the repo | none | none | Dashboard fix waits for the owner's yes; the Google sign-in is the owner's. The older dashboard suite has 15 failing tests with or without this change | see git log |
+| 44 plan | Thu 31 Dec (owner: "Replace both") | **Plan and rule book replaced; no page changed, no deploy.** Section 10 is the live plan (1 Jan to 31 Mar); section 9 rows 45 to 63 cancelled, open judgements and named fixes moved to 10.4 and 10.5. DAILY-PROMPT is v29: one main job per weekday, 1 New page a week at most, no edits on Sundays, original Medium articles only, the opening rule for AI answers. Evidence: re-audit of 31 Dec (162 pages, 923 links, 2,631 searches over three months, all 845 Ahrefs domains). **Correction:** the "0 signup_complete" in earlier rows is a counting fault, not a result. The Search Console connector (mcp-gsc, read only) is installed outside the repo and waits for the owner's sign-in | The owner's doc (link in section 10) | none | Not settled by this change: the decisions in 10.6 | see git log |
 | 44 | Thu 31 Dec | **Fix, one deploy, and the 30 Dec full audit completed.** Google watch: 0 changes, 0 not checked; January 2027 core update announced, not started. **Order tracking post** (/blog/best-shopify-order-tracking-app): TopEdge AI taken out of the ranking, table and ItemList and put in its own disclosed section (gate 5); six tracking apps ranked, CWILL first; every rival price, rating and sum re-read; title says 6 Picks. **Home, pricing and customers:** width and height on the review logos, so the pages move less while loading (three badges on /customers still have none). **Audit:** section 9 of FULL-AUDIT.md lists what was finished, corrected and still open. Its plan changes are proposed, not applied. **Numbers (final data):** all pages 23 to 29 Dec 34 clicks and 5,524 impressions, against 47 and 5,651 for 16 to 22 Dec (Christmas week). Signup clicks (PostHog), weeks from 30 Nov: 9, 11, 3, 11, and 0 so far this week from 70 visitors; signup_complete 0. **Losers, 7 days:** GoKwik pricing 8 to 3 clicks; position worse on API pricing (18.4 to 23.4), AiSensy pricing (9.4 to 13.4) and Zoko (6.7 to 10.1). No clear cause, no edit. **Prediction, judge 14 Jan (final data):** the order tracking post holds position 10 or better with fewer than 5 clicks; before: 0 clicks, 59 impressions @ 7.9 (28 days). **App Store:** 0 reviews, not on page 1 for the 3 terms, listing unchanged. **Live:** head-survives passed; 6 pages, sitemap and llms.txt 200, canonicals right; drift 0 critical, only the planned changes; Rich Results Test 3 valid items (article, breadcrumb, carousel); on-page tool 96 before and after, 0 fails (rivals 78 and 70; webiots 76 in the morning, timed out twice after the deploy). IndexNow 10 pages: the post, and 9 that show its new title. | `2026-12-31/`: review/, fact-check/, page-audits/, gsc/, losing-pages.md, questions.md, drift/, head-live.txt; `2026-12-30/full-audit/FULL-AUDIT.md` section 9 | CWILL partner message and one founder answer: `2026-12-31/off-page.md`. Not sent | Ahrefs (plan has no units) and PageSpeed (quota used up). Site speed read on one machine only: /whatsapp-app-for-shopify moves 0.1866 on a slow phone, cause not proven, not changed. Trustpilot shows 9 reviews and the site says 8 (row 46). Skipped: seo-cluster, seo-programmatic, seo-hreflang, seo-audit, seo-agentic (one existing page, one language, not a review day) | 8055d38 |
 | 43 audit | Wed 30 Dec (owner: full audit, live data, Google policy) | **Read only; no page changed, no deploy.** 162 of 162 sitemap pages read and checked, all 200 and clean. **Signups:** 33 signup clicks from 24 people, 1 to 28 Dec (PostHog), 1 signup_complete ever; plan links from /pricing open a form that does not show “14-day trial. No card.” (dashboard app). **Losers:** AiSensy, Interakt and WATI pricing, Bitespeed alternative. **Google has not re-read** Interakt pricing since our 17 Dec fix. **Policy:** 8 pages read in full; open risk is the three link-swap posts. **Speed, real visitors, small samples:** mobile INP 260 ms, /lp/suite 404 ms. Plan changes proposed, not applied | `2026-12-30/full-audit/FULL-AUDIT.md` | none | Ahrefs not read (plan and sign-in); PageSpeed quota used up | see git log |
 | 43 | Wed 30 Dec | **Fix and CTR sprint 2, one deploy.** Google watch: 0 changes, 0 not checked; January 2027 core update announced, not started. **Tool finder** (/tools/best-whatsapp-tool-for-shopify): "best" to "right" in the H1, the card on the tool pages, the schema name and the share picture; one link to /blog/best-whatsapp-apps-for-shopify. The plan row said the title had "best" too; it did not, so the title is unchanged. The owner's example title ("Tool & ROI Finder") was not used because the page works out no ROI. **Cart app page** (/whatsapp-abandoned-cart-recovery-app): description and sub-line to app-install wording, both named in the owner's 20 Dec prompt; "every abandoned checkout" corrected (a reminder needs a phone number and opt-in); Shopify facts re-read and unchanged; title and H1 kept. No page date moved. **Numbers (page export, final to 28 Dec):** last 7 days 22 to 28 Dec against 15 to 21 Dec: buyer pages 12 clicks and 2,425 impressions against 20 and 2,330 (Christmas week). 28 days: 83 and 12,222 against 47 and 9,761, with the E20 click pattern inside. **Rising:** best cart app post 46 @ 17.5 to 114 @ 10.1, best WhatsApp apps 55 @ 13.1 to 92 @ 11.6. No loser with a clear cause of its own. **Predictions, judge 13 Jan:** the tool finder shows for no search with "best"; the cart app page stays under 50 impressions (too little data). **App Store:** 0 reviews, not on page 1 for the 3 terms, listing unchanged. **Google by hand:** App Store listings lead "whatsapp abandoned cart recovery app for shopify"; we are not in that AI Overview. **Live:** both pages 200 with the right canonical and text, share picture live; head-survives passed; drift 0 critical, only the planned changes; on-page tool 85 to 86 and 92 to 93 (rivals 67 and 68); IndexNow 7 pages (5 tool pages show the renamed card; home only for its video sound label, A12). | `2026-12-30/`: review/ (2), fact-check/, page-audits/, gsc/, losing-pages.md, questions.md, drift/, head-live.txt | 2 inclusion requests ready, 1 short: `2026-12-30/02-off-page.md` (Django Digital new; eChai from 23 Dec still correct). Not sent | Signup clicks and PostHog not read. Partner Dashboard and Dev Dashboard not checked: Chrome was not connected. Core Web Vitals not measured. Trustpilot shows 9 reviews and the site says 8 (shared file, dates /customers). Two launch films (v6 mobile, v6 portrait) were deleted from the working folder on 29 Dec at 20:08, not by this session; the live site still uses both from the CDN, so the deletion was left uncommitted and the build ran in a clean worktree. Skipped: seo-cluster, seo-hreflang, seo-sitemap, seo-schema (no new page or URL, no schema type change), writing-check (blog posts only). Google searches 3 of 5 | 70c5af2 |
@@ -262,12 +265,12 @@ Stop rule (kept from 15 Nov): if India commercial impressions are flat two weeks
 The full earlier list is in `2026-12-20/archived-section-6-backlog.md`. Add a new item only by replacing a lower one, so this list stays at 10 or fewer.
 
 1. **App Store review from Delitech Smart Home (urgent).** https://apps.shopify.com/topedge-ai/reviews shows a 1 Nov review "at Delitech" (35% carts recovered, 40% COD to prepaid) with "Edit my review", because the built-in browser is signed in to the Delitech store (read 20 Dec; on 28 Dec the owner’s own Chrome shows the same button, so the review was written from the Shopify account signed in there). The public rating still reads 0. If Delitech is our own or an affiliated store, delete that review in that store's account: Shopify's rules ban reviews from affiliated stores, and the listing can be removed. Never quote its numbers anywhere.
-2. **Signup funnel (read 28 Dec 2026, GA4; PostHog was signed out).** 26 signup clicks in 28 days, 12 of them from Google. PostHog on 23 Dec: 0 signup_complete, the only one ever recorded is 24 Nov; it counts only people who accept analytics cookies. **30 Dec, PostHog connector:** 33 signup clicks from 24 people, 1 to 28 Dec. Plan links from /pricing open the form without “14-day trial. No card.”: fix in the dashboard app. Still needed from the owner: the real number of new accounts since 24 Nov and one test signup on a phone.
+2. **Sign-up count and form: fixed and live 31 Dec** (dashboard repo, commit 3cfc5f34). `signup_complete` now waits for the analytics answer and is sent on “Allow analytics” with its landing page; plan links open with “14-day trial. No card.” Not yet proven with a real new account. Still needed from the owner: whether the paid subscription of 30 Dec was a customer or a test. **The full number of new accounts is in the dashboard's Admin > Website page (database); PostHog counts only people who allow analytics.**
 3. **Four facts only the owner can confirm.** All 54 sign-off rows and the 22 to 23 Dec redesign were approved in chat on 24 Dec, and rows 55 to 61 (Day 38) on 25 Dec. Row 64 (Tier 1, the RTO post) was approved in chat on 26 Dec. Rows 65, 66, 67, 70 and 71 (Tier 1) were approved in chat on 29 Dec. Waiting on 31 Dec: rows 72 and 74 (Tier 1) and rows 62, 63, 68, 69, 73 and 75 (Tier 2). Still open, because an approval cannot make a fact true: is ₹10,000 a setup price a store has really paid (/pricing, every plan); are the men on the AiSensy pricing and best WhatsApp apps covers real people who agreed; are the Gemini prices in two brain films current; do the Hinglish phrases read naturally. Details: `SIGN-OFF-QUEUE.md`, top. The sign-off brake is off (2 Tier 1 rows wait, 31 Dec); a New page still needs the pace rule and the four-test gate.
 4. **App Store: first 5 real reviews, and the store that left (27 Dec).** Ask active merchants (real stores, no incentive, no affiliated store); drafts in `2026-12-14/02-off-page.md`. One store installed on 23 Dec at 11:09 and removed the app at 11:11, reason "Not using app now": ask what it expected, then open the app on a new store and time the first screen.
 5. **Six wrong-business listings** that use topedgeai.com as a spa or salon website: wanderlog, magicpin, sulekha, infobel, bestsalons, mappls. Send the correction requests (drafts in `2026-11-24/`).
 6. **Decide the link-swap posts:** Getgabs #2 on /blog/best-whatsapp-apps-for-shopify, Candy Rack on /blog/best-shopify-upsell-apps, Rahul on /blog/shopify-seo-experts (rahuldsarker.co, linked twice: all three URLs returned HTTP 200 on 20 Dec, so the 402 the audit saw is gone; the open question is only the swap itself). Either rank on merit, or disclose and mark the links rel="sponsored".
-7. **Decisions from the 20-day review (27 Dec):** ~~merge the 3-way AiSensy/WATI board into the 4-way~~ (live 28 Dec); stop the weekly Medium article; and has anyone, inside or hired, used a click, traffic or ranking service (click400.com shows in GA4)? See `2026-12-27/20-DAY-REVIEW.md`. **Partner listings:** ask GoKwik and Shiprocket to list TopEdge AI on their integration pages (drafts on request; `2026-12-20/links/REFERRING-DOMAINS-PLAN.md` method 1).
+7. **For the new plan (31 Dec):** Keyword Planner check done (10.6 row 2). Search Console connector: the sign-in file is saved and Google's Search Console API is on; the owner still has to sign in with Google once; Pages for stores outside India: yes (owner, 31 Dec); still needed: support hours, languages, and any country to leave out. Still open from 27 Dec: has anyone, inside or hired, used a click, traffic or ranking service (click400.com shows in GA4)?
 8. **Real data** (anonymised COD, RTO or cart-recovery numbers from our own stores) to unblock data posts and the benchmark refresh. Without it those rows stay [NEEDS REAL DATA].
 9. **Google Ads campaign C5** lands on https://topedgeai.com/whatsapp-api/india, which returns 404 (curl, 20 Dec). Change its final URL before it is ever switched on.
 10. **Three founder screen recordings, 60 to 90 seconds each:** COD confirmation, WhatsApp cart recovery, and COD to prepaid. Outlines: `2026-11-24/01-day-7-owner-actions.md`, `2026-12-18/02-off-page.md` and `2026-12-25/02-off-page.md`.
@@ -451,7 +454,9 @@ decision that becomes a standing rule goes into DAILY-PROMPT, not back into this
 
 ---
 
-## 9. The plan for Days 20 to 63 (7 Dec 2026 to 19 Jan 2027). LIVE (extended from 1 Jan to 19 Jan on 20 Dec 2026, owner fix prompt)
+## 9. The plan for Days 20 to 63 (7 Dec 2026 to 19 Jan 2027). SUPERSEDED by section 10 on 31 Dec 2026 (owner: "Replace both"); kept as history
+
+**Days 20 to 44 ran from this section. Rows 45 to 63 below are cancelled: what was still worth doing moved to 10.4 and 10.5.** The buyer and off-target page lists in 9.2 are repeated in 10.2.
 
 Owner, 7 Dec 2026: check Search Console questions every day; turn real ones into posts after competitor analysis; fix existing posts with the on-page tool only where needed; grow faster; no generic topics that bring impressions and no customers.
 
@@ -601,3 +606,212 @@ If a January core update starts, these wait until 7 days after it ends. The Day 
 | Best Shopify support apps with WhatsApp (cut 7 Dec) | /blog/best-whatsapp-apps-for-shopify already ranks 9.3 for it |
 | WhatsApp marketing for Shopify (cut 7 Dec) | 12 impressions in 3 months, on a post we already have |
 | Changelog, feature depth, integration pages, other rival boards, query-page scoring, CSP | No evidence they bring buyers in 25 days; reconsider on Day 45 |
+
+## 10. The 90-day plan (1 Jan to 31 Mar 2027). LIVE
+
+Owner, 31 Dec 2026: "Replace both". Written from the audit of 30 and 31 Dec. The reasons in plain words, for the owner: the doc "TopEdge AI SEO growth plan 2027" (https://claude.ai/artifact/Y4oUUem3noJ7aRV1u7musj). This section is the working copy; where they differ, this section wins. Rules stay in DAILY-PROMPT.
+
+**Rewritten the same evening (owner, 31 Dec 2026):** "our goal has to be in icp ... not only from india but across globe", "10k impression and daily 100 clicks", "not with pricing". Worldwide buyer topics now lead, rival pricing posts get facts only (except the two in 10.4), and every day to 31 March has a row. Evidence and the goal worked out: `2026-12-31/ubersuggest/WORLDWIDE-DEMAND-AND-GOAL.md`.
+
+### 10.1 What the data says (read 31 Dec 2026)
+
+1. **Sign-ups could not be counted before 31 Dec; the fix is live since that day.** `signup_complete` was recorded once, on 24 Nov (PostHog). Seven people connected a Shopify store or WhatsApp with no sign-up recorded; at least one is probably our own team. "0 sign-ups" is a counting fault, not a result.
+2. **Pricing posts work best in India.** Named searches, 2 to 29 Dec: GoKwik pricing 6.3, Gallabox 6.8, Bitespeed 8.6, AiSensy 14.0, Interakt 15.1, WATI 23.0. Alternative posts: Zoko 10.5, WATI 17.2, Bitespeed 30.3, Interakt 37.2, AiSensy 47.8.
+3. **Long questions are seen, not clicked.** 78 buyer searches of six or more words, 542 impressions, 0 clicks (1 to 28 Dec); 40 of them in the top 10; about a quarter of the impressions from India.
+4. **An answer can use us without naming us.** 21 of 52 posts never say TopEdge AI in the "Read this first" box; 12 of those are buyer posts.
+5. **No searches in our Search Console in three months** (2,631 read) for opt-in tools or popups, message frequency, country rates or "why" questions, and none that is really about switching provider.
+6. **Rewrites are not the lever.** 5 of 7 December rewrites went down, inside a Google update. The gap is links and App Store reviews: 820 of 845 domains in Ahrefs are spam, and the App Store shows 0 reviews.
+7. **Two off-topic posts are about half of our showings in Google's AI answers:** shipping and profitable businesses, 3,756 of 7,715 from India alone (1 to 28 Dec).
+8. **Price searches carry the real demand (Ubersuggest, India, 31 Dec).** WhatsApp API price words: well over 10,000 a month, against our 283 showings. "wati pricing" 2,400, "aisensy pricing" 1,600, "interakt pricing" 1,600. Alternative searches: 10 to 260. Searches with "Shopify" in them: 10 to 170.
+9. **Many showings are not demand.** "zoko alternative" gave us 970 showings and 0 clicks; India searches it about 40 times a month.
+10. **Page 1 for the short searches is stronger sites,** read on fresh results on 31 Dec. Text fixes win the longer "in India" versions and more clicks; links and reviews win the short ones.
+11. **AI answers never cite us** in the 10 tracked questions. The Shopify App Store is a source in half of them. Small sites with a dated price comparison are cited too.
+12. **Pricing posts bring readers, not sign-ups yet (PostHog, 90 days to 31 Dec, our own team left out).** 74 people read them; 2 of those ever clicked sign-up, and nobody clicked from a pricing post itself. The owner said on 14 Dec that these posts do not bring clients: the data agrees so far, on small numbers (other blog posts: 11 of 304). Most sign-up clicks come from the home page and /pricing. So only two price pages get work in January, WhatsApp API pricing and GoKwik pricing, each with **one next step right after the bill**: a tracked button to start the 14-day trial. If readers click it, the other price posts get the same button.
+13. **The demand outside India is in cart recovery messages, popups and cash on delivery, not in "Shopify WhatsApp".** Worldwide a month: abandoned cart text 1,600, cart email subject lines 1,600, shopify cash on delivery 590, shopify popup 320. In the United States every "Shopify + WhatsApp" search is 30 or less. Smaller sites are on page 1 for all four.
+14. **Site audit: nothing broken.** 162 pages and 170 links read; Ubersuggest's 46 issues are false alarms. Two small technical jobs, both on 13 January: the three tracking scripts start together and block phones, and 43 images have no size.
+All of it, search by search: `2026-12-31/ubersuggest/KEYWORD-DECISIONS.md`.
+
+### 10.2 Targets (Estimates, not promises)
+
+**The owner's goal: 10,000 showings and 100 clicks a day.** It stays the long goal. It cannot be reached with buyers by 31 March: the six new topics together get about 320 searches a day worldwide, and no rival we read gets 100 clicks a day from buyer searches. The step for 31 March is the same two numbers **a week**.
+
+| Measure | 31 Dec | 31 Jan | 28 Feb | 31 Mar |
+|---|---|---|---|---|
+| Showings a week, all pages | 5,600 | 6,000 | 7,500 | **10,000** |
+| Clicks from Google a week, all pages | 47 | 50 | 70 | **100** |
+| Buyer clicks from Google a week | 17 | 20 | 30 | 45 |
+| Buyer clicks from outside India a week (named searches; without the E20 pattern) | set on 4 Jan | | | twice the first reading |
+| Sign-up clicks from Google, 28 days (GA4) | 12 | 14 | 20 | 25 |
+| Completed sign-ups from Google, 28 days | counted since 31 Dec | first reading | 3 | 5 |
+| Tracked buyer searches in the top 10 (Ubersuggest) | 3 seen, many still loading | set on 4 Jan | | set on 4 Jan |
+| Real linking sites (Ahrefs, spam removed) | 25 | 28 | 35 | 40 to 50 |
+| Honest App Store reviews | 0 public | 3 | 6 | 10 |
+
+After that: 3,000 showings and 30 clicks a day by 30 June, 6,000 and 60 by 31 December 2027, 10,000 and 100 in 2028 if links, reviews and searches for our own name grow. Growth from off-target pages does not count: always report buyer pages apart.
+
+Not targets: DR, Ahrefs traffic. Report buyer clicks with and without the suspicious pattern (MISTAKES-REGISTER E20).
+
+**Buyer pages** = posts on WhatsApp, cart, COD or RTO reduction, rival pricing and rival alternatives; compare, feature, pricing, landing, template, journey and tool pages. **Off-target** = shipping aggregators, SEO experts, development companies, upsell apps, trending products, RTO meaning, ecommerce profit, organic vs paid, Facebook ads cost.
+
+### 10.3 The week
+
+| Day | Main job |
+|---|---|
+| Monday | Numbers, sign-up check, internal links, and the weekly article (drafted, then the owner approves it) |
+| Tuesday | One buyer page fixed properly |
+| Wednesday | Research only we have (app prices, 50 real store popups, test carts), a demo video, or a technical fix the row names |
+| Thursday | Links and App Store reviews: 5 messages drafted for the owner to send, 3 of them to real merchants, plus follow-ups |
+| Friday | One new page for stores anywhere in the world when one passes every check; otherwise a second buyer page fix |
+| Saturday | Price and fact checks only |
+| Sunday | No page changes |
+
+The daily checks run every day, Sunday included: Google watch, losing pages, App Store. What each day may change is DAILY-PROMPT section 0.
+
+### 10.4 The days
+
+Every day to 31 March has a row. The last Sunday of each month corrects the next month from its data. When a row is done, write **Done <date> (commit)** in it. A real loser with a clear cause (DAILY-PROMPT 11a) takes the Tuesday or Friday slot first. **If the January Google update starts, New pages and ranking changes wait until 7 days after it ends:** Tuesday and Friday become fact fixes, everything else goes on, and the New pages then follow in the same order, one a week. Never two in a week to catch up.
+
+| Day | Date | Type | Job | Notes |
+|---|---|---|---|---|
+| 45 | Fri 1 Jan | Facts and Fix | **/blog/whatsapp-business-api-pricing-india, our biggest demand (over 10,000 searches a month in India, 8,100 worldwide for "whatsapp business api price").** (1) Read Meta's rate card first. (2) The post and its description already say the rupee card does not change on 1 January: confirm it or correct it the same day. (3) One true line in the opening that names TopEdge AI with a rupee figure. (4) One real picture. (5) The next step (10.1, 12). Nothing else on this page. If India's dollar rate moved (utility expected $0.0118 to $0.009), also correct /pricing/meta-rates and every page that quotes it, with the date read | If the dollar rate moved, re-read every line that compares Dondy's $0.01888 with it ("1.6 times", "60% more"): compareRefresh.ts, compareCompetitors.ts (board title too), compareFeatureMatrix.ts, the Dondy post, blogCalculators.ts, blogPosts.ts ~2503. Remove the AiSensy sale block if AiSensy's page no longer shows the sale. First session of the month: Manual actions, Security issues, AI controls (DAILY-PROMPT 11) |
+| 46 | Sat 2 Jan | Facts | Re-read prices: AiSensy, WATI, Interakt, Bitespeed, Gallabox pricing posts. Trustpilot count: correct `socialProof.json` if it still differs (9 there, 8 on the site) | WATI, Bitespeed and GoKwik pricing are locked for ranking edits until 11 Jan (link pass 1); facts are allowed. About 45 pages show the Trustpilot count: no untouched page may change its date |
+| 47 | Sun 3 Jan | None | Daily checks only | |
+| 48 | Mon 4 Jan | Numbers | Scorecard, sign-up check (first one with the fix live), first positions of the tracked searches, first count of buyer clicks from outside India (10.2), link pass 2, article 1. **Judge:** template-rejected post (2 Jan), Bitespeed alternative (3 Jan), COD to prepaid (4 Jan), old against new AiSensy alternative on final data | Link pass 2 receivers: WATI alternative, best COD app, opt-in consent post. AiSensy alternative: position and impressions only (E20) |
+| 49 | Tue 5 Jan | Fix | /blog/cod-to-prepaid-whatsapp-shopify-india: name TopEdge AI in the opening with one true fact, one real picture, the next step | Our own module, so its reader is the closest to a buyer. Changed 21 Dec: free from 4 Jan |
+| 50 | Wed 6 Jan | Research | Read 10 to 12 popup apps for Friday: price on every plan, free plan, rating, what they collect (WhatsApp, email, SMS), Shopify Plus limits. Confirm support hours and languages for stores abroad with the owner | Ubersuggest: keep or cancel before tomorrow (10.6) |
+| 51 | Thu 7 Jan | Links | 5 messages: GoKwik and Shiprocket integration pages first, 3 merchants for an honest App Store review | Owner sends |
+| 52 | Fri 8 Jan | New | **Best Popup App for Shopify (2027)**: brief 1. For stores anywhere, prices in dollars first | World 830 a month over four wordings. If the update has started or a test fails, run the 29 Jan row |
+| 53 | Sat 9 Jan | Facts | Re-read prices: cart app list, best COD app, best WhatsApp apps, API pricing. **Judge** the RTO benchmark (9 Jan) | |
+| 54 | Sun 10 Jan | None | Daily checks only | |
+| 55 | Mon 11 Jan | Numbers | Scorecard, sign-up check, link pass 3, article 2. **Judge:** cart post and link pass 1 | |
+| 56 | Tue 12 Jan | Fix | /blog/gokwik-pricing-india (2,349 showings, 21 clicks: 0.9%): (1) a plainer title that starts with "GoKwik Pricing", (2) one true line in the opening for a store that wants WhatsApp without changing its checkout, (3) the next step (10.1, 12). Nothing else | Our best buyer post and a working page (11a). Judge the title on clicks and the line on signup clicks. **Judge** Zoko (12 Jan). This is the second and last pricing job of the quarter |
+| 57 | Wed 13 Jan | Technical | (1) Start Google's tag, PostHog and the Meta pixel one after another instead of together (`afterLoadIdle.ts`, `static-entry.ts`); measure blocking time before and after on five page types, and check that a page view and a sign-up click still arrive in GA4, PostHog and the pixel. (2) Width and height on the 43 images of the six pages in 10.5. (3) Price index: first four of 12 apps | Allowed during an update. If one event is lost, undo it. **Judge** the tool finder and the cart app page (13 Jan). /whatsapp-app-for-shopify has about 10 bytes left |
+| 58 | Thu 14 Jan | Links | 5 messages: lists that already rank (Socialee, TheScriptFlow, OrangeMantra), 3 merchants. Follow up 7 Jan | **Judge** the order tracking post (14 Jan) |
+| 59 | Fri 15 Jan | New | **Abandoned Cart Text Message Examples for Shopify (2027)**: brief 2 | World about 2,600 a month over three wordings, India 1,000 for the first. Small extra: /blog/best-shopify-marketing-apps moves TopEdge AI into the fits box (gate 5) |
+| 60 | Sat 16 Jan | Facts | Re-read the five busiest compare boards; add the Getgabs, Dondy and Zoko App Store rupee estimates to sources.ts | |
+| 61 | Sun 17 Jan | None | Daily checks only | |
+| 62 | Mon 18 Jan | Numbers | Scorecard, sign-up check, link pass, article 3. **Judge** "wati vs aisensy" on the 4-way board (18 Jan) and the API pricing change of 1 Jan | Link pass receiver number one: API pricing (its 14 days are over) |
+| 63 | Tue 19 Jan | Fix | /blog/best-shopify-app-for-abandoned-cart-recovery-india: name TopEdge AI in the opening, one real picture, dollar prices beside rupees for stores abroad, link to the 15 Jan post | Search Console: 7.6 for "best whatsapp abandoned cart recovery app for shopify", 15 to 24 for the short versions. The address keeps "india": it is indexed |
+| 64 | Wed 20 Jan | Research | Price index: next four apps. For Friday: set up cash on delivery in a Shopify test store, one screenshot a step, and read Shopify's own help page. Demo 1 if recorded | |
+| 65 | Thu 21 Jan | Links | 5 messages: COD benchmark to sites already writing about COD (Retail Tribe first), 3 merchants. Follow up 14 Jan | |
+| 66 | Fri 22 Jan | New | **Shopify Cash on Delivery (2027): Set Up, Add a Fee and Confirm Orders**: brief 3 | World 590 a month, India, Pakistan, the Gulf, the Philippines. Razorpay's blog and Amaka are on page 1 |
+| 67 | Sat 23 Jan | Facts | Re-read prices on the WATI, AiSensy, Zoko and Bitespeed alternative posts | |
+| 68 | Sun 24 Jan | None | Daily checks only | |
+| 69 | Mon 25 Jan | Numbers | Scorecard, sign-up check, link pass, article 4. If four articles sent no real visitor, tell the owner and stop | Decide with the owner whether Ubersuggest earned its next month |
+| 70 | Tue 26 Jan | Fix | /whatsapp-templates: a clear block of order messages to copy (confirmed, packed, shipped, delivered, COD check) near the top, each with its Meta category | "whatsapp order template" shows 6,600 a month in India but we got 3 showings in 28 days, so expect little. Its COD template answer is already at 1.6 |
+| 71 | Wed 27 Jan | Research | Price index: last four apps, second read of anything odd. Script for demo 2 (cart recovery) | |
+| 72 | Thu 28 Jan | Links | 5 messages, 3 merchants, follow up 21 Jan | |
+| 73 | Fri 29 Jan | Fix | /blog/best-cod-app-for-shopify-india: "Not ideal for" line (gate 5), one picture, the next step, link to the cash on delivery post | Second Friday job; the popup, cart text or COD post takes this slot if one is still waiting |
+| 74 | Sat 30 Jan | Facts | Re-read everything older than 30 days that is left on buyer pages | |
+| 75 | Sun 31 Jan | Review | Read January against 10.2: keep, change or stop each kind of day. Check every New page is indexed. Correct February below if the data says so | No page changes |
+| 76 | Mon 1 Feb | Numbers | Scorecard, sign-up check, link pass, article 5. First session of the month: Manual actions, Security issues, AI controls. **Judge** the popup post on indexing only | |
+| 77 | Tue 2 Feb | Fix | **WhatsApp App Price Index for Shopify:** /compare/alternatives becomes one table of 12 apps, plan price, markup, message rates, trial and reviews, all read by us, in dollars and rupees | The page others can quote. Then a spreadsheet, a PDF and a Zenodo dataset from the same data |
+| 78 | Wed 3 Feb | Research | **50 store popups, part 1:** open 25 real Shopify stores by hand (10 India, 10 United States and United Kingdom, 5 Gulf) and write down offer, field asked, when it shows, consent wording | Look only: never enter an email or phone number |
+| 79 | Thu 4 Feb | Links | 5 messages: offer the price index to sites that already list WhatsApp apps, 3 merchants, follow up | |
+| 80 | Fri 5 Feb | Fix | /blog/whatsapp-abandoned-cart-recovery-shopify: link to the text message post, one picture, facts and missing answers only | A short search we cannot win with a rewrite (11d) |
+| 81 | Sat 6 Feb | Facts | Re-read prices on the cart, COD and WhatsApp app lists | |
+| 82 | Sun 7 Feb | None | Daily checks only | |
+| 83 | Mon 8 Feb | Numbers | Scorecard, sign-up check, link pass, article 6. **Judge** GoKwik (12 Jan) and the button after the bill | If the button was clicked by at least 3 readers, copy it to the other price posts on Saturdays |
+| 84 | Tue 9 Feb | Fix | /pricing/meta-rates: rates for the 12 countries our stores would send to, read on Meta's own card | World 320 a month for "whatsapp marketing message cost". No page per country |
+| 85 | Wed 10 Feb | Research | 50 store popups, part 2: the other 25. Count the results | |
+| 86 | Thu 11 Feb | Links | 5 messages, 3 merchants, follow up | |
+| 87 | Fri 12 Feb | New | **Abandoned Cart Email Subject Lines for Shopify (2027)**: brief 4 | World about 2,600 a month over two wordings. Four weeks after the text message post |
+| 88 | Sat 13 Feb | Facts | Re-read prices on the rival pricing posts | |
+| 89 | Sun 14 Feb | None | Daily checks only | |
+| 90 | Mon 15 Feb | Numbers | Scorecard, sign-up check, link pass, article 7. **Judge** the cart app list (19 Jan) and the cart text post | |
+| 91 | Tue 16 Feb | Fix | /shopify-whatsapp-integration: what works for a store outside India, dollar plans, what Meta charges, one picture | World 210 and 70 a month. App Store pages hold three places |
+| 92 | Wed 17 Feb | Research | Write up the 50 stores: totals by country, three clear findings, one chart. Script for the video "what WhatsApp costs a 500-order store" | |
+| 93 | Thu 18 Feb | Links | 5 messages: offer the popup findings to ecommerce newsletters and agencies, 3 merchants, follow up | |
+| 94 | Fri 19 Feb | New | **Email Popup Examples From 50 Real Shopify Stores (2027)**: brief 5 | United States 70 to 90 a month for each wording, but nobody else has this data: made to earn links |
+| 95 | Sat 20 Feb | Facts | Re-read prices on the alternative posts | |
+| 96 | Sun 21 Feb | None | Daily checks only | |
+| 97 | Mon 22 Feb | Numbers | Scorecard, sign-up check, link pass, article 8, then the Medium verdict (stop if no real visitor). **Judge** the cash on delivery post | |
+| 98 | Tue 23 Feb | Fix | /blog/add-whatsapp-chat-button-shopify: link to the popup post, one picture, answer for stores outside India | Changed 15 Nov |
+| 99 | Wed 24 Feb | Research | **20 test carts:** the owner leaves a cart with their own email in 20 stores; we log what arrives, when and what it says | Owner enters the details. Needed for 12 Mar |
+| 100 | Thu 25 Feb | Links | 5 messages, 3 merchants, follow up | |
+| 101 | Fri 26 Feb | Fix | /blog/whatsapp-opt-in-shopify-india: consent wording for the United Kingdom, Europe and the Gulf from official sources, link to both popup posts | India 260 a month for "whatsapp opt in". Changed 21 Oct |
+| 102 | Sat 27 Feb | Facts | Re-read the five busiest compare boards and the popup post | |
+| 103 | Sun 28 Feb | Review | Read February against 10.2 and correct March below. Decide the off-topic posts with the owner if the update ended 7 days ago (10.6) | No page changes |
+| 104 | Mon 1 Mar | Numbers | Scorecard, sign-up check, link pass. First session of the month: Manual actions, Security issues, AI controls. **Judge** the subject lines post | |
+| 105 | Tue 2 Mar | Fix | /blog/how-to-stop-fake-cod-orders-shopify: name TopEdge AI in the opening, link to the cash on delivery post, one picture | |
+| 106 | Wed 3 Mar | Research | Test carts: count the messages and write the findings | |
+| 107 | Thu 4 Mar | Links | 5 messages, 3 merchants, follow up | |
+| 108 | Fri 5 Mar | Fix | /whatsapp-abandoned-cart-recovery-app: dollar plans beside rupees, one line for stores abroad | Landing page: never ship its HTML from a local build |
+| 109 | Sat 6 Mar | Facts | Re-read prices on the cart, COD and WhatsApp app lists | |
+| 110 | Sun 7 Mar | None | Daily checks only | |
+| 111 | Mon 8 Mar | Numbers | Scorecard, sign-up check, link pass. **Judge** the 50 stores post and the price index | |
+| 112 | Tue 9 Mar | Fix | /compare/topedge-vs-wati-vs-interakt-vs-aisensy: the price table from the index, same reading date | |
+| 113 | Wed 10 Mar | Research | Publish the 50-store data on Zenodo after the owner's yes. Demo 3 | |
+| 114 | Thu 11 Mar | Links | 5 messages with the 50-store data, 3 merchants, follow up | |
+| 115 | Fri 12 Mar | New | **Abandoned Cart Email Examples From 20 Shopify Stores (2027)**: brief 6 | World about 2,600 a month over four wordings. Only with the test cart data |
+| 116 | Sat 13 Mar | Facts | Re-read prices on the rival pricing posts | |
+| 117 | Sun 14 Mar | None | Daily checks only | |
+| 118 | Mon 15 Mar | Numbers | Scorecard, sign-up check, link pass | |
+| 119 | Tue 16 Mar | Fix | /blog/interakt-alternative-shopify-india: name TopEdge AI in the opening, one picture, prices re-read | |
+| 120 | Wed 17 Mar | Research | Price index, second reading: what changed since January | |
+| 121 | Thu 18 Mar | Links | 5 messages, 3 merchants, follow up | |
+| 122 | Fri 19 Mar | New or Fix | Open slot: the best new buyer search found in Search Console since January, if it passes every test. Otherwise fix the weakest New page | |
+| 123 | Sat 20 Mar | Facts | Re-read prices on the alternative posts | |
+| 124 | Sun 21 Mar | None | Daily checks only | |
+| 125 | Mon 22 Mar | Numbers | Scorecard, sign-up check, link pass | |
+| 126 | Tue 23 Mar | Fix | The New page closest to page 1 (position 8 to 20) | |
+| 127 | Wed 24 Mar | Research | Update the price index page with the second reading. Demo 4 | |
+| 128 | Thu 25 Mar | Links | 5 messages, 3 merchants, follow up | |
+| 129 | Fri 26 Mar | Fix | The buyer page with the most showings from outside India and no clicks | |
+| 130 | Sat 27 Mar | Facts | Re-read the five busiest compare boards and the popup post | |
+| 131 | Sun 28 Mar | None | Daily checks only | |
+| 132 | Mon 29 Mar | Numbers | Scorecard, sign-up check, final data for the review | |
+| 133 | Tue 30 Mar | Facts | Broken links, facts and index check on all New pages | |
+| 134 | Wed 31 Mar | Review | Ninety-day review against 10.2. Keep what brought sign-up clicks, stop the rest, write April to June | No page changes |
+
+**Stages**
+
+| Stage | Dates | Work |
+|---|---|---|
+| 1. Start | 1 Jan until the Google update starts | Meta's rates, the popup post, the cart text post |
+| 2. Update running | From its start until 7 days after it ends | Facts, technical fixes, research, link and review requests |
+| 3. Build worldwide | After that, to the end of February | COD setup, price index, country rates, subject lines, 50 stores |
+| 4. Grow | March | Test cart post, second price reading, links earned with our data |
+| 5. Review | 31 March | Keep what worked, stop what did not |
+
+### 10.5 Reserve list (only when a dated row cannot run, top first)
+
+| # | Page | What to change |
+|---|---|---|
+| 1 | /blog/bitespeed-pricing-india | One clearer description; name us in the opening |
+| 2 | /blog/cod-rto-benchmark-india-2026 | COD share of orders, one sourced answer |
+| 3 | AiSensy, WATI, Interakt and Gallabox pricing posts | The button after the bill, only if the test of 8 February passes. Until then facts on Saturdays |
+| 4 | Openings of WhatsApp automation, app vs API, template rejected | One true line that names us, when the page is open for another reason |
+| 5 | /features/profit-loss | One short answer on profit analytics (feature copy is frozen: owner's yes) |
+
+- **Not before the 31 March review:** new pricing posts for Gupshup, Zoko or DoubleTick (owner, 31 Dec: not with pricing).
+- **Image sizes (technical, allowed during an update):** /whatsapp-abandoned-cart-recovery-app, /shopify-whatsapp-integration, /whatsapp-app-for-shopify, /shopify-whatsapp-order-notifications, /rto-reduction-shopify and /customers have images without width and height; the first five also lazy-load their first image. Landing pages are built by `scripts/generate-landing-pages.mjs`; never ship their HTML from a local build.
+- **No rewrite, links and reviews only:** best WhatsApp apps, WhatsApp automation, WhatsApp API pricing (after the small 1 Jan change), Bitespeed alternative, Zoko alternative, AiSensy alternative, WhatsApp cart recovery.
+- **Pictures and habit sentences** left over from section 9 are added when a page is opened for another reason. They never take a day of their own.
+- **No new page for:** switching provider, message frequency, message rates by country, collecting numbers, WhatsApp or email popup, COD statistics. Each is a section on a page we have (calendar, first table). Also none for rival reviews, link generators or bulk senders, and never a copy of a page for each country (DAILY-PROMPT 5.5, 11b D2).
+
+### 10.6 Waiting for the owner (nothing below happens without a yes)
+
+| # | Decision | Recommendation |
+|---|---|---|
+| 1 | Sign-up count and form text, in the dashboard app | **Done 31 Dec:** live on dash.topedgeai.com (commit 3cfc5f34). Not yet proven with a real new account |
+| 2 | Opt-in page | **Checked 31 Dec.** Read 31 Dec in Keyword Planner (Dec 2025 to Nov 2026, India / worldwide, searches a month): shopify popup app 10 to 100 / 100 to 1,000; shopify popup 10 to 100 / 100 to 1,000; best popup app for shopify 10 to 100 / 10 to 100; shopify opt in 10 to 100 / 10 to 100; no figure in either for spin wheel app shopify, whatsapp popup shopify, best opt in tools for shopify. Build it, named after "best popup app for shopify"; expect small numbers from India |
+| 3 | Off-topic posts: hide SEO experts and RTO meaning from Google | 7 days after the January update ends. **Changed 31 Dec:** trending products stays live, because up to 4 people clicked sign-up on it in 90 days (PostHog) and nobody did on a pricing post; first find out if they run stores. Keep shipping live too (2 people), never expand either |
+| 4 | The three link-swap posts (Getgabs, Candy Rack, Rahul) | Mark the links sponsored, or remove the agreed place |
+| 5 | Pages for stores outside India | **Yes, owner, 31 Dec 2026** ("not only from india but across globe"). From 8 January. Still needed from the owner: support hours, languages the team can answer in, and whether any country is excluded [NEEDS REAL DATA] |
+| 6 | Each article, post, upload and message | The owner approves the exact text first |
+| 7 | Ubersuggest: keep or cancel before 7 Jan (₹964.75 is due that day) | Connected 31 Dec. Keep one month: it is the only source of worldwide volumes. Decide again on 25 Jan |
+| 8 | SoftwareSuggest free listing (page 1 for "gokwik pricing" and "doubletick pricing") | Yes. The owner creates the vendor login; Claude prepares the text |
+
+### 10.7 Outside work
+
+| When | What | Who |
+|---|---|---|
+| Thursdays | 5 messages: partner apps, merchants and agencies, lists that already rank, sites that name us without a link. Each asks for a buyer page, not the home page | Claude drafts, owner sends |
+| Mondays, 4 Jan to 22 Feb | One original Medium article, AI label near the top (`medium/QUEUE.md`) | Claude drafts; posted after the owner approves |
+| Up to 2 a month | dev.to: a technical post under the TopEdge AI organization, AI label, no promotion | Same |
+| Once a quarter | Zenodo: one real dataset (price index first) | Same |
+| Twice a week | LinkedIn founder post with one real number | Claude drafts, owner posts |
+| Twice a month | Product demo, embedded on the matching page. January: COD confirmation, cart recovery. First in February: what WhatsApp costs a 500-order store, because a YouTube video is on page 1 for "interakt pricing" | Owner records, Claude scripts |
+
+Goal: 15 to 25 new real linking sites by 31 March (Estimate).

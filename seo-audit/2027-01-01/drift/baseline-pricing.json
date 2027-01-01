@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "baseline_id": 240,
+  "url": "https://topedgeai.com/pricing",
+  "timestamp": "2027-01-01T01:14:59.473908+00:00",
+  "summary": {
+    "title": "TopEdge AI Pricing: Plans from \u20b91,999/mo, 0% Meta Markup",
+    "meta_description": "TopEdge AI pricing: \u20b91,999 to \u20b96,499/mo incl. GST by order volume, or from $19 o...",
+    "canonical": "https://topedgeai.com/pricing",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1": "TopEdge AI pricing, by the orders you ship, with 0% Meta markup.",
+    "h2_count": 11,
+    "h3_count": 16,
+    "schema_count": 5,
+    "og_tag_count": 11,
+    "cwv_captured": false,
+    "status_code": 200,
+    "html_hash": "e7822a0d2afa..."
+  }
+}

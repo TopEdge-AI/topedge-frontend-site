@@ -370,12 +370,12 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
     brandTag: 'WhatsApp widget + USD automation',
     title: 'TopEdge AI vs Dondy (2027): 0% Markup vs a 1.6x Message Rate',
     description:
-      'TopEdge AI vs Dondy for Shopify India, read 24 Dec 2026: Meta’s ₹0.8631 rate at 0% markup vs Dondy’s $0.01888 India rate and $79.99 automation.',
+      'TopEdge AI vs Dondy for Shopify India, read 1 Jan 2027: Meta’s ₹0.8631 rate at 0% markup vs Dondy’s $0.0144 India rate and $79.99 automation.',
     keywords:
       'TopEdge AI vs Dondy, Dondy alternative Shopify, Dondy WhatsApp markup, Dondy pricing India, Dondy vs TopEdge AI',
     h1: 'TopEdge AI vs Dondy',
-    subtitle: 'TopEdge AI vs Dondy for Shopify India D2C brands, checked 24 December 2026.',
-    researchAsOf: 'Dec 2026',
+    subtitle: 'TopEdge AI vs Dondy for Shopify India D2C brands, checked 1 January 2027.',
+    researchAsOf: 'Jan 2027',
     matrix: DONDYY_PAIRWISE_MATRIX.map(({ label, description, topedge, competitor }) => ({
       label,
       description,
@@ -383,7 +383,7 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
       competitor,
     })),
     matrixNote:
-      'Checked 24 Dec 2026: Shopify listing apps.shopify.com/dondy-marketing-ai shows Built for Shopify, 4.9★ / 839 reviews, Free widget, Pro $6.99, Power Automation $79.99 (about ₹7,420 a month as Shopify’s estimate), Elite $159.99. dondy.net/dondy-pricing also lists an Ultimate $299 tier and the per-market rate table (India $0.01888, 1.6× the $0.0118 on Meta’s USD rate card effective 1 Oct 2026). Surfaces disagree on agent seats (listing: 5 on Elite; site: unlimited) and on the US floor (“from $0.0158” on the listing vs North America $0.04 on the table). Dondy bills in dollars: at ₹93.92 to the dollar (ECB reference rate, 6 Nov 2026) that India row is about ₹1.77 a message against Meta’s ₹0.8631 INR rate, about ₹0.91 extra per send, or about ₹9,100 on 10,000 marketing messages. Verify both before purchase.',
+      'Checked 1 Jan 2027: Shopify listing apps.shopify.com/dondy-marketing-ai shows Built for Shopify, 4.9★ / 830 reviews, Free widget, Pro $6.99, Power Automation $79.99 (about ₹7,494 a month as Shopify’s estimate), Elite $159.99. dondy.net/dondy-pricing also lists an Ultimate $299 tier and the per-market rate table (India $0.0144, 1.6× the $0.009 on Meta’s USD rate card effective 1 Jan 2027). Surfaces disagree on agent seats (listing: 5 on Elite; site: unlimited) and on the US floor (“from $0.0158” on the listing vs North America $0.04 on the table). Dondy bills in dollars: at ₹93.92 to the dollar (ECB reference rate, 6 Nov 2026) that India row is about ₹1.35 a message against Meta’s ₹0.8631 INR rate, about ₹0.49 extra per send, or about ₹4,900 on 10,000 marketing messages. Verify both before purchase.',
     related: [
       { label: 'Dondy alternative (markup)', href: '/blog/dondy-alternative-shopify-india' },
       { label: 'Best WhatsApp apps for Shopify', href: '/blog/best-whatsapp-apps-for-shopify' },

@@ -98,7 +98,7 @@ const pricingPage = maxIso(
 const compareTwoWay = maxIso(compareCompetitors, compareFeatureMatrix);
 // Fixed date (27 Dec 2026): repointing one link on the page moved its date. Move it when the
 // page's own copy or prices change.
-const compareAlternatives = '2026-12-23';
+const compareAlternatives = '2027-01-01';
 const compareThreeWay = maxIso(compareThreeWayPage, compareFeatureMatrix);
 const featurePages = maxIso(features, productPages);
 const home = maxIso(

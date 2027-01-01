@@ -262,7 +262,7 @@ const AISENSY_PRICING_FAQS: Faq[] = [
   {
     question: 'Can I use AiSensy for under ₹1,000 a month?',
     answer:
-      'Only on the Free Forever plan, which cannot broadcast. The cheapest paid option on the pricing page is AiSensy Basic billed yearly at ₹1,350 a month (₹16,200 a year), before GST and messages, checked 15 December 2026. Its year-end sale lowers that to ₹1,200 until 31 December 2026. One thousand marketing messages add ₹1,090 on top of that.',
+      'Only on the Free Forever plan, which cannot broadcast. The cheapest paid option on the pricing page is AiSensy Basic billed yearly at ₹1,350 a month (₹16,200 a year), before GST and messages, checked 15 December 2026. Its year-end sale was due to end on 31 December 2026; the offer page still showed ₹1,200 a month for a year on 1 January 2027. One thousand marketing messages add ₹1,090 on top of that.',
   },
   {
     question: 'Does AiSensy charge a setup fee?',
@@ -1671,7 +1671,7 @@ ${verdict(`<p><strong>Bitespeed publishes no price.</strong> On 20 December 2026
 <li><strong>Submit new templates on day one.</strong> Meta’s approval is the slow part, not the Shopify connection. Common rejection causes are in <a href="/blog/whatsapp-template-rejected-meta-shopify-fix">why Meta rejects WhatsApp templates</a>.</li>
 <li><strong>Rebuild the journey that earns most.</strong> Cart recovery or COD confirmation, not all of them at once. Prove it against your old numbers.</li>
 <li><strong>Pause, do not delete.</strong> Keep Bitespeed’s journeys paused for two weeks so you can fall back without a gap.</li>
-<li><strong>Check your Meta billing currency.</strong> Meta says eligible Indian businesses must move their messaging accounts to INR billing by 31 December 2026, after which it stops delivering messages from non-INR accounts (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing page</a>, checked 26 November 2026).</li>
+<li><strong>Check your Meta billing currency.</strong> Meta gave eligible Indian businesses until 31 December 2026 to move their messaging accounts to INR billing, and no longer delivers messages from non-INR accounts (<a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s pricing page</a>, checked 1 January 2027).</li>
 </ol>
 
 <h2>Where TopEdge AI is the stronger pick, and where Bitespeed is</h2>
@@ -2018,7 +2018,7 @@ ${verdict(`<p><strong>The best Updatrr alternative for Shopify India depends on 
 <li>Run one real abandoned checkout and one real COD order on a spare number, and confirm both on a real phone.</li>
 <li>For COD, extend the test past a week. You need to see confirmed orders ship <em>and</em> find out whether they come back, and that cycle is longer than any trial.</li>
 </ol>
-<p>While you are costing it, check your WABA's billing currency. Every Indian WhatsApp Business Account has to be on INR billing by <strong>31 December 2026</strong> or Meta stops delivery on 1 January 2027, and that migration needs a new WABA rather than a settings change. The <a href="/blog/whatsapp-business-api-pricing-india">India pricing guide</a> covers it.</p>
+<p>While you are costing it, check your WABA's billing currency. Eligible Indian WhatsApp Business Accounts had to be on INR billing by <strong>31 December 2026</strong>, and Meta stopped delivery for the rest on 1 January 2027. That migration needs a new WABA rather than a settings change. The <a href="/blog/whatsapp-business-api-pricing-india">India pricing guide</a> covers it.</p>
 
 <h2>When is TopEdge AI the better Updatrr alternative?</h2>
 <p>Not on price. From 500 orders a month Updatrr’s Growth plan is the cheaper bill, and we say so on every page that compares the two. TopEdge AI is the better choice when you need what Updatrr’s plans do not list.</p>
@@ -2386,7 +2386,7 @@ COD hi theek hai? Koi baat nahin, hum waise hi bhej denge.</p>
 <p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite, and COD to prepaid is one module of it. COD confirmation is on every plan, from Launch at ₹1,999 a month including GST. The automated prepaid switch, with the payment link and the suppression rule above, is on <strong>Growth</strong> at ₹3,999 a month (₹3,199 billed yearly) and on Scale. On the Shopify App Store the same plans are $19, $39 and $65 a month, billed by Shopify in USD.</p>
 <p>Meta bills your own WhatsApp Business Account directly at its published rates, and we add 0%. TopEdge AI integrates with GoKwik and Shiprocket; if you run GoKwik checkout, <a href="/blog/gokwik-pricing-india">GoKwik’s own price cards</a> are worth reading next to ours. Plans and limits are on <a href="/pricing">pricing</a>, the flow on <a href="/features/cod-confirmation">COD confirmation</a>, and the branching on <a href="/features/journeys">Journeys</a>.</p>
 <p><strong>Not ideal for:</strong> stores that want buyers called by phone, a part payment taken in advance on COD orders, or a new checkout. TopEdge AI does none of those three.</p>
-<p>Two dates while you cost this. Eligible Indian WhatsApp Business accounts must move to INR billing by <strong>31 December 2026</strong>, after which Meta stops delivering messages from accounts that have not. And Meta’s pricing page, checked 21 December 2026, lists no change to India’s INR rates on <strong>1 January 2027</strong>. They stay at ₹0.8631 marketing and ₹0.1150 utility, so none of the arithmetic on this page changes in the new year.</p>
+<p>Two things to check while you cost this. Eligible Indian WhatsApp Business accounts had to move to INR billing by <strong>31 December 2026</strong>, and Meta no longer delivers messages from accounts that have not. India’s INR rates did not change on <strong>1 January 2027</strong>: Meta’s price tool showed ₹0.8631 marketing and ₹0.1150 utility that day, so the arithmetic on this page still holds.</p>
 
 ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid conversion')}
 
@@ -2407,7 +2407,7 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid con
     ],
     slug: 'best-shopify-app-for-abandoned-cart-recovery-india',
     date: '2026-10-30',
-    updated: '2026-12-25',
+    updated: '2027-01-01',
     readTime: '18 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -2794,9 +2794,9 @@ ${faqHtml(COD_PREPAID_FAQS, 'Frequently asked questions about COD to prepaid con
 <h3>10. Dondy: best for testing WhatsApp with a free chat button</h3>
 <p><strong>Best for:</strong> stores that want to start on a free plan and find out whether WhatsApp recovery works for them at all.</p>
 <p><strong>Skip if:</strong> you need automated recovery on a small budget; automation starts on the $79.99 Power Automation plan.</p>
-<p><strong>Price:</strong> free chat button plan; Pro $6.99 a month with manual recovery; automated recovery from Power Automation at $79.99; India message rate $0.01888 (checked 22 December 2026).</p>
-<p><a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's Shopify listing</a> covers WhatsApp marketing and abandoned cart automation, carries the Built for Shopify badge, is rated 4.9 from 839 reviews and lists COD verification among its chat features. The listing marks it as popular with stores based in India; the developer address on the same page is in Israel.</p>
-<p><strong>Know what the free plan covers.</strong> On <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's listing</a> (checked 22 December 2026) the free plan is a WhatsApp chat button with prefilled messages, and dondy.net adds 10 manual cart reminders to it. Pro at $6.99 a month adds manual cart recovery, and automated WhatsApp cart recovery starts on Power Automation at $79.99. The button is still a cheap first test of a question worth answering before you spend anything: do your customers start WhatsApp chats at all? If almost nobody taps it in a month, no recovery app on this list will fix that.</p>
+<p><strong>Price:</strong> free chat button plan; Pro $6.99 a month with manual recovery; automated recovery from Power Automation at $79.99; India message rate $0.0144 (checked 1 January 2027).</p>
+<p><a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's Shopify listing</a> covers WhatsApp marketing and abandoned cart automation, carries the Built for Shopify badge, is rated 4.9 from 830 reviews and lists COD verification among its chat features. The listing marks it as popular with stores based in India; the developer address on the same page is in Israel.</p>
+<p><strong>Know what the free plan covers.</strong> On <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's listing</a> (checked 1 January 2027) the free plan is a WhatsApp chat button with prefilled messages, and dondy.net adds 10 manual cart reminders to it. Pro at $6.99 a month adds manual cart recovery, and automated WhatsApp cart recovery starts on Power Automation at $79.99. The button is still a cheap first test of a question worth answering before you spend anything: do your customers start WhatsApp chats at all? If almost nobody taps it in a month, no recovery app on this list will fix that.</p>
 <p><strong>What to check before you stay.</strong> Interface languages are English, Spanish, Italian, Portuguese, French and Turkish, which tells you where the product's centre of gravity is. Free plans on messaging apps are usually bounded by message volume rather than features, so find the ceiling before you build a journey on top of it, and confirm what happens to queued messages when you hit it.</p>
 <p><strong>Watch-out:</strong> breadth across many markets tends to cost depth in any one of them, and the India-specific work here is COD, RTO and prepaid conversion. Detail: <a href="/blog/dondy-alternative-shopify-india">Dondy alternatives for Shopify India</a>.</p>
 
@@ -3550,7 +3550,7 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
     ],
     slug: 'aisensy-pricing-india',
     date: '2026-11-12',
-    updated: '2026-12-15',
+    updated: '2027-01-01',
     readTime: '8 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -3626,8 +3626,8 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 </div>
 <p>All figures are per month, before GST. Quarterly is charged as ₹4,275, ₹9,120, ₹25,935 and ₹1,28,250 a quarter. Yearly is charged up front as ₹16,200, ₹34,560, ₹98,280 and ₹4,86,000.</p>
 
-<h3>The year-end sale, until 31 December 2026</h3>
-<p>AiSensy’s <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">offer page</a> sells a three-month plan for ₹3,999 + GST, about ₹1,333 a month, or twelve months for ₹14,400 + GST, which is ₹1,200 a month. The page gives the list price as ₹4,500 for three months, the same as Basic, with one owner and five team members. It says the sale ends on 31 December 2026.</p>
+<h3>The year-end sale, still shown on 1 January 2027</h3>
+<p>AiSensy’s <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">offer page</a> sells a three-month plan for ₹3,999 + GST, about ₹1,333 a month, or twelve months for ₹14,400 + GST, which is ₹1,200 a month. The page gives the list price as ₹4,500 for three months, the same as Basic, with one owner and five team members. Its sale countdown ran to 31 December 2026, and the page still showed these prices on 1 January 2027. Confirm the price at checkout.</p>
 <p>New users also get one-time credits: ₹550 for WhatsApp and ₹1,000 for Meta ads on the quarterly plan. Message rates do not fall, so the sale saves you ₹167 to ₹300 a month against Basic’s monthly price.</p>
 
 <h3>Add-ons you pay for on any plan</h3>
@@ -3700,7 +3700,7 @@ ${faqHtml(WATI_PRICING_FAQS, 'Frequently asked questions about Wati pricing')}
 
 ${faqHtml(AISENSY_PRICING_FAQS, 'Frequently asked questions about AiSensy pricing')}
 
-<p class="mkt-blog-footnote">Sources, checked 15 December 2026: the <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing page</a> on its monthly, quarterly and yearly tabs, including rates, add-ons and the Enterprise tier; AiSensy’s <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">offer page</a> for the year-end sale; <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">AiSensy on the Shopify App Store</a>; and <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>. <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a> was checked 1 December 2026. Meta’s India rates are in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>, effective 1 October 2026. Dollar conversions use the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> rate for 6 November 2026. TopEdge AI’s website prices are on our <a href="/pricing">pricing page</a>.</p>
+<p class="mkt-blog-footnote">Sources, checked 15 December 2026: the <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing page</a> on its monthly, quarterly and yearly tabs, including rates, add-ons and the Enterprise tier; AiSensy’s <a href="https://combo.aisensy.com/india-growth" target="_blank" rel="noopener noreferrer">offer page</a> for the year-end sale, checked 1 January 2027; <a href="https://apps.shopify.com/aisensy-whatsapp-marketing" target="_blank" rel="noopener noreferrer">AiSensy on the Shopify App Store</a>; and <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>. <a href="https://apps.shopify.com/topedge-ai" target="_blank" rel="noopener noreferrer">TopEdge AI on the Shopify App Store</a> was checked 1 December 2026. Meta’s India rates are in <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">its pricing documentation</a>, effective 1 October 2026. Dollar conversions use the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a> rate for 6 November 2026. TopEdge AI’s website prices are on our <a href="/pricing">pricing page</a>.</p>
 `,
   },
   {

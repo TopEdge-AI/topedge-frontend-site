@@ -4,17 +4,17 @@
  */
 export const CONTENT_DATES = {
   /** Last edit of compare competitor data (+ feature matrix). */
-  compareTwoWay: '2026-12-27',
+  compareTwoWay: '2027-01-01',
   /** Last edit of 3-way compare page (+ feature matrix). */
-  compareThreeWay: '2026-12-27',
+  compareThreeWay: '2027-01-01',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2026-12-31',
+  blogPosts: '2027-01-01',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-23',
   /** Last edit of published plan catalog (pricing Offers). */
   pricing: '2026-12-23',
   /** Last edit of the /pricing/meta-rates page. */
-  metaRates: '2026-12-22',
+  metaRates: '2027-01-01',
 } as const;
 
 export const BLOG_DATES_BY_SLUG = {
@@ -27,12 +27,12 @@ export const BLOG_DATES_BY_SLUG = {
   "what-is-ecommerce-automation-shopify-whatsapp": "2026-10-21",
   "ai-whatsapp-chatbot-for-shopify-india": "2026-12-23",
   "zoko-alternative-shopify-india": "2026-12-29",
-  "getgabs-alternative-shopify-whatsapp": "2026-12-22",
+  "getgabs-alternative-shopify-whatsapp": "2027-01-01",
   "kanal-whatsapp-alternative-shopify": "2026-12-22",
   "how-to-choose-whatsapp-app-shopify-app-store": "2026-12-25",
-  "whatsapp-business-api-pricing-india": "2026-12-14",
-  "dondy-alternative-shopify-india": "2026-12-24",
-  "whatsapp-automation-for-shopify": "2026-12-19",
+  "whatsapp-business-api-pricing-india": "2027-01-01",
+  "dondy-alternative-shopify-india": "2027-01-01",
+  "whatsapp-automation-for-shopify": "2027-01-01",
   "best-whatsapp-apps-for-shopify": "2026-12-24",
   "organic-vs-paid-ecommerce-marketing-2026": "2026-10-21",
   "cod-rto-benchmark-india-2026": "2026-12-26",
@@ -48,11 +48,11 @@ export const BLOG_DATES_BY_SLUG = {
   "whatsapp-opt-in-shopify-india": "2026-10-21",
   "updatrr-alternative-shopify-india": "2026-12-25",
   "cod-to-prepaid-whatsapp-shopify-india": "2026-12-21",
-  "best-shopify-app-for-abandoned-cart-recovery-india": "2026-12-25",
+  "best-shopify-app-for-abandoned-cart-recovery-india": "2027-01-01",
   "ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution": "2026-11-01",
   "interakt-pricing-india": "2026-12-17",
   "wati-pricing-india": "2026-12-07",
-  "aisensy-pricing-india": "2026-12-15",
+  "aisensy-pricing-india": "2027-01-01",
   "rto-meaning-ecommerce": "2026-11-17",
   "add-whatsapp-chat-button-shopify": "2026-11-15",
   "best-shipping-aggregators-logistics-tools-india": "2026-11-17",

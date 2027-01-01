@@ -46,12 +46,12 @@ const VENDOR = {
   /** AiSensy, per service message after the same 1,000 free. Read 2026-10-21. */
   aisensyService: 0.145,
   /**
-   * Dondy's published India per-message rate, $0.01888, read 2026-11-08 and
-   * billed in dollars, so converted at USD_INR (about ₹1.77). Until 8 Nov this
-   * was 1.381, the 60% applied to Meta's INR card, which understated the real
+   * Dondy's published India per-message rate, $0.0144, read 2027-01-01 ($0.01888
+   * until December) and billed in dollars, so converted at USD_INR (about ₹1.35).
+   * Until 8 Nov this was 1.381, the 60% applied to Meta's INR card, which understated the real
    * charge. /pricing, /pricing/meta-rates and the Dondy post print the same.
    */
-  dondyMarketingInr: 0.01888 * USD_INR,
+  dondyMarketingInr: 0.0144 * USD_INR,
 } as const;
 
 /** Amazon Shipping India and ClickPost cost bands per returned COD parcel. */
@@ -213,7 +213,7 @@ const WHATSAPP_BILL: Calculator = {
         },
         {
           label: 'Add a published marketing markup',
-          detail: `Dondy's India rate of $0.01888, billed in dollars, is about ${inrRate.format(VENDOR.dondyMarketingInr)} a message at ₹93.92 to the dollar, against Meta's ${inrRate.format(META_INDIA.marketing)} INR rate. In dollars it is 60% above Meta's own $0.0118`,
+          detail: `Dondy's India rate of $0.0144, billed in dollars, is about ${inrRate.format(VENDOR.dondyMarketingInr)} a message at ₹93.92 to the dollar, against Meta's ${inrRate.format(META_INDIA.marketing)} INR rate. In dollars it is 60% above the $0.009 on Meta's January 2027 card`,
           value: `+${money(marketingMarkup)}`,
         },
       ],
@@ -221,7 +221,7 @@ const WHATSAPP_BILL: Calculator = {
     };
   },
   footnote:
-    'Meta India rates read off Meta’s WhatsApp Business Platform pricing documentation on 21 October 2026, AiSensy’s off its own pricing page and Dondy’s off dondy.net, all re-read unchanged on 22 December 2026. Dondy’s dollar rate is converted at ₹93.92, the ECB reference rate for 6 November 2026, and the rupee figure moves with it. Volume tiers are ignored here because utility tiers start at 25,000,000 messages a month. Your own rate card in Meta Business Manager is the only number that will match your invoice.',
+    'Meta’s India rates, AiSensy’s rates from its own pricing page and Dondy’s rate from dondy.net were checked on 1 January 2027. Dondy’s dollar rate is converted at ₹93.92, the ECB reference rate for 6 November 2026, and the rupee figure moves with it. Volume tiers are ignored here because utility tiers start at 25,000,000 messages a month. Your own rate card in Meta Business Manager is the only number that will match your invoice.',
 };
 
 const RTO_COST: Calculator = {

@@ -1,0 +1,29 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2027-01-01",
+ "results": [
+  {
+   "route": "/compare/alternatives",
+   "hard": [
+    "description: \"10 WhatsApp tools for Shopify India read 25 Nov to 23 Dec 2026: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.\" → \"10 WhatsApp tools for Shopify India read 27 Nov 2026 to 1 Jan 2027: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.\""
+   ],
+   "soft": [],
+   "words": [
+    1297,
+    1299
+   ]
+  },
+  {
+   "route": "/blog/whatsapp-business-api-pricing-india",
+   "hard": [],
+   "soft": [
+    "h2 removed (1): WhatsApp Business API pricing by provider, per 1,000 messages (checked 14 December 2026)",
+    "h2 added (1): WhatsApp Business API pricing by provider, per 1,000 messages (checked 1 January 2027)"
+   ],
+   "words": [
+    4129,
+    4237
+   ]
+  }
+ ]
+}

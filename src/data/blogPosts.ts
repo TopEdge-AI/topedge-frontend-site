@@ -1927,7 +1927,7 @@ export const blogPosts: BlogPost[] = [
     ],
     slug: 'getgabs-alternative-shopify-whatsapp',
     date: '2026-09-20',
-    updated: '2026-12-22',
+    updated: '2027-01-01',
     readTime: '9 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -2044,7 +2044,7 @@ export const blogPosts: BlogPost[] = [
 <tr><td><strong>TopEdge AI</strong></td><td>₹1,999, ₹3,999 and ₹6,499 a month including GST, 0% on Meta’s rates</td><td>COD-heavy Indian Shopify stores up to 1,500 orders a month</td></tr>
 <tr><td><strong>Updatrr</strong></td><td>Growth $29.99 a month, no markup stated (checked 22 Dec 2026)</td><td>Shopify stores that want one simple app. <a href="/blog/updatrr-alternative-shopify-india">Updatrr comparison</a></td></tr>
 <tr><td><strong>Interakt</strong></td><td>Shopify plans from ₹1,939.06 a month, rates 10% to 39% above Meta (checked 22 Dec 2026)</td><td>Teams that want Instagram in the same inbox. <a href="/blog/interakt-alternative-shopify-india">Interakt alternatives</a></td></tr>
-<tr><td><strong>Dondy</strong></td><td>Free widget, Pro $6.99 a month, about ₹1.74 a marketing message to India (checked 22 Dec 2026)</td><td>Stores that mostly need a chat button. <a href="/blog/dondy-alternative-shopify-india">Dondy alternatives</a></td></tr>
+<tr><td><strong>Dondy</strong></td><td>Free widget, Pro $6.99 a month, about ₹1.35 a marketing message to India (checked 1 Jan 2027)</td><td>Stores that mostly need a chat button. <a href="/blog/dondy-alternative-shopify-india">Dondy alternatives</a></td></tr>
 </tbody>
 </table>
 </div>
@@ -2367,14 +2367,14 @@ export const blogPosts: BlogPost[] = [
     description:
       'WhatsApp Business API pricing in India: Meta charges ₹0.8631 a marketing and ₹0.115 a utility message, unchanged on 1 Jan 2027. 5 resellers compared.',
     summary: [
-      'WhatsApp Business API pricing in India is set per delivered message by category. Checked 12 December 2026, Meta charges ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service, before 18% GST, with 1,000 free service replies a month per number. That is ₹863 per 1,000 marketing messages and ₹115 per 1,000 utility messages.',
-      'Meta’s rupee rate card for India does not change on 1 January 2027. Its dollar card for India falls, which widens the gap for platforms that bill in US dollars.',
-      'Platforms that resell messages add 11% to 105% on the marketing line. The cost-per-1,000 table names each one and the date it was read.',
+      'WhatsApp Business API pricing in India is set per delivered message by category. Checked 1 January 2027, Meta charges ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service, before 18% GST, with 1,000 free service replies a month per number. That is ₹863 per 1,000 marketing messages and ₹115 per 1,000 utility messages.',
+      'Meta’s rupee rate card for India did not change on 1 January 2027. Its January dollar card lists India lower, at $0.009 a marketing message, which matters only if your platform bills in US dollars.',
+      'Platforms that resell messages add 10% to 57% on the marketing line. The cost-per-1,000 table names each one and the date it was read.',
       'A Shopify store sending three order updates per order pays Meta about ₹41 a month at 100 orders and ₹611 at 1,500 orders, GST included. Campaigns, not order updates, are what make a WhatsApp bill large.',
     ],
     slug: 'whatsapp-business-api-pricing-india',
     date: '2026-09-20',
-    updated: '2026-12-14',
+    updated: '2027-01-01',
     readTime: '9 min',
     category: 'Meta',
     author: 'Moksh Patel',
@@ -2395,12 +2395,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'How much does a WhatsApp message cost in India?',
         answer:
-          '₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, on Meta’s India rate card, checked 12 December 2026. Add 18% GST to both. Since 1 October 2026 each business phone number gets its first 1,000 service replies a month free.',
+          '₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, on Meta’s India rate card, checked 1 January 2027. Add 18% GST to both. Since 1 October 2026 each business phone number gets its first 1,000 service replies a month free.',
       },
       {
         question: 'How much do 1,000 WhatsApp messages cost in India?',
         answer:
-          '₹863 for 1,000 marketing messages and ₹115 for 1,000 utility messages at Meta’s own rates, before 18% GST. Through a platform that adds a markup, the same 1,000 marketing messages cost ₹949 to about ₹1,773, depending on the provider and plan.',
+          '₹863 for 1,000 marketing messages and ₹115 for 1,000 utility messages at Meta’s own rates, before 18% GST. Through a platform that adds a markup, the same 1,000 marketing messages cost ₹949 to about ₹1,352, depending on the provider and plan.',
       },
       {
         question: 'Is the WhatsApp Business API free in India?',
@@ -2436,7 +2436,7 @@ export const blogPosts: BlogPost[] = [
     content: `
 <details class="mkt-blog-verdict" open>
 <summary>Direct answer</summary>
-<p><strong>WhatsApp Business API pricing in India, checked 12 December 2026: Meta charges ₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, before 18% GST.</strong> That is ₹863 and ₹115 per 1,000. The rupee card stays the same on 1 January 2027. Each business number gets 1,000 service replies a month free. Any platform markup sits on top. Run your own volume in the <a href="/pricing/meta-rates">Meta India rate card and cost calculator</a>.</p>
+<p><strong>WhatsApp Business API pricing in India, checked 1 January 2027: Meta charges ₹0.8631 per delivered marketing message and ₹0.1150 per utility, authentication or charged service message, before 18% GST.</strong> That is ₹863 and ₹115 per 1,000, unchanged by Meta’s January 2027 rate card. Each business number gets 1,000 service replies a month free. TopEdge AI, our own app, adds ₹0 to these rates: Meta bills you directly, and plans start at ₹1,999 a month including GST. Run your own volume in the <a href="/pricing/meta-rates">Meta India rate card and cost calculator</a>.</p>
 </details>
 
 <p>This guide is for Shopify brands in India working out what WhatsApp will cost before choosing a tool. Every rate below comes from the publisher’s own page, with the date it was checked. We make TopEdge AI, one of the apps in the tables below; it passes Meta’s rate through with no markup, so read our row with that in mind. For the flows those messages power, start with <a href="/blog/whatsapp-automation-for-shopify">WhatsApp automation for Shopify</a>.</p>
@@ -2456,8 +2456,13 @@ export const blogPosts: BlogPost[] = [
 </table>
 </div>
 <p>Marketing costs <strong>7.5 times</strong> what utility costs. A store that sends its order updates as marketing templates because nobody checked the category pays 7.5 times too much for the same message.</p>
+<p>Check the category before you send. In the TopEdge AI templates list below, each cart reminder is a marketing message at ₹0.8631, while the COD and order messages are utility at ₹0.1150.</p>
+<figure class="mkt-blog-figure">
+<img src="/docs/img/templates-list.webp" alt="TopEdge AI WhatsApp templates list: three cart reminders, a welcome offer and a winter sale in the Marketing category, and one COD and three order messages in the Utility category, each with its Meta approval status" width="2081" height="1224" loading="lazy" decoding="async" />
+<figcaption>The templates list in TopEdge AI, with sample store data. The Category column decides which Meta rate each message is charged at.</figcaption>
+</figure>
 <p>All rates are before 18% GST, so a ₹0.8631 marketing message lands at about ₹1.02 on the invoice. Volume discounts exist but start high: the India utility rate only drops to <strong>₹0.1081</strong> above 25,000,000 messages a month, and authentication tiers begin above 750,000. One more row matters if you ship abroad: an OTP sent to a number outside India can be charged the <strong>authentication-international</strong> rate of <strong>₹2.4971</strong>, 21 times the domestic rate.</p>
-<p class="mkt-blog-footnote">Rates from the INR list-rate and volume-tier sheets linked from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a> (page "Updated: Dec 11, 2026"; sheets "effective October 1, 2026", checked 12 December 2026). Business Agent rupees use ₹93.92 to the dollar, the European Central Bank rate of 6 November 2026 used across this site. The rate card inside your own Business Manager is the number that will match your invoice.</p>
+<p class="mkt-blog-footnote">Rates from the INR list-rate and volume-tier sheets effective 1 October 2026, linked from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a> (updated 15 December 2026). Meta’s price tool showed the same India rates on 1 January 2027. Business Agent rupees use ₹93.92 to the dollar, the European Central Bank rate of 6 November 2026 used across this site. The rate card inside your own Business Manager is the number that will match your invoice.</p>
 
 <h2 id="free">Is the WhatsApp Business API free?</h2>
 <p>No. Meta charges no access fee and no setup fee, but it bills every delivered template message. Three kinds of message cost nothing:</p>
@@ -2484,13 +2489,14 @@ export const blogPosts: BlogPost[] = [
 <p>If you use Meta’s own AI agent rather than your own model, Meta charges one global rate of <strong>$2.00 per million tokens</strong>, covering the AI processing and the delivery. Meta says a typical reply uses 20,000 to 25,000 tokens, about <strong>4 to 5 US cents</strong>, or roughly ₹3.76 to ₹4.70 a reply. Those replies are charged even inside a free entry point window. Meta’s own comparison puts a high-complexity third-party model at about 9 cents a reply plus the service fee, so the cheaper path depends on the model you would otherwise use. More in <a href="/blog/ai-whatsapp-chatbot-for-shopify-india">AI WhatsApp chatbots for Shopify India</a>.</p>
 
 <h2 id="2027">Will WhatsApp API pricing change in 2027?</h2>
-<p>For Indian businesses billed in rupees, no. Meta has published the rate cards that take effect on 1 January 2027, and its INR card keeps India at ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service.</p>
-<p>The dollar card is what moves. On Meta’s USD card, India marketing falls from $0.0118 to $0.009 on 1 January 2027, and utility, authentication and service fall from $0.0014 to $0.0012. That matters only if a platform bills you in dollars. Dondy’s $0.01888 India rate is 60% above Meta’s dollar card today and will be about 110% above it from 1 January, unless Dondy changes its table.</p>
+<p>For Indian businesses billed in rupees, nothing changed on 1 January 2027. Meta’s INR card for the new year keeps India at ₹0.8631 for marketing and ₹0.1150 for utility, authentication and service, and its price tool showed the same rates that day.</p>
+<p>The dollar card is what moved. Meta’s USD card effective 1 January 2027 lists India marketing at $0.009, down from $0.0118, and utility, authentication and service at $0.0012, down from $0.0014. Meta’s public price tool still showed the old dollar rates early on 1 January, so use the rate card in your own Business Manager if you budget in dollars.</p>
+<p>This matters only if a platform bills you in dollars. Dondy does, and it has already lowered its India rate from $0.01888 to $0.0144 a message. That is still 60% above Meta’s January card.</p>
 <p>After that, the earliest date Meta can change India rates is 1 April 2027. Its pricing calendar allows changes only on 1 January, 1 April, 1 July or 1 October, with at least one month’s notice.</p>
-<p class="mkt-blog-footnote">Source: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>, “Rate cards effective January 1, 2027” (page updated 11 December 2026), with the INR and USD sheets effective 1 January 2027.</p>
-<p>One deadline is fixed. Indian businesses billed through Meta must move every WhatsApp messaging account to <strong>INR billing by 31 December 2026</strong>, and from <strong>1 January 2027</strong> Meta stops delivering messages from their non-INR accounts. An account billed in USD cannot be switched in place: Meta needs a new account created in INR, which brings template re-approval and number moves with it. Check the billing currency in Business Manager now, not in the last week of December.</p>
+<p class="mkt-blog-footnote">Source: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta’s WhatsApp Business Platform pricing documentation</a>, “Rate cards effective January 1, 2027” (page updated 15 December 2026), with the INR and USD sheets effective 1 January 2027.</p>
+<p>Rupee billing is now compulsory. Indian businesses billed through Meta had until 31 December 2026 to move every WhatsApp messaging account to <strong>INR billing</strong>. From <strong>1 January 2027</strong> Meta stops delivering messages from their non-INR accounts. An account billed in USD cannot be switched in place: Meta needs a new account created in INR, which brings template re-approval and number moves with it. If your messages stopped on 1 January, check the billing currency in Business Manager first.</p>
 
-<h2 id="providers">WhatsApp Business API pricing by provider, per 1,000 messages (checked 14 December 2026)</h2>
+<h2 id="providers">WhatsApp Business API pricing by provider, per 1,000 messages (checked 1 January 2027)</h2>
 <p>Meta’s rate is the floor. Platforms that resell messages publish their own rates, and most sit above it. Here is what 1,000 delivered messages to Indian numbers cost on each published rate card, before 18% GST.</p>
 <div class="mkt-blog-table-wrap">
 <table>
@@ -2504,12 +2510,12 @@ export const blogPosts: BlogPost[] = [
 <tr><td>Gallabox (every plan)</td><td>₹993</td><td>₹132</td><td>₹132</td><td>+15%</td></tr>
 <tr><td>WATI Growth</td><td>₹1,036</td><td>₹150</td><td>₹138</td><td>+20%</td></tr>
 <tr><td>AiSensy (every plan)</td><td>₹1,090</td><td>₹145</td><td>₹145</td><td>+26%</td></tr>
-<tr><td>Dondy ($0.01888 a message, billed in USD)</td><td>about ₹1,773</td><td>Not split</td><td>Not split</td><td>+105% in rupees</td></tr>
+<tr><td>Dondy ($0.0144 a message, billed in USD)</td><td>about ₹1,352</td><td>Not split</td><td>Not split</td><td>+57% in rupees</td></tr>
 </tbody>
 </table>
 </div>
-<p>Utility is where the percentage gap is widest: 15% to 39% on the resellers above, on the order updates every store sends. Dondy’s rate looks close to Meta’s in dollars, 60% above Meta’s $0.0118, but lands at about twice Meta’s rupee card, because Meta’s INR card is cheaper than its USD card converted. From 1 January 2027 Meta’s dollar rate for India falls to $0.009, so the same Dondy rate sits about 110% above it.</p>
-<p class="mkt-blog-footnote">Checked 14 December 2026: <a href="https://www.interakt.shop/whatsapp-conversation-pricing/" target="_blank" rel="noopener noreferrer">Interakt’s country rate table</a> (Starter, Growth and Advanced columns), <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy’s pricing page</a> <a href="https://docs.gallabox.com/pricing-and-billing/whatsapp-pricing/rate-card" target="_blank" rel="noopener noreferrer">Gallabox’s INR rate card</a> and <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">Dondy’s rate table</a>. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s INR rate cards</a> are still dated 1 October 2026 (India rates read 13 December). Meta’s USD India marketing rate of $0.0118, and $0.009 from 1 January 2027, from its USD list-rate sheets, checked 12 December. Dondy converted at ₹93.92 to the dollar (<a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a>, 6 November 2026; the 27 November rate was about ₹93.00). Rates rounded to the nearest rupee per 1,000.</p>
+<p>For the platforms that price it separately, utility carries a wider markup than marketing: 15% to 39%, on the order updates every store sends. Dondy charges one rate for everything. Its $0.0144 is 60% above the $0.009 on Meta’s January dollar card, and because Dondy bills in dollars, the rupee cost moves with the exchange rate.</p>
+<p class="mkt-blog-footnote">Checked 1 January 2027: <a href="https://www.interakt.shop/whatsapp-conversation-pricing/" target="_blank" rel="noopener noreferrer">Interakt’s country rate table</a> (Starter, Growth and Advanced columns), <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy’s pricing page</a>, <a href="https://docs.gallabox.com/pricing-and-billing/whatsapp-pricing/rate-card" target="_blank" rel="noopener noreferrer">Gallabox’s INR rate card</a>, <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">Dondy’s rate table</a> and <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s INR rate cards</a> for Growth and Business, both dated 1 January 2027. Meta’s $0.009 is from its USD sheet effective 1 January 2027. Dondy converted at ₹93.92 to the dollar (<a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB</a>, 6 November 2026; the 27 November rate was about ₹93.00). Rates rounded to the nearest rupee per 1,000.</p>
 
 <h2 id="expensive">Why is the WhatsApp API expensive for some brands?</h2>
 <p>Because of three things that have nothing to do with Meta’s rate: the category a message is sent in, the markup a platform adds, and how the bill is packaged.</p>
@@ -2532,7 +2538,7 @@ export const blogPosts: BlogPost[] = [
 <tr><td>Gallabox</td><td>₹9,926</td><td>₹1,323</td><td>₹529</td><td><strong>+₹1,537</strong></td></tr>
 <tr><td>WATI Growth</td><td>₹10,357</td><td>₹1,495</td><td>₹552</td><td><strong>+₹2,163</strong></td></tr>
 <tr><td>AiSensy</td><td>₹10,900</td><td>₹1,450</td><td>₹580</td><td><strong>+₹2,689</strong></td></tr>
-<tr><td>Dondy (marketing line only)</td><td>about ₹17,733</td><td>Not split</td><td>Not split</td><td><strong>+₹9,102</strong> on marketing alone</td></tr>
+<tr><td>Dondy (marketing line only)</td><td>about ₹13,525</td><td>Not split</td><td>Not split</td><td><strong>+₹4,894</strong> on marketing alone</td></tr>
 </tbody>
 </table>
 </div>
@@ -2550,13 +2556,15 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
+<p>You can check this on your own store first. The TopEdge AI trial runs 14 days and covers 20 orders and 200 sends.</p>
+<p class="mkt-blog-pick-cta"><a href="https://dash.topedgeai.com/signup" class="mkt-btn-primary" data-cta-id="blog-api-pricing.bill.start-trial">Start a 14-day trial</a></p>
 <p>Campaigns are what move the total. Every 1,000 marketing messages, whether cart reminders or a festival broadcast, adds ₹863 before GST, about ₹1,018 with it. A 1,500-order store that sends two campaigns a month to 5,000 customers adds about ₹10,185, more than its plan and order updates combined. List hygiene and send frequency save more money than switching providers over a rounding difference in the utility rate.</p>
-<p class="mkt-blog-footnote">Our arithmetic. Meta’s ₹0.1150 utility rate, checked 12 December 2026; TopEdge AI website prices from our <a href="/pricing">pricing page</a> (Launch covers 100 orders, Growth 800 and Scale 1,500 a month). Three updates per order is an example: a store that also confirms COD orders or sends out-for-delivery alerts sends more.</p>
+<p class="mkt-blog-footnote">Our arithmetic. Meta’s ₹0.1150 utility rate, checked 1 January 2027; TopEdge AI website prices from our <a href="/pricing">pricing page</a> (Launch covers 100 orders, Growth 800 and Scale 1,500 a month). Three updates per order is an example: a store that also confirms COD orders or sends out-for-delivery alerts sends more.</p>
 
 <h2 id="work-it-out">Work it out on your own volume</h2>
 <p>Put your own numbers in and the same arithmetic runs on them, including what each published markup would add. Nothing is gated and nothing is sent anywhere.</p>
 <div class="mkt-calc" data-calc="whatsapp-bill">
-<p><strong>At 10,000 marketing, 10,000 utility and 5,000 service replies a month, Meta’s own bill is ₹10,241 before GST</strong>, or about ₹12,084 with 18% GST. AiSensy’s ₹0.145 on the service line adds ₹120 to that month, and Dondy’s dollar rate on the marketing line adds about ₹9,102, before any software subscription.</p>
+<p><strong>At 10,000 marketing, 10,000 utility and 5,000 service replies a month, Meta’s own bill is ₹10,241 before GST</strong>, or about ₹12,084 with 18% GST. AiSensy’s ₹0.145 on the service line adds ₹120 to that month, and Dondy’s dollar rate on the marketing line adds about ₹4,894, before any software subscription.</p>
 <div class="mkt-blog-table-wrap">
 <table>
 <thead><tr><th>Line</th><th>Volume</th><th>Meta India rate</th><th>Month at 0% markup</th></tr></thead>
@@ -2606,7 +2614,7 @@ export const blogPosts: BlogPost[] = [
 <h2 id="checklist">What to check before you commit</h2>
 <ol>
 <li>Open your Meta rate card and write down the India marketing and utility numbers for your own account.</li>
-<li>Check your messaging account’s billing currency. If it is not INR, you have until 31 December 2026.</li>
+<li>Check your messaging account’s billing currency. Since 1 January 2027 Meta no longer delivers messages from the non-INR accounts of Indian businesses it bills.</li>
 <li>Model utility and marketing volumes separately. Do not blend them into one rate.</li>
 <li>Ask every vendor, in writing, what it charges per service reply past Meta’s free 1,000, and per AI message.</li>
 <li>Ask whether Meta bills you directly or you buy credits from the vendor.</li>
@@ -2619,15 +2627,15 @@ export const blogPosts: BlogPost[] = [
     id: 17,
     title: 'Best Dondy Alternative for Shopify India (2026)',
     description:
-      'A Dondy alternative for Shopify India: Dondy’s rate table sits 60% above Meta’s marketing rate. When that math matters, and when Dondy still fits.',
+      'A Dondy alternative for Shopify India: Dondy’s rate table sits 60% above Meta’s dollar rate. When that math matters, and when Dondy still fits.',
     summary: [
-      'A Dondy alternative for Shopify India pays off when message volume is high: Dondy bills $0.01888 per India message, 60% above Meta’s own $0.0118 (both read 24 December 2026), about ₹9,100 more per 10,000 sends. TopEdge AI charges Meta’s ₹0.8631 with 0% added. Dondy still wins on widget breadth and reviews.',
-      'In rupees that is about ₹1.77 a message at ₹93.92 to the dollar, against ₹0.8631 on Meta’s INR card: about ₹9,100 more per 10,000 sends.',
-      'Dondy is a genuinely broad Shopify toolkit, from a free widget up to Elite at $159.99 a month, rated 4.9 from 839 reviews.',
+      'A Dondy alternative for Shopify India pays off when message volume is high: Dondy bills $0.0144 per India message (read 1 January 2027), 60% above the $0.009 on Meta’s January 2027 dollar card. TopEdge AI charges Meta’s ₹0.8631 with 0% added. Dondy still wins on widget breadth and reviews.',
+      'In rupees that is about ₹1.35 a message at ₹93.92 to the dollar, against ₹0.8631 on Meta’s INR card: about ₹4,900 more per 10,000 sends. In December the gap was about ₹9,100, because Dondy charged $0.01888.',
+      'Dondy is a genuinely broad Shopify toolkit, from a free widget up to Elite at $159.99 a month, rated 4.9 from 830 reviews.',
     ],
     slug: 'dondy-alternative-shopify-india',
     date: '2026-09-21',
-    updated: '2026-12-24',
+    updated: '2027-01-01',
     readTime: '9 min',
     category: 'Comparisons',
     author: 'Moksh Patel',
@@ -2646,12 +2654,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'Does Dondy charge more than Meta’s own rate?',
         answer:
-          'Yes. Its rate table at dondy.net/dondy-pricing lists India at $0.01888 per message against $0.0118 on Meta’s own USD rate card effective 1 October 2026, exactly 60% more, both read 24 December 2026. The same 1.6 multiple holds on the other rows we checked, such as Rest of Central & Eastern Europe at $0.1376 against Meta’s $0.086.',
+          'Yes. Its rate table at dondy.net/dondy-pricing lists India at $0.0144 per message, read 1 January 2027, against $0.009 on Meta’s own USD rate card effective that day: exactly 60% more. The same 1.6 multiple held on the other rows we checked in December, such as Rest of Central & Eastern Europe at $0.1376 against Meta’s $0.086.',
       },
       {
         question: 'What do 1,000 India messages cost on Dondy’s card?',
         answer:
-          '1,000 × $0.01888 is $18.88, against $11.80 on Meta’s USD card, $7.08 more. In rupees at ₹93.92 to the dollar that is about ₹1,773, against ₹863 on Meta’s INR card, about ₹910 more, before the $79.99 Power Automation or $159.99 Elite subscription. Those plans include 1,000 one-click messages every 30 days; confirm whether that allowance replaces the rate-card charge.',
+          '1,000 × $0.0144 is $14.40, against $9.00 on Meta’s January 2027 USD card, $5.40 more. In rupees at ₹93.92 to the dollar that is about ₹1,352, against ₹863 on Meta’s INR card, about ₹489 more, before the $79.99 Power Automation or $159.99 Elite subscription. Those plans include 1,000 one-click messages every 30 days; confirm whether that allowance replaces the rate-card charge.',
       },
       {
         question: 'When is TopEdge AI the better Dondy alternative for Shopify India?',
@@ -2661,17 +2669,17 @@ export const blogPosts: BlogPost[] = [
       {
         question: 'Is Dondy free for a Shopify store?',
         answer:
-          'Partly. The free plan is a WhatsApp chat button, and Dondy’s website adds 10 manual cart reminders and 10 manual order confirmations to it. More manual sending starts on Pro, and automated recovery with the official WhatsApp Business API starts at $79.99 a month, with the AI chatbot at $159.99. Read 24 December 2026.',
+          'Partly. The free plan is a WhatsApp chat button, and Dondy’s website adds 10 manual cart reminders and 10 manual order confirmations to it. More manual sending starts on Pro, and automated recovery with the official WhatsApp Business API starts at $79.99 a month, with the AI chatbot at $159.99. Read 1 January 2027.',
       },
       {
         question: 'Does Dondy do COD confirmation for Indian stores?',
         answer:
-          'Its Shopify listing names COD verification among the chat features, read 24 December 2026. What the listing does not publish is an India message rate: it shows United States rates only. Get the India figure in writing before you build a COD flow on it, because the per-message cost is the part that scales with your orders.',
+          'Its Shopify listing names COD verification among the chat features, read 1 January 2027. The listing shows United States message rates only. Dondy’s own website gives one India rate, $0.0144 a message, with no separate utility price. Ask which rate a COD confirmation is charged at before you build the flow, because that cost grows with your orders.',
       },
       {
         question: 'How does Dondy\'s rating compare with the other WhatsApp apps for Shopify?',
         answer:
-          'Dondy is rated 4.9 from 839 reviews on the Shopify App Store, 772 of them five-star, with the Built for Shopify badge, re-read 24 December 2026. That is the second-largest review count of the apps we track, behind Meta\'s own app at 1,045. A high score on a chat-button app is not evidence about its automation tier, which is a different product at $79.99 a month.',
+          'Dondy is rated 4.9 from 830 reviews on the Shopify App Store, 766 of them five-star, with the Built for Shopify badge, read 1 January 2027. That is the second-largest review count of the apps we track, behind Meta\'s own app at 1,057. A high score on a chat-button app is not evidence about its automation tier, which is a different product at $79.99 a month.',
       },
     ],
     itemList: [
@@ -2691,31 +2699,31 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     content: `
-<p><strong>The case for a Dondy alternative is the message rate: Dondy’s published rate table charges 60% more than Meta’s own.</strong> On dondy.net (checked 24 Dec 2026) India is $0.01888 per message, 1.6× the $0.0118 on Meta’s USD rate card. In rupees that is about ₹1.77 a message at ₹93.92 to the dollar, roughly twice Meta’s ₹0.8631 INR rate. TopEdge AI is our own app: pick it if you want 0% markup, flat plans, and COD → prepaid. Full board: <a href="/compare/dondy">TopEdge AI vs Dondy</a>.</p>
+<p><strong>The case for a Dondy alternative is the message rate: Dondy’s published rate table charges 60% more than Meta’s own.</strong> On dondy.net (checked 1 January 2027) India is $0.0144 per message, 1.6× the $0.009 on Meta’s January 2027 USD card. In rupees that is about ₹1.35 a message at ₹93.92 to the dollar, 57% above Meta’s ₹0.8631 INR rate. TopEdge AI is our own app: pick it if you want 0% markup, flat plans, and COD → prepaid. Full board: <a href="/compare/dondy">TopEdge AI vs Dondy</a>.</p>
 
 <h2>Why does the markup show up before the subscription?</h2>
-<p>Automations are not on the free widget. Shopify’s listing puts cart recovery and campaigns on Power Automation at $79.99/mo, and the AI sales/support agent on Elite at $159.99/mo. The country rate card is a second bill. At the India table rate, 1,000 messages are $18.88, versus $11.80 on Meta’s USD card, $7.08 extra on the message line, before that subscription. Power and Elite also include 1,000 one-click messages every 30 days; confirm whether that bucket is exempt from the rate card.</p>
-<p>Indian finance teams budget in rupees, so here is the gap against what an INR-billed account pays Meta. Dondy bills in dollars, so its rupee cost moves with the exchange rate. At ₹93.92 to the dollar, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026, Dondy's $0.01888 India row is about <strong>₹1.77</strong> a message. Meta charges <strong>₹0.8631</strong> per delivered India marketing message on its INR card, so the gap is about ₹0.91 on every send.</p>
-<p>Why the rupee gap is wider than 60%: Meta's dollar card is itself dearer than its rupee card at this exchange rate ($0.0118 is about ₹1.11), and Dondy's 60% sits on top of the dollar card. An earlier version of this post applied the 60% to Meta's rupee card instead, which understated what a store actually pays.</p>
+<p>Automations are not on the free widget. Shopify’s listing puts cart recovery and campaigns on Power Automation at $79.99/mo, and the AI sales/support agent on Elite at $159.99/mo. The country rate card is a second bill. At the India table rate, 1,000 messages are $14.40, versus $9.00 on Meta’s USD card, $5.40 extra on the message line, before that subscription. Power and Elite also include 1,000 one-click messages every 30 days; confirm whether that bucket is exempt from the rate card.</p>
+<p>Indian finance teams budget in rupees, so here is the gap against what an INR-billed account pays Meta. Dondy bills in dollars, so its rupee cost moves with the exchange rate. At ₹93.92 to the dollar, the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026, Dondy's $0.0144 India row is about <strong>₹1.35</strong> a message. Meta charges <strong>₹0.8631</strong> per delivered India marketing message on its INR card, so the gap is about ₹0.49 on every send.</p>
+<p>The gap was wider until December. Dondy charged $0.01888 when we checked its table on 24 December 2026, about ₹1.77 a message. It now charges $0.0144, in step with Meta's dollar rate for India, which falls from $0.0118 to $0.009 on the card effective 1 January 2027. The markup is still 60% in dollars, on a smaller base.</p>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>India marketing messages a month</th><th>Meta's INR card at 0% markup</th><th>Dondy's $0.01888 at ₹93.92 to the dollar</th><th>Extra you pay</th></tr></thead>
+<thead><tr><th>India marketing messages a month</th><th>Meta's INR card at 0% markup</th><th>Dondy's $0.0144 at ₹93.92 to the dollar</th><th>Extra you pay</th></tr></thead>
 <tbody>
-<tr><td>1,000</td><td>₹863</td><td>₹1,773</td><td><strong>₹910</strong></td></tr>
-<tr><td>10,000</td><td>₹8,631</td><td>₹17,733</td><td><strong>₹9,102</strong></td></tr>
-<tr><td>30,000 (a festive month)</td><td>₹25,893</td><td>₹53,198</td><td><strong>₹27,305</strong></td></tr>
+<tr><td>1,000</td><td>₹863</td><td>₹1,352</td><td><strong>₹489</strong></td></tr>
+<tr><td>10,000</td><td>₹8,631</td><td>₹13,525</td><td><strong>₹4,894</strong></td></tr>
+<tr><td>30,000 (a festive month)</td><td>₹25,893</td><td>₹40,575</td><td><strong>₹14,682</strong></td></tr>
 </tbody>
 </table>
 </div>
-<p>Compare that with the TopEdge AI plan each volume needs. Launch includes 3,000 campaign sends a month, so 10,000 sends means Growth (15,000 included, ₹3,999 a month): Dondy's extra message cost alone, about ₹9,100, is more than twice that plan. At 30,000, the most any TopEdge AI plan includes (Scale, ₹6,499), the gap is about ₹27,300 a month. Dondy's own subscription comes on top: its Shopify listing shows Power Automation at about ₹7,420 a month to an Indian store. That is the shape of cost worth avoiding: it grows precisely when a campaign works. Meta's current rates are in the <a href="/blog/whatsapp-business-api-pricing-india">India WhatsApp API pricing guide</a>.</p>
+<p>Compare that with the TopEdge AI plan each volume needs. Launch includes 3,000 campaign sends a month, so 10,000 sends means Growth (15,000 included, ₹3,999 a month): Dondy's extra message cost alone, about ₹4,900, is more than that plan. At 30,000, the most any TopEdge AI plan includes (Scale, ₹6,499), the gap is about ₹14,700 a month. Dondy's own subscription comes on top: its Shopify listing shows Power Automation at about ₹7,494 a month to an Indian store. That is the shape of cost worth avoiding: it grows precisely when a campaign works. Meta's current rates are in the <a href="/blog/whatsapp-business-api-pricing-india">India WhatsApp API pricing guide</a>.</p>
 <p>Two surfaces disagree, so do not freeze one number. The App Store says Power rates “start from $0.0158 (US).” The website table lists North America at $0.04. Use <a href="https://www.dondy.net/dondy-pricing" rel="noopener noreferrer" target="_blank">dondy.net/dondy-pricing</a> for country rows and the <a href="https://apps.shopify.com/dondy-marketing-ai" rel="noopener noreferrer" target="_blank">Shopify listing</a> for plan names. Meta’s own card changes. Re-check it before you budget. Dondy’s table does not split marketing vs utility.</p>
 
 <h2>What is Dondy genuinely good at?</h2>
-<p>Do not shop for a thinner clone. Dondy ships a free floating widget, Klaviyo in Works with, review-app hooks, campaigns, and a multi-agent inbox on Elite. The Shopify listing shows 4.9★ from 839 reviews and the Built for Shopify badge (24 Dec 2026). Public languages are English, Spanish, Italian, Portuguese (Brazil), French and Turkish. COD verification is listed; that is not the same as a native COD → prepaid journey.</p>
+<p>Do not shop for a thinner clone. Dondy ships a free floating widget, Klaviyo in Works with, review-app hooks, campaigns, and a multi-agent inbox on Elite. The Shopify listing shows 4.9★ from 830 reviews and the Built for Shopify badge (1 January 2027). Public languages are English, Spanish, Italian, Portuguese (Brazil), French and Turkish. COD verification is listed; that is not the same as a native COD → prepaid journey.</p>
 
 <h2>When is TopEdge AI the India-shaped alternative?</h2>
 <p>When finance needs Meta pass-through at 0% and a published plan (Launch ₹1,999, Growth ₹3,999, Scale ₹6,499 on our site; $19, $39, $65 on the Shopify App Store), and ops needs COD to prepaid, warranty and unified identity in the core stack. Keep Dondy if the widget, Klaviyo and Elite AI are the product you actually want and the rate card is acceptable.</p>
-<p><strong>Give Dondy its due first, because one assumption about it is wrong.</strong> <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Its Shopify listing</a> is rated 4.9 from 839 reviews (24 December 2026), offers a free plan (a chat button) alongside a trial, names COD verification among its chat features, and is marked as popular with stores based in India. The developer’s own address on the page is in Israel, but Indian stores already use it, so any comparison that treats it as unsuited to this market is wrong.</p>
+<p><strong>Give Dondy its due first, because one assumption about it is wrong.</strong> <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Its Shopify listing</a> is rated 4.9 from 830 reviews (1 January 2027), offers a free plan (a chat button) alongside a trial, names COD verification among its chat features, and is marked as popular with stores based in India. The developer’s own address on the page is in Israel, but Indian stores already use it, so any comparison that treats it as unsuited to this market is wrong.</p>
 <p><strong>The free plan makes it the cheapest way to answer a question worth answering.</strong> Before committing to any paid WhatsApp stack, run a month on a free tier and count replies rather than recoveries. If your customers do not answer WhatsApp, nothing on this page fixes that, and you found out for nothing. If they do, you now know the channel works and can shop on depth.</p>
 <p><strong>Then check the two things free plans hide.</strong> They are bounded by message volume rather than features, so find the ceiling before you build journeys on top of it and ask what happens to queued messages when you hit it. And model the per-message cost separately from the plan, because that is where the difference between vendors actually lives.</p>
 <p>Scorecard, 1,000-message math, and footnotes: <a href="/compare/dondy">TopEdge AI vs Dondy</a>. Other tools: <a href="/compare/alternatives">alternatives</a>.</p>
@@ -2723,18 +2731,18 @@ export const blogPosts: BlogPost[] = [
 <h2>Dondy vs TopEdge AI, side by side</h2>
 <div class="mkt-blog-table-wrap">
 <table>
-<thead><tr><th>Line</th><th>TopEdge AI</th><th>Dondy (read 24 Dec 2026)</th></tr></thead>
+<thead><tr><th>Line</th><th>TopEdge AI</th><th>Dondy (read 1 Jan 2027)</th></tr></thead>
 <tbody>
 <tr><td>Entry price</td><td>₹1,999 a month including GST, or $19 on the App Store</td><td>Free widget, Pro $6.99 a month</td></tr>
 <tr><td>Automations</td><td>On every plan</td><td>From Power Automation at $79.99 a month</td></tr>
-<tr><td>Marketing message to India</td><td>Meta’s ₹0.8631, 0% added</td><td>About ₹1.77, 60% above Meta’s US dollar card</td></tr>
+<tr><td>Marketing message to India</td><td>Meta’s ₹0.8631, 0% added</td><td>About ₹1.35, 60% above Meta’s US dollar card</td></tr>
 <tr><td>COD</td><td>COD confirmation on every plan, COD to prepaid on Growth and Scale</td><td>COD verification is listed. We found no COD to prepaid builder on its listing</td></tr>
 <tr><td>Order limit</td><td>100, 800 and 1,500 a month by plan</td><td>None published</td></tr>
-<tr><td>Shopify reviews</td><td>None yet</td><td>4.9 from 839, Built for Shopify</td></tr>
+<tr><td>Shopify reviews</td><td>None yet</td><td>4.9 from 830, Built for Shopify</td></tr>
 </tbody>
 </table>
 </div>
-<p>The pattern is simple. Dondy is cheaper to start and has the stronger track record. Once you send marketing messages to Indian numbers every month, the per-message gap is larger than the subscription gap.</p>
+<p>The pattern is simple. Dondy is cheaper to start and has the stronger track record. Once you send marketing messages to Indian numbers every month, the message gap grows with every campaign, while the subscription stays the same.</p>
 
 <h2>Other Dondy alternatives</h2>
 <ul>
@@ -2757,11 +2765,11 @@ export const blogPosts: BlogPost[] = [
 <div class="mkt-blog-faq">
 <details open>
 <summary>Does Dondy charge more than Meta’s own rate?</summary>
-<p>Yes. Its rate table at dondy.net/dondy-pricing lists India at $0.01888 per message against $0.0118 on Meta’s own USD rate card effective 1 October 2026, exactly 60% more, both read 24 December 2026. The same 1.6 multiple holds on the other rows we checked, such as Rest of Central &amp; Eastern Europe at $0.1376 against Meta’s $0.086.</p>
+<p>Yes. Its rate table at dondy.net/dondy-pricing lists India at $0.0144 per message, read 1 January 2027, against $0.009 on Meta’s own USD rate card effective that day: exactly 60% more. The same 1.6 multiple held on the other rows we checked in December, such as Rest of Central &amp; Eastern Europe at $0.1376 against Meta’s $0.086.</p>
 </details>
 <details>
 <summary>What do 1,000 India messages cost on Dondy’s card?</summary>
-<p>1,000 × $0.01888 is $18.88, against $11.80 on Meta’s USD card, $7.08 more. In rupees at ₹93.92 to the dollar that is about ₹1,773, against ₹863 on Meta’s INR card, about ₹910 more, before the $79.99 Power Automation or $159.99 Elite subscription. Those plans include 1,000 one-click messages every 30 days; confirm whether that allowance replaces the rate-card charge.</p>
+<p>1,000 × $0.0144 is $14.40, against $9.00 on Meta’s January 2027 USD card, $5.40 more. In rupees at ₹93.92 to the dollar that is about ₹1,352, against ₹863 on Meta’s INR card, about ₹489 more, before the $79.99 Power Automation or $159.99 Elite subscription. Those plans include 1,000 one-click messages every 30 days; confirm whether that allowance replaces the rate-card charge.</p>
 </details>
 <details>
 <summary>When is TopEdge AI the better Dondy alternative for Shopify India?</summary>
@@ -2769,22 +2777,22 @@ export const blogPosts: BlogPost[] = [
 </details>
 <details>
 <summary>Is Dondy free for a Shopify store?</summary>
-<p>Partly. The free plan is a WhatsApp chat button, and Dondy’s website adds 10 manual cart reminders and 10 manual order confirmations to it. More manual sending starts on Pro, and automated recovery with the official WhatsApp Business API starts at $79.99 a month, with the AI chatbot at $159.99. Read 24 December 2026.</p>
+<p>Partly. The free plan is a WhatsApp chat button, and Dondy’s website adds 10 manual cart reminders and 10 manual order confirmations to it. More manual sending starts on Pro, and automated recovery with the official WhatsApp Business API starts at $79.99 a month, with the AI chatbot at $159.99. Read 1 January 2027.</p>
 </details>
 <details>
 <summary>Does Dondy do COD confirmation for Indian stores?</summary>
-<p>Its Shopify listing names COD verification among the chat features, read 24 December 2026. What the listing does not publish is an India message rate: it shows United States rates only. Get the India figure in writing before you build a COD flow on it, because the per-message cost is the part that scales with your orders.</p>
+<p>Its Shopify listing names COD verification among the chat features, read 1 January 2027. The listing shows United States message rates only. Dondy’s own website gives one India rate, $0.0144 a message, with no separate utility price. Ask which rate a COD confirmation is charged at before you build the flow, because that cost grows with your orders.</p>
 </details>
 <details>
 <summary>How does Dondy's rating compare with the other WhatsApp apps for Shopify?</summary>
-<p>Dondy is rated 4.9 from 839 reviews on the Shopify App Store, 772 of them five-star, with the Built for Shopify badge, re-read 24 December 2026. That is the second-largest review count of the apps we track, behind Meta's own app at 1,045. A high score on a chat-button app is not evidence about its automation tier, which is a different product at $79.99 a month.</p>
+<p>Dondy is rated 4.9 from 830 reviews on the Shopify App Store, 766 of them five-star, with the Built for Shopify badge, read 1 January 2027. That is the second-largest review count of the apps we track, behind Meta's own app at 1,057. A high score on a chat-button app is not evidence about its automation tier, which is a different product at $79.99 a month.</p>
 </details>
 </div>
 
 
 <p>Related: <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp API pricing in India</a>, <a href="/blog/best-whatsapp-apps-for-shopify">best WhatsApp apps for Shopify</a>, <a href="/blog/how-to-choose-whatsapp-app-shopify-app-store">choose a Shopify WhatsApp app</a>, <a href="/pricing">TopEdge AI pricing</a>.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a>, <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>, <a href="/blog/zoko-alternative-shopify-india">Zoko alternative</a>, <a href="/blog/getgabs-alternative-shopify-whatsapp">Getgabs alternative</a> and <a href="/blog/kanal-whatsapp-alternative-shopify">Kanal alternative</a>.</p>
-<p class="mkt-blog-footnote">Dondy figures checked 24 Dec 2026 on <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">dondy.net/dondy-pricing</a> and <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">its Shopify listing</a>. Meta's dollar rates come from the USD list rate card, effective 1 October 2026, linked from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's pricing documentation</a> and checked the same day on Meta's price tool. Rupee conversions use the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026, ₹93.92 to the dollar, and move with it. The website also lists an Ultimate $299 tier that the App Store listing does not. Re-check both before purchase.</p>
+<p class="mkt-blog-footnote">Dondy figures checked 1 January 2027 on <a href="https://www.dondy.net/dondy-pricing" target="_blank" rel="noopener noreferrer">dondy.net/dondy-pricing</a> and <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">its Shopify listing</a>. Meta's $0.009 comes from its USD list rate card effective 1 January 2027, linked from <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's pricing documentation</a>. Meta's public price tool still showed the earlier $0.0118 early on 1 January. Rupee conversions use the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB reference rate</a> for 6 November 2026, ₹93.92 to the dollar, and move with it. The website also lists an Ultimate $299 tier that the App Store listing does not. Re-check both before purchase.</p>
 `,
   },
   {
@@ -2800,7 +2808,7 @@ export const blogPosts: BlogPost[] = [
     ],
     slug: 'whatsapp-automation-for-shopify',
     date: '2026-09-21',
-    updated: '2026-12-19',
+    updated: '2027-01-01',
     readTime: '17 min',
     category: 'Ecommerce automation',
     author: 'Moksh Patel',
@@ -2947,7 +2955,7 @@ export const blogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Shopify’s India price comes from its <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">WhatsApp pricing page</a>, checked 22 December 2026. It is about twice Meta’s own USD list rate for India, $0.0118 a marketing message from 1 October 2026.</p>
+<p>Shopify’s India price comes from its <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">WhatsApp pricing page</a>, checked 1 January 2027. It is about 2.7 times Meta’s own USD list rate for India, $0.009 a marketing message from 1 January 2027.</p>
 <p><strong>Where Shopify Messaging is enough.</strong> A mostly prepaid store that only wants cart and checkout reminders to its marketing subscribers, and likes having one Shopify bill. At 100 reminders a month Shopify charges $2.40, far less than any app plan. <a href="/compare/shopify-messaging">TopEdge AI vs Shopify Messaging</a> shows the volume where that flips.</p>
 <p><strong>Where it is not.</strong> COD. Shopify’s WhatsApp help pages describe nothing for confirming a COD order before it ships, or for order and delivery updates, and in India those are the messages that save money. They are also about seven times cheaper per message than a reminder, because Meta prices them as utility. Opt-in is the other limit: automations reach marketing subscribers only, so <a href="/blog/whatsapp-opt-in-shopify-india">how you collect WhatsApp opt-in</a> decides your reach on either route.</p>
 

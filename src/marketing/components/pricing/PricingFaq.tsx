@@ -40,11 +40,11 @@ export const PRICING_FAQS = [
   },
   {
     q: 'What does 0% markup save me in rupees?',
-    a: 'It depends on your send volume, which is the point. On 10,000 marketing messages a month, Meta’s card is ₹8,631. A platform charging Dondy’s published $0.01888 India rate, billed in dollars, comes to about ₹17,733 for the same sends at the ECB’s ₹93.92 to the dollar on 6 November 2026, so about ₹9,100 more. On service replies, AiSensy publishes ₹0.145 against Meta’s ₹0.1150, which is ₹3,000 extra on 100,000 replies. Our margin is in the subscription instead, so your message bill does not grow when a campaign works.',
+    a: 'It depends on your send volume, which is the point. On 10,000 marketing messages a month, Meta’s card is ₹8,631. A platform charging Dondy’s published $0.0144 India rate (read 1 January 2027), billed in dollars, comes to about ₹13,525 for the same sends at the ECB’s ₹93.92 to the dollar on 6 November 2026, so about ₹4,900 more. On service replies, AiSensy publishes ₹0.145 against Meta’s ₹0.1150, which is ₹3,000 extra on 100,000 replies. Our margin is in the subscription instead, so your message bill does not grow when a campaign works.',
   },
   {
     q: 'Do I need to migrate my WhatsApp account to INR billing?',
-    a: 'If your WhatsApp Business Account is still billed in a currency other than INR, yes. Meta requires every eligible Indian WABA to be on INR billing by 31 December 2026 and stops delivering messages on non-INR accounts from 1 January 2027. An existing USD account cannot be flipped in place, so it needs a new WABA created with INR billing. Check your billing currency in Meta Business Manager now rather than in December.',
+    a: 'If your WhatsApp Business Account is still billed in a currency other than INR, yes. Meta required every eligible Indian WABA to be on INR billing by 31 December 2026 and stopped delivering messages on non-INR accounts from 1 January 2027. An existing USD account cannot be flipped in place, so it needs a new WABA created with INR billing. If your messages stop arriving, check your billing currency in Meta Business Manager first.',
   },
   {
     q: 'Can I cancel anytime?',

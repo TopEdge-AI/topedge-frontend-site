@@ -23,9 +23,9 @@ const ALT_TABLE_COLS =
 const PATH = '/compare/alternatives';
 const TITLE = 'Top 10 WhatsApp Alternatives for Shopify India (2027)';
 const DESCRIPTION =
-  '10 WhatsApp tools for Shopify India read 25 Nov to 23 Dec 2026: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.';
-/** The day this index was last re-checked against every vendor's own board. */
-const MODIFIED_ISO = '2026-12-23';
+  '10 WhatsApp tools for Shopify India read 27 Nov 2026 to 1 Jan 2027: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.';
+/** The last day a fact on this index changed; each row carries its own reading date. */
+const MODIFIED_ISO = '2027-01-01';
 
 /** "2026-11-28" → "28 Nov", for the table's Read column. */
 function shortDate(iso: string): string {

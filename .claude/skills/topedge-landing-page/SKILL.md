@@ -1,6 +1,6 @@
 ---
 name: topedge-landing-page
-description: Build or upgrade a TopEdge AI keyword landing page (SEO, AEO and ad-ready) in the static /lp design with product videos, the exact keyword in URL, title and H1, both pricing doors and Google-policy checks. Use for any landing page named in PLAN-AND-LOG section 9 or QUERY-OWNERS.md, or any request for a "landing page" for a keyword.
+description: Build or upgrade a TopEdge AI keyword landing page (SEO, AEO and ad-ready) in the static /lp design with product videos, the exact keyword in URL, title and H1, both pricing doors and Google-policy checks. Use for any landing page named in PLAN-AND-LOG section 10 or QUERY-OWNERS.md, or any request for a "landing page" for a keyword.
 ---
 > **Precedence (5 December 2026).** `seo-audit/DAILY-PROMPT.md` is the one source of truth for
 > the rules. Where this skill disagrees with it, DAILY-PROMPT wins. This file is how-to for its

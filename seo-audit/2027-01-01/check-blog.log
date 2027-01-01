@@ -1,0 +1,8 @@
+
+> topedge-frontend@1.0.0 check:blog
+> node scripts/check-blog-slugs.mjs && node scripts/check-blog-links.mjs && node scripts/check-blog-sources.mjs
+
+✅ BLOG_SLUGS matches the blog data (52 posts)
+✓ blog content check passed — 52 posts, budgets and internal links clean
+✓ blog source check passed — 52 posts, 98 external hosts, 225 registered primary sources, 0 em dashes
+exit 0

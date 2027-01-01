@@ -479,19 +479,19 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   dondy: {
-    updated: '2026-12-24',
+    updated: '2027-01-01',
     heroSub:
       'Meta’s own India rates at 0% markup against a single per-message rate 1.6 times Meta’s USD card, with plans in rupees.',
     verdict:
-      'For an Indian Shopify store that sends real message volume, TopEdge AI costs less to run: ₹1,999 a month including GST, with Meta’s ₹0.8631 marketing rate passed through at 0% markup. Dondy’s published India rate is $0.01888 a message, 1.6 times the $0.0118 on Meta’s USD card, and its automated cart recovery starts on the $79.99 Power Automation plan. Dondy is the better pick for a free WhatsApp chat button or a store that sells mainly outside India. Read 24 December 2026.',
+      'For an Indian Shopify store that sends real message volume, TopEdge AI costs less to run: ₹1,999 a month including GST, with Meta’s ₹0.8631 marketing rate passed through at 0% markup. Dondy’s published India rate is $0.0144 a message, 1.6 times the $0.009 on Meta’s January 2027 USD card, and its automated cart recovery starts on the $79.99 Power Automation plan. Dondy is the better pick for a free WhatsApp chat button or a store that sells mainly outside India. Read 1 January 2027.',
     switchReasons: [
       {
         title: 'Meta’s rate, not 1.6 times it',
-        body: 'At Dondy’s India rate, 10,000 marketing messages cost $188.80; at the $0.0118 on Meta’s USD card they cost $118, so $70.80 more a month. TopEdge AI passes Meta’s ₹0.8631 through with nothing added.',
+        body: 'At Dondy’s India rate, 10,000 marketing messages cost $144; at the $0.009 on Meta’s January 2027 USD card they cost $90, so $54 more a month. TopEdge AI passes Meta’s ₹0.8631 through with nothing added.',
       },
       {
         title: 'Automation from ₹1,999, not $79.99',
-        body: 'Dondy’s automated WhatsApp cart recovery starts on Power Automation at $79.99 a month, about ₹7,420 on its listing. TopEdge AI Launch, at ₹1,999 including GST, includes cart recovery and COD confirmation journeys.',
+        body: 'Dondy’s automated WhatsApp cart recovery starts on Power Automation at $79.99 a month, about ₹7,494 on its listing. TopEdge AI Launch, at ₹1,999 including GST, includes cart recovery and COD confirmation journeys.',
       },
       {
         title: 'Billed in rupees',
@@ -505,7 +505,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       },
       {
         title: 'One rate for every message type',
-        body: 'Dondy’s rate table shows one India figure, $0.01888 a message, with no separate utility price. Meta’s own utility rate is ₹0.1150, so ask Dondy what a COD confirmation costs before you switch it on.',
+        body: 'Dondy’s rate table shows one India figure, $0.0144 a message, with no separate utility price. Meta’s own utility rate is ₹0.1150, so ask Dondy what a COD confirmation costs before you switch it on.',
       },
       {
         title: 'A 7-day trial',
@@ -515,20 +515,20 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     betterPick: [
       'You only want a WhatsApp chat button: Dondy’s free plan has one, with unlimited conversations and prefilled messages.',
       'You sell in several countries and want the app in Spanish, Italian, Portuguese, French or Turkish.',
-      'Review history matters to you: Dondy is rated 4.9 from 839 reviews with the Built for Shopify badge (24 December 2026), and TopEdge AI has none yet.',
+      'Review history matters to you: Dondy is rated 4.9 from 830 reviews with the Built for Shopify badge (1 January 2027), and TopEdge AI has none yet.',
     ],
     priceRows: [
-      { label: 'First plan with automated cart recovery', topedge: 'Launch ₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Power Automation $79.99/mo (about ₹7,420)' },
+      { label: 'First plan with automated cart recovery', topedge: 'Launch ₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Power Automation $79.99/mo (about ₹7,494)' },
       { label: 'Low tier', topedge: 'Launch includes COD confirmation', competitor: 'Pro $6.99/mo, manual recovery only' },
-      { label: 'India message rate', topedge: '₹0.8631 marketing, ₹0.1150 utility (Meta’s rates)', competitor: '$0.01888 a message, one rate' },
-      { label: '10,000 marketing messages', topedge: '$118 on Meta’s USD card, or ₹8,631 on its INR card', competitor: '$188.80' },
+      { label: 'India message rate', topedge: '₹0.8631 marketing, ₹0.1150 utility (Meta’s rates)', competitor: '$0.0144 a message, one rate' },
+      { label: '10,000 marketing messages', topedge: '₹8,631 on Meta’s INR card, or $90 on its January 2027 USD card', competitor: '$144' },
       { label: 'Free plan', topedge: 'None; 14-day trial', competitor: 'WhatsApp chat button' },
       { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: '7 days on paid plans' },
     ],
     priceNote:
-      'Sources: dondy.net/dondy-pricing (plans and the per-market rate table) and Dondy’s Shopify App Store listing, whose rupee figures are Shopify’s estimates. Meta’s USD card rate of $0.0118 was read on 24 December 2026. TopEdge AI prices include 18% GST on our site.',
+      'Sources: dondy.net/dondy-pricing (plans and the per-market rate table) and Dondy’s Shopify App Store listing, whose rupee figures are Shopify’s estimates. Dondy’s prices were read on 1 January 2027. Meta’s $0.009 is from its USD card effective that day. TopEdge AI prices include 18% GST on our site.',
     switchSteps: [
-      { title: 'Price last month’s messages both ways', body: 'Take your message count from Dondy and multiply it by $0.01888 and by Meta’s rate. The gap is what the switch saves before plan prices.' },
+      { title: 'Price last month’s messages both ways', body: 'Take your message count from Dondy and multiply it by $0.0144 and by Meta’s rate. The gap is what the switch saves before plan prices.' },
       { title: 'Keep Dondy’s free button while you test', body: 'Dondy’s free plan keeps the chat button live, so the widget stays up while your journeys move to TopEdge AI.' },
       { title: 'Connect your WhatsApp Business Account', body: 'Your approved templates sit in your own WhatsApp Business Account. Connect it to TopEdge AI, and Meta bills that account directly from then on.' },
       { title: 'Turn on COD confirmation and cart recovery', body: 'Both journeys are pre-built. Watch one COD order get confirmed and one abandoned checkout get a reminder before you cancel the paid Dondy plan.' },
@@ -537,7 +537,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'How much does Dondy cost?',
         answer:
-          'Dondy listed Free, Pro $6.99, Power Automation $79.99, Elite $159.99 and Ultimate $299 a month in US dollars on dondy.net on 24 December 2026, plus a per-message rate of $0.01888 in India. Automated abandoned cart recovery starts on Power Automation.',
+          'Dondy listed Free, Pro $6.99, Power Automation $79.99, Elite $159.99 and Ultimate $299 a month in US dollars on dondy.net on 1 January 2027, plus a per-message rate of $0.0144 in India. Automated abandoned cart recovery starts on Power Automation.',
       },
       {
         question: 'Is Dondy free?',
@@ -547,12 +547,12 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'Does Dondy add a markup on WhatsApp messages?',
         answer:
-          'Its India rate is $0.01888 a message on dondy.net, 1.6 times the $0.0118 India marketing rate on Meta’s USD card. TopEdge AI adds 0% to Meta’s rates. Our Dondy alternatives guide works through the markup at real volumes.',
+          'Its India rate is $0.0144 a message on dondy.net, 1.6 times the $0.009 India marketing rate on Meta’s January 2027 USD card. TopEdge AI adds 0% to Meta’s rates. Our Dondy alternatives guide works through the markup at real volumes.',
       },
       {
         question: 'What do Shopify merchants rate Dondy?',
         answer:
-          'Dondy was rated 4.9 from 839 reviews on the Shopify App Store on 24 December 2026, with the Built for Shopify badge. TopEdge AI had no App Store reviews yet that day.',
+          'Dondy was rated 4.9 from 830 reviews on the Shopify App Store on 1 January 2027, with the Built for Shopify badge. TopEdge AI had no App Store reviews yet that day.',
       },
       {
         question: 'Which is better for an Indian Shopify store, Dondy or TopEdge AI?',

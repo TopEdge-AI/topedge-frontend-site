@@ -1,6 +1,18 @@
 # Medium queue (owner request, 7 Dec 2026)
 
-One article a week, on Mondays (owner, 20 Dec 2026, DAILY-PROMPT v25). From row 35, take the next open row each Monday and ignore its printed date. How to write it: blog SOP skill, "Phase 3". Change a row when Search Console or a real merchant question gives a better angle. Titles are working titles; every number is re-checked against the main post on its day. Mark "Drafted" when handed over and add the Medium URL when the owner posts it.
+**From 4 January 2027 (owner, 31 Dec 2026): one original article a week, Mondays, for 8 weeks.** Rules: DAILY-PROMPT section 8. Each article is a new piece on one merchant problem, not a reworded section of a post, with an AI label near the top. The owner approves each text before it is posted. Topics are working ideas: check on the day that the piece says something only we can show, or change the topic.
+
+| # | Monday | Working idea | What only we can show | Links to | Status |
+|---|---|---|---|---|---|
+| 1 | 4 Jan | What changed in Meta's WhatsApp rates on 1 January, worked out for one Indian store | Our own rupee sums from the rate card read on 1 Jan | /pricing/meta-rates | Open. If the card did not change, write that |
+| 2 | 11 Jan | Reading 12 WhatsApp app price pages in one week: what they leave out | Notes from the price index reading | /compare/alternatives | Open |
+| 3 | 18 Jan | A founder's rule for which COD orders to confirm and which to leave alone | The founder's own judgement, asked for that week | /features/cod-confirmation | Open, needs the founder's answer |
+| 4 | 25 Jan | What a new Shopify app learns from its first uninstall | The real uninstall reason, with no store named | /pricing | Open, needs the owner's yes to tell it |
+| 5 to 8 | 1, 8, 15 and 22 Feb | Chosen on 25 Jan from what the first four and the outreach replies show | | | Not written |
+
+**Check on 25 Jan and 22 Feb:** visits and signup clicks with source medium (GA4 or PostHog). No real visitor: stop and tell the owner. A spam notice from Medium: stop the same day.
+
+## Old queue, 7 Dec 2026 to 1 Jan 2027 (history; open rows are cancelled because each reworks a section of an existing post)
 
 | Day | Date | Main post (/blog/...) | Its section | Medium article | Status |
 |---|---|---|---|---|---|
