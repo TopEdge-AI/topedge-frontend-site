@@ -1,0 +1,55 @@
+IndexNow → https://api.indexnow.org/indexnow
+Host: topedgeai.com
+URLs (24):
+  https://topedgeai.com/pricing
+  https://topedgeai.com/pricing/meta-rates
+  https://topedgeai.com/compare
+  https://topedgeai.com/blog/page/2
+  https://topedgeai.com/blog/page/4
+  https://topedgeai.com/blog/category/comparisons
+  https://topedgeai.com/blog/category/automation
+  https://topedgeai.com/blog/category/meta-templates
+  https://topedgeai.com/compare/dondy
+  https://topedgeai.com/compare/alternatives
+  https://topedgeai.com/tools/rto-cost-calculator
+  https://topedgeai.com/tools/cart-recovery-calculator
+  https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery
+  https://topedgeai.com/whatsapp-journey-examples/cod-confirmation
+  https://topedgeai.com/whatsapp-journey-examples/order-status-updates
+  https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india
+  https://topedgeai.com/blog/whatsapp-automation-for-shopify
+  https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp
+  https://topedgeai.com/blog/whatsapp-business-api-pricing-india
+  https://topedgeai.com/blog/dondy-alternative-shopify-india
+  https://topedgeai.com/blog/aisensy-pricing-india
+  https://topedgeai.com/blog/bitespeed-alternative-shopify-india
+  https://topedgeai.com/blog/updatrr-alternative-shopify-india
+  https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india
+✅ Key live: https://topedgeai.com/db2d3b12e5f047e48445607a75862b1f.txt
+Response: HTTP 200
+✅ Submitted. Verify in Bing Webmaster Tools → URL Submission / IndexNow.
+Recorded 162 fingerprints at ce6808c without submitting.
+https://topedgeai.com/pricing
+https://topedgeai.com/pricing/meta-rates
+https://topedgeai.com/compare
+https://topedgeai.com/blog/page/2
+https://topedgeai.com/blog/page/4
+https://topedgeai.com/blog/category/comparisons
+https://topedgeai.com/blog/category/automation
+https://topedgeai.com/blog/category/meta-templates
+https://topedgeai.com/compare/dondy
+https://topedgeai.com/compare/alternatives
+https://topedgeai.com/tools/rto-cost-calculator
+https://topedgeai.com/tools/cart-recovery-calculator
+https://topedgeai.com/whatsapp-journey-examples/abandoned-cart-recovery
+https://topedgeai.com/whatsapp-journey-examples/cod-confirmation
+https://topedgeai.com/whatsapp-journey-examples/order-status-updates
+https://topedgeai.com/blog/best-shopify-app-for-abandoned-cart-recovery-india
+https://topedgeai.com/blog/whatsapp-automation-for-shopify
+https://topedgeai.com/blog/getgabs-alternative-shopify-whatsapp
+https://topedgeai.com/blog/whatsapp-business-api-pricing-india
+https://topedgeai.com/blog/dondy-alternative-shopify-india
+https://topedgeai.com/blog/aisensy-pricing-india
+https://topedgeai.com/blog/bitespeed-alternative-shopify-india
+https://topedgeai.com/blog/updatrr-alternative-shopify-india
+https://topedgeai.com/blog/cod-to-prepaid-whatsapp-shopify-india
