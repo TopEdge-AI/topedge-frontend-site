@@ -220,13 +220,13 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
     logoAlt: 'Bitespeed logo',
     accent: '#ea580c',
     brandTag: 'AI-agent omnichannel OS',
-    title: 'TopEdge AI vs Bitespeed (2027): Public Prices vs Demo Quote',
+    title: 'TopEdge AI vs Bitespeed (2027): Plan Prices Compared',
     description:
-      'TopEdge AI vs Bitespeed for Shopify India, read 25 Nov 2026: plans from ₹1,999/mo incl. GST and 0% Meta markup vs no published Bitespeed prices.',
+      'TopEdge AI vs Bitespeed for Shopify India, checked 2 Jan 2027: ₹1,999/mo incl. GST and 0% Meta markup vs Bitespeed’s paid plans from ₹23,360/mo.',
     keywords:
       'TopEdge AI vs Bitespeed, Bitespeed alternative Shopify, Bitespeed pricing India, Shopify WhatsApp app INR pricing, Bitespeed vs TopEdge AI, Bitespeed AI add-on',
     h1: 'TopEdge AI vs Bitespeed',
-    subtitle: 'TopEdge AI vs Bitespeed for Shopify India D2C brands, checked 25 November 2026.',
+    subtitle: 'TopEdge AI vs Bitespeed for Shopify India D2C brands, prices checked 2 January 2027.',
     researchAsOf: 'Nov 2026',
     matrix: BITESPEED_PAIRWISE_MATRIX.map(({ label, description, topedge, competitor }) => ({
       label,
@@ -235,7 +235,7 @@ export const COMPARE_COMPETITORS: Record<string, CompareCompetitor> = {
       competitor,
     })),
     matrixNote:
-      'Read 25 Nov 2026: bitespeed.co/pricing redirects to a demo request, and Bitespeed’s Shopify listing (B: WhatsApp, Voice, SMS & Chat; 4.6 from 408 reviews then, 4.4 from 410 on 20 Dec 2026) shows “Free to install. Additional charges may apply.” with no plan prices or message rates. Rows we could not re-read that day are as checked in September 2026. Confirm live before purchase.',
+      'Prices checked 2 Jan 2027 on Bitespeed’s Shopify listing (B: WhatsApp, Voice, SMS & Chat; 4.4 from 409 reviews): a free plan, WhatsApp Insta Pro ₹23,359.66 and Omnichannel ₹32,741.05 a month, each paid plan with a 14-day trial, and no message rates. bitespeed.co/pricing redirects to a demo request. Other rows are as checked in September and November 2026. Confirm live before purchase.',
     related: [
       { label: 'Bitespeed pricing in India', href: '/blog/bitespeed-pricing-india' },
       { label: 'Bitespeed alternative guide', href: '/blog/bitespeed-alternative-shopify-india' },

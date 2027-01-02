@@ -541,7 +541,7 @@ export const BITESPEED_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       '14-day free trial, then ₹1,999/month (₹1,599/month billed yearly) incl. 18% GST on topedgeai.com, or $19/month billed by Shopify in USD from the Shopify App Store',
     competitor:
-      'No plan prices published: bitespeed.co/pricing redirects to a demo request, and the Shopify listing reads “Free to install. Additional charges may apply.” (read 25 Nov 2026)',
+      'Free plan, then ₹23,359.66/month (WhatsApp Insta Pro) or ₹32,741.05/month (Omnichannel) with a 14-day trial on its Shopify listing, plus usage charges (read 2 Jan 2027)',
   },
   {
     id: 'template-markup',
@@ -551,7 +551,7 @@ export const BITESPEED_PAIRWISE_MATRIX: PairwiseFeatureRow[] = [
     topedge:
       '0% WhatsApp API platform markup (Direct Meta API Billing on your Meta Business Account)',
     competitor:
-      'No per-message rate published on bitespeed.co or its Shopify listing (read 25 Nov 2026); ask for it in writing',
+      'No per-message rate published on bitespeed.co or its Shopify listing (read 2 Jan 2027); ask for it in writing',
   },
   {
     id: 'ai-llm',

@@ -42,3 +42,6 @@
 | 2027-01-01 | whatsapp | not on page 1 | 1,416 apps, 4 ads (WhatsApp, KwikEngage 4.8 (335), Updatrr 4.9 (58), Zoko 4.9 (495)); organic top 3 WhatsApp 4.4 (1,057), Dondy 4.9 (830), EAZE 4.8 (134) |
 | 2027-01-01 | cod confirmation | not on page 1 | 7,162 apps, 4 ads (OTP+, Profit Desk, WASP, WhatFlow); organic top 3 Courierify 5.0 (66), Callnod 5.0 (11), Wa 4.7 (65) |
 | 2027-01-01 | abandoned cart whatsapp | not on page 1 | 6,085 apps, 4 ads (Reclaim, MSG91, Synerixis, Bulk Order Form); organic top 3 CA 5.0 (89), AR 5.0 (3), DoubleTick 3.0 (2) |
+| 2027-01-02 | whatsapp | not on page 1 | 1,419 apps, 4 ads (WhatsApp, KwikEngage 4.8 (334), Updatrr 4.9 (58), Zoko 4.9 (495)); organic top 3 WhatsApp 4.4 (1,061), Dondy 4.9 (829), WhatFlow 5.0 (143) |
+| 2027-01-02 | cod confirmation | not on page 1 | 7,207 apps, 4 ads (Profit Desk, OrbitX, Retner, Knlii); organic top 3 Courierify 5.0 (66), Callnod 5.0 (11), Wa 4.7 (65) |
+| 2027-01-02 | abandoned cart whatsapp | not on page 1 | 6,106 apps, 4 ads (Reclaim, Simple Cart Add-ons, Synerixis, Heartmark); organic top 3 CA 5.0 (89), AR 5.0 (4), DoubleTick 3.0 (2) |

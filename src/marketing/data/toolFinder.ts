@@ -173,16 +173,16 @@ export const QUESTIONS: Question[] = [
       {
         id: 'lt100',
         label: 'Under 100',
-        points: { topedge: 2, interakt: 2, aisensy: 2, wati: 1, bitespeed: -3 },
+        points: { topedge: 2, interakt: 2, aisensy: 2, wati: 1 },
         reasons: { topedge: 'The Launch plan covers up to 100 orders a month at ₹1,999.' },
-        cautions: { bitespeed: 'Publishes no price, so a store this size has to book a sales demo just to see a quote.' },
+        cautions: { bitespeed: 'Has a free plan, but its first paid plan is ₹23,359.66 a month on the Shopify App Store (read 2 Jan 2027).' },
       },
       {
         id: 'lt800',
         label: '100 to 800',
         points: { topedge: 3, interakt: 2, aisensy: 1, wati: 1 },
         reasons: { topedge: 'The Growth plan covers up to 800 orders a month at ₹3,999.' },
-        cautions: { bitespeed: 'Publishes no price, so a store this size has to book a sales demo just to see a quote.' },
+        cautions: { bitespeed: 'Has a free plan, but its first paid plan is ₹23,359.66 a month on the Shopify App Store (read 2 Jan 2027).' },
       },
       {
         id: 'lt1500',
@@ -337,13 +337,13 @@ export const QUESTIONS: Question[] = [
       {
         id: 'low',
         label: 'Lowest monthly price',
-        points: { topedge: 2, interakt: 2, aisensy: 2, wati: 1, bitespeed: -2 },
+        points: { topedge: 2, interakt: 2, aisensy: 2, wati: 1 },
         reasons: {
           topedge: 'Starts at ₹1,999 a month, with a 14-day free trial.',
           aisensy: 'Basic is ₹1,500 a month billed monthly, the lowest entry price here (read 7 Nov 2026).',
           interakt: 'Its Shopify App Store plans start at ₹1,950 a month, plus its own message rates (read 25 Dec 2026).',
         },
-        cautions: { bitespeed: 'Publishes no prices; its pricing page redirects to a demo request.' },
+        cautions: { bitespeed: 'Has a free plan; its first paid plan is ₹23,359.66 a month on the Shopify App Store (read 2 Jan 2027).' },
       },
       {
         id: 'markup',

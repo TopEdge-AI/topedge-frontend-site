@@ -26,9 +26,9 @@
   ],
   "trustpilot": {
     "score": "4.3",
-    "reviews": "8",
-    "asOf": "20 December 2026",
-    "retrieved": "20 December 2026",
+    "reviews": "9",
+    "asOf": "2 January 2027",
+    "retrieved": "2 January 2027",
     "reviewUrl": "https://www.trustpilot.com/review/topedgeai.com",
     "profileUrl": "https://www.trustpilot.com/review/topedgeai.com",
     "businessUnitId": "",
@@ -37,16 +37,16 @@
     "height": "350px",
     "quotes": [
       {
-        "text": "The overall software experience is top-notch, it's Indian software but feels like US Grade software quality.",
-        "author": "Tirth P."
+        "text": "Excellent product has all major features that many flagship providers don't give for 10x the price.",
+        "author": "Krunal Patel"
       },
       {
-        "text": "Topedge helped me a lot to solve issues with my ecomm business like abandoned cart followups, complete tracing of what a lead did and where it dropped off. Their support team is very helpful.",
-        "author": "Shubham P."
+        "text": "great product , highly supportive support team. Best of all they have all cool and advance features which i have never seen in other products in my experience",
+        "author": "Anand Patel"
       },
       {
-        "text": "In 2 days their team built me everything on the software... I'm on their ₹1,999 base plan, and mostly every feature is unlocked on every plan.",
-        "author": "Robin"
+        "text": "I think the better USP they have is the after support they provide on my account.",
+        "author": "Tirth Naliyapara"
       }
     ]
   },
@@ -120,27 +120,9 @@
     },
     {
       "source": "trustpilot",
-      "author": "Consumer",
-      "rating": 5,
-      "text": "We recently switched from Updatrr cuz feature flexibility were not that great, topedge offers very wide ground of work around Abandoned cart, COD to prepaid which works with mostly every checkout, and other 20+ features having unlimited execution made our software understanding and setup guide more easy, their team helps so much man, for first 3-5 days they call you everyday to provide any possible assistance i found this so great, nice work topedge ai, wish you great journey ahead."
-    },
-    {
-      "source": "trustpilot",
-      "author": "Krunal Patel",
-      "rating": 5,
-      "text": "Excellent product has all major features that many flagship providers don't give for 10x the price."
-    },
-    {
-      "source": "trustpilot",
       "author": "ved Patel",
       "rating": 5,
       "text": "I’ve been using TopEdge AI and it has completely streamlined our Shopify store's post-purchase journey Unlike basic broadcast tools like Wati or Interakt it’s built specifically for e-commerce"
-    },
-    {
-      "source": "trustpilot",
-      "author": "Solanki Ira",
-      "rating": 4,
-      "text": "Gold ui ux though, everything is understandable while it offer advance compatibility"
     }
   ]
 }

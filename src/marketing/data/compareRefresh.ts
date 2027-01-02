@@ -306,32 +306,32 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
   },
 
   bitespeed: {
-    updated: '2026-12-20',
+    updated: '2027-01-02',
     // Bitespeed publishes no message rate, so the default closing line about its markup would be unverified.
     closeTitle: 'See your bill before a sales call',
     closeHighlight: 'before a sales call',
     heroSub:
       'Plans you can price before a sales call: ₹1,999 a month incl. GST, COD confirmation on every plan and Meta’s rates at 0% markup.',
     verdict:
-      'For an Indian Shopify store that wants to see the bill before a demo, TopEdge AI is the simpler buy: ₹1,999 a month including GST, or $19 on the Shopify App Store, with COD confirmation on every plan. Bitespeed publishes no prices: its pricing address redirects to a demo request, and its App Store listing says free to install with additional charges it does not list. Bitespeed is the stronger pick if you want AI voice calls and SMS from the same vendor. Read 25 November 2026.',
+      'For an Indian Shopify store that runs WhatsApp first and ships mostly COD, TopEdge AI is the simpler buy: ₹1,999 a month including GST, or $19 on the Shopify App Store, with COD confirmation on every plan. Bitespeed’s Shopify listing shows a free plan, then ₹23,359.66 a month for WhatsApp Insta Pro and ₹32,741.05 for Omnichannel. Bitespeed is the stronger pick if you want AI voice calls and SMS from the same vendor. Prices checked 2 January 2027.',
     switchReasons: [
       {
-        title: 'A price you can read before the call',
-        body: 'On 25 November 2026 bitespeed.co/pricing redirected to bitespeed.co/request-demo. TopEdge AI’s three plans are on our pricing page: ₹1,999, ₹3,999 and ₹6,499 a month including GST, sized at 100, 800 and 1,500 orders.',
+        title: 'A much lower first paid plan',
+        body: 'TopEdge AI’s three plans are ₹1,999, ₹3,999 and ₹6,499 a month including GST, sized at 100, 800 and 1,500 orders. Bitespeed’s first paid plan is ₹23,359.66 a month on its Shopify listing, one step above a free plan.',
       },
       {
         title: 'Meta’s rate, with nothing added',
-        body: 'Meta charges ₹0.8631 per India marketing message and ₹0.1150 per utility message. TopEdge AI passes both through at 0% markup. Bitespeed publishes no per-message rate, so there is nothing to compare until a quote arrives.',
+        body: 'Meta charges ₹0.8631 per India marketing message and ₹0.1150 per utility message. TopEdge AI passes both through at 0% markup. Bitespeed publishes no per-message rate, so ask for it in writing.',
       },
       {
-        title: 'A trial on your own orders, no demo first',
-        body: 'TopEdge AI’s trial is 14 days with 20 orders and 200 sends, started from the App Store or our site. Bitespeed’s listing shows no trial length.',
+        title: 'A trial from our site or the App Store',
+        body: 'TopEdge AI’s trial is 14 days with 20 orders and 200 sends, started from the App Store or our site. Bitespeed also lists a 14-day trial on its paid plans, on the App Store; its own website sends you to a demo form.',
       },
     ],
     fallsShort: [
       {
-        title: 'The plan price is not public',
-        body: 'Bitespeed’s Shopify listing reads “Free to install. Additional charges may apply.” and shows no plan price. Two lines on the same listing disagree on currency: “billed in USD/INR” and “billed in USD”.',
+        title: 'The step from free to paid is big',
+        body: 'Bitespeed’s Shopify listing goes from a free plan to ₹23,359.66 a month, with nothing in between. bitespeed.co/pricing still redirects to a demo request, so the prices are only on the listing.',
       },
       {
         title: 'No message rate to check',
@@ -345,20 +345,20 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
     betterPick: [
       'You want AI voice calls for cart recovery and COD confirmation: Bitespeed’s listing names an AI voice agent, and TopEdge AI does not make calls.',
       'You want WhatsApp, SMS, email, Instagram and Messenger from one vendor’s inbox, with SMS campaigns as well.',
-      'Review history matters to you: Bitespeed is rated 4.4 from 410 reviews on the Shopify App Store (20 December 2026), and TopEdge AI has none yet.',
+      'You want a free plan to start on, or a long review history: Bitespeed’s listing shows a free plan and 4.4 from 409 reviews (2 January 2027). TopEdge AI has a 14-day trial and no App Store reviews yet.',
     ],
     priceRows: [
-      { label: 'Entry price, monthly billing', topedge: '₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Not published (pricing page redirects to a demo request)' },
-      { label: 'Billed yearly', topedge: '₹1,599/mo billed yearly', competitor: 'Not published' },
-      { label: 'Shopify App Store', topedge: '$19, $39 or $65 a month, billed by Shopify', competitor: 'Free to install, additional charges not listed' },
+      { label: 'Entry price, monthly billing', topedge: '₹1,999/mo incl. GST, or $19 on the App Store', competitor: 'Free plan, then ₹23,359.66/mo on the App Store' },
+      { label: 'Billed yearly', topedge: '₹1,599/mo billed yearly', competitor: 'No yearly price listed' },
+      { label: 'Shopify App Store', topedge: '$19, $39 or $65 a month, billed by Shopify', competitor: 'Free, ₹23,359.66 or ₹32,741.05 a month, plus usage charges' },
       { label: 'India marketing message', topedge: '₹0.8631, Meta’s rate', competitor: 'Not published' },
-      { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: 'Not shown on the listing' },
-      { label: 'Shopify App Store rating', topedge: 'No reviews yet', competitor: '4.4 from 410 reviews (20 Dec 2026)' },
+      { label: 'Free trial', topedge: '14 days, 20 orders, 200 sends', competitor: '14 days on paid plans' },
+      { label: 'Shopify App Store rating', topedge: 'No reviews yet', competitor: '4.4 from 409 reviews (2 Jan 2027)' },
     ],
     priceNote:
-      'Sources: bitespeed.co/pricing (a 301 redirect to bitespeed.co/request-demo), Bitespeed’s Shopify App Store listing “B: WhatsApp, Voice, SMS & Chat” and bitespeed.co. TopEdge AI prices include 18% GST on our site.',
+      'Sources: bitespeed.co/pricing (a 301 redirect to bitespeed.co/request-demo), Bitespeed’s Shopify App Store listing “B: WhatsApp, Voice, SMS & Chat” and bitespeed.co. The listing does not say whether Bitespeed’s prices include GST. TopEdge AI prices include 18% GST on our site.',
     switchSteps: [
-      { title: 'Get the Bitespeed quote in writing', body: 'Ask for the plan, the per-message charge on top of Meta and the notice period. Then you are comparing two real numbers, not a demo against a price page.' },
+      { title: 'Get Bitespeed’s message rate in writing', body: 'Ask for the per-message charge on top of Meta, whether the plan price includes GST, and the notice period. Then you are comparing two full bills.' },
       { title: 'Start the TopEdge AI trial', body: 'Install from the Shopify App Store or start on topedgeai.com. No sales call is needed, and orders sync from Shopify on install.' },
       { title: 'Connect your WhatsApp Business Account', body: 'Approved templates sit in your own WhatsApp Business Account. Connect it in a quiet hour so no COD confirmation is missed during the move.' },
       { title: 'Rebuild one journey at a time', body: 'COD confirmation first, then cart recovery, then order updates. Leave broadcasts for last, and cancel Bitespeed only after each journey has fired on a real order.' },
@@ -367,17 +367,17 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'How much does Bitespeed cost?',
         answer:
-          'Bitespeed does not publish a price. On 25 November 2026 bitespeed.co/pricing redirected to a demo request, and its Shopify App Store listing said free to install with additional charges it does not list. TopEdge AI starts at ₹1,999 a month including GST, or $19 on the App Store.',
+          'Bitespeed costs ₹23,359.66 a month for WhatsApp Insta Pro and ₹32,741.05 for Omnichannel on its Shopify App Store listing, each with a 14-day trial, and there is a free plan below them (checked 2 January 2027). TopEdge AI starts at ₹1,999 a month including GST, or $19 on the App Store.',
       },
       {
         question: 'Is Bitespeed free?',
         answer:
-          'Free to install, but not priced beyond that. Bitespeed’s listing says additional charges may apply and does not show them, and WhatsApp messages still cost Meta’s rate whoever sends them: ₹0.8631 per India marketing message.',
+          'Yes, for a basic plan. Bitespeed’s listing shows a free plan with cart recovery, broadcasts and a support inbox, and paid plans from ₹23,359.66 a month. WhatsApp messages still cost Meta’s rate whoever sends them: ₹0.8631 per India marketing message.',
       },
       {
         question: 'What do Shopify merchants rate Bitespeed?',
         answer:
-          'Bitespeed was rated 4.4 from 410 reviews on the Shopify App Store on 20 December 2026: 372 five-star and 28 one-star. TopEdge AI had no App Store reviews yet that day, so judge both on a trial with your own orders.',
+          'Bitespeed was rated 4.4 from 409 reviews on the Shopify App Store on 2 January 2027: 371 five-star and 28 one-star. TopEdge AI had no App Store reviews yet that day, so judge both on a trial with your own orders.',
       },
       {
         question: 'Does Bitespeed do COD confirmation?',
@@ -387,7 +387,7 @@ export const COMPARE_REFRESH: Record<string, CompareRefresh> = {
       {
         question: 'Which is better for a Shopify store, Bitespeed or TopEdge AI?',
         answer:
-          'TopEdge AI if you want published INR plans, 0% markup on Meta’s rates and COD journeys from ₹1,999 a month; Bitespeed if you want AI voice calls and SMS beside WhatsApp and are happy to price it with sales. Our Bitespeed alternatives guide compares more options.',
+          'TopEdge AI if you want plans from ₹1,999 a month with COD confirmation and 0% markup on Meta’s rates; Bitespeed if you want AI voice calls and SMS beside WhatsApp and its paid plans, from ₹23,359.66 a month, fit your budget. Our Bitespeed alternatives guide compares more options.',
       },
     ],
   },

@@ -363,7 +363,7 @@ function Results({
       <p className="mkt-finder__fine">
         Every cell is the one published on our{' '}
         <Link to="/compare/topedge-vs-wati-vs-interakt-vs-aisensy">comparison boards</Link>, from
-        each vendor’s own pages, last checked October 2026. Prices change, so confirm on the vendor’s
+        each vendor’s own pages, last checked between October 2026 and January 2027. Prices change, so confirm on the vendor’s
         site before you buy, including ours.
       </p>
     </div>

@@ -23,9 +23,9 @@ const ALT_TABLE_COLS =
 const PATH = '/compare/alternatives';
 const TITLE = 'Top 10 WhatsApp Alternatives for Shopify India (2027)';
 const DESCRIPTION =
-  '10 WhatsApp tools for Shopify India read 27 Nov 2026 to 1 Jan 2027: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.';
+  '10 WhatsApp tools for Shopify India read 27 Nov 2026 to 2 Jan 2027: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.';
 /** The last day a fact on this index changed; each row carries its own reading date. */
-const MODIFIED_ISO = '2027-01-01';
+const MODIFIED_ISO = '2027-01-02';
 
 /** "2026-11-28" → "28 Nov", for the table's Read column. */
 function shortDate(iso: string): string {
@@ -225,7 +225,7 @@ export default function CompareAlternativesPage() {
           </div>
 
           <p className="mkt-spec__footnote">
-            Each row was read on the date shown, in November or December 2026, on the vendor&rsquo;s own
+            Each row was read on the date shown, between November 2026 and January 2027, on the vendor&rsquo;s own
             pricing page or Shopify App Store listing, the same reading as its board.
             &ldquo;Not published&rdquo; means the vendor does not state a figure publicly, not that
             it is free. Markup percentages are our arithmetic against Meta&rsquo;s rates. Meta&rsquo;s own India rates are ₹0.8631
@@ -332,10 +332,10 @@ export default function CompareAlternativesPage() {
               <div>
                 <h3 className="mkt-steps__title fx-step__title">Is the price published at all?</h3>
                 <p className="mkt-steps__body fx-step__copy">
-                  Nine of the ten publish a price you can read today. Bitespeed does not: on
-                  28 November 2026 its pricing page redirected to a demo request, so the only way
-                  to compare it is a written quote. Ask for the plan fee and the India message
-                  rates as numbers before you spend a week evaluating. Our{' '}
+                  All ten publish a price you can read today. Bitespeed’s is only on its Shopify App
+                  Store listing: a free plan, then ₹23,359.66 a month (checked 2 January 2027). Its
+                  own pricing page still redirects to a demo request, and it lists no India message
+                  rate, so ask for that as a number before you spend a week evaluating. Our{' '}
                   <Link to="/blog/bitespeed-pricing-india">Bitespeed pricing in India</Link> page
                   lists the questions to send.
                 </p>

@@ -1,0 +1,105 @@
+{
+ "base": "https://topedgeai.com",
+ "date": "2027-01-02",
+ "results": [
+  {
+   "route": "/customers",
+   "hard": [],
+   "soft": [
+    "words: 1276 → 1046 (-230)"
+   ],
+   "words": [
+    1276,
+    1046
+   ]
+  },
+  {
+   "route": "/compare/bitespeed",
+   "hard": [
+    "title: \"TopEdge AI vs Bitespeed (2027): Public Prices vs Demo Quote\" → \"TopEdge AI vs Bitespeed (2027): Plan Prices Compared\"",
+    "description: \"TopEdge AI vs Bitespeed for Shopify India, read 25 Nov 2026: plans from ₹1,999/mo incl. GST and 0% Meta markup vs no published Bitespeed prices.\" → \"TopEdge AI vs Bitespeed for Shopify India, checked 2 Jan 2027: ₹1,999/mo incl. GST and 0% Meta markup vs Bitespeed’s paid plans from ₹23,360/mo.\""
+   ],
+   "soft": [
+    "ogTitle: \"TopEdge AI vs Bitespeed (2027): Public Prices vs Demo Quote\" → \"TopEdge AI vs Bitespeed (2027): Plan Prices Compared\"",
+    "h3 removed (4): A price you can read before the call · A trial on your own orders, no demo first · The plan price is not public · Get the Bitespeed quote in writing",
+    "h3 added (4): A much lower first paid plan · A trial from our site or the App Store · The step from free to paid is big · Get Bitespeed’s message rate in writing"
+   ],
+   "words": [
+    2097,
+    2120
+   ]
+  },
+  {
+   "route": "/compare/alternatives",
+   "hard": [
+    "description: \"10 WhatsApp tools for Shopify India read 27 Nov 2026 to 1 Jan 2027: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.\" → \"10 WhatsApp tools for Shopify India read 27 Nov 2026 to 2 Jan 2027: entry price, markup on Meta’s rates and billing currency for WATI, Interakt, Zoko and more.\""
+   ],
+   "soft": [],
+   "words": [
+    1299,
+    1295
+   ]
+  },
+  {
+   "route": "/tools/best-whatsapp-tool-for-shopify",
+   "hard": [],
+   "soft": [],
+   "words": [
+    763,
+    763
+   ]
+  },
+  {
+   "route": "/blog/best-shopify-app-for-abandoned-cart-recovery-india",
+   "hard": [],
+   "soft": [],
+   "words": [
+    9697,
+    9669
+   ]
+  },
+  {
+   "route": "/blog/best-whatsapp-apps-for-shopify",
+   "hard": [],
+   "soft": [],
+   "words": [
+    6054,
+    6038
+   ]
+  },
+  {
+   "route": "/blog/how-to-choose-whatsapp-app-shopify-app-store",
+   "hard": [],
+   "soft": [],
+   "words": [
+    2598,
+    2591
+   ]
+  },
+  {
+   "route": "/blog/bitespeed-pricing-india",
+   "hard": [
+    "description: \"Bitespeed pricing in India: the $250 to $500 a month others report, the 1-year lock-in in its terms, and six questions to ask before you pay.\" → \"Bitespeed pricing in India: ₹23,360 and ₹32,741 a month on its Shopify listing, the 1-year lock-in in its terms, and six questions to ask before you pay.\""
+   ],
+   "soft": [
+    "ogImage: \"https://topedgeai.com/blog/bitespeed-pricing-india-v2.jpg\" → \"https://topedgeai.com/blog/bitespeed-pricing-india-v3.jpg\"",
+    "words: 1616 → 1727 (+111)"
+   ],
+   "words": [
+    1616,
+    1727
+   ]
+  },
+  {
+   "route": "/blog/bitespeed-alternative-shopify-india",
+   "hard": [
+    "description: \"Bitespeed alternative for Shopify India, read 20 Dec 2026: Bitespeed publishes no price, so here are four apps that do, from ₹1,999 or $19 a month.\" → \"Bitespeed alternative for Shopify India, checked 2 Jan 2027: Bitespeed’s paid plans start at ₹23,360 a month. Four apps that start lower, from ₹1,999 or $19.\""
+   ],
+   "soft": [],
+   "words": [
+    2306,
+    2302
+   ]
+  }
+ ]
+}

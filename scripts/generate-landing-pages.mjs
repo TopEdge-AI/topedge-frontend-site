@@ -199,7 +199,7 @@ const HERO_VARIANTS = {
 };
 
 /**
- * Verbatim Trustpilot reviews, retrieved 6 Oct 2026. Do not edit the text: they
+ * Verbatim Trustpilot reviews, retrieved 2 Jan 2027. Do not edit the text: they
  * are published under these authors' names, so a tidy-up is a misquote of a
  * real person. check-landing-pages.mjs holds its own second copy and fails the
  * build if the two diverge.
@@ -1679,7 +1679,7 @@ function suiteMap() {
     // once the brand has given it to us.
     REVIEWS: [
       { art: 'apex-light', logo: '<img src="/marketing/reviews/apex-light-logo.webp" alt="" width="389" height="161" loading="lazy">', h: 'Recovery sequences finally feel like Apex', text: apex.quote, by: apex.person, from: '<img src="/trust/brands/apex-light.webp" alt="Apex Light" width="173" height="112" loading="lazy">' },
-      { art: 'order', logo: tp, h: 'In 2 days their team built me everything', text: quotes[2].text, by: quotes[2].author, from: tp },
+      { art: 'order', logo: tp, h: 'The better USP they have is the after support', text: quotes[2].text, by: quotes[2].author, from: tp },
       // Two of the review's sentences, word for word; the headline is its last one.
       { art: 'cart', logo: phunt, h: 'This tool is honestly a no-brainer', text: devansh.text.split(' The whole setup')[0], by: devansh.author, from: phunt },
     ]

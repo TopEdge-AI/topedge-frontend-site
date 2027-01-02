@@ -2250,7 +2250,7 @@ export const blogPosts: BlogPost[] = [
     ],
     slug: 'how-to-choose-whatsapp-app-shopify-app-store',
     date: '2026-09-20',
-    updated: '2026-12-25',
+    updated: '2027-01-02',
     readTime: '12 min',
     category: 'Guides',
     author: 'Smit Tilva',
@@ -2303,7 +2303,7 @@ export const blogPosts: BlogPost[] = [
 <p>Almost everyone claims official WhatsApp or Cloud API. That claim is nearly meaningless, because it describes the pipe, not the price. The question that separates vendors is narrower: do you pay Meta’s rate card only, or Meta plus a platform margin on every conversation?</p>
 <p><strong>Know the reference numbers before you ask.</strong> In India, Meta charges ₹0.8631 per delivered marketing template and ₹0.1150 per utility or service message, and since 1 October 2026 every business number gets its first 1,000 service messages each month free. Those figures do not change by vendor. Anything above them is margin.</p>
 <p><strong>Ask it as a number, not a yes or no.</strong> “Do you mark up Meta rates?” invites a comfortable answer. “What do I pay per delivered India marketing template, in rupees, on this plan?” does not. A vendor who passes through will say ₹0.8631 without pausing. One who does not will reach for conversation credits, bundles or a rate card on another page, and that hesitation is the answer.</p>
-<p>It is checkable on published pages, too. Read on 7 November 2026, AiSensy lists Indian utility messages at ₹0.145 against Meta’s ₹0.1150, about 26% on top. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth rate card</a> lists ₹0.1495, 30% on top, and Interakt Growth ₹0.150. Updatrr states in writing that it adds no markup. BiteSpeed publishes nothing at all, because its pricing page redirects to a demo form; our <a href="/blog/bitespeed-pricing-india">Bitespeed pricing notes</a> list what to ask for in the quote.</p>
+<p>It is checkable on published pages, too. Read on 7 November 2026, AiSensy lists Indian utility messages at ₹0.145 against Meta’s ₹0.1150, about 26% on top. <a href="https://cdn.clare.ai/pricing/Wati-Pricing-Rate-Card-Growth-Plan-INR-I.pdf" target="_blank" rel="noopener noreferrer">WATI’s Growth rate card</a> lists ₹0.1495, 30% on top, and Interakt Growth ₹0.150. Updatrr states in writing that it adds no markup. BiteSpeed shows plan prices on its Shopify listing but no per-message rate (checked 2 January 2027); our <a href="/blog/bitespeed-pricing-india">Bitespeed pricing notes</a> list what to ask for.</p>
 <p><strong>Markup is not automatically disqualifying.</strong> A vendor can add margin and still be the right buy if the product saves you more than it costs. What is disqualifying is not knowing, because the number compounds: ₹0.03 per service message is ₹1,500 a month at 50,000 messages, and that bill arrives in the month you grew. Model it at peak week, not at today’s average. Full rate card: <a href="/blog/whatsapp-business-api-pricing-india">WhatsApp Business API pricing in India</a>.</p>
 
 <h2>Does the app handle COD confirm vs COD → prepaid?</h2>
@@ -3292,7 +3292,7 @@ export const blogPosts: BlogPost[] = [
     ],
     slug: 'best-whatsapp-apps-for-shopify',
     date: '2026-09-22',
-    updated: '2026-12-24',
+    updated: '2027-01-02',
     readTime: '16 min',
     category: 'Comparisons',
     author: 'Smit Tilva',
@@ -3334,7 +3334,7 @@ export const blogPosts: BlogPost[] = [
       { name: 'WATI', url: 'https://apps.shopify.com/wati-abandonedcart-recovery', description: 'Best when several agents share one number, from ₹2,999 a month. Its Growth rate card adds about 20% to Meta\'s India marketing rate.' },
       { name: 'AiSensy', url: 'https://apps.shopify.com/aisensy-whatsapp-marketing', description: 'Built for broadcast volume in India. Charges ₹1.09 per marketing message against Meta\'s ₹0.8631, about 26% above the rate it resells.' },
       { name: 'Updatrr', url: 'https://apps.shopify.com/prizma-updatrr', description: 'A light Shopify-native app from $29.99 a month with a 30-day trial and COD confirmation reminders on its first plan. India rates sit inside the dashboard.' },
-      { name: 'Bitespeed', url: 'https://apps.shopify.com/bitespeed-fb-messenger-chatbot', description: 'Publishes no price. Its pricing page redirects to a demo request, so the figure is negotiated per account.' },
+      { name: 'Bitespeed', url: 'https://apps.shopify.com/bitespeed-fb-messenger-chatbot', description: 'WhatsApp, email, SMS and AI calls from one vendor. A free plan, then ₹23,359.66 a month on the Shopify App Store.' },
       { name: 'WhatsApp by Meta', url: 'https://apps.shopify.com/whatsapp', description: 'Free to install, with Meta billing each message. No COD confirmation, no branching journeys and no team inbox, so a COD-heavy store needs more.' },
     ],
     faqs: [
@@ -3450,7 +3450,7 @@ export const blogPosts: BlogPost[] = [
 <tr><td>7</td><td>WATI</td><td>Several agents on one number</td><td>₹2,999/mo on its website, ₹2,699 billed quarterly; about ₹6,356 on the App Store</td><td>₹1.0357 (Growth rate card)</td><td>-</td></tr>
 <tr><td>8</td><td>AiSensy</td><td>Broadcast volume</td><td>Varies by billing view</td><td>₹1.09</td><td>-</td></tr>
 <tr><td>9</td><td>Updatrr</td><td>A light Shopify-only app</td><td>$29.99/mo</td><td>- (inside the dashboard)</td><td>Reminders on every plan</td></tr>
-<tr><td>10</td><td>Bitespeed</td><td>A sales-led quote</td><td>Not published</td><td>-</td><td>-</td></tr>
+<tr><td>10</td><td>Bitespeed</td><td>WhatsApp, email, SMS and calls from one vendor</td><td>Free plan, then ₹23,359.66/mo</td><td>-</td><td>COD verification listed</td></tr>
 <tr><td>11</td><td>WhatsApp by Meta</td><td>Free order updates</td><td>Free to install</td><td>₹0.8631, billed by Meta</td><td>Not listed</td></tr>
 </tbody>
 </table>
@@ -3464,7 +3464,7 @@ export const blogPosts: BlogPost[] = [
 <p><strong>Price:</strong> Launch ₹1,999, Growth ₹3,999 and Scale ₹6,499 a month including GST on topedgeai.com, or $19, $39 and $65 billed by Shopify in USD on the App Store. Order caps are 100, 800 and 1,500 a month.</p>
 <p><strong>Trial:</strong> 14 days, 20 orders and 200 sends.</p>
 <p><strong>Pair it with:</strong> your shipping aggregator for NDR, and a COD form app if you want an OTP before the order. TopEdge AI handles the WhatsApp side after it.</p>
-<p><strong>Rating:</strong> 4.3 out of 5 on <a href="https://www.trustpilot.com/review/topedgeai.com" target="_blank" rel="noopener noreferrer">Trustpilot</a> from 8 reviews (checked 18 December 2026) and 5.0 out of 5 on <a href="https://www.producthunt.com/products/topedge-ai/reviews" target="_blank" rel="noopener noreferrer">Product Hunt</a> from 8 reviews (checked 17 December 2026). The App Store listing joined on 30 September 2026 and shows no rating yet.</p>
+<p><strong>Rating:</strong> 4.3 out of 5 on <a href="https://www.trustpilot.com/review/topedgeai.com" target="_blank" rel="noopener noreferrer">Trustpilot</a> from 9 reviews and 5.0 out of 5 on <a href="https://www.producthunt.com/products/topedge-ai/reviews" target="_blank" rel="noopener noreferrer">Product Hunt</a> from 8 reviews (both checked 2 January 2027). The App Store listing joined on 30 September 2026 and shows no rating yet.</p>
 <p><strong>Verdict:</strong> the best overall pick for an Indian Shopify brand at 100 to 1,500 orders a month. Cart recovery, COD confirmation, COD to prepaid and the inbox share one customer record and one WhatsApp number, at a flat rupee price with Meta's rates passed through.</p>
 <p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. It brings cart recovery, COD confirmation and COD to prepaid, WhatsApp and email journeys, campaigns, a shopper CRM, live chat, opt-in tools, a tracking pixel and profit reporting into one platform. Meta's message rates pass through at 0% markup.</p>
 <p>Basic <a href="/features/cod-confirmation">COD confirmation</a> is on every plan; COD to prepaid and journeys that branch on the reply start on Growth. The tracking pixel matters for <a href="/whatsapp-abandoned-cart-recovery-app">cart recovery</a> because it can recognise a returning shopper before checkout, before Shopify's own abandoned-checkout record exists.</p>
@@ -3488,7 +3488,7 @@ export const blogPosts: BlogPost[] = [
 
 <h3>4. Interakt: best for teams already on Interakt's web plans</h3>
 <p><strong>Price:</strong> Shopify App Store plans about ₹1,934, ₹3,777, ₹4,698 and ₹9,119 a month, Shopify's rupee estimates for plans billed in USD (re-read 18 December 2026). Web plans ₹2,799 (Growth) and ₹3,799 (Advanced) a month plus taxes (read 17 December 2026).</p>
-<p><strong>Rating:</strong> 4.3 from 246 reviews on the Shopify App Store, 174 five-star and 48 one-star (re-read 18 December 2026).</p>
+<p><strong>Rating:</strong> 4.3 from 248 reviews on the Shopify App Store (checked 2 January 2027).</p>
 <p><strong>Best for:</strong> teams already standardised on Interakt's web plans who want approved templates firing reliably.</p>
 <p><strong>Skip if:</strong> cart recovery is the reason you are buying. The popup that collects numbers, cart reminders to those numbers and Shopify actions in the workflow builder are listed only on Premier, about ₹9,119 a month.</p>
 <p>Read the tier list closely, because the headline price is rarely the one that applies. On the <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Shopify app</a>, the popup that collects WhatsApp numbers, cart reminders to those numbers, Shopify actions in the workflow builder and AI agents are listed only on Premier, at about ₹9,119 a month.</p>
@@ -3534,11 +3534,11 @@ export const blogPosts: BlogPost[] = [
 <p><a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr</a> puts its AI chatbot with human handover on Pro AI only. Country rates sit inside the dashboard rather than on the public page, so ask for the India marketing rate before you compare. Its first plan lists COD confirmation reminders, and the 30-day trial is long enough to see one delivery cycle of COD results. <a href="/compare/updatrr">TopEdge AI vs Updatrr</a>.</p>
 
 <h3>10. Bitespeed: best if you want a sales-led quote</h3>
-<p><strong>Price:</strong> Not published. bitespeed.co/pricing redirected to a demo request form on 24 November 2026 and again on 18 December 2026. The App Store listing shows free to install.</p>
-<p><strong>Rating:</strong> 4.4 from 409 reviews on the Shopify App Store, 371 of them five-star (re-read 18 December 2026).</p>
-<p><strong>Best for:</strong> larger brands with a buyer who would rather negotiate a bundle than read a rate card.</p>
-<p><strong>Skip if:</strong> you want to compare before you talk. There is no plan, tier or per-message rate a buyer can read without speaking to sales.</p>
-<p>There is nothing to compare before you speak to sales, so the figure you get is negotiated per account. Get the quote in writing with the recovery tier named, and ask what is added to Meta's rate as a number, not a yes or no. <a href="/blog/bitespeed-pricing-india">What Bitespeed costs</a> · <a href="/compare/bitespeed">TopEdge AI vs Bitespeed</a> · <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>.</p>
+<p><strong>Price:</strong> Free plan, then ₹23,359.66 a month (WhatsApp Insta Pro) or ₹32,741.05 (Omnichannel) on the Shopify App Store, each with a 14-day free trial (checked 2 January 2027).</p>
+<p><strong>Rating:</strong> 4.4 from 409 reviews on the Shopify App Store, 371 of them five-star (checked 2 January 2027).</p>
+<p><strong>Best for:</strong> larger brands that want WhatsApp, email, SMS and calls in one bundle, with onboarding included.</p>
+<p><strong>Skip if:</strong> you need a low first paid plan. The next step after free is ₹23,359.66 a month, and no per-message rate is published.</p>
+<p>The plan prices are on its Shopify listing, while bitespeed.co/pricing still opens a demo request form. Ask what is added to Meta's rate as a number, not a yes or no, and get it in writing. <a href="/blog/bitespeed-pricing-india">What Bitespeed costs</a> · <a href="/compare/bitespeed">TopEdge AI vs Bitespeed</a> · <a href="/blog/bitespeed-alternative-shopify-india">Bitespeed alternative</a>.</p>
 
 <h3>11. WhatsApp by Meta: best free start for order updates</h3>
 <p><strong>Price:</strong> Free to install. Meta bills each message separately from your Shopify invoice.</p>
@@ -3622,7 +3622,7 @@ export const blogPosts: BlogPost[] = [
 <p>TopEdge AI is all-in-one D2C software for Shopify stores, built as one suite. Cart recovery, COD confirmation and COD to prepaid, journeys, campaigns, a shopper CRM, live chat and a tracking pixel share one customer record. Flat INR plans start at ₹1,999/mo with a 14-day free trial, or $19, $39 and $65 billed by Shopify in USD on the App Store. Meta's rates pass through at 0% markup.</p>
 <p>It is not the right pick if you need NDR handling, partial COD or Meta's WhatsApp Flows, which we do not build, or if a free chat button is all you want. See the <a href="/whatsapp-app-for-shopify">TopEdge AI WhatsApp app for Shopify</a> page for the product tour, or <a href="/signup">start free</a>.</p>
 <p>Also compare: <a href="/blog/wati-alternative-shopify-india">WATI alternative</a>, <a href="/blog/aisensy-alternative-shopify-india">AiSensy alternative</a>, <a href="/blog/interakt-alternative-shopify-india">Interakt alternative</a> and <a href="/blog/best-shopify-app-for-abandoned-cart-recovery-india">best Shopify app for abandoned cart recovery in India</a>.</p>
-<p class="mkt-blog-footnote">Sources: every Shopify App Store listing, Getgabs, Zoko and WATI pricing and the Bitespeed pricing redirect re-read 18 December 2026; Interakt web pricing 17 December, AiSensy pricing and Meta's rates 15 December, WATI's Growth rate card and Interakt's rate table 14 December. Pages: <a href="https://apps.shopify.com/whatsapp" target="_blank" rel="noopener noreferrer">Meta's WhatsApp app listing</a>, <a href="https://www.zoko.io/pricing" target="_blank" rel="noopener noreferrer">Zoko pricing</a>, <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt's Shopify listing</a> and <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">web pricing</a> (monthly and quarterly views), <a href="https://www.delightchat.io/pricing" target="_blank" rel="noopener noreferrer">DelightChat pricing</a>, <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's listing</a>, <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI pricing</a> (monthly, quarterly and annual views) and its Growth rate card, <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">Getgabs pricing</a> and its App Store listing, and Shopify's Messaging pricing and abandoned-checkout help pages. Meta's India rates: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing</a>. This is a buyer's framework, not affiliate advice.</p>
+<p class="mkt-blog-footnote">Sources: every Shopify App Store listing, Getgabs, Zoko and WATI pricing re-read 18 December 2026; Bitespeed's and Interakt's listings re-read 2 January 2027; Interakt web pricing 17 December, AiSensy pricing and Meta's rates 15 December, WATI's Growth rate card and Interakt's rate table 14 December. Pages: <a href="https://apps.shopify.com/whatsapp" target="_blank" rel="noopener noreferrer">Meta's WhatsApp app listing</a>, <a href="https://www.zoko.io/pricing" target="_blank" rel="noopener noreferrer">Zoko pricing</a>, <a href="https://apps.shopify.com/interakt-marketing" target="_blank" rel="noopener noreferrer">Interakt's Shopify listing</a> and <a href="https://www.interakt.shop/pricing/" target="_blank" rel="noopener noreferrer">web pricing</a> (monthly and quarterly views), <a href="https://www.delightchat.io/pricing" target="_blank" rel="noopener noreferrer">DelightChat pricing</a>, <a href="https://apps.shopify.com/dondy-marketing-ai" target="_blank" rel="noopener noreferrer">Dondy's listing</a>, <a href="https://www.wati.io/pricing/" target="_blank" rel="noopener noreferrer">WATI pricing</a> (monthly, quarterly and annual views) and its Growth rate card, <a href="https://aisensy.com/pricing" target="_blank" rel="noopener noreferrer">AiSensy pricing</a>, <a href="https://www.updatrr.com/pricing" target="_blank" rel="noopener noreferrer">Updatrr pricing</a>, <a href="https://getgabs.com/pricing/" target="_blank" rel="noopener noreferrer">Getgabs pricing</a> and its App Store listing, and Shopify's Messaging pricing and abandoned-checkout help pages. Meta's India rates: <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener noreferrer">Meta's WhatsApp Business Platform pricing</a>. This is a buyer's framework, not affiliate advice.</p>
 `,
   },
   {

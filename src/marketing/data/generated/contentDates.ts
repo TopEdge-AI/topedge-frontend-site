@@ -4,11 +4,11 @@
  */
 export const CONTENT_DATES = {
   /** Last edit of compare competitor data (+ feature matrix). */
-  compareTwoWay: '2027-01-01',
+  compareTwoWay: '2027-01-02',
   /** Last edit of 3-way compare page (+ feature matrix). */
-  compareThreeWay: '2027-01-01',
+  compareThreeWay: '2027-01-02',
   /** Last edit of blogPosts.ts (used as Article dateModified fallback). */
-  blogPosts: '2027-01-01',
+  blogPosts: '2027-01-02',
   /** Last edit of feature / product page content. */
   featurePages: '2026-12-23',
   /** Last edit of published plan catalog (pricing Offers). */
@@ -29,11 +29,11 @@ export const BLOG_DATES_BY_SLUG = {
   "zoko-alternative-shopify-india": "2026-12-29",
   "getgabs-alternative-shopify-whatsapp": "2027-01-01",
   "kanal-whatsapp-alternative-shopify": "2026-12-22",
-  "how-to-choose-whatsapp-app-shopify-app-store": "2026-12-25",
+  "how-to-choose-whatsapp-app-shopify-app-store": "2027-01-02",
   "whatsapp-business-api-pricing-india": "2027-01-01",
   "dondy-alternative-shopify-india": "2027-01-01",
   "whatsapp-automation-for-shopify": "2027-01-01",
-  "best-whatsapp-apps-for-shopify": "2026-12-24",
+  "best-whatsapp-apps-for-shopify": "2027-01-02",
   "organic-vs-paid-ecommerce-marketing-2026": "2026-10-21",
   "cod-rto-benchmark-india-2026": "2026-12-26",
   "profitable-ecommerce-business-india": "2026-12-06",
@@ -43,12 +43,12 @@ export const BLOG_DATES_BY_SLUG = {
   "wati-alternative-shopify-india": "2026-12-13",
   "aisensy-alternative-shopify-india": "2026-12-25",
   "interakt-alternative-shopify-india": "2026-12-11",
-  "bitespeed-alternative-shopify-india": "2026-12-20",
+  "bitespeed-alternative-shopify-india": "2027-01-02",
   "whatsapp-template-rejected-meta-shopify-fix": "2026-12-19",
   "whatsapp-opt-in-shopify-india": "2026-10-21",
   "updatrr-alternative-shopify-india": "2026-12-25",
   "cod-to-prepaid-whatsapp-shopify-india": "2026-12-21",
-  "best-shopify-app-for-abandoned-cart-recovery-india": "2027-01-01",
+  "best-shopify-app-for-abandoned-cart-recovery-india": "2027-01-02",
   "ecommerce-funnel-drop-off-benchmarks-visitor-identity-resolution": "2026-11-01",
   "interakt-pricing-india": "2026-12-17",
   "wati-pricing-india": "2026-12-07",
@@ -59,7 +59,7 @@ export const BLOG_DATES_BY_SLUG = {
   "facebook-ads-cost-india-by-category": "2026-12-02",
   "gokwik-pricing-india": "2026-12-28",
   "gallabox-pricing-india": "2026-12-03",
-  "bitespeed-pricing-india": "2026-12-08",
+  "bitespeed-pricing-india": "2027-01-02",
   "how-to-stop-fake-cod-orders-shopify": "2026-12-10",
   "shiprocket-engage-alternative": "2026-12-13",
   "whatsapp-business-app-vs-api-shopify": "2026-12-25",

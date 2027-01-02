@@ -1,0 +1,14 @@
+# usage: log-day.py <commit>. Adds the section 5 row, marks the 10.4 row, updates section 6 item 3, adds two register rows.
+import sys
+C=sys.argv[1]; p='seo-audit/PLAN-AND-LOG.md'; t=open(p,encoding='utf-8').read()
+row=f'''| 46 | Sat 2 Jan | **Facts, one deploy.** Google watch: 0 changes, 0 not checked; January 2027 core update announced, not started. **Found: Bitespeed now shows its prices on its Shopify listing** (free plan, ₹23,359.66 and ₹32,741.05 a month, 14-day trial on both), so every line of ours that said "no public price" was wrong. Corrected on the Bitespeed pricing, alternative, best-apps, cart-app and how-to-choose posts, /compare/bitespeed, /compare/alternatives and the tool finder, where a score penalty for the missing price was also removed. **Trustpilot is 9 reviews (we said 8), and three quotes on our site are not on our Trustpilot page** (why is not known): replaced on home, /customers, the landing pages and the share picture with three that are there, word for word. **No change:** WATI plans and all three rate cards, AiSensy, Gallabox, Interakt web prices (its listing went from 246 to 248 reviews, fixed on the best-apps post). **Two exceptions to the Saturday rule, for the owner to check:** 9 pages changed against a cap of 8, and the /compare/bitespeed title and three card headings changed because they stated something false. **App Store:** 0 reviews; not on page 1 for the 3 terms | `2027-01-02/` (review, fact-check, drift, seo-diff, tools-read.md) | None due | Search Console and the Partner Dashboard asked for a sign-in, so losing pages, questions and app warnings were not read. Interakt counts of 246 stay on its own board and pricing post, dated December and true that day (row 53). Skipped: seo-plan, seo-cluster, seo-content-brief, seo-programmatic, seo-hreflang, seo-audit (facts only, existing pages, one language) | {C} |
+'''
+h='|---|---|---|---|---|---|---|\n'; i=t.index(h,t.index('## 5. Daily log'))+len(h)
+assert '| 46 | Sat 2 Jan | **Facts' not in t; t=t[:i]+row+t[i:]
+a='| 46 | Sat 2 Jan | Facts | Re-read prices:'; assert t.count(a)==1
+t=t.replace(a,f'| 46 | Sat 2 Jan | Facts | **Done 2 Jan ({C}): Bitespeed now shows prices, Trustpilot is 9; see section 5.** Re-read prices:')
+a='| 53 | Sat 9 Jan | Facts | Re-read prices: cart app list, best COD app, best WhatsApp apps, API pricing.'; assert t.count(a)==1
+t=t.replace(a,a+' Re-read the Interakt review count on its board and pricing post (246 there, dated December).')
+a='Waiting on 1 Jan: rows 72 and 74 (Tier 1, under the limit, so they do not stop the 8 Jan New page) and rows 62, 63, 68, 69, 73, 75 and 79 to 84 (Tier 2).'; assert t.count(a)==1
+t=t.replace(a,'Waiting on 2 Jan: rows 72, 74 and 85 to 89 (Tier 1: seven, over the limit of 3, so the 8 Jan New page waits until at least four are signed) and rows 62, 63, 68, 69, 73, 75, 79 to 84 and 90 to 93 (Tier 2).')
+open(p,'w',encoding='utf-8').write(t); print('logged',C)

@@ -584,15 +584,15 @@ must(html.includes('nothing sends without your sign-off'), 'missing the Meta-app
 
 // --- Proof ---
 // The three review texts, pinned here as a second copy of what is on
-// Trustpilot. Two were corrected against the live page on 13 Oct 2026 by the
-// owner: our transcription had softened Tirth P.'s wording and elided a clause
-// from Robin's. The page tells the reader these are quoted as published, so
+// Trustpilot. All three were replaced on 2 Jan 2027: the earlier three were no longer
+// on the live page that day. These were read there and are word for word; the last one
+// is the closing sentence of a longer review. The page tells the reader these are quoted as published, so
 // this list is the thing that has to be true, and a reword in the generator
 // that nobody checked against Trustpilot fails here rather than shipping.
 const quotes = [
-  ["The overall software experience is top-notch, it's Indian software but feels like US Grade software quality.", 'Tirth P.'],
-  ['Topedge helped me a lot to solve issues with my ecomm business like abandoned cart followups, complete tracing of what a lead did and where it dropped off. Their support team is very helpful.', 'Shubham P.'],
-  ["In 2 days their team built me everything on the software... I'm on their ₹1,999 base plan, and mostly every feature is unlocked on every plan.", 'Robin'],
+  ["Excellent product has all major features that many flagship providers don't give for 10x the price.", 'Krunal Patel'],
+  ['great product , highly supportive support team. Best of all they have all cool and advance features which i have never seen in other products in my experience', 'Anand Patel'],
+  ['I think the better USP they have is the after support they provide on my account.', 'Tirth Naliyapara'],
 ];
 const quoteCards = markup.match(/<blockquote[\s\S]*?<\/blockquote>/g) || [];
 for (const [text, author] of quotes) {
@@ -602,7 +602,7 @@ for (const [, author] of quotes) {
   must(markup.includes(author), `quote missing its author: ${author}`);
 }
 must(quoteCards.length === 3, `expected the three review cards, found ${quoteCards.length}`);
-must(html.includes('retrieved 6 October 2026'), 'the reviews lost their retrieval date, which is the thing that makes them checkable');
+must(html.includes('retrieved 2 January 2027'), 'the reviews lost their retrieval date, which is the thing that makes them checkable');
 must(html.includes('Launched on the Shopify App Store'), 'missing launch line');
 
 // --- Pricing ---
