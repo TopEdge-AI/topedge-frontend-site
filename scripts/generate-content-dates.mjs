@@ -86,7 +86,9 @@ const features = isoDateFromMtime('src/marketing/data/features.ts');
 // the date of all of them. A page whose copy changes gets its own `updated` in productPages.ts;
 // move this only when the shared copy of every feature page changes.
 const productPages = '2026-12-23';
-const billingCatalog = isoDateFromMtime('src/marketing/lib/billingCatalog.ts');
+// Fixed date (2 Jan 2027): the live catalog gained a field no page shows, and syncing it here would
+// have moved the date of /pricing. Move it when a price, limit or plan feature on a page changes.
+const billingCatalog = '2026-12-20';
 // The published Offers and the page that presents them change independently.
 // lastmod is about the page a crawler fetches, so it follows the later of the two.
 const pricingPage = maxIso(

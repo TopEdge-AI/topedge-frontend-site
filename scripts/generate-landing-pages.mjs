@@ -1681,7 +1681,7 @@ function suiteMap() {
       { art: 'apex-light', logo: '<img src="/marketing/reviews/apex-light-logo.webp" alt="" width="389" height="161" loading="lazy">', h: 'Recovery sequences finally feel like Apex', text: apex.quote, by: apex.person, from: '<img src="/trust/brands/apex-light.webp" alt="Apex Light" width="173" height="112" loading="lazy">' },
       { art: 'order', logo: tp, h: 'The better USP they have is the after support', text: quotes[2].text, by: quotes[2].author, from: tp },
       // Two of the review's sentences, word for word; the headline is its last one.
-      { art: 'cart', logo: phunt, h: 'This tool is honestly a no-brainer', text: devansh.text.split(' The whole setup')[0], by: devansh.author, from: phunt },
+      { art: 'cart', logo: phunt, h: 'This tool is honestly a no-brainer', text: devansh.text.slice(devansh.text.indexOf('The whole setup')), by: devansh.author, from: phunt },
     ]
       .map((q) => {
         if (![apex.quote, quotes[2].text, devansh.text].some((t) => t.toLowerCase().includes(q.h.toLowerCase()))) throw new Error(`review headline is not in the review: ${q.h}`);
@@ -1690,7 +1690,7 @@ function suiteMap() {
       .join(''),
     CARDS: SUITE_CARDS.map(([film, h, p]) => {
       const f = homeFilm(film);
-      return `<article class="card"><video class="clip" muted loop playsinline preload="none" data-poster="${f.posterSm.replace('.jpg', '.webp')}" data-src="${f.sm}" width="720" height="900" aria-label="${esc(h)}"></video><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`;
+      return `<article class="card"><video class="clip" muted loop playsinline preload="none" data-poster="${f.posterSm}" data-src="${f.sm}" width="720" height="900" aria-label="${esc(h)}"></video><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`;
     }).join('\n'),
     // Same list as /pricing (IncludedFeatures.tsx).
     INCLUDED: JSON.parse(fs.readFileSync(path.join(root, 'src/marketing/data/includedFeatures.json'), 'utf8'))

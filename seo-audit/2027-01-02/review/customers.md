@@ -25,3 +25,7 @@ Factual fix only (14-day rule): gates 5, 7 and 8 apply. No title or heading chan
 8. **Honest date: Pass.** The date moved to 2 January 2027 because facts on the page changed.
 
 Fact-check tool: Numbers found: 3 traced to sources.ts, 0 to our catalog, **0 untraced**.
+
+## Landing pages that show the same quotes (/lp/suite and the five static pages)
+- The Product Hunt review by Devansh Patel on /lp/suite now shows its last two sentences instead of its first two. Word for word, no em dash, and they include the words the card's headline quotes.
+- /lp/suite film tiles: the six phone posters were asked for as .webp, a file that never existed (404 on the live site, 2 Jan 2027). The page now uses the .jpg posters that are there. No film or poster was changed.

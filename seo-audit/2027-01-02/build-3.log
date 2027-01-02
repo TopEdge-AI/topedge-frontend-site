@@ -1,0 +1,17 @@
+
+> topedge-frontend@1.0.0 build:netlify
+> npm run check:pricing && npm run check:partner-offer && npm run check:decks && npm run check:blog && npm run check:festivals && npm run check:links && npm run check:crops && node scripts/generate-content-dates.mjs && node scripts/check-tracking.mjs && node scripts/build-static-tracker.mjs && node scripts/generate-landing-pages.mjs && node scripts/generate-sitemap.mjs && node scripts/generate-llms.mjs && node scripts/generate-partner-destinations.mjs && node scripts/generate-redirects.mjs && vite build && node build-static.js && node scripts/prerender-marketing.mjs && node scripts/stamp-date-modified.mjs && node scripts/retain-old-assets.mjs && node scripts/check-dist.mjs && node scripts/check-chunk-failure.mjs && node scripts/check-head-survives.mjs && node scripts/check-image-weight.mjs && node scripts/check-structured-data.mjs && node scripts/check-video-markup.mjs && node scripts/check-llms.mjs && node scripts/check-partner-offer.mjs --dist && node scripts/check-decks.mjs --dist
+
+
+> topedge-frontend@1.0.0 check:pricing
+> node scripts/check-catalog-drift.mjs && node scripts/check-llms-pricing.mjs
+
+
+✖ catalog drift check FAILED — 2 mismatch(es) vs the live catalog:
+   · launch.features.storeOffers: fallback (absent) vs live 2
+   · growth.features.storeOffers: fallback (absent) vs live 20
+
+  Update FALLBACK_CATALOG in src/marketing/lib/billingCatalog.ts to match
+  https://api.topedgeai.com/api/billing/catalog, then re-run. Prerendered HTML and public/llms.txt
+  both ship these numbers to crawlers.
+

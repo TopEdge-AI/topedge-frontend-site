@@ -30,6 +30,12 @@ export type CatalogPlanFeatures = {
   dispatchPriority: string;
   metaAdsAudiencePush: boolean;
   gstInvoices: boolean;
+  /**
+   * Added to the live catalog on 2 Jan 2027: 2 on Launch, 20 on Growth, null on Scale. Nothing
+   * renders it, and what null means is not confirmed, so no page may state it yet. Carried only
+   * because check-catalog-drift compares the two catalogs key by key.
+   */
+  storeOffers: number | null;
 };
 
 export type CatalogPlan = {
@@ -167,6 +173,7 @@ export const FALLBACK_CATALOG: BillingCatalog = {
         dispatchPriority: 'standard',
         metaAdsAudiencePush: false,
         gstInvoices: true,
+        storeOffers: 2,
       },
       pricing: {
         monthly: cyclePricing('₹1,999', '₹1,999', '₹67', null, false),
@@ -190,6 +197,7 @@ export const FALLBACK_CATALOG: BillingCatalog = {
         dispatchPriority: 'priority',
         metaAdsAudiencePush: false,
         gstInvoices: true,
+        storeOffers: 20,
       },
       pricing: {
         monthly: cyclePricing('₹3,999', '₹3,999', '₹133', null, false),
@@ -213,6 +221,7 @@ export const FALLBACK_CATALOG: BillingCatalog = {
         dispatchPriority: 'highest',
         metaAdsAudiencePush: false,
         gstInvoices: true,
+        storeOffers: null,
       },
       pricing: {
         monthly: cyclePricing('₹6,499', '₹6,499', '₹217', null, false),
@@ -301,6 +310,7 @@ function asPlan(raw: CatalogPlan): CatalogPlan {
       dispatchPriority: raw.features?.dispatchPriority || 'standard',
       metaAdsAudiencePush: !!raw.features?.metaAdsAudiencePush,
       gstInvoices: !!raw.features?.gstInvoices,
+      storeOffers: raw.features?.storeOffers ?? null,
     },
     pricing: {
       monthly: asPricing(pricingRaw.monthly),
